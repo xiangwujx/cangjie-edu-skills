@@ -1,7 +1,7 @@
 # 仓颉 · 教育学 Skill 库
 
 > 128 本教育学经典名著，每本蒸馏 7 个可迁移的实用 Skill，共 **896 个**。
-> 遵循仓颉 RIAE 蒸馏范式（原典 Reading → 方法论骨架 Interpretation → 书中应用 Application1 → 迁移应用 Application2 → 执行 Executable → 边界 Boundary），与本地数学/统计仓颉 Skill 库（m01–m57）同构。
+> 遵循仓颉 RIAE 蒸馏范式，与本地数学/统计仓颉 Skill 库（m01–m57）同构。
 
 ## 规模
 
@@ -10,18 +10,9 @@
 - 蒸馏日期：2026-12-18
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
-## 目录结构
-
-```text
-skills/
-  cangjie-m58-xxx/   # 编号段 m58 对应一本书的 7 个 skill
-    └── SKILL.md
-  ...
-```
-
 ## 使用方式
 
-将 skills/ 下的目录整体复制到 ~/.workbuddy/skills/，即可被 WorkBuddy 加载。每个 SKILL.md 的 description 含中英文触发词与「语言信号」，匹配场景时自动激活。
+将 skills/ 下的目录整体复制到 ~/.workbuddy/skills/，即可被 WorkBuddy 加载。
 
 ## 书目索引
 
