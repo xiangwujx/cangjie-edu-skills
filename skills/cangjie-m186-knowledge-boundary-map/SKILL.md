@@ -5,7 +5,7 @@ description: |
 source_book: 《人类理解论》 约翰·洛克
 source_chapter: Book IV, Chapters I–XIII “Of Knowledge in General” through “Some Other Considerations concerning Our Knowledge”
 tags: [epistemology, certainty, evidence, knowledge-limits, reasoning]
-related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-idea-construction-map, cangjie-m186-experience-source-trace, cangjie-m186-language-meaning-audit]
+related_skills: [cangjie-m186-inquiry-improvement-loop, cangjie-m186-idea-construction-map, cangjie-m186-experience-source-trace, cangjie-m186-language-meaning-audit]
 ---
 
 # 知识边界图：区分确定知识、经验判断与未知范围
@@ -53,7 +53,7 @@ related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-idea-constru
 - 英文：certainty / demonstration / knowledge limits / co-existence
 
 ### 与相邻 skill 的区分
-- 与 `cangjie-m186-assent-calibration-loop` 的区别：知识边界图区分知识等级；同意校准处理超出知识范围后的概率性接受。
+- 与 `cangjie-m186-inquiry-improvement-loop` 的区别：知识边界图区分知识等级；探究改进闭环处理超出知识范围后的概率判断与后续求证。
 - 与 `cangjie-m186-idea-construction-map` 的区别：观念构造图分析概念材料；知识边界图分析观念关系能否被确知。
 - 与 `cangjie-m186-experience-source-trace` 的区别：来源追踪回答观念从哪里来；知识边界图回答由此能确定什么。
 
@@ -92,7 +92,7 @@ related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-idea-constru
 - 不确定性不意味着所有意见同样可信；仍须比较证据来源与推理质量。
 
 ## 相关 skills
-- composes-with: `cangjie-m186-assent-calibration-loop`
+- composes-with: `cangjie-m186-inquiry-improvement-loop`
 - composes-with: `cangjie-m186-idea-construction-map`
 - contrasts-with: `cangjie-m186-experience-source-trace`
 
