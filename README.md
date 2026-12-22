@@ -146,3 +146,4 @@
 | m183 | 《童年与解放》 黄武雄 | m183-dual-capacity-lens, m183-forest-before-trees, m183-liberation-audit, m183-nine-step-creative-loop, m183-tacit-guardian, m183-trial-error-reframe, m183-whole-utterance-trial |
 | m184 | 《自我调节学习与学业成就：理论反思》 巴里·J.齐默尔曼、戴尔·H.申克 | m184-attribution-retrain, m184-choice-conditions, m184-how-shift-diagnosis, m184-self-efficacy-switch, m184-theory-comparison-matrix, m184-three-cycle-model, m184-volition-control |
 | m185 | 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编） | m185-calibration-check, m185-definition-first-lens, m185-difference-parameter-audit, m185-four-part-reading, m185-handbook-five-steps, m185-measurement-scaling, m185-regulation-ecology-map |
+| m186 | 《人类理解论》 约翰·洛克 | m186-innateness-premise-audit, m186-experience-source-trace, m186-idea-construction-map, m186-association-error-audit, m186-language-meaning-audit, m186-knowledge-boundary-map, m186-inquiry-improvement-loop |
