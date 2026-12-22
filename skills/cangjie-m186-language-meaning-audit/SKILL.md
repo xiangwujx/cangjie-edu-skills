@@ -5,7 +5,7 @@ description: |
 source_book: 《人类理解论》 约翰·洛克
 source_chapter: Book III, Chapters I–XI “Of Words or Language in General” through “Of the Remedies of the Foregoing Imperfection and Abuses”
 tags: [language, definition, ambiguity, concepts, communication]
-related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-source-trace, cangjie-m186-assent-calibration-loop, cangjie-m186-innateness-premise-audit]
+related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-source-trace, cangjie-m186-inquiry-improvement-loop, cangjie-m186-innateness-premise-audit]
 ---
 
 # 语言意义审计：让词语重新对应清楚的观念
@@ -54,7 +54,7 @@ related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-sou
 
 ### 与相邻 skill 的区分
 - 与 `cangjie-m186-idea-construction-map` 的区别：观念构造图拆分概念成分；语言审计检查词语是否准确表达这些成分。
-- 与 `cangjie-m186-assent-calibration-loop` 的区别：语言审计解决意义含混；同意校准解决证据不足时如何判断。
+- 与 `cangjie-m186-inquiry-improvement-loop` 的区别：语言审计解决意义含混；探究改进闭环解决如何继续调查并形成可修正结论。
 - 与 `cangjie-m186-knowledge-boundary-map` 的区别：本 skill 审查语言意义；后者审查知识的确定性和范围。
 
 ## E — 可执行步骤 (Execution)
