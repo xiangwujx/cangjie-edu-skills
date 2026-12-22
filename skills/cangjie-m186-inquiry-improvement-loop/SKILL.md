@@ -53,7 +53,7 @@ related_skills: [cangjie-m186-knowledge-boundary-map, cangjie-m186-language-mean
 - 英文：improvement of knowledge / particulars before maxims / clear ideas / inquiry loop
 
 ### 与相邻 skill 的区分
-- 与 `cangjie-m186-assent-calibration-loop` 的区别：同意校准决定当前应相信多少；本 skill 设计如何继续探究、改善知识。
+- 与 `cangjie-m186-knowledge-boundary-map` 的区别：知识边界图判定当前能确知到哪一步；本 skill 在此基础上安排证据补充、概率判断和下一轮探究。
 - 与 `cangjie-m186-knowledge-boundary-map` 的区别：知识边界图标出已知与未知；本 skill 组织从未知到更可靠认识的步骤。
 - 与 `cangjie-m186-language-meaning-audit` 的区别：语言审计澄清词义；本 skill 将澄清后的观念投入证据和推理检验。
 
@@ -103,5 +103,5 @@ related_skills: [cangjie-m186-knowledge-boundary-map, cangjie-m186-language-mean
 
 ## 审计信息
 - **三重验证**：V1 ✓（Book IV, Chapter XII, §§1–3；Chapters XV–XVI、XX）／V2 ✓（研究设计、信息核验、复杂决策）／V3 ✓（公理能整理知识却不能替代事实；确信强度不等于证据强度）
-- **来源文件****：约翰·洛克的《人类理解论》第二卷(1).epub
+- **来源文件**：约翰·洛克的《人类理解论》第二卷(1).epub
 - **蒸馏时间**：2026-12-22
