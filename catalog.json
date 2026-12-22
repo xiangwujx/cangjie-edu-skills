@@ -1534,5 +1534,17 @@
       "cangjie-m185-measurement-scaling",
       "cangjie-m185-regulation-ecology-map"
     ]
+  },
+  "m186": {
+    "book": "《人类理解论》 约翰·洛克",
+    "skills": [
+      "cangjie-m186-innateness-premise-audit",
+      "cangjie-m186-experience-source-trace",
+      "cangjie-m186-idea-construction-map",
+      "cangjie-m186-association-error-audit",
+      "cangjie-m186-language-meaning-audit",
+      "cangjie-m186-knowledge-boundary-map",
+      "cangjie-m186-inquiry-improvement-loop"
+    ]
   }
 }
