@@ -5,7 +5,7 @@ description: |
 source_book: 《人类理解论》 约翰·洛克
 source_chapter: Book II, Chapter XXXIII “Of the Association of Ideas”
 tags: [association, habit, bias, education, self-observation]
-related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-innateness-premise-audit, cangjie-m186-assent-calibration-loop, cangjie-m186-language-meaning-audit]
+related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-innateness-premise-audit, cangjie-m186-inquiry-improvement-loop, cangjie-m186-language-meaning-audit]
 ---
 
 # 联想错误审计：识别习惯如何把无关观念绑在一起
@@ -54,7 +54,7 @@ related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-innateness-p
 
 ### 与相邻 skill 的区分
 - 与 `cangjie-m186-experience-source-trace` 的区别：来源追踪定位观念材料；本 skill 追踪观念之间不合理的连接。
-- 与 `cangjie-m186-assent-calibration-loop` 的区别：联想审计检查自动连接；同意校准检查是否有充分理由接受一个判断。
+- 与 `cangjie-m186-inquiry-improvement-loop` 的区别：联想审计检查自动连接；探究改进闭环检查判断如何继续接受证据检验。
 - 与 `cangjie-m186-innateness-premise-audit` 的区别：先天审计检验是否天生；联想审计解释某种看似天生的反应如何可能由经验形成。
 
 ## E — 可执行步骤 (Execution)
@@ -94,7 +94,7 @@ related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-innateness-p
 
 ## 相关 skills
 - composes-with: `cangjie-m186-experience-source-trace`
-- contrasts-with: `cangjie-m186-assent-calibration-loop`
+- contrasts-with: `cangjie-m186-inquiry-improvement-loop`
 - composes-with: `cangjie-m186-language-meaning-audit`
 
 ## 审计信息
