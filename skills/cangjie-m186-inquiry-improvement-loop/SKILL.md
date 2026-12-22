@@ -1,20 +1,20 @@
 ---
 name: cangjie-m186-inquiry-improvement-loop
 description: |
-  当你要提升一项研究、论证或学习探究的可靠性，尤其发现自己依赖权威公理、术语或演绎形式，却没有检查具体观念和证据时使用。语言信号：「怎样真正推进知识」「这个原理是否只是口号」「如何从个别事实形成可靠结论」。适用于研究设计、学术写作、知识学习和复杂问题分析；不适用于把所有领域都强行套入单一流程。英文触发：improvement of knowledge / clear and distinct ideas / particulars before maxims / inquiry method.
+  当你要改善研究、论证或学习探究，或在证据不完整时判断应相信到什么程度时使用。语言信号：「怎样真正推进知识」「这个原理是否只是口号」「证据还不完整但必须决策」「我应该相信到什么程度」。适用于研究设计、学术写作、信息核验和复杂决策；不适用于用一般概率判断替代医学、法律等领域的专业证据标准。英文触发：improvement of knowledge / probability / degrees of assent / clear ideas / particulars before maxims.
 source_book: 《人类理解论》 约翰·洛克
-source_chapter: Book IV, Chapters XII–XIII “Of the Improvement of Our Knowledge” and “Some Other Considerations concerning Our Knowledge”；Chapter XXI “Of the Division of the Sciences”
-tags: [inquiry, reasoning, knowledge-improvement, evidence, metacognition]
-related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-knowledge-boundary-map, cangjie-m186-language-meaning-audit, cangjie-m186-idea-construction-map]
+source_chapter: Book IV, Chapters XII–XVI “Of the Improvement of Our Knowledge” through “Of the Degrees of Assent”；Chapters XVII–XX “Of Reason” through “Of Wrong Assent, or Error”
+tags: [inquiry, reasoning, probability, assent, evidence]
+related_skills: [cangjie-m186-knowledge-boundary-map, cangjie-m186-language-meaning-audit, cangjie-m186-idea-construction-map, cangjie-m186-association-error-audit]
 ---
 
-# 探究改进闭环：从清楚观念和具体事实推进知识
+# 探究与同意校准闭环：从具体事实推进知识，并按证据强度判断
 
 ## R — 原文 (Reading)
 
-> 洛克指出，知识的进步依赖清楚、 distinct、完整的观念及其关系；一般公理不能代替对具体观念和事实的考察。【原文·Book IV, Chapter XII 转述】
+> 洛克指出，知识的进步依赖清楚、区分明确且完整的观念；超出确定知识的判断，则须依据概率调整同意程度。【原文·Book IV, Chapters XII、XV–XVI 转述】
 
-— 据 Book IV, Chapters XII–XIII、XXI，锚点：知识不是从公理直接取得；个别事例先于一般规则；清楚观念、推理和学科分工。
+— 据 Book IV, Chapters XII–XVI、XX，锚点：知识不是从公理直接取得；个别事例先于一般规则；概率与同意程度；错误同意的来源。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-knowledge-bo
 
 探究闭环由六步构成：**提出具体问题—澄清观念—回到个别事实—比较关系—检查推理与反例—形成可修正结论**。它要求研究者先说明自己究竟知道什么，再决定哪些环节需要证明、观察或概率判断。遇到实体性质共存问题，不能只靠定义推演；遇到抽象关系问题，则应检查观念是否足够清楚以及推理链是否完整。
 
-本 skill 对抗「背诵原则等于掌握知识」「形式推理自动保证前提真实」和「以术语代替观察」三类错误。它也要求知道何时停止：若核心概念尚不清楚，先澄清概念；若关键事实缺失，先补充观察；若结论超出证据范围，降级为假设或概率判断。
+本 skill 对抗「背诵原则等于掌握知识」「形式推理自动保证前提真实」「确信强烈等于证据充分」和「以术语代替观察」等错误。洛克进一步指出，人不能因缺少绝对确定性就停止行动；应依据经验、证言及其可靠性形成概率判断，并使同意程度与证据相称。若核心概念不清，先澄清；若事实缺失，先补证据；若只能形成概率判断，就明确表达暂定置信度及其更新条件。
 
 ## A1 — 书中的应用 (Past Application)
 
@@ -32,11 +32,11 @@ related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-knowledge-bo
 - **结论**：一般原则可以整理知识，却不是每一项知识的最初来源。
 - **结果**：学习时先建立实例和关系，再引入概括性规则。
 
-### 案例 2：等量扣除后的余数（Book IV, Chapter XII）
-- **问题**：一个不熟悉形式公理的人，能否知道两笔相同债务各偿还同样金额后余额相等？
-- **方法论的使用**：洛克用日常交易例子说明，具体关系可先于抽象公理被理解。
-- **结论**：知识始于具体判断，随后才形成一般表达。
-- **结果**：分析论证时，追问概念和规则是否有具体实例支撑。
+### 案例 2：历史事件的证言判断（Book IV, Chapter XV）
+- **问题**：对无法亲自观察的事件，如何判断他人的报告是否可信？
+- **方法论的使用**：洛克讨论证言与经验如何形成概率，要求考虑证言来源、可信程度及相互印证情况。
+- **结论**：不能把传闻直接当作知识，也不能因无法亲历就拒绝所有证言。
+- **结果**：把证据来源、相互支持和不确定性纳入判断。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -98,10 +98,10 @@ related_skills: [cangjie-m186-assent-calibration-loop, cangjie-m186-knowledge-bo
 
 ## 相关 skills
 - composes-with: `cangjie-m186-knowledge-boundary-map`
-- composes-with: `cangjie-m186-assent-calibration-loop`
 - composes-with: `cangjie-m186-language-meaning-audit`
+- composes-with: `cangjie-m186-idea-construction-map`
 
 ## 审计信息
-- **三重验证**：V1 ✓（Book IV, Chapter XII, §§1–3；Chapters XIII、XXI）／V2 ✓（研究设计、学术写作、概念学习）／V3 ✓（公理能整理知识，却不能替代具体观念和事实）
+- **三重验证**：V1 ✓（Book IV, Chapter XII, §§1–3；Chapters XV–XVI、XX）／V2 ✓（研究设计、信息核验、复杂决策）／V3 ✓（公理能整理知识却不能替代事实；确信强度不等于证据强度）
 - **来源文件****：约翰·洛克的《人类理解论》第二卷(1).epub
 - **蒸馏时间**：2026-12-22
