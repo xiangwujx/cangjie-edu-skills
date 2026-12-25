@@ -5,7 +5,6 @@ description: |
 source_book: 《人的教育》 弗里德里希·威廉·福禄贝尔
 source_chapter: 第2章「总纲与学术坐标」（园丁论）；第6章 核心论点3；第8章「认知迁移体系」模型1园丁模式、实操方法论④（管理迁移）；第4章 关键核心概念表
 tags: [gardener, facilitation, enabling, environment, role-shift]
-related_skills: [cangjie-m105-seed-lens, cangjie-m105-self-activity-audit, cangjie-m105-first-garden, cangjie-m105-gift-sequence]
 ---
 
 # 园丁模式：提供阳光水分，而非雕塑枝叶
@@ -64,7 +63,6 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-self-activity-audit, cangj
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m105-seed-lens` 的区别：透镜判断"是不是种子"，园丁模式处理"确认后教师怎么当"。
-- 与 `cangjie-m105-gift-sequence` 的区别：园丁模式是角色原则，恩物序列是"具体给什么材料"的操作技术。
 
 ---
 
@@ -112,7 +110,6 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-self-activity-audit, cangj
 ## 相关 skills
 
 - composes-with: `cangjie-m105-seed-lens`（先确认对象是种子）
-- composes-with: `cangjie-m105-gift-sequence`（把角色落成具体材料序列）
 - composes-with: `cangjie-m105-first-garden`（家庭是第一个花园）
 - audited-by: `cangjie-m105-self-activity-audit`（用"活动还是听讲"检验是否真放手）
 
