@@ -50,7 +50,7 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-five-step-purp
 
 1. 纠结要不要专精一技还是广泛发展。
 2. 评估一份成长/培训计划是否顾此失彼。
-3. 发现自己在某阶段过度偏重一维，想校准。
+3. 发现当前安排过度偏重一维，想校准。
 4. 想理解"全面发展"与"术业专攻"如何兼容。
 5. 做人生阶段取舍，想知道该侧重什么。
 
@@ -58,7 +58,7 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-five-step-purp
 
 - 「要不要专精 / 术业有专攻」
 - 「全面发展还是偏科 / 是不是太偏了」
-- 「成长期该侧重什么 / 短板要不要补」
+- 「当前方案该侧重什么 / 短板要不要补」
 - 英文：development and harmony / depth vs balance / specialization vs well-rounded / 发达且调和
 
 ### 与相邻 skill 的区分
@@ -107,7 +107,7 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-five-step-purp
 
 ### 容易混淆的邻近方法论
 
-- 与"T型人才"模型不同：T型强调一专多能的纵横结构，本衡强调发达与调和作为全程理想的两把评估尺，且带阶段论。
+- 与"T型人才"模型不同：T型强调一专多能的纵横结构，本衡强调发达与调和作为规范性教育理想的两把评估尺，不构成个体年龄阶段论。
 
 ---
 
