@@ -117,7 +117,6 @@ related_skills: [cangjie-m168-developmental-sequence-mapping, cangjie-m168-theor
 - composes-with: `cangjie-m168-developmental-sequence-mapping`（把记录排列成程序图）
 - composes-with: `cangjie-m168-theory-case-conclusion`（为三段式提供"研究"一环）
 - composes-with: `cangjie-m168-intervention-revalidation-loop`（为干预前后提供对照记录）
-- composes-with: `cangjie-m168-nine-window-observation`（补充观察通道清单）
 
 ## 审计信息
 
