@@ -2,7 +2,7 @@
 name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
-source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II.
+source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232.
 source_chapter: Kohlberg (1984), moral-stage theory and interview discussion; Colby & Kohlberg (1987), Standard Issue Scoring Manual. Old chapter labels refer to the distillation manuscript.
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue, cangjie-m85-reversibility-test]
@@ -24,7 +24,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue
 
 它的评分原则是**结构评分而非内容评分**：同样答"不该偷"，可以出自"怕坐牢"（前习俗），也可以出自"尊重法律背后的权利"（后习俗）；内容相同，结构不同。这一设计使"同答异理"第一次被区分开，德育诊断有了"结构"而非"分数"。它对抗的是日常争论里只盯结论、互相贴标签的惯性。
 
-“两种正当义务相撞”是本Skill对访谈材料的设计建议，标O/S，尚不能作为Kohlberg原著的正式定义。正式阶段评分需要标准化访谈和评分程序；1987年标准化形式包含三个故事、六个议题，解释单位大于单个句子，并要求评分者训练。自我两难反思可作非诊断练习，不能据此给自己或他人正式定阶段。
+“两种正当义务相撞”是本Skill对访谈材料的设计建议，标O/S，尚不能作为Kohlberg原著的正式定义。正式阶段评分需要标准化访谈和评分程序；1987年标准化形式包含三个故事、六个议题，解释单位大于单个句子，并要求评分者训练。Kohlberg 1984年所述直觉式议题评分约90%的评分者间一致，只适用于经过充分训练或有经验的评分者；可靠评分还需要个人教学与督导实践，不能把这一数字套用于本Skill的简化三问。自我两难反思可作非诊断练习，不能据此给自己或他人正式定阶段。
 
 可迁移到访谈、调解、培训等一切"想听懂对方推理"的场景。
 
