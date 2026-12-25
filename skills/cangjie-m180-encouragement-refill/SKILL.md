@@ -5,7 +5,6 @@ description: |
 source_book: 《孩子：挑战》 鲁道夫·德雷克斯
 source_chapter: 4.2「鼓励」（第3章）；六.第三步补水鼓励；1.2立论一；五.Q1鼓励过剩
 tags: [encouragement, discouragement, self-esteem, feedback, adler]
-related_skills: [cangjie-m180-mistaken-goals-translator, cangjie-m180-rewards-punishments-off, cangjie-m180-natural-logical-consequences]
 ---
 
 # 鼓励补水：行为不良的孩子，是气馁的孩子
@@ -66,7 +65,6 @@ related_skills: [cangjie-m180-mistaken-goals-translator, cangjie-m180-rewards-pu
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m180-mistaken-goals-translator` 的区别：翻译器诊断目的，鼓励是其中"求关注/自暴自弃"等目的的通用补水泵。
-- 与 `cangjie-m180-rewards-punishments-off` 的区别：奖惩是外部操纵，鼓励是内在补水，二者对立。
 
 ---
 
@@ -116,7 +114,6 @@ related_skills: [cangjie-m180-mistaken-goals-translator, cangjie-m180-rewards-pu
 ## 相关 skills
 
 - composes-with: `cangjie-m180-mistaken-goals-translator`（诊断后对症补水）
-- contrasts-with: `cangjie-m180-rewards-punishments-off`（内在补水 vs 外部操纵）
 - composes-with: `cangjie-m180-natural-logical-consequences`（补水与后果并用以立界限）
 
 ## 审计信息
