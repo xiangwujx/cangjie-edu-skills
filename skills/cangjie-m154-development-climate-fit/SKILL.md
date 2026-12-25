@@ -1,9 +1,9 @@
 ---
 name: cangjie-m154-development-climate-fit
 description: |
-  当同样的教学行为对不同学生效果迥异、课堂气氛影响学习，或你想诊断"是不是场域不对"时使用。语言信号：「同一招对不同人效果不同」「课堂气氛」「学生发展到哪个阶段」「文化差异」「氛围不对」。适用于差异化教学、课堂气氛经营、跨文化/多元辅导、判断教学行为的适配性；不适用于把结构性不公平简单归因为个体差异的场合（须警惕个体化）。英文触发：developmental level / classroom climate / social emotional climate / cultural position / differential teaching。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第六章（原理六）；第二节原理六分条；第六节具名对手（社会文化批评）；第七节模型对读与核心概念表；第五节论点
+  当同样的教学行为对不同学生效果迥异、课堂气氛影响学习，或你想诊断"是不是场域不对"时使用。语言信号：「同一招对不同人效果不同」「课堂气氛」「学生当前有哪些发展条件与支持需求」「文化差异」「氛围不对」。适用于差异化教学、课堂气氛经营、跨文化/多元辅导、判断教学行为的适配性；不适用于把结构性不公平简单归因为个体差异的场合（须警惕个体化）。英文触发：developmental level / classroom climate / social emotional climate / cultural position / differential teaching。
+source_book: Ambrose, S. A., Bridges, M. W., DiPietro, M., Lovett, M. C., & Norman, M. K. (2010). How Learning Works: Seven Research-Based Principles for Smart Teaching. Jossey-Bass.
+source_chapter: Chapter 6, Principle 6 (“Why do student development and course climate matter for student learning?”); additional critique and operational sections refer to the 2026 distillation manuscript.
 tags: [developmental-level, classroom-climate, social-emotional, cultural-position, differentiation]
 related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 原理六把两个变量放在一起：学生的发展水平，与课程的社会、情感、智力气氛。二者相互作用、共同影响学习。核心判断是"同一教学行为对不同发展水平、不同文化位置的学生意义不同"——不存在脱离情境的"好教法"，只有适配特定发展与场域的教法。
 
-机制是"意义的情境性"：同一个提问、同一种反馈、同一条规则，对一个学生是挑战，对另一个是威胁；对一种文化是尊重，对另一种是冒犯。因此教学诊断必须问：这个学生处在哪个发展阶段？课堂气氛是支持还是抑制？他的文化位置如何改变这一行为的意义？
+机制是"意义的情境性"：同一个提问、同一种反馈、同一条规则，对一个学生是挑战，对另一个是威胁；对一种文化是尊重，对另一种是冒犯。因此教学诊断应问：当前任务需要哪些认知准备？学生有哪些先备经验与社会情感支持需求？课程的社会、情感、智力气氛是支持还是抑制学习？文化和结构条件是否改变了教学行为的意义？不应据此给学生分配未经测量的阶段标签。
 
 它对抗的是"一套教法包打天下"的普遍主义幻觉。但作者在此留下最深的裂缝，并由人类学与社会文化批评（拉夫与温格一线，及本书人类学作者诺曼的内部张力）点破：把"课堂气氛"与"发展水平"当作教师可调的变量，预设了课堂是教师的领地；而课堂文化实由师生共同实践生成，"发展水平差异"往往铭刻着阶层与语言资本——原理六的心理学化处理可能把结构问题个体化。
 
@@ -30,11 +30,11 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：社会文化批评对原理六的追问（第六节具名对手）
+### 解析者的批判性延伸：社会文化因素对原理六的追问（非原书案例）
 - **问题**：教师把"气氛"与"发展水平"当作可调节的教学变量。
-- **方法论的使用**：引入情境学习研究反驳——课堂文化由师生共同实践生成，发展水平差异常铭刻阶层与语言资本。
+- **方法论的使用**：解析者引入情境学习与社会文化研究，提醒课堂文化由师生共同实践生成，发展表现也可能受阶层与语言资本影响。
 - **结论**：原理六的心理学化处理可能把结构问题个体化。
-- **结果**：这是本书作者之一（诺曼，人类学背景）深知却未展开的裂缝，被列为诚实标注的局限。
+- **结果边界**：这是蒸馏者引入的批判性延伸，不应归为Ambrose等作者在原理六中明确提出的自我批评。
 
 ### 案例 2：七问中的"气氛"一问（第二节七问诊断／第五节）
 - **问题**："讲过了还不会"时，如何定位场域问题。
@@ -72,9 +72,9 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 1. **描述效果差异**：明确同一行为在哪些学生身上失效。
    - 完成标准：能指出"对A有效、对B无效"的具体行为。
-2. **评估发展水平**：判断学习者所处的认知与社会情感发展阶段。
-   - 完成标准：给出每个学习者的阶段判断与依据。
-   - 判停条件：若差异实为阶层/语言资本等结构因素，勿个体化归因。
+2. **评估当前学习条件**：检查先备知识、任务所需认知准备、社会情感支持和参与条件。
+   - 完成标准：列出可观察的准备度与支持需求，不给学习者贴阶段标签。
+   - 判停条件：若差异可能来自阶层、语言资本或资源分配，先审查结构条件，勿个体化归因。
 3. **诊断气氛**：检查社会、情感、智力气氛是支持还是抑制。
    - 完成标准：能说出气氛中促进与抑制学习的具体因素。
 4. **差异化调整**：针对不同发展与文化位置调整同一行为的意义与形式。
@@ -94,7 +94,7 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 - 高度情感化或关系性危机中——先联结后诊断。
 - 只需统一传达、无差异化空间的场合。
 
-### 作者在书中警告的失败模式
+### 本Skill识别的误用风险
 
 - 一套教法包打天下——忽略同一行为对不同学生的意义差异。
 - 把气氛与水平当作教师单方可调的变量——忽略课堂文化由师生共同生成。
@@ -121,6 +121,6 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第六章、第二节原理六、第六节社会文化批评、第五节论点、第七节迁移模型表多处佐证）／V2 ✓（可外推到团队管理、跨文化辅导、多元辅导等书中未逐一展开的场景）／V3 ✓（"同一行为对不同学生意义不同""结构问题被个体化"为反直觉判据）
+- **三重验证**：V1（Ambrose等2010第6章原理六；社会文化批判为蒸馏者外部补充）／V2（团队管理、跨文化辅导属于O类迁移）／V3（发展条件与课程气氛交互影响学习，是原理六的核心表述）。
 - **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
 - **蒸馏时间**：2026-12-18
