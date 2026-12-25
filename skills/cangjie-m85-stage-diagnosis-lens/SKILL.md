@@ -2,8 +2,8 @@
 name: cangjie-m85-stage-diagnosis-lens
 description: |
   当你面对一场道德分歧、一次犯错或一封"讲道理"的沟通，想先弄清对方"到底站在哪一层"再开口，而不是急着评判对错或贴标签时使用。语言信号：「他怎么这么想」「讲了道理他不听」「这人到底在哪个层次」「先别急着下结论」。适用于亲子沟通、团队冲突、德育诊断、伦理培训前的对象分析；不适用于需要即时裁决的紧急事件，也不把诊断结果外传给人定级。英文触发：stage diagnosis / moral reasoning level / diagnose before you preach / reason structure.
-source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization: The Cognitive-Developmental Approach,” pp.170–205. The 1981 Vol. I is a separate book.
-source_chapter: Original chapter 2, pp.170–205; old chapter labels refer to the 2026 distillation manuscript, not original-book chapters.
+source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization: The Cognitive-Developmental Approach,” pp.170–205; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232, DOI 10.1037/0033-2909.97.2.202. The 1981 Vol. I is a separate book.
+source_chapter: Kohlberg 1984, chapter 2, pp.170–205; formal scoring conditions are in Colby & Kohlberg 1987; cross-cultural evidence limits are reviewed by Snarey 1985. Old chapter labels refer to the 2026 distillation manuscript, not original-book chapters.
 tags: [stage-diagnosis, moral-reasoning, communication, non-labeling, judgment]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, cangjie-m85-reversibility-test]
 ---
