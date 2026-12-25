@@ -5,7 +5,6 @@ description: |
 source_book: 《人的教育》 弗里德里希·威廉·福禄贝尔
 source_chapter: 第2章 核心立论④（游戏论/通行征引）；第3章 F5游戏框架；第6章 核心论点1、金句核验①；第8章 模型3游戏即工作、实操方法论②（无目的游戏时间）
 tags: [play, serious-play, early-childhood, creativity, intrinsic-activity]
-related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-seed-lens, cangjie-m105-gift-sequence, cangjie-m105-first-garden]
 ---
 
 # 游戏即工作：把"玩"升格为最严肃的学习
@@ -66,7 +65,6 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-seed-lens, cangj
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m105-self-activity-audit` 的区别：自我活动审计查"动没动"，本 skill 查"动的是不是具有内在目的的游戏"。
-- 与 `cangjie-m105-gift-sequence` 的区别：恩物序列是"给什么材料"，本 skill 是"为什么要保护游戏的自由性"——两者构成自由与结构悖论的两极。
 
 ---
 
@@ -82,7 +80,6 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-seed-lens, cangj
 4. **成人退位**：观察者而非导演，不插入教学指令。
    - 完成标准：无"顺便教一下"的干预。
 5. **审自由—结构比例**：若引入结构化材料（恩物），检查是否扼杀了想象。
-   - 完成标准：材料引导而非规定玩法（调用 gift-sequence 的边界意识）。
 
 ---
 
@@ -114,7 +111,6 @@ related_skills: [cangjie-m105-self-activity-audit, cangjie-m105-seed-lens, cangj
 ## 相关 skills
 
 - composes-with: `cangjie-m105-self-activity-audit`（游戏是自我活动的纯粹形态）
-- contrasts-with: `cangjie-m105-gift-sequence`（自由与结构的张力：恩物是最严密的结构）
 - composes-with: `cangjie-m105-first-garden`（家庭是游戏的第一个花园）
 - audited-by: `cangjie-m105-seed-lens`（游戏是否是内发法则的展开）
 
