@@ -142,7 +142,7 @@
 | m177 | 《教学机智：教育智慧的意蕴》 马克斯·范梅南 | m177-anecdote-writing, m177-child-world-restraint, m177-dialogue-circle, m177-kairos-timing, m177-pedagogical-tact, m177-tact-seven-questions, m177-trust-audit |
 | m178 | 《创造性思维》 马克斯·韦特海默 | m178-aha-incubation, m178-recentering, m178-reproductive-vs-productive, m178-restructuring-tutoring, m178-s1-s2-restructuring, m178-teach-structure-not-recipe, m178-three-principles |
 | m179 | 《儿童哲学导论》 高振宇 | m179-confucian-inquiry-community, m179-critical-moment-timing, m179-dual-track-assessment, m179-local-stimuli-filter, m179-reconceptualization-third-way, m179-teacher-co-reflection, m179-three-questions-audit |
-| m180 | 《孩子：挑战》 鲁道夫·德雷克斯 | m180-act-dont-talk, m180-encouragement-refill, m180-firm-not-harsh, m180-mind-your-own-business, m180-mistaken-goals-translator, m180-natural-logical-consequences, m180-rewards-punishments-off |
+| m180 | 《孩子：挑战》 鲁道夫·德雷克斯 | m180-act-dont-talk, m180-encouragement-refill, m180-firm-not-harsh, m180-mind-your-own-business, m180-mistaken-goals-translator, m180-natural-logical-consequences |
 | m181 | 《父母：挑战》 鲁道夫·德雷克斯 | m181-attribution-shift, m181-courage-model, m181-fear-inventory-audit, m181-indulgence-control-diagnosis, m181-parental-alliance, m181-projection-detector, m181-task-separation-home |
 | m182 | 《学校在窗外》 黄武雄 | m182-clown-hat-detector, m182-experience-ladder-triangle, m182-knowledge-triage, m182-public-discourse-gate, m182-subject-experience-thinking, m182-three-interests-check, m182-two-tasks-audit |
 | m183 | 《童年与解放》 黄武雄 | m183-dual-capacity-lens, m183-forest-before-trees, m183-liberation-audit, m183-nine-step-creative-loop, m183-tacit-guardian, m183-trial-error-reframe, m183-whole-utterance-trial |
