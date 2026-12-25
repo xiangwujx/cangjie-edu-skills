@@ -5,7 +5,6 @@ description: |
 source_book: 《孩子：挑战》 鲁道夫·德雷克斯
 source_chapter: 4.2「自然结果与合理逻辑结果」（第6章）；六.第五步自然结果；五.Q3后果之惑；7.1论点四
 tags: [consequences, responsibility, discipline, rules, alternatives]
-related_skills: [cangjie-m180-rewards-punishments-off, cangjie-m180-firm-not-harsh, cangjie-m180-encouragement-refill]
 ---
 
 # 自然结果与合理逻辑结果：奖惩废除后的责任轨道
@@ -65,7 +64,6 @@ related_skills: [cangjie-m180-rewards-punishments-off, cangjie-m180-firm-not-har
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m180-rewards-punishments-off` 的区别：断电是"破"（关操纵），本 skill 是"立"（装责任轨道）。
 - 与 `cangjie-m180-firm-not-harsh` 的区别：本 skill 设计后果内容，坚定而非强硬规定执行后果的姿态。
 
 ---
@@ -114,7 +112,6 @@ related_skills: [cangjie-m180-rewards-punishments-off, cangjie-m180-firm-not-har
 
 ## 相关 skills
 
-- composes-with: `cangjie-m180-rewards-punishments-off`（断电后装责任轨道）
 - composes-with: `cangjie-m180-firm-not-harsh`（后果执行的姿态）
 - composes-with: `cangjie-m180-encouragement-refill`（后果与鼓励并行）
 
