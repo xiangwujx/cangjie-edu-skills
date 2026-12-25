@@ -2,7 +2,7 @@
 name: cangjie-m137-four-stage-cognition
 description: |
   当你要设计一堂课、一次演讲、一份方案的结构，想让过程符合学习发生的真实认知条件而非套时间模板时使用。语言信号：「怎么设计一堂课」「讲课分几步」「教案怎么写」「演讲怎么组织」「环节齐全但没效果」。适用于教案设计、演讲结构、方案评审、培训流程；不适用于需机械照表的标准操作流程或纯事实记背。英文触发：four-stage lesson / formal stages / lesson plan structure / cognitive conditions of instruction.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
+source_book: Herbart, J. F. (1806). Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet; Ziller and Rein are later contributors to the formal-stage lineage.
 source_chapter: 7.1核心论点5（教学形式阶段）；4.2核心概念的学术式释义与边界；3.1案例分析（历史课四阶段）；9.2思维模型
 tags: [lesson-design, four-stages, cognition, instructional-structure, transfer]
 related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-audit, cangjie-m137-educative-teaching]
@@ -94,7 +94,7 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-
 - 纯事实性记背内容。
 - 单次 casual 讲解，无需完整结构。
 
-### 作者在书中警告的失败模式
+### 本Skill识别的后世误用风险
 
 - 阶段被刻成时间表——制度以仪式的方式杀死理论（6.1）。
 - 空转课堂：环节齐全而统觉激活、系统概括缺位（8.6）。
