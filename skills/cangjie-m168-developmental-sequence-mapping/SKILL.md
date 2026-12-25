@@ -116,7 +116,6 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-interve
 
 - composes-with: `cangjie-m168-continuous-observation-diary`（提供排序所需的原始记录）
 - composes-with: `cangjie-m168-intervention-revalidation-loop`（按程序图设计干预并回验）
-- composes-with: `cangjie-m168-nine-window-observation`（补齐程序图各通道数据）
 - composes-with: `cangjie-m168-theory-case-conclusion`（对勘理论时的论证组织）
 
 ## 审计信息
