@@ -1,7 +1,7 @@
 ---
 name: cangjie-m85-plus-one-dialogue
 description: |
-  当你想说服别人、推动对方道德认知升级，却发现"讲太深听不懂、讲太浅没触动"时，用"只高一级"的论证去撬动对方，而非灌输最高道理。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
+  当你想说服别人、推动对方道德推理发展，却发现“讲太深听不懂、讲太浅没触动”时，可尝试引入略高于当前理由结构的论证，并检查对方是否理解；不要把固定+1当作普遍规律。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
 source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Blatt, M. M., & Kohlberg, L. (1975). “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment,” Journal of Moral Education, 4(2), 129–161. DOI 10.1080/0305724750040207.
 source_chapter: Kohlberg (1984), discussion and moral-stage change; Blatt & Kohlberg (1975), classroom discussion intervention. Old chapter labels refer to the distillation manuscript.
 tags: [plus-one, dialogue, scaffolding, moral-education, persuasion]
@@ -37,11 +37,11 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 - **结果**：研究报告实验组较控制组出现向较高道德判断水平移动的趋势。
 - **结论边界**：研究支持课堂道德讨论具有促进潜力，但没有直接比较+1与+2的不同跨度，也不能证明“讨论是助产士”是作者原话或+1是唯一有效机制。
 
-### 案例 2：亲子沟通的阶梯（第8章 实操方法论）
+### 迁移示例 2：亲子沟通中的讨论设计（蒸馏者应用）
 - **问题**：孩子犯错时，家长讲大道理无效。
-- **方法论的使用**：先判断孩子阶段，再用高一级的论证对话，跳过两阶的说教不用。
-- **结论**：最优说服跨度是"对方上一阶段"。
-- **结果**：家长与教师可用的一套"沟通阶梯"，把抽象的阶段论落成日常对话。
+- **方法论的使用**：先了解孩子当前使用的理由，再尝试提供更复杂但仍可理解的观点，观察其理解和回应。
+- **结论边界**：这是教学设计建议；没有证据支持“跳过两阶必然无效”或“+1是唯一最优跨度”。
+- **结果**：形成一种非灌输式讨论脚手架，不能作为正式阶段测量或保证认知跃迁的程序。
 
 ---
 
@@ -71,8 +71,8 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 
 ## E — 可执行步骤 (Execution)
 
-1. **定位起点**：用诊断透镜确定对方当前的推理阶段。
-   - 完成标准：能说出对方"主要用哪一类理由"。
+1. **了解起点**：收集对方当前使用的理由和理解条件。
+   - 完成标准：形成探索性理由假设，不把它当正式阶段分数。
 2. **选择讨论材料**：可尝试引入略高于当前理由结构的论证，同时检查对方是否理解其前提。
    - 完成标准：能复述对方理解到的理由，并记录其反应。
    - 判停条件：不能确定当前推理结构时，不作阶段加一；不把“超过两级无效”当作既定规律。
@@ -113,7 +113,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 
 ## 相关 skills
 
-- composes-with: `cangjie-m85-stage-diagnosis-lens`（先定位再讲高一级）
+- composes-with: `cangjie-m85-stage-diagnosis-lens`（先了解理由，再尝试略高挑战）
 - composes-with: `cangjie-m85-dilemma-interview`（用两难材料做＋1素材）
 - part-of: `cangjie-m85-just-community`（对话推进＋制度氛围，共同构成德育）
 
