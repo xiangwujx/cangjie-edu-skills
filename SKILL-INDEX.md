@@ -12,7 +12,7 @@
 | m102 | 《教育、符号与控制》 巴兹尔·伯恩斯坦 | 7 | cangjie-m102-classification-audit, cangjie-m102-code-switching-awareness, cangjie-m102-device-three-rules, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-framing-audit, cangjie-m102-horizontal-vertical-discourse, cangjie-m102-pedagogic-rights |
 | m103 | 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔 | 7 | cangjie-m103-action-before-verbal, cangjie-m103-disequilibrium-design, cangjie-m103-leverage-concept, cangjie-m103-nine-step-loop, cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-verbal-bubble-test |
 | m104 | 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编） | 7 | cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research, cangjie-m104-dialectical-reduction, cangjie-m104-evidence-chain-budget, cangjie-m104-four-gears-loop, cangjie-m104-scaffolding-fading, cangjie-m104-shared-regulation |
-| m105 | 《人的教育》 弗里德里希·威廉·福禄贝尔 | 7 | cangjie-m105-developmental-stages, cangjie-m105-first-garden, cangjie-m105-gardener-model, cangjie-m105-gift-sequence, cangjie-m105-play-as-work, cangjie-m105-seed-lens, cangjie-m105-self-activity-audit |
+| m105 | 《人的教育》 弗里德里希·威廉·福禄贝尔 | 6 | cangjie-m105-developmental-stages, cangjie-m105-first-garden, cangjie-m105-gardener-model, cangjie-m105-play-as-work, cangjie-m105-seed-lens, cangjie-m105-self-activity-audit |
 | m106 | 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔 | 7 | cangjie-m106-desirable-difficulties, cangjie-m106-elaboration-generation, cangjie-m106-fluency-calibration, cangjie-m106-interleaving-variation, cangjie-m106-retrieval-practice, cangjie-m106-science-learning-loop, cangjie-m106-spacing-schedule |
 | m107 | 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德 | 7 | cangjie-m107-construct-audit, cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-meaning-not-transferred, cangjie-m107-productive-disequilibrium, cangjie-m107-second-order-observation, cangjie-m107-viability-over-truth |
 | m108 | 《礼记·学记》 戴圣（编；旧题乐正克，传疑） | 7 | cangjie-m108-five-step-reading-audit, cangjie-m108-four-faults-remedy, cangjie-m108-question-bell-rhythm, cangjie-m108-shanyu-three-rules, cangjie-m108-teaching-learning-growth, cangjie-m108-yushi-sunmo, cangjie-m108-zangxiuxiyou-rhythm |
@@ -167,7 +167,7 @@ falsifiability-audit → m148；falsifiability-audit → m88；fear-diagnosis �
 
 ### G
 
-gardener-model → m105；gauge-domain-audit → m84；gear-model → m157；genetic-audit → m160；gift-sequence → m105；goal-focus-audit → m134；golden-age-audit → m96；good-enough-care → m89；good-life-standard → m169；gowin-vee-dissection → m130；gradual-reform-path → m71；grasps-task-designer → m119；great-conversation → m96；growth-audit → m141；guided-discovery → m58；guided-fading → m59；guided-inquiry-boundary → m138
+gardener-model → m105；gauge-domain-audit → m84；gear-model → m157；genetic-audit → m160；goal-focus-audit → m134；golden-age-audit → m96；good-enough-care → m89；good-life-standard → m169；gowin-vee-dissection → m130；gradual-reform-path → m71；grasps-task-designer → m119；great-conversation → m96；growth-audit → m141；guided-discovery → m58；guided-fading → m59；guided-inquiry-boundary → m138
 
 ### H
 
