@@ -90,7 +90,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue
 ### 不要在以下情况使用此 skill
 
 - 只需事实核对、不存在价值冲突的场合。
-- 想给对方"测道德阶段"并公布结果的场合——作者本人反对标签化。
+- 想把阶段作为个人道德价值评分或公开排名的场合——原著不支持这种解释；不公开、不分班、不考核是本Skill的O类伦理规则。
 - 时间极短、无法展开追问的场合。
 
 ### 本Skill识别的误用风险
