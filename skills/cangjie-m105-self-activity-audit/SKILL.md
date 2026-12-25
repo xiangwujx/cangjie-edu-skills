@@ -5,7 +5,6 @@ description: |
 source_book: 《人的教育》 弗里德里希·威廉·福禄贝尔
 source_chapter: 第1章「作者·背景·问题意识」（结晶学自我成型启示）；第2章 核心立论③自我活动；第3章 F4活动框架；第6章 核心论点4；第8章 模型2自我活动、实操方法论①（福禄贝尔审计）
 tags: [self-activity, active-learning, teaching-audit, doing, crystallography]
-related_skills: [cangjie-m105-seed-lens, cangjie-m105-gardener-model, cangjie-m105-play-as-work, cangjie-m105-gift-sequence]
 ---
 
 # 自我活动审计：他是在活动，还是在听讲？
@@ -112,7 +111,6 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-gardener-model, cangjie-m1
 ## 相关 skills
 
 - composes-with: `cangjie-m105-seed-lens`（确认对象后审计活动）
-- composes-with: `cangjie-m105-gift-sequence`（用结构化材料支撑真活动）
 - audited-by: `cangjie-m105-play-as-work`（游戏是自我活动最纯粹的形态）
 - part-of: `cangjie-m105-gardener-model`（教师退位是园丁角色的具体动作）
 
