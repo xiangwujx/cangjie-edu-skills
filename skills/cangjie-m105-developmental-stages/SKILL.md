@@ -5,7 +5,6 @@ description: |
 source_book: 《人的教育》 弗里德里希·威廉·福禄贝尔
 source_chapter: 第2章 核心立论⑤（发展四期）；第3章 F3分期框架；第5章 五步可复用流程①（察其发展阶段）；第6章 核心论点（分期）；第8章 模型4种子等待、实操方法论③
 tags: [developmental-stages, timing, age-appropriate, readiness, sequence]
-related_skills: [cangjie-m105-seed-lens, cangjie-m105-gift-sequence, cangjie-m105-gardener-model, cangjie-m105-play-as-work]
 ---
 
 # 发展四期：为阶段匹配活动，守住不可催熟的时序
@@ -64,7 +63,6 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-gift-sequence, cangjie-m10
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m105-seed-lens` 的区别：透镜判断"内发还是外塑"，本 skill 处理"内发律的时序如何分阶段"。
-- 与 `cangjie-m105-gift-sequence` 的区别：分期决定"给什么"，恩物序列决定"用什么材料给"，先后衔接。
 
 ---
 
@@ -113,7 +111,6 @@ related_skills: [cangjie-m105-seed-lens, cangjie-m105-gift-sequence, cangjie-m10
 ## 相关 skills
 
 - composes-with: `cangjie-m105-seed-lens`（先确认内发，再谈时序）
-- composes-with: `cangjie-m105-gift-sequence`（分期决定材料投放序列）
 - composes-with: `cangjie-m105-gardener-model`（守时序是园丁的职责）
 - contrasts-with: `cangjie-m105-play-as-work`（幼儿期的主导活动即游戏）
 
