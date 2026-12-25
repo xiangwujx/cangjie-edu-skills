@@ -68,7 +68,7 @@
 | m102 | 《教育、符号与控制》 巴兹尔·伯恩斯坦 | m102-classification-audit, m102-code-switching-awareness, m102-device-three-rules, m102-explicit-implicit-spectrum, m102-framing-audit, m102-horizontal-vertical-discourse, m102-pedagogic-rights |
 | m103 | 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔 | m103-action-before-verbal, m103-disequilibrium-design, m103-leverage-concept, m103-nine-step-loop, m103-substructure-diagnosis, m103-transitional-window, m103-verbal-bubble-test |
 | m104 | 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编） | m104-air-epistemic-audit, m104-design-based-research, m104-dialectical-reduction, m104-evidence-chain-budget, m104-four-gears-loop, m104-scaffolding-fading, m104-shared-regulation |
-| m105 | 《人的教育》 弗里德里希·威廉·福禄贝尔 | m105-developmental-stages, m105-first-garden, m105-gardener-model, m105-gift-sequence, m105-play-as-work, m105-seed-lens, m105-self-activity-audit |
+| m105 | 《人的教育》 弗里德里希·威廉·福禄贝尔 | m105-developmental-stages, m105-first-garden, m105-gardener-model, m105-play-as-work, m105-seed-lens, m105-self-activity-audit |
 | m106 | 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔 | m106-desirable-difficulties, m106-elaboration-generation, m106-fluency-calibration, m106-interleaving-variation, m106-retrieval-practice, m106-science-learning-loop, m106-spacing-schedule |
 | m107 | 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德 | m107-construct-audit, m107-construct-five-steps, m107-error-archaeology, m107-meaning-not-transferred, m107-productive-disequilibrium, m107-second-order-observation, m107-viability-over-truth |
 | m108 | 《礼记·学记》 戴圣（编；旧题乐正克，传疑） | m108-five-step-reading-audit, m108-four-faults-remedy, m108-question-bell-rhythm, m108-shanyu-three-rules, m108-teaching-learning-growth, m108-yushi-sunmo, m108-zangxiuxiyou-rhythm |
