@@ -115,7 +115,6 @@ related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-continuous-ob
 ## 相关 skills
 
 - composes-with: `cangjie-m168-environment-enrichment`（模仿源是环境最活跃的构成）
-- composes-with: `cangjie-m168-nine-window-observation`（用多窗口记录模仿与暗示线索）
 - composes-with: `cangjie-m168-continuous-observation-diary`（提供回溯模仿源的记录）
 - composes-with: `cangjie-m168-intervention-revalidation-loop`（回验言行调整效果）
 
