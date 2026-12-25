@@ -2,25 +2,25 @@
 name: cangjie-m86-three-line-reading
 description: |
   当你读一套"阶段论/发展论/心理学理论"，发现它极易被读成一张排行榜或等级表，想保持三线并读、不把它简化时使用——结构线、证据线、哲学线同时跟进。语言信号：「别读成排行榜」「这理论怎么读」「结构证据价值分不清」「他在说事实还是主张」。适用于读理论原典、学术审计报告、德育/发展心理学文本；不适用于只需速览结论或纯应用手册。英文触发：three-line reading / structure evidence philosophy / avoid ranking table / read theory critically.
-source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 阅读方法说明「五层认知进阶与SQ3R」；表2「五层认知进阶与本书阅读任务」；第9章「完成度自检」
+source_book: Distiller-created reading framework based on Kohlberg's moral-development theory and later measurement/cross-cultural research; not a Kohlberg-authored reading method.
+source_chapter: 2026 distillation manuscript, reading-method section, table 2 and completion checklist; original theoretical sources must be cited separately.
 tags: [reading-method, three-lines, critical-reading, theory, anti-ranking]
 related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, cangjie-m86-withdrawal-condition]
 ---
 
 # 三线并读：把阶段论读成理论，而不是排行榜
 
-## R — 原文 (Reading)
+## R — 蒸馏者摘要 (Distiller Summary)
 
-> 「正确读法是'三线并读'：结构线（三级六阶段如何一步步扩展'谁算在考虑范围内'）、证据线（访谈—纵向—跨文化—干预各自证明了什么、没证明什么）、哲学线（'更分化更整合'凭什么等于'更道德'）。三条线任何一条断掉，六阶段就会退化成一张排名表。」【原文】
+> 本Skill提出结构线、证据线、哲学线并读，以避免把阶段理论简化成排行榜。
 
-— 据解析文本「阅读方法说明：五层认知进阶与SQ3R」与「表2」【原文】，锚点：阅读方法说明第1段、表2五层认知进阶、第9章完成度自检
+— 这是蒸馏者的阅读框架，不是Kohlberg原著逐字主张。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-三线并读是针对"读科尔伯格最常见的两种失败"开的药方：一种是把六阶段当道德等级表，急着给自己或别人定级；另一种是把阶段6当理想人格，忽略作者晚年自己承认"找不到稳定实例"。正确读法是三条线同时跟进——**结构线**（阶段如何一步步扩展"谁算在考虑范围内"）、**证据线**（每种方法各自证明了什么、没证明什么）、**哲学线**（"更整合"凭什么等于"更道德"）。
+三线并读是针对"读科尔伯格最常见的两种失败"开的药方：一种是把六阶段当道德等级表，急着给自己或别人定级；另一种是把阶段6当成可稳定评分的个人等级。标准化评分体系后来不再独立区分阶段6，不能把“阶段6未被稳定评分”简化成作者晚年一句自我承认。正确读法是三条线同时跟进——**结构线**（阶段如何一步步扩展"谁算在考虑范围内"）、**证据线**（每种方法各自证明了什么、没证明什么）、**哲学线**（"更整合"凭什么等于"更道德"）。
 
 机制是"三线互锁"：任一条线断掉，阶段论就退化为排名表。只看结构线，会把它当分类学；只看证据线，会误把"相关"当"因果"；只看哲学线，会把价值主张当科学结论。它对抗的是读者"抓一个框架就用来给人排序"的本能。
 
@@ -32,13 +32,13 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：读科尔伯格的两种失败（阅读方法说明）
+### 迁移示例 1：阅读Kohlberg阶段论时的两种常见误用（解析稿案例）
 - **问题**：读者读六阶段时最容易犯什么错？
 - **方法论的使用**：指出两种失败——当道德等级表急着定级、当阶段6为理想人格忽略作者自认缺实例；给出三线并读的正解。
 - **结论**：三条线断一条，六阶段就退化成排名表。
 - **结果**：确立全书阅读总法，为后续概念网络与批判审计定调。
 
-### 案例 2：五层认知进阶的达成标准（表2）
+### 迁移示例 2：五层阅读任务（蒸馏者设计）
 - **问题**：如何检验自己"真读懂了"而非只会背六个名词？
 - **方法论的使用**：设五层任务与可检验标准——如第2层要能说清"阶段≠年龄≠人品≠类型"并各举一例，第3层能画出"观点采择—结构重组—阶段序列—教学匹配"四环链。
 - **结论**：达成标准必须是"能指出反例/画出链条"，不是"能背名词"。
@@ -93,7 +93,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 - 纯应用手册、操作清单（无理论结构可拆）。
 - 时间极紧、无法展开三线精读。
 
-### 作者在书中警告的失败模式
+### 本Skill识别的误用风险
 
 - 把六阶段当道德等级表，急着给自己或别人定级。
 - 把阶段6当理想人格，忽略作者自认缺稳定实例。
@@ -118,6 +118,6 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（阅读方法说明第1段、表2五层认知进阶、第9章完成度自检多处佐证）／V2 ✓（可外推到读认知发展、组织成熟度等阶段类理论）／V3 ✓（"三条线断一条就退化成排名表"为反直觉判据）
-- **来源文件**：劳伦斯·科尔伯格《道德发展阶段》LY.md
+- **三重验证**：V1（本框架来自蒸馏者解析稿；理论事实需分别引用Kohlberg原著、评分手册和跨文化研究）／V2（认知发展、组织成熟度等属于O类迁移）／V3（三线并读是本Skill的阅读建议，不归为Kohlberg原话）。
+- **来源文件**：2026年Kohlberg解析稿LY.md；三线并读和五层任务为蒸馏者方法。
 - **蒸馏时间**：2026-12-18
