@@ -5,7 +5,6 @@ description: |
 source_book: 《孩子：挑战》 鲁道夫·德雷克斯
 source_chapter: 4.2「错误目标四分类」（第4章）；六.第一步气馁诊断；五.Q7元认知反身；7.1论点三
 tags: [diagnosis, mistaken-goals, behavior, motivation, adler]
-related_skills: [cangjie-m180-encouragement-refill, cangjie-m180-rewards-punishments-off, cangjie-m180-mind-your-own-business]
 ---
 
 # 错误目的翻译器：每个烦人行为都是一封加密的求助信
@@ -117,7 +116,6 @@ related_skills: [cangjie-m180-encouragement-refill, cangjie-m180-rewards-punishm
 ## 相关 skills
 
 - composes-with: `cangjie-m180-encouragement-refill`（诊断目的后补鼓励）
-- contrasts-with: `cangjie-m180-rewards-punishments-off`（奖惩是错误处方，翻译器是诊断）
 - composes-with: `cangjie-m180-mind-your-own-business`（读目的划边界）
 
 ## 审计信息
