@@ -2,29 +2,29 @@
 name: cangjie-m119-whereto-planning
 description: |
   当你已完成理解目标与证据设计，却不知道如何把它落成一份有弹性又不跑偏的教案或培训流程时使用。语言信号：「目标定好了课怎么上」「教案怎么写」「教学流程怎么排」「活动怎么串」「工作坊议程」。适用于教案编写、工作坊流程、培训议程、学习序列设计；不适用于目标与证据尚未确定的设计（需先做逆向设计），也不用于纯自由讨论无结构的场合。英文触发：WHERETO / lesson plan template / instructional design checklist / learning sequence / lesson plan.
-source_book: 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰
-source_chapter: 设计模板章；第4节 WHERETO/核心概念表；第5节第三步；第7节纠偏三；F7 WHERETO
+source_book: Grant Wiggins & Jay McTighe, Understanding by Design, Expanded 2nd Edition (ASCD, 2005)；用户实际使用的中文译本/印次待核
+source_chapter: Chapter 9 “Planning for Learning”（pp.191–226）；WHERETO具体说明见pp.197–222
 tags: [whereto, lesson-plan, instructional-design, checklist, learning-sequence]
-related_skills: [cangjie-m119-backward-design, cangjie-m119-grasps-task-designer, cangjie-m119-six-facets-audit, cangjie-m119-misconception-as-path]
+related_skills: [cangjie-m119-backward-design, cangjie-m119-six-facets-audit, cangjie-m119-misconception-as-path]
 ---
 
 # WHERETO 教案清单：从框架到教案的最后一步
 
 ## R — 原文 (Reading)
 
-> 「WHERETO 是教学计划七要素清单：方向、吸引、探索、重构、评估、定制、组织——刚性在顺序，弹性在经验。」【转述·推断】
+> WHERETO是UbD第三阶段用于检查学习计划的提示框架，涵盖方向、吸引、装备与体验、重思修订、评估、差异化和组织。【原著框架概述；非逐字引文】
 
-— 据解析文本「第4节 WHERETO」「F7 WHERETO」「第7节纠偏三」【转述·推断】，锚点：设计模板章、第5节第三步、第3节 F7 表
+— 依据2005年扩展第二版Chapter 9（pp.191–226），WHERETO具体说明见pp.197–222；原始蒸馏MD未定位，内部节号待核。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-WHERETO 是逆向设计阶段三的教案清单，七个要素：Where（方向与结果）、Hook（吸引与投入）、Explore（探索与体验）、Rethink（重构与修订）、Evaluate（评估与自检）、Tailor（定制与差异化）、Organize（组织与排序）。它回答"目标与证据都定好了，课到底怎么上"。
+WHERETO是UbD第三阶段规划学习经验时使用的检查框架：W—Where/Why（学生知道目标、方向与原因）；H—Hook/Hold（吸引并保持投入）；E—Equip/Experience（提供必要知识、工具、技能与体验）；R—Rethink/Reflect/Revise（重思、反思和修订）；E—Evaluate（评估进展并自我调整）；T—Tailor（根据学习者差异调整）；O—Organize（按理解目标组织学习顺序）。两个E不能合并，首个E也不能只写Explore。
 
-机制是"可教性"（teachability）：UbD 之所以成为制度语言，秘密在于它提供了可操作的模板与清单。WHERETO 把抽象的理解目标转成一堂可执行、可审查的课，同时保证每个教学环节都能追溯到目标与证据。
+WHERETO帮助设计者检查第三阶段的学习计划是否提供必要支持、体验、反思、反馈、差异化和合理顺序。七项是设计提示，不是要求按固定时间顺序逐项执行的脚本；活动仍须根据目标、证据和课堂生成调整。
 
-它对抗的是"流程式教案"——只有环节罗列（导入、讲授、练习、小结），却不问每个环节是否服务于理解。作者特别纠偏：三阶段是审计程序而非教案格式，刚性在顺序（先结果、次证据、末教学），弹性在经验（阶段三内部 WHERETO 保留生成的弹性）。所以 WHERETO 不是僵化流程，而是可裁剪的检查表。
+它有助于检查教学环节是否服务于理解目标与评估证据，避免只罗列“导入—讲授—练习—小结”。把它称为“刚性在顺序、弹性在经验”是本卡的概括；WHERETO本身更适合作为检查框架，而非固定教学脚本。
 
 边界上，清单化可能压制课堂生成——过度照表执行会扼杀即兴的探究。可迁移到任何"把设计落成流程"的场景：教案、工作坊议程、培训日程、学习序列。
 
@@ -77,9 +77,9 @@ WHERETO 是逆向设计阶段三的教案清单，七个要素：Where（方向�
    - 判停条件：若缺失，先回到 `cangjie-m119-backward-design`，不要用 WHERETO 替代设计。
 2. **Where**：写明方向与预期结果，让学生知道要去哪。
    - 完成标准：开篇即呈现目标与评估方式。
-3. **Hook + Explore**：设计吸引环节与探索体验，让学生投入并亲身经历。
+3. **Hook + Equip/Experience**：设计吸引环节，并提供完成目标所需的知识、工具、技能与真实体验；探索活动可纳入此环节。
    - 完成标准：有明确的投入钩子与探索活动。
-4. **Rethink + Evaluate**：安排重构修订与自我评估环节。
+4. **Rethink + Evaluate**：安排反思、重思、修订，以及形成性反馈和自我评估。
    - 完成标准：学生有机会重做、修订并自检理解。
 5. **Tailor + Organize**：为不同学生定制差异化路径，并合理排序全程。
    - 完成标准：产出一份七要素齐全、可追溯目标的教案。
@@ -95,12 +95,12 @@ WHERETO 是逆向设计阶段三的教案清单，七个要素：Where（方向�
 - 纯自由讨论、无结构的学习共同体场合。
 - 只需一个简单流程就能完成的机械训练。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 把 WHERETO 当脚本逐项照做，压制课堂生成。
 - 只有环节罗列（流程式教案），不问环节是否服务于理解。
 
-### 作者的盲点 / 时代局限
+### 理论局限与实施风险（分析者评注）
 
 - 清单化对课堂生成的压制风险：框架完整但对教师临场机变要求高。
 - 在线与混合教学中 WHERETO 的大规模实施数据尚不足。
@@ -114,12 +114,18 @@ WHERETO 是逆向设计阶段三的教案清单，七个要素：Where（方向�
 ## 相关 skills
 
 - part-of: `cangjie-m119-backward-design`（三阶段中阶段三的装配）
-- contrasts-with: `cangjie-m119-grasps-task-designer`（证据设计 vs 教学安排）
+- contrasts-with: `cangjie-m119-backward-design`（逆向设计统筹三阶段，WHERETO细化第三阶段）
 - composes-with: `cangjie-m119-six-facets-audit`（用六侧面校准重构与评估环节）
 - audited-by: `cangjie-m119-misconception-as-path`（在重构环节纳入误解应对）
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4节 WHERETO、F7 表、第5节第三步、第7节纠偏三多处佐证）／V2 ✓（可外推到工作坊议程、培训日程、学习序列等书中未明说场景）／V3 ✓（"刚性在顺序、弹性在经验"为反直觉判断）
-- **来源文件**：格兰特·威金斯等《追求理解的教学设计》.md
+- **来源核验状态**：2005年扩展第二版Chapter 9与WHERETO的七项提示已按原著pp.197–222校正；原始蒸馏MD、中文译本和逐页引文未定位。本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏MD尚未定位；原著书目见source_book字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m119专项审计复核
+- 已依据2005年扩展第二版的目录与章节页码校正来源锚点；原始蒸馏MD、用户实际使用的中文译本/印次仍未定位。
+- 本卡的操作流程、案例和迁移场景均须区分原著框架与蒸馏者操作化；原文逐字引文、内部节号和中文页码待核。
+- 本卡状态为“修改/待核”，不验收通过。
