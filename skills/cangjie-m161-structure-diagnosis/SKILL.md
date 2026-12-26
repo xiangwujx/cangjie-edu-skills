@@ -1,7 +1,7 @@
 ---
 name: cangjie-m161-structure-diagnosis
 description: |
-  当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：structure diagnosis / cognitive water level / conservation probe / reversibility test / stage check.
+  当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：task-level structure cue / conservation task / reversibility task / explanation-versus-operation check.
 source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
 source_chapter: English 1970 edition, Part I, Chapters 1–8, “Education and Teaching Since 1935,” pp.5–123; Part II, Chapter 2, pp.151–180. The structure-diagnosis checklist is a distiller operationalization; exact original page mapping remains pending.
 tags: [diagnosis, conservation, reversibility, stage, prerequisite]
@@ -24,7 +24,7 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 它对抗的是教育中最顽固的错觉：言语复述被当作理解。儿童能流利背出"分子分母"，却在"1/2 与 1/3 谁大"上退回整数直觉——会说是图像的功劳，会做才是运算的证据。诊断镜要求把"听懂"与"会做"严格分开，用能暴露结构的小任务替代点头式确认。
 
-皮亚杰的判断是：结构未到，训练只能制造模仿；诊断因而是一切有效投放的前提，而非可有可无的铺垫。这一技术可迁移到任何"教了却不会"的场景——带教、培训、自学、面试——凡需先定位对方真实心智水平处皆可用。
+本卡的操作化判断是：某项任务表现可能提示当前解释结构尚不足以完成该任务，但单次失败不能证明“结构未到”，也不能推出训练只能制造模仿。诊断有助于选择支持方式，不是所有教学活动的先决条件。这一技术可迁移到任何"教了却不会"的场景——带教、培训、自学、面试——凡需先定位对方真实心智水平处皆可用。
 
 ---
 
@@ -38,7 +38,8 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 ### 示例 2：分数概念教学前测（蒸馏者构造示例）
 - **问题**：学生能背"分子分母"，却无法判断 1/2 与 1/3 谁大。
-- **方法论的使用**：三探针定位——属前运算向具体运算过渡期，守恒结构未稳；图式被整数图式干扰（"3比2大，所以1/3比1/2大"）。
+- **方法论的使用**：把回答作为待解释线索，进一步检查整数先备知识、分数表征、语言理解和任务经验；必要时使用操作材料并安排变式任务。
+- **结论边界**：不能仅凭这一回答将学生归入“前运算向具体运算过渡期”，也不能由单题推出整体认知阶段。
 - **结论**：术语背诵不是理解，需先测结构水位再投放内容。
 - **结果**：教学退回到折纸、切饼等实物操作，从"判断结构"转向"重建结构"。
 
@@ -117,6 +118,6 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.第一步、2.3、9.1、六.实操分数案例四处佐证）／V2 ✓（可外推到带教、培训、自学、面试等书中未逐一明说的场景）／V3 ✓（"会说是图像、会做才是运算"为反直觉判据）
+- **三重验证**：V1：三探针是蒸馏者组合，非Piaget标准化量表；具体任务须按各自原始范式核对。／V2：教学前测、面试和培训为迁移应用。／V3：用任务表现定位具体解释缺口，不把单题表现升级为整体阶段诊断。
 - **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
 - **蒸馏时间**：2026-12-18
