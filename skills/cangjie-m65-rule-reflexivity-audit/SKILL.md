@@ -28,7 +28,7 @@ related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indi
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 案例 1：奥利奥与晚餐——规则自反（增补一·案例4）
 - **问题**：饭前"不许吃奥利奥"的规则，反而加深了孩子对奥利奥的执念。
