@@ -14,7 +14,7 @@ related_skills: [cangjie-m77-nonlearning-detective, cangjie-m77-triadic-checkup,
 
 **证据状态：**本卡依据解析稿章节/小节标号及转述整理；尚未取得《我们如何学习》原始蒸馏MD及实际使用版次逐页核对。下方引号内容除明确标注外，不得视为已完成逐字校勘。解析稿中的“2.2、2.3、4.2、7.1、7.2、9.1、9.2、第六节”等标号属于解析稿内部结构，不是原著章节编号。版本线索：克努兹·伊列雷斯著，孙玫璐译，教育科学出版社2014年第二版，ISBN 9787504190529；2021年另有新版书目，实际蒸馏底本待确认。
 
-> 「学习是改变，而改变会遭遇抵抗——误学（mislearning）、学习防御与矛盾心理（learning defence and ambivalence）、学习抵抗（resistance to learning）（学到错误的东西并顽固保持）。」【转述·推断】
+> 「学习障碍可分为误学（mislearning）、学习防御（learning defence，矛盾心理ambivalence是其常见形式）与学习抵抗（learning resistance）。」【概念转述；页码待核】
 
 — 据原著第9章“学习障碍”核对：区分误学（mislearning）、学习防御与矛盾心理（learning defence and ambivalence）、学习抵抗（resistance to learning）；“拆障流程”是本卡工具。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m77-nonlearning-detective, cangjie-m77-triadic-checkup,
 
 ## I — 方法论骨架 (Interpretation)
 
-伊列雷斯在“非学习”讨论中区分三类现象：错误学习（mislearning）指学习结果偏离目标或不准确，主要涉及内容维度；学习防御（learning defence）指学习者以心理防御机制回避、过滤或扭曲信息，主要涉及激励维度；学习抵抗（learning resistance）指学习者面对无法接受的内容或要求时产生主动抵抗，主要涉及互动维度。三者可能交织，但概念不能互换。
+伊列雷斯在“非学习”讨论中区分三类现象：错误学习（mislearning）指学习结果偏离目标或不准确，主要涉及内容维度；学习防御（learning defence）指学习者以心理防御机制回避、过滤或扭曲信息，主要涉及激励维度；学习抵抗（learning resistance）指学习者面对无法接受的内容或要求时产生主动抵抗，主要涉及互动维度；它可能成为顺应性或转换性学习的起点。矛盾心理（ambivalence）属于学习防御的常见形式，不是与三类并列的第四类。三类可能交织，但概念不能互换。
 
 它对抗的是"学不会=笨或懒"的道德化归因。作者明确指出：障碍常伪装成"笨"或"懒"，部分“学不会”可能与学习条件或障碍有关；是否属于能力、知识基础、动机、环境或教学设计问题，须结合个体证据诊断（与德雷克斯的气馁诊断互证）。这一改写把问题从"人不行"变成"障碍可拆"。
 
