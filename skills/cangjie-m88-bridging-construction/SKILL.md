@@ -2,7 +2,7 @@
 name: cangjie-m88-bridging-construction
 description: |
   当你面对一堆分离的现象，想建构一个能统一解释它们的最小实体/理论，或想知道如何做"从现象到机制"的理论创新时使用。语言信号：「怎么用一套东西解释很多现象」「核心机制是什么」「从现象到理论怎么走」「最小模型」。适用于理论建模、研究设计、产品机制提炼、跨领域解释框架构建；不适用于只需描述现象或套用现成流程的场景。英文触发：bridge construction / theoretical modeling / unifying explanation / minimal mechanism.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 4.1「应用了哪些方法·桥接式理论建构」；4.2「问题—分析—解决的推理路径」；4.3「五步可复用流程（Hebb 式解题闭环）」；5.3「推理引擎」
 tags: [theory-building, modeling, unification, mechanism, reasoning]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivation, cangjie-m88-falsifiability-audit, cangjie-m88-phase-sequence-attention]
@@ -22,7 +22,7 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivatio
 
 ## I — 方法论骨架 (Interpretation)
 
-本卡将Hebb从心理事实、神经约束到细胞集合/相位序列假设的论证路线概括为“桥接式理论建构”；这是蒸馏者的方法论命名，不是Hebb自称的方法：从心理事实出发 → 提取神经约束 → 提出最小神经实体 → 用实体重述全部心理现象 → 推出可检验预测。判断一个实体好坏的标准是解释力——一个实体能同时解释越多原本分离的事实，它就越可能是真的，担保越厚。
+本卡将Hebb从心理事实、神经约束到细胞集合/相位序列假设的论证路线概括为“桥接式理论建构”；这是蒸馏者的方法论命名，不是Hebb自称的方法：从选定的心理事实出发 → 提取神经约束 → 提出可检验的神经假设 → 用假设解释相关心理现象 → 推出可检验预测并接受修订。解释范围是评价理论实体的重要标准：若一个假设能把原本分离的心理事实组织成连贯解释，会提高其理论吸引力；但解释范围本身不证明实体为真，还须接受独立证据、竞争解释和可检验预测的约束。
 
 机制是**最小实体 + 统一解释 + 预测检验**：它的推理引擎是"桥接论证"——理论不是从公理演绎出来的，而是靠在"心理事实层"与"神经机制层"之间架桥，用一个实体把多个现象串起来。它对抗两种偏向：一是只堆现象不给机制的描述主义；二是造宏大实体却解释不了具体事实的空洞理论。
 
