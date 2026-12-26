@@ -2,8 +2,8 @@
 name: cangjie-m121-child-image-first
 description: |
   当你面对一个孩子、学生、下属或用户，发现自己的反应里带着"他就是这样的人"的预判，想先检查自己心中的对象形象再决定怎么做时使用。语言信号：「这孩子就是懒」「用户就是不配合」「我一看他就有意见」「先别急着定性」。适用于亲子、班级管理、领导力、产品与用户体验设计；不适用于纯事实核验或无需与人打交物的流程性任务。英文触发：image of the child / see the child as capable / before-you-teach belief / deficit framing.
-source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
-source_chapter: 第2章「历史、理念与基本原则：对话马拉古齐」；第3章「马拉古齐的故事、其他人的故事以及尊重儿童」；第二节「儿童意象论」；第八节「儿童形象先行」
+source_book: Carolyn Edwards, Lella Gandini & George Forman (eds.), The Hundred Languages of Children: The Reggio Emilia Experience in Transformation, 3rd ed. (Praeger, 2012); individual chapters have different authors; Chinese translation/edition used by distillation not verified
+source_chapter: Chapter 2 “History, Ideas, and Basic Principles: An Interview with Loris Malaguzzi” (Lella Gandini, pp.27–72); Chapter 3 “Malaguzzi’s Story, Other Stories, and Respect for Children” (David Hawkins, pp.73–80). The “image of the child” formulation also draws on Malaguzzi’s 1994 speech; original distillation section numbers remain unverified.
 tags: [child-image, belief, stance, respect, transfer, education]
 related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-four-moves, cangjie-m121-following-leadership, cangjie-m121-emergent-project]
 ---
@@ -12,29 +12,29 @@ related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-fou
 
 ## R — 原文 (Reading)
 
-> 「教学始于教师心中的『儿童形象』——视儿童为『富于潜在的和强大能力的』、满怀好奇的主动建构者，还是待填充的容器。」【转述·推断：系解析文本对马拉古齐1994年演讲《你的儿童形象：教学始于何处》的通行转述，逐字措辞待核】
+> “Your image of the child: where teaching begins” is associated with Malaguzzi’s 1994 address. The wording here summarizes the pedagogical stance of viewing children as capable, curious participants; it is not a verified verbatim quotation from the anthology.
 
-— 据解析文本「第二节 儿童意象论」与「第八节 认知迁移体系·模型①」【转述·推断】，锚点：第二节儿童意象论、第2—3章、第八节表"儿童形象先行"、第六节金句3
+— 依据第三版Chapter 2–3及Malaguzzi 1994年演讲的通行版本；原始蒸馏MD未定位，内部节号与逐字引文待核。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-任何教育行为之前，已经有一个隐性判断在运行：我把对方当成什么人。马拉古齐把它翻到台面上——"你心里把孩子当成什么样的人，你就会不知不觉教成什么样"（第六节金句3）。这个"形象"不是一句口号，而是教学真正的起点：它决定了你看见的是潜能还是缺陷，是给材料还是给训斥。
+教育者对儿童的理解会影响其观察、课程安排和互动方式。Malaguzzi的“儿童形象”是一种教育伦理与实践立场：把儿童视为有能力、有好奇心、能参与意义建构的人；它不是对每个儿童能力的无条件断言，也不能取代对具体发展、支持需要和情境的观察。
 
-机制是"形象→姿态→行为→被塑造的对象"：视儿童为强大而富于潜能的主动建构者，教师自然成为伙伴与倾听者；视儿童为待填充的容器，教师自然成为灌输者与纠正者。它对抗的是" deficit framing（缺陷框架）"——先给对方贴"不行"的标签，再用教学去补这个标签，结果把标签做成了事实。
+本卡把儿童形象与教师互动方式之间的关系概括为“信念—观察—回应—学习环境”。这种关系不是机械因果：教师还受课程目标、制度条件、专业知识和儿童具体需要影响。它对抗的是" deficit framing（缺陷框架）"——先给对方贴"不行"的标签，再用教学去补这个标签，结果把标签做成了事实。
 
 关键边界：形象是信念而非技术，无法通过培训直接安装，只能靠观察不断修正（第八节表明确标注"形象需经观察不断修正"）。这也是本书最可迁移的一件工具：它同样适用于管理、亲子、产品设计与用户体验——先回答"我心中的用户/下属是谁"，再动手设计（第八节实操方法论）。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节与应用示例（案例归属待核）
 
 ### 案例 1：尊重儿童如何从理念变为制度（第2—3章）
 - **问题**：瑞吉欧建园之初，"尊重儿童"只是一句人人同意、却无人知道如何落地的话。
 - **方法论的使用**：先把"儿童是谁"讲清楚——儿童是"富于潜在的和强大能力的"主动建构者（第2章对话马拉古齐），再把这一形象落实为日常制度安排（第3章教师与家长的故事）。
 - **结论**：不是先设计方法，而是先更换形象；形象变了，制度与行为随之改变。
-- **结果**：体系的历史被写成"一部尊重儿童的历史"（第三节 F1 起源框架），尊重从口号变成可观察的园所实践。
+- **结果**：本案例说明儿童形象可以通过制度、空间、关系和课程实践体现；具体历史叙述应归于相应章节作者，不笼统归为Malaguzzi一人。
 
 ### 案例 2：与陈鹤琴观察日记的对读（第八节·对读二）
 - **问题**：如何验证"儿童形象"不是空想？
@@ -92,13 +92,13 @@ related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-fou
 - 需要立即制止的安全/伤害场景——先制止，再谈形象。
 - 把"形象先行"当成免于专业判断的挡箭牌（"我相信他行"就够了）。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（分析者归纳）
 
 - 把"一百种语言"理解为"多用几种材料"——用花样掩盖形象未变（第七节纠偏）。
 - 相信儿童潜能却不给材料与关系——放任被误读为追随，诗的解放性反转（第五节真问题一）。
 - 把"儿童形象"当成可培训安装的技术——第七节明确"形象是信念而非技术"。
 
-### 作者的盲点 / 时代局限
+### 证据边界与外部批评（分析者评注）
 
 - 形象论依赖高师幼比、低班额与教师精英化前提（第七节前提审计③④），大规模场景难以复制。
 - 本书是"辩护性"而非"审讯性"研究，对教师工作强度与形象崩塌的时刻着墨温和（第一节批判）。
@@ -119,6 +119,11 @@ related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-fou
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节儿童意象论、第2—3章、第八节表①、第六节金句3多处佐证）／V2 ✓（可外推到管理、亲子、产品设计与用户研究等书中仅提示的场景）／V3 ✓（"教学起点是教师心中的形象而非儿童本身"为反直觉判断）
-- **来源文件**：洛利斯·马拉古齐《儿童的一百种语言》.md
+- **来源核验状态**：2012年第三版目录、章节作者和页码已核；儿童形象概念与Malaguzzi 1994年演讲相关。原始蒸馏MD、中文译本和逐字引文未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏MD未在资料库定位；原著书目与分章作者见source_book/source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m121专项审计复核
+- 已核对《The Hundred Languages of Children: The Reggio Emilia Experience in Transformation》第三版（Praeger, 2012）书目与分章作者；本书为多人编选的论文/访谈/案例集，不能把全书观点一概归于Malaguzzi。
+- 原始蒸馏MD及实际使用的中文译本/印次未定位；内部节号、原文逐字引文和具体中文页码待核。本卡状态为“修改/待核”，不验收通过。
