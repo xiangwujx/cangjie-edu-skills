@@ -3,7 +3,7 @@ name: cangjie-m65-rule-reflexivity-audit
 description: |
   当你怀疑"这条规定是不是反而制造了它想禁止的问题"，或要系统诊断一条规则/制度的副作用时使用。语言信号：「越禁越泛滥」「规定越多问题越多」「上有政策下有对策」「这条规则到底有没有用」。适用于团队制度审查、家规复盘、公共政策评估、自我管理清单体检；不适用于一次性临时指令或纯技术性安全规程。英文触发：rule reflexivity / forbidden fruit effect / rules create the behavior they forbid / unintended consequences audit.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86. The “Foul Four” is the author’s conceptual taxonomy; any numeric threshold for abolishing a rule is a distiller heuristic. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
+source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86. The “Foul Four” is the author’s conceptual taxonomy for enforced rules children cannot opt out of; it does not apply automatically to all voluntary conventions or institutions. Any numeric threshold for removing a rule is a distiller heuristic. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [diagnostic, rules, unintended-consequences, governance, audit]
 related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indicator, cangjie-m65-knowledge-sovereignty-lens]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indi
 
 ## I — 方法论骨架 (Interpretation)
 
-这是一台制度诊断器。核心追问只有一句：这条规则，是否正在制造它声称要防止的行为？本卡将作者的“Foul Four”与规则可能产生的反效果整合为“规则自反性”审查。作者的分类属于理论主张，不能当作每条规则必然造成四类伤害的普遍经验定律。
+这是一台制度诊断器。核心追问只有一句：这条规则，是否正在制造它声称要防止的行为？本卡将作者针对孩子无法退出的强制规则提出的“Foul Four”整合为“规则自反性”审查；不能把它自动套用于自愿遵守的惯例或制度。作者的分类属于理论主张，不能当作每条规则必然造成四类伤害的普遍经验定律。
 
 它给出四重伤害的分类学：关系伤害（父母沦为守门人，催生欺骗与怨恨）、自我关系伤害（令其怀疑自身欲望、内化自我怀疑）、问题混淆（注意力从真实问题转移到服从与权威）、问题解决力混淆（教会向外找权威裁决，摧毁内在解题的生长点）。机制是"内在批判"——不诉诸情感道德（规则太严厉），而论证规则在逻辑上无法实现其自身目标。
 
