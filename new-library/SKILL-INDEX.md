@@ -32,7 +32,8 @@
 | 24 | bruner-cross-disciplinary-concepts-inquiry-attitudes | 跨学科通用概念与探究态度课程设计 | 第2章 pp.26–28 |
 | 25 | bruner-understanding-through-intelligent-practice | 以有意义的实践活动形成并检验理解 | 第2章 pp.29–30 |
 | 26 | bruner-feedback-intuitive-errors-conjectures | 对探索性猜想与直觉错误进行双重反馈 | 第4章 pp.64–68 |
-| 27 | bruner-long-short-term-educational-goals | 长期教育目标与短期学习步骤的双向校准 | 第5章 p.69 |\n| 28 | bruner-programmed-sequence-immediate-feedback | 程序化教学序列与即时反馈设计 | 第6章 pp.82–84 |
+| 27 | bruner-long-short-term-educational-goals | 长期教育目标与短期学习步骤的双向校准 | 第5章 p.69 |
+| 28 | bruner-programmed-sequence-immediate-feedback | 程序化教学序列与即时反馈设计 | 第6章 pp.82–84 |
 
 ## 蒸馏说明
 
