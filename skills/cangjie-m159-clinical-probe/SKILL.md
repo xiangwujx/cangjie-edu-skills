@@ -2,19 +2,19 @@
 name: cangjie-m159-clinical-probe
 description: |
   当你想看见一个人（孩子、学生、受访者）"怎么想"，而不是只得到"正确答案"时，用半结构化追问让思维在语言中显形。语言信号：「问了也白问」「他只说答案不说理由」「怎么看出他怎么想的」「顺着问下去」。适用于访谈、诊断性提问、课堂教学、需求挖掘、用户研究；不适用于标准化测验或只需收集确定事实的场合。英文触发：clinical method / clinical interview / probing questions / follow-up why / think aloud.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 0.2写作背景「临床法（谈话法）」；4.2「临床法（Clinical Method）」；六「第五步·临床追问（Probe）」；9.1「临床追问术」；7.2核心短句
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: Chapter I, pp.5–43 (two six-year-old boys; speech-function observation); Chapter II, pp.50–73 (about twenty children aged 4–7); Chapter III, pp.76–124 (explainer/reproducer experiments); Chapter IV, pp.127–157 (verbal understanding ages 9–11); Chapter V, pp.162–227 (questions of a six-year-old child). The clinical-method framing is not a single standardized interview protocol for all chapters.
 tags: [clinical-method, probing, interview, diagnosis, thinking]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, cangjie-m159-decentering-drill, cangjie-m159-nine-step-listening-loop]
 ---
 
 # 临床追问术：问问题不是为了答案，而是为了看见思维
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「问儿童问题不是为了得到正确答案，而是为了看见思维的结构与裂缝。」【原文·短句】
+> 「问儿童问题不是为了得到正确答案，而是为了看见思维的结构与裂缝。」【蒸馏者概括】
 
-— 据解析文本「4.2 临床法」与「0.2 写作背景」【原文·短句】，锚点：4.2临床法、六第五步临床追问、9.1临床追问术、7.2核心短句
+— 据解析文本「4.2 临床法」与「0.2 写作背景」【蒸馏者概括】，锚点：4.2临床法、六第五步临床追问、9.1临床追问术、7.2核心短句
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著观察与解析稿构造案例
 
 ### 案例 1：幼儿之家的逐句记录（0.2 / 2.1）
 - **问题**：1920年代之前，人们对儿童思维方式知之甚少，儿童语言被当作成人语言的残缺版。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 - 时间极短、对方不愿深谈的场景——追问需要信任与耐心。
 - 只想要一个明确结论、不需要过程信息的决策点。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把追问变成诱导——提问本身塑造回答，让研究者"听见自己想听的"（Q3、Q7）。
 - 把儿童当"缩小的大人"，用成人逻辑框架解读其原话。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 临床法依赖研究者诠释，语料解释效度是百年争论焦点，需与统计互证（4.2）。
 - 提问永远无法完全逃离"测不准"——思维研究者无大全视角。
