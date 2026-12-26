@@ -2,8 +2,8 @@
 name: cangjie-m82-mediation-boundary-guard
 description: |
   当你发现"中介/合作/ZPD"被用成了口号——到处加图标、一分组就叫合作、一加难度就叫最近发展区——需要一套判停条件时使用。语言信号：「加个提示就好了」「分组就等于合作」「跳一跳够得着」。适用于教学设计审查、培训方案评估、概念误用纠偏；不适用于尚未引入中介/合作设计的场合。英文触发：boundary guard / avoid口号 dilution / ZPD misuse / mediation without meaning.
-source_book: 《社会中的心智：高级心理过程的发展》 列夫·维果茨基（迈克尔·科尔、维拉·约翰-斯坦纳、西尔维娅·斯克里布纳、埃伦·苏伯曼编；麻彦坤译）
-source_chapter: 第三节「认知迁移建构·四·迁移的边界：三条不可越过」；第六节「表6-3 六个常见误用」；第五节「反例压力测试」；第七节「三·逐条评断」；第四节三「三处方法论弱点与纠偏」
+source_book: *Mind in Society: The Development of Higher Psychological Processes*（L. S. Vygotsky；Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编；Harvard University Press, 1978, xi+159 pp., ISBN 9780674576292）；中文《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。该书为编者选编与组织的论文选集，不是维果茨基按单一书稿写成的完整专著。
+source_chapter: 本卡三条边界为蒸馏者对全书第1、4、5、6、8章的归纳；解析稿原始文件名写作“社会中的心理 LY.md”，与正式中文书名“社会中的心智”不一致，原文件未在Library定位；第六节「表6-3 六个常见误用」；第五节「反例压力测试」；第七节「三·逐条评断」；第四节三「三处方法论弱点与纠偏」
 tags: [boundary, misuse, audit, guardrails, critique]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-mediation-triangle, cangjie-m82-internalization-two-stage, cangjie-m82-steelman-pairing-critique]
 ---
