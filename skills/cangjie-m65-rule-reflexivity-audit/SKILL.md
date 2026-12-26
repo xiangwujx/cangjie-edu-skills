@@ -2,8 +2,8 @@
 name: cangjie-m65-rule-reflexivity-audit
 description: |
   当你怀疑"这条规定是不是反而制造了它想禁止的问题"，或要系统诊断一条规则/制度的副作用时使用。语言信号：「越禁越泛滥」「规定越多问题越多」「上有政策下有对策」「这条规则到底有没有用」。适用于团队制度审查、家规复盘、公共政策评估、自我管理清单体检；不适用于一次性临时指令或纯技术性安全规程。英文触发：rule reflexivity / forbidden fruit effect / rules create the behavior they forbid / unintended consequences audit.
-source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 四.(B)4规则的四重伤害；三.环3归因批判；九.启示二规则自反性审查；八.理性批判反思；增补三·启示3
+source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
+source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86. The “Foul Four” is the author’s conceptual taxonomy; any numeric threshold for abolishing a rule is a distiller heuristic.
 tags: [diagnostic, rules, unintended-consequences, governance, audit]
 related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indicator, cangjie-m65-knowledge-sovereignty-lens]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indi
 
 ## R — 原文 (Reading)
 
-> 「规则执法系统性地制造它声称要消除的行为，并四重伤害（关系、自我、问题认知、解题力）。」【原文·短句·转述整理】
+> 「作者以“Foul Four”概括规则可能造成的四类问题：亲子关系、自我关系、对问题的理解、对解决问题方式的理解。」【转述】
 
 — 据解析文本「四.(B)4 规则的四重伤害」与「九.启示二 规则自反性审查」【转述·推断】，锚点：三.环3归因批判、八.理性批判反思
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indi
 
 ## I — 方法论骨架 (Interpretation)
 
-这是一台制度诊断器。核心追问只有一句：这条规则，是否正在制造它声称要防止的行为？作者称之为规则的"自反性"——规则制造的服从是"无理解的服从"，而无理解的服从恰恰摧毁了规则想培养的品质（自律、判断、责任感）。
+这是一台制度诊断器。核心追问只有一句：这条规则，是否正在制造它声称要防止的行为？本卡将作者的“Foul Four”与规则可能产生的反效果整合为“规则自反性”审查。作者的分类属于理论主张，不能当作每条规则必然造成四类伤害的普遍经验定律。
 
 它给出四重伤害的分类学：关系伤害（父母沦为守门人，催生欺骗与怨恨）、自我关系伤害（令其怀疑自身欲望、内化自我怀疑）、问题混淆（注意力从真实问题转移到服从与权威）、问题解决力混淆（教会向外找权威裁决，摧毁内在解题的生长点）。机制是"内在批判"——不诉诸情感道德（规则太严厉），而论证规则在逻辑上无法实现其自身目标。
 
-作者判断：凡中两害以上的规则，应进入废除或重构程序。这一诊断器可迁移到组织治理、公共政策、自我管理：审查每项禁令是否抬升了被禁对象的吸引力，是否把讨论从"如何做得更好"偷换成"是否服从"。
+作者判断：本卡建议把两类以上风险作为复查触发条件；“两类”是蒸馏者设置的启发式阈值，不是作者给出的规则。这一诊断器可迁移到组织治理、公共政策、自我管理：审查每项禁令是否抬升了被禁对象的吸引力，是否把讨论从"如何做得更好"偷换成"是否服从"。
 
 ---
 
