@@ -8,13 +8,13 @@ tags: [audit, distribution, curriculum, cognitive-level, balance]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-verb-level-diagnosis, cangjie-m117-alignment-audit, cangjie-m117-taxonomy-humility]
 ---
 
-# 层级分布审计：发现"记忆层独大"
+# 认知目标分布审计：描述结构，不以比例定质量
 
 ## R — 原文 (Reading)
 
 > 将课程目标或试题按认知类别编码并统计分布，是本卡提出的审计工具；学科基线和“记忆层独大”判断须由具体课程目的、学科要求和任务证据支持。【分析者概括，非Bloom原文】
 
-— 据解析文本「第8节 认知迁移体系·模型4」【原文·短句】，锚点：第5节真问题二、第8节〔应用〕备课应用/考试审计
+— 依据本卡自行设计的分布描述流程；所列原始蒸馏稿章节号待原文件定位后核验。
 
 ---
 
@@ -64,7 +64,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-verb-level-diagnosi
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m117-verb-level-diagnosis` 的区别：动词诊断判读单条目标/单题的层级，本 skill 汇总成一整份文件的分布画像。
-- 与 `cangjie-m117-alignment-audit` 的区别：一致性审计看目标与评估是否对齐，本 skill 只看分布结构是否均衡，不直接判对齐。
+- 与 `cangjie-m117-alignment-audit` 的区别：一致性审计看目标与评估是否对齐，本skill描述目标或试题的类别分布，不直接判定质量或对齐。
 - 与 `cangjie-m117-cognitive-ladder` 的区别：阶梯是设计目标梯度的正向工具，本 skill 是回头体检已有文件的诊断工具。
 
 ---
@@ -98,7 +98,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-verb-level-diagnosi
 - 不看学科基线就横比层级画像——数学与艺术的层级分布本就不同。
 - 把层级分布当质量唯一指标——分布均衡不等于教学有效。
 
-### 作者的盲点 / 时代局限
+### 框架的局限与适用边界
 
 - 六层级顺序的学科间不稳定，编码标准本身存在争议。
 - 分布审计依赖专家判断，成本较高、难以大规模自动推广。
@@ -120,7 +120,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-verb-level-diagnosi
 ## 审计信息
 
 - **来源核验状态**：原始蒸馏MD未在资料库定位；当前复核依据现存Skill文本与可核对的书目/后续研究资料。V1原文页码核验未完成，不能以Skill自述的章节锚点自证；本卡状态为“修改/待核”，不验收通过。
-- **来源文件**：本杰明·塞缪尔·布卢姆《教育目标分类学》@.md
+- **来源文件**：原始蒸馏MD尚未定位；原著书目分别见本卡source_book字段
 - **蒸馏时间**：2026-12-18
 
 
