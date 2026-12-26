@@ -10,7 +10,7 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 
 # 可逆性检验：立场互换作为正义论证工具
 
-## R — 原文 (Reading)
+## R — 蒸馏者概括（非作者逐字原文）
 
 > 蒸馏者总结：可逆性是Kohlberg对最高阶段正义原则所作的哲学论证之一；立场互换可作为检验规则是否具有普遍可接受性的规范性工具。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与蒸馏者迁移示例
 
 ### 案例 1：Kohlberg关于正义与可逆性的哲学论证（1981）
 - **问题**：如何为"最高阶段是正义的普遍原则"提供哲学论证？
@@ -98,7 +98,7 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 - 把阶段6哲学理想当成可稳定测量的个体等级；标准化评分体系并不独立评分阶段6。
 - 把Rawls原初状态、Kohlberg可逆性和金律视为同一程序。
 
-### 作者的盲点 / 时代局限
+### 后续测量限制与外部批评（非作者自述）
 
 - 阶段6在后续标准化评分手册中未被独立评分，潜在阶段6回答按阶段5处理；这说明其经验评分地位受限，不能推成“无人达到”或“作者晚年自认没有实例”。
 - 形式正义以男性样本校准，被指含性别偏见。
