@@ -1,7 +1,7 @@
 ---
 name: cangjie-m124-framework-transplant-audit
 description: |
-  当你把一个外来理论框架（如西方的三分法、模型、分类）移植到本地语境，想审计它哪些地方严丝合缝、哪些地方机械失真时使用。语言信号：「这套理论适合我们吗」「照搬会不会水土不服」「框架很整齐但不对劲」「本土化怎么改」。适用于跨文化理论移植、框架本地化、借鉴他人模型、学术概念旅行分析；不适用于框架本身尚未理解或只需直接套用的场景。英文触发：framework transplant / concept travel / local adaptation audit / 康德三分法中国化。
+  当你把一个外来理论框架（如西方的三分法、模型、分类）移植到本地语境，想审计它哪些地方严丝合缝、哪些地方机械失真时使用。语言信号：「这套理论适合我们吗」「照搬会不会水土不服」「框架很整齐但不对劲」「本土化怎么改」。适用于跨文化理论移植、框架本地化、借鉴他人模型、学术概念旅行分析；不适用于框架本身尚未理解或只需直接套用的场景。英文触发：framework transplant / concept travel / local adaptation audit / 日本教育学框架与王国维文本的来源审计。
 source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
 source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [framework-transplant, concept-travel, localization, critique]
@@ -10,39 +10,36 @@ related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-development
 
 # 框架移植审计：康德三层楼，移植到中国会不会歪？
 
-## R — 核心概括（蒸馏者转述；直接引文另行标注）
+## R — 核心概括（原文事实与来源研究分开）
 
-> 「这个定调的三分法大厦是精密的移植工程：康德的三大批判结构被翻译为教育学的楼层图……同样是'发达且调和'，席勒面对现代性的分裂，王国维面对科举废除后的人格真空——同一德国药方，两个民族病情。」【转述·推断】
+> 「完全之人物」及“身心/知情意”框架在《论教育之宗旨》中出现；2023年徐俊研究指出，其关键构件与两种日本教育学框架存在来源关系。【原文与二手研究分别支持；不是康德三大批判（待证的旧归因）的直接移植】
 
-— 据解析文本「第2节 总纲」与「第8节 对读三·席勒」【转述·推断】，锚点：第1节思想线、第7节前提审计、第4节知意情三分边界
+— 原文：1903年《论教育之宗旨》；来源谱系：徐俊（2023）《“德智体美劳”五育并举正源》，《现代教育论丛》(5):5–20。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-框架移植审计把王国维"做"的事反过来看：他如何把康德的知意情三分法（三大批判结构）移植进中国教育，把它改建成三层教学楼——顶层是美。这是一种"概念旅行"：同一德国药方（知情意调和），面对的是不同民族病情（席勒面对现代性分裂，王国维面对科举废除后的人格真空）。审计的关键是看移植的贴合处与断裂处。
+本Skill审计的是《论教育之宗旨》的概念来源与转化过程。现有研究指出，王国维的“完全之人物”、身体/心育区分及知情意框架，吸收了日本近代教育学文本中的既有构件，涉及牧濑五一郎《教育学教科书》和立花铣三郎《教育学》等。不能把这套框架简化为“王国维把康德三大批判（待证的旧归因）结构翻译成教育学”。
 
-它对抗的是"框架整齐即正确"的错觉。王国维自己留下了可审计的裂缝：三分框架的机械性（经验中知情意交织）、真善美对应的机械性（真不必专属知、善不必专属意）、完美之域未规定。第7节前提审计进一步指出四个默认前提（能力可分、真善美对应、美育可教、完全可达）共同盲区是历史与社会——三分法大厦对制度与权力的抵抗力为零。
+需要分开三层：
+1. **来源构件**：身心/体育与心育、知情意划分、“完全之人物”等构件有日本教育学文本来源。
+2. **王国维的文本组织**：王国维在1903年文章中明确把真、善、美分别对应知力、感情、意志，并据此论述智育、德育、美育；这一对应是他的文本主张。
+3. **理论有效性**：知情意是否可作为独立心理能力、真善美是否能与之稳定对应，不能仅凭概念对称证明；王国维结尾也承认三者相互交错。
 
-可迁移性：跨文化理论移植、框架本地化、借鉴他人模型。方法要求移植后追问四个问题：可分吗？对应吗？可教/可达吗？忽略了什么历史与社会条件？与三层诊断（用框架分析产品）、调和之衡（用框架评估方案）互补——本 skill 是审计框架本身。
-
----
+本Skill的四问审查（来源可追溯吗、概念对应成立吗、是否可教可达、忽略了什么历史社会条件）是蒸馏者的移植审计工具，不是王国维原文中的程序。
 
 ## A1 — 原著来源谱系与蒸馏者移植审计
 
-### 案例 1：康德三大批判的教育学翻译（第1节、第2节）
-- **问题**：如何为中国教育立一个人格理想框架？
-- **方法论的使用**：移植康德知意情三分与席勒完整人性论，把三大批判结构翻译成教育楼层图（身心二分→知情意三分→真善美三顶）。
-- **结论**：这是精密的移植工程，其中国化方式独具匠心——从教育哲学而非宗教论战出发。
-- **结果**：为中国教育立下知情意的学术纲领，但机械性也随之埋下。
+### 案例 1：日本教育学构件与王国维文本组织
+- **问题**：王国维的“完全之人物”与知情意框架是否完全由其原创？
+- **方法论的使用**：将1903年原文与徐俊（2023）所追溯的日本教育学文本并读，区分既有构件、王国维的重新组织和他自己的真善美对应主张。
+- **结论边界**：现有二手研究指出其框架由两个日本教育学框架组装而成；具体借用关系应回到该研究所引原始日文文本核验。不能归为康德三大批判（待证的旧归因）的直接移植。
 
-### 案例 2：同一药方，两种病情（第8节对读三·席勒）
-- **问题**：为何同一框架在中德两国意义不同？
-- **方法论的使用**：对读席勒完整人性论——席勒面对法国大革命后的人性危机，王国维面对科举废除后的人格真空，"调和与发达是同一个理想的双语表达"。
-- **结论**：框架的移植要放回本民族病情理解。
-- **结果**：揭示概念旅行的路线即王国维的阅读史，也暴露框架脱离历史社会的盲区。
-
----
+### 案例 2：概念旅行的跨文本比较（蒸馏者研究设计）
+- **问题**：同一“完整人性/身心调和”理想在不同作者和社会语境中是否具有相同含义？
+- **方法论的使用**：分别核对概念原文、来源文本、作者改写和时代问题，再比较异同。
+- **结论边界**：席勒、康德与王国维的比较属于外部思想史研究；不能仅凭相似词语断言直接影响或“同一药方”。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -59,7 +56,7 @@ related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-development
 - 「这套理论适合我们吗 / 照搬会不会水土不服」
 - 「框架很整齐但不对劲 / 哪里有机械套用」
 - 「本土化怎么改 / 概念怎么旅行」
-- 英文：framework transplant / concept travel / local adaptation audit / 康德三分法中国化
+- 英文：framework transplant / concept travel / local adaptation audit / 日本教育学框架与王国维文本的来源审计
 
 ### 与相邻 skill 的区分
 
