@@ -2,8 +2,8 @@
 name: cangjie-m125-control-of-error
 description: |
   当你要设计一个"能自我纠错"的材料、流程或系统，想让对错由事物本身而不是由主管/教师的评判给出时使用。语言信号：「怎么让他自己发现错了」「能不能不靠我盯着」「减少反复批改/校验」「防呆设计」。适用于教具设计、流程自动化、产品即时校验、评价系统改造；不适用于文学、伦理、开放创意等没有客观对错的领域。英文触发：control of error / self-correcting / poka-yoke / build feedback into the system.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 四.关键核心概念（二）核心概念7错误控制；案例2粉红塔与圆柱体插座；九.（二）自纠错系统设计模型；九.（三）学校教育/产品设计场景
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter XII “Education of the Senses” (pp.168–177), especially the passage where control and correction of errors are yielded to didactic material (pp.172–173); related material descriptions in Chapters XIII–XVII.
 tags: [error-control, self-correction, feedback, poka-yoke, auto-validation]
 related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-teacher-withdrawal, cangjie-m125-sensory-foundation-first]
 ---
@@ -119,5 +119,11 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 ## 审计信息
 
 - **三重验证**：V1 ✓（四.核心概念7、案例2粉红塔与圆柱体插座、九.（二）自纠错模型、九.（三）产品/学校场景多处佐证）／V2 ✓（可外推到防呆设计、软件校验、自动化测试等书中明列的成人迁移场景）／V3 ✓（"评价权从权威让渡给事物本身"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。
