@@ -2,8 +2,8 @@
 name: cangjie-m111-child-pose
 description: |
   当你在自己的专业领域变得"太懂而行不通"、看不见默认假设，或复盘项目/读经典时需要跳出专家身份问最基本问题时使用。语言信号：「我们一直都是这么做的」「这还用问吗」「怎么跳出固有框架」。适用于复盘项目、经典重读、创新与问题重构、专家盲区自查；不适用于需要专业训练才能判断的技术细节，也不等于放弃专业的无知。英文触发：child's pose / beginner's mind / naive question / challenge assumptions / unlearn.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M5孩童姿态模型；六.2第7章孩童的姿态、第13章装傻；三.2路径；五.3五步流程①
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M5孩童姿态模型；六.2第7章孩童的姿态、第13章装傻；三.2路径；五.3五步流程①
 tags: [beginners-mind, assumptions, unlearning, reframe, curiosity]
 related_skills: [cangjie-m111-mental-image-anchor, cangjie-m111-fear-diagnosis, cangjie-m111-writing-as-thinking]
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m111-mental-image-anchor, cangjie-m111-fear-diagnosis, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M5、六.2第7章孩童的姿态/第13章装傻、三.2路径、九概念表多处佐证）／V2 ✓（可外推到项目复盘、经典重读、创新重构）／V3 ✓（"天真是被专家身份遮蔽的能力""装傻有价值"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M5、六.2第7章孩童的姿态/第13章装傻、三.2路径、九概念表多处佐证）／V2 ✓（可外推到项目复盘、经典重读、创新重构）／V3 ✓（"天真是被专家身份遮蔽的能力""装傻有价值"为反直觉判断）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18
