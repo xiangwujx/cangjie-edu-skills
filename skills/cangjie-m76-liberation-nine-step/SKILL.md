@@ -2,8 +2,8 @@
 name: cangjie-m76-liberation-nine-step
 description: |
   当你要设计一项包含诊断、对话、共同命名、行动反思与权力移交的参与式改造时，可参考这套蒸馏者整合框架；不把九步当成所有场景都适用的固定顺序。语言信号：「从哪一步开始」「怎么让他自己接管」「改造流程」「撤出之后怎么办」。适用于课堂教学改造、亲子关系重建、社区工作、团队赋能、教练式辅导；不适用于一次性交易或当事人无意愿参与的强制场景。英文触发：liberation pedagogy / nine-step loop / decentering / facilitator withdrawal / from passive to active.
-source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 解析稿内部的第六节“解放教育九步闭环”、第三节“九环”及9.2迁移路径；这些不是弗莱雷原著章节编号或作者明列的九步模型
+source_book: Paulo Freire, *Pedagogy of the Oppressed* (Myra Bergman Ramos trans., 30th Anniversary ed., Continuum, 2000; originally published in Portuguese in 1968 and in English in 1970; ISBN 9780826412768); Chinese translation《被压迫者教育学》（顾建新、赵友华、何曙荣译，华东师范大学出版社，2001，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8）。另有2014年修订版，ISBN 9787567516281（正文177页）。实际蒸馏底本尚未确认。
+source_chapter: 第1—4章整体综合：压迫结构、储蓄式教育、对话与生成主题、反对话/对话行动理论。原著没有作者命名的“解放教育九步闭环”。
 tags: [nine-step, facilitation, decentering, empowerment, sequence]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigation, cangjie-m76-praxis-spiral, cangjie-m76-domination-compass]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 > 「将本书方法论提炼为一套『解放教育九步闭环』，适用于课堂教学、家长沟通、社区工作与一切『让人从被动到主动』的场景。」【转述·推断】
 > 「本卡把参与者逐步获得自主判断和共同决策能力作为实践目标；不得把“自我消解”简化为工作者必须退出或项目自动结束——教育学归于自身消解；闭环完成：诊断→对话→行动→新人，新人不再需要解放者。」【转述·推断】
 
-— 据解析文本「第六节 解放教育九步闭环」「第三节 九环」「4.2 对话行动理论」【转述·推断】，锚点：第六节第一步至第九步、第三节第九环、9.2迁移路径、4.2对话行动理论
+— 据原著第1—4章综合；九步闭环是蒸馏者重建流程，不是弗莱雷原著明列的九步法。
 
 ---
 
@@ -130,7 +130,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第六节九步闭环、第三节九环、9.2迁移路径、4.2对话行动理论多处佐证）／V2 ✓（可外推到团队赋能、教练式辅导、社区工作等书中未明说场景）／V3 ✓（"解放完成的标志是不再需要解放者""没有人替另一个人解放自己"为反直觉判断）
-- **来源文件**：保罗·弗莱雷《被压迫者教育学》@.md
+- **审计状态**：2001年30周年纪念版与2014年修订版书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：版本与实际章节来源已核，中文页码/原始MD待补／V2：跨场景迁移为蒸馏者扩展／V3：作者概念与本卡工具已分层。
+- **来源文件**：原标注《被压迫者教育学》@.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
