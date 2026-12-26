@@ -2,7 +2,7 @@
 name: cangjie-m112-roadblock-scan
 description: |
   当你想搞清楚"为什么我一开口对方就闭嘴"、怀疑自己的好心话在帮倒忙，想扫描并替换日常沟通里的坏习惯话术时使用。语言信号：「我一说他就沉默」「我明明是为他好」「怎么越聊越僵」。适用于亲子、夫妻、职场、客服等倾听前自检；不适用于对方明确要方案/建议的场景，也不要把清单当僵化禁令。英文触发：communication roadblocks / listening blocks / why they stop talking / helping that hurts / good intentions bad results.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
 source_chapter: 二.2理论革新·十二种沟通绊脚石；四.2核心概念精释◆十二种沟通绊脚石；六 第二步清障；一.2立论二
 tags: [roadblocks, self-check, listening, communication, habit]
 related_skills: [cangjie-m112-active-listening, cangjie-m112-behavior-window, cangjie-m112-i-message]
@@ -116,6 +116,6 @@ related_skills: [cangjie-m112-active-listening, cangjie-m112-behavior-window, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（二.2理论革新、四.2十二绊脚石、六 第二步清障、七.2核心短句多处佐证）／V2 ✓（可外推到职场、夫妻、客服）／V3 ✓（"好心的话恰是关闭沟通的绊脚石"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（二.2理论革新、四.2十二绊脚石、六 第二步清障、七.2核心短句多处佐证）／V2 ✓（可外推到职场、夫妻、客服）／V3 ✓（"好心的话恰是关闭沟通的绊脚石"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18
