@@ -2,15 +2,15 @@
 name: cangjie-m124-five-step-purpose-design
 description: |
   当你要为教育、课程或个人成长"立宗旨"并完整设计落地路径，或想从零搭建一个包含目的、分层、美育、审计、守护的方案时使用。语言信号：「先定培养什么人」「教育宗旨怎么定」「从宗旨到课程怎么落地」「方案总流程」。适用于教育宗旨设计、课程体系搭建、个人成长规划；不适用于单点问题解决或纯执行任务。英文触发：education aim design / five-step purpose design / curriculum from aims / 五步教育宗旨闭环。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 第5节问题与操作化·五步可复用流程；第3节递进式闭环；第11节终极一句话总括
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [process, education-aim, curriculum-design, five-step]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-aesthetic-dual-role-guard]
 ---
 
 # 五步教育宗旨设计闭环：立旨—分层—定美—查和—守柱
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 「五步可复用流程：第一步立宗旨、第二步分能力、第三步定美育、第四步查调和、第五步留意守柱——立旨、分层、定美、查和、守柱。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的五步设计流程
 
 ### 案例 1：三分法大厦的递进闭环（第3节）
 - **问题**：如何从宗旨推出具体教育门类？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will
 - 纯执行任务——已有宗旨只需照做。
 - 需要精确教育测评的场景——五步给方向不给指标。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 方法论先于目的——不回答"培养什么人"就直接上课程工具。
 - 框架幻觉——以为立了框架就完成教育，留意不开始则框架只是纸。
 - 美育之柱被抽掉承重——双重地位失衡、工具性吞噬目的性。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
 - 1906年无教育心理学、教育测评、课程论、教育社会学——五步是概念演绎不是实证方案（第7节）。
 - 三分法的机械性与对历史权力的零抵抗力在第7节被明确指认。
