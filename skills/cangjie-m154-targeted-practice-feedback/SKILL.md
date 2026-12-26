@@ -2,15 +2,15 @@
 name: cangjie-m154-targeted-practice-feedback
 description: |
   当学生练了很多却没进步、你给了大量反馈却只是分数和"不错/不行"，或想让练习与反馈真正提升学习质量时使用。语言信号：「题海战术没用」「批改了还是错」「练习要对靶」「反馈要给信息」「怎么给有效反馈」。适用于作业批改、练习设计、考核反馈、教练指导、绩效点评；不适用于高风险考核中需先稳情绪的场合。英文触发：targeted practice / effective feedback / feedback intervention / deliberate practice / gap information。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第五章（原理五）；第二节原理五分条；第五节论点五／核心概念表「目标导向练习」「针对性反馈」；第四节五步流程④练馈；第六节具名对手（Roediger检索练习）；第七节「对靶练馈」模型
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 5, “What Kinds of Practice and Feedback Enhance Learning?” pp.121–152; Figure 5.1 “Cycle of Practice and Feedback” p.126. The book's principle is goal-directed practice plus targeted feedback. Roediger/McDaniel and later retrieval-practice literature are external later research, not a named opponent in this book.
 tags: [practice, feedback, retrieval-practice, gap-feedback, deliberate-practice]
 related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-mapping, cangjie-m154-self-regulated-handover, cangjie-m154-motivation-three-plug]
 ---
 
 # 对靶练馈：练习是射箭，反馈是报环数
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
 > 「目标导向的练习加上针对性反馈才能提升学习质量——练习不是重复而是朝向明确目标的演练，反馈不是分数而是缩小当前水平与目标水平差距的信息。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著原则与外部后续研究对读
 
 ### 案例 1："批改了还是错"的反馈诊断（第五节论点五／消化二问）
 - **问题**：教师给了大量反馈，学生行为却没改变。
@@ -93,13 +93,13 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 - 反馈过多时——反馈过多即成干扰，先给信息再给分数。
 - 纯机械性重复任务——无目标可对准，练馈价值低。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 题海战术——无目标的重复是原地踏步。
 - 满纸红叉——判决式反馈是秋后算账，不给改进信息。
 - 反馈越多越好——反馈过多反成干扰（核心概念表边界界定）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 原理五表述在2010年后被检索练习研究部分改写，今日引用须加"检索优于重复"边界（第六节、第三节）。
 - 学习分析与教育数据挖掘可部分自动化反馈，书中未及展开（第六节时代边界）。
