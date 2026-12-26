@@ -2,7 +2,7 @@
 name: cangjie-m89-alone-in-presence
 description: |
   当你纠结"该不该一直陪着孩子/学生"、或发现自己的陪伴变成监视、对方无法独处时使用。语言信号：「我一走他就慌」「是不是陪得不够」「要不要时刻盯着」「他怎么不会自己待着」。适用于判断亲子/伴侣/师生关系的健康度、设计"在场但不干预"的陪伴、纠正过度陪伴或过度撤离；不适用于需要密集照护的婴儿、存在安全风险或尚未具备独处能力的情境；不得把独处要求强加给儿童。英文触发：capacity to be alone / alone in the presence of another / over-parenting / helicopter parenting / healthy relationship.
-source_book: D. W. Winnicott, “The Capacity to Be Alone” (1958), *International Journal of Psychoanalysis*, 39:416–420; related context in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_book: D. W. Winnicott, “The Capacity to Be Alone” (1958), *International Journal of Psychoanalysis*, 39:416–420; related context in *The Child, the Family and the Outside World* (1964). 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 1958年论文“The Capacity to Be Alone”；该文后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿内部编号不是原文页码
 tags: [solitude, presence, relationship-health, non-intrusion, autonomy]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-transitional-space, cangjie-m89-good-enough-care, cangjie-m89-true-false-self-detect]
