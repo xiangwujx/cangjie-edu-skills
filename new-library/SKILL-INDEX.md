@@ -2,7 +2,7 @@
 
 ## m58 — Jerome S. Bruner, *The Process of Education* (1960)
 
-原著语言：英语。正文六章。当前已建立 25 个新 Skill 候选文件。数量不是预设目标，后续若原著还存在可独立迁移的方法单元，可继续增加；若两个单元经核对并无独立决策功能，也可合并或调整。
+原著语言：英语。正文六章。当前已建立 26 个新 Skill 候选文件。数量不是预设目标，后续若原著还存在可独立迁移的方法单元，可继续增加；若两个单元经核对并无独立决策功能，也可合并或调整。
 
 | 序号 | Skill ID | 名称 | 原著依据 |
 |---:|---|---|---|
@@ -31,6 +31,7 @@
 | 23 | bruner-foundational-logical-operations-pre-curriculum | 跨学科逻辑基础操作前课程设计 | 第3章 pp.45–47；依据 Inhelder 会议备忘录 |
 | 24 | bruner-cross-disciplinary-concepts-inquiry-attitudes | 跨学科通用概念与探究态度课程设计 | 第2章 pp.26–28 |
 | 25 | bruner-understanding-through-intelligent-practice | 以有意义的实践活动形成并检验理解 | 第2章 pp.29–30 |
+| 26 | bruner-feedback-intuitive-errors-conjectures | 对探索性猜想与直觉错误进行双重反馈 | 第4章 pp.64–68 |
 
 ## 蒸馏说明
 
@@ -45,11 +46,11 @@
 
 ## 证据矩阵
 
-- 25 个 Skill 的逐项原著依据、印刷页码、文本概括、操作化扩展和误读风险见 sources/m58-claim-evidence-matrix.md。
+- 26 个 Skill 的逐项原著依据、印刷页码、文本概括、操作化扩展和误读风险见 sources/m58-claim-evidence-matrix.md。
 
 ## 状态说明
 
-- 已创建：25 个新 Skill 文件。
+- 已创建：26 个新 Skill 文件。
 - 已创建：独立新库 README、FRAMEWORK、原著来源档案。
 - 当前状态：首轮蒸馏稿已写入 GitHub；仍需完成全书覆盖复核、文件回读、Skill 边界与索引一致性检查。
 - 本书尚未验收，不计入完成书数。
