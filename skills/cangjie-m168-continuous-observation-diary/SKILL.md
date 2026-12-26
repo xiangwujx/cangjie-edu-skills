@@ -2,15 +2,15 @@
 name: cangjie-m168-continuous-observation-diary
 description: |
   当你想真正理解一个孩子、用户或团队，却只有零散印象和主观猜测，需要一套连续、诚实、结构化的记录方法时使用。语言信号：「不了解他到底怎么回事」「都是凭感觉」「怎么客观地看孩子」「天天记但记成一团乱麻」。适用于育儿观察、用户研究、教学个案、管理诊断、质性研究入门；不适用于需要快速大样本统计的量化研究，也不适用于一次性快照式调研。英文触发：continuous observation / diary method / longitudinal case study / structured field notes / observe before teach.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第一节「作者·背景·问题意识」；第一章「照相中看一个儿童的发展」；第三节F1「发展程序框架」；第五节「五步可复用流程」①连续深描；第十二节终极一句话总括
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Upper volume: Chapter 1 “照相中看一个儿童的发展” and Chapters 3–4 “一个儿童发展的程序（及续）”; 1930 reprint upper-volume printed p.44 contains photo (86), p.147 records day 808. Lower volume: Chapter 11; 1933 reprint printed pp.11–12 records two nephews’ 27-day observation (357 questions: 238 + 119); Chapter 14, 1933 reprint printed pp.102–103 records the 568-child knowledge test. These are reprint page anchors, not 1925 first-edition page numbers.
 tags: [observation, diary-method, longitudinal, case-study, field-notes]
 related_skills: [cangjie-m168-developmental-sequence-mapping, cangjie-m168-theory-case-conclusion, cangjie-m168-intervention-revalidation-loop]
 ---
 
 # 连续深描：先看见，再施教
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 蒸馏者总结：连续观察应先记录可见行为，再区分观察事实与解释判断。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m168-developmental-sequence-mapping, cangjie-m168-theor
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著观察记录与蒸馏者记录模板
 
 ### 案例 1：一鸣长期日记与摄影（第一章及第三、四章；终点待核）
 - **问题**：传统幼教凭经验与权威，缺乏以本国儿童为对象的第一手材料。
