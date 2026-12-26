@@ -2,8 +2,8 @@
 name: cangjie-m84-gauge-domain-audit
 description: |
   当你看到"测评/量表/考试显示孩子（或某人）不行"的结论，想检查这个工具到底测的是什么、有没有把物理直觉误当哲学能力、有没有越界裁决时使用。语言信号：「数据说他不行」「测评结果表明他没有」「这题错了就是不会」「量表测出来就是这样」。适用于教育评价审查、能力误判纠正、测评设计、反驳越界推论；不适用于工具本身测的就是目标能力的正常评价。英文触发：measurement domain audit / category mistake / test measures the wrong thing / validity of assessment.
-source_book: 《童年哲学》 加雷斯·B·马修斯（刘晓东译，三联书店2015年版）
-source_chapter: 解析稿内部锚点（非原著章节）：4.2「皮亚杰的越界（The Piagetic Transgression）」；2.4「守恒实验与哲学能力的分家」；6「第三步·量表审查Audit」；9.1「量表域审查」
+source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
+source_chapter: 第4章「Piaget and Philosophy」与第5章「Piaget and Conservation」；“皮亚杰越界”“量表域审查”是解析稿分析标签
 tags: [measurement-audit, category-mistake, assessment, domain-error, validity]
 related_skills: [cangjie-m84-no-standard-age, cangjie-m84-name-first, cangjie-m84-mutual-liberation]
 ---
@@ -22,13 +22,13 @@ related_skills: [cangjie-m84-no-standard-age, cangjie-m84-name-first, cangjie-m8
 
 ## I — 方法论骨架 (Interpretation)
 
-量表域审查是对付"测不到＝没有"这套推论的手术刀。本书最锋利的学术贡献就是解剖皮亚杰的越界：守恒、分类、序列这些测量工具，测的全是物理学与逻辑学直觉，哲学能力从未被测过，却在体系里被宣告"缺席"。用"尚未形式运算"宣判"不能哲学思考"，是把发展阶段论非法扩张为能力的全面裁决书。
+量表域审查是对付"测不到＝没有"这套推论的手术刀。马修斯在第4、5章讨论皮亚杰的哲学观与守恒实验，提醒读者不要把特定认知任务的表现直接扩张为儿童全部哲学能力的结论。守恒任务测量的是守恒理解，不能单独回答儿童能否进行哲学对话；这不等于皮亚杰的全部测量都无效，也不等于所有发展阶段研究都犯了范畴错误。若用某一阶段任务的结果直接宣判儿童“不能哲学思考”，就超出了该测量工具的构念范围。
 
 机制是三步：**问测量域**（这个工具到底测什么？）→**辨范畴错误**（拿 A 域成绩裁决 B 域能力，是越界）→**改判定**（把"他没有"改写为"当前工具未观测到"）。它对抗的是"数据即真相"的错觉：工具的盲区会被误读成对象的空白。
 
 边界很关键——批判越界不是否定皮亚杰：守恒实验在物理学直觉上的发现依然伟大，越界的是解释者把阶段论推广成全面裁决，而非实验本身。审查的目的是精确划定工具的有效域，不是取消一切评价。
 
-这套技术可迁移到几乎所有评价场景：考试分数、绩效 KPI、用户测试、招聘测评——凡有"某指标低＝某人不行"的推论处皆可用。
+这套审查工具可迁移到其他评价场景，但必须先确认目标构念与工具的实际效度：考试分数、绩效 KPI、用户测试、招聘测评——凡有"某指标低＝某人不行"的推论处皆可用。
 
 ---
 
