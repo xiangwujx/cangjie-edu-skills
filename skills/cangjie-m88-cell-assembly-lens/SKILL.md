@@ -2,7 +2,7 @@
 name: cangjie-m88-cell-assembly-lens
 description: |
   当你想理解一个概念/记忆/知识为何是"分布式、网络化"而非存在一个单点，或要设计能形成稳固表征的重复经验时使用。语言信号：「记忆到底存在哪里」「概念是不是一张网」「为什么找不到单一位置」「分布式表征」。适用于概念建模、知识图谱、记忆研究理解、学习系统设计；不适用于需要精确定位单点故障的简单排查场景。英文触发：cell assembly / distributed representation / engram / distributed memory.
-source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
+source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 引言纲要「细胞集合」；2.2「核心立论2」；3.1「细胞集合模型」；6.1「论点2」；7.3「拉什利之争」
 tags: [cell-assembly, distributed, representation, memory, network]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-bridging-construction, cangjie-m88-falsifiability-audit]
@@ -10,9 +10,11 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 
 # 细胞集合透镜：表征是弥散的回路，不是单点印记
 
-## R — 原文 (Reading)
+## R — 来源锚点与文本状态 (Reading)
 
-> 「Any frequently repeated, particular stimulation will lead to the slow development of a 'cell-assembly,' a diffuse structure comprising cells in the cortex and diencephalon…」【原文·短句·逐字核验·引言】
+**版本状态：**理论底本为Hebb, *The Organization of Behavior: A Neuropsychological Theory*（1949，John Wiley & Sons）。本组尚未确认所用中文译本/翻译稿版本，原始蒸馏MD未在Library定位。解析稿中的“2.2、3.1、3.3、4.1—4.3、5.3、6.1、6.3、7.5、8.3”等均为蒸馏稿内部编号，不是原著章节编号；原著引文须以1949英文版页码逐条核验。
+
+> 「Any frequently repeated, particular stimulation will lead to the slow development of a 'cell-assembly,' a diffuse structure comprising cells in the cortex and diencephalon…」【英文原文引文；需按1949版具体页码复核】
 
 — 据解析文本「引言纲要」与「6.3 原文金句4」【原文·短句·逐字核验】，锚点：2.2核心立论2、3.1细胞集合模型、6.1论点2
 
@@ -20,17 +22,19 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 
 ## I — 方法论骨架 (Interpretation)
 
-赫布用"细胞集合"回答老师的难题：记忆的印迹（engram）究竟在哪里？拉什利损伤研究找不到单一痕迹位，因而主张等势论与不可知论。赫布的答复是——表征的单位不是某个局部印记，而是一群反复共激活的神经元形成的弥散回路；它能短暂作为闭环系统自持活动，向其他集合输送易化。
+赫布用"细胞集合"回答老师的难题：记忆的印迹（engram）究竟在哪里？拉什利的损伤研究支持大脑功能存在一定程度的质量作用与等势现象；不能把其立场简化为“找不到单一痕迹所以不可知”。赫布的答复是——表征的单位不是某个局部印记，而是一群反复共激活的神经元形成的弥散回路；Hebb提出细胞集合可能形成闭合、自持的活动系统，并对其他集合产生易化；这是理论假设，不是1949年已被直接观测到的神经结构。
 
 机制是**反复共激活 → 弥散回路 → 自持与易化**：一个概念/记忆不是存在"一个格子"里，而是分布在一个可自持的细胞网络里。这解释了为什么局部损伤不一定抹去记忆（分布式冗余），也解释了抽象表征如何由具体经验逐步抽象出来。它对抗的是"记忆像仓库、一个萝卜一个坑"的常识错觉。
 
 赫布本人诚实标注边界：集合如何形成、如何被识别、如何避免交叉干扰，本书只给出方向性机制，未刻画细节。这一"概念高地兼工程洼地"的特征，需要读者自行补全。
 
-这一透镜可迁移到概念建模、知识图谱、团队记忆、组织能力——凡需理解"整体能力分布在一群节点而非某个英雄/单点"的场景。1986 年 PDP 联结主义以"分布式表征"之名让它还魂。
+这一透镜可迁移到概念建模、知识图谱、团队记忆、组织能力——凡需理解"整体能力分布在一群节点而非某个英雄/单点"的场景。1980年代PDP联结主义与细胞集合在分布式表征方面存在可比较之处，但两者的模型、实现和理论目标不同，不能说后者直接等同于前者。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**拉什利、先天白内障和神经生理研究等须按原著与独立文献分别标注；间隔复习、睡眠安排、教学编排和五步理论建构等是解析稿迁移或后续研究，不是Hebb在1949年书中验证的教学案例。
 
 ### 案例 1：拉什利的印迹难题与赫布的答辩（7.3 具名对手）
 - **问题**：拉什利在《寻找记忆印迹》（1950）中找不到记忆的单一位置，据此怀疑一切突触理论。
@@ -97,12 +101,12 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 - 概念本身确为单一、原子化事实的场合。
 - 把"分布式"当作拒绝任何定位分析的借口。
 
-### 作者在书中警告的失败模式
+### 理论边界与误用风险（解析稿归纳）
 
 - 把表征当局部印记——这正是拉什利已经证伪的方向（7.3）。
 - 忽略集合形成与识别机制未被刻画的空白，把方向性机制当完整理论（3.1）。
 
-### 作者的盲点 / 时代局限
+### 后续研究与蒸馏者评注（非作者自述）
 
 - 集合如何形成、识别、避免交叉干扰，本书只给方向（3.1）。
 - 未处理表征的语义内容——联结如何"关于"世界（7.4）。
@@ -122,6 +126,7 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（引言纲要金句4、2.2立论2、3.1、6.1论点2、7.3拉什利之争多处佐证）／V2 ✓（可外推到知识图谱、组织能力、概念建模等书中未明说场景）／V3 ✓（"找不到痕迹位是分布式表征的证据而非不可知论"为反直觉判断）
+- **审计状态**：英文原著书目已核；实际中文底本、原始蒸馏MD及逐页引文核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（引言纲要金句4、2.2立论2、3.1、6.1论点2、7.3拉什利之争多处佐证）／V2 ✓（可外推到知识图谱、组织能力、概念建模等书中未明说场景）／V3 ✓（"找不到痕迹位是分布式表征的证据而非不可知论"为反直觉判断）
 - **来源文件**：唐纳德·奥尔丁·赫布《行为的组织》Y.md
 - **蒸馏时间**：2026-12-18
