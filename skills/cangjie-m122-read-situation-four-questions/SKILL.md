@@ -2,15 +2,15 @@
 name: cangjie-m122-read-situation-four-questions
 description: |
   当你忍不住想给一个人下判断/贴标签，想先把"评价人"改成"读处境"，用四个问题快速定位他面对的关口时使用。语言信号：「他到底怎么了」「我该怎么评价他」「这是他的选择还是处境」「别急着下结论」。适用于教育辅导、家校沟通、管理带人、自我反思；不适用于需要快速事实裁决或紧急处置的场合。英文触发：read the situation / four questions / case formulation / what choice / Erikson four questions.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第三节「模型的操作化：四问」；第十节「三个高频追问」；第三节「五组迁移」；第七节「最强版本」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: Distiller synthesis across 2018 Chinese edition Chapters 1–4 and 7. The four-question checklist is not an Erikson procedure or a named four-question framework in the original book.
 tags: [four-questions, situation, formulation, judgment-suspension, gate, seam]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, cangjie-m122-configuration-comparison]
 ---
 
 # 读处境四问：从"评价人"到"读处境"
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「四问的共同作用，是把『评价一个人』改为『读一个处境』。凡不能落到关口／身体节律／配置／接缝这四项之一的分析，都只是贴标签。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-history-relativity, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的四问工具
 
 ### 案例 1：四问操作化五个模型（第三节）
 - **问题**：五个模型如何变成日常可用的动作？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-history-relativity, c
 - 以四问为名给人贴"你在某阶段"的新标签。
 - 替代必要的临床诊断与安全评估。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 凡分析不能落到四项之一就只是贴标签（第三节）。
 - 危机观被量表化、阶段被年龄化（第七节成败评估）。
 - 把"社会"写成整合整体，忽略谁的配置在决定关口（第七节最要紧的一条）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 理论射程是"个体—社会转换表"，不是"社会权力解剖图"——它擅长"关口是什么"，不擅长"谁在决定关口"（第七节）。
 - 观察者立场如何影响提问，书中未讨论（第五节隐藏前提三）。
