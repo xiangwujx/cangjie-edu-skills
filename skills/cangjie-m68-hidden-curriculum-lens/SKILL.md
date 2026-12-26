@@ -14,7 +14,7 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 > 「隐藏课程关注学校日常组织和互动中未被正式写明、却可能被学生习得的规范、价值与社会关系。」【转述概括；非原文引句】
 
-— 据解析文本「三.3论点3」与「三.3概念表 hidden curriculum」【转述·推断】，锚点：四.1模型M2、五.3表6 S2、《教师作为知识分子》
+— 本卡依据吉鲁多部著作的相关主题进行蒸馏；原标注《批判教育学》.md当前未找到，以下内部节号不作为原书章节证据。
 
 ---
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 来源主题与蒸馏者应用 (Source Themes and Distiller Applications)
 
 ### 案例 1：Giroux与Penna对课堂隐性社会教育的分析
 - **问题**：学校到底在"教"什么，超出课本的部分如何被看见。
@@ -94,14 +94,14 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ### 作者在书中警告的失败模式
 
-- 把隐藏课程当阴谋论（三.3概念表边界：多为制度性后果）。
+- 把隐藏课程当阴谋论。
 - 用文化解释一切，遮蔽经济与制度（7.4思维盲区"文化主义化"）。
-- 以"批判"为名放弃具体教学设计（三.3第三段警惕）。
+- 以"批判"为名放弃具体教学设计。
 
 ### 作者的盲点 / 时代局限
 
-- 对政治经济学（资金、劳动市场、阶级结构）分析不足（三.2、7.1）。
-- 具体教学法（如何提问、如何评价）着墨有限（三.2限度）。
+- 对政治经济学（资金、劳动市场、阶级结构）分析不足。
+- 具体教学法（如何提问、如何评价）着墨有限。
 
 ### 容易混淆的邻近方法论
 
