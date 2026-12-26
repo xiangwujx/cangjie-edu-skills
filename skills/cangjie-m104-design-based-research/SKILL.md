@@ -3,7 +3,7 @@ name: cangjie-m104-design-based-research
 description: |
   当你要在真实情境中改进一个干预/产品/方案，同时想让改进产生可迁移的知识，或纠结"试点成功了能不能推广"时使用。语言信号：「试点有效能推广吗」「怎么边做边改还知道为什么」「迭代了很多版但说不清学到了什么」「怎么让一线真正用起来」。适用于教育干预开发、产品/服务迭代、组织改进、行动研究；不适用于只需一次性交付的固定方案或纯实验室因果验证。英文触发：design-based research / DBR / DBIR / participatory design / iterative redesign.
 source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): ch. 37 DBR by Sadhana Puntambekar, ch. 38 DBIR by Barry Fishman and William Penuel, ch. 39 Participatory Design by Kimberley Gomez, Eleni A. Kyza and Nicole Mancevice
-source_chapter: 4.2「DBR：把干预做成理论可学习的对象」；4.3「DBIR与参与式设计」；导论第5、7页；第37—39章；6.1论点8
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：4.2「DBR：把干预做成理论可学习的对象」；4.3「DBIR与参与式设计」；导论第5、7页；第37—39章；6.1论点8
 tags: [design-based-research, DBIR, participatory-design, iteration, implementation]
 related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budget, cangjie-m104-scaffolding-fading, cangjie-m104-shared-regulation]
 ---
