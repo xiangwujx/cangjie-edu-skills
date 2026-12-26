@@ -65,7 +65,7 @@ related_skills: [cangjie-m120-nine-step-anxiety-loop, cangjie-m120-time-limited-
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m120-three-times-imprinting` 的区别：三次刻模律用一致重复立程序，过程反馈语法用反馈塑造策略与自我标准。
+- 与 `cangjie-m120-nine-step-anxiety-loop` 的关系：过程反馈可以作为日常回应的一种选择，但不依赖固定次数的重复训练。
 - 与 `cangjie-m120-time-limited-patience` 的区别：时限定耐心处理对抗情绪，过程反馈语法处理配合后的激励；一个管冲突，一个管强化。
 
 ---
