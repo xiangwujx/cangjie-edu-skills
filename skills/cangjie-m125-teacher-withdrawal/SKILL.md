@@ -2,8 +2,8 @@
 name: cangjie-m125-teacher-withdrawal
 description: |
   当你在教学、带团队或陪孩子时忍不住一直讲、一直管、一直插手，想知道"什么时候该介入、什么时候该退出"时使用。语言信号：「我该不该插手」「讲了还是不会」「一放手就乱」「如何培养自律而不是服从」。适用于课堂教学、团队授权、亲子陪伴、教练式辅导；不适用于新手完全无能力、必须手把手示范的安全关键任务。英文触发：teacher withdrawal / fade back / guide on the side / discipline through freedom / minimum intervention.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 四.关键核心概念（二）核心概念8教师的退隐；四.（一）第5—6章纪律的出现/上课的方式；案例3静默游戏；九.（一）操作系统C·退隐智慧
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter V “Discipline” (pp.86–105), Chapter VI “How the Lesson Should Be Given” (pp.107–116), Chapter XXI “General Review of Discipline” (pp.346–370), and Chapter XXII “Conclusions and Impressions” (pp.371–376); “withdrawal” is a distiller summary, not a formal named method.
 tags: [withdrawal, minimum-intervention, discipline, autonomy, observation]
 related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error, cangjie-m125-sensitive-period-timing]
 ---
@@ -121,5 +121,11 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 ## 审计信息
 
 - **三重验证**：V1 ✓（四.核心概念8、第5—6章、案例3静默游戏、九.（一）操作系统C多处佐证）／V2 ✓（可外推到团队授权、亲子陪伴、教练辅导等案例7明列场景）／V3 ✓（"纪律是专注的副产品""最高技艺是知道何时不介入"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。
