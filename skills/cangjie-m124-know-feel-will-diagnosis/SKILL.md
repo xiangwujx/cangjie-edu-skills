@@ -2,19 +2,19 @@
 name: cangjie-m124-know-feel-will-diagnosis
 description: |
   当你想分析一门课、一篇读物、一个教育产品到底锻炼了人的哪一层、缺了哪一层时使用。语言信号：「这门课只教知识」「光有理论没有美感」「知有余而情不足」「这个培训少了什么」。适用于课程审计、读物评估、教育产品设计、课外班筛选；不适用于纯技能操作步骤清单或单次活动安排。英文触发：know-feel-will / three-layer diagnosis / cognitive affective conative / 知情意三分。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 中段「知情意三分」；第3节三分框架F3；第4节核心概念·知意情三分；第8节认知迁移·知情意对应诊断
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [three-layer, curriculum-audit, diagnosis, knowledge-feeling-will]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-framework-transplant-audit]
 ---
 
 # 知情意三层诊断：这门课到底锻炼了哪一层？
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「人之精神，分为三部：知力、意志与感情。对此三者而有真善美之理想。」【原文】
+> 「人之精神，分为三部：知力、意志与感情。对此三者而有真善美之理想。」【原文转述】
 
-— 据解析文本「中段·三分对应句」及「第4节 知意情三分」【原文】，锚点：中段、第3节F3三分框架、第6节金句其三、第8节模型2
+— 据解析文本「中段·三分对应句」及「第4节 知意情三分」【原文转述】，锚点：中段、第3节F3三分框架、第6节金句其三、第8节模型2
 
 ---
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著知情意论述与蒸馏者诊断透镜
 
 ### 案例 1：康德三大批判的教育学翻译（中段、第3节F3）
 - **问题**：如何把人的精神能力分层，对应到教育门类？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual
 - 单次活动安排——诊断价值不大。
 - 需要精确心理测量的场景——三分是分析工具，不是心理事实。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把三分当心理事实——经验中知情意交织，解几何题也含意志与情感。
 - 把对应当教条——真不必专属知、善不必专属意，审美中有真、道德中有知。
 - 只教知识——知有余而情不足是当代通弊。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
 - 1906年无教育心理学，能力三分的心理学验证不可能（第7节）。
 - 三分的机械性是F3最脆弱一环——概念对称美掩盖了经验交织（第3节）。
