@@ -1,7 +1,7 @@
 ---
 name: cangjie-m65-third-space-blast
 description: |
-  当你发现自己被困在"严管/放任""自由/安全""计划/市场"式二选一，想强制打开第三空间时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.
+  当你发现自己被困在"严管/放任""自由/安全""计划/市场"式二选一，想检查是否存在第三选项时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
 source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86, including the author’s “third option” discussion; Chapter 5, “Parenting Without Rules,” pp.87–98. “Third space” and the option-generation sequence are distiller labels.
 tags: [false-dichotomy, third-space, creativity, reframing, problem-solving]
@@ -39,7 +39,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 
 ### 示例 2：将第三选项搜索迁移到其他领域（蒸馏者扩展）
 - **问题**：面对"严管/放任""自由/安全"式对举如何破局？
-- **方法论的使用**：约束重述→解空间爆破→条件置换，强制搜索第三空间。
+- **方法论的使用**：约束重述→方案扩展→条件置换，尝试搜索第三选项；这是本卡的操作化流程。
 - **结论**：虚假二分是思维陷阱，不是现实约束。
 - **结果**：这是蒸馏者提出的跨领域迁移建议，须结合具体约束验证。
 
