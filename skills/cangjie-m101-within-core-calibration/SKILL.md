@@ -2,7 +2,7 @@
 name: cangjie-m101-within-core-calibration
 description: |
   当你想培养的是"直觉类"能力（物理预期、估算、感知判断），想知道它能否早早训练、如何在核心系统内部精细化而不是替换时使用。语言信号：「直觉能练吗」「能不能早点教」「怎么把估计练准」「要改掉他的直觉吗」。适用于早教设计、直觉/感知类技能训练、校准已有核心系统；不适用于精确符号概念（整数、分数）的获得，那需要跨越式自举。英文触发：within-core learning / calibration / intuitive physics / early training / perceptual refinement.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 第一部分（巴亚尔容执笔）；3.1核心之内学习模型；3.3实操方法论其二；6.3金句6；6.2核心概念谱系「系统内学习」
 tags: [within-core-learning, calibration, intuitive-physics, early-education, refinement]
 related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
