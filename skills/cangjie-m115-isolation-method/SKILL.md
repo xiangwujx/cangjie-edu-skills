@@ -2,7 +2,7 @@
 name: cangjie-m115-isolation-method
 description: |
   当你想专注学习却总被手机、社交、借口打断，意志力屡战屡败，想用环境而非自控来破局时使用。语言信号：「总是分心刷手机」「我知道该学但静不下心」「总找借口拖延」「靠意志力撑不住」。适用于需要深度专注的写作、备考、创作；不适用于需要协作交流的学习通道，也不作为长期生活方式。英文触发：isolation method / Stephen King / environment design / deep work / block distractions.
-source_book: Takashi Saito, 偉人たちのブレイクスルー勉強術：ドラッカーから村上春樹まで (Bunshun, 2010, ISBN 9784163723501; Japanese paperback edition 2012, ISBN 9784167838065). Chinese translation《学会学习：从认知自我到高效学习》，张祎诺译，江西人民出版社2016年3月，ISBN 9787210081708; the Chinese title is a translated edition of the 2010 Japanese anthology, not a generic theory textbook
+source_book: 斋藤孝《偉人たちのブレイクスルー勉強術》（文藝春秋，2010，ISBN 9784163723501）；中文译本《学会学习：从认知自我到高效学习》，张祎诺译，江西人民出版社，2016，ISBN 9787210081708。
 source_chapter: 解析稿内部锚点（Part/§编号须以2016年中文译本目录复核）：二.2理论革新·外界屏蔽法；4.2外界屏蔽法（Isolation Method，斯蒂芬·金）；四.1 Part2第3篇；六.第五步伟人镜像；七.1论点五
 tags: [isolation, environment-design, focus, distraction, ritual]
 related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-output-loop]
