@@ -2,7 +2,7 @@
 name: cangjie-m88-hebbian-coactivation
 description: |
   当你要设计复习、练习或培训，想让"反复同时被激活的内容"彼此巩固、形成联结时使用。语言信号：「怎么记得牢」「间隔复习有没有用」「为什么一起学的容易想起来」「共激活/同时呈现」。适用于学习设计、间隔与交错练习、教学设计、技能训练编排；不适用于需要一次性理解的孤立事实或强调因果时序的场景。英文触发：Hebbian learning / co-activation / fire together wire together / spaced practice.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 第4章「突触可塑性假设」pp.61–66；2.2「核心立论1」；3.3「实操方法论其一」；6.3「原文金句1、3」
 tags: [hebbian, coactivation, learning-design, plasticity, spaced-practice]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit]
