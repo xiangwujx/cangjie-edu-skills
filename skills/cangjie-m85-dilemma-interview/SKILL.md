@@ -3,7 +3,7 @@ name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
 source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232; Kohlberg (1968), “The Child as a Moral Philosopher”; Kohlberg (1975), “Moral Education for a Society in Moral Transition.”
-source_chapter: Kohlberg (1984), moral-stage theory and interview discussion; Colby & Kohlberg (1987), Standard Issue Scoring Manual; Kohlberg (1975), “Moral Education for a Society in Moral Transition,” Educational Leadership 33(1), pp.46–54, sample description p.48; Kohlberg (1968), “The Child as a Moral Philosopher,” is a separate 75-boy study. Blatt & Kohlberg (1975), “The Effects of Classroom Moral Discussion,” is a separate intervention article; its sample size is not inferred from the Kohlberg 50-boy or 1968 75-boy studies. Old chapter labels refer to the distillation manuscript.
+source_chapter: Kohlberg (1984), moral-stage theory and interview discussion; Colby & Kohlberg (1987), Standard Issue Scoring Manual; Kohlberg (1975), “Moral Education for a Society in Moral Transition,” Educational Leadership 33(1), pp.46–54, sample description p.48; Kohlberg (1968), “The Child as a Moral Philosopher,” is a separate 75-boy study. Blatt & Kohlberg (1975), “The Effects of Classroom Moral Discussion,” is a separate intervention article; its sample size is not inferred from the Kohlberg 50-boy or 1968 75-boy studies. Old chapter labels refer to the distillation manuscript.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue, cangjie-m85-reversibility-test]
 ---
@@ -41,7 +41,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue
 ### 案例 2：跨文化研究综述（Snarey 1985）
 - **问题**：六阶段是否跨文化普遍，而非西方偏见？
 - **方法论的使用**：在不同文化重复两难访谈，比较结构序列而非内容。
-- **结论边界**：Snarey综述45项研究、27个文化区域，整体支持阶段顺序假设，但后习俗阶段在传统部落/乡村样本中缺乏证据，文化特有的共同体推理也可能被遗漏。
+- **结论边界**：Snarey综述44项研究、26个文化区域；若将Kohlberg最初的美国研究计入，则为45项、27个区域，整体支持阶段顺序假设，但后习俗阶段在传统部落/乡村样本中缺乏证据，文化特有的共同体推理也可能被遗漏。
 - **结果**：跨文化材料提供支持与边界争议，不能简化为“六阶段在所有文化中普遍出现”。
 
 ---
