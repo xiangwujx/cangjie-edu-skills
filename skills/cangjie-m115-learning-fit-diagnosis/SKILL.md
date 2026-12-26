@@ -61,7 +61,7 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-lea
 - 「我是晨型还是夜型 / 早上还是晚上学」
 - 「我适合自学还是群学 / 独自还是讨论」
 - 「怎么测出我的学习类型 / 学习风格」
-- 英文：learning style diagnosis / chronotype / learning fit / self-assessment
+- 英文：lear（蒸馏者构造的跨Skill迁移示例，非原著案例）ning style diagnosis / chronotype / learning fit / self-assessment
 
 ### 与相邻 skill 的区分
 
@@ -118,6 +118,6 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-lea
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（七.2短句、4.2契合度、一.2立论二、六.第二步多处佐证）／V2 ✓（可外推到培训摸底、团队配置等书中未明说场景）／V3 ✓（"方法无好坏，只有合不合个性"对抗标准答案式推荐）
+- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到培训摸底、团队配置等书中未明说场景）／V3 ✓（"方法无好坏，只有合不合个性"对抗标准答案式推荐）
 - **来源文件**：斋藤孝《学会学习：从认知自我到高效学习》.md
 - **蒸馏时间**：2026-12-18
