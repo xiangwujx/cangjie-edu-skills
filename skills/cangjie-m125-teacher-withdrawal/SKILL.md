@@ -14,7 +14,7 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 
 > Montessori describes the directress as preparing conditions, giving lessons, observing children and guiding spontaneous work; she should limit unnecessary interference without becoming passive.【1912 English edition, Chapters VI and XXII, paraphrase】
 
-— 据解析文本「四.核心概念8·教师的退隐」与「第5—6章 纪律的出现/上课的方式」【原文】，锚点：四.（二）8释义与边界、四.（一）第5章"纪律从专注自我生成"、第6章"演示—退隐"、案例3静默游戏、九.（一）操作系统C退隐智慧
+— 依据1912年版Chapter V、VI、XXI、XXII关于纪律、课程指导、观察与教师角色的论述；“退隐”是蒸馏者概括，原始蒸馏稿未定位，内部节号待核。
 
 ---
 
