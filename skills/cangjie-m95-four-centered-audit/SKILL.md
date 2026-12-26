@@ -2,7 +2,7 @@
 name: cangjie-m95-four-centered-audit
 description: |
   当你设计或诊断一堂课、一个培训项目、一个学习环境，想检查它是否畸形（只灌输/只放任/只应试/只热闹）时使用。语言信号：「课堂设计全不全」「培训为什么没效果」「是不是只强调了某一头」「四中心审计」。适用于课程设计、培训项目诊断、教育产品评估；不适用于单点内容交付或纯自学场景的微观环节。英文触发：four-centered learning environment / learner-centered / knowledge-centered / assessment-centered / community-centered.
-source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
+source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (Expanded Edition, 2000), edited by John D. Bransford, Ann L. Brown, and Rodney R. Cocking; Chinese edition/version used by this distillation not pinned
 source_chapter: 第6章「学习环境设计」；4.2「四中心环境」精释；六.第六步「四中心审计（Audit）」；7.1论点五
 tags: [learning-environment, four-centered, curriculum-design, formative-assessment, audit]
 related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowledge]
@@ -10,9 +10,11 @@ related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conceptio
 
 # 四中心审计：诊断一个学习环境是否畸形
 
-## R — 原文 (Reading)
+## R — 来源锚点与报告性质 (Reading)
 
-> 「四个中心必须一致：只重知识中心是灌输，只重学习者中心是放任，只重评价中心是应试，只重共同体中心是热闹——四个中心缺一即畸形。」【原文】
+**版本与作者边界：**本组对应美国国家研究委员会（National Research Council）报告 *How People Learn: Brain, Mind, Experience, and School*（Expanded Edition, 2000），由John D. Bransford、Ann L. Brown、Rodney R. Cocking编；其内容来自委员会工作与多位研究者，不能把整份报告所有主张归为两位编者个人观点。中文译本及当前蒸馏底本尚未确认，原始蒸馏MD未在Library定位。解析稿中的“4.2精释、六.九步闭环、七.1论点”等均为内部整理编号，不是报告原有章节或作者提出的固定教学程序。下方引号如标注为原文，仍须按英文/中文具体版本逐字核验。
+
+> 「学习环境设计可从学习者、知识、评价和共同体四个视角综合审查；四者是相互补充的设计视角，不是每节课必须等量配置的四项清单。」【解析稿转述/摘要；非逐字引文，待报告版本核验】
 
 — 据解析文本「4.2 四中心环境精释」与「第6章 学习环境设计」【原文】，锚点：六.第六步四中心审计、7.1论点五、2.3四中心教室审计
 
@@ -24,13 +26,15 @@ related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conceptio
 
 它对抗的是"单中心"设计的常见失败：只重知识中心是灌输，只重学习者中心是放任，只重评价中心是应试，只重共同体中心是热闹。四中心是张力中的平衡——不同学段与学科有不同配比，但任何一个完全缺席都会让学习环境出问题。
 
-作者判断：只重其一的教育必然畸形。本书把四中心框架称为"课堂设计的世界通用坐标"，是学习环境设计的宪法框架。还有一个锋利的应用：多数企业培训只有"知识中心"，其余三格皆空。
+作者判断：若长期忽视某一视角，可能产生系统性盲点；具体影响取决于教学目标、学科与学习者。四中心框架是报告提出的重要学习环境设计视角；“世界通用坐标”“宪法框架”属于蒸馏者强化性修辞，不是报告原话。还有一个锋利的应用：企业培训可能过度强调知识传递；是否忽视其他三个视角，须检查具体项目，不可泛化为多数企业培训。
 
 这一工具可迁移到任何"学习环境"的诊断：线上课程、企业培训、社群学习、家庭教育，逐格检查哪格是空的、哪格过度膨胀。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 报告研究摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**朴素物理学、专家知识和学习环境研究为报告研究材料摘要；分数除法单元的错误率、企业培训效果、九步闭环等若无原始研究出处，属于解析稿构造或迁移示例，不得作为报告实证结果。
 
 ### 案例 1：分数除法课的六步四中心审计（第六节 九步闭环实操）
 - **问题**：一堂循证改造课四个中心是否都到位？
@@ -77,7 +81,7 @@ related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conceptio
    - 完成标准：四格齐全，无遗漏。
 2. **逐格取证**：为每格找出课程/培训中的具体设计证据（如探针任务、大概念、形成性反馈、小组互动）。
    - 完成标准：每格至少一条证据，或明确标"空"。
-   - 判停条件：某格完全无证据即为畸形点，优先补齐。
+   - 判停条件：某一视角缺乏证据时，记录为待检查的设计缺口，不直接判定整个学习环境畸形，优先补齐。
 3. **查一致性**：检查四格是否指向同一目标，而非互相冲突。
    - 完成标准：四格目标可归到同一条主线。
 4. **识别失衡**：找出过度膨胀与严重缺失的格子。
@@ -95,14 +99,14 @@ related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conceptio
 - 纯自学场景中极微观的环节设计。
 - 资源约束下需要做非此即彼的硬取舍时（审计只能揭示张力，不能替代决策）。
 
-### 作者在书中警告的失败模式
+### 风险提示（报告研究与解析稿归纳，归属待核）
 
 - 只重知识中心的灌输式教学。
 - 只重学习者中心的放任。
 - 只重评价中心的应试化。
 - 只重共同体中心的热闹化。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与研究边界（非报告作者自述）
 
 - 四中心框架回避了资源约束下的优先级问题（Q5 提出的张力：照顾前概念就要放慢进度）。
 - 未给出不同学段/学科的具体配比参数。
@@ -120,6 +124,7 @@ related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conceptio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第6章、4.2四中心精释、六.第六步、7.1论点五多处佐证）／V2 ✓（可外推到企业培训、教育产品、社群学习等场景）／V3 ✓（"只重其一必然畸形，缺一即畸形"为反直觉判断）
+- **审计状态**：报告书目与编者信息已核；中文底本、原始蒸馏MD及逐页引文核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（第6章、4.2四中心精释、六.第六步、7.1论点五多处佐证）／V2 ✓（可外推到企业培训、教育产品、社群学习等场景）／V3 ✓（"只重其一必然畸形，缺一即畸形"为反直觉判断）
 - **来源文件**：安·L·布朗等《人是如何学习的：大脑、心理、经验及学校》.md
 - **蒸馏时间**：2026-12-18
