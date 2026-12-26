@@ -8,7 +8,7 @@ tags: [error-control, self-correction, feedback, poka-yoke, auto-validation]
 related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-teacher-withdrawal, cangjie-m125-sensory-foundation-first]
 ---
 
-# 错误控制：把反馈做进系统，让真理成为教师
+# 错误控制：把可检验的反馈线索嵌入材料
 
 ## R — 原文 (Reading)
 
