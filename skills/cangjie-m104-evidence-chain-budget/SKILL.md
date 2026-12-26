@@ -2,19 +2,21 @@
 name: cangjie-m104-evidence-chain-budget
 description: |
   当你要判断一个"学习有效/方案成功"的结论站不站得住，或发现数据很多却说不清到底证明了什么时使用。语言信号：「数据说明什么」「点击率高是不是就是学得好」「怎么证明真的有效」「研究结论可信吗」。适用于研究报告审计、评估设计、学习分析仪表盘审视、对"显著有效"结论做压力测试；不适用于只需描述性统计或数据尚未收集的早期。英文触发：evidence chain / inference budget / data is not evidence / competing explanations / learning analytics.
-source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_chapter: 2.6「方法贡献：证据不是数据堆积，而是可追溯的论证」；4.1方法论立场；6.1论点7；4.6量化/学习分析/ENA；5.3推理引擎
+source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): ch. 40 Assessment by James W. Pellegrino; ch. 44 Multivocal Analysis by Kristine Lund and Daniel Suthers; ch. 47 Video Research Methods by Derry et al.; ch. 49 Learning Analytics by Carolyn P. Rosé; ch. 50 Epistemic Network Analysis by David W. Shaffer; ch. 51 Statistical Methods by Bram De Wever and Hilde Van Keer
+source_chapter: Chapter 50 Epistemic Network Analysis (David W. Shaffer), with related assessment/analytics methods in Chapters 40, 44, 47 and 49; “4.6” is an analysis-draft internal anchor, not an original chapter number.
 tags: [evidence-chain, inference, competing-explanations, assessment, research-audit]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-research, cangjie-m104-air-epistemic-audit, cangjie-m104-four-gears-loop]
 ---
 
-# 证据链与推断预算：数据不等于证据
+# 证据链与推断强度与证据范围匹配（本卡称为“推断预算”）：数据不等于证据
 
-## R — 原文 (Reading)
+## R — 来源锚点与编著性质 (Reading)
 
-> 「数据只有在构念、情境、编码和推断规则明确时才支持主张；网络更密、点击更多或预测更准都不自动等于学得更好。」【原文·短句】
+**版本线索：**本组对应Frank Fischer、Cindy E. Hmelo-Silver、Susan R. Goldman、Peter Reimann主编的 *International Handbook of the Learning Sciences*（Routledge, 2018，ISBN 9781138831763）。这是多作者研究手册，各章作者不同，不能将所有理论归给四位编者。原始蒸馏MD未在Library定位；解析稿中的“第4章F2、六步循环、四齿轮、证据链预算、辩证还原”等须区分原章概念与蒸馏者综合。AIR框架、DBR、共享调节等有各自独立的理论来源，须追溯到具体作者与原始论文。
 
-— 据解析文本「6.1 论点7」与「2.6 方法贡献」【原文·短句】，锚点：4.1推断句、4.6 ENA、5.3推理引擎
+> 「数据只有在构念、情境、编码和推断规则明确时才支持主张；网络更密、点击更多或预测更准都不自动等于学得更好。」【解析稿转述·推断，非逐字引文】
+
+— 据解析文本「6.1 论点7」与「2.6 方法贡献」【解析稿转述·推断】，锚点：4.1推断句、4.6 ENA、5.3推理引擎
 
 ---
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节研究与解析稿迁移示例 (Past Application)
+
+**案例状态：**WallCology、协作探究、设计型研究和调节学习案例应标注具体章节作者、研究场景与证据；四齿轮循环、LEARN五步、证据链预算和辩证还原等若未见于原章，均为蒸馏者工具，不得作为手册编者的正式模型。
 
 ### 案例 1：两组密集网络图的不同意义（4.6 假设案例）
 - **问题**：两个小组的 ENA 网络图都很密集，是否学习相同？
@@ -94,13 +98,13 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 - 需要即时决策而无暇做完整证据审计的场合。
 - 只需沟通结果、不涉及主张可信度的场景。
 
-### 作者在书中警告的失败模式
+### 研究边界与风险提示（各章作者观点/解析稿归纳须区分）
 
 - 以数据规模代替构念清晰、以方法复杂代替推断透明（4.9）。
 - 把网络更密、点击更多、预测更准直接等同于学得更好（6.1论点7、4.6）。
 - 混合方法退化为"访谈＋问卷＋日志"的装饰性拼盘（7.3）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与学习科学争议（非编者自述）
 
 - 历史相关不等于个体因果、预测准确不等于干预有效（4.6）。
 - 可测量行为不等于全部学习，沉默的理解可能被遗漏（4.6）。
@@ -121,6 +125,7 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.6证据链、4.1推断句、6.1论点7、4.6 ENA、5.3推理引擎多处佐证）／V2 ✓（可外推到A/B测试、仪表盘设计、报告审稿等书中未明说场景）／V3 ✓（"数据不等于证据、网络密度不自带好坏"为反直觉判断）
+- **审计状态**：手册书目与编者信息已核；具体章节作者、原始蒸馏MD及逐页引文仍需核验。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（2.6证据链、4.1推断句、6.1论点7、4.6 ENA、5.3推理引擎多处佐证）／V2 ✓（可外推到A/B测试、仪表盘设计、报告审稿等书中未明说场景）／V3 ✓（"数据不等于证据、网络密度不自带好坏"为反直觉判断）
 - **来源文件**：弗兰克·费舍尔等《国际学习科学手册》.md
 - **蒸馏时间**：2026-12-18

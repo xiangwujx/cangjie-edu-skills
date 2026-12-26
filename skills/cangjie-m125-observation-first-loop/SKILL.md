@@ -2,29 +2,29 @@
 name: cangjie-m125-observation-first-loop
 description: |
   当你面对一个"人的问题"（孩子拖延、学生不学、员工没主动性、自己半途而废），第一反应是想"加强管教/加码控制/讲更多道理"时使用。语言信号：「我该怎么管他」「说了多少遍都不听」「要不要加考核」「是不是他态度有问题」。适用于家庭教育、班级管理、团队管理、自我改变；不适用于纯粹的技术故障排除或需要立即止损的紧急事件。英文触发：observe before judging / diagnose the environment / root cause not blame / iterative environment.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 六、解决问题逻辑：本书专属思维解题闭环（八步闭环）；九.（二）四大思维模型「观察先于判断模型」；四.（二）学科突破
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter IV “Pedagogical Methods Used in the Children’s Houses” (pp.72–84), Chapter VI “How the Lesson Should Be Given” (pp.107–116), Chapter XXI “General Review of Discipline” (pp.346–370), and Chapter XXII “Conclusions and Impressions” (pp.371–376); the eight-step loop is a distiller synthesis.
 tags: [observation, diagnosis, root-cause, environment, iteration]
-related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepared-environment, cangjie-m125-teacher-withdrawal, cangjie-m125-control-of-error]
+related_skills: [cangjie-m125-prepared-environment, cangjie-m125-teacher-withdrawal, cangjie-m125-control-of-error]
 ---
 
-# 观察优先八步闭环：遇到"人的问题"先诊断环境，再加码控制
+# 观察优先八步闭环：先记录事实，再判断与调整
 
 ## R — 原文 (Reading)
 
-> 「悬置预设——放下'该对象应该是什么'的先验判断；直接观察——系统记录对象的自发行为（而非其对我们的反应）；诊断错配——问题多源于环境与内在程序的不匹配，而非对象本身。」【原文】
+> Montessori强调以观察儿童的实际活动来指导教学，并要求教师避免过早干预；把它扩展为“悬置预设—观察—检查环境条件”的诊断路径，是本卡的操作化概括。【据1912年英译本Chapter IV、VI意译，非逐字引文】
 
-— 据解析文本「六、解决问题逻辑：本书专属思维解题闭环」与「四.关键核心概念（二）学科突破」【原文】，锚点：六.八步闭环（悬置预设→直接观察→诊断错配→准备环境→最小干预→等待爆发→记录验证→迭代环境）、四.（二）"观察到的儿童实际上如何学习"、九.（二）观察先于判断模型
+— 依据1912年版Chapter IV（外部观察、环境与教室陈设）、Chapter VI（观察作为课程指导）及Chapter XXI–XXII（纪律与结论）；八步闭环为蒸馏者综合流程，原始蒸馏稿未定位。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-蒙台梭利把教育学从"成人认为儿童应该学什么"改写为"观察到的儿童实际上如何学习"——这是一个研究方法的分水岭。观察优先闭环把一切"主体发展困境"（儿童、员工、学习者、自我）的处理顺序固定下来：先悬置预设、直接观察、诊断错配，再准备环境、最小干预、等待爆发、记录验证、迭代环境。核心命题是：答案不在"更用力地施加外部控制"，而在"更精准地诊断内在程序并重构环境"。
+1912年文本强调通过观察儿童活动来检验教育方法，并把观察作为教师指导工作的基础。本卡据此整理出八步闭环：暂缓预判、观察行为、检查环境与任务条件、准备支持、适度介入、留出活动时间、记录变化、再作调整。八步流程是蒸馏者综合模型，不是Montessori原著提出的固定程序，也不能直接套用于所有“人的问题”。
 
-八步的关键在"顺序不可颠倒"：观察必须先于判断，诊断必须先于干预，行为证据必须先于自我报告。它对抗的是一种普遍错觉——把发展困境归因为对象的品质（懒、笨、态度差），于是加码管控；而书中认为偏离行为多是环境错配的症状，加码控制只会加剧症状。
+八步的顺序有助于减少仓促归因，但观察、当事人陈述、任务要求和环境信息应相互校验；不能把行为证据一概置于自我报告之上。书中批评成人预设和过度干预，但没有提出“一切偏离都由环境错配造成”的普遍定律。
 
-机制是"环境作为自变量"：既然环境是构成性变量，那么改变行为的最有效杠杆是重构环境而非重塑人。"等待爆发"与"记录验证"要求放弃即时反馈的诱惑，信任内在程序的时间表，用行为证据而非主观印象检验干预。作者判断：这一范式已外溢至管理学、设计学、成人学习等领域，具有跨域迁移性。可迁移到任何你需要改变他人或自己行为的场景——先问"环境是否错配"，再问"人是否需要改变"。
+环境是影响活动的一个重要条件，但还需考虑能力、健康、关系、制度和任务难度等因素；不能把环境设为唯一自变量。“等待”和“记录”是蒸馏者建议，须结合任务风险和反馈需求调整。管理、设计与成人学习应用属于跨领域迁移，效果需要独立验证。
 
 ---
 
@@ -32,15 +32,15 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
 
 ### 案例 1：家庭教育的"不阅读"改造（六.应用示例）
 - **问题**：孩子不阅读、拖延、依赖催促，家长习惯批评与陪读。
-- **方法论的使用**：悬置控制（不批评不陪读）→观察其兴趣点→布置"可自主取阅、随手可得"的图书环境→示范一次后退出→数周后自发阅读爆发。
-- **结论**：问题多源于环境错配，而非孩子"不爱读书"的本性。
-- **结果**：从催促—对抗的循环，转为环境准备—自发爆发的循环。
+- **方法论的使用**：作为蒸馏者示例，先观察阅读行为和兴趣，再检查书籍可及性、阅读材料难度、家庭时间与打断因素，试行一项环境调整；不把“数周后爆发”设为预期结果。
+- **结论**：阅读行为可能受到环境和任务条件影响；不能仅凭一个案例断定孩子没有兴趣或环境是唯一原因。
+- **结果**：观察是否减少不必要的提醒并增加自主取阅；效果需用实际记录检验。
 
 ### 案例 2：管理场景的"创新力低"改造（六.应用示例）
 - **问题**：员工创新力低、依赖指令，管理者第一反应是加强考核。
-- **方法论的使用**：不加强考核（非加码控制）→观察其工作流断点→重构授权与信息透明结构→管理者退隐为资源提供者→以产出证据迭代。
-- **结论**：加码过程管控治不了创新乏力，结构错配才是病根。
-- **结果**：管理者职能从"监工"重构为"环境师"，考核从过程管控转向行为证据评估。
+- **方法论的使用**：这是蒸馏者的管理迁移示例，需先区分能力不足、资源限制、目标不清和制度约束，再选择是否调整授权或流程。
+- **结论**：过程管控可能抑制部分探索行为，但创新不足也可能来自能力、资源、目标和激励等多种因素。
+- **结果**：形成待检验的管理改进假设，不将其视为Montessori原著结论或普遍有效的管理方案。
 
 ---
 
@@ -63,7 +63,7 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m125-environment-mismatch-diagnosis` 的区别：本 skill 是完整的八步决策流程，环境错配诊断只是其中第3步的专项工具。
+- 本Skill本身包含环境条件检查，但八步流程是蒸馏者综合模型，不再依赖独立的“环境错配诊断”卡。
 - 与 `cangjie-m125-teacher-withdrawal` 的区别：教师退隐聚焦第5步"最小干预"的时机技艺；本 skill 覆盖从观察到迭代的全周期。
 
 ---
@@ -81,7 +81,7 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
    - 完成标准：产出一张"环境改造清单"。
 5. **最小干预**：仅在必要时示范一次，随后退隐，把发现权交还主体。
    - 完成标准：示范不超过一次，之后有一段不打断的自主时段。
-6. **等待爆发 + 记录验证 + 迭代环境**：不以即时反馈为指标，用行为证据检验，据此微调环境而非加码控制。
+6. **留出活动时间并记录变化**：在安全与任务允许时，给学习者充分尝试时间，记录自主尝试、困难和变化；不预设必然出现“爆发”。
    - 完成标准：形成"观察—干预—证据—微调"的闭环记录，至少迭代一轮。
    - 判停条件：若证据显示行为恶化，回到第3步重诊，而非加大控制力度。
 
@@ -95,13 +95,13 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
 - 需要立即制止的安全事故或紧急止损场合，先止损再谈环境。
 - 对象确实缺乏某项知识、只需直接告知的简单记背任务。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 把"观察"做成"看反应"——只记录对象对我的服从或反抗，等于没观察。
 - 等待期用即时反馈焦虑地加码控制，破坏内在程序的展开。
 - "名为自由实为放羊"——低保真实施，退隐变成放任。
 
-### 作者的盲点 / 时代局限
+### 证据边界与适用限制（分析者评注）
 
 - 隐含环境决定论倾向，低估气质差异与神经多样性（如自闭谱系）的生物学约束。
 - 社会因果链过于宏大，把制度性、经济性压迫也归因于童年教育，易滑向教育万能论。
@@ -114,13 +114,19 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
 
 ## 相关 skills
 
-- part-of: `cangjie-m125-environment-mismatch-diagnosis`（第3步的专项诊断工具）
+
 - composes-with: `cangjie-m125-prepared-environment`（第4步的环境重构技术）
 - composes-with: `cangjie-m125-teacher-withdrawal`（第5步的最小干预技艺）
 - audited-by: `cangjie-m125-control-of-error`（第6步用行为证据验证）
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.八步闭环、四.（二）学科突破、九.（二）观察先于判断模型多处佐证）／V2 ✓（可外推到团队管理、自我学习、家庭教育等书中明列的迁移场景）／V3 ✓（"答案不在更用力控制而在诊断环境"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源核验状态**：1912年版Chapter IV、VI、XXI–XXII支持观察、教师指导与纪律相关论述；八步闭环及家庭/团队/自我管理迁移为蒸馏者工具。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。

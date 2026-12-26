@@ -2,7 +2,7 @@
 name: cangjie-m113-double-filter
 description: |
   当你手上一堆候选目标/需求，需要筛掉既不符合价值立场又不可行的那些，只留下站得住的目标时使用。语言信号：「这个目标该不该要」「目标太多了怎么筛」「合不合我们的理念」「做得到吗」。适用于课程目标筛选、方案评审、需求取舍、立项决策；不适用于目标来源本身有争议需先溯源，或只需罗列不需取舍的场合。英文触发：educational philosophy filter / psychological filter / screening objectives / feasibility check.
-source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
 source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·双过滤；认知迁移体系·模型2双过滤
 tags: [screening, philosophy-filter, feasibility, objectives, decision]
 related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-two-dimension-objective, cangjie-m113-four-questions-loop]
@@ -22,9 +22,9 @@ related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-two-dimensio
 
 泰勒认为，从三来源收集来的目标还不能直接写进课程，必须过两道筛子。第一道是教育哲学筛——目标是否与学校的价值立场/信条一致；第二道是学习心理学筛——目标是否符合学习规律、在学生发展阶段上可行。两筛都过，目标才可以表述。
 
-机制是"双重否决"：任一筛不过，目标就被淘汰或改造。哲学筛挡住"价值上不该要"的，心理筛挡住"事实上做不到"的。它对抗的是两种常见错误：目标与机构价值冲突却硬塞进课程；以及目标超出学习者能力、根本无法达成。
+可将其操作化为"双重筛选"：目标需同时接受价值合理性与学习可行性审查；任一方面存在问题，就应进一步修改、暂缓或剔除。这里的“双重否决”是操作性概括，不是泰勒的原文术语。哲学筛挡住"价值上不该要"的，心理筛挡住"事实上做不到"的。它对抗的是两种常见错误：目标与机构价值冲突却硬塞进课程；以及目标超出学习者能力、根本无法达成。
 
-泰勒留了一个警告：筛子持有者的权力未被审查——谁持有哲学筛，谁定义教育。这意味着双过滤不是中性的技术，它本身就是价值判断的入口。可迁移到任何"候选目标/需求过取舍"的场景：方案评审、需求裁剪、立项筛选——先问"合不合我们的立场"，再问"做不做得到"。
+泰勒提出了哲学与学习心理学两种筛选依据；“筛子由谁制定、代表谁的利益”是后续批判性分析补充的问题，不应误写成泰勒本人明确提出的警告。这提醒使用者：双过滤并非价值中立的技术。可迁移到任何"候选目标/需求过取舍"的场景：方案评审、需求裁剪、立项筛选——先问"合不合我们的立场"，再问"做不做得到"。
 
 ---
 
@@ -116,6 +116,6 @@ related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-two-dimensio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章、核心立论、模型2双过滤多处佐证）／V2 ✓（可外推到方案评审、需求裁剪、立项筛选等书中未明说场景）／V3 ✓（"筛子持有者的权力未审""双重否决"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对书目信息及部分外部史料，但尚未取得2014年中英双语本逐页复核记录）（第一章、核心立论、模型2双过滤多处佐证）／V2 ✓（可外推到方案评审、需求裁剪、立项筛选等书中未明说场景）／V3 ✓（"筛子持有者的权力未审""双重否决"为反直觉判断）
 - **来源文件**：拉尔夫·温弗雷德·泰勒《课程与教学的基本原理》.md
 - **蒸馏时间**：2026-12-18

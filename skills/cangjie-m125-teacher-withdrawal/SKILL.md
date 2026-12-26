@@ -2,29 +2,29 @@
 name: cangjie-m125-teacher-withdrawal
 description: |
   当你在教学、带团队或陪孩子时忍不住一直讲、一直管、一直插手，想知道"什么时候该介入、什么时候该退出"时使用。语言信号：「我该不该插手」「讲了还是不会」「一放手就乱」「如何培养自律而不是服从」。适用于课堂教学、团队授权、亲子陪伴、教练式辅导；不适用于新手完全无能力、必须手把手示范的安全关键任务。英文触发：teacher withdrawal / fade back / guide on the side / discipline through freedom / minimum intervention.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 四.关键核心概念（二）核心概念8教师的退隐；四.（一）第5—6章纪律的出现/上课的方式；案例3静默游戏；九.（一）操作系统C·退隐智慧
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter V “Discipline” (pp.86–105), Chapter VI “How the Lesson Should Be Given” (pp.107–116), Chapter XXI “General Review of Discipline” (pp.346–370), and Chapter XXII “Conclusions and Impressions” (pp.371–376); “withdrawal” is a distiller summary, not a formal named method.
 tags: [withdrawal, minimum-intervention, discipline, autonomy, observation]
-related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error, cangjie-m125-sensitive-period-timing]
+related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error]
 ---
 
-# 教师退隐：最高技艺是知道何时不介入
+# 教师的观察与适时介入：减少不必要的干预
 
 ## R — 原文 (Reading)
 
-> 「教师从'知识传递者'重构为'环境准备者＋行为观察者＋时机判断者'；其最高技艺是'知道何时不介入'。」【原文】
+> Montessori describes the directress as preparing conditions, giving lessons, observing children and guiding spontaneous work; she should limit unnecessary interference without becoming passive.【1912 English edition, Chapters VI and XXII, paraphrase】
 
-— 据解析文本「四.核心概念8·教师的退隐」与「第5—6章 纪律的出现/上课的方式」【原文】，锚点：四.（二）8释义与边界、四.（一）第5章"纪律从专注自我生成"、第6章"演示—退隐"、案例3静默游戏、九.（一）操作系统C退隐智慧
+— 依据1912年版Chapter V、VI、XXI、XXII关于纪律、课程指导、观察与教师角色的论述；“退隐”是蒸馏者概括，原始蒸馏稿未定位，内部节号待核。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-教师退隐是把成人的角色从"知识传递者"重构为"环境准备者＋行为观察者＋时机判断者"，其最高技艺不是讲得更好，而是知道何时不介入。它与"自由中的纪律"是一体两面：纪律不是靠命令，而是从深度专注中自我生成；服从消耗意志，专注生成意志。
+“退隐”是本卡对教师减少不必要干预的概括，不代表教师不再教学。1912年文本中的directress会准备环境、进行个别示范、观察活动并指导儿童；她既不是持续讲授的控制者，也不是被动沉默的旁观者。自由活动与纪律之间的关系需结合具体课堂和儿童能力判断。
 
-机制是"准备—示范—退出"三步：先准备好环境，再最小化语言干预地演示一次，然后把发现权交还主体，退到观察位。它对抗的是"讲得越多学得越多"的成人焦虑与"放手就乱"的控制冲动——书中用静默游戏证明：当安静是被共同体验的状态而非被要求的纪律时，秩序反而自发出现。
+“准备—示范—观察—按需介入”是本卡整理的工作流程，不是原著固定步骤。静默游戏是书中案例之一，说明某种情境下共同活动可以支持秩序，不能证明所有纪律都能仅靠专注自动生成。
 
-作者判断：纪律是专注的副产品，而非管教的成果；能设计自运行系统的人，优于能持续施加控制的人。这一智慧可迁移到团队管理（管理者退隐为环境师）、亲子陪伴（示范一次后退隐）、教练式辅导（不替对方给答案）。关键边界：退隐不是放任——对教师专业素质要求极高，低保真实施会造成"名为自由实为放羊"，高结构与高自主的双重要求使"中间态实施"效果最不确定。
+本卡把纪律与专注、工作和自由联系起来；“纪律是专注的副产品”属于概括性解释，不是可无条件推广的规律。团队管理、亲子陪伴和教练辅导属于蒸馏者迁移，需根据任务风险、成员经验和组织责任另行验证。退隐不能替代必要教学、明确边界和安全管理。
 
 ---
 
@@ -38,8 +38,8 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 
 ### 案例 2：第6章"上课的方式"演示—退隐（第6章、四.（一））
 - **问题**：教师如何上课才能不剥夺儿童的发现权？
-- **方法论的使用**：教师的作用是"演示—退隐"，最小化语言干预，把发现权交还儿童。
-- **结论**：教得越少，学得越多，直接证伪"教学量＝学习量"的线性假设。
+- **方法论的使用**：第6章讨论教师如何进行个别课程和观察；将其归纳为“简明示范后观察并按需支持”，是蒸馏者总结，不意味着所有教学都只演示一次。
+- **结论**：减少不必要的解释和打断，可能为儿童自主练习留出空间；仍需提供必要的明确教学和反馈。
 - **结果**：讲授环节消失，观察环节强化，儿童通过自发工作完成建构。
 
 ---
@@ -77,11 +77,11 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
    - 完成标准：示范简洁，且不含"你必须这样做"的强制。
 3. **退到观察位**：停止插手，改为系统观察行为而非干预。
    - 完成标准：有一段不被打断的自主时段。
-4. **判断介入时机**：仅在安全、求助或明显挫败时才介入，其余时刻忍住。
-   - 完成标准：介入有明确理由，而非焦虑驱动。
+4. **判断介入时机**：在安全风险、明确求助、持续困惑或需要呈现新材料时介入；其余时间先观察，不因成人焦虑而打断。
+   - 完成标准：记录介入目的、方式和儿童后续反应；不把“少介入”本身当作质量指标。
    - 判停条件：若介入纯粹因为"看不惯慢"，回到观察位。
-5. **验证纪律内化**：检查秩序与专注是否自发出现（无人要求但人人如此）。
-   - 完成标准：出现自发的专注与秩序行为。
+5. **观察自我调节变化**：检查儿童是否逐渐能自主选择活动、持续练习并遵守共同边界；不预设所有儿童都会出现相同的秩序表现。
+   - 完成标准：用多次观察记录变化，并考虑年龄、任务难度、关系和环境因素。
    - 判停条件：若秩序只在被监督时出现，说明退隐未成功，回到第1步查环境。
 
 ---
@@ -94,13 +94,13 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 - 时间极紧、只需一次性告知正确答案的场合。
 - 主体从未有过自主运转经验、直接退隐会失控的初期阶段。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 退隐变成放任——"名为自由实为放羊"，低保真实施。
 - 把纪律当服从，用命令压制而非让专注生成秩序。
 - 高结构与高自主要求下的"中间态实施"——最常见的现实状态，效果最不确定。
 
-### 作者的盲点 / 时代局限
+### 证据边界与外部批评（分析者评注）
 
 - 对教师专业训练重度依赖，欠发达地区可扩展性受限。
 - 相对低估依恋、情感联结与社会文化情境在早期建构中的作用（鲍尔比、维果茨基视角是必要补充）。
@@ -116,10 +116,16 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 - composes-with: `cangjie-m125-prepared-environment`（退隐的前提）
 - part-of: `cangjie-m125-observation-first-loop`（八步闭环第5步最小干预）
 - audited-by: `cangjie-m125-control-of-error`（评价权转移后才可退隐）
-- composes-with: `cangjie-m125-sensitive-period-timing`（窗口期尤其需要示范后退隐）
+- composes-with: ``（窗口期尤其需要示范后退隐）
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.核心概念8、第5—6章、案例3静默游戏、九.（一）操作系统C多处佐证）／V2 ✓（可外推到团队授权、亲子陪伴、教练辅导等案例7明列场景）／V3 ✓（"纪律是专注的副产品""最高技艺是知道何时不介入"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源核验状态**：1912年版Chapter V、VI、XXI、XXII支持纪律、观察、课程指导和教师角色的论述；“准备—示范—退隐”及跨领域迁移为蒸馏者总结。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。

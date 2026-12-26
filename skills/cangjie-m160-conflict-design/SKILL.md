@@ -2,17 +2,17 @@
 name: cangjie-m160-conflict-design
 description: |
   当你想让别人（或自己）真正理解一个概念、改变一个错误观念，而"讲清楚、多重复"都无效时，用受控的认知冲突制造不平衡再重建。语言信号：「讲了还是不懂」「记住了但不会用」「怎么让他真正明白」「直接告诉没用」。适用于概念教学、纠错、科普、培训、说服；不适用于纯技能流程训练或对方承载力不足、会引发系统失衡的场合。英文触发：cognitive conflict / controlled disequilibrium / conservation task / counter-example / misconception repair.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 4.1方法一「反事实的实验设计」与方法五；4.4五步流程第三步〔冲突设计〕；6.5纠偏误读三；7.2③平衡化→个人成长；7.4落地清单「守恒提问」「月度冲突配额」
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter I (knowledge development and formation); the relation between contradiction, regulation and cognitive restructuring is an interpretation across the book, not a named Piaget classroom procedure. Exact original page mapping not yet verified; the existing section anchors refer to the distillation manuscript.
 tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
 related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
 
 # 冲突设计：用受控的不平衡，逼出真正的重建
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「主动为旧图式制造受控的不平衡（反例、变式、错误呈现）——平衡化只被矛盾驱动，不被和平驱动。」【转述·推断】（据4.4第三步概括，措辞微异从严标注）
+> 「经验与既有图式不协调时，主体可能通过调节和补偿重组认知结构；冲突只是可能的触发条件，不是唯一动力，也不保证学习发生。」【蒸馏者概括】
 
 — 据解析文本「4.4 第三步〔冲突设计〕」与「4.1 方法五」【转述·推断】，锚点：4.1方法五、4.4第三步、6.5纠偏三、7.2③、7.4守恒提问
 
@@ -20,29 +20,27 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 
 ## I — 方法论骨架 (Interpretation)
 
-冲突设计是把平衡化原理变成操作：主动制造受控的不平衡，让旧图式预测失败，再促成重建。守恒实验正是它的原型——把液体倒入不同形状的杯子（误导性提问），实为"制造不平衡并观察重建"的受控认知冲突设计。
+冲突设计是蒸馏者从平衡化理论提炼的教学操作化：在确认学习者已有解释后，提供可检验的反例或变式，观察旧解释是否需要调整。液体守恒任务是Piaget研究中的经典任务，但不能据此说本书直接提出了“主动制造冲突”的标准教学程序。
 
-机制是"先破坏，再重建"：直接告诉正确答案不会改变结构，因为旧图式从未被撼动；只有当它在新证据前失效，主体才有动力顺应。它对抗的是"覆盖式教学"——以为讲清楚、重复够就能覆盖旧观念，实际旧观念完好无损。
+机制是“差异可能触发调节”：旧解释遇到不协调经验时，主体可能通过补偿、协调或顺应调整结构；但冲突本身不保证学习，直接讲解也不必然无效。需要检验学习者是否理解证据、是否有可用的替代解释及是否获得重建支持。
 
-判断是：无冲突的自由探索恰好绕过机制，是建构主义教学法对皮亚杰的最大背叛（6.5）。可迁移到概念教学、纠错、科普、说服——让对立证据与旧解释可见接触。
+判断是：自由探索、直接讲解、反例比较都可能参与学习；不能把认知冲突设为唯一通道，也不能把无冲突探索称为对Piaget理论的背叛。可把反例比较作为一种可检验的教学策略。
 
 关键边界：冲突剂量需匹配承载力，系统性失衡需专业支持（7.2③）；冲突本身不够，必须有协调与重建环节。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
-### 案例 1：守恒实验作为受控冲突（4.1 方法五 / 5.2）
-- **问题**：儿童坚信"矮胖杯里的水变少了"，如何让他真正理解守恒？
-- **方法论的使用**：把液体倒入不同形状的杯子，制造旧图式预测失败的情境——不是灌输"守恒"，而是制造不平衡并观察重建。
-- **结论**：守恒概念不是见得多就建成，而是图式重组后才"看见"守恒。
-- **结果**：守恒概念需七八年、跨多个冲突才建成，解释灌输教学的结构性失败。
+### 案例 1：液体守恒任务的教学迁移（Piaget相关研究例示，非本书已核实的课堂程序）
+- **问题**：儿童认为高瘦杯中的液体更多，教师如何识别其判断依据？
+- **方法论的使用**：先让儿童说明判断理由，再改变容器形状，追问其是否仍坚持原解释及依据。
+- **结论边界**：这是对Piaget守恒研究的教学迁移，不证明认知冲突是唯一有效方法；原卡“七八岁才建成、需跨多个冲突”的年龄和因果结论没有在本书页码中核实，已删除。
 
-### 案例 2：守恒提问与月度冲突配额（7.4 落地清单）
-- **问题**：如何把冲突设计落到日常教学与自我成长？
-- **方法论的使用**：孩子答不出守恒题时不问"记住了吗"，而问"你有什么办法能证明它没有变"；每月读对立立场强版本写反驳提纲。
-- **结论**：把检查变成冲突，把答案变成建构。
-- **结果**：形成教育场景与个人成长场景的可执行冲突动作。
+### 案例 2：对立解释比较（月度阅读练习，蒸馏者构造示例）
+- **问题**：如何在个人学习中检查既有解释的边界？
+- **方法论的使用**：阅读两种相互竞争的论证，分别列出证据、假设与可反驳条件。
+- **结论边界**：这是个人学习迁移，不是Piaget原著中的练习，也不要求人为制造情绪冲突。
 
 ---
 
@@ -94,12 +92,12 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 - 对方承载力不足、冲突会引发系统性失衡或防御崩溃。
 - 只需快速传递信息、无观念改变目标的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"发现学习"误用为无冲突的自由玩耍——恰好绕过机制（6.5纠偏三）。
 - 只有冲突没有重建——制造混乱却不促成更高整合。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 冲突剂量无精确标准，需匹配承载力，系统性失衡需专业支持（7.2③）。
 - 发现学习在民间被放大为"放任探索"——皮亚杰强调冲突而非浪漫化自由（6.4）。

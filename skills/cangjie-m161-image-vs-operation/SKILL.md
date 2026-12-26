@@ -2,8 +2,8 @@
 name: cangjie-m161-image-vs-operation
 description: |
   当你分不清对方是"看懂了直观演示"还是"真的能逻辑运算"、或想把教学从看图/听讲升级到真正理解时使用。语言信号：「看图他都懂，做题就不会」「演示看明白了」「是不是只会死记」「怎么判断真懂假懂」。适用于直观教学评估、图表/演示设计、数学与逻辑教学诊断；不适用于本就只需识别图像或记忆外观的任务。英文触发：image vs operation / figurative vs operative / intuitive image / reversible operation / visual understanding trap.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 4.1上篇③"认知的两个方面：图像与操作"；六.第四环"辨析"；7.1论点五；2.2"区分认知的图像与运算"
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The image/operation distinction is a theoretical interpretation; the classroom comparison procedure is a distiller operationalization.
 tags: [image-operation, representation, intuition, reversibility, understanding-test]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle, cangjie-m161-maturity-training-match]
 ---
@@ -20,15 +20,15 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 
 ## I — 方法论骨架 (Interpretation)
 
-皮亚杰区分了认知的两个方面：图像（静态表征，看到什么）与运算（可逆的内化动作，能对表象做什么）。这一区分直指教学中最常见的误判——学生看懂了演示、图表、动画，教师便以为理解发生了。但直观只提供图像，逻辑理解必须进入运算：能否倒推、能否守恒、能否在头脑中操作表象，才是理解的证据。
+Piaget区分表象性活动与运演性活动，提醒我们视觉表象和逻辑运演承担不同功能。把“看懂图像”与“能进行可逆运演”作为教学评估对照，是本Skill的操作化；不能把所有理解都简化为守恒或可逆性单项表现。
 
 运算的判据是可逆性（A+B−B=A）、守恒（不变性）、结合性等结构特征。它对抗的是"直观教学万能论"：把知识做得越形象，越容易制造"我懂了"的错觉——因为图像不要求操作，观看不构成理解。真正的理解必须让学习者在头脑中对表象施加动作，而不只是接收图像。
 
-作者判断：仅靠看的教学培养不出可逆思维，理解必须进入运算层面。可迁移到任何"演示—图表—可视化"盛行的场景：判断学习效果时，把"能否复述图像"升级为"能否倒推与换算"。
+适用判断：视觉演示可以帮助形成表象，但不能单独证明学习者掌握了相关运演关系；评估时可增加解释、逆向操作和变式任务。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者示例
 
 ### 示例 1：守恒任务中的知觉干扰（经典任务的简化说明，具体原著出处待核）
 - **问题**：同一杯水倒入高细杯，儿童断言"高杯更多"。

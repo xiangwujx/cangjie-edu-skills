@@ -2,7 +2,7 @@
 name: cangjie-m93-transfer-boundary-audit
 description: |
   当你准备把一个方法/概念迁移到新场景，想先检查它会不会被误读、滥用或越过失效边界时使用。语言信号：「这个方法能不能用到……」「会不会用歪了」「怎么判断用错了」「有没有不能用的地方」「是不是又成了口号」。适用于教师研修、方法推广、叙事研究审稿、理论移植前的合规检查；不适用于方法本身还未成立、需要正面阐述的场合。英文触发：transfer boundary / misuse audit / limits of a method / boundaries / validity conditions.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); 中文工作译名《自传、政治与性》，不得将“Sexuality”直接窄化为“性别”
 source_chapter: 第三节四「迁移的边界：三条不可越过」；第十节一「四问读懂任何自传式研究」与表10-1；第五节三「三个隐藏前提」；第七节三
 tags: [boundary, misuse-audit, transfer, validity, critical-check]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-reconceptualization-shift, cangjie-m93-self-political-lens, cangjie-m93-steelman-then-refute]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-reconceptualizatio
 
 # 迁移边界审计：把方法用对，也要知道何时不用
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994），跨时期论文集；Currere四阶段源头须追溯Pinar与Grumet 1976年前后的原始文本。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号”等为内部编号。
 
 > 「不可把'自传'读成'回忆录'……不可把'自我研究'读成'自我沉溺'……不可把'概念重建'读成'不要课程开发'。」【原文·短句】
 
@@ -96,13 +98,13 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-reconceptualizatio
 - 用户只想快速执行、明确拒绝边界讨论。
 - 纯事实性任务，与方法迁移无关。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 把"自传"读成"回忆录"、把"自我研究"读成"自我沉溺"、把"概念重建"读成"不要开发"（第三节四）。
 - 把政治贴到任何文本上当标签（第五节表5-3）。
 - "综合"阶段强行圆满，掩盖分裂（第九节三）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 三条边界是规范性的，缺少可量化的判定阈值（第五节表5-2 政治-3 可检验性"低"）。
 - 隐藏前提本身带有后结构批评的立场，"统一自我"是否必要仍有争论（第七节表7-1）。
@@ -124,6 +126,6 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-reconceptualizatio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节四三条边界、表3-2五组迁移风险、第十节表10-1四问、第五节三三个隐藏前提多处佐证）／V2 ✓（可外推到方法推广、审稿、标准化流程适配等书中未逐项展开的场景）／V3 ✓（"自传不等于回忆录"的判定标准与"擅长看见被塑形、不擅长给方案"为反直觉判断）
+- **三重验证**：V1 待核（未取得原始蒸馏MD及对应论文全文，当前解析稿锚点不足以独立支持来源验收）（第三节四三条边界、表3-2五组迁移风险、第十节表10-1四问、第五节三三个隐藏前提多处佐证）／V2 ✓（可外推到方法推广、审稿、标准化流程适配等书中未逐项展开的场景）／V3 ✓（"自传不等于回忆录"的判定标准与"擅长看见被塑形、不擅长给方案"为反直觉判断）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18

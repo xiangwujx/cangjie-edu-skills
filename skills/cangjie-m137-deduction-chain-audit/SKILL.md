@@ -2,27 +2,27 @@
 name: cangjie-m137-deduction-chain-audit
 description: |
   当你要评估一个教育方案、培训项目、课程主张或管理措施"到底站不站得住"，想找出它在哪一环断了论证时使用。语言信号：「这方案凭什么有效」「说不清为什么」「口号听着对但落不了地」「到底想达成什么」。适用于方案评审、教学设计审查、政策/制度论证、识别教育口号；不适用于纯执行性清单核对或只需快速执行的成熟流程。英文触发：deduction chain audit / purpose-means-mechanism / justify an educational claim / logic gap detection.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 1.7应用启示；3.2应用启示（演绎链自检模板）；六「解决问题逻辑：五步闭环」；1.2核心立论
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: The six-node chain “purpose → means → mechanism → content → procedure → three means” is a distiller reconstruction, not a single chain stated in the 1806 book. Relevant original locations: Introduction (pedagogy, purpose and the educator’s psychology); Book I, Chapters I–II (government and proper education); Book II, Chapters I–V (interest and instruction); Book III, Chapters I–V (moral character and discipline). Exact page-by-page derivation has not been established.
 tags: [audit, purpose, mechanism, justification, systems-thinking]
 related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-four-stage-cognition, cangjie-m137-three-means-audit, cangjie-m137-near-far-goals]
 ---
 
 # 演绎链五格审计：把"听着对"拆成目的—手段—机制—内容—程序
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「任何教育方案应能回答三问——目的何在（伦理层）？心理机制何在（为什么有效）？程序何在（如何执行）？三问缺一，方案即不完整。」【原文】
+> 「任何教育方案应能回答三问——目的何在（伦理层）？心理机制何在（为什么有效）？程序何在（如何执行）？三问缺一，方案即不完整。」【原文转述】
 
-— 据解析文本「1.7 应用启示」与「3.2 应用启示」【原文】，锚点：1.2核心立论、3.2演绎链自检模板、六.五步闭环、1.4终极命题
+— 据解析文本「1.7 应用启示」与「3.2 应用启示」【原文转述】，锚点：1.2核心立论、3.2演绎链自检模板、六.五步闭环、1.4终极命题
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-赫尔巴特把教育学建造成一条可向上追问的演绎链：目的（伦理学）→手段（教学）→机制（统觉/心理学）→内容原则（兴趣）→程序（形式阶段）→三手段分工。每一环都能向上一环追问"为什么"，直到落在"美德"这个伦理原点上。演绎链审计就是把这条链倒过来当探针：拿到任何教育主张，沿"目的→手段→机制→内容→程序"五格逐格追问，定位它断在哪一格。
+Herbart的教育学确实把教育目的与伦理学、教育过程与心理学联系起来，并在全书分别讨论兴趣、教学和品格形成。但“目的→手段→机制→内容→程序→三手段”的完整六节点链，是蒸馏者跨章节重建的分析框架，不是Herbart在原著中明确列出的固定演绎链。五格审计流程也属于本Skill的操作化。
 
-机制是"逐格追问＋找断链"：多数教育口号断在"机制"格——它说不清为什么有效，只靠权威或潮流背书。作者判断：科学性不来自实验数据，而来自"目的可推演、手段有机制"的体系严谨性（7.1第7条）。它对抗的是"无目的的效率"与"有情怀的迷信"两种空转（十.终极总括）。
+机制是“逐格追问＋找断链”：检查教育主张是否说明目的、依据、实施方式、作用机制和评价证据。Herbart重视伦理学与心理学对教育学的理论支撑；但不能把他的科学观概括成“科学性不来自实验数据”。1806年原著对经验研究和教育实践均有讨论，其科学观具有时代背景。
 
 可迁移性极强：任何方案、制度、培训、说服设计，只要能问出"为了什么、凭什么有效、怎么做、怎么检查"，就能用这五格做体检。它与"复盘"不同——复盘看结果，审计看论证结构。
 
@@ -36,11 +36,11 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-four-stage-cogni
 - **结论**：多数教育口号断在"机制"格——不知道为什么有效。
 - **结果**：形成一个可复用的论证体检模板。
 
-### 案例 2：五步闭环病变标本——凯洛夫五段教学法僵化（6.1）
-- **问题**：赫尔巴特四阶段为何退化为教案八股。
-- **方法论的使用**：解剖发现STEP 4（程序）被从STEP 3（机制说明）中剪断，程序失去"为什么"的监护。
-- **结论**：程序一旦脱离机制，制度会以仪式的方式杀死理论。
-- **结果**：印证"机制格"是整条链最易断、也最致命的一环。
+### 案例 2：教学程序脱离理由的风险（蒸馏者构造情境）
+- **问题**：一套教学程序被机械执行，教师却说不清各步骤服务于什么学习目标。
+- **方法论的使用**：沿本Skill的五格审计流程检查目标、学习机制、活动与评价是否相互对应。
+- **结论边界**：这是一般性的程序化风险示例；当前没有足够史料证明凯洛夫五段教学法由Herbart四阶段直接演变，或证明某一历史制度导致其僵化。
+- **结果**：提示程序必须能说明理由，但不据此作未经证实的教学史因果判断。
 
 ---
 
@@ -92,12 +92,12 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-four-stage-cogni
 - 时间极紧、只需按成熟流程执行的场合。
 - 尚无方案、只有灵感的早期发散阶段——过早审计会扼杀创意。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 程序脱离机制：阶段被刻成时间表，制度以仪式杀死理论（6.1）。
 - 无目的的效率与有情怀的迷信：两个终极追问缺一，教育即退化（十）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 演绎链的"科学"标准依赖思辨体系，实验心理学诞生后其心理学基础被取代（8.1）。
 - 以单一"美德"为最高目的，挤占幸福、自由、创造等其他正当性（五.1目的检验）。

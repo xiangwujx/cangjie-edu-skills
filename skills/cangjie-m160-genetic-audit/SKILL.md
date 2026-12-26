@@ -2,17 +2,17 @@
 name: cangjie-m160-genetic-audit
 description: |
   当你评估一个信念/概念/判断"靠不靠谱"、想追问它的来源而非只问它对不对时使用。语言信号：「这到底怎么来的」「你怎么知道的」「这个结论可靠吗」「怎么形成的」。适用于知识管理、自我认知审计、团队判断审查、概念溯源；不适用于需要即时行动或来源无关紧要的场合。英文触发：genetic epistemology / genetic audit / how did this arise / origin tracing / construct vs given.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.1哲学级定调；2.2核心立论①；3.5递进式闭环；7.1模型一（发生模型）；7.2①发生学视角→知识管理；7.4落地清单「发生审计」；第9节终极总括
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapters I and III (genesis of knowledge and classical epistemological problems). The personal knowledge-source audit is a distiller-created transfer, not a Piaget procedure. Exact original page mapping not yet verified.
 tags: [genetic, origin-tracing, epistemology, belief-audit, construction]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesis-loop, cangjie-m160-equilibration-engine, cangjie-m160-convergence-decision]
 ---
 
 # 发生审计：追问"怎么来的"，比"是什么"更能揭示本质
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「认识论的正确问题不是『知识是什么』，而是『知识如何发生』——发生即有效性之所系。」【转述·推断】（据2.1哲学级定调概括，法文原句各家引文微异，从严不逐字引）
+> 「发生认识论研究知识结构如何形成和变化；追溯知识的生成过程可以解释其来源，但不能单独证明其真理性或合理性。」【蒸馏者概括】
 
 — 据解析文本「2.1 哲学级定调」与「7.1 模型一·发生模型」【转述·推断】，锚点：2.2论点①、7.2①、7.4发生审计、第9节总括
 
@@ -20,23 +20,22 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 
 ## I — 方法论骨架 (Interpretation)
 
-发生认识论的第一动作，是把"知识是什么"的共时追问换成"知识如何被建造"的历时追问。皮亚杰的赌注是：一个东西是怎么来的，比它是什么更能揭示它是什么——有效性部分地由其建构过程担保。
+发生认识论研究知识结构如何在心理发展、行动协调和经验互动中形成与变化。它补充了对知识结构和有效性的分析，但追溯知识的发生过程本身不能证明某个信念为真或合理。
 
-机制是"来源即诊断"：灌输来的概念在压力下最先碎裂，建构来的概念才是装备。发生审计因此不是考据癖，而是可靠性体检——写下每个判断的获得过程（阅读？实践？模仿？），把来源不足的降级为"待验证假设"。
+机制是“来源可帮助解释，不替代验证”：记录一个判断如何形成，有助于发现未经检验的前提；但“自己建构”不保证正确，“别人提供”也不意味着错误。
 
 它对抗的是把信念当"现成总和"接受——不问来路，只看当下是否自洽。可迁移到知识管理、职业判断审查、团队共识审查、自我认知审计。
 
-关键边界：发生审计会触发"起源谬误"——来源不能完全裁决真理，建构来的也可能错，经验验证仍必需；皮亚杰自己在第9节也强调"发生即有效"是被超越的答案、未超越的问题。
+关键边界：发生审计会触发“起源谬误”——来源不能裁决真理，建构来的也可能错，经验和逻辑验证仍必需。“发生即有效”不是本卡可直接采用的结论。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
-### 案例 1：把认识论从规范改写为发生（2.2 / 第9节）
-- **问题**：传统认识论审问"知识是否符合实在"，发生与有效性长期对立。
-- **方法论的使用**：皮亚杰把问题改写为"知识如何被建构"，以发生过程为有效性的审问现场。
-- **结论**：发生即有效性之所系，认识论走下先验祭坛，走进儿童的守恒实验。
-- **结果**：完成"发生学转向"，在经验论与先验论之外确立建构主义第三条路。
+### 案例 1：发生认识论的研究问题（原著理论概括）
+- **问题**：知识结构如何形成，心理发展与生物学条件如何参与认识的生成？
+- **方法论的使用**：把知识的心理发生、生物学前提与经典认识论问题联系起来考察。
+- **结论边界**：这是一种研究问题和解释路径，不是“发生即有效性”的证明；知识的生成过程与其有效性判断必须分开。
 
 ### 案例 2：对自己最自信的判断做发生审计（7.4 落地清单）
 - **问题**：如何识别自己"最自信"的判断中哪些其实是脆弱的？
@@ -94,12 +93,12 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 - 来源本身无关紧要、只看当前有效性的场景（如使用成熟工具）。
 - 对方会把溯源当成质疑其权威的攻击性场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"发生即有效"当万能公式——第9节明言答案被超越、问题未超越。
 - 用来源裁决全部真理，落入起源谬误（7.2①边界）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - "认识论主体"悬置个体差异，发生审计对个体认知差异不敏感（6.1）。
 - 婴儿核心知识研究显示部分架构先天，双杀名单漏了核心知识学派（6.2）。
@@ -119,6 +118,6 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.1、2.2论点①、7.1模型一、7.2①、7.4、第9节多处佐证）／V2 ✓（可外推到知识管理、团队判断审查等书中未逐一展开场景）／V3 ✓（"怎么来的比是什么更能揭示本质"为反直觉判据）
+- **三重验证**：V1：1981中文译本三章结构已核，具体页码未逐项核验。／V2：知识管理、职业判断和团队共识审查属于蒸馏者迁移。／V3：追问知识形成路径有助于暴露未经检验的前提，但不替代真伪验证。
 - **来源文件**：让·皮亚杰《发生认识论原理》Y.md
 - **蒸馏时间**：2026-12-18

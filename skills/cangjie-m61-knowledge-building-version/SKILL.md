@@ -2,8 +2,8 @@
 name: cangjie-m61-knowledge-building-version
 description: |
   当你的小组只是分工拼盘、讨论只停留在"每人发一帖"，或你想让团队的公共知识真正被改进时使用。语言信号：「分组了但没合作」「讨论很热闹没结论」「怎么让想法越来越好」「 wiki/文档怎么真正迭代」。适用于协作学习、知识管理、团队研讨、在线讨论设计、CSCL 平台运营；不适用于只需分工执行的任务或一次性头脑风暴。英文触发：knowledge building / idea improvement / CSCL / collaborative knowledge construction.
-source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 3.6「对读五：知识建构×CSCL——不是把任务分给多人，而是让思想公共演化」；第19章 Scardamalia & Bereiter（pp.385–405）；第20章 CSCL（pp.406–427）
+source_book: 《剑桥学习科学手册》第3版（2022），R. Keith Sawyer主编，ISBN 978-1-108-84098-9
+source_chapter: 第19章“Knowledge Building and Knowledge Creation”（Marlene Scardamalia、Carl Bereiter，pp.385–405）；第20章“Computer-Supported Collaborative Learning”（Gerry Stahl、Timothy Koschmann、Daniel Suthers，pp.406–427）；两章理论相关但不可合并为同一模型。
 tags: [knowledge-building, CSCL, idea-improvement, collaboration, public-knowledge]
 related_skills: [cangjie-m61-cognitive-apprenticeship, cangjie-m61-metacognition-calibration, cangjie-m61-design-research-loop, cangjie-m61-five-variables-lens]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m61-cognitive-apprenticeship, cangjie-m61-metacognition
 
 ## R — 原文 (Reading)
 
-> 「知识建构关注共同体思想的持续改进，CSCL研究技术支持下的协作过程与学习机制。前者提醒我们不要只清点个人答案，后者提醒我们不要因共同体成果而忽略互动过程。两者结合，评价单位既包括个人理解，也包括公共观点的版本变化、连接方式和证据质量。」【转述·推断】
+> 「知识建构关注共同体思想的持续改进，CSCL研究技术支持下的协作过程与学习机制。前者提醒我们不要只清点个人答案，后者提醒我们不要因共同体成果而忽略互动过程。本卡把两章并置，形成同时观察个人理解与公共观点演化的评价视角；这一整合框架是蒸馏者综合，不是两章作者共同提出的单一模型。」【转述·推断】
 
 — 据解析文本「3.6 对读五」与「第19章 Scardamalia & Bereiter」【转述·推断】，锚点：第19章pp.385–405、第20章pp.406–427、3.6在线讨论改法
 
@@ -30,15 +30,15 @@ related_skills: [cangjie-m61-cognitive-apprenticeship, cangjie-m61-metacognition
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与操作化示例
 
-### 案例 1：Scardamalia 与 Bereiter 的公共讨论空间（第19章 书中案例）
+### 示例 1：Scardamalia与Bereiter的Knowledge Forum（第19章讨论的应用）
 - **问题**：如何让学生把观点当作可继续加工的对象，而非一次性发帖。
 - **方法论的使用**：以公共讨论空间中的观点提出、连接、质疑和改进为重要对象；关键不是把讨论搬到电脑上，而是让观点成为公共加工对象。
 - **结论**：技术提供持续可见的公共空间，教学法决定空间是否用于知识改进。
 - **结果**：形成"观点版本、引用修正、个人迁移"三类评价证据。
 
-### 案例 2：在线讨论"每人发一帖"改成"每轮改进一个观点"（3.6 应用）
+### 示例 2：在线讨论改为逐轮改进观点（蒸馏者操作化）
 - **问题**：在线讨论变成各说各话，缺乏思想累积。
 - **方法论的使用**：每轮必须改进一个已有观点——引用原观点，补充证据或反例，说明修改后的解释为何更好；教师定期展示观点演化图。
 - **结论**：评价单位从发帖数转为观点版本与证据质量。
@@ -97,7 +97,7 @@ related_skills: [cangjie-m61-cognitive-apprenticeship, cangjie-m61-metacognition
 - 一次性头脑风暴，目标是产出数量而非改进质量。
 - 成员缺乏基本领域知识，无法对彼此观点做实质加工。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险（蒸馏者提示）
 
 - 分组分工等同于共同建构——认知工作被切碎。
 - 把讨论搬到电脑上就以为知识建构发生。

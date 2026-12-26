@@ -2,8 +2,8 @@
 name: cangjie-m63-connectivism-boundary-guard
 description: |
   当你想把"多上网、多连接"式的学习主张落地，却担心它滑向收藏癖、放任或忽视数字不平等时使用。语言信号：「是不是多连接就行」「自组织是不是就不用管」「新手适不适合开放学习」。适用于教育方案评审、学习理论辨析、政策反思、教学法边界审查；不适用于纯粹的技术工具选型。英文触发：connectivism critique / cognitive load / digital divide / boundary conditions / learning theory limits.
-source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节四「迁移的边界·三条不可越过」；第五节五「三个隐藏前提」；第七节一/三/五「六路反驳·认知负荷对峙」；第六节五「六个常见误用」
+source_book: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9; first posted on eLearnspace, December 12, 2004. (critical extension; not a method proposed by Siemens)
+source_chapter: Critical extension based on Siemens (2005), especially the eight principles (journal pp.7–8) and conclusion (p.9); cognitive-load and digital-divide critiques are external literature, not arguments made in this article.
 tags: [critique, boundary, cognitive-load, digital-divide, misuse-guard]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m63-self-org-condition-design, cangjie-m63-weak-tie-bridge]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
 
 ## R — 原文 (Reading)
 
-> 「'连上去'不能替代'练出来'。游泳、发音、外科缝合这类知识必须靠大量刻意练习，网络只能提供示范与反馈，不能替代肌肉与手感。」【转述·推断】（解析文本据第三节边界一）
+> 「Siemens提出连接、知识更新与非人类存储等连通主义主张；本卡据此补充一条适用边界：对于需要程序熟练度或身体技能的任务，连接资源不能替代实际练习、反馈与重复。」【蒸馏者边界扩展】
 
 — 据解析文本「第三节 迁移的边界」「第五节 五·三个隐藏前提」「第七节 五·与斯威勒对峙」，锚点：边界一至三、前提一至三、表6-4、表7-1
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
 
 ## I — 方法论骨架 (Interpretation)
 
-这是全篇的"刹车"工具：连通主义极擅长回答"你的网建得如何"，极不擅长回答"谁有时间、设备、语言能力去建网"。边界守卫把论文被误用的路径逐条堵住，让读者用对而非滥用。
+本卡是蒸馏者对Siemens 2005论文的批判性扩展，不是作者提出的正式工具。原文提出八项原则、自组织、网络与弱连接等观点；本卡另行加入技能练习、认知负荷、数字不平等和平台权力等适用边界。
 
-它包含四组检查：其一，三条不可越过的边界——"连上去"不替代"练出来"；"自组织"不是"不设计"；"网络"不是"平等"。其二，三个隐藏前提——连接可及、学习者自主、网络即善。其三，六路反驳——理论资格质疑、实证薄弱、认知负荷、数字不平等、教学法模糊、译名混淆。其四，六个常见误用——把联通当上网、know-where 当搜索、管道当多订阅、自组织当不设计、网络当平等、联通主义当联结主义。
+它包含四组检查：本卡把边界整理为三组：技能练习与连接资源的互补；自组织与教学设计的关系；网络参与机会与资源分配的差异。认知负荷、数字鸿沟、理论资格和实证充分性均属于外部批判路径，不能归为Siemens原文的自我反驳。
 
 机制是"射程限定"：任何连通主义方案落地前，先问适用域——学习者是否已有基础（认知负荷反驳）、是否有设备带宽（数字鸿沟）、是否被误导为放任（自组织反驳）。对抗的是把结构问题变成个人自我优化的浪漫化倾向。
 
@@ -30,15 +30,15 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者批判示例
 
-### 案例 1：与斯威勒认知负荷理论的对峙（第七节五）
+### 示例 1：用认知负荷理论审查开放学习（外部理论对读）
 - **问题**：新手没有先验知识，开放网络里的搜索、筛选、比对会耗尽工作记忆，学习反而更难。
-- **方法论的使用**：斯威勒质疑开放网络对新手不利；西蒙斯答"在网络上加脚手架"。
+- **方法论的使用**：认知负荷理论可用于分析新手在开放网络中搜索、筛选和整合信息的负担；“加脚手架”是本卡的教学设计建议，不是Siemens在2005论文中对Sweller的回应。
 - **结论**：这一答恰恰承认了适用域——联通主义描述的是"已有基础的学习者在丰富网络中"的学习。
 - **结果**：解析文本评为"最强：适用域受限"，把反驳理解为边界而非否定。
 
-### 案例 2：以"不敬"攻人者终以"不敬"受攻的镜像（用于批判伦理，第七节四）
+### 示例 2：批判时先准确复述对方论点（蒸馏者批判伦理示例）
 - **问题**：批判须先给对手最强版本，再列反驳，避免稻草人。
 - **方法论的使用**：第七节先给西蒙斯最强版本（网络层解释真实能力），再列六路反驳，具名反方只取有文献依据者。
 - **结论**：批判的对象是理论主张与传播后果，不是具体教师或学生。
@@ -76,7 +76,7 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
    - 完成标准：每条主张是明确命题，而非口号。
 2. **查三条边界**：逐条问——这里要的是练还是连？是否把自组织当不设计？是否把网络当平等？
    - 完成标准：三条各有"通过/存疑"判定。
-   - 判停条件：若涉及技能性知识且无练习环节，判定不合格，要求补刻意练习。
+   - 判停条件：若任务包含动作熟练、程序执行或高精度操作，且方案只有资源连接而无练习与反馈，应要求补充相应训练。
 3. **查三个隐藏前提**：学习者能否自主？设备带宽时间是否可及？网络是否被浪漫化为善？
    - 完成标准：每前提有"是否满足"的证据。
 4. **查六路反驳**：至少核对认知负荷、实证薄弱、数字不平等三路与方案的关联。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
 - 纯粹的术语翻译或工具选型问题。
 - 已明确是成人、有基础、资源充足的学习场景（边界检查可简化）。
 
-### 作者在书中警告的失败模式
+### 本卡识别的常见误用（蒸馏者归纳）
 
 - 读它只学到"多上网、多连接"，把结构问题变成个人自我优化。
 - 把"连接"写成可自主选择的能力，却很少写连接背后的条件。
 
-### 作者的盲点 / 时代局限
+### 原文未覆盖的议题（蒸馏者补充）
 
 - 批判伦理要求先给最强版本，避免把批判变成稻草人——这是解析文本对读者的要求，也是使用本 skill 的自律。
 - 政治经济学（平台资本、资源分配）缺席，需外部补正。
@@ -119,6 +119,6 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节边界三条、第五节三隐藏前提、第七节六路反驳与斯威勒对峙、第六节六个误用多锚佐证）／V2 ✓（可外推到教育方案评审、政策反思、学习理论辨析）／V3 ✓（"连上去不替代练出来""网络即善是浪漫化"为反直觉判据）
+- **三重验证**：V1：Siemens原文支持网络、更新、自组织等主张；本卡三条边界、六路反驳与误用清单属于蒸馏者批判扩展。／V2 ✓（可外推到教育方案评审、政策反思、学习理论辨析）／V3 ✓（"连上去不替代练出来""网络即善是浪漫化"为反直觉判据）
 - **来源文件**：乔治·西蒙斯《连通主义学习理论》SY.md
 - **蒸馏时间**：2026-12-18

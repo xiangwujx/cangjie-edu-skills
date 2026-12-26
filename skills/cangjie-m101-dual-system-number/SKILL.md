@@ -2,7 +2,7 @@
 name: cangjie-m101-dual-system-number
 description: |
   当你要判断一个人的数量直觉来自哪套系统——是精确数小集合、还是近似大数量感，或要解释"能分辨几个 vs 会估算多少"的差异时使用。语言信号：「他是怎么数数的」「小集合和大数量一样吗」「数感是哪来的」「近似和精确怎么回事」。适用于数量认知诊断、婴幼儿数量能力评估、设计数量教学起点；不适用于语言符号系统与精确整数概念本身的获得了（那走自举）。英文触发：object files / approximate number system / numerosity / subitizing / quantity representation.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 第二部分（凯里执笔）；2.2核心立论第4条；3.1数量双系统模型；6.2核心概念谱系「对象档案」「模拟数量系统」；1.3数量案例
 tags: [object-files, approximate-number, numerosity, quantity, dual-system]
 related_skills: [cangjie-m101-bootstrapping-bridge, cangjie-m101-core-system-lens, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m101-bootstrapping-bridge, cangjie-m101-core-system-len
 
 # 数量双系统：对象档案 + 模拟数量，看清"数"的两套底座
 
-## R — 原文 (Reading)
+## R — 来源锚点与章节性质 (Reading)
+
+**书目纠正：**本条目不是独立专著，而是第三章“Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge”，收录于Sabina M. Pauen编 *Early Childhood Development and Later Outcome*（Cambridge University Press, 2012，ISBN 9780521765503），页33—65。章节由Renée Baillargeon与Susan Carey合著，但明确分工：Part I（物理知识）由Baillargeon撰写，Part II（数量知识）由Carey撰写。解析稿中的“第2节、第四节F1—F8、第五节五步闭环、第六节实操”等为蒸馏稿内部编号，不是原书章节编号。原始蒸馏MD未在Library定位；本轮已直接核对英文PDF。
 
 > 「数量的初始表征＝对象档案（精确小集合）＋模拟数量（近似大集合）——两系统互补。」【转述·推断】
 >
@@ -32,7 +34,9 @@ related_skills: [cangjie-m101-bootstrapping-bridge, cangjie-m101-core-system-len
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**遮挡、容纳、碰撞、饼干选择、数词学习和子集知数者研究属于本章引用的实验材料；幼儿园教学流程、课堂分组和五步诊断等如无明确页码，属于解析稿迁移示例。不得把违背预期范式的注视时长直接等同于婴儿已形成成人式概念，须说明实验控制和推断范围。
 
 ### 案例 1：数量案例的两系统底座（1.3 写作处境·数量案例）
 - **问题**：人类数量的初始表征到底是什么？
@@ -98,13 +102,13 @@ related_skills: [cangjie-m101-bootstrapping-bridge, cangjie-m101-core-system-len
 - 非数量域的物理直觉或一般感知判断。
 - 只需教具体计算流程、无需诊断数量直觉的场合。
 
-### 作者在书中警告的失败模式
+### 研究推论边界与风险提示（解析稿归纳）
 
 - 把双系统当穷举：两案例是示范不是穷举，框架外形态未讨论（7.5误读一）。
 - 把模拟数量当"纯净数感"：其数特异性在 2017 年后遭质疑（3.1边界）。
 - 用校准式开发去教精确整数——两域教学策略不可混用（3.2对读三）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与发展认知研究争议（非作者自述）
 
 - 模拟数量系统的数特异性质疑是成文后（2017）才系统出现的（3.1边界）。
 - 本章是综述，对个体差异与病理群体（如发展性计算障碍）未展开（7.4）。
@@ -125,6 +129,7 @@ related_skills: [cangjie-m101-bootstrapping-bridge, cangjie-m101-core-system-len
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二部分、3.1数量双系统模型、6.2对象档案与模拟数量系统、1.3数量案例多处佐证）／V2 ✓（可外推到数量能力诊断、教学起点设计、动物/婴幼儿数量行为分析等书中未明说场景）／V3 ✓（"数感是两套而非一套系统""近似系统的数特异性存疑"为反直觉判断）
+- **审计状态**：已核英文原章、编者、章节作者分工及页码范围；原始蒸馏MD未定位。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（第二部分、3.1数量双系统模型、6.2对象档案与模拟数量系统、1.3数量案例多处佐证）／V2 ✓（可外推到数量能力诊断、教学起点设计、动物/婴幼儿数量行为分析等书中未明说场景）／V3 ✓（"数感是两套而非一套系统""近似系统的数特异性存疑"为反直觉判断）
 - **来源文件**：巴亚尔容&凯里《核心认知及其超越》Y.md
 - **蒸馏时间**：2026-12-18

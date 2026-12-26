@@ -2,7 +2,7 @@
 name: cangjie-m101-logic-triad-audit
 description: |
   当你面对一个关于"人如何获得某种能力/知识"的发展理论、学习方案或教育主张，想判断它是否逻辑完整、缺哪一块时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 开篇总起句（全文PDF逐字核验）；2.2核心立论第1-2条；3.1逻辑三段论框架；6.1核心论点2；6.3金句2
 tags: [theory-audit, development, learning-mechanism, necessary-conditions, explanatory-framework]
 related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-dual-case-juxtaposition, cangjie-m101-domain-split-design]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 # 逻辑三段论审计：把"先天后天之争"改写成可核对的三件清单
 
-## R — 原文 (Reading)
+## R — 来源锚点与章节性质 (Reading)
+
+**书目纠正：**本条目不是独立专著，而是第三章“Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge”，收录于Sabina M. Pauen编 *Early Childhood Development and Later Outcome*（Cambridge University Press, 2012，ISBN 9780521765503），页33—65。章节由Renée Baillargeon与Susan Carey合著，但明确分工：Part I（物理知识）由Baillargeon撰写，Part II（数量知识）由Carey撰写。解析稿中的“第2节、第四节F1—F8、第五节五步闭环、第六节实操”等为蒸馏稿内部编号，不是原书章节编号。原始蒸馏MD未在Library定位；本轮已直接核对英文PDF。
 
 > 「从逻辑上讲，任何解释都必须具有如下结构：对作为后续学习之输入的初始表征库的说明，对初始库与成人库之差异的刻画，以及对使概念发展成为可能之学习机制的刻画。」【原文·逐字核验】
 >
@@ -24,7 +26,7 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 这是一件"理论验尸工具"：任何声称解释概念/能力发展的理论，在逻辑上必须交付三件东西——**初始表征库**（学习的输入，人一开始带什么）、**新旧差异**（起点与成人终点差在哪）、**学习机制**（什么过程跨越这道差）。三件缺一，理论即不合格。
 
-它的机制是"必要条件清单化"：把价值立场之争（先天论 vs 经验论）从"你站哪边"改写成"你的清单填没填满"。缺初始库说明的是白板论者，缺学习机制说明的是宿命论者，缺差异刻画的是模糊论者。它对抗的是哲学口水战——双方各执一端，却都不交付中间件。
+它的机制是"必要条件清单化"：把价值立场之争（先天论 vs 经验论）从"你站哪边"改写成"你的清单填没填满"。若缺少初始表征库，理论可能隐含白板假设；若缺少学习机制，理论可能无法解释发展变化；若缺少新旧差异刻画，理论的解释对象就不够清楚。不能仅凭某一部分未展开，就给理论贴上固定立场标签。它对抗的是哲学口水战——双方各执一端，却都不交付中间件。
 
 作者判断极关键：**逻辑完备 ≠ 经验为真**。三段齐备只是"合格理论"的入场券，不是真理保证；初始库假设错的理论，形式上仍可三段齐备。因此审计只查"形式齐备"，不替代实证检验。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**遮挡、容纳、碰撞、饼干选择、数词学习和子集知数者研究属于本章引用的实验材料；幼儿园教学流程、课堂分组和五步诊断等如无明确页码，属于解析稿迁移示例。不得把违背预期范式的注视时长直接等同于婴儿已形成成人式概念，须说明实验控制和推断范围。
 
 ### 案例 1：把先天论—经验论两千年之争改写成清单（开篇/2.2）
 - **问题**：先天论说初始库已足够，经验论说全靠学习，双方都缺中间件，争论无法收束。
@@ -99,13 +103,13 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 - 单纯的事实记忆目标（背单词、记人名），没有表征系统层面的变化需要解释。
 - 只想快速得到结论、无暇核对三件清单的场合。
 
-### 作者在书中警告的失败模式
+### 研究推论边界与风险提示（解析稿归纳）
 
 - 误读三："逻辑三段论即充分解释"——它只是必要条件清单，不是充分理论；清单之外仍需经验验证（7.5）。
 - 用三段论掩盖初始库假设的错误：三段齐备但起点假设错，理论形式上仍成立却不真（3.1边界）。
 - 默认三段论穷尽了解释任务，忽略动机、注意、社会互动等维度（7.2前提审计）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与发展认知研究争议（非作者自述）
 
 - 三位一体清单默认穷尽解释，可能漏掉动机、社会互动（7.2）；托马塞洛的文化建构论被完全置于镜头外（7.3）。
 - 本章是立场性综述，未回应 2011 年 BBS 论战的具名批评（7.1、5.3）。
@@ -126,6 +130,7 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（开篇总起句、2.2核心立论、3.1逻辑三段论框架、6.3金句2、5.2闭环多处佐证）／V2 ✓（可外推到评审理论、审计方案、写综述等书中未明说场景）／V3 ✓（"逻辑完备不等于经验为真""把立场之争改写成清单核对"为反直觉判断）
+- **审计状态**：已核英文原章、编者、章节作者分工及页码范围；原始蒸馏MD未定位。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（开篇总起句、2.2核心立论、3.1逻辑三段论框架、6.3金句2、5.2闭环多处佐证）／V2 ✓（可外推到评审理论、审计方案、写综述等书中未明说场景）／V3 ✓（"逻辑完备不等于经验为真""把立场之争改写成清单核对"为反直觉判断）
 - **来源文件**：巴亚尔容&凯里《核心认知及其超越》Y.md
 - **蒸馏时间**：2026-12-18

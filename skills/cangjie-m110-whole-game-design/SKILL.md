@@ -2,7 +2,7 @@
 name: cangjie-m110-whole-game-design
 description: |
   当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；不适用于要素必须先行打底的零基础阶段。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
-source_book: 《为未知而教，为未来而学》 戴维·珀金斯
+source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
 source_chapter: 4.2「全局游戏（The Whole Game）」；4.2「要素病与理解病（Elementitis and Aboutitis）」；六「第二步·全局游戏选择」；9.1「全局游戏设计器」
 tags: [whole-game, elementitis, whole-task, threshold-experience, authentic-task]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
@@ -14,7 +14,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 > 「学习应从'初级版的全局游戏'开始——简化但完整的真实任务；全局游戏让学习有意义、让难点自然显形、让迁移有锚点。」【转述·推断】
 
-— 据解析文本「4.2 全局游戏」与「4.2 要素病与理解病」【转述·推断】，锚点：六第二步、9.1全局游戏设计器、续作七原则第一/二条
+— 据解析文本「4.2 全局游戏」与「4.2 要素病与理解病」【转述·推断】，锚点：六第二步、9.1全局游戏设计器、《Making Learning Whole》（2009）第一、二原则
 
 ---
 
@@ -30,17 +30,17 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：三角函数改造为"为学校音乐社调音"（六·九步案例第二步）
+### 案例 1：三角函数改造为"为学校音乐社调音"（蒸馏者构造示例，非原著案例）
 - **问题**：传统教法（定义→公式→刷题）让学生会考、考完即忘，从未见过三角函数的真实用途。
 - **方法论的使用**：把单元改为"为学校音乐社调音"——用音叉、示波软件与三角函数拟合音高波动，构成一个初级版全局游戏：真实任务、简化但完整。
 - **结论**：先玩完整游戏，难点（相位、振幅的对应）才会在真实任务中自然显形。
-- **结果**：单元测试成绩持平，但学期末迁移测验（给新周期数据建模）大幅优于对比班。
+- **结果**：本例未提供可核验的班级、测验工具或对照数据，不报告迁移成绩提升；它只展示“简化但完整的任务”如何构造。
 
-### 案例 2：全局游戏的跨域示例（4.2）
+### 案例 2：全局游戏的跨域示例（作者讨论的任务类型，具体实例为解析稿归纳）
 - **问题**：如何让要素学习获得意义锚点？
 - **方法论的使用**：用"写一封真正能寄出的信、做一次真正的小型调查、解一道真正的预算问题"替代孤立的要素操练。
 - **结论**：全局游戏让学习有意义、难点显形、迁移有锚。
-- **结果**：成为续作《为未知而教2》全局学习法七原则的第一、二条（玩全局游戏、学有意义的）。
+- **结果**：可与作者后续关于有意义学习和全局任务的讨论互相参照；不把解析稿归纳直接称为《Making Learning Whole》的逐字原则。
 
 ---
 
@@ -118,6 +118,6 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2全局游戏、4.2要素病与理解病、六第二步、9.1设计器、续作七原则多处佐证）／V2 ✓（可外推到技能训练起步、研学任务设计等9.2所列场景）／V3 ✓（"先森林后树木逆转传统顺序""要素与全局是时序非对立"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（4.2全局游戏、4.2要素病与理解病、六第二步、9.1设计器、《Making Learning Whole》（2009）第一、二原则与相关章节参照）／V2 ✓（可外推到技能训练起步、研学任务设计等9.2所列场景）／V3 ✓（"先森林后树木逆转传统顺序""要素与全局是时序非对立"为反直觉判断）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18

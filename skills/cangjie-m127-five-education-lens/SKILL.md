@@ -2,8 +2,8 @@
 name: cangjie-m127-five-education-lens
 description: |
   当你设计一个教育活动、课程或产品，想检查它是否只触动单一维度、能否让人整体成长时使用。语言信号：「只教书不育人」「活动太单薄」「有没有更全面」「德智体美劳」。适用于课程与活动设计、研学营策划、产品体验审计、自我成长盘点；不适用于单科系统训练或专项技能打磨，也不把融合误解为取消分科。英文触发：whole child / five educations integration / one activity many dimensions / holistic check.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 1.2「核心立论·五育融合论」；4.2「五育融合（Integration of Five Educations）」；6「心灵教育九步闭环·第九步五育核对」；9.1「五育核对表」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “Each child is an artist” (pp.60–67) and “Caring for the living and the beautiful” (pp.68–76); Part Two “What is primary school?” (pp.116–120), “Health, health and once again health” (pp.121–134), and “Work inspired by noble feelings” (pp.289–310). The Chinese “德智体美劳” five-education lens is a distiller’s mapping, not an exact five-part taxonomy stated by the author.
 tags: [whole-child, integration, holistic, audit, design]
 related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, cangjie-m127-study-the-child]
 ---
@@ -12,17 +12,17 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 
 ## R — 原文 (Reading)
 
-> 「德智体美劳不是五门课，而是一个人的五种呼吸——任何一个教育活动都同时触及多育：蓝天下的劳动（体+劳+美）；童话续编（智+美+德）；云雀节（美+德+体）。」【转述·推断】
+> Sukhomlynsky discusses moral, intellectual, emotional, physical and aesthetic development, while also emphasizing labor education. Mapping these themes to the Chinese “德智体美劳” framework is an analytical overlay, not a five-part taxonomy explicitly named by the author.【据2016英译本相关章节概括】
 
-— 据解析文本「4.2 五育融合」与「6 第九步五育核对」【转述·推断】，锚点：1.2五育融合论、4.2五育融合释义与边界、六第九步五育核对、9.1五育核对表
+— 依据2016英译本Part Two “What is primary school?” pp.116–120、健康、劳动和审美活动相关章节；“环节×五育”核对表为蒸馏者工具。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-苏霍姆林斯基把健康、道德、智力、美感、劳动视为一个整体——"德智体美劳不是五门课，而是一个人的五种呼吸"。五育核对表是活动之后的审计动作：这个活动同时触动了身体、道德、智力、美感、劳动中的哪几育？只触动一育的，是残缺的教育。
+Sukhomlynsky强调儿童发展包含道德、智力、情感、身体和审美等方面，并在教育实践中重视劳动。将这些内容映射为中文“德智体美劳”五育，是本卡的分析框架，不是作者明确命名的五项课程体系。整体教育应关注发展是否失衡，但单个活动可以有明确侧重，不必强行覆盖五育。
 
-机制是"一育带动全育"的设计艺术：蓝天下的劳动同时是体+劳+美，童话续编同时是智+美+德，云雀节同时是美+德+体。作者判断：和谐发展的人是教育的唯一目标；劳动不是最终目的，而是达到一系列教育目的的手段。它对抗的是"把教育切成互不相关的五门课、只考核其中一育"的割裂。
+本卡把跨领域活动归纳为“一项实践可能同时促进多个发展维度”。原著中的母亲果园、自然观察、艺术创作和劳动活动都体现了这种交织；但这不意味着每个活动必须同时覆盖所有维度，也不意味着劳动只是其他教育的工具。
 
 关键边界：融合不是取消分科——分科教学仍有其系统性价值，作者批评的是"隔离"而非"学科"，理想形态是分科学习+融合活动。这一工具可迁移到课程与活动设计、研学策划、产品体验审计、个人成长盘点：用五问检查一个安排是否只顾一隅。
 
@@ -30,17 +30,17 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：季娜的云雀节之花（六·九步闭环实操案例）
-- **问题**：一个活动如何同时成就创伤儿童多个方面。
-- **方法论的使用**：季娜在云雀节把花献给奶奶、全村见证——身体（自然劳动）×道德（爱奶奶）×智力（活数学算播种量）×美感（云雀节）×劳动（菜园）。
-- **结论**：一个活动，五育俱足，是教育的完整形态。
-- **结果**："她的心曾被战争打碎，是快乐、劳动与爱把她重新粘合。"
+### 案例 1：母亲果园（2016英译本pp.293–294）
+- **问题**：怎样让儿童在劳动中理解对父母和长辈的关爱。
+- **方法论的使用**：孩子为母亲、父亲、祖母或其他亲人种植果树，持续照料，等待开花结果并把果实送给亲人。
+- **结论**：同一项长期劳动同时包含身体活动、知识观察、审美体验和道德情感；这是本卡的多维度分析，不是原著“五育俱全”的固定判定。
+- **结果**：儿童把劳动过程体验为对亲人的关爱，并从照料和收获中获得成就感。
 
-### 案例 2：五育核对作为九步闭环的收尾（6 / 9.1）
-- **问题**：如何避免教育活动只剩知识灌输一育。
-- **方法论的使用**：每个活动后五问——触动了身体吗？道德吗？智力吗？美感吗？劳动吗？一育的触动是残缺，多育才是教育。
-- **结论**：五育核对是闭环的审计关口，驱动迭代。
-- **结果**：成为终身可用的"五育核对表"思维模型，用于教学、研学、亲子等场景。
+### 案例 2：整体教育的项目级复盘（蒸馏者工具）
+- **问题**：长期课程或教育项目可能过度集中于知识成绩，忽略健康、情感、审美或劳动经验。
+- **方法论的使用**：按中文德智体美劳维度检查整个项目的机会分布；单次活动允许有重点，不强求每项活动覆盖五育。
+- **结论**：项目层面检查发展是否失衡，比要求每个活动“五育俱全”更合理。
+- **结果**：形成课程或活动组合的反思表；该表是蒸馏者设计，不是作者规定的闭环。
 
 ---
 
@@ -72,11 +72,11 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 
 1. **写出活动全貌**：把一个活动的每个环节写清楚。
    - 完成标准：环节清单完整，含非教学环节（劳动、仪式、游戏）。
-2. **逐育打勾**：对每个环节问"触动了身体/道德/智力/美感/劳动中的哪几育"。
-   - 完成标准：产出"环节×五育"的核对表。
-   - 判停条件：若某活动只触动一育，标记为"残缺"，进入改造。
-3. **设计一育带多育**：为每个残缺环节找一个能带动其他育的接点（如让劳动承载美与德）。
-   - 完成标准：至少有一个环节实现一育带动三育以上。
+2. **检查维度分布**：在单项活动层面记录其主要目标；在课程或项目层面检查身体、道德、智力、审美和劳动等发展机会是否长期失衡。
+   - 完成标准：产出“活动/项目×发展维度”核对表。
+   - 判停条件：若整个项目长期忽略某一重要维度，再考虑调整活动组合；不因单次活动聚焦一项能力就判为残缺。
+3. **寻找合理整合点**：在适合的活动中连接劳动、观察、表达、审美或合作；不为凑数而增加无关环节。
+   - 完成标准：说明整合为何服务于活动目标。
 4. **保留分科系统**：确认融合活动之外，分科系统训练未被取消。
    - 完成标准：产出"分科学习+融合活动"的双栏安排。
 5. **闭环迭代**：把核对结果反馈到下一次活动设计。
@@ -88,17 +88,17 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 
 ### 不要在以下情况使用此 skill
 
-- 单科系统训练或专项技能打磨——本就应聚焦一育。
+- 单科系统训练或专项技能打磨——可合理聚焦明确目标，不必强行套用全维度核对。
 - 时间极短、目标单一的微型任务。
 - 强行凑五育会导致活动臃肿、失去焦点时。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 把五育做成五门互不相干的课——批评的是"隔离"不是"学科"。
-- 只触动一育的残缺教育，却误以为完成了育人。
+- 项目长期只关注单一成绩指标，却忽略儿童其他重要发展需要。
 - 融合沦为拼盘，一育都没真正触动。
 
-### 作者的盲点 / 时代局限
+### 证据边界与适用限制（分析者评注）
 
 - 五育融合的表述带苏联集体主义时代色彩，需剔除规训回响。
 - 未及当代分科考核与升学压力下的落地困难。
@@ -118,6 +118,12 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2五育融合论、4.2五育融合释义与边界、六第九步、9.1五育核对表多处佐证）／V2 ✓（可外推到研学策划、产品体验审计、个人成长盘点等书中未明说场景）／V3 ✓（"一育带动全育""只触动一育是残缺教育"为反直觉判断）
-- **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
+- **来源核验状态**：原著“What is primary school?”及健康、审美、劳动相关章节支持整体发展和多维教育实践；中文“德智体美劳”五分法、“环节×五育”表和每项活动必须覆盖多育的要求均为蒸馏者映射，其中“每项活动五育俱全”已纠正。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏稿未在资料库定位；本轮以2016年Alan Cockerill英译本（据2012年俄文修订版）核对。原始中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。

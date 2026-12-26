@@ -2,7 +2,7 @@
 name: cangjie-m88-hebbian-coactivation
 description: |
   当你要设计复习、练习或培训，想让"反复同时被激活的内容"彼此巩固、形成联结时使用。语言信号：「怎么记得牢」「间隔复习有没有用」「为什么一起学的容易想起来」「共激活/同时呈现」。适用于学习设计、间隔与交错练习、教学设计、技能训练编排；不适用于需要一次性理解的孤立事实或强调因果时序的场景。英文触发：Hebbian learning / co-activation / fire together wire together / spaced practice.
-source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 第4章「突触可塑性假设」pp.61–66；2.2「核心立论1」；3.3「实操方法论其一」；6.3「原文金句1、3」
 tags: [hebbian, coactivation, learning-design, plasticity, spaced-practice]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit]
@@ -10,9 +10,11 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, 
 
 # 共激活学习设计：反复同时被激活的，会联结在一起
 
-## R — 原文 (Reading)
+## R — 来源锚点与文本状态 (Reading)
 
-> 「When an axon of cell A is near enough to excite a cell B and repeatedly or persistently takes part in firing it, some growth process or metabolic change takes place … such that A's efficiency … is increased.」【原文·短句·逐字核验 p.62】
+**版本状态：**理论底本为Hebb, *The Organization of Behavior: A Neuropsychological Theory*（1949，John Wiley & Sons）。本组尚未确认所用中文译本/翻译稿版本，原始蒸馏MD未在Library定位。解析稿中的“2.2、3.1、3.3、4.1—4.3、5.3、6.1、6.3、7.5、8.3”等均为蒸馏稿内部编号，不是原著章节编号；原著引文须以1949英文版页码逐条核验。
+
+> 「When an axon of cell A is near enough to excite a cell B and repeatedly or persistently takes part in firing it, some growth process or metabolic change takes place … such that A's efficiency … is increased.」【英文原文引文；页码按1949版待复核】
 
 — 据解析文本「第4章 p.62」与「6.3 原文金句1、3」【原文·短句·逐字核验】，锚点：2.2核心立论1、3.3其一、6.1论点1
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, 
 
 赫布的突触假设把联想主义"联结"翻译成神经语言：当细胞 A 反复或持续参与激发细胞 B，二者的联结效率就提高——共激活驱动可塑性。学习由此被重新定义为"重复共激活塑造表征"，这是全书的第一性原理。
 
-机制是**共时 + 重复 → 效率增强**：两个心理事件若反复同时发生，它们之间的联结就被强化。3.3 把这条原理直接落成学习设计的杠杆——间隔复习、交错练习的本质，就是策划"共激活时刻"：让目标内容在不同时间反复被激活，让相关线索与内容同时呈现。它对抗的是"一次讲完就会"的错觉——没有被反复共激活的联结不会牢固。
+机制是**突触前参与激发 + 重复/持续 + 特定方向性 → 假设的突触效率变化**：Hebb的原始假设强调突触前细胞A反复或持续参与激发突触后细胞B，并使A激发B的效率提高；单纯两个心理事件同时出现，不足以推出特定神经连接必然增强。3.3 把这条原理直接落成学习设计的杠杆——间隔复习和交错练习可以作为学习设计策略，但其效果涉及提取练习、间隔效应、干扰和任务特征，不能简单还原为Hebb突触规则：让目标内容在不同时间反复被激活，让相关线索与内容同时呈现。它对抗的是"一次讲完就会"的错觉——没有被反复共激活的联结不会牢固。
 
 要注意赫布本人的表述比流行口号严谨：他写的是"参与激发（takes part in firing）"，暗含因果方向，而非笼统的"一起放电"（见 `cangjie-m88-falsifiability-audit`）。而且裸赫布规则只增强不减弱、会导致权重发散，需 Milner 1957、BCM 1982 等后继理论补全——这是使用时必须记住的理论边界。
 
@@ -30,7 +32,9 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, 
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**拉什利、先天白内障和神经生理研究等须按原著与独立文献分别标注；间隔复习、睡眠安排、教学编排和五步理论建构等是解析稿迁移或后续研究，不是Hebb在1949年书中验证的教学案例。
 
 ### 案例 1：间隔复习与交错练习（3.3 实操方法论其一）
 - **问题**：怎样安排复习才真正有效？
@@ -38,11 +42,11 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, 
 - **结论**：学习设计的杠杆是控制共激活的时间结构。
 - **结果**：给出"重复 + 共时"两条可执行的设计原则。
 
-### 案例 2：LTP 对突触假设的兑现（1.3 接受史 / 5.3）
+### 案例 2：LTP 与突触可塑性假设的关联（后续研究）
 - **问题**：这个 1949 年的假设是真的吗？
-- **方法论的使用**：1973 年 Bliss 与 Lømo 发现长时程增强（LTP），为"共激活增强突触效率"提供生理证据。
+- **方法论的使用**：Bliss 与 Lømo 的1973年研究报告海马长时程增强（LTP），为活动依赖的突触可塑性提供了重要后续证据；它与Hebb假设相关，但不能单独证明原假设的全部细节。
 - **结论**：假设极小、可证伪、后果极大，是神经科学史上被验证得最戏剧化的预测之一。
-- **结果**：本书地位自此不可动摇，共激活原理获得实证地基。
+- **结果**：它构成与Hebb假设相容的后续证据线索，不能将其简化为教学间隔练习已由LTP直接证明。
 
 ---
 
@@ -96,12 +100,12 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, 
 - 强调精确因果时序的场景——赫布原始表述暗含时序，流行口号会误导。
 - 会导致错误联结强化的场合（如反复共现的偏见）。
 
-### 作者在书中警告的失败模式
+### 理论边界与误用风险（解析稿归纳）
 
 - 裸用赫布规则只增强不减弱，网络权重无界增长、不稳定（7.1，Milner 1957 修补）。
 - 把"一起放电一起连接"当赫布原话——那是 Shatz 1992 的口号（7.5 纠偏）。
 
-### 作者的盲点 / 时代局限
+### 后续研究与蒸馏者评注（非作者自述）
 
 - 只规定了增强，未规定减弱与归一化，需 BCM 等后继理论补全（3.1）。
 - STDP（1997–98）以"谁先谁后"的因果精度超出赫布定义（7.1）。
@@ -121,6 +125,7 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章 p.62、6.3金句1/3、2.2立论1、3.3其一多处佐证）／V2 ✓（可外推到词汇、培训、品牌记忆等书中未明说场景）／V3 ✓（"只增强不减弱会失控""原文是参与激发而非一起放电"为反直觉判断）
+- **审计状态**：英文原著书目已核；实际中文底本、原始蒸馏MD及逐页引文核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（第4章 p.62、6.3金句1/3、2.2立论1、3.3其一多处佐证）／V2 ✓（可外推到词汇、培训、品牌记忆等书中未明说场景）／V3 ✓（"只增强不减弱会失控""原文是参与激发而非一起放电"为反直觉判断）
 - **来源文件**：唐纳德·奥尔丁·赫布《行为的组织》Y.md
 - **蒸馏时间**：2026-12-18

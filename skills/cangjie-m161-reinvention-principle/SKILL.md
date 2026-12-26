@@ -2,8 +2,8 @@
 name: cangjie-m161-reinvention-principle
 description: |
   当你想直接告诉对方答案、代他做好、或纠结"讲明白"与"让他自己想出来"之间如何取舍时使用。语言信号：「我直接告诉你吧」「讲了他还是不会自己做」「要不要手把手教」「怎么让他真正理解」。适用于亲子陪伴、带团队、教学、知识产品设计；不适用于时间极紧必须直接交付答案、或对方已具备结构只需示范标准动作的场合。英文触发：reinvention / construct yourself / guided discovery / don't tell the answer / active learning.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 4.2"活动教学法与再发明（Active Method & Reinvention）"；1.4终极命题；9.1"建构优先模型"与"再发明过滤器"；7.2核心短句
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The “reinvention” teaching protocol is a distiller's translation of active construction principles, not a verbatim Piaget procedure.
 tags: [reinvention, active-learning, construction, guidance, autonomy]
 related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-action-symbol-ladder, cangjie-m161-image-vs-operation]
 ---
@@ -20,21 +20,20 @@ related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibri
 
 ## I — 方法论骨架 (Interpretation)
 
-再发明原则把"理解"重新定义为一件只能由学习者自己完成的事：真正的理解是儿童亲手"再发明"（re-invention）的产物，任何由外部灌入的结论都只是言语的幻影。它的根据不是人道主义直觉，而是发生学机制——运算结构只能在主体自身的操作中生成，无法从外面安装。
+“再发明”强调学习者必须主动重建知识关系，不能把复述教师结论等同于理解。它不意味着外部讲解、示范或指导都无效；这些支持可以提供材料和问题，但不能替代学习者自己的操作与解释。
 
-它对抗的是成人最自然的好意："我来告诉你，省得你绕弯。"解析文本一针见血：每当成人过早给出儿童本可发现的东西，就剥夺了他完整理解的机会。代价不是效率，而是理解本身的缺席——对方会复述，却不会迁移。
+它提醒教师避免过早替学习者完成全部推理；但何时讲解、何时让学习者探索，应由目标、先备知识、任务难度和错误成本决定。不能把“讲解”一概判为剥夺理解。
 
-但再发明绝不等于放任。教师职责反而更重：设计环境、提供冲突性经验、把儿童置于"必须自己操作、试错、反思"的情境中。这是一条"高设计含量"的原则，其落地瓶颈正是高成本与高师资要求。可迁移到任何"你在教、对方要真会"的场景——带团队、做产品引导、写教程。
+再发明不等于放任。教师可以设计环境、提供材料、示范关键操作并提出问题；核心是保留学习者主动协调和解释的机会。具体成本与效果需要按教学情境评估。可迁移到任何"你在教、对方要真会"的场景——带团队、做产品引导、写教程。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与教学迁移示例
 
-### 论点示例：活动教学法的理论根据（解析稿概括，非原著实验案例）
-- **问题**：20世纪初"活动教学法"多出于人道主义直觉，缺乏科学支撑。
-- **方法论的使用**：皮亚杰以发生认识论论证主体活动在认知建构中的作用；“科学地基”“力学必然”等措辞是解析稿的强化概括，不能视为实验已证明的普遍因果定律。
-- **结论**：教育科学由此获得区别于一般教学技艺的独立研究对象。
-- **结果**：为探究学习、项目化学习奠定元理论基础。
+### 论点示例：主动建构与教学支持（原著观点的解析稿概括）
+- **问题**：教师讲解与学习者主动建构之间如何分工？
+- **方法论的使用**：把知识关系的重建交给学习者，同时由教师提供问题、材料、反馈和必要示范。
+- **结论边界**：这是对原著教育原则的当代解释；“活动教学法缺乏科学支撑”等历史判断不在本例中作定论。
 
 ### 示例 2：分数概念中的亲手折剪（蒸馏者构造示例）
 - **问题**：直接讲 1/2 > 1/3，学生背下结论却不会判断。

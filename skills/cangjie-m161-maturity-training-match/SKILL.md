@@ -2,8 +2,8 @@
 name: cangjie-m161-maturity-training-match
 description: |
   当你想提前灌输超纲内容、或纠结"该等一等还是现在就教"、担心拔苗助长时使用。语言信号：「能不能提前教」「这么小能学会吗」「教了那么多怎么没用」「要不要等他长大点」。适用于课程难度定档、超前训练评估、教学时机决策、教材编排；不适用于成熟结构已具备、只需正常练习巩固的场合，也不作为消极等待的借口。英文触发：maturity vs training / readiness / teach ahead of development / pacing instruction / stage matching.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 4.2"认知成熟与训练（Maturity vs. Training）"；六.第三步"阶段匹配（Match）"；7.1论点六；2.2"认知成熟与训练"命题
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180; Part I, Chapters 1–8, pp.5–123, for the historical discussion of education and teaching since 1935. Exact age/teaching thresholds are not established by the bibliographic record alone.
 tags: [readiness, stage-matching, pacing, over-acceleration, timing]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attribution, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle]
 ---
@@ -20,15 +20,15 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attr
 
 ## I — 方法论骨架 (Interpretation)
 
-成熟—训练匹配处理的是教育中最敏感的时机问题：教学应该超前于发展、跟随后者，还是等待后者？皮亚杰的核心判断是——训练的效果受运算结构制约。结构未到，训练只制造言语模仿的记忆；结构一到，教学事半功倍。教学的艺术因而是"等待与点燃"的结合，而非单向加码。
+成熟—训练匹配讨论的是发展条件、任务要求与教学支持之间的关系。Piaget的研究提示既有运算结构会影响某些任务的学习表现，但不能据此断言结构形成前的训练一概只产生模仿，或结构形成后教学必然事半功倍。
 
-这一步明确对抗两种极端：其一是拔苗助长式超前灌输，以为多讲几遍就能把结构"安装"进头脑；其二是把"发展先于教学"误读为消极等待——解析文本特别划界：教育可以通过提供丰富经验与合作情境"催化"结构成熟，关键在时机而非不作为。下篇还承认"教学走在发展前面"的可能性与限度，当代共识倾向"阶段提供可能，教学塑造现实"。
+这项原则反对两种未经检验的处方：仅靠重复讲解期待结构自动形成，或仅凭年龄阶段决定一概等待。教学可提供经验、问题和合作支持，但其效果须用具体任务表现评估；“催化结构成熟”是解释性说法，不应当作已证实的普遍因果。
 
-可迁移性极强：任何培训排期、课程定档、"要不要提前教"的决策，都可用这把尺——先诊断结构是否支撑，再决定投放深度；若必须超前，就要先用活动与合作把结构催熟，而不是硬讲。
+迁移到课程和培训时，应先明确目标任务、先备知识、语言负荷和支持条件，再比较不同教学方案；不要把儿童发展阶段直接套用于成人培训或组织能力判断。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著教育原则与蒸馏者案例
 
 ### 示例 1：守恒任务与教学时机（解析稿应用示例，非已核原著教学实录）
 - **问题**：在守恒结构形成前教运算，儿童是否真能学会？

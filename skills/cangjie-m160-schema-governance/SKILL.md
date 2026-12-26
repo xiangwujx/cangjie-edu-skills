@@ -2,17 +2,17 @@
 name: cangjie-m160-schema-governance
 description: |
   当你"学不动/吸收不了"新知识、想诊断是同化还是顺应不足、或想规划一轮深度学习要改造哪些旧观念时使用。语言信号：「学不进去」「听了就忘」「旧观念死活不改」「该更新认知了」。适用于学习规划、知识管理、认知更新、个人成长复盘；不适用于无需改造既有结构的纯增量记背。英文触发：schema / assimilation / accommodation / unlearn / cognitive restructuring.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.2核心立论④；3.3机制框架（图式/同化/顺应）；5.2核心概念表「图式/同化/平衡化」；7.1模型五（图式治理模型）；7.2⑤图式治理→学习规划；7.4「图式讣告」
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter I (psychological genesis and formation of knowledge). The Chinese 1981 translators render schema as “格局” and operation as “运演”; this Skill uses the more common modern terms “图式/运算” and must identify them as terminology choices. Exact original page mapping not yet verified.
 tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
 
-# 图式治理：同化是消费，顺应是生产
+# 图式治理：区分同化与顺应
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「学习的上限由图式的改造能力设定：同化是消费，顺应是生产——真正的学习发生在生产端。」【转述·推断】（据7.1模型五概括，为解析文本的凝练表述）
+> 「同化是既有图式对新经验的吸收，顺应是主体对图式的调整；两者是适应过程的不同功能，不宜简化为消费与生产的二分。」【蒸馏者概括】
 
 — 据解析文本「7.1 模型五·图式治理模型」与「3.3 机制框架」【转述·推断】，锚点：2.2论点④、3.3、5.2图式/同化、7.2⑤、7.4图式讣告
 
@@ -22,21 +22,20 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 皮亚杰把认知单元定为图式——可重复的动作结构，从吮吸到逻辑运算皆然。适应有两个功能面：同化以既有图式吸收新对象，顺应以对象改造图式。只同化=认知僵硬（教条），只顺应=环境奴隶；二者缺一不可。
 
-机制是"改造能力设上限"：新知识的吸收速度以既有图式的改造能力为上限——焦虑于"学不动"时，先问图式是否正在顺应。图式治理把学习从"信息搬运"改写为"结构改造"：同化是把新东西塞进旧框（消费），顺应是改造旧框本身（生产），真正的学习发生在生产端。
+机制是：既有图式影响新经验如何被理解；经验与图式不协调时，主体可能调整图式。把“改造能力设上限”当作经验定律过强，应作为待检验的诊断假设。“同化=消费、顺应=生产”是蒸馏者比喻，不是Piaget原著术语。
 
-判断是：每个学习周期应以"本次必须改造的既有图式"立项——明确哪些旧观念将因新知识而死亡。可迁移到学习规划、知识管理、认知更新、组织心智转变。
+判断是：每个学习周期先判断是同化扩展还是需要顺应调整；不预设每次学习都必须有旧观念“死亡”。迁移到知识管理或组织转型时须标注为类比。
 
 关键边界：改造承诺易过度规划，需保留无目标的探索配额（7.2⑤）；死亡的旧观念需"哀悼"，否则会以防御形式存续——这是发生学对"忘却"的洞见。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
-### 案例 1：学习的上限由图式改造能力设定（3.3 / 5.2）
-- **问题**：为什么"学不动"——是内容太难还是方法不对？
-- **方法论的使用**：区分同化（既有图式吸收对象）与顺应（对象改造图式），把"学不动"重新诊断为"顺应成本被低估"。
-- **结论**：新知识的吸收速度以既有图式的改造能力为上限。
-- **结果**：把模糊的学习焦虑，转成可定位的图式改造问题。
+### 案例 1：同化与顺应的诊断（原著理论概括）
+- **问题**：学习者遇到新知识时，为什么有时能直接纳入已有理解，有时却需要调整原有解释？
+- **方法论的使用**：区分同化与顺应，并检查新经验是否与既有图式协调。
+- **结论边界**：不能仅凭“学不动”断定顺应成本过高；还需检查先备知识、任务难度、语言表达和教学支持。
 
 ### 案例 2：图式讣告（7.4 落地清单）
 - **问题**：旧观念嘴上放弃了，实际仍以防御形式存续。
@@ -66,7 +65,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m160-conflict-design` 的区别：图式治理管"哪些旧图式要改造"的规划与诊断，冲突设计是促成改造的强介入手段——一个定对象，一个给催化。
-- 与 `cangjie-m160-equilibration-engine` 的区别：图式治理聚焦图式这个单元的消费/生产，平衡化引擎聚焦改造背后的动力——一个管单元，一个管引擎。
+- 与 `cangjie-m160-equilibration-engine` 的区别：图式治理聚焦同化与顺应的结构调整，平衡化引擎聚焦这些调整如何协调并形成新的平衡。
 
 ---
 
@@ -94,12 +93,12 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 - 改造承诺会过度规划、挤压必要探索的场合。
 - 旧图式仍有效、只是需要更多例证的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 只同化不顺应——把一切新东西塞进旧框，认知僵硬（3.3）。
 - 把深度学习做成过度规划，忘掉"死亡需哀悼"的防御机制（7.2⑤）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 图式的神经实现不明，当代仍无公认的图式神经基础（5.2）。
 - 同化与顺应的比例无法先验确定——平衡化的量化难题由此而来（5.2）。
@@ -119,6 +118,6 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2论点④、3.3、5.2图式/同化、7.1模型五、7.2⑤、7.4图式讣告多处佐证）／V2 ✓（可外推到团队心智转变、知识管理等书中未逐一展开场景）／V3 ✓（"同化是消费顺应是生产、学不动先问图式是否在顺应"为反直觉判据）
+- **三重验证**：V1：1981中文译本译者说明将schema译为“格局”、operation译为“运演”；本Skill采用“图式/运算”时须标明术语选择。／V2：知识管理与组织转型属于蒸馏者类比。／V3：区分同化与顺应，有助于判断是否需要结构调整。
 - **来源文件**：让·皮亚杰《发生认识论原理》Y.md
 - **蒸馏时间**：2026-12-18

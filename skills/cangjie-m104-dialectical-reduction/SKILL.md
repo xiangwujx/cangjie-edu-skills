@@ -2,15 +2,17 @@
 name: cangjie-m104-dialectical-reduction
 description: |
   当你面对一个模糊的学习/协作问题（如"学生不发言""学习不好"），想判断它到底出在个人认知、互动、制度还是文化层，或想避免用单一原因草率解释时使用。语言信号：「问题到底出在哪一层」「他是不想还是不会」「沉默是不是就是不努力」「只看分数够不够」。适用于学习困难诊断、课堂/组织问题归因、研究问题定位；不适用于已经明确单一层次、需要立即执行的问题。英文触发：dialectical reduction / multi-level analysis / levels of analysis / competing explanations / units of analysis.
-source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_chapter: 2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链
+source_book: Frank Fischer, Susan R. Goldman, Cindy E. Hmelo-Silver and Peter Reimann, "Introduction: Evolution of Research in the Learning Sciences," in International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594), pp. 1–8; "dialectical reductionism" is the editors’ tentative phrase, not a formal standalone method
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链
 tags: [multi-level, diagnosis, reduction, competing-explanations, systems]
 related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budget, cangjie-m104-shared-regulation, cangjie-m104-scaffolding-fading]
 ---
 
-# 辩证还原：把问题拆层，但别把层当答案
+# 辩证式还原论：把问题拆层，但别把层当答案
 
-## R — 原文 (Reading)
+## R — 来源锚点与编著性质 (Reading)
+
+**版本线索：**本组对应Frank Fischer、Cindy E. Hmelo-Silver、Susan R. Goldman、Peter Reimann主编的 *International Handbook of the Learning Sciences*（Routledge, 2018，ISBN 9781138831763）。这是多作者研究手册，各章作者不同，不能将所有理论归给四位编者。原始蒸馏MD未在Library定位；解析稿中的“第4章F2、六步循环、四齿轮、证据链预算、辩证还原”等须区分原章概念与蒸馏者综合。AIR框架、DBR、共享调节等有各自独立的理论来源，须追溯到具体作者与原始论文。
 
 > 「为解释学习，必须把它分解为成分及其协调；但低层过程只有放回高层活动才获得意义。还原是分析步骤，不是最终本体论。」【转述·推断】
 
@@ -20,7 +22,7 @@ related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budge
 
 ## I — 方法论骨架 (Interpretation)
 
-导论提出一种"辩证还原"的解释策略：为解释学习，必须把多层系统分解为成分及其协调；但低层过程只有放回高层活动才获得意义——抬手可以是舞蹈也可以是指挥交通，单看肌肉无法决定其意义。因此还原是分析步骤，不是最终本体论。
+导论作者暂称一种"辩证还原论"（dialectical reductionism），并特别说明这是“for lack of a better word”的暂定说法；本卡把它作为跨层解释的分析取向，不将其包装成已定型的独立方法：为解释学习，必须把多层系统分解为成分及其协调；但低层过程只有放回高层活动才获得意义——抬手可以是舞蹈也可以是指挥交通，单看肌肉无法决定其意义。因此还原是分析步骤，不是最终本体论。
 
 它同时拒绝两种捷径：一是"脑区或点击流就是学习"的向上冒名，二是"文化情境太复杂所以机制分析无效"的向下封闭。正确做法是让分析在层次间往返：用高层实践规定低层指标的意义，再用低层过程解释高层表现如何生成。多层模型不是把所有变量塞进回归，而是明确跨层推断规则。
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budge
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节研究与解析稿迁移示例 (Past Application)
+
+**案例状态：**WallCology、协作探究、设计型研究和调节学习案例应标注具体章节作者、研究场景与证据；四齿轮循环、LEARN五步、证据链预算和辩证还原等若未见于原章，均为蒸馏者工具，不得作为手册编者的正式模型。
 
 ### 案例 1：协作平台沉默的多层解释（2.3 假设案例）
 - **问题**：学生在协作平台上很少发言，是参与低还是别的？
@@ -94,13 +98,13 @@ related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budge
 - 无法承担多层数据成本、只需快速处置的场合。
 - 纯技术故障等与"学习机制"无关的问题。
 
-### 作者在书中警告的失败模式
+### 研究边界与风险提示（各章作者观点/解析稿归纳须区分）
 
 - "脑区/点击流就是学习"的向上冒名，或"情境太复杂无法分析"的向下封闭（2.3）。
 - 多层模型退化为层次清单，或把某一层数据重新当作全部解释（5.5）。
 - 为"看起来科学"无限扩张测量，新增数据却不改变任何行动（2.3）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与学习科学争议（非编者自述）
 
 - 导论承认：现有工具尚不能研究超过少数几个多层系统之间的无损连接（5.5）。
 - 跨层连接缺乏统一低成本的整合规则，这是全书最脆弱处（5.5）。
@@ -121,6 +125,7 @@ related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budge
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.3辩证还原、5.1框架一、导论pp.1—2、6.1论点1、2.2推断链多处佐证）／V2 ✓（可外推到组织问题归因、方案变形诊断等书中未明说场景）／V3 ✓（"还原是分析步骤非本体论、沉默不等于不努力"为反直觉判断）
+- **审计状态**：手册书目与编者信息已核；具体章节作者、原始蒸馏MD及逐页引文仍需核验。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（2.3辩证还原、5.1框架一、导论pp.1—2、6.1论点1、2.2推断链多处佐证）／V2 ✓（可外推到组织问题归因、方案变形诊断等书中未明说场景）／V3 ✓（"还原是分析步骤非本体论、沉默不等于不努力"为反直觉判断）
 - **来源文件**：弗兰克·费舍尔等《国际学习科学手册》.md
 - **蒸馏时间**：2026-12-18

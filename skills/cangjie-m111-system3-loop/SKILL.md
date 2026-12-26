@@ -2,17 +2,17 @@
 name: cangjie-m111-system3-loop
 description: |
   当你写作、编程、研究或决策时，卡在"既要想又要想得对"、直觉和逻辑互相打架，或想让模糊猜想被反复校正变清晰时使用。语言信号：「想不出又不敢乱写」「直觉告诉我这样但说不清」「怎么让想法越来越准」。适用于写作、编程、研究、决策、任何深度思考；不适用于高度陌生领域（直觉一开始不可靠）或只需一次性给出答案的场景。英文触发：system 3 / intuition and logic loop / refine by checking / metacognitive correction / spiral refinement.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition. Related comparison: Daniel Kahneman’s System 1/System 2 framework; “System 3” here is Bessis’s conceptual extension, not Kahneman’s model
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程
 tags: [system3, metacognition, intuition, logic, spiral]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-anchor, cangjie-m111-writing-as-thinking]
 ---
 
-# 系统 3 螺旋校正：让直觉出稿、逻辑审校、再回写直觉
+# 系统3式螺旋校正：贝西提出的元认知实践
 
 ## R — 原文 (Reading)
 
-> 「在系统1（快直觉）与系统2（慢逻辑）之上，存在'系统3'——有意识地训练直觉、让直觉与逻辑彼此校正、螺旋上升的元认知实践。」【转述·推断】
+> 「贝西提出一种可称为‘系统3’的元认知实践：有意识地训练直觉，并让直觉与逻辑相互校正。」【转述·推断；不是卡尼曼双系统理论的正式扩展】
 
 — 据解析文本「四.1 M2系统3螺旋校正模型」与「二.1系统3主张」【转述·推断】，锚点：三.2费曼论点F4、六.1底层框架F3、五.3五步流程③④⑤
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-an
 
 ## I — 方法论骨架 (Interpretation)
 
-系统 3 是贝西最具原创性的概念：在卡尼曼的系统1（快直觉）、系统2（慢逻辑）之上，增加一个"教练"——有意识地让直觉与逻辑互相校正。它打破"直觉 vs 理性"的二元对立：二者不是竞争，而是通过刻意练习达成动态平衡。
+贝西提出“系统3”作为一种有意识训练直觉、并让直觉与逻辑相互校正的概念性扩展。它不是卡尼曼双系统理论中的正式第三系统，也不是已经获得认知科学共识的独立心理机制。它打破"直觉 vs 理性"的二元对立：二者不是竞争，而是通过刻意练习达成动态平衡。
 
 机制是一条螺旋：直觉提出猜想 → 逻辑检验与逼问 → 修正后的直觉更准确 → 再猜想。关键操作原则是四.3原则2"直觉先出稿，逻辑后审"——不允许"既要想又要想得对"同时发生，因为同时做会互相抑制。它对抗的是"一边想一边批判，结果什么也没产出"的瘫痪。
 
@@ -30,17 +30,17 @@ related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-an
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：五步流程中的直觉—审校—回写（五.3）
+### 案例 1：五步流程中的直觉—审校—回写（解析稿操作化示例，非原著固定流程）
 - **问题**：如何把数学家的思维过程落成可执行流程。
 - **方法论的使用**：③直觉出稿（快速给猜想）→④逻辑与写作审校（逐条检查）→⑤螺旋复盘（把修正后的理解回写进直觉）。
 - **结论**：修正必须回写进直觉，否则下次仍从旧直觉出发。
 - **结果**：检验信号是"再遇同类问题更快"，失效条件是"无反馈渠道"。
 
-### 案例 2：写作中的研究与实验之差（三.2费曼论点F7、四.1 M6）
+### 案例 2：写作中的研究与实验之差（费曼相关论点的跨作者参照，非贝西原著案例）
 - **问题**：研究数学时写数学，与实验科学事后写报告有何不同。
 - **方法论的使用**：让写作参与思考而非记录结果——写的过程逼出逻辑校验。
 - **结论**：写作是系统3螺旋里"逻辑审校"一环的载体。
-- **结果**：支撑"写作即理解"命题，并成为可迁移到写作/编程的支点。
+- **结果**：作为跨作者参照，说明写作可能参与推理；不把该论点归为贝西原著的独立证据。
 
 ---
 
@@ -116,6 +116,6 @@ related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-an
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M2、二.1系统3主张、三.2 F4、六.1 F3、五.3五步多处佐证）／V2 ✓（可外推到写作、编程、研究、决策）／V3 ✓（"直觉先出稿逻辑后审""系统3为原创扩展"为反直觉且需审慎的判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M2、二.1系统3主张、三.2 F4、六.1 F3、五.3五步多处佐证）／V2 ✓（可外推到写作、编程、研究、决策）／V3 ✓（"直觉先出稿逻辑后审""“系统3”是作者提出的概念性扩展，而非已确立的心理学模型"为反直觉且需审慎的判断）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18

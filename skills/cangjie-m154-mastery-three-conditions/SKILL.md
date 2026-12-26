@@ -2,19 +2,19 @@
 name: cangjie-m154-mastery-three-conditions
 description: |
   当学生"会做题却不会用"、技能教学停留在零散步骤，或你想设计一门"学了就能用"的课程时使用。语言信号：「会做题不会用」「惰性知识」「只教零件」「什么时候用」「学了用不上」。适用于技能教学、课程设计、 transferring 到真实场景、避免碎片化教学；不适用于纯理论理解类内容（无适用条件可练）。英文触发：mastery learning / component skills / integration practice / conditional knowledge / inert knowledge。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第四章（原理四）；第二节原理四分条；第五节论点四／核心概念表「成分技能与条件性知识」／金句表第四章（A级）；第四节五步流程②织
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 4, “How Do Students Develop Mastery?” pp.91–120; Figure 4.1 “Elements of Mastery” p.96 and Figure 4.2 “Stages in the Development of Mastery” p.97. The four-stage novice-to-expert trajectory is attributed in the book to Sprague and Stuart (2000), not Gagné. Chinese 2012 page mapping has not been verified.
 tags: [mastery, component-skills, integration, conditional-knowledge, inert-knowledge]
 related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-self-regulated-handover]
 ---
 
 # 精熟三条件：零件＋组装＋说明书
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
-> 「（为了精熟水平）学生必须获得相关成分技能，通过练习整合这些技能，并且知道何时运用所学的技能。」【原文】
+> 「（为了精熟水平）学生必须获得相关成分技能，通过练习整合这些技能，并且知道何时运用所学的技能。」【蒸馏者概括】
 
-— 据解析文本「第五节 原文金句·第四章」与「第二节 原理四」【原文】，锚点：第四章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点四、核心概念表「成分技能与条件性知识」、第四节五步②织
+— 据解析文本「第五节 原文金句·第四章」与「第二节 原理四」【蒸馏者概括】，锚点：第四章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点四、核心概念表「成分技能与条件性知识」、第四节五步②织
 
 ---
 
@@ -24,11 +24,11 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 机制是三环缺一不可：只教成分不教整合，是"碎尸万段式教学"；教了整合不教适用条件，知识就"惰性"——考卷上会做，现实中不用。它对抗的是"把复杂技能拆成步骤讲完就算教了"的碎片化惯性，也对抗"练熟了自然会迁移"的天真假设。
 
-落地要点来自加涅学习层级与迁移理论：拆出可教可练的成分→设计整合练习→显性化"何时何地用"的条件性知识。这与结构织网（原理二）衔接——知识先成网，技能再练到自动化并能辨别时机。
+落地要点直接来自本书原理四的三项要求：拆出可教可练的成分技能、设计整合练习、显性化何时何地运用的条件性知识。书中另引Sprague与Stuart（2000）的四阶段精熟发展模型；若另用Gagné的学习层级或迁移理论，须作为外部框架单独引用，不能混成作者原模型。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著原则与蒸馏者教学设计示例
 
 ### 案例 1："惰性知识"诊断（第五节论点四／核心概念表）
 - **问题**：学生会做题却不会在真实情境中运用。
@@ -39,7 +39,7 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 ### 案例 2：第四章原理句的教学转化（第二节原理四／第五节金句表）
 - **问题**：复杂技能难以一次教会。
 - **方法论的使用**：把技能拆解为可教可练的成分，设计整合练习串成整体，并明确各技能适用条件。
-- **结论**：精熟是三条件的乘积而非单点突破。
+- **结论边界**：三条件共同支持精熟发展；“乘积”是蒸馏者的强调，不是原著的数学模型。
 - **结果**：形成"拆零件→练组装→给说明书"的可复用技能教学设计范式。
 
 ---
@@ -93,13 +93,13 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 - 高度开放的创造性任务——无标准成分可拆。
 - 成分之间强耦合、无法分离的技能。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 只教成分不教整合——碎尸万段式教学。
 - 教了整合不教适用条件——制造惰性知识。
 - 以为练熟就会迁移——忽略条件性知识的显性教学。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 七原理被处理为并列清单，未给各原理的杠杆率排序算法。
 - 案例以大学技能型课堂为主，向其他学段转译需读者自行完成。

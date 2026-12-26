@@ -2,8 +2,8 @@
 name: cangjie-m63-decision-trace
 description: |
   当你在信息冲突、价值不确定的情境下必须"此刻决定信什么、先做什么"，并想让判断可复盘、可校准时使用。语言信号：「到底该信哪个」「两难怎么决策」「事后总后悔判断失误」。适用于信息素养、危机决策、投资判断、政策取舍、个人成长复盘；不适用于有明确标准答案的确定性计算。英文触发：decision is learning / judgment under uncertainty / decision journal / calibration / trace.
-source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第二节一「核心立论其六·决策本身就是学习」；第三节一「模型五决策即学习」；第四节二「动作五留痕」；第二节二「知与未知的分界」
+source_book: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9; first posted on eLearnspace, December 12, 2004.
+source_chapter: “Connectivism,” journal pp.7–8, especially principle 8: decision-making is itself a learning process and occurs against shifting foundations. Decision journaling, recording reasons, and later calibration are distiller-created tools.
 tags: [decision, uncertainty, judgment, calibration, decision-journal]
 related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-condition-design, cangjie-m63-network-lens, cangjie-m63-connectivism-boundary-guard]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-conditi
 
 ## R — 原文 (Reading)
 
-> 「在信息不确定、价值冲突时作出'此刻该信什么'的判断，就是学习行为；判断留下的痕迹，构成下一次的起点。」【转述·推断】（解析文本据论文原则8重建）
+> 「Siemens第八项原则指出，决策本身也是学习过程，选择学习什么及如何理解新信息须放在不断变化的信息环境中判断。」【转述】“决策留痕”与复盘校准为蒸馏者补充的操作方法。
 
 — 据解析文本「第二节 总纲·核心立论其六」「第三节 模型五决策即学习」「第四节 动作五留痕」，锚点：原则8、表3-1、表4-2
 
@@ -20,25 +20,25 @@ related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-conditi
 
 ## I — 方法论骨架 (Interpretation)
 
-西蒙斯把学习从"输入"推到"判断"：在不确定中作"此刻信什么、先做什么"的决定，本身就是学习。其最硬的内核是——判断必须留下痕迹，痕迹构成下一次判断的起点。没有留痕，决策只是一次性选择；留痕后，决策成为可校准的技能。
+Siemens的第八项原则把决策纳入学习过程：在变化的信息环境中，学习者需要决定学什么、如何解释新信息，以及何时修正既有判断。原文没有规定必须记录判断理由；本卡把决策日志、预期结果、撤回条件和事后校准加入为可复盘的操作工具。
 
-机制是"作判断—写理由—回看校准"三步循环。解析文本的动作五要求："把一次判断的理由写下来，供下次校准。"这与 know-where 的判真（写下三条信任理由与撤回条件）衔接：判真是"信之前"的审查，留痕是"信之后"的复盘。
+原文提出“决策本身是学习过程”；本卡再将其操作化为“作暂定判断—记录理由与预期—回看校准”。决策日志和信源判真之间的衔接属于蒸馏者设计，不是Siemens原文规定的步骤。
 
 它对抗的是"拍脑袋决策"——把决策当成一次性的选择，事后只记结果不记理由，于是无法区分"对的判断"与"运气好的结果"。
 
-作者判断：连接的质量要用"判断是否留下理由"来检验；这为后来的信息素养、媒介素养讨论留了接口。可迁移到危机决策、投资、政策取舍与个人复盘。
+本卡建议用判断记录检查推理过程；这不是Siemens原文提出的连接质量指标。可迁移到危机决策、投资、政策取舍与个人复盘。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者操作示例
 
-### 案例 1：决策即学习作为全篇立论的行动论（第二节）
+### 示例 1：决策即学习（Siemens原文第八项原则）
 - **问题**：若抽掉"决策即学习"，连通主义会退化成什么？
 - **方法论的使用**：论文把第六句立论设为"行动论"——学习在不确定情境的判断中完成。
 - **结论**：抽掉第六句，"连通"退化为"收藏链接"。
 - **结果**：与 know-where 一起，成为全篇最强判据之一，被解析文本列为"站得住"四条之一。
 
-### 案例 2：动作五·留痕的技术动作（第四节，【转述·推断】分析者构造）
+### 示例 2：决策日志与校准（蒸馏者构造工具）
 - **问题**：判断做完就忘，下次重复同样的错误。
 - **方法论的使用**：为一次判断写下理由，供下次校准。
 - **结论**：痕迹使判断从"一次性"变成"可积累的学习"。
@@ -76,9 +76,9 @@ related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-conditi
    - 完成标准：能用一句话描述两难。
 2. **列出依据**：写出支持各选项的理由，各至少两条。
    - 完成标准：理由可外部核对，而非情绪。
-3. **作判断**：在不确定中明确"此刻信 X、先做 Y"。
-   - 完成标准：判断唯一、可执行，不含"再看看"。
-   - 判停条件：若信息足以确定答案，则本 skill 不适用，改用常规决策。
+3. **作暂定判断**：明确当前倾向、下一步行动或暂缓决定的条件。
+   - 完成标准：能说明当前选择及其依据；若暂缓，写清还需哪些信息、何时重评。
+   - 判停条件：若问题已有确定答案，使用常规核验或计算流程。
 4. **留痕**：记录判断内容、理由、预期结果与撤回条件。
    - 完成标准：四项齐全，日期明确。
 5. **回看校准**：在预设时间点回看，区分"判断质量"与"结果运气"。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-conditi
 - 高频微小决策（留痕成本高于收益）。
 - 需要即时反应的紧急避险场景。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险
 
 - 把"决策"与"判断"界限模糊——解析文本列为原则8的漏洞。
 - 把"决策即学习"当成"拍脑袋也有理"——留痕与校准是其必要条件。
 
-### 作者的盲点 / 时代局限
+### 原文未覆盖与本卡补充的部分
 
 - "决策学得好"缺少可操作测量——解析文本列为最弱处之一（建-4）。
 - 主体问题未界定：谁的判断、为谁校准，论文未展开。
@@ -119,6 +119,6 @@ related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-conditi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节核心立论其六、第三节模型五、第四节动作五、原则8多锚佐证）／V2 ✓（可外推到投资、政策、个人复盘等场景）／V3 ✓（"不确定中的判断本身就是学习"为反直觉判断，常识把学习当输入）
+- **三重验证**：V1：原文明确提出决策本身是学习过程；决策日志、理由留痕和校准周期为蒸馏者操作化。／V2 ✓（可外推到投资、政策、个人复盘等场景）／V3 ✓（"不确定中的判断本身就是学习"为反直觉判断，常识把学习当输入）
 - **来源文件**：乔治·西蒙斯《连通主义学习理论》SY.md
 - **蒸馏时间**：2026-12-18

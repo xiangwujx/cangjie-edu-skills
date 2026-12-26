@@ -2,7 +2,7 @@
 name: cangjie-m93-currere-four-stages
 description: |
   当你想把一次反思、一段成长经历或一份教学/职业经验，从"随手写感受"变成可分析、可交付、可复核的自我研究文本时使用。语言信号：「怎么写反思才不空」「这段经历到底塑造了我什么」「我想成为什么样的老师/自己」「落差在哪里、为什么」。适用于教师研修、职业规划、叙事研究、督导与自我研究；不适用于只需提交事实性报告、或纯粹情绪宣泄不需要分析的场合。英文触发：currere / four stages / regressive progressive analytical synthetical / autobiographical method.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); Chinese title is a working translation, and “Sexuality” should not be narrowed automatically to “gender”
 source_chapter: 《存在体验课程的方法》（1975）；第二节论4—论8；第三节M1；第四节一与表4-1；附录B「阶段一—阶段四」
 tags: [currere, autobiography, reflection, self-study, regressive-progressive]
 related_skills: [cangjie-m93-key-scene-rewriting, cangjie-m93-self-political-lens, cangjie-m93-autobiography-triangulation, cangjie-m93-transfer-boundary-audit]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m93-key-scene-rewriting, cangjie-m93-self-political-len
 
 # currere四阶段：把反思写成可分析的自我研究
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**本组对应William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994）。这是跨时期论文集，不是按单一方法体系写成的专著。目录原译名“自传、政治与性别”中的Sexuality不宜未经说明就缩窄为“性别”，建议采用“自传、政治与性/性意识”（工作译名）并保留英文题名。Currere四阶段方法的形成早于本论文集，须追溯Pinar与Grumet 1976年前后的原始论文/著作；本书中的重述不能取代方法首发出处。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号、五步闭环”等为内部结构，不是原著章节编号。
 
 > 「派纳称之为'存在体验课程'（currere）：不是研究'课程'这个名词，而是研究'跑课程'这个动词——人如何在课程中跑过、被跑道塑形、又如何改道。」【原文·短句】
 
@@ -28,7 +30,9 @@ currere 是拉丁语"跑课程"，派纳用它把课程从名词（预设跑道�
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论文摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**个人回忆、课程改革、教师培训与组织诊断等当代应用场景若未注明原文页码，均为解析稿迁移示例。四阶段Currere、关键场景重写、三角互证、最强版本后反驳和迁移边界审计须区分原作者概念、其他学者方法与蒸馏者工具。
 
 ### 案例 1：1975年《存在体验课程的方法》四阶段成形（表1-1、表2-1）
 - **问题**：如何让"自传"不散漫、可被研究与教学？
@@ -98,13 +102,13 @@ currere 是拉丁语"跑课程"，派纳用它把课程从名词（预设跑道�
 - 纯粹的情绪宣泄，用户明确表示"我只想说说，不需要分析"。
 - 时间极紧、只需一次性答复的场景。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 把 currere 当"反思日记"随手写感受——四阶段必须走完（第六节表6-3）。
 - 把自传当回忆录，只求故事完整而不求矛盾分析（第三节四）。
 - "前瞻"滑向愿望清单、"综合"强行圆满掩盖分裂（第二节三、第九节三）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 隐含"经验可被语言完整捕捉"，身体、沉默、创伤被边缘化（第五节三）。
 - 预设"自我有可整合的整体"，与后结构主体观冲突；"能写的人更自由，不能写的人更沉默"（第七节三）。
@@ -126,6 +130,7 @@ currere 是拉丁语"跑课程"，派纳用它把课程从名词（预设跑道�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（《存在体验课程的方法》1975、表2-1论4—论8、表4-1八步法、附录B四阶段多处佐证）／V2 ✓（可外推到职业规划、督导、叙事研究等书中未逐项展开的场景）／V3 ✓（"分析是枢纽、不可跳过"与"反思可程序化"为反直觉判断，非常识）
+- **审计状态**：英文书目已核；原始蒸馏MD及具体论文逐篇核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（《存在体验课程的方法》1975、表2-1论4—论8、表4-1八步法、附录B四阶段多处佐证）／V2 ✓（可外推到职业规划、督导、叙事研究等书中未逐项展开的场景）／V3 ✓（"分析是枢纽、不可跳过"与"反思可程序化"为反直觉判断，非常识）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18

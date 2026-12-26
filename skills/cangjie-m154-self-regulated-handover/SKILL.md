@@ -2,19 +2,19 @@
 name: cangjie-m154-self-regulated-handover
 description: |
   当你想让学生从"被教"走向"自学"、考后只会难过不会归因，或想设计"扶上马再松手"的自我诊断机制时使用。语言信号：「怎么让他自己学」「考完就忘了」「不会复盘」「自主学习」「考试反思表」。适用于考后复盘、培养自主学习、元认知训练、家长/管理者逐步放权；不适用于新手早期与危机情境（此时不放手）。英文触发：self-regulated learning / exam wrapper / metacognition / scaffold fading / evaluate monitor adjust。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第七章（原理七）；第二节原理七分条（B级）；第五节论点六／金句表第七章；第四节五步流程⑤放；附录F「考试反思表」；第七节「移交循环」模型／对读三（SRL）
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 7, “How Do Students Become Self-Directed Learners?” pp.188–216; Appendix F, “What Are Exam Wrappers and How Can We Use Them?” pp.251–254. The book presents exam wrappers as a tool; it does not establish that Marie/Martha Lovett invented them.
 tags: [self-regulated-learning, exam-wrapper, metacognition, scaffold-fading, autonomy]
 related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-motivation-three-plug, cangjie-m154-development-climate-fit]
 ---
 
 # 移交循环：自主不是放任，是把诊断钥匙交到学生手里
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
-> 「要想成为自主学习者，学生必须学会评估任务的要求，评价自己的知识和技能，设计自己的学习方法，监控自己的学习进步，并根据需要调整自己的学习策略。」【原文】
+> 「要想成为自主学习者，学生必须学会评估任务的要求，评价自己的知识和技能，设计自己的学习方法，监控自己的学习进步，并根据需要调整自己的学习策略。」【蒸馏者概括】
 
-— 据解析文本「第五节 原文金句·第七章」与「第二节 原理七」【原文】，锚点：第七章原理句（B级·豆瓣读记转引）、第五节论点六、第四节五步⑤放、附录F考试反思表、第七节移交循环
+— 据解析文本「第五节 原文金句·第七章」与「第二节 原理七」【蒸馏者概括】，锚点：第七章原理句（B级·豆瓣读记转引）、第五节论点六、第四节五步⑤放、附录F考试反思表、第七节移交循环
 
 ---
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 原理七的原文金句（B级转引）给出自主学习的五件套：评估任务要求、评价自己知识技能、设计学习方法、监控学习进步、调整学习策略。作者的人话版是"自主不是放任，是移交"——扶上马、送全程、最后松手。自主不是天赋，而是一组可教的循环技能。
 
-机制是"支架渐撤"：教师用工具把诊断能力逐步交给学生，从"我示范→一起做→你试我帮→你自主"，直到自我调节循环自转。核心工具是玛莎·拉维特发明的"考试反思表"（exam wrapper，附录F）——考后让学生自我归因成绩与策略的简短表格，把教师的诊断权逐步移交学生。
+机制是"支架渐撤"：教师用工具把诊断能力逐步交给学生，从"我示范→一起做→你试我帮→你自主"，直到自我调节循环自转。核心工具之一是附录F介绍的考试反思表（exam wrapper）：考后让学生分析错误类型、备考策略和下次调整。原书介绍了该工具的使用方式，但本轮未找到足以证明它由Marsha Lovett发明的原始出处，因此不作发明者归属。
 
 它对抗的是"放手=不管"的误解，也对抗"教师永久包办"。落地要点是工具化移交：反思表入流程（考试、演讲、项目复盘统一用"我预期的／实际发生的／下次的调整"三格表）。这也是第8章元应用的核心——会用它教自己的教师，才配用它教学生。
 
@@ -30,19 +30,18 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著附录工具与蒸馏者迁移示例
 
 ### 案例 1：考试反思表 exam wrapper（附录F／第五节核心概念表）
 - **问题**：考后教师讲解，学生下次仍犯同类错误。
-- **方法论的使用**：用拉维特发明的考试反思表让学生自我归因——我预期的／实际发生的／下次的调整，把诊断逐步移交学生。
+- **方法论的使用**：按附录F的考试反思表引导学生分析错误类型、备考时间和策略，并提出下一次的具体调整。
 - **结论**：自主不是放任，是把诊断工具一件件交到学生手上的循环技能。
 - **结果**：反思表被标准化为八件教具之一，"书会合上，工具留在桌上"。
 
-### 案例 2：第8章元应用——七原理用回教师自身（第三节框架四）
-- **问题**：如何让教师真正内化七原理。
-- **方法论的使用**：第8章"结语：将7条原理运用到我们自身"——教师学习本书的过程本身用七原理组织（以先前知识为锚、以目标为导向练习、以反馈调节）。
-- **结论**：教教师与教学生服从同一套学习科学；教师从"知识占有者"转为"学习设计者"。
-- **结果**：本书成为"用七原理教七原理"的递归文本，读法示范即教学法示范。
+### 案例 2：结论“将七条原理运用到我们自身”（原著章节）
+- **问题**：教师如何把七条原理用于自身的教学学习？
+- **方法论的使用**：原书结论讨论如何把七原理应用于教师自身；本Skill进一步将其解释为“以七原理反思自己的教学设计”。
+- **结论边界**：结论部分确实提出自我应用，但“用七原理教七原理”的递归文本说法是蒸馏者解释，不是作者明确命名的教学法。
 
 ---
 
@@ -97,13 +96,13 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 - 一次性、无复盘的短期接触——工具价值在使用频率，一次填表无用。
 - 需要教师直接给答案的紧急场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把自主当放任——不教循环技能就撒手。
 - 一次填表就以为完成了移交——逐考成习方见效。
 - 教师永久包办——诊断权不移交，学生永远学不会自学。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 原理七为B级转引（豆瓣读记转引，逐字待核），中译者自承"边学习边翻译可能存在疏漏"（合规说明）。
 - 第8章元应用是义理重构，非逐字原文；MOOC 与在线学习的"自我调节悬崖"书中未及展开（第六节时代边界）。

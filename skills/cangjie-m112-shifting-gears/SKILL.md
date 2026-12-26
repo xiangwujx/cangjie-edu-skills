@@ -2,7 +2,7 @@
 name: cangjie-m112-shifting-gears
 description: |
   当你发出我信息后对方立刻防御、顶撞或沉默，对话从理解滑向对抗，想及时切换到倾听、降温后再回来时使用。语言信号：「我一说他就炸」「越说越僵怎么收场」「刚才不该那么说」。适用于表达受阻、对抗升温、同一对话里双方窗口来回切换；不适用于对方冷静顺畅接受的场合，也不是迂回施压的技巧。英文触发：shifting gears / switch from expressing to listening / defuse conflict / de-escalate / repair the conversation.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
 source_chapter: 四.2核心概念精释◆换挡；三 第五环立界；六 第四步换挡校准；二.2理论革新
 tags: [shifting-gears, de-escalation, repair, listening, dynamic]
 related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-m112-behavior-window]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-
 
 ## R — 原文 (Reading)
 
-> 「我信息发出后遭遇防御，立即切回倾听——'你不高兴我这样说是吗？'→孩子倾诉→再发我信息；换挡让对抗循环转为理解循环，是戈登模式的动态心脏。」【原文】
+> 「我信息引发防御时，可暂缓表达并转回倾听，先理解对方的反应，再判断是否需要继续表达。」【解析稿操作化摘要，非逐字引文】
 
 — 据解析文本「四.2换挡」与「六 第四步换挡校准」【原文】，锚点：三 第五环立界、四.1表达单元、四.2换挡边界
 
@@ -30,17 +30,17 @@ related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：手机冲突中的换挡（六 案例④）
+### 案例 1：手机冲突中的换挡（解析稿现代迁移示例，非原著案例）
 - **问题**：父母发出我信息后，孩子的防御可能升高。
 - **方法论的使用**：第四步换挡校准——"他的防御松动后切回表达"，即在倾听与表达间来回切换。
 - **结论**：对抗升温时先降温再前行，不硬推我信息。
-- **结果**：为后续我信息与共创铺平道路，冲突频率最终大幅下降。
+- **结果**：示例展示在防御升高时暂停表达并核对感受；不报告实际冲突变化。
 
-### 案例 2：面质而不攻击的受阻处理（三 第五环立界）
+### 案例 2：面质而不攻击的受阻处理（解析稿流程归纳，非原著固定环节）
 - **问题**：要改变孩子不可接纳的行为，又怕面质变成攻击。
 - **方法论的使用**：用我信息面质，一旦受阻立即换挡回倾听。
 - **结论**：受阻不是失败信号，而是切换信号的提示。
-- **结果**：确立"面质—受阻—换挡—再面质"的动态节奏。
+- **结果**：提供一种可尝试的沟通节奏；是否再次表达取决于对方状态和问题性质，不机械重复。
 
 ---
 
@@ -118,6 +118,6 @@ related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.2换挡、三 第五环、六 第四步、四.1表达单元多处佐证）／V2 ✓（可外推到职场、夫妻的"越说越僵"现场）／V3 ✓（"遇防御即切回倾听""对抗循环转理解循环"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（四.2换挡、三 第五环、六 第四步、四.1表达单元多处佐证）／V2 ✓（可外推到职场、夫妻的"越说越僵"现场）／V3 ✓（"遇防御即切回倾听""对抗循环转理解循环"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18

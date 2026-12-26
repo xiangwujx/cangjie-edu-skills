@@ -2,19 +2,19 @@
 name: cangjie-m154-motivation-three-plug
 description: |
   当学生或下属"不买账、不投入、没动力"，或你想诊断"动机为什么断电"时使用。语言信号：「学生不学」「没兴趣」「 Motivation 不足」「怎么调动积极性」「他根本不在乎」。适用于课堂激励、培训动员、团队管理、家长激发孩子；不适用于动机质量（自主vs受控）的深度诊断（本 skill 只管"量"的三要素）。英文触发：motivation / value relevance / expected success / supportive environment / expectancy value。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第三章（原理三）；第二节原理三分条；第五节论点三／金句表第三章／核心概念表「动机三要素」；第四节五步流程③燃；第六节具名对手（SDT之辩）
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 3, “What Factors Motivate Students to Learn?” pp.66–90; Figures 3.1 p.70 and 3.2 p.80. The book's three elements are value, expectancy, and perceived environmental support. Self-determination theory is not identified as a named opponent in the book's text.
 tags: [motivation, expectancy-value, value-relevance, supportive-environment, engagement]
 related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
 
 # 动机三相插头：别骂机器懒，先查电源
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
-> 「学生的动机决定、指引和维持他们的学习活动。」【原文】
+> 「学生的动机决定、指引和维持他们的学习活动。」【蒸馏者概括】
 
-— 据解析文本「第五节 原文金句·第三章」与「第二节 原理三」【原文】，锚点：第三章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点三、核心概念表「动机三要素」、第四节五步③燃
+— 据解析文本「第五节 原文金句·第三章」与「第二节 原理三」【蒸馏者概括】，锚点：第三章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点三、核心概念表「动机三要素」、第四节五步③燃
 
 ---
 
@@ -24,11 +24,11 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 机制是"三脚供电"：学生要感到所学有价值（价值感）、相信自己能学会（成功期望）、身处支持性环境（支持环境）。学生不买账时，先查这三根管子哪根断了——这正是五步流程的"燃"诀。动机的"量"由此被拆解为可诊断、可供给的三个变量。
 
-它对抗的是"骂学生懒"的道德化归因——把"为什么不学"从人格问题改写为"供电问题"。但作者的诚实边界很关键：三要素模型只描述动机的"量"，不问动机的"质"（自主vs受控）——为外部奖励而高度投入者三要素全满却可能自我损耗。这一缺口由自我决定论（SDT）补上，书中列为具名对手。
+它对抗的是"骂学生懒"的道德化归因——把"为什么不学"从人格问题改写为"供电问题"。边界：本书的价值—期望—环境模型主要用于分析学习动机的强度和条件；自主/受控等动机质量问题可用自我决定理论（SDT）等外部框架补充。本Skill引入SDT属于蒸馏者的理论对读，不应说成作者在书中列出的“具名对手”。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著原则与蒸馏者操作示例
 
 ### 案例 1：五步流程"燃"诀——查三根管子（第四节五步③燃）
 - **问题**：学生不投入、动机断电，教师无从下手。
@@ -39,7 +39,7 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 ### 案例 2：消化三问中的动机自省（第五节消化三问／第七节实操）
 - **问题**：教师难以判断自己是否真的点燃了动机。
 - **方法论的使用**：以"价值感—成功期望—支持环境"为框架回顾最近一次教学，检查是否三脚齐全。
-- **结论**：动机供给是可复盘、可设计的，不是靠临场鸡血。
+- **结论边界**：价值、期望和支持环境可作为教学设计检查项；“三相插头/供电”是蒸馏者比喻，不是作者原文模型名称。
 - **结果**：把"点燃"从口号变成课前的三要素检查项。
 
 ---
@@ -74,7 +74,7 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
    - 完成标准：能说出学生不学的具体行为，而非笼统"没动力"。
 2. **逐项诊断三要素**：分别评估价值感、成功期望、支持环境。
    - 完成标准：指出哪一脚缺失（价值不明／怕失败／环境不支持）。
-   - 判停条件：若三脚全满却仍投入，可能是动机"质"的问题（外部奖励侵蚀），转介SDT思路。
+   - 判停条件：若价值、期望和支持条件看似具备，学习者仍缺乏持续投入，应进一步访谈其目标、控制感、关系需要与任务负担；可将SDT作为外部分析视角，不预设原因是外部奖励侵蚀。
 3. **补价值感**：说明所学与学习者目标、兴趣、真实用途的关联。
    - 完成标准：学习者能说出"这对我有什么用"。
 4. **补成功期望**：拆解任务、设置可达到的小目标，提供成功体验。
@@ -94,21 +94,21 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 - 动机问题实为能力缺失或旧知断裂时——应先探旧知、补基础。
 - 高度情感化或关系性危机中——先联结后诊断。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 骂学生懒——把供电问题道德化为性格缺陷。
-- 以为三要素齐全动机就一定健康——忽略外部奖励对内在动机的侵蚀（SDT具名对手）。
+- 以为三要素齐全动机就一定健康——忽略自主/受控等动机质量问题；SDT是本Skill引入的外部补充理论，不是本书的具名对手。
 - 只修一脚——三脚缺一即断电，单点努力无效。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
-- 三要素模型不管动机质量，SDT（在藏《内在动机》）补此缺口——本书自身列为具名对手。
+- 三要素模型主要分析动机强度与条件；若要分析自主/受控等动机质量，可另行调用SDT等外部理论。
 - 默认教师有权调节动机环境，标准化考试制度下这一调节权有限。
 - 成长型思维研究2019年后元分析降温，相关激励策略需更新（第六节时代边界）。
 
 ### 容易混淆的邻近方法论
 
-- 与"自我决定论（SDT）"不同：SDT 问动机的质（自主、胜任、联结），本 skill 问动机的量（价值×期望×支持）。
+- 与“自我决定论（SDT）”的关注点不同：本Skill以价值、期望和环境支持分析动机条件；SDT可补充自主性、胜任感和关系需要。二者不是严格的“量/质”二分，也不能互相替代。
 
 ---
 
@@ -121,6 +121,6 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三章原理句A级双源核验、第五节金句表与论点三、核心概念表、第四节五步③燃、第六节SDT之辩多处佐证）／V2 ✓（可外推到培训动员、团队管理、家长激将等书中未逐一展开的场景）／V3 ✓（"别骂机器懒先查电源""三脚缺一即断电"为反直觉判据）
+- **三重验证**：V1：原理三核心句与价值、期望、环境三因素见英文版Chapter 3；SDT对读为蒸馏者外部补充，不列为原著来源。／V2 ✓（可外推到培训动员、团队管理、家长激将等书中未逐一展开的场景）／V3 ✓（"别骂机器懒先查电源""三脚缺一即断电"为反直觉判据）
 - **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
 - **蒸馏时间**：2026-12-18

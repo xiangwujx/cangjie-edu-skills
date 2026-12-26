@@ -2,8 +2,8 @@
 name: cangjie-m65-knowledge-sovereignty-lens
 description: |
   当你想弄清"为什么讲了很多道理对方却没真正理解"，或要把"灌输/培训/说服"重新设计成"守护对方自主建构"时使用。语言信号：「讲了多少遍就是不懂」「怎么让他真正理解」「说了不听」「培训没效果」。适用于家庭教育、员工培训、知识管理、沟通说服；不适用于纯技能模仿或紧急指令下达场景。英文触发：learning is a sovereign act / knowledge cannot be poured in / applied epistemology / understanding cannot be imposed.
-source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 一.底层总纲；四.(B)7主权学习；七.核心观点；九.启示一；十.终极一句话总括
+source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
+source_chapter: Chapter 10, “The Philosophy of Knowledge,” pp.169–190; Chapter 11, “Education,” pp.191–202. “Knowledge sovereignty” is the distiller’s label, not the author’s named framework. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [epistemology, sovereignty, learning, transfer, parent-child]
 related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, cangjie-m65-rule-reflexivity-audit]
 ---
@@ -22,25 +22,25 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 
 这是一副认识论透镜，而非育儿技巧。它把一个"人如何改变另一个人"的普通问题，重写成哲学问题：理解只能在个体心智内部生成，外部只能提供环境、反馈与候选解释，无法替对方完成建构。作者据此立论——"育儿是应用认识论"。
 
-机制是三层递进：人格论前提（孩子的理由、欲望与成人机制同质，能力受限但人格完整）→认识论推论（一切外部灌输与控制逻辑上无法达成"让其理解内化"的目标）→实践论结论（冲突正解不是"服从/放纵"二选一，而是共同寻找双赢解）。它对抗的是"水桶理论"——把知识当作可从外部灌进容器的液体。
+机制是三层递进：人格论前提（孩子的理由、欲望与成人机制同质，能力受限但人格完整）→认识论推论（强制接受答案不能保证理解内化）→实践论结论（冲突正解不是"服从/放纵"二选一，而是共同寻找双赢解）。它对抗的是"水桶理论"——把知识当作可从外部灌进容器的液体。
 
-作者判断：凡不能由内部建构的东西，都不能由外部强加。这一透镜可迁移到一切"输出方—接收方"结构：教师、父母、管理者、产品设计者，姿态都从"输出正确"转为"保卫对方建构过程的主权"。
+作者判断：凡不能由内部建构的东西，都不能由外部强加。本卡建议将这一透镜谨慎迁移到部分培训、管理和产品设计情境；迁移时仍需保留必要的信息供给、技能练习与安全要求。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 案例 1：学习的主权行为（四.(B)7、七）
 - **问题**：为何外部讲解、规则、奖惩无法让孩子"真正理解"？
 - **方法论的使用**：把学习界定为个体内部建构的主权行为，外部反馈必要但动能须在内。
-- **结论**：灌输在认识论上注定失败，只能守护建构条件。
-- **结果**：全书方法论从"技术清单"升维为"应用认识论"。
+- **结论**：强制灌输不能保证理解；应提供可检验的解释与材料，守护学习者自主建构的条件。
+- **结果**：这是解析者对全书的理论归纳，不是作者自称的学科定位。
 
-### 案例 2：屏幕自由——信任的复利实验（增补一·案例5）
+### 示例 2：屏幕自由——作者的家庭轶事（增补一·案例5）
 - **问题**：设限是否真能让孩子学会自律？
 - **方法论的使用**：不对屏幕设限时，先给予主权，观察理解是否真实发生。
-- **结论**：只有主权能检验理解；强制时间表永远提供不了这个信息。
-- **结果**：孩子在初期尽情使用后，出现主动放下、转向其他活动的时刻。
+- **结论**：自愿行为可以提供理解线索；强制时间表本身不能证明理解已经发生。
+- **结果**：作者报告孩子在初期大量使用后，后来出现主动转向其他活动的时刻；这是家庭观察，不是控制实验。
 
 ---
 
@@ -64,7 +64,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m65-voluntary-indicator` 的区别：本透镜是"理解不可灌输"的世界观；自愿性指示器是"理解是否发生"的检验工具，前者定姿态、后者做测量。
-- 与 `cangjie-m65-win-win-solver` 的区别：透镜回答"为什么不能灌输"，八步法回答"那冲突时具体怎么做"。
+- 与 `cangjie-m65-win-win-solver` 的区别：透镜提供认识论立场，八检查点提供冲突处理的蒸馏者流程。
 
 ---
 
@@ -90,12 +90,12 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 - 紧急安全事件，需要即时物理干预。
 - 对方明确要求直接指令、不想参与建构。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险
 
 - 把"不灌输"误当"放任忽视"——安全、健康、秩序仍在，只是不以主权为代价换取。
 - 以"主权"为名拒绝提供理论分享与高密度讨论——原TCS强调预防性共同讨论。
 
-### 作者的盲点 / 时代局限
+### 理论边界与本卡迁移限制
 
 - 证据是单一家庭（N=5）轶事，无长期追踪与对照，哲学一致≠经验有效。
 - 发展神经科学缺位，前前额叶发育未成熟的硬约束未被充分限定。
@@ -109,7 +109,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 
 ## 相关 skills
 
-- composes-with: `cangjie-m65-win-win-solver`（透镜定姿态，八步法给流程）
+- composes-with: `cangjie-m65-win-win-solver`（透镜定姿态，八检查点给操作参考）
 - audited-by: `cangjie-m65-voluntary-indicator`（用自愿性检验理解是否发生）
 - contrasts-with: `cangjie-m65-rule-reflexivity-audit`（透镜立建构论，审查揭规则之害）
 

@@ -2,8 +2,8 @@
 name: cangjie-m70-domain-specificity-check
 description: |
   当你想判断某个能力能否迁移到另一个领域，或想避免把一个领域的解释套用到另一个领域时（如把物体成功的解释套到数量），使用本 skill。语言信号：「这个能力能迁移吗」「数学好是不是逻辑都好」「能不能跨领域套用」「是不是一套通用机制」。适用于迁移设计、课程分科判断、跨域解释审查、AI/认知模型评估；不适用于已确认存在通用机制的统计学习场景，也别把特异性当绝对边界。英文触发：domain specificity / transfer of learning / modularity / don't apply across domains / Fodor.
-source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（domain and task specificity 逐字核验）；3.1「领域特异性模型」；4.3五步流程第1步「定位领域」；6.2概念谱系「领域特异性」
+source_book: 论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (November 2000), DOI 10.1037/0003-066X.55.11.1233. This is an award address; the editor’s note states it was not peer reviewed. Supplementary: Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x.
+source_chapter: 2000 article abstract; sections “Core Knowledge of Objects,” “Core Knowledge of Numerosity,” and “Conclusion.” The 2007 Spelke–Kinzler review is supplementary.
 tags: [domain-specificity, transfer, modularity, explanation-audit, cognition]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-cross-species-convergence, cangjie-m70-evidence-weight-audit]
 ---
@@ -14,15 +14,15 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-cross-speci
 
 > "Each serves to represent a particular class of entities for a particular set of purposes."（每一系统都服务于以特定目的表征特定类别的实体。）【原文·摘要逐字核验】
 
-— 据解析文本「6.3 原文金句第2条·摘要·PubMed逐字核验」与「3.1 领域特异性模型」【原文】，锚点：摘要、3.1领域特异性模型、4.3第1步、6.2概念谱系、5.1框架表
+— 据Spelke（2000）摘要及物体、数量部分；当前未找到原标注Y.md，中文逐页映射待补。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-领域特异性主张：知识按内容域"分仓"，各仓机制独立——物体的成功不能迁移到数量，几何的成功不能迁移到行为体。斯佩尔克把"先天"拆成若干领域特异、带标志性限制的建构块系统，反对用一个通用机制解释全部。
+领域特异性主张：核心系统针对不同类别的实体和任务发挥作用，具有领域特异、任务特异和一定程度的封装性。Spelke（2000）同时强调这些系统在发展中可以组合；“分仓”是帮助理解的比喻，不能理解为彼此绝不互动。
 
-检验的操作是五步流程的第1步："先判定问题属于哪个核心域，拒绝跨域套用解释。"它对抗的是"一套通用解释打天下"的错觉——Fodor式全先天论把一切推给基因，联想主义把一切推给通用学习，二者都抹平了领域差异。
+检验的操作是五步流程的第1步："先判定问题属于哪个核心域，拒绝跨域套用解释。"它对抗的是"一套通用解释打天下"的错觉——Fodor的模块论讨论信息加工系统的领域特异性，并不等于“所有认知都由基因预先写好”；通用学习理论也有不同版本，不能把两者简化成两个极端标签。
 
 作者给出关键边界：特异性是程度问题，不是绝对（3.1），统计学习与跨域迁移研究后来显示边界比2000文更模糊。所以检验的目的不是划死疆界，而是防止未经论证的跨域搬运。
 
@@ -32,15 +32,15 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-cross-speci
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：四核心系统各自独立成系统（正文开篇 / 5.1框架表）
+### 案例 1：物体系统与近似数量系统的不同限制（2000年论文）
 - **问题**：初始状态该按什么单位划分？
-- **方法论的使用**：以四个生态重要域——可操纵无生命物体及运动、人及行为、连续空间布局与欧氏几何、数量及数值关系——各自独立表征与推理，可单独研究、单独受损。
+- **方法论的使用**：论文开篇列出四类重要表征内容；正文用物体持续性系统与近似数量系统展示不同的领域、任务和数量限制。作者称两系统在相关任务中相对独立，但也说明它们可在自然数概念形成中组合。
 - **结论**：知识按域分仓，核心系统具有领域与任务特异性。
-- **结果**：成为"四核心系统分类学"框架（正文开篇逐字核验金句5），是全文地基。
+- **结果**：四类内容是论文开篇的概括，正文实证重点是物体与数量两个系统；不能据此说该文逐一建立了四个同等成熟的系统模型。
 
 ### 案例 2：数量之争——跨域解释搬家的教训（3.2对读三 / 7.3）
-- **问题**：神经层"数神经元"能否直接当作心理层的数特异性结论？
-- **方法论的使用**：行为证据（本文）与神经证据（迪昂《脑与数学》）对同一对象给出不对称图景；Leibovich 2017提出"数感"实为"量感"——连续量（面积、密度、时长）早于并塑造数量表征。
+- **问题**：数量表征在行为层、神经层和教育层的结论能否直接互换？
+- **方法论的使用**：行为证据（本文）与神经证据（迪昂《脑与数学》）对同一对象给出不对称图景；Leibovich、Katzin、Harel与Henik（2017）提出“量感”解释，质疑非符号数量判断是否能与面积、密度等连续量充分分离。
 - **结论**：层次间的证据转换必须谨慎，行为层数特异性争议提示神经标签不宜直接当心理结论。
 - **结果**：数量域地基被松动，成为领域特异性"程度问题"的例证。
 
@@ -119,6 +119,6 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-cross-speci
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（摘要金句2逐字核验、3.1领域特异性模型、4.3第1步、6.2概念谱系、5.1框架表、3.2对读三、7.3多处佐证）／V2 ✓（可外推到迁移设计、课程分科、跨域解释审查、AI模型评估等书中未明说场景）／V3 ✓（"知识按域分仓""拒绝跨域套用解释"为反直觉判断）
-- **来源文件**：伊丽莎白·斯林·斯佩尔克《核心知识》Y.md
+- **三重验证**：V1：Spelke（2000）英文摘要及物体/数量部分已核对；该文非同行评审获奖演讲，Y.md与中文逐页映射未找到／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（结论强度与证据边界相匹配）
+- **来源文件**：本卡原标注Y.md；当前未在仓库分支或资料库中找到；英文论文及相关外部研究已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18

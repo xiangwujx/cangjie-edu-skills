@@ -2,8 +2,8 @@
 name: cangjie-m114-clarifying-questions
 description: |
   当你不想替对方下结论、又想让对话往前走，需要不评判地追问帮对方把想法想清楚时使用。语言信号：「不评判怎么问」「怎么让他说清楚」「追问技巧」「处理迷思/抱怨」。适用于调解、亲子沟通、辅导、群众工作、自我盘问；不适用于对方情绪激动或防御状态，也不适用于涉及底线法纪必须裁决的场合。英文触发：clarifying response / clarifying questions / values clarification / nonjudgmental questioning / active listening.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §3.3 核心论点4；§4.1 模型三·四类澄清追问（对话技术）；§5.3 五步流程·单点追问
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§3.3 核心论点4；§4.1 模型三·四类澄清追问（对话技术）；§5.3 五步流程·单点追问
 tags: [clarifying-questions, dialogue, nonjudgmental, facilitation, communication]
 related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifier-boundary, cangjie-m114-value-confusion-symptoms]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifier-bounda
 
 ## I — 方法论骨架 (Interpretation)
 
-机制是"把抽象原则翻译成具体台词"：把"尊重学生"落成四类可立即使用的追问——扩展选项、问后果、问公开、问行为检验。四问分别对应七项判据最易断的四个薄弱处，让对方自己听见自己的逻辑，而不是由你告诉他答案。
+机制是"把抽象原则翻译成具体台词"：把"尊重学生"落成四类可立即使用的追问——扩展选项、问后果、问公开、问行为检验。这四类追问是解析稿依据七项判据整理的对话提示，不是作者明确命名的固定四问模型；它们帮助对方检查选择、后果、公开肯定和行动。
 
 关键纪律有三条。第一，**不要一次全问**：只问对方最可能断掉的那一环，问完等回答再问下一句——连珠炮式追问，效果等于零，对方只会感到被逼问而非被理解。第二，**不评判内容，只追问过程**：追问方向是"你怎么选的、想到什么后果、敢不敢公开、有没有在做"。第三，**教师/引导者是澄清者，不是裁判**——提供选项、追问后果、要求公开、检验行动，但不替他走完过程。
 
@@ -36,11 +36,11 @@ related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifier-bounda
 - **结论**：把"我以为"换成"他自己说清楚要什么"。
 - **结果**：澄清到一定深度必须转入规则（法律、村规、政策）——纠纷有第三方利益，纯澄清不够，这正是本书的边界。
 
-### 案例 2：课堂对话的追问技术（§3.6、§4.1模型三）
+### 案例 2：课堂对话的追问技术（蒸馏者迁移示例，非原著案例）
 - **问题**：学生说"我不想学数学""我周末要去打工"，教师如何回应而不说教？
 - **方法论的使用**：针对话语追问——还有别的选择吗、想过后果吗、敢公开说吗、经常这样做吗，每次只问一句。
 - **结论**：把"尊重学生"落到对话层面，而不是口号。
-- **结果**：成为能成为一场运动的技术原因——"它给的不是理念，是台词"；但用多了会变成套路，追问不等于倾听。
+- **结果**：提供可练习的提问句式；但用多了会变成套路，追问不等于倾听，也不能替代必要的事实纠正和规则说明。
 
 ---
 
@@ -117,6 +117,6 @@ related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifier-bounda
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§3.3核心论点4、§4.1模型三、§5.3单点追问多处佐证）／V2 ✓（可外推到调解、亲子、辅导、群众工作等书中未明说的场景）／V3 ✓（"一次只问一句""澄清是方法不是免责"为反直觉纪律）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§3.3核心论点4、§4.1模型三、§5.3单点追问多处佐证）／V2 ✓（可外推到调解、亲子、辅导、群众工作等书中未明说的场景）／V3 ✓（"一次只问一句""澄清是方法不是免责"为反直觉纪律）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18

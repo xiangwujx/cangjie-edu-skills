@@ -2,15 +2,15 @@
 name: cangjie-m124-five-step-purpose-design
 description: |
   当你要为教育、课程或个人成长"立宗旨"并完整设计落地路径，或想从零搭建一个包含目的、分层、美育、审计、守护的方案时使用。语言信号：「先定培养什么人」「教育宗旨怎么定」「从宗旨到课程怎么落地」「方案总流程」。适用于教育宗旨设计、课程体系搭建、个人成长规划；不适用于单点问题解决或纯执行任务。英文触发：education aim design / five-step purpose design / curriculum from aims / 五步教育宗旨闭环。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 第5节问题与操作化·五步可复用流程；第3节递进式闭环；第11节终极一句话总括
+source_book: Wang Guowei, “论教育之宗旨,” first published in《教育世界》第56号 (1903). Tsinghua University archival transcription identifies the issue as 1903年6月下; some secondary reproductions list August 1903, so use issue no.56 as the stable reference and check the original issue for the exact month. Short essay, not a monograph. Source-genealogy note: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》2023(5):5–20, argues that the Wang framework assembles two Japanese educational frameworks; this is a secondary-source thesis, not settled proof, and direct borrowing claims require checking the original Japanese texts. Do not attribute the whole framework to Kant’s three Critiques. Wang’s explicit mapping of true/beautiful/good to intellect/feeling/will is his textual organization, not an established psychological measurement model.
+source_chapter: Original essay structure: opening definition of “完全之人物”; numbered section “一、知育”; numbered section “二、道德”; an unnumbered paragraph on美育 and its dual role; conclusion on the interweaving of知、情、意 and bodily training. The essay discusses the educational categories智育、德育（即意育）、美育（即情育）, but it does not contain a numbered “三、美育” section. Numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay sections.
 tags: [process, education-aim, curriculum-design, five-step]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-aesthetic-dual-role-guard]
 ---
 
 # 五步教育宗旨设计闭环：立旨—分层—定美—查和—守柱
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 「五步可复用流程：第一步立宗旨、第二步分能力、第三步定美育、第四步查调和、第五步留意守柱——立旨、分层、定美、查和、守柱。」【转述·推断】
 
@@ -20,29 +20,21 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will
 
 ## I — 方法论骨架 (Interpretation)
 
-五步教育宗旨设计闭环是全文方法论的总集成，把王国维的三分法大厦变成一条可执行流程：①立宗旨——先定理想型（完全人物或自定义），回答"培养什么人"再谈方法；②分能力——身体与精神、精神的知意情分层，层次即课程门类；③定美育——为感情教育定目的（完美之域）与手段（辅德翼智），两义并置且加制衡；④查调和——审计发达与调和，看是否偏科；⑤留意守柱——在制度与个人实践中守护美育之柱。
+五步教育宗旨设计闭环是蒸馏者根据王国维1903年短文的论证顺序构造的设计流程，不是王国维原文中的五步程序。原文从“完全之人物”出发，讨论身心发展、知情意、真善美、智育/德育/美育，并在结尾强调知情意相互交错及身体训练。
 
-它对抗的是"方法论先于目的"的错觉：直接上课程、上工具，却没回答要培养什么样的人。王国维的推理引擎是概念演绎——从"完全之人物"出发层层二分三分，推导出四育的必然；五步闭环把这条演绎链倒过来变成设计路径。
+本Skill将这些论述转成五个设计动作：立宗旨、分能力、定美育、查调和、留意守护。该流程可用于课程或培养目标设计，但不能把它称为王国维已经提出的通用教育方法；其中“制度条款”“季度自查”等步骤是当代操作化。
 
-可迁移性：教育宗旨设计、课程体系搭建、个人成长规划。它是总流程，具体环节调用自查表、三层诊断、调和之衡、双重地位守护等子skill。
+## A1 — 蒸馏者构造的五步设计流程
 
----
+### 案例 1：原文论证结构的重建
+- **问题**：王国维如何从教育目的展开到具体教育内容？
+- **方法论的使用**：按原文顺序整理“完全之人物”定义、身心与知情意区分、真美善对应、智育/德育/美育论述和结尾的交错关系。
+- **结论边界**：这是对短文论证结构的整理，不是原文中明确列出的步骤或操作手册。
 
-## A1 — 书中的应用 (Past Application)
-
-### 案例 1：三分法大厦的递进闭环（第3节）
-- **问题**：如何从宗旨推出具体教育门类？
-- **方法论的使用**：始于立宗旨（完全之人物）→打地基（身心二分）→立三柱（知情意与真善美）→定功能（美育双重地位）→结论（不可不留意、缺柱即倾）。
-- **结论**：从"教育何为"到"美育何为"，美育是设计最精细的楼层。
-- **结果**：形成一条完整的概念演绎弧线。
-
-### 案例 2：五步流程的实操（第5节）
-- **问题**：如何把宗旨设计落成可复用流程？
-- **方法论的使用**：立旨、分层、定美、查和、守柱五步，分锚全文。
-- **结论**：先立理想型再谈方法，美育需两义并置加制衡。
-- **结果**：成为教育宗旨设计的通用闭环。
-
----
+### 案例 2：五步教育宗旨设计（蒸馏者操作化）
+- **问题**：如何把规范性教育理想转为课程设计？
+- **方法论的使用**：依次立宗旨、分能力、定美育、查调和、留意守护。
+- **结论边界**：五步是本Skill创建的设计流程，须结合具体学校、课程、年龄和制度条件验证；不能归为王国维原著方法。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -94,15 +86,15 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will
 - 纯执行任务——已有宗旨只需照做。
 - 需要精确教育测评的场景——五步给方向不给指标。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 方法论先于目的——不回答"培养什么人"就直接上课程工具。
 - 框架幻觉——以为立了框架就完成教育，留意不开始则框架只是纸。
 - 美育之柱被抽掉承重——双重地位失衡、工具性吞噬目的性。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
-- 1906年无教育心理学、教育测评、课程论、教育社会学——五步是概念演绎不是实证方案（第7节）。
+- 这篇1903年短文没有提供经验证的课程实施程序、测量工具或制度设计；五步流程是蒸馏者的概念操作化，不是原文的实证方案。
 - 三分法的机械性与对历史权力的零抵抗力在第7节被明确指认。
 
 ### 容易混淆的邻近方法论
@@ -119,6 +111,12 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节五步流程、第3节递进闭环、第11节总括、第12节使用说明多处佐证）／V2 ✓（可外推到教育宗旨设计、课程体系搭建、个人成长规划等场景）／V3 ✓（"先立理想型再谈方法""框架幻觉最危险"为反直觉判断）
-- **来源文件**：王国维《论教育之宗旨》Y.md
+- **来源核验状态**：五步流程为蒸馏者从原文宗旨与知情意结构中推演的设计程序，不是王国维原文方法；原文未提供实证课程方案。原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏Y.md未在资料库定位；原文可通过清华大学档案转录核对，蒸馏稿内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m124专项审计复核
+- 已按清华大学档案转录核对原文结构：开篇定义；“一、知育”；“二、道德”；其后为未编号的美育段落；结尾讨论知、情、意与身体训练。原文没有编号为“三、美育”的第三节。
+- 原刊锚点为《教育世界》第56号；清华档案标注1903年6月下，部分二手来源标注1903年8月，月份暂不定论，以期号为稳定书目锚点。
+- 本卡状态为“修改/待核”，不验收通过。

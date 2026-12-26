@@ -24,7 +24,7 @@
     ]
   },
   "m60": {
-    "book": "《剑桥学习科学手册》 R. 基思·索耶",
+    "book": "《剑桥学习科学手册》第2版（2014） R. Keith Sawyer（主编）",
     "skills": [
       "cangjie-m60-context-first-design",
       "cangjie-m60-deep-learning-target",
@@ -36,7 +36,7 @@
     ]
   },
   "m61": {
-    "book": "《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）",
+    "book": "《剑桥学习科学手册》第3版（2022） R. Keith Sawyer（主编）",
     "skills": [
       "cangjie-m61-cognitive-apprenticeship",
       "cangjie-m61-concept-change-loop",
@@ -48,7 +48,7 @@
     ]
   },
   "m62": {
-    "book": "《婴幼儿的人际世界》 丹尼尔·N.斯特恩",
+    "book": "《婴幼儿的人际世界：精神分析与发展心理学视角》 Daniel N. Stern（1985英文原著；2000平装本新增作者导论；张庆译本，华东师范大学出版社，2017）",
     "skills": [
       "cangjie-m62-attunement",
       "cangjie-m62-core-self-four-pillars",
@@ -60,7 +60,7 @@
     ]
   },
   "m63": {
-    "book": "《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯",
+    "book": "George Siemens, “Connectivism: A Learning Theory for the Digital Age” (2005), International Journal of Instructional Technology and Distance Learning, 2(1), pp.3–9; first posted online in 2004",
     "skills": [
       "cangjie-m63-connectivism-boundary-guard",
       "cangjie-m63-decision-trace",
@@ -72,7 +72,7 @@
     ]
   },
   "m64": {
-    "book": "《教育与宗教的冲突》 井上哲次郎",
+    "book": "井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月初版；另有同年4月增补2版及5月再版记录；SY.md未标明采用哪一版本）",
     "skills": [
       "cangjie-m64-axiom-audit",
       "cangjie-m64-binary-pressure-test",
@@ -84,7 +84,7 @@
     ]
   },
   "m65": {
-    "book": "《主权儿童》 亚伦·斯图普尔",
+    "book": "Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025; ISBN 9781544547978 paperback / 9781544547985 ebook)",
     "skills": [
       "cangjie-m65-knowledge-sovereignty-lens",
       "cangjie-m65-opt-out-legitimacy",
@@ -96,7 +96,7 @@
     ]
   },
   "m66": {
-    "book": "《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁",
+    "book": "Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning* (Bergin & Garvey, 1988; ISBN 9780897891561 paperback / 9780897891578 hardback). Chinese working title used in this library:《教师作为知识分子：迈向批判教育学》；the source file does not identify its Chinese translation or base edition.",
     "skills": [
       "cangjie-m66-counter-memory",
       "cangjie-m66-critical-possibility-gate",
@@ -108,7 +108,7 @@
     ]
   },
   "m67": {
-    "book": "《构建心智》(Making Minds) 亨利·M.威尔曼",
+    "book": "Henry M. Wellman, *Making Minds: How Theory of Mind Develops* (Oxford University Press, 2014; print ISBN 9780199334919; online ISBN 9780190207472). Chinese working title in this library:《构建心智》.",
     "skills": [
       "cangjie-m67-concept-vs-performance",
       "cangjie-m67-cultural-calibration",
@@ -120,7 +120,7 @@
     ]
   },
   "m68": {
-    "book": "《批判教育学》 亨利·吉鲁",
+    "book": "跨书蒸馏：Henry A. Giroux批判教育学相关著作群。主要来源包括 *Theory and Resistance in Education* (1983; 2nd ed. 2001; Chinese translation《教育中的理论与抵制》, 2016, ISBN 9787504198730), *Teachers as Intellectuals* (1988; Chinese translation《教师作为知识分子：迈向批判教育学》, 2008, ISBN 9787504139313), *Border Crossings* (1992; Chinese translation《跨越边界：文化工作者与教育政治学》, 2002, ISBN 7561730349), and *On Critical Pedagogy* (2011; 2nd ed. 2020). The original file《批判教育学》.md was not found in the current branch or Library; exact source edition mapping remains pending.",
     "skills": [
       "cangjie-m68-border-crossing-pedagogy",
       "cangjie-m68-educated-hope",
@@ -132,7 +132,7 @@
     ]
   },
   "m69": {
-    "book": "《去学校化社会》 伊万·伊利奇",
+    "book": "Ivan Illich, *Deschooling Society* (Harper & Row, 1971); Chinese bilingual edition《去学校化社会》（吴康宁译，中国轻工业出版社，2017，ISBN 9787518414307）. The radical-monopoly Skill additionally draws on *Tools for Conviviality* (Harper & Row, 1973, ISBN 9780060803087), Section III.2 “Radical Monopoly”; that term does not appear in *Deschooling Society*.",
     "skills": [
       "cangjie-m69-concept-reversal-audit",
       "cangjie-m69-diagnosis-solution-gap-audit",
@@ -144,7 +144,7 @@
     ]
   },
   "m70": {
-    "book": "《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克",
+    "book": "论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (2000), DOI 10.1037/0003-066X.55.11.1233（获奖演讲，编辑说明注明未经同行评审）。补充文献：Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x；Spelke, “Core Knowledge, Language, and Number,” *Language Learning and Development*, 13(2), 147–170 (2017), DOI 10.1080/15475441.2016.1263572。目录中的《核心知识：人类先天的认知结构》为工作译名，不是正式书名。",
     "skills": [
       "cangjie-m70-building-blocks-lens",
       "cangjie-m70-combination-flexibility",
@@ -156,7 +156,7 @@
     ]
   },
   "m71": {
-    "book": "《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）",
+    "book": "佐藤学，*教室と学校の未来へ―学びのイノベーション*（小学馆，2023，ISBN 9784098402311）；中文译本《学习革命：教室与学校的未来形象》（徐国兴、于莉莉译，华东师范大学出版社，2025，ISBN 9787576057096）。",
     "skills": [
       "cangjie-m71-exploratory-dialogue",
       "cangjie-m71-gradual-reform-path",
@@ -168,7 +168,7 @@
     ]
   },
   "m72": {
-    "book": "《教师花传书》 佐藤学（陈静静译、钟启泉审校）",
+    "book": "佐藤学，《教師花伝書：専門家として成長するために》（小学馆，2009，ISBN 9784098373840）；中文译本《教师花传书：专家型教师的成长》（陈静静译，钟启泉审校，华东师范大学出版社，2016年9月，ISBN 9787567550735）。",
     "skills": [
       "cangjie-m72-classroom-event-research",
       "cangjie-m72-collegial-fact-culture",
@@ -204,7 +204,7 @@
     ]
   },
   "m75": {
-    "book": "《终身教育引论》 保尔·朗格朗",
+    "book": "Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. Chinese translation: 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页）。The Chinese contents include Part II, Chapter 6, “Conversation with the author,” matching the 1975 enlarged edition structure; the 1985 edition’s exact source-copy statement still requires its copyright page.",
     "skills": [
       "cangjie-m75-challenge-inventory",
       "cangjie-m75-dialogic-closure",
@@ -216,7 +216,7 @@
     ]
   },
   "m76": {
-    "book": "《被压迫者教育学》 保罗·弗莱雷",
+    "book": "Paulo Freire, *Pedagogy of the Oppressed* (Myra Bergman Ramos trans., 30th Anniversary ed., Continuum, 2000; originally published in Portuguese in 1968 and in English in 1970; ISBN 9780826412768). Chinese translation:《被压迫者教育学》（顾建新、赵友华、何曙荣译，华东师范大学出版社，2001，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8）；2014年修订版ISBN 9787567516281（正文177页）。注意：m76-consciousness-ladder跨引Freire *Education for Critical Consciousness*（英文版1973），其意识层次框架并非仅由《被压迫者教育学》导出。",
     "skills": [
       "cangjie-m76-banking-diagnostic",
       "cangjie-m76-consciousness-ladder",
@@ -252,16 +252,8 @@
     ]
   },
   "m79": {
-    "book": "《学会关心》 内尔·诺丁斯",
-    "skills": [
-      "cangjie-m79-care-completion-check",
-      "cangjie-m79-care-critique-audit",
-      "cangjie-m79-care-education-four",
-      "cangjie-m79-engrossment-listening",
-      "cangjie-m79-ethical-care-recall",
-      "cangjie-m79-motivational-displacement",
-      "cangjie-m79-relation-first-lens"
-    ]
+    "book": "《学会关心：教育的另一种模式》（The Challenge to Care in Schools, 1992/2005）内尔·诺丁斯；现有七张Skill因与《关怀：伦理学与道德教育的关系性视角》（Caring, 2013版）章节来源疑似混淆，已在整改分支删除并暂停重建，待原始底本确认",
+    "skills": []
   },
   "m80": {
     "book": "《思维与语言》 列夫·谢苗诺维奇·维果茨基",
@@ -288,7 +280,7 @@
     ]
   },
   "m82": {
-    "book": "《社会中的心理》 列夫·维果茨基",
+    "book": "《社会中的心智：高级心理过程的发展》 列夫·维果茨基（迈克尔·科尔、维拉·约翰-斯坦纳、西尔维娅·斯克里布纳、埃伦·苏伯曼编；麻彦坤译，2018）",
     "skills": [
       "cangjie-m82-internalization-two-stage",
       "cangjie-m82-mediation-boundary-guard",
@@ -300,9 +292,8 @@
     ]
   },
   "m83": {
-    "book": "《幼童与哲学》 加雷斯·B·马修斯",
+    "book": "《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）",
     "skills": [
-      "cangjie-m83-five-six-window",
       "cangjie-m83-invitation-detector",
       "cangjie-m83-playmate-cultivation",
       "cangjie-m83-probe-over-answer",
@@ -324,7 +315,7 @@
     ]
   },
   "m85": {
-    "book": "《道德教育的哲学》 劳伦斯·柯尔伯格",
+    "book": "柯尔伯格道德发展理论与道德教育研究（以《道德教育的哲学》1981 Vol.I为理论锚点；并用1984 Vol.II、1985公正团体章节、1971实然—应然论文、1975课堂讨论研究、1987标准化评分手册及外部批评）",
     "skills": [
       "cangjie-m85-dilemma-interview",
       "cangjie-m85-just-community",
@@ -336,7 +327,7 @@
     ]
   },
   "m86": {
-    "book": "《道德发展阶段》 劳伦斯·科尔伯格",
+    "book": "柯尔伯格《道德发展心理学：道德阶段的本质与确证》（1984 Vol.II；郭本禹等译，华东师范大学出版社2004）及其相关研究与外部方法论材料（Rest 1986、Colby—Kohlberg 1987、Popper、Lakatos等）",
     "skills": [
       "cangjie-m86-conflict-restoration-five-step",
       "cangjie-m86-judgment-action-gap",
@@ -348,7 +339,7 @@
     ]
   },
   "m87": {
-    "book": "《什么是教育》 卡尔·西奥多·雅斯贝尔斯",
+    "book": "《什么是教育》（Was ist Erziehung? Ein Lesebuch，Piper 1977，388页；Hermann Horn选文编排，非Jaspers生前编定的同名专著）卡尔·雅斯贝尔斯；中文译本：邹进译1991三联版（178页，ISBN 7-108-00401-1）/童可依译2021三联版（194页，ISBN 9787108070753；所据德文版次待核）",
     "skills": [
       "cangjie-m87-authority-yielding",
       "cangjie-m87-bildung-soaking",
@@ -360,7 +351,7 @@
     ]
   },
   "m88": {
-    "book": "《行为的组织》 唐纳德·奥尔丁·赫布",
+    "book": "Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation not pinned",
     "skills": [
       "cangjie-m88-bridging-construction",
       "cangjie-m88-cell-assembly-lens",
@@ -372,7 +363,7 @@
     ]
   },
   "m89": {
-    "book": "《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）",
+    "book": "D. W. Winnicott, *The Child, the Family and the Outside World* (Tavistock, 1964; collection of radio talks/essays, not a single continuous treatise); Chinese translations include《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）and《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；actual translation used by distillation not pinned. Related concepts require separate primary sources: “The Capacity to Be Alone” (1958), “Transitional Objects and Transitional Phenomena” (1953), “The Theory of the Parent-Infant Relationship” (1960), “Ego Distortion in Terms of True and False Self” (1960/1965), and *Playing and Reality* (1971).",
     "skills": [
       "cangjie-m89-alone-in-presence",
       "cangjie-m89-good-enough-care",
@@ -384,7 +375,7 @@
     ]
   },
   "m90": {
-    "book": "《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）",
+    "book": "《教育思想的演进》（*L'Évolution pédagogique en France*，1904—1905年课程；1938年F. Alcan初版两卷，第一卷附莫里斯·哈布瓦赫导言；原版书目列哈布瓦赫为导言作者，后出2024批判版简介另提哈布瓦赫与莫斯参与编辑，角色需区分）＋《教育与社会学》（1922，导言作者Paul Fauconnet）＋《个人主义与知识分子》（1898年文章）＋阿隆、布迪厄/帕斯隆、福柯、阿里埃斯等外部批评；本组为多源整合",
     "skills": [
       "cangjie-m90-discipline-vs-whole",
       "cangjie-m90-educate-for-person",
@@ -396,7 +387,7 @@
     ]
   },
   "m91": {
-    "book": "《大教学论》 夸美纽斯",
+    "book": "《大教学论》（Didactica Magna，1657年拉丁文版）夸美纽斯；中文常用傅任敢译本，教育科学出版社2014年版（ISBN 9787504190574），本组实际底本待确认",
     "skills": [
       "cangjie-m91-bounded-discipline",
       "cangjie-m91-class-teaching-system",
@@ -408,7 +399,7 @@
     ]
   },
   "m92": {
-    "book": "《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊",
+    "book": "William Stixrud & Ned Johnson, The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives (2018); Chinese translation/version used by distillation not pinned",
     "skills": [
       "cangjie-m92-consultant-parent",
       "cangjie-m92-decision-boundary",
@@ -420,7 +411,7 @@
     ]
   },
   "m93": {
-    "book": "《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳",
+    "book": "William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); Chinese working title:《自传、政治与性/性意识》（不宜将Sexuality直接窄化为“性别”）",
     "skills": [
       "cangjie-m93-autobiography-triangulation",
       "cangjie-m93-currere-four-stages",
@@ -432,7 +423,7 @@
     ]
   },
   "m94": {
-    "book": "《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼",
+    "book": "William F. Pinar, William M. Reynolds, Patrick Slattery & Peter M. Taubman, Understanding Curriculum: An Introduction to the Study of Historical and Contemporary Curriculum Discourses (1995 first ed.; 2004 second ed.); specific edition used by distillation not pinned",
     "skills": [
       "cangjie-m94-conversation-facilitation",
       "cangjie-m94-currere-four-step",
@@ -444,7 +435,7 @@
     ]
   },
   "m95": {
-    "book": "《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）",
+    "book": "National Research Council, How People Learn: Brain, Mind, Experience, and School (Expanded Edition, 2000), edited by John D. Bransford, Ann L. Brown, and Rodney R. Cocking; Chinese edition/version not pinned",
     "skills": [
       "cangjie-m95-big-idea-anchor",
       "cangjie-m95-conditionalized-knowledge",
@@ -456,7 +447,7 @@
     ]
   },
   "m96": {
-    "book": "《教育的终结》 安东尼·T.克龙曼",
+    "book": "《教育的终结：大学何以放弃了对人生意义的追求》 安东尼·T.克龙曼（诸惠芳译，北京大学出版社2018年版，ISBN 9787301298664）",
     "skills": [
       "cangjie-m96-end-narrative-triage",
       "cangjie-m96-golden-age-audit",
@@ -468,7 +459,7 @@
     ]
   },
   "m97": {
-    "book": "《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）",
+    "book": "Anders Ericsson & Robert Pool, Peak: Secrets from the New Science of Expertise (2016); Chinese edition《刻意练习：如何从新手到大师》，王正林译，2016年版（具体印次待核）",
     "skills": [
       "cangjie-m97-deliberate-practice-loop",
       "cangjie-m97-mental-representation-engine",
@@ -480,7 +471,7 @@
     ]
   },
   "m98": {
-    "book": "《学习的本质》 安德烈·焦尔当",
+    "book": "André Giordan, Apprendre! (Belin, 1998, ISBN 9782701124568); Chinese translation《学习的本质》，杭零译，华东师范大学出版社2015年，ISBN 9787567530164",
     "skills": [
       "cangjie-m98-allosteric-learning-lens",
       "cangjie-m98-cognitive-conflict-design",
@@ -492,7 +483,7 @@
     ]
   },
   "m99": {
-    "book": "《后现代课程观》 小威廉姆·E·多尔",
+    "book": "William E. Doll Jr., A Post-Modern Perspective on Curriculum (1993, Teachers College Press); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版另有书号）",
     "skills": [
       "cangjie-m99-four-r-audit",
       "cangjie-m99-recursion-design",
@@ -504,7 +495,7 @@
     ]
   },
   "m100": {
-    "book": "《教育与技术：关键议题与争论》 尼尔·塞尔温",
+    "book": "Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实",
     "skills": [
       "cangjie-m100-digital-native-myth-debunk",
       "cangjie-m100-four-layer-definition",
@@ -516,7 +507,7 @@
     ]
   },
   "m101": {
-    "book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
+    "book": "Chapter 3, “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65; ISBN 9780521765503",
     "skills": [
       "cangjie-m101-bootstrapping-bridge",
       "cangjie-m101-core-system-lens",
@@ -528,7 +519,7 @@
     ]
   },
   "m102": {
-    "book": "《教育、符号与控制》 巴兹尔·伯恩斯坦",
+    "book": "《教育、符号控制与认同》 巴兹尔·伯恩斯坦（王小凤、王聪聪、李京、孙宇译，中国人民大学出版社2016，ISBN 9787300151816；英文底本 Pedagogy, Symbolic Control and Identity: Theory, Research, Critique, 2nd ed., 2000）",
     "skills": [
       "cangjie-m102-classification-audit",
       "cangjie-m102-code-switching-awareness",
@@ -540,7 +531,7 @@
     ]
   },
   "m103": {
-    "book": "《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔",
+    "book": "Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Learning and the Development of Cognition (Harvard University Press, 1974; translated from Apprentissage et structures de la connaissance; 8 experimental chapters on conservation, training, class inclusion and learning)",
     "skills": [
       "cangjie-m103-action-before-verbal",
       "cangjie-m103-disequilibrium-design",
@@ -552,7 +543,7 @@
     ]
   },
   "m104": {
-    "book": "《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）",
+    "book": "International Handbook of the Learning Sciences, eds. Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman, Peter Reimann (Routledge, 2018), ISBN 9781138831763; edited handbook with chapter-specific authorship",
     "skills": [
       "cangjie-m104-air-epistemic-audit",
       "cangjie-m104-design-based-research",
@@ -564,7 +555,7 @@
     ]
   },
   "m106": {
-    "book": "《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔",
+    "book": "《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）",
     "skills": [
       "cangjie-m106-desirable-difficulties",
       "cangjie-m106-elaboration-generation",
@@ -576,7 +567,7 @@
     ]
   },
   "m107": {
-    "book": "《激进建构主义》 恩斯特·冯·格拉塞斯费尔德",
+    "book": "Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013), 10 chapters; Chinese translation/edition not pinned",
     "skills": [
       "cangjie-m107-construct-audit",
       "cangjie-m107-construct-five-steps",
@@ -588,7 +579,7 @@
     ]
   },
   "m108": {
-    "book": "《礼记·学记》 戴圣（编；旧题乐正克，传疑）",
+    "book": "《礼记·学记》一篇（收入《小戴礼记》，与戴圣编纂传统相关；单篇作者与成篇年代不可确指，传统旧题乐正克有争议）＋未定位的现代《学记》解析文本（五步读经程序、四家诠释及现代操作模型的原始出处待核）",
     "skills": [
       "cangjie-m108-five-step-reading-audit",
       "cangjie-m108-four-faults-remedy",
@@ -600,7 +591,7 @@
     ]
   },
   "m109": {
-    "book": "《教育心理学：认知观点》 戴维·保罗·奥苏贝尔",
+    "book": "David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968); Chinese edition/translation used by distillation not pinned. The cited five-step lesson loop and diagnostic matrices derive from an unlocated modern analysis text, not the original book.",
     "skills": [
       "cangjie-m109-advance-organizer",
       "cangjie-m109-anchor-diagnosis",
@@ -612,7 +603,7 @@
     ]
   },
   "m110": {
-    "book": "《为未知而教，为未来而学》 戴维·珀金斯",
+    "book": "David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041",
     "skills": [
       "cangjie-m110-driver-culture-handover",
       "cangjie-m110-future-wise-lens",
@@ -624,7 +615,7 @@
     ]
   },
   "m111": {
-    "book": "《数学觉醒》 戴维·贝西",
+    "book": "David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); 中文译本《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463（版权页注明译自Yale英文版）",
     "skills": [
       "cangjie-m111-child-pose",
       "cangjie-m111-fear-diagnosis",
@@ -648,7 +639,7 @@
     ]
   },
   "m113": {
-    "book": "《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒",
+    "book": "Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949); 中文中英双语版《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564",
     "skills": [
       "cangjie-m113-double-filter",
       "cangjie-m113-evaluation-as-contrast",
@@ -660,7 +651,7 @@
     ]
   },
   "m114": {
-    "book": "《价值与教学》 拉斯、哈明、西蒙",
+    "book": "Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966; ISBN 9780675085144); 中文译本《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4",
     "skills": [
       "cangjie-m114-clarifier-boundary",
       "cangjie-m114-clarifying-questions",
@@ -672,7 +663,7 @@
     ]
   },
   "m115": {
-    "book": "《学会学习》 斋藤孝",
+    "book": "斋藤孝《偉人たちのブレイクスルー勉強術》（文藝春秋，2010，ISBN 9784163723501）；中文译本《学会学习：从认知自我到高效学习》，张祎诺译，江西人民出版社，2016，ISBN 9787210081708。",
     "skills": [
       "cangjie-m115-isolation-method",
       "cangjie-m115-learning-fit-diagnosis",
@@ -684,7 +675,7 @@
     ]
   },
   "m116": {
-    "book": "《课程理论：课程的基础、原理与问题》 施良方",
+    "book": "施良方，《课程理论：课程的基础、原理与问题》，教育科学出版社1996年初版，ISBN 9787504116109；2020年第二版，ISBN 9787519123475（当前技能所据具体印次待核）",
     "skills": [
       "cangjie-m116-alignment-chain",
       "cangjie-m116-course-analysis-five-step",
@@ -696,7 +687,7 @@
     ]
   },
   "m117": {
-    "book": "《教育目标分类学》 本杰明·塞缪尔·布卢姆",
+    "book": "《教育目标分类学》：1956年Handbook I《认知领域》（Bloom主编，Engelhart、Furst、Hill、Krathwohl参与编写）；1964年Handbook II《情感领域》（Krathwohl、Bloom、Masia合著）。动作技能分类由Simpson、Dave、Harrow等后续作者分别提出；中文译本、具体印次及本组原始底本待核。",
     "skills": [
       "cangjie-m117-affective-internalization",
       "cangjie-m117-alignment-audit",
@@ -708,7 +699,7 @@
     ]
   },
   "m118": {
-    "book": "《教育的文化》 杰罗姆·西摩·布鲁纳",
+    "book": "《教育的文化》：Jerome S. Bruner, The Culture of Education（Harvard University Press, 1996，九章论文集）；中文译本版次与本组实际使用底本待核",
     "skills": [
       "cangjie-m118-culture-nine-step-loop",
       "cangjie-m118-culture-toolkit-lens",
@@ -720,31 +711,29 @@
     ]
   },
   "m119": {
-    "book": "《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰",
+    "book": "《追求理解的教学设计》：Grant Wiggins & Jay McTighe, Understanding by Design, Expanded 2nd Edition（ASCD, 2005）；中文译本版次与本组实际使用底本待核",
     "skills": [
       "cangjie-m119-backward-design",
       "cangjie-m119-big-idea-filter",
       "cangjie-m119-essential-questions",
-      "cangjie-m119-grasps-task-designer",
       "cangjie-m119-misconception-as-path",
       "cangjie-m119-six-facets-audit",
       "cangjie-m119-whereto-planning"
     ]
   },
   "m120": {
-    "book": "《育儿脑科学：大脑发育的秘密与科学养育法》 池谷裕二",
+    "book": "池谷裕二《育儿脑科学：大脑发育的秘密与科学养育法》：日文原著《パパは脳研究者》2017；吴怡文译，人民邮电出版社2022，ISBN 9787115593887；本组六张Skill保留，固定三次习惯律已删除",
     "skills": [
       "cangjie-m120-mechanism-translator",
       "cangjie-m120-nine-step-anxiety-loop",
       "cangjie-m120-predictive-engine",
       "cangjie-m120-process-feedback",
-      "cangjie-m120-three-times-imprinting",
       "cangjie-m120-time-limited-patience",
       "cangjie-m120-variance-bandwidth"
     ]
   },
   "m121": {
-    "book": "《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）",
+    "book": "The Hundred Languages of Children: The Reggio Emilia Experience in Transformation, 3rd ed.（Praeger, 2012），Carolyn Edwards、Lella Gandini、George Forman编；开篇诗作者为Loris Malaguzzi；中文译本/印次待核",
     "skills": [
       "cangjie-m121-child-image-first",
       "cangjie-m121-documentation-trace",
@@ -756,7 +745,7 @@
     ]
   },
   "m122": {
-    "book": "《童年与社会》 爱利克·埃里克森",
+    "book": "Erik H. Erikson, Childhood and Society, 2nd ed. revised/enlarged（W. W. Norton, 1963）；高丹妮、李妮译《童年与社会》（世界图书出版公司，2018，ISBN 9787519239923）；1992罗一静等编译本为290页选译本，不可混用",
     "skills": [
       "cangjie-m122-configuration-comparison",
       "cangjie-m122-crisis-reframe",
@@ -768,7 +757,7 @@
     ]
   },
   "m123": {
-    "book": "《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特",
+    "book": "Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy（Putnam, 1995；1996 Penguin paperback subtitle: Understanding Self-Motivation）；王正林译《内在动机：自主掌控人生的力量》（机械工业出版社，2020，ISBN 9787111660231）",
     "skills": [
       "cangjie-m123-aspiration-compass",
       "cangjie-m123-autonomy-support-five",
@@ -780,7 +769,7 @@
     ]
   },
   "m124": {
-    "book": "《论教育之宗旨》 王国维",
+    "book": "王国维《论教育之宗旨》，《教育世界》第56号（1903）；清华档案标注6月下，部分二手来源标注8月，期号为稳定锚点；徐俊2023年来源谱系论为待原始日文文献验证的二手假说",
     "skills": [
       "cangjie-m124-aesthetic-dual-role-guard",
       "cangjie-m124-complete-person-audit",
@@ -792,19 +781,17 @@
     ]
   },
   "m125": {
-    "book": "《蒙台梭利教学法》 玛丽亚·蒙台梭利",
+    "book": "Maria Montessori, The Montessori Method (1912 English edition, trans. Anne E. George; based on 1909 Italian original; Chinese translation used in distillation not identified)",
     "skills": [
       "cangjie-m125-control-of-error",
-      "cangjie-m125-environment-mismatch-diagnosis",
       "cangjie-m125-observation-first-loop",
       "cangjie-m125-prepared-environment",
-      "cangjie-m125-sensitive-period-timing",
       "cangjie-m125-sensory-foundation-first",
       "cangjie-m125-teacher-withdrawal"
     ]
   },
   "m126": {
-    "book": "《培养人性》 玛莎·努斯鲍姆",
+    "book": "Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997); 李艳译《培养人性：从古典学角度为通识教育改革辩护》（上海三联书店，2013）",
     "skills": [
       "cangjie-m126-argument-audit",
       "cangjie-m126-canonical-internal-critique",
@@ -816,7 +803,7 @@
     ]
   },
   "m127": {
-    "book": "《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基",
+    "book": "Vasyl Sukhomlynsky, Serdtse otdaiu detiam (first Russian ed. 1969; 2012 Kyiv ed. based on 1966 manuscript); Chinese edition used in distillation not identified",
     "skills": [
       "cangjie-m127-connect-before-correct",
       "cangjie-m127-five-education-lens",
@@ -876,7 +863,7 @@
     ]
   },
   "m132": {
-    "book": "《认知发展》 约翰·H·弗拉维尔、帕特丽夏·H·米勒",
+    "book": "《认知发展》（2002年第四版） 约翰·H·弗拉维尔、帕特丽夏·H·米勒、斯科特·A·米勒",
     "skills": [
       "cangjie-m132-cognitive-diagnosis-loop",
       "cangjie-m132-constraints-three-factors",
@@ -936,7 +923,7 @@
     ]
   },
   "m137": {
-    "book": "《普通教育学》 约翰·弗里德里希·赫尔巴特",
+    "book": "《普通教育学》（1806年初版） 约翰·弗里德里希·赫尔巴特",
     "skills": [
       "cangjie-m137-apperception-bridge",
       "cangjie-m137-deduction-chain-audit",
@@ -1140,7 +1127,7 @@
     ]
   },
   "m154": {
-    "book": "《聪明教学7原理》 苏珊·A·安布罗斯等",
+    "book": "《聪明教学7原理》（2010；中译本2012） 苏珊·A·安布罗斯等",
     "skills": [
       "cangjie-m154-development-climate-fit",
       "cangjie-m154-mastery-three-conditions",
@@ -1200,7 +1187,7 @@
     ]
   },
   "m159": {
-    "book": "《儿童的语言和思维》 让·皮亚杰",
+    "book": "《儿童的语言与思维》（1923） 让·皮亚杰（与A. Deslex、G. Guex等合作者）",
     "skills": [
       "cangjie-m159-clinical-probe",
       "cangjie-m159-decentering-drill",
@@ -1212,7 +1199,7 @@
     ]
   },
   "m160": {
-    "book": "《发生认识论原理》 让·皮亚杰",
+    "book": "《发生认识论原理》（1970；中译本1981） 让·皮亚杰",
     "skills": [
       "cangjie-m160-conflict-design",
       "cangjie-m160-convergence-decision",
@@ -1224,7 +1211,7 @@
     ]
   },
   "m161": {
-    "book": "《教育科学与儿童心理学》 让·皮亚杰",
+    "book": "《教育科学与儿童心理学》（1969；中译本1981） 让·皮亚杰",
     "skills": [
       "cangjie-m161-action-symbol-ladder",
       "cangjie-m161-disequilibrium-engine",
@@ -1308,14 +1295,13 @@
     ]
   },
   "m168": {
-    "book": "《儿童心理之研究》 陈鹤琴",
+    "book": "《儿童心理之研究》（1925年初版；1930/1933年再版） 陈鹤琴",
     "skills": [
       "cangjie-m168-continuous-observation-diary",
       "cangjie-m168-developmental-sequence-mapping",
       "cangjie-m168-environment-enrichment",
       "cangjie-m168-intervention-revalidation-loop",
       "cangjie-m168-modeling-imitation-audit",
-      "cangjie-m168-nine-window-observation",
       "cangjie-m168-theory-case-conclusion"
     ]
   },
@@ -1368,7 +1354,7 @@
     ]
   },
   "m173": {
-    "book": "《艺术与人的发展》 霍华德·加德纳",
+    "book": "《艺术与人的发展》（1973；中译本1988） 霍华德·加德纳",
     "skills": [
       "cangjie-m173-cross-cultural-symbol-audit",
       "cangjie-m173-domain-transfer-test",

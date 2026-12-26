@@ -2,8 +2,8 @@
 name: cangjie-m69-radical-monopoly-test
 description: |
   当你怀疑某个行业/制度不只是份额高，而是垄断了"需求本身"、让人连"还能怎样"都想不出来，或想判断替代方案是否被制度性排除时使用。语言信号：「除了这样还能怎样」「想不出别的办法」「它不是做得大是把路堵死了」「替代根本没机会」。适用于行业结构诊断、标准/认证垄断审计、组织惯性分析、政策评估；不适用于普通市场份额竞争分析或替代选项本就开放的充分竞争市场。英文触发：radical monopoly / monopoly of the need itself / foreclosed alternatives / imagine no alternative.
-source_book: 《去学校化社会》 伊万·伊利奇
-source_chapter: 第四章「制度光谱」；第五章「荒谬的一致性」；表6-1「激进垄断」；表6-2 判断J7；第五节表5-3「反例压力测试」
+source_book: Cross-book synthesis — Ivan Illich, *Tools for Conviviality* (Harper & Row, 1973; ISBN 9780060803087), Section III.2 “Radical Monopoly”; applied to the school monopoly discussed in *Deschooling Society* (Harper & Row, 1971), Chapters 1 and 4. The term “radical monopoly” is not used in *Deschooling Society*.
+source_chapter: *Tools for Conviviality* (1973), Section III.2 “Radical Monopoly”; *Deschooling Society* (1971), Chapters 1 and 4, for the school’s institutional monopoly and false-public-utility analysis. Applying the radical-monopoly concept to schooling is the distiller’s cross-book synthesis.
 tags: [radical-monopoly, foreclosed-alternatives, institution, diagnosis, critique]
 related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-learning-web-design, cangjie-m69-diagnosis-solution-gap-audit]
 ---
@@ -12,19 +12,19 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-s
 
 ## R — 原文 (Reading)
 
-> 「当一种制度垄断了需求本身，人就连'还能怎样'都想不出来了。」【转述】
+> 「激进垄断指一种工业生产过程独占某项迫切需求的满足方式，并排除非工业活动参与竞争；它不同于单一品牌的市场垄断。」【转述概括自《共生工具》Section III.2】
 
-— 据解析文本「表6-2 十条可引用判断J7」与「第四、五章 激进垄断／荒谬的一致性」【转述】，锚点：论6「激进垄断」、表6-1「激进垄断」、第三节二 M4之外垄断操作化、第五节三「隐藏前提」
+— “激进垄断”术语据Illich《共生工具》（*Tools for Conviviality*, 1973）Section III.2；《去学校化社会》只提供学校制度垄断的相关分析，不使用该术语。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-伊利奇区分两种垄断：**商品垄断**（一家企业占有较高份额）与**激进垄断**（垄断了某一类需求本身，使替代方案被制度性地排除）。学校属于后者——它不只是"教得最多"，而是把"学习"定义成"受教"，让人想不出"不经学校也能学"的路径。
+Illich在《共生工具》第III.2节区分通常的企业/品牌垄断与激进垄断：后者是某种工业生产过程独占一项迫切需求的满足方式，并排除非工业活动参与竞争。将这一概念用于分析学校对教育资格和学习路径的垄断，是本卡的跨书应用；不能说《去学校化社会》第4章直接使用了“激进垄断”术语。
 
-测试核心是"替代是否被制度性排除"：不是看有没有竞品，而是看替代路径在法律、认证、资金、观念上是否被堵死。金句说得很准："当一种制度垄断了需求本身，人就连'还能怎样'都想不出来了。"这对抗的是"份额高=激进垄断"的误用——激进垄断的判据是"替代被排除"，不是市场份额。
+测试核心是“替代是否真正可行”：不仅列出理论上存在的路径，还要检查法律、认证、资金、基础设施和社会承认是否使其无法满足同一需求。金句说得很准："当一种制度垄断了需求本身，人就连'还能怎样'都想不出来了。"这对抗的是"份额高=激进垄断"的误用——激进垄断的判据是"替代被排除"，不是市场份额。
 
-作者判断：这一机制在医疗、能源、交通领域同样可见，是全书站得住的论点之一（第七节逐条评断）。但边界在：他把"制度必然走向垄断"当线性逻辑，忽略制度的保护性功能；且"替代是否真的被排除"是可反诘的（表6-2 J7）。
+本卡将该概念迁移到教育、医疗、交通等领域；每个领域都需独立证明是否存在非工业替代被排除，不能直接套用结论。但边界在：他把"制度必然走向垄断"当线性逻辑，忽略制度的保护性功能；且"替代是否真的被排除"是可反诘的（表6-2 J7）。
 
 这一技术可迁移到任何"默认路径垄断"诊断——行业标准、认证体系、组织惯例，凡问"为什么没人想到别的做法"处皆可用。
 
@@ -32,13 +32,13 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-s
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：学校垄断"教育"这一类别（第四、五章 / J7）
+### 示例 1：把“激进垄断”概念迁移到学校制度（跨书综合）
 - **问题**：学校为何不可替代？它只是规模大，还是堵死了别的路？
 - **方法论的使用**：区分商品垄断与激进垄断，指出学校垄断的是"教育"这一类别本身——把"学习"等同于"受教"，把"能力"等同于"证书"，使非受教的学习不被承认。
 - **结论**：激进垄断剥夺了替代可能，压缩了人的想象。
-- **结果**：成为全书站得住的论点之一，并扩展到医疗、能源领域；反诘是"替代是否真的被排除"。
+- **结果**：这是跨书概念应用，不是《去学校化社会》原文直接使用“激进垄断”的案例。
 
-### 案例 2：把激进垄断用于发展援助诊断（第三节表3-2 / M4+M2）
+### 示例 2：把激进垄断用于发展援助诊断（蒸馏者迁移）（第三节表3-2 / M4+M2）
 - **问题**：发展援助项目为何常制造新依附？
 - **方法论的使用**：对援助问"它假设受助者缺什么"，发现"缺教育"常实为"缺制度通道"；用激进垄断视角看援助如何垄断了"何为发展"的定义。
 - **结论**：垄断需求本身比垄断商品更隐蔽、更有害。
@@ -94,7 +94,7 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-s
 - 高风险专业领域确需统一认证以保证安全（如医疗执业资格）。
 - 只想做常规市场份额/竞品分析，无意触及制度结构。
 
-### 作者在书中警告的失败模式
+### 本卡审计者识别的失败风险
 
 - 把"激进垄断"当"市场垄断"——只看份额，不看替代是否被排除（表6-3误用四）。
 - "制度单因"：把一切问题归于垄断，忽略市场、国家、阶层策略（第四节弱点二）。
@@ -120,6 +120,6 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-s
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四、五章、表6-1、表6-2 J7、第三节表3-2、第五节表5-3多处佐证）／V2 ✓（可外推到行业标准、认证垄断、组织惯性与政策评估等书中未明说场景）／V3 ✓（"垄断需求本身""连还能怎样都想不出"为反直觉判断）
-- **来源文件**：伊万·伊利奇《去学校化社会》SY.md
+- **三重验证**：V1：1973年英文《Tools for Conviviality》III.2及1971年《Deschooling Society》第1、4章已核对；中文逐页映射待补／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（关键判断保留反直觉性，但不当作作者原句）
+- **来源文件**：本卡原标注SY.md；当前未在仓库分支或资料库中找到；英文原文关键章节已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18

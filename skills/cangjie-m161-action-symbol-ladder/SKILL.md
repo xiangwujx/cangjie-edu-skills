@@ -2,13 +2,13 @@
 name: cangjie-m161-action-symbol-ladder
 description: |
   当你或对方"道理都懂就是不会"、面对抽象概念卡住、或要把抽象知识退回可操作层面重新上手时使用。语言信号：「道理都懂就是不会」「太抽象了理解不了」「退回从头做一遍」「怎么从具体到抽象」。适用于数学与逻辑教学、抽象概念讲解、职场带教、自学破解难题；不适用于对方已稳固掌握运算、需直接进行符号推演的场合。英文触发：action representation symbol / concrete to abstract / enactive iconic symbolic / concrete manipulatives / scaffold abstraction.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 六.第七步"符号提升（Abstract）"；9.1"动作—表象—符号阶梯"；4.2"运算"；六.第五步"供给活动（Operate）"
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date. Comparison only: Bruner, Jerome S. (1966), Toward a Theory of Instruction (Cambridge, MA: Harvard University Press), for the separate enactive/iconic/symbolic representation scheme; this is not Piaget's named three-step ladder.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The action/image/symbol ladder is a distiller's teaching organization; exact original page mapping and wording remain to be verified.
 tags: [abstraction-ladder, manipulatives, representation, symbol, scaffolding]
 related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-structure-diagnosis]
 ---
 
-# 动作—表象—符号阶梯：把抽象退回操作层再逐级上升
+# 行动—表征—符号：蒸馏者教学脚手架
 
 ## R — 来源摘录（解析稿转述，非逐字原文）
 
@@ -20,15 +20,15 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 
 ## I — 方法论骨架 (Interpretation)
 
-动作—表象—符号阶梯给出一条通用的理解路径：任何抽象难题，都可以先退回到可动手操作的层面重新上手（动作），再形成可回想的表象（表象），最后才接入语言与符号（符号）。皮亚杰的发生学依据是——运算源于内化的动作，符号不是理解的起点而是终点；具体运算阶段离不开实物操作，形式运算也需教育条件支持，并非人人自动达成。
+“动作—表象—符号”是本Skill为教学设计构造的递进脚手架，不是Piaget命名的三阶段模型，也不能与Bruner的“动作性—映像性—符号性表征”直接等同。其Piagetian依据限于运算与主体动作协调、操作活动对概念形成的作用；具体路径须按学科和任务设计。
 
-它对抗的是"直接讲抽象道理"的捷径。当对方在符号层卡住，继续加码符号讲解只会加深"道理都懂就是不会"的僵局；正确动作是降一级——退回操作层，让结构在做中重新生成，再逐级上升。这与"直观—运算"辨析互补：辨析判断卡在哪一层，阶梯提供上下移动的路径。
+它对抗的是在学习者尚不能解释符号关系时一味增加符号讲解。退回操作层是一种可能的支架选择，但不保证所有学习者都必须按固定的动作—表象—符号顺序前进；教学应根据先备知识、表征能力和任务要求调整。
 
-解析文本把"动作—表象—符号"的上升明确为破解学习困境的通用环节，可迁移到数学教学、概念讲解、技能训练与自学：凡遇抽象障碍，先找可操作的实物或类比，再过渡到表象与符号。
+本Skill把操作、图像/表征与符号表达组织成教学脚手架；这是蒸馏者的迁移方案。它可用于数学教学和技能训练，但不应标成Piaget原著的固定学习阶段或普遍发展顺序。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者教学示例
 
 ### 示例 1：分数概念的动作—表象—符号上升（蒸馏者构造示例）
 - **问题**：学生背下 1/2 > 1/3 的符号结论，却没有运算支撑。

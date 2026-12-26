@@ -2,8 +2,8 @@
 name: cangjie-m126-narrative-imagination
 description: |
   当你想理解一个与自己处境相距很远的人（不同文化、阶层、立场），或想让公共判断、法律、产品决策带上"他者的体温"时使用。语言信号：「我根本无法理解他」「换位思考怎么做」「读文学有什么用」「他为什么要那样做」。适用于跨文化沟通、偏见修复、公共政策与法律判断、文学教育与同理心训练；不适用于需要即时客观数据分析的技术决策，也不是情绪感染式的同情。英文触发：narrative imagination / imagine yourself in another's place / literary empathy / perspective taking.
-source_book: 《培养人性》 玛莎·努斯鲍姆
-source_chapter: 第4节 叙事想象力章（F3）；第5节 五步流程第二步·叙事换位；第6节 金句④叙事想象力、核心论点3；第8节 认知迁移体系「换位阅读」
+source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
+source_chapter: Chapter III “The Narrative Imagination” (pp.85–112), with related examples in Chapters IV–VII (pp.113–256). The narrative-imagination exercises in this Skill are distiller applications.
 tags: [narrative-imagination, empathy, perspective-taking, literature, public-reason]
 related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-circles, cangjie-m126-capability-first-design, cangjie-m126-argument-audit]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-
 
 > 「叙事的想象力——经文学进入他者处境的感知能力，是公共理性的体温。」【转述·推断】
 
-— 据解析文本「第4节 F3 叙事想象力」与「第6节 核心论点3、金句④」【转述·推断】，锚点：第2节核心立论"文学的叙事想象力"、F3、第5节五步流程第二步、第7节波斯纳批评
+— 依据1997年英文版Chapter III “The Narrative Imagination”及Chapter IV–VII的跨文化课程案例；换位阅读步骤为蒸馏者应用，原始蒸馏稿未定位。
 
 ---
 
@@ -117,6 +117,12 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4节F3、第5节第二步、第6节核心论点3/金句④、第8节换位阅读多处佐证）／V2 ✓（可外推到跨文化沟通、政策与产品判断等书中明说场景）／V3 ✓（"文学训练进入他者处境、是公共理性体温"为反直觉判断）
-- **来源文件**：玛莎·努斯鲍姆《培养人性》Y.md
+- **来源核验状态**：原著Chapter III及相关跨文化课程案例支持叙事想象力的教育作用；“换位阅读”步骤和迁移清单为蒸馏者工具。文学阅读与持续公民行为之间的因果关系不应夸大。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m126专项审计复核
+- 已按1997年Harvard University Press英文版目录核对章节：导论；Chapter I Socratic Self-Examination；Chapter II Citizens of the World；Chapter III The Narrative Imagination；Chapter IV–VIII为具体课程/校园案例；结语The New Liberal Education。
+- 原著的三项教育能力为批判性自我省察、世界公民意识、叙事想象力；不得与Nussbaum后期的Capability Approach及十项核心能力清单混为一谈。
+- 原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。

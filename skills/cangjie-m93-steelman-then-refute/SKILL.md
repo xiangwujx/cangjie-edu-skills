@@ -2,7 +2,7 @@
 name: cangjie-m93-steelman-then-refute
 description: |
   当你要批判一个理论、方案或观点，却担心自己的反驳只是打稻草人；或想先给对手最强版本再判断它站不站得住时使用。语言信号：「怎么反驳才有说服力」「我是不是在打稻草人」「先说它最强的样子」「哪些站得住哪些站不住」。适用于文献综述、论战写作、方案评审、批判性阅读；不适用于需要快速表态或没有足够材料的仓促判断。英文触发：steelman / strongest version / refutation / fair critique / counterexamples.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); 中文工作译名《自传、政治与性》，不得将“Sexuality”直接窄化为“性别”
 source_chapter: 第七节「理性批判」一（先把派纳放到最强位置）、二（表7-1六路反驳）、三（逐条评断）；第五节四（表5-3反例压力测试）；合规说明七「批判伦理」
 tags: [steelman, critique, refutation, counterexamples, argument-audit]
 related_skills: [cangjie-m93-reconceptualization-shift, cangjie-m93-transfer-boundary-audit, cangjie-m93-autobiography-triangulation]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m93-reconceptualization-shift, cangjie-m93-transfer-bou
 
 # 最强版本反驳法：先立起来，再判断
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994），跨时期论文集；Currere四阶段源头须追溯Pinar与Grumet 1976年前后的原始文本。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号”等为内部编号。
 
 > 「公平的批判须先给对手最强版本。派纳的最强版本是：课程研究长期把'课程'当成可交付的产品，于是研究者的位置被抹掉，教师被训练成执行者；要恢复课程研究的智力生命，必须先把研究者自己放回文本。」【原文·短句】
 
@@ -96,13 +98,13 @@ related_skills: [cangjie-m93-reconceptualization-shift, cangjie-m93-transfer-bou
 - 材料不足，写不出对手的最强版本——此时只会造出想象中的靶子。
 - 纯粹的情绪争论，双方都不接受"先立最强版本"的规则。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 先给弱版本再打倒，制造虚假胜利（合规说明七）。
 - 虚构具名反方、页码与评语；未核原文必须标【待核实】（合规说明七）。
 - 把"先立最强版本"做成替对手宣传——立完必须回到评断。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 本解析自承"未逐页通读中译本"，篇序、页码、译文措辞标【待核实】，裁决依赖可靠二手研究（合规说明二）。
 - "最强版本"由评断者书写，仍可能带有评断者的框架偏向。
@@ -122,6 +124,6 @@ related_skills: [cangjie-m93-reconceptualization-shift, cangjie-m93-transfer-bou
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第七节表7-1六路反驳、第七节三逐条评断、第五节表5-3五类反例、合规说明七批判伦理多处佐证）／V2 ✓（可外推到文献综述、方案评审、团队争议裁决等书中未明说场景）／V3 ✓（"先给对手最强版本"本身为反直觉判据，且"批判的结论不是抛弃而是配对"违背常见非此即彼）
+- **三重验证**：V1 待核（未取得原始蒸馏MD及对应论文全文，当前解析稿锚点不足以独立支持来源验收）（第七节表7-1六路反驳、第七节三逐条评断、第五节表5-3五类反例、合规说明七批判伦理多处佐证）／V2 ✓（可外推到文献综述、方案评审、团队争议裁决等书中未明说场景）／V3 ✓（"先给对手最强版本"本身为反直觉判据，且"批判的结论不是抛弃而是配对"违背常见非此即彼）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18

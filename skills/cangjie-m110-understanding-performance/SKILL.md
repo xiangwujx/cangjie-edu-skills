@@ -2,7 +2,7 @@
 name: cangjie-m110-understanding-performance
 description: |
   当你想判断学生是否真的理解、或要设计一个能"考出理解"的任务，而不是只会复述时使用。语言信号：「怎么算学会了」「怎么考出理解」「只会复述怎么办」「怎么设计表现性任务」。适用于教学目标设定、表现性评价设计、理解性课堂；不适用于纯记忆性内容与标准化事实测验。英文触发：performance of understanding / teaching for understanding / authentic assessment / demonstrate understanding.
-source_book: 《为未知而教，为未来而学》 戴维·珀金斯
+source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Related frameworks: Tina Blythe, The Teaching for Understanding Guide (Jossey-Bass, 1998); Grant Wiggins and Jay McTighe, Understanding by Design (ASCD, 1998/2005), source of the six facets of understanding
 source_chapter: 1.2「立论四·理解表现论」；4.2「理解性表现（Performances of Understanding）」；六「第三步·理解目标设定」；9.1「理解表现检核器」
 tags: [understanding, performance, authentic-assessment, teaching-for-understanding, six-faces]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-steps, cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-handover]
@@ -20,7 +20,7 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 
 ## I — 方法论骨架 (Interpretation)
 
-珀金斯把"理解"重新定义为一种表现性能力：理解不是知道多少，而是能围绕主题做多少种思考要求的事——解释、阐明、应用、洞察、移情、自我认识。这推翻了"懂了=能复述"的传统定义。"为理解而教"框架包含四要素：生成性主题、理解目标、理解性表现、持续性评估。
+珀金斯强调通过“理解性表现”（performances of understanding）观察学习者能否灵活运用、解释和迁移所学。解释、阐明、应用、观点、移情、自我认识这“六侧面”主要属于Wiggins与McTighe的UbD框架，不能归为珀金斯原创定义。“为理解而教”（Teaching for Understanding）框架的四要素包括生成性主题、理解目标、理解性表现和持续性评估；这是Project Zero相关研究传统，须与UbD六侧面区分。
 
 机制是让学生持续"做理解"，而非反复"听讲解"。只会复述不等于理解——必须能在真实任务中解释、应用、论证、迁移。教学以表现性任务为中心：一课一个表现目标，宁深勿滥。
 
@@ -30,17 +30,17 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：三角函数的理解目标设定（六·九步案例第三步）
+### 案例 1：三角函数的理解目标设定（蒸馏者构造示例，非原著实证案例）
 - **问题**：怎样把"会解三角函数题"升级为真正的理解目标？
 - **方法论的使用**：设定一个理解性表现——能用三角函数解释"为什么吉他同一根弦不同位置音高不同"。
 - **结论**：理解目标不是记住公式，而是能围绕主题做一件思考要求的事（解释）。
-- **结果**：学生在"为音乐社调音"的全局游戏中做解释，单元测试持平而迁移测验大幅提升。
+- **结果**：本示例说明如何把公式目标转为解释任务；未提供可核验的单元测验或迁移测验数据，不报告效果差异。
 
-### 案例 2：二次方程听证会的追问（2.4）
+### 案例 2：二次方程听证会的追问（跨技能迁移示例，主要对应生活价值审计）
 - **问题**：若二次方程的辩护理由是"训练思维"，有没有更真实的表现载体？
 - **方法论的使用**：追问学生能否用预算、统计、博弈等真实材料做思维的表现，而非解抽象方程。
 - **结论**：理解须在真实表现中证成，而非在符号操练中假设。
-- **结果**：成为"换算法"论证的一环——同样的素养换生活价值的载体。
+- **结果**：该案例主要支持课程生活价值审计；将其作为理解性表现的证据属于跨技能迁移，不能混作同一原著案例。
 
 ---
 
@@ -119,6 +119,6 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论四、4.2理解性表现、六第三步、9.1检核器多处佐证）／V2 ✓（可外推到表现性评价设计、教学目标设定等书中9.1/9.2所列场景）／V3 ✓（"理解=能做的六种事""只会复述=未理解"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（1.2立论四、4.2理解性表现、六第三步、9.1检核器多处佐证）／V2 ✓（可外推到表现性评价设计、教学目标设定等书中9.1/9.2所列场景）／V3 ✓（“理解需通过多种表现检验，不能只看复述”作为反直觉判断；六侧面归属Wiggins与McTighe）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18

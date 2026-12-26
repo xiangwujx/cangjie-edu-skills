@@ -2,15 +2,17 @@
 name: cangjie-m104-scaffolding-fading
 description: |
   当你设计教学/培训支持，纠结"该给多少帮助、什么时候撤"，或发现支持太多学生不动脑、支持太少又进不去时使用。语言信号：「要不要给样例」「讲太多还是放手」「扶多久才撤架」「 Howe much guidance」。适用于备课、培训设计、挑战式任务设计、新手带教；不适用于已经能独立完成的任务（应撤离）或只需直接告知答案的场合。英文触发：scaffolding / fading / worked examples / cognitive responsibility / productive difficulty.
-source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_chapter: 3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3
+source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): core ch. 19 "Research on Scaffolding" by Iris Tabak and Eleni A. Kyza, with adjacent chs. 17–18 and 20–22 by van Merriënboer & Kirschner; Dillenbourg et al.; van Gog & Rummel; Hmelo-Silver et al.; Linn et al.
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3
 tags: [scaffolding, fading, worked-examples, cognitive-load, guidance]
 related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research]
 ---
 
 # 脚手架撤架：指导的关键是时机与认知保留
 
-## R — 原文 (Reading)
+## R — 来源锚点与编著性质 (Reading)
+
+**版本线索：**本组对应Frank Fischer、Cindy E. Hmelo-Silver、Susan R. Goldman、Peter Reimann主编的 *International Handbook of the Learning Sciences*（Routledge, 2018，ISBN 9781138831763）。这是多作者研究手册，各章作者不同，不能将所有理论归给四位编者。原始蒸馏MD未在Library定位；解析稿中的“第4章F2、六步循环、四齿轮、证据链预算、辩证还原”等须区分原章概念与蒸馏者综合。AIR框架、DBR、共享调节等有各自独立的理论来源，须追溯到具体作者与原始论文。
 
 > 「为每项支持写明'它替学习者承担什么、保留什么、何时撤'。若支持替掉的是目标思考，就削弱；若替掉的是无关搜索和程序杂务，就保留；若学习者已能独立完成，就撤离。」【转述·推断】
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节研究与解析稿迁移示例 (Past Application)
+
+**案例状态：**WallCology、协作探究、设计型研究和调节学习案例应标注具体章节作者、研究场景与证据；四齿轮循环、LEARN五步、证据链预算和辩证还原等若未见于原章，均为蒸馏者工具，不得作为手册编者的正式模型。
 
 ### 案例 1：统计入门的样例→半完成→独立（3.5 假设案例）
 - **问题**：新手分析复杂统计任务，如何分配指导？
@@ -94,13 +98,13 @@ related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, c
 - 只需直接告知结论的紧急场合。
 - 任务本身无目标推理、纯机械操作——无需认知责任分配。
 
-### 作者在书中警告的失败模式
+### 研究边界与风险提示（各章作者观点/解析稿归纳须区分）
 
 - 把脚手架理解为"降低标准或替做答案"——替掉目标思考就削弱学习（6.2）。
 - 以"探究/真实"之名撤去必要指导（2.5）。
 - 用固定指导比例，忽略专长与阶段（3.5边界）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与学习科学争议（非编者自述）
 
 - 支持过量与不足的临界点因任务而异，本书未给出通用剂量。
 - 手册承认强情境论低估成分练习的批评（Kirschner 等，7.1），脚手架须与明确指导合读。
@@ -121,6 +125,7 @@ related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.5脚手架×样例×问题解决、2.5现实启发、第17—22章、6.1论点3、6.2概念表多处佐证）／V2 ✓（可外推到带新人、AI辅助判断等书中未明说场景）／V3 ✓（"指导多少看认知责任分配而非指导量""探究不等于低指导"为反直觉判断）
+- **审计状态**：手册书目与编者信息已核；具体章节作者、原始蒸馏MD及逐页引文仍需核验。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（3.5脚手架×样例×问题解决、2.5现实启发、第17—22章、6.1论点3、6.2概念表多处佐证）／V2 ✓（可外推到带新人、AI辅助判断等书中未明说场景）／V3 ✓（"指导多少看认知责任分配而非指导量""探究不等于低指导"为反直觉判断）
 - **来源文件**：弗兰克·费舍尔等《国际学习科学手册》.md
 - **蒸馏时间**：2026-12-18

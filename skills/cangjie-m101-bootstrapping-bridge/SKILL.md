@@ -2,7 +2,7 @@
 name: cangjie-m101-bootstrapping-bridge
 description: |
   当学习者已有粗略直觉，却要获得精确符号概念（整数、分数、数词系统），且"讲了定义还是不会用"时使用。语言信号：「数概念怎么教」「符号阶段能跳过吗」「有直觉但到不了精确」「怎么从模糊到精确」。适用于数学概念教学、符号系统引入、从近似量到精确量的跨越设计；不适用于直觉类精细校准或纯技能操作流程。英文触发：bootstrapping / number words / symbolic scaffolding / conceptual discontinuity / exact integer.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 第二部分（凯里执笔）；2.2核心立论第4条；3.1自举跨越模型；3.3实操方法论其二；6.2核心概念谱系「自举」；6.3金句7
 tags: [bootstrapping, number-concept, symbolic-scaffolding, discontinuity, exact-integer]
 related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calibration, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 
 # 自举跨越：从近似直觉到精确符号概念的四步搭桥
 
-## R — 原文 (Reading)
+## R — 来源锚点与章节性质 (Reading)
+
+**书目纠正：**本条目不是独立专著，而是第三章“Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge”，收录于Sabina M. Pauen编 *Early Childhood Development and Later Outcome*（Cambridge University Press, 2012，ISBN 9780521765503），页33—65。章节由Renée Baillargeon与Susan Carey合著，但明确分工：Part I（物理知识）由Baillargeon撰写，Part II（数量知识）由Carey撰写。解析稿中的“第2节、第四节F1—F8、第五节五步闭环、第六节实操”等为蒸馏稿内部编号，不是原书章节编号。原始蒸馏MD未在Library定位；本轮已直接核对英文PDF。
 
 > 「精确整数概念的对象档案底座与数词列表之间，需经类比映射完成自举对接。」【转述·推断】
 >
@@ -24,7 +26,7 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 
 自举处理发展形态中的"断裂"一侧：精确整数概念与初始数量系统之间是不连续的，不能靠系统内微调得到，必须经由一套**符号自举程序**跨越。它对抗的是"直觉够了，多练就精确"的错觉——近似量感和精确整数是两套表征，中间有鸿沟。
 
-四步跨越机制：**数词列表占位 → 结构识别 → 类比映射 → 系统涌现**。先让符号（数词）占据位置，识别符号系统的结构，再把核心系统的直觉底座类比映射到符号结构上，最终涌现出新的精确整数系统。凯里强调：这一步**须语言符号先行**——前语言阶段的跨越机制不明。
+本卡把原章的自举论述整理为四步操作化路径：**数词列表占位 → 结构识别 → 类比映射 → 系统涌现**；这是蒸馏者的流程表达，不应当作作者原文固定四步。先让符号（数词）占据位置，识别符号系统的结构，再把小集合的对象档案与数词列表建立映射，并理解数词序列的结构；近似数量系统可提供数量大小的粗略参照，但不能单独生成精确整数概念。凯里强调：这一步**须语言符号先行**——前语言阶段的跨越机制不明。
 
 作者判断有明确教育含义：精确数概念依赖符号自举，不可跳过符号阶段。这与物理域"核心内校准、可早教"形成对照——两域教学策略不可混用（3.2对读三）。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**遮挡、容纳、碰撞、饼干选择、数词学习和子集知数者研究属于本章引用的实验材料；幼儿园教学流程、课堂分组和五步诊断等如无明确页码，属于解析稿迁移示例。不得把违背预期范式的注视时长直接等同于婴儿已形成成人式概念，须说明实验控制和推断范围。
 
 ### 案例 1：数概念获得的数量案例（1.3 写作处境·数量案例）
 - **问题**：从对象档案与模拟数量两个核心系统，如何到达精确整数概念？
@@ -42,7 +46,7 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 
 ### 案例 2：自举四步跨越（3.1 自举跨越模型）
 - **问题**：断裂具体如何跨越？
-- **方法论的使用**：数词列表占位 → 结构识别 → 类比映射 → 系统涌现，四步依次推进。
+- **方法论的使用**：数词列表占位 → 结构识别 → 类比映射 → 系统涌现，按蒸馏者归纳的四步路径展开；实际发展过程可能交互、反复，不必假定严格线性顺序。
 - **结论**：符号先行是跨越的前提。
 - **结果**：自举跨越模型成立；边界是前语言阶段跨越机制不明、须语言符号先行（3.1边界）。
 
@@ -83,7 +87,7 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 3. **结构识别**：引导学习者识别符号系统的内在结构（顺序、单位、进位）。
    - 完成标准：能说出符号间的关系规则。
 4. **类比映射**：把核心直觉底座类比映射到符号结构上。
-   - 完成标准：学习者能把"近似量感"对应到"精确符号"。
+   - 完成标准：学习者能把小集合的对象追踪与数词建立对应，并说明近似数量表征与精确数词表征的差别。
 5. **系统涌现检验**：在新情境中检验精确概念是否成立（换数量、换记法）。
    - 完成标准：能在新情境中一致使用精确概念，而非退回近似。
    - 判停条件：若退回近似，回到第2步检查符号占位是否扎实。
@@ -100,13 +104,13 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 - 前语言阶段、无符号系统可用的跨越任务——本方法前提不成立。
 - 纯操作流程、无概念系统跨越的技能训练。
 
-### 作者在书中警告的失败模式
+### 研究推论边界与风险提示（解析稿归纳）
 
 - 跳过符号阶段：精确数概念依赖符号自举，不可跳过（2.4现实启发）。
 - 把"不连续"当行为突变：它只适用于表征系统层面（3.3其三）。
 - 用校准式开发去教跨越式目标——两域教学策略不可混用（3.2对读三）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与发展认知研究争议（非作者自述）
 
 - 自举须语言符号先行，前语言阶段的跨越机制不明（3.1边界、6.2边界界定）。
 - 模拟数量系统是否"数特异"在 2017 年后遭系统挑战（量感之争，3.1边界）。
@@ -127,6 +131,7 @@ related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calib
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二部分、2.2核心立论第4条、3.1自举跨越模型、6.2自举、6.3金句4/7多处佐证）／V2 ✓（可外推到分数教学、科学量纲、形式化记号引入等书中未明说场景）／V3 ✓（"精确数概念不可跳过符号阶段""不连续是系统层面非行为突变"为反直觉判断）
+- **审计状态**：已核英文原章、编者、章节作者分工及页码范围；原始蒸馏MD未定位。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（第二部分、2.2核心立论第4条、3.1自举跨越模型、6.2自举、6.3金句4/7多处佐证）／V2 ✓（可外推到分数教学、科学量纲、形式化记号引入等书中未明说场景）／V3 ✓（"精确数概念不可跳过符号阶段""不连续是系统层面非行为突变"为反直觉判断）
 - **来源文件**：巴亚尔容&凯里《核心认知及其超越》Y.md
 - **蒸馏时间**：2026-12-18

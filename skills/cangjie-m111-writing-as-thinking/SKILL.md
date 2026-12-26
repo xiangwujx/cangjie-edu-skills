@@ -2,13 +2,13 @@
 name: cangjie-m111-writing-as-thinking
 description: |
   当你有一个模糊的直觉、写不出来或讲不清，想借写作把模糊逼成清晰、暴露思维缝隙时使用。语言信号：「我大概懂但写不出来」「写出来才发现有漏洞」「讲给外行听才真正懂」。适用于学术写作、代码注释、教学讲稿、费曼式短文、复盘记录；不适用于写作会替代必要验证的场景，或只需口头快速沟通的场合。英文触发：writing as thinking / clarify by writing / Feynman technique / expose gaps / teach to learn.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition. Feynman-related claims cited in this skill are cross-source comparisons from the analysis draft, not Bessis’s own named framework
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5
 tags: [writing, clarification, feynman, expose-gaps, understanding]
 related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
 
-# 写作即理解：把模糊直觉逼成句子，让缝隙现形
+# 写作参与理解：把模糊直觉外显，让缝隙现形
 
 ## R — 原文 (Reading)
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 
 ## I — 方法论骨架 (Interpretation)
 
-写作即理解把"写作"从表达环节前移到思考环节：写作不是记录已经想清楚的东西，而是逼迫模糊直觉成句，从而暴露出你其实没想清楚的地方。费曼论点F7记录了"研究数学时写数学"与"实验科学事后写报告"的差别——前者写作参与思考。
+本卡将写作视为参与思考和校验理解的工具：把模糊直觉外显成句，有助于暴露概念缺口；但写作本身不自动产生正确理解，仍需证据、反馈和修订。“研究数学时写数学”与“实验科学事后写报告”的对照来自解析稿的费曼论点F7，是跨作者参照，不应归为贝西原著的逐字观点。
 
 机制是"模糊直觉 → 被迫成句 → 暴露缝隙 → 修正 → 清晰"。它对抗的是"我以为我懂了"的错觉：很多模糊在脑子里可以蒙混过关，一写成句子就露馅。掌握门槛是四.3原则3"能讲给外行听才算理解"，具体载体包括费曼式短文、教学讲稿、代码注释。
 
@@ -30,16 +30,16 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：研究与实验科学的写作之差（三.2 F7）
+### 案例 1：研究与实验科学的写作之差（费曼论点的跨作者参照，非贝西原著案例）
 - **问题**：数学家写数学与实验科学家写报告有什么根本不同。
 - **方法论的使用**：前者在写作中推进思考、暴露并修补缝隙，后者是完成后记录。
 - **结论**：写作可以是理解的发生地，而非结果的包装。
-- **结果**：确立"写作即理解"命题的论据。
+- **结果**：为“写作可以参与理解”提供跨作者参照，不单独证明写作必然带来理解。
 
-### 案例 2：三件训练"看见自己如何思考"的事（三.1认知贡献）
+### 案例 2：三件训练"看见自己如何思考"的事（解析稿归纳，非原著固定清单）
 - **问题**：如何让读者获得对自身思维过程的觉知。
 - **方法论的使用**：识别记符号还是看对象、主动为抽象概念造图像、用写作逼模糊直觉变清晰。
-- **结论**：写作是三种认知工具之一，承担"逼清晰"的功能。
+- **结论**：写作是可选的认知外显工具之一；其效果取决于准确表达、反馈和反复修订。
 - **结果**：与"心理图像""双层透镜"共同构成本书的认知贡献。
 
 ---
@@ -63,7 +63,7 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m111-system3-loop` 的区别：写作是本 skill 的核心动作，系统3是包含写作在内的完整校正循环。
+- 与 `cangjie-m111-system3-loop` 的区别：写作是外显和检查思路的一种方式，系统3是包含多种校正活动的概念性循环。
 - 与 `cangjie-m111-official-secret-lens` 的区别：透镜做诊断，写作是把知觉层外化、逼其清晰的执行手段。
 
 ---
@@ -115,6 +115,6 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M6、三.1认知贡献、三.2 F7、四.3原则3、六.1 F5多处佐证）／V2 ✓（可外推到代码注释、教学讲稿、复盘记录）／V3 ✓（"写作是理解的发生地而非结果包装"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M6、三.1认知贡献、三.2 F7、四.3原则3、六.1 F5多处佐证）／V2 ✓（可外推到代码注释、教学讲稿、复盘记录）／V3 ✓（“写作可以帮助生成和检验理解，但不自动保证理解正确”作为反直觉判断）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18

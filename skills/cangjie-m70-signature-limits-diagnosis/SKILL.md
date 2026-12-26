@@ -2,8 +2,8 @@
 name: cangjie-m70-signature-limits-diagnosis
 description: |
   当你想判断某个认知系统/能力是否真实存在，或想诊断学生为何在同一类任务上反复失败（是能力缺席还是不够努力）时使用。语言信号：「他是不是缺了某种能力」「总是在这类题上栽」「失败模式有规律」「怎么知道系统存在」。适用于学习困难诊断、能力测评设计、认知实验设计、产品用户能力画像；不适用于用一次失败就下结论或没有对照条件的粗略评估。英文触发：signature limits / task-specific failure / double dissociation / diagnose the missing system / failure as evidence.
-source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（domain and task specificity 逐字核验）；3.1「标志性限制模型」；4.3五步流程第2步；6.2概念谱系「标志性限制」
+source_book: 论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (November 2000), DOI 10.1037/0003-066X.55.11.1233. This is an award address; the editor’s note states it was not peer reviewed. Supplementary: Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x. Supplementary external example: Cheng (1986), “A purely geometric module in the rat’s spatial representation.”
+source_chapter: 2000 article abstract and sections “Core Knowledge of Objects” and “Core Knowledge of Numerosity.” “Signature limits” is the distiller’s label for the paper’s phrase “characteristic limits of domain and task specificity.”
 tags: [signature-limits, domain-specificity, diagnosis, failure-analysis, assessment]
 related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-domain-specificity-check, cangjie-m70-evidence-weight-audit]
 ---
@@ -14,15 +14,15 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-domain-specificit
 
 > "These core knowledge systems show characteristic limits of domain and task specificity: Each serves to represent a particular class of entities for a particular set of purposes."（这些核心知识系统表现出领域与任务特异性的标志性限制：每一系统都服务于以特定目的表征特定类别的实体。）【原文·摘要逐字核验】
 
-— 据解析文本「6.3 原文金句第2条·摘要·PubMed逐字核验」与「3.1 标志性限制模型」【原文】，锚点：摘要、3.1标志性限制模型、4.3第2步、6.2概念谱系
+— 据Spelke（2000）摘要及物体、数量系统的任务限制；“标志性限制”是本卡对characteristic limits的命名。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-标志性限制（signature limits）指每个认知系统都有特定的失败模式，而这些失败模式正是系统身份的"指纹"。论证逻辑是：任务特异性失败证明系统存在，而非能力全面缺失。比如几何模块在再定向任务中只依几何、无视墙色——这种"选择性失败/选择性成功"刻画了系统边界。
+本卡用“标志性限制”（signature limits）概括Spelke所说的领域与任务特异性限制。系统在某些任务成功、在另一些任务失败，可帮助提出系统边界假设；但任务失败本身不能证明某系统存在或缺席。几何再定向是外部研究案例，需单独引用。
 
-操作上用"双分离"推理：用任务特异性失败给系统画像。它对抗的是"用总体成绩判断能力"的错觉——一个学生在所有任务上都一般，可能掩盖了"某系统完好、某系统缺席"的结构。实操方法论明确："用标志性限制诊断断层：学生某域反复在同型任务上失败，多半是该建构块缺席而非不努力。"
+操作上可借鉴双分离和选择性成败分析，但这是更广泛的实验设计方法，不是Spelke在该文中提出的固定程序。它对抗的是"用总体成绩判断能力"的错觉——一个学生在所有任务上都一般，可能掩盖了"某系统完好、某系统缺席"的结构。迁移到教育时，只能把重复性失败作为进一步评估的线索；还须检查语言、注意、记忆、执行功能、经验和任务理解，不能据此诊断学生缺少某个先天建构块。
 
 作者警告控制条件极严：由失败模式推断系统结构，排除他因的要求极高（绩效 vs 能力问题）。注视范式测的是系统存在，不是教学处方（3.3其三）。
 
@@ -32,16 +32,16 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-domain-specificit
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：几何模块的选择性失败（5.3 论证结构审计·最强部分）
+### 案例 1：物体表征系统的领域与数量限制（Spelke 2000）
 - **问题**：如何证明婴儿拥有几何系统而非一般学习能力？
-- **方法论的使用**：再定向任务设计干净——矩形房间内凭几何重寻目标、无视墙色（表面特征被系统性忽略），汇聚老鼠（Cheng 1986）、鸡、婴儿与成人四类被试，形成标志性限制证据链。
-- **结论**：几何信息在婴儿呈封装性，成功与失败都具任务特异性，证明几何系统存在。
+- **方法论的使用**：Spelke报告婴儿能追踪被遮挡的物体，但对非凝聚沙堆等非物体实体表现不同；小数量物体追踪约受三件物体的容量限制。这些任务限制帮助刻画系统的适用范围。
+- **结论**：物体表征系统具有领域和任务限制；这些证据支持系统假设，但仍需排除任务负荷等解释。
 - **结果**：成为全文最硬一环；跨文化研究（Dehaene 2006，Munduruku人）事后支持其普遍性。
 
-### 案例 2：数量域算术解释的失败模式反被推翻（5.3 最脆弱一环）
+### 案例 2：数量表征系统的比率限制与小数量边界
 - **问题**：Wynn 1992"婴儿会加减"能否成立？
-- **方法论的使用**：用标志性限制的排除他因标准检验——Simon、Hespos与Rochat 1995加入轨迹与身份控制后，"算术"效应消失，说明原效应可由知觉因素驱动。
-- **结论**：从注视时间到"婴儿在做加减"的推断链过长，竞争解释从未被排除。
+- **方法论的使用**：用标志性限制的排除他因标准检验——Spelke区分小数量物体追踪与大数量近似表征：小数量任务约有三件物体的容量限制，大数量辨别受比率限制（如2:1较易、3:2较难）。
+- **结论**：不同任务限制支持两个系统的解释，但不能将婴儿的少量物体预期直接等同成人符号算术。
 - **结果**：成为全文最脆弱一环（而非最强项），提示失败模式的解释须封闭刺激控制。
 
 ---
@@ -79,7 +79,7 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-domain-specificit
    - 判停条件：若成败均匀分布、无选择性，则不构成标志性限制，停止深挖。
 3. **勾画系统边界**：用成功域/失败域给候选系统画像。
    - 完成标准：产出"系统名称／成功域／失败域"三栏。
-4. **排除他因**：检查失败是否可由知觉、动机、绩效因素解释（参考Simon et al. 1995的控制反转）。
+4. **排除他因**：检查失败是否可由刺激特征、语言、注意、记忆、动机或执行负荷解释；Simon等（1995）在该文中是支持数量表征的复制研究，不是反证。
    - 完成标准：至少排除一个明显的替代解释，否则标注【转述·推断】。
 5. **下诊断并标注置信**：给出"某建构块可能缺席"的判断，注明证据强度。
    - 完成标准：诊断含"证据强/弱"标注，弱证据不给教学处方。
@@ -119,6 +119,6 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-domain-specificit
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（摘要金句2逐字核验、3.1标志性限制模型、4.3第2步、5.3几何/数量域、6.2概念谱系、7.2/7.5多处佐证）／V2 ✓（可外推到学习困难诊断、能力测评设计、用户能力画像等书中未明说场景）／V3 ✓（"失败模式是系统身份的指纹""任务特异性失败证明系统存在"为反直觉判断）
-- **来源文件**：伊丽莎白·斯林·斯佩尔克《核心知识》Y.md
+- **三重验证**：V1：Spelke（2000）英文摘要及物体/数量任务限制已核对；signature limits为蒸馏者标签，Y.md及中文逐页映射待补／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（结论强度与证据边界相匹配）
+- **来源文件**：本卡原标注Y.md；当前未在仓库分支或资料库中找到；英文论文及相关外部研究已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18

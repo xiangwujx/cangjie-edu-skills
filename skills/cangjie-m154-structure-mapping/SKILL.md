@@ -2,19 +2,19 @@
 name: cangjie-m154-structure-mapping
 description: |
   当你教一个复杂领域、学生记住了点却串不成网、想解释"专家和新手差在哪"时使用。语言信号：「知识点记了不会用」「给他地图别只添景点」「专家新手差距」「画概念图」「知识串不起来」。适用于课程设计、概念图绘制、显性化知识结构、帮助迁移；不适用于启蒙阶段过度结构化（会压灭兴趣）。英文触发：knowledge organization / expert novice / concept map / structure of knowledge / schema。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第二章（原理二）；第二节原理二分条；第五节论点二／金句表第二章；第四节五步流程②织；第七节「织网优先」模型
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 2, “How Does the Way Students Organize Knowledge Affect Their Learning?” pp.40–65; Appendix B, “What Are Concept Maps and How Can We Use Them?” pp.228–230. Chinese 2012 page mapping has not been verified.
 tags: [knowledge-organization, expert-novice, concept-map, schema, structure]
 related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-conditions, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
 
 # 织网明构：差距在结构，不在数量
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
-> 「学生组织知识的方式会影响其学习方式和知识运用。」【原文】
+> 「学生组织知识的方式会影响其学习方式和知识运用。」【蒸馏者概括】
 
-— 据解析文本「第五节 原文金句·第二章」与「第二节 原理二」【原文】，锚点：第二章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点二、第四节五步②织、第七节织网优先
+— 据解析文本「第五节 原文金句·第二章」与「第二节 原理二」【蒸馏者概括】，锚点：第二章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点二、第四节五步②织、第七节织网优先
 
 ---
 
@@ -26,11 +26,11 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 它对抗的是"堆积知识点"的教学惯性。"听懂却不会用"的三大断点中，"知识组织未成网"是第二处。织网与探旧知（原理一）衔接：先探明学生旧知，再把新知织入结构。
 
-边界：结构优势只在相关领域成立，专家有时也会过度结构化；启蒙阶段过度结构化会压灭兴趣——网要随图长大。
+边界：专家知识结构的优势只在相关领域成立，不能把某一领域的专家结构直接移植到另一领域。关于启蒙阶段过度结构化可能压制探索兴趣，是本Skill的教学设计提醒，不是原理二的普遍实验结论。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著工具与蒸馏者教学示例
 
 ### 案例 1："听懂却不会"的知识组织断点（第四节枢纽问题）
 - **问题**：讲解清晰、例题充分，学生却无法运用。
@@ -41,8 +41,8 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 ### 案例 2：概念图工具（附录B／框架三工具物化）
 - **问题**：策略停留在"建议"层面，难以落地。
 - **方法论的使用**：把"显性化知识结构"的策略凝固为附录B概念图工具，随取随用。
-- **结论**：策略必须物化为表格工具才能离书生存。
-- **结果**：概念图成为本书八件随取随用教具之一，在教发培训中经久不衰。
+- **结论边界**：原书附录B提供概念图工具示例；“策略必须物化为工具才能离书生存”是蒸馏者的实践判断，不是作者的普遍结论。
+- **结果**：概念图是本书附录A—H所列工具之一，可供教师按课程目标选用。
 
 ---
 
@@ -95,13 +95,13 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 - 结构优势不成立的跨域场景——专家图式只在相关领域有效。
 - 纯技能操作训练（结构价值低时）。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 只教景点不教地图——堆积知识点而不显性化结构。
 - 把结构当清单——概念图画成条目罗列，没有联结。
 - 启蒙期过度结构化——网要随图长大，不能一上来就塞满。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 默认教师有调节权，但结构化教学的制度条件书中未讨论。
 - 案例以大学课堂为主，向中小学转译需读者自行完成。

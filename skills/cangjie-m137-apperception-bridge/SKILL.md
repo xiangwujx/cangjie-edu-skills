@@ -2,19 +2,19 @@
 name: cangjie-m137-apperception-bridge
 description: |
   当你讲新东西对方"接不住"、学生记不住、汇报说服无效，想知道如何先激活对方已有知识再让新知挂靠时使用。语言信号：「讲了记不住」「对牛弹琴」「怎么让他听进去」「先讲什么铺垫」「对方没有概念基础」。适用于教学导入、汇报说服、写作承接、知识管理、培训；不适用于全新无先前经验可挂靠的纯机械记背或需彻底抛弃旧框架的范式断裂。英文触发：apperception / prior knowledge activation / advance organizer / bridge from known to new.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 4.2核心概念的学术式释义与边界（统觉与思想范围）；7.2核心短句；9.2思维模型；2.6案例分析
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Book II, Chapter I, Section II “Klarheit. Association. System. Methode,” printed pp.124–127. “Gedankenkreis” also appears in Book III, Chapter IV, Section II on its influence on character; exact printed page for that section should be checked against the same scan before quoting. Ausubel’s advance organizer and later cognitive-development theories are separate later sources, not Herbart’s original evidence.
 tags: [apperception, prior-knowledge, transfer, explanation, communication]
 related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-near-far-goals]
 ---
 
 # 统觉联结桥：先激活旧观念，再让新知挂靠
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「新观念只有在与既有观念群（思想范围）发生联结时才能被理解并保持；思想范围是个体已有的全部观念储备，决定其学习的可能性边界。」【原文】
+> 「新观念只有在与既有观念群（思想范围）发生联结时才能被理解并保持；思想范围是个体已有的全部观念储备，决定其学习的可能性边界。」【原文转述】
 
-— 据解析文本「4.2 核心概念的学术式释义与边界」与「7.2 十条核心短句」【原文】，锚点：4.2统觉与思想范围、7.2短句第5条、2.2统觉理论、9.2统觉联结模型
+— 据解析文本「4.2 核心概念的学术式释义与边界」与「7.2 十条核心短句」【原文转述】，锚点：4.2统觉与思想范围、7.2短句第5条、2.2统觉理论、9.2统觉联结模型
 
 ---
 
@@ -24,7 +24,7 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 
 机制是"诊断思想范围→激活旧观念→显式联结新知→纳入既有结构"：先弄清受众已有什么、缺什么、哪些旧观念是障碍，再唤醒可挂靠的旧观念，把新知与它显式搭桥，最后让新知被同化进既有结构。它对抗的是"零基础假设下的直接灌输"——不在旧观念上着力，输入再多也留不住。
 
-作者判断：教学的每一步都取决于先前教学的结果，"你教今天的课，就是在为明天的可能性奠基"（7.2短句9）。这一命题被皮亚杰、维果茨基、奥苏贝尔、概念转变研究四次独立重新发现（4.3案例1），是整个框架中最经得起实证接力的一环。
+Herbart强调当前教学要考虑既有思想范围和先前教学结果。Piaget、Vygotsky、Ausubel及后来的概念转变研究与此存在可比较的理论关联，但不能据此声称他们“四次独立重新发现”了Herbart，也不能把相似性当作直接影响或实证验证。
 
 边界明确：统觉统治同范式内的增量学习；范式更替（如量子力学颠覆经典直觉）需先制造认知冲突、拆除旧框架，走"断裂通道"而非联结通道（7.3案例2）。本 skill 可迁移到汇报、销售、咨询、写作——凡需"让新东西被接住"处。
 
@@ -32,17 +32,16 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：奥苏贝尔"先行组织者"对统觉的实证化（2.6、6.1）
-- **问题**：如何把"新知联结旧知"的思辨机制落成可执行教学技术。
-- **方法论的使用**：讲授新材料前先呈现引导性框架材料（先行组织者），激活并搭建旧观念与新知的桥。
-- **结论**：统觉骨架可跨越心理学范式更替继续运转。
-- **结果**：成为教育心理学中最稳健的教学技术之一。
+### 案例 1：奥苏贝尔先行组织者与统觉的后续比较（外部理论对读）
+- **问题**：如何把“新知联系旧知”的一般原则转为教学设计？
+- **方法论的使用**：Ausubel的先行组织者是在后来的认知学习理论中发展出的教学策略，可与Herbart的思想范围/统觉作概念比较。
+- **结论边界**：二者存在相似问题意识，不等于Ausubel对Herbart的直接继承，也不构成对Herbart理论的实验验证。
+- **结果**：保留跨理论比较，删除“实证化/独立重新发现”的历史断言。
 
-### 案例 2：职场"先同步再说服"的沟通术（9.4）
-- **问题**：向决策者汇报新方案，直接讲新内容对方不买账。
-- **方法论的使用**：先复述并激活对方已有的目标与经验（统觉激活），再引入新信息并显式联结（联想），继而归纳共同结论（系统），最后给出可执行路径（方法）。
-- **结论**：销售、咨询、谈判的大量技巧是四阶段的成人版无意识复现。
-- **结果**：1806年为十岁学生设计的程序，成为董事会沟通的底层结构。
+### 案例 2：职场“先同步再说服”的沟通术（蒸馏者迁移示例）
+- **问题**：向决策者汇报新方案，直接讲新内容对方难以理解。
+- **方法论的使用**：先盘点对方已有目标和经验，再把新信息与其建立明确联系，最后说明结构与行动路径。
+- **结论边界**：这是将“先理解思想范围、再建立联系”的原则迁移到沟通场景；不表示Herbart原著设计了董事会沟通程序，也不把四个心理概念等同于现代汇报流程。
 
 ---
 
@@ -94,12 +93,12 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 - 需要彻底抛弃旧框架的范式断裂式学习。
 - 时间极紧、只需一次性告知结论的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 零基础假设下直接灌输——不激活旧观念，输入再多也留不住。
 - 把统觉当成万能：范式更替时旧观念是障碍而非桥（7.3）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - "观念"为单元的心理学模型已被现代认知科学的图式、工作记忆取代（8.1）。
 - 统觉框架内无法安放断裂式、革命性学习（8.4思维盲区）。

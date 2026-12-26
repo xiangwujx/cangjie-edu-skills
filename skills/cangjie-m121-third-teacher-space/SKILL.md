@@ -2,8 +2,8 @@
 name: cangjie-m121-third-teacher-space
 description: |
   当你想改造教室、办公室、家里或展厅的空间与材料，让环境本身承担教学/引导功能，而不只靠说话时使用。语言信号：「墙面该怎么布置」「材料怎么摆」「空间能不能自己说话」「光靠讲没用」。适用于教室与园所环境创设、办公与家庭学习空间、展览与产品设计；不适用于空间不可控或需靠口头指令的紧急场景。英文触发：environment as third teacher / prepared environment / space as curriculum / learning environment design.
-source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
-source_chapter: 第18章「联通关爱和学习的空间」；第19章「数码媒介的运用」；第三节「F8 空间与媒介框架」；第八节「环境即第三位教师」
+source_book: Carolyn Edwards, Lella Gandini & George Forman (eds.), The Hundred Languages of Children: The Reggio Emilia Experience in Transformation, 3rd ed. (Praeger, 2012); Chapter 18 by Lella Gandini, Chapter 19 by George Forman
+source_chapter: Chapter 18 “Connecting through Caring and Learning Spaces” (Lella Gandini, pp.317–342); Chapter 19 “The Use of Digital Media in Reggio Emilia” (George Forman, pp.343–356); the “third teacher” metaphor is also discussed in Chapter 9 (Carolyn Edwards)
 tags: [environment, space, materials, design, third-teacher, curriculum]
 related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-documentation-trace]
 ---
@@ -12,35 +12,35 @@ related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-fou
 
 ## R — 原文 (Reading)
 
-> 「空间与材料承担教学功能——设计环境先于设计说教。」【原文·解析文本表述】
+> Reggio practice treats the physical environment and materials as important conditions for learning; “design the environment before designing the lecture” is this Skill’s summary, not a verbatim quotation.
 
-— 据解析文本「第八节 认知迁移体系·模型③」与「第三节 F8 空间与媒介框架」【原文/转述·推断】，锚点：第18章「联通关爱和学习的空间」、第19章「数码媒介的运用」、第四节「环境是第三位教师」概念表
+— 依据第三版Chapter 18（Gandini）、Chapter 19（Forman）及Chapter 9（Edwards）相关论述；原始蒸馏MD未定位，内部节号待核。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-瑞吉欧把环境列为"第三位教师"：在儿童与两位成人教师之后，空间与材料的组织本身承担教学功能（第四节概念表、第三节F8）。与其反复说教，不如让墙面、角落、光线与材料替你"教"。它的核心命题是"环境的设计即课程的设计"——你想让孩子学会什么，就先把环境布置成能让那件事自然发生。
+“第三位教师”是Reggio实践中描述环境教育作用的隐喻。空间布局、材料可及性、展示方式和光线会影响互动与探究机会，但环境不会自动教学，也不能替代教师的知识、关系和判断。环境设计是课程设计的一部分，不等于二者完全相同。
 
-机制是"空间—材料—回应"三位一体：环境不会自动教学，它必须与观察、回应配合（第四节边界界定）。把墙面从"展示教师作品"改为"展示儿童纪录"，把材料从"统一发放"改为"可探究的开放性投放"——环境的改变会改变谁在场、谁发声、什么被看见（第八节实操方法论）。数码媒介被视为"百种语言的新成员"而非威胁（第三节F8）。
+本卡把环境设计归纳为“空间—材料—互动回应”三个相互作用的方面。儿童记录的展示、开放材料和数字媒介可以扩大表达机会，但需考虑隐私、安全、可及性、年龄适宜性和课程目标；数字媒介不是天然有益，也不是天然威胁。
 
-它对抗的是"环境即装饰"的惯性：把墙面当成美观竞赛、把材料当成统一配给。这一技术可迁移到教室、办公室、家庭学习空间乃至展览与产品设计——凡"环境在替你做教育"处皆可用：先问"这个空间想说什么"，再决定要不要开口。
+它提醒设计者把环境看作影响行为和互动的条件，而非单纯装饰。迁移到办公室、家庭学习空间、展览和产品设计属于类比应用；“环境替你做教育”是比喻，不代表空间可以取代明确指导或制度安排。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节与蒸馏者应用示例
 
 ### 案例 1：空间布置与数码项目（第18—19章）
 - **问题**：如何让孩子在物理与数字环境中都拥有多种表达通道？
-- **方法论的使用**：把空间视为联通关爱与学习的"第三位教师"，用开放性材料布置可探究角落；数码媒介作为百种语言的新成员纳入项目。
-- **结论**：环境的设计即课程的设计，媒介扩展而非威胁儿童的语言。
-- **结果**：形成"空间—材料—媒介"协同的课程资源观。
+- **方法论的使用**：依据第18章和第19章的主题，检查物理空间、材料与数字媒介如何支持关系、表达和探究；具体布置方案属于本卡的应用推演。
+- **结论**：环境设计与课程设计相互关联；数字媒介可能扩展表达方式，也需要评估其使用目的、内容与风险。
+- **结果**：形成“空间—材料—媒介”协同的课程资源检查视角。
 
 ### 案例 2：墙面从教师作品改为儿童纪录（第八节·实操方法论）
 - **问题**：学校管理者想做环境改造，却不知从何入手。
 - **方法论的使用**：把墙面从"展示教师作品"改为"展示儿童纪录"，把材料从"统一发放"改为"开放性投放"，教研从"集体备课"改为"观察—纪录—协商"的协同研究。
 - **结论**：环境改造的实质是权力与视角的重新分配。
-- **结果**：环境成为可"教"的第三位教师，而不只是背景装饰。
+- **结果**：环境成为支持学习的条件之一，而不是自动发挥作用的“教师替身”。
 
 ---
 
@@ -92,13 +92,13 @@ related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-fou
 - 需靠口头指令的紧急安全场景。
 - 把环境布置当成一次性美化工程，无后续观察。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 把环境当装饰——"假瑞吉欧"只有墙面装饰没有档案记录（第七节纠偏二）。
 - 以为环境会自动教学——第四节点明"环境不会自动教学"，须配合观察与回应。
 - 把数码媒介当威胁或当全部——第三节F8：媒介是百种语言的新成员。
 
-### 作者的盲点 / 时代局限
+### 证据边界与外部适用限制（分析者评注）
 
 - 环境改造以市政财政、低班额与优质建筑为前提，普通园所难以复制（第一节批判、第七节前提审计）。
 - 成书未预见生成式AI对"环境作为教师"的新一轮改写（第七节时代边界）。
@@ -119,6 +119,11 @@ related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-fou
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第18—19章、第三节F8、第四节概念表、第八节模型③与实操多处佐证）／V2 ✓（可外推到办公、家庭、展览与产品设计等书中未明说场景）／V3 ✓（"环境是第三位教师""设计环境先于说教"为反直觉判断）
-- **来源文件**：洛利斯·马拉古齐《儿童的一百种语言》.md
+- **来源核验状态**：第三版Chapter 18（Gandini）、Chapter 19（Forman）和Chapter 9（Edwards）相关章节作者与页码已核；“环境设计检查表”和跨领域迁移为蒸馏者应用。原始蒸馏MD、中文译本和逐字引文未定位。本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏MD未在资料库定位；原著书目与分章作者见source_book/source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m121专项审计复核
+- 已核对第三版Chapter 18（Lella Gandini）、Chapter 19（George Forman）与Chapter 9（Carolyn Edwards）相关内容；“第三位教师”是环境教育作用的隐喻，不代表环境自动教学或取代教师。
+- 原始蒸馏MD与中文译本/印次未定位；内部节号、逐字引文和具体案例待核。本卡状态为“修改/待核”，不验收通过。

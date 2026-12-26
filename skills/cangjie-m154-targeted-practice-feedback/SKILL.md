@@ -2,33 +2,33 @@
 name: cangjie-m154-targeted-practice-feedback
 description: |
   当学生练了很多却没进步、你给了大量反馈却只是分数和"不错/不行"，或想让练习与反馈真正提升学习质量时使用。语言信号：「题海战术没用」「批改了还是错」「练习要对靶」「反馈要给信息」「怎么给有效反馈」。适用于作业批改、练习设计、考核反馈、教练指导、绩效点评；不适用于高风险考核中需先稳情绪的场合。英文触发：targeted practice / effective feedback / feedback intervention / deliberate practice / gap information。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第五章（原理五）；第二节原理五分条；第五节论点五／核心概念表「目标导向练习」「针对性反馈」；第四节五步流程④练馈；第六节具名对手（Roediger检索练习）；第七节「对靶练馈」模型
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 5, “What Kinds of Practice and Feedback Enhance Learning?” pp.121–152; Figure 5.1 “Cycle of Practice and Feedback” p.126. The book's principle is goal-directed practice plus targeted feedback. Roediger/McDaniel and later retrieval-practice literature are external later research, not a named opponent in this book.
 tags: [practice, feedback, retrieval-practice, gap-feedback, deliberate-practice]
 related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-mapping, cangjie-m154-self-regulated-handover, cangjie-m154-motivation-three-plug]
 ---
 
 # 对靶练馈：练习是射箭，反馈是报环数
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
 > 「目标导向的练习加上针对性反馈才能提升学习质量——练习不是重复而是朝向明确目标的演练，反馈不是分数而是缩小当前水平与目标水平差距的信息。」【转述·推断】
 
-— 据解析文本「第二节 原理五」与「第五节 论点五」【转述·推断】，锚点：第五章、核心概念表「目标导向练习／针对性反馈」、第四节五步④练馈、第六节Roediger具名对手、第七节对靶练馈
+— 据解析稿“原理五”与“对靶练馈”部分；Roediger及检索练习是外部后续研究对读，不是原书章节或作者具名对手。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-原理五的判断是：只有"目标导向的练习＋针对性反馈"才能提升学习质量。作者的人话版精准——"练习是射箭，反馈是报环数"：无目标的练习是原地踏步，无信息的反馈是秋后算账；前者问"练多少"，后者问"差在哪"。
+原理五指出：目标导向的练习与针对性反馈能够提升学习质量。书中强调练习应聚焦具体目标或标准、匹配适当挑战并达到足够数量与频率；反馈应帮助学生理解当前表现与目标之间的差距。“练习是射箭、反馈是报环数”是蒸馏者比喻，不是原文。
 
 机制是"差距信息"：反馈要指向当前水平与目标水平之间的差距，而非给出分数或判决。练习要朝向明确具体目标、难度渐进、数量适度——重复≠练习。落地时"反馈先信息后判决"，禁用"不错/不行"这类判决式评语。
 
-它对抗的是题海战术（多练）与红叉满纸（多批）两个惯性。但作者诚实标注了时效边界：2010年后学习科学部分改写了原理五——罗迪格与麦克丹尼尔的检索练习研究表明，最有效的练习不是"再读一遍、再做一题"，而是合上书检索、间隔重复与交错练习；"练习"的最佳形态须加"检索优于重复"的边界条件。这是本书作为工具书的折旧点。
+它反对无目标重复和缺乏信息的反馈。检索练习、间隔练习与交错练习可作为目标导向练习的不同设计方式；这些属于本书之后或书外的研究补充，不是作者在2010年书中列出的“具名对手”，也不构成对原理五的推翻。不能概括成“检索在所有任务中都优于重复”；应按目标、材料和测量结果选择练习形式。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著原则与外部后续研究对读
 
 ### 案例 1："批改了还是错"的反馈诊断（第五节论点五／消化二问）
 - **问题**：教师给了大量反馈，学生行为却没改变。
@@ -36,11 +36,11 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 - **结论**：判决式反馈是秋后算账，差距信息才能驱动改进。
 - **结果**：把"多批"改写为"报环数"——只写差距信息＋下一步建议。
 
-### 案例 2：目标导向练习与 Roediger 修正（第六节具名对手）
-- **问题**：本书2010年成书时把练习理解为"再做一题"式演练。
-- **方法论的使用**：引入罗迪格与麦克丹尼尔《认知天性》的检索练习研究作为具名对手，修正原理五——检索优于重复、间隔与交错优于集中演练。
-- **结论**：原理五今日引用必须加"检索优于重复"的边界条件。
-- **结果**：本书原理五被标注为"引用需加边界"的时效性软肋，体现诚实的证据审计。
+### 案例 2：检索练习与间隔练习的外部补充（后续研究对读）
+- **问题**：如何为目标导向练习选择具体的练习形式？
+- **方法论的使用**：在原理五框架下，比较重读、问题解决、主动检索、间隔和交错练习在特定材料与目标上的证据。
+- **结论边界**：这些是书外研究补充，不是Ambrose等作者列出的具名对手；不能把一种练习形式概括为所有任务中的绝对最优。
+- **结果**：保留原理五作为上位设计原则，再按任务证据选择具体练习形式。
 
 ---
 
@@ -93,15 +93,15 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 - 反馈过多时——反馈过多即成干扰，先给信息再给分数。
 - 纯机械性重复任务——无目标可对准，练馈价值低。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 题海战术——无目标的重复是原地踏步。
 - 满纸红叉——判决式反馈是秋后算账，不给改进信息。
 - 反馈越多越好——反馈过多反成干扰（核心概念表边界界定）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
-- 原理五表述在2010年后被检索练习研究部分改写，今日引用须加"检索优于重复"边界（第六节、第三节）。
+- 原理五可由后续检索练习、间隔练习和交错练习研究补充；这些研究没有推翻“目标导向练习＋针对性反馈”的上位原则，具体策略仍须按任务检验。
 - 学习分析与教育数据挖掘可部分自动化反馈，书中未及展开（第六节时代边界）。
 
 ### 容易混淆的邻近方法论
@@ -119,6 +119,6 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第五章、第二节原理五、第五节论点五与核心概念表、第四节五步④练馈、第六节Roediger对手、第七节对靶练馈多处佐证）／V2 ✓（可外推到教练指导、绩效点评、作业批改等书中未逐一展开的场景）／V3 ✓（"练习是射箭反馈是报环数""检索优于重复"为反直觉判据）
+- **三重验证**：V1：原理五及练习—反馈循环见英文版Chapter 5；Roediger等研究属于外部后续证据。／V2：教练、绩效点评和作业批改为迁移应用。／V3：练习目标与反馈信息必须对应，有助于形成可改进的练习循环。／V2：教练指导、绩效点评和作业批改属于迁移应用。／V3：检索、间隔和交错练习在部分任务中有证据支持，但不存在脱离任务目标的统一最优排序。
 - **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
 - **蒸馏时间**：2026-12-18

@@ -2,47 +2,41 @@
 name: cangjie-m124-know-feel-will-diagnosis
 description: |
   当你想分析一门课、一篇读物、一个教育产品到底锻炼了人的哪一层、缺了哪一层时使用。语言信号：「这门课只教知识」「光有理论没有美感」「知有余而情不足」「这个培训少了什么」。适用于课程审计、读物评估、教育产品设计、课外班筛选；不适用于纯技能操作步骤清单或单次活动安排。英文触发：know-feel-will / three-layer diagnosis / cognitive affective conative / 知情意三分。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 中段「知情意三分」；第3节三分框架F3；第4节核心概念·知意情三分；第8节认知迁移·知情意对应诊断
+source_book: Wang Guowei, “论教育之宗旨,” first published in《教育世界》第56号 (1903). Tsinghua University archival transcription identifies the issue as 1903年6月下; some secondary reproductions list August 1903, so use issue no.56 as the stable reference and check the original issue for the exact month. Short essay, not a monograph. Source-genealogy note: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》2023(5):5–20, argues that the Wang framework assembles two Japanese educational frameworks; this is a secondary-source thesis, not settled proof, and direct borrowing claims require checking the original Japanese texts. Do not attribute the whole framework to Kant’s three Critiques. Wang’s explicit mapping of true/beautiful/good to intellect/feeling/will is his textual organization, not an established psychological measurement model.
+source_chapter: Original essay structure: opening definition of “完全之人物”; numbered section “一、知育”; numbered section “二、道德”; an unnumbered paragraph on美育 and its dual role; conclusion on the interweaving of知、情、意 and bodily training. The essay discusses the educational categories智育、德育（即意育）、美育（即情育）, but it does not contain a numbered “三、美育” section. Numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay sections.
 tags: [three-layer, curriculum-audit, diagnosis, knowledge-feeling-will]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-framework-transplant-audit]
 ---
 
 # 知情意三层诊断：这门课到底锻炼了哪一层？
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「人之精神，分为三部：知力、意志与感情。对此三者而有真善美之理想。」【原文】
+> 「人之精神之中，又分为三部：知力、感情及意志。」王国维继而将真、美、善分别对应知力、感情、意志。【原文转述】
 
-— 据解析文本「中段·三分对应句」及「第4节 知意情三分」【原文】，锚点：中段、第3节F3三分框架、第6节金句其三、第8节模型2
+— 据解析文本「中段·三分对应句」及「第4节 知意情三分」【原文转述】，锚点：中段、第3节F3三分框架、第6节金句其三、第8节模型2
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-知情意三层诊断把任何教育产品放到一张三层透视表下：它锻炼了知力（求真，对应智育）、意志（求善，对应德育）、还是感情（求美，对应美育）？三层俱到者少，知有余而情不足是当代通弊。这是王国维把康德三大批判结构翻译成教育学的楼层图——知力是书房、意志是健身房、感情是花园。
+知情意诊断是蒸馏者把王国维文章中的三种精神能力转为课程审查透镜：课程是否涉及认知理解、情感经验和意志行动？王国维原文明确提出知力、感情、意志，并把真、美、善分别对应这些能力，再讨论智育、德育、美育。
 
-它对抗的是"课程即知识传授"的单维错觉：只看有没有教到东西，不看意志与感情是否被触及。方法的关键边界书中讲得很清楚：三分是分析工具不是心理事实——任何真实的学习都同时是知的、意的、情的（解一道几何题也含意志的专注与情感的愉悦），"对应是启发不是教条，真不必专属知，善不必专属意"（第8节）。
+这套对应关系属于王国维的文本主张，不是康德三大批判的直接翻译，也不是现代心理学已经验证的独立能力量表。王国维在结尾明确指出，知、情、意并非各自独立，而是互相交错；因此三分只能作为分析视角，不能把真实学习切成互不相干的三类。
 
-可迁移性：课程审计、读物评估、培训设计、给孩子选课外班。它是分析工具，与完全人物自查表（审计人的状态）、框架移植审计（审框架本身）互补。
+本Skill的课程扫描表是蒸馏者操作化：用于提出问题和发现可能缺失的学习经验，不用于给学生或课程打人格分数，也不预设每门课必须平均覆盖三层。
 
----
+## A1 — 原著知情意论述与蒸馏者诊断透镜
 
-## A1 — 书中的应用 (Past Application)
+### 案例 1：知力、感情、意志与真美善的对应（原著论述）
+- **问题**：王国维如何说明精神能力与教育门类？
+- **方法论的使用**：原文先列知力、感情、意志，再把真、美、善分别作为其理想，并论述智育、德育、美育。
+- **结论边界**：这是王国维的概念对应，不是康德三大批判的直接映射，也不是经验证实的心理测量结构。
 
-### 案例 1：康德三大批判的教育学翻译（中段、第3节F3）
-- **问题**：如何把人的精神能力分层，对应到教育门类？
-- **方法论的使用**：精神分知力、意志、感情三部，对应真善美三理想，归为智育、德育、美育。
-- **结论**：三分的对称美与演绎力并存，是概念移植的创造性成果。
-- **结果**：成为德智体美话语的原型图纸。
-
-### 案例 2：知情意对应诊断的实操（第8节模型2）
-- **问题**：如何评估一个具体教育产品？
-- **方法论的使用**：分析课程、读物、体验锻炼了哪一层、缺哪一层——"知有余而情不足是当代通弊"。
-- **结论**：三层俱到者少，诊断价值在发现缺失层。
-- **结果**：成为课程审计的启发式工具，边界是"三分是分析工具不是心理事实"。
-
----
+### 案例 2：课程三层扫描（蒸馏者操作化）
+- **问题**：一门课程是否只提供知识讲授，缺少情感体验或意志实践？
+- **方法论的使用**：分别寻找认知理解、情感体验和行动/意志实践的证据。
+- **结论边界**：三层是分析工具；原文明确指出它们相互交错。课程不必平均覆盖三层，不能凭一项指标给课程或学生定级。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -94,15 +88,15 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual
 - 单次活动安排——诊断价值不大。
 - 需要精确心理测量的场景——三分是分析工具，不是心理事实。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把三分当心理事实——经验中知情意交织，解几何题也含意志与情感。
 - 把对应当教条——真不必专属知、善不必专属意，审美中有真、道德中有知。
 - 只教知识——知有余而情不足是当代通弊。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
-- 1906年无教育心理学，能力三分的心理学验证不可能（第7节）。
+- 原文以哲学方式组织知、情、意三种精神活动，没有提供心理测量或经验验证；不能据此断言当时教育心理学不存在。
 - 三分的机械性是F3最脆弱一环——概念对称美掩盖了经验交织（第3节）。
 
 ### 容易混淆的邻近方法论
@@ -119,6 +113,12 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（中段三分对应句、第3节F3、第4节知意情三分、第8节模型2、第6节金句其三多处佐证）／V2 ✓（可外推到课程审计、读物评估、培训设计、选课外班等场景）／V3 ✓（"三分是分析工具不是心理事实""知有余而情不足是当代通弊"为反直觉判断）
-- **来源文件**：王国维《论教育之宗旨》Y.md
+- **来源核验状态**：知、情、意三分及真、善、美对应关系可在原文定位；三分是王国维的哲学组织方式，不是现代心理测量结构或经验证的诊断量表。原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏Y.md未在资料库定位；原文可通过清华大学档案转录核对，蒸馏稿内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m124专项审计复核
+- 已按清华大学档案转录核对原文结构：开篇定义；“一、知育”；“二、道德”；其后为未编号的美育段落；结尾讨论知、情、意与身体训练。原文没有编号为“三、美育”的第三节。
+- 原刊锚点为《教育世界》第56号；清华档案标注1903年6月下，部分二手来源标注1903年8月，月份暂不定论，以期号为稳定书目锚点。
+- 本卡状态为“修改/待核”，不验收通过。

@@ -2,37 +2,37 @@
 name: cangjie-m85-reversibility-test
 description: |
   当你要检验一条规则、一个决定或一项主张是否真的"公平/正义"，而不只是听起来冠冕堂皇时，用立场互换的程序做一次可逆性检验。语言信号：「这公平吗」「换个位置你同意吗」「凭什么对你例外」「justice 怎么论证」。适用于规则制定、政策评估、伦理审查、契约设计、日常争议裁决；不适用于需要照顾关怀与具体关系的情境（可逆性偏冷峻），也不把形式正义当道德全部。英文触发：reversibility test / role reversal / veil of ignorance / procedural justice / golden rule.
-source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第4章「规范主张篇·可逆性」；第3章「F4 可逆性框架」；第6章「核心论点2」；第8章「模型5 可逆性检验」
+source_book: Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development: Moral Stages and the Idea of Justice; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232; Rawls (1971), A Theory of Justice, as a separate comparison source; Gilligan, C. (1982), In a Different Voice, as an external critique of justice-centered moral-development frameworks.
+source_chapter: Kohlberg (1981), chapter “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Development”; Stage 5/6 scoring limits are checked against Colby & Kohlberg (1987) and Snarey (1985). The old chapter labels below refer to the 2026 distillation manuscript.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [reversibility, justice, role-reversal, rawls, procedural-fairness]
 related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
 
-# 可逆性检验：用立场互换程序检验一条规则是否真的正义
+# 可逆性检验：立场互换作为正义论证工具
 
-## R — 原文 (Reading)
+## R — 蒸馏者概括（非作者逐字原文）
 
-> 「可逆性：正义作为可逆的立场互换（罗尔斯对话）——阶段6的形式标准。」「立场互换检验正义——金律的程序化。」【原文】
+> 蒸馏者总结：可逆性是Kohlberg对最高阶段正义原则所作的哲学论证之一；立场互换可作为检验规则是否具有普遍可接受性的规范性工具。
 
-— 据解析文本「第4章 规范主张篇」「第3章 F4 可逆性框架」与「第8章 模型5」【原文】，锚点：第4章规范篇（1973）、第3章F4、第6章核心论点2、第8章模型5
+— 本句为S类概括，不是Kohlberg原文逐字引文。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-可逆性检验把"这公平吗"这一模糊直觉，改造成一个可操作的程序：把自己放到对方的立场上，问"如果我处在他的位置，是否仍愿意接受这条规则？"柯尔伯格在与罗尔斯的对话中借用"可逆性"作为最高阶段（阶段6，普遍伦理原则）的形式标准——正义不是某套具体内容，而是一种任何理性者都能接受的立场互换程序。它对应金律的程序化，也对应罗尔斯的原初状态与无知之幕。
+可逆性检验把"这公平吗"这一模糊直觉，改造成一个可操作的程序：把自己放到对方的立场上，问"如果我处在他的位置，是否仍愿意接受这条规则？"Kohlberg在1981年讨论“正义作为可逆性”及其作为最高阶段道德充分性标准的哲学主张。它与Rawls原初状态/无知之幕存在可比较之处，但两者不是同一程序，也不能仅凭概念相似就断言直接借用。将其解释为金律的程序化，是本Skill的S类重构。
 
-它的机制是"去自我中心化"：一条规则若只有在你占便宜时才成立、一旦互换立场就不成立，那它就不是正义，而是特权。这对抗的是"只从自己位置看公平"的自利直觉。书中把它列为阶段6——最高道德判断阶段的形式标准（第4章规范篇）。
+它的机制是"去自我中心化"：一条规则若只有在你占便宜时才成立、一旦互换立场就不成立，那它就不是正义，而是特权。这对抗的是"只从自己位置看公平"的自利直觉。Kohlberg把可逆性纳入阶段6的哲学论证；但阶段6在后来的标准化评分体系中不再独立评分，潜在阶段6回答按阶段5处理。因此它不能作为一个稳定、可重复的个人诊断等级。
 
 关键边界来自吉利根的批评：可逆性是形式正义，可能很"冷峻"，把关怀、责任与具体关系缺席（第8章模型5边界）。它检验的是"公正"这一维度，不是道德的全部。作为工具，它适用于任何"检验规则是否公平"的决策——制度设计、政策评估、契约审查。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与蒸馏者迁移示例
 
-### 案例 1：与罗尔斯的哲学对话（第4章 规范主张篇）
+### 案例 1：Kohlberg关于正义与可逆性的哲学论证（1981）
 - **问题**：如何为"最高阶段是正义的普遍原则"提供哲学论证？
-- **方法论的使用**：借罗尔斯的可逆性/原初状态，把正义定义为"任何理性者在立场互换后都能接受的程序"。
+- **方法论的使用**：Kohlberg以可逆性论证最高阶段正义原则的道德充分性；与Rawls原初状态的关系应作为比较哲学问题单独论证。
 - **结论**：阶段6的形式标准是立场互换的可逆性，而非某套具体内容。
 - **结果**：为"普遍正义"找到哲学支撑，形成 F4 可逆性框架。
 
@@ -92,15 +92,16 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 - 只需权威裁决、没有互换空间的紧急情形。
 - 检验"善恶"而非"公正"的问题——可逆性检验的是公平维度。
 
-### 作者在书中警告的失败模式
+### 本Skill识别的误用风险
 
-- 把可逆性当道德全部，忽略关怀维度——吉利根批评其"冷峻"（第8章模型5边界）。
-- 把阶段6的普遍原则当"教学起点"直接灌输——正是作者反对的做法（第7章纠偏三）。
+- 把可逆性当作道德全部，忽略关怀、责任和具体关系。
+- 把阶段6哲学理想当成可稳定测量的个体等级；标准化评分体系并不独立评分阶段6。
+- 把Rawls原初状态、Kohlberg可逆性和金律视为同一程序。
 
-### 作者的盲点 / 时代局限
+### 后续测量限制与外部批评（非作者自述）
 
-- 阶段6（可逆性的载体）经验上近乎无人稳定达到，作者晚年自认缺实例。
-- 形式正义以男性样本校准，被指含性别偏见。
+- 阶段6在后续标准化评分手册中未被独立评分，潜在阶段6回答按阶段5处理；这说明其经验评分地位受限，不能推成“无人达到”或“作者晚年自认没有实例”。
+- Kohlberg早期纵向样本以男孩/男性为对象；Gilligan（1982）进一步质疑以正义推理为中心的框架可能低估关怀取向。该批评是理论争议，不等于所有后续研究都只使用男性样本，也不代表争议已被单一结论解决。
 
 ### 容易混淆的邻近方法论
 
@@ -116,6 +117,6 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章规范篇、第3章F4、第6章核心论点2、第8章模型5多处佐证）／V2 ✓（可外推到规则制定、政策评估、契约审查等书中点明的场景）／V3 ✓（"正义=可逆的立场互换程序、形式标准"为反直觉判断）
+- **三重验证**：V1（Kohlberg 1981 Vol. I“Justice as Reversibility”章节；阶段6经验评分限制见Colby—Kohlberg 1987与Snarey 1985）／V2（规则制定、政策评估和契约审查属于O类迁移）／V3（可逆性是一种正义论证工具，不等于完整道德理论）。
 - **来源文件**：劳伦斯·科尔伯格《道德教育的哲学》.md
 - **蒸馏时间**：2026-12-18

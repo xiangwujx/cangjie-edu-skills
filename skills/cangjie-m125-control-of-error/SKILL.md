@@ -2,39 +2,39 @@
 name: cangjie-m125-control-of-error
 description: |
   当你要设计一个"能自我纠错"的材料、流程或系统，想让对错由事物本身而不是由主管/教师的评判给出时使用。语言信号：「怎么让他自己发现错了」「能不能不靠我盯着」「减少反复批改/校验」「防呆设计」。适用于教具设计、流程自动化、产品即时校验、评价系统改造；不适用于文学、伦理、开放创意等没有客观对错的领域。英文触发：control of error / self-correcting / poka-yoke / build feedback into the system.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 四.关键核心概念（二）核心概念7错误控制；案例2粉红塔与圆柱体插座；九.（二）自纠错系统设计模型；九.（三）学校教育/产品设计场景
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter XII “Education of the Senses” (pp.168–177), especially the cylinder-block example and the passage where control and correction of errors are yielded to didactic material (pp.169–172); related material descriptions in Chapters XIII–XVII.
 tags: [error-control, self-correction, feedback, poka-yoke, auto-validation]
 related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-teacher-withdrawal, cangjie-m125-sensory-foundation-first]
 ---
 
-# 错误控制：把反馈做进系统，让真理成为教师
+# 错误控制：把可检验的反馈线索嵌入材料
 
 ## R — 原文 (Reading)
 
-> 「将反馈机制物理化内置于教具，使儿童不依赖教师评价即可自我修正——评价权从外部权威让渡给客观事物本身。」【原文】
+> Montessori在第XII章说明，儿童可通过反复操作材料自行发现并修正错误；当纠错交由教具时，教师的工作转向观察与指导。【据1912英译本pp.172–173意译，非逐字引文】
 
-— 据解析文本「四.核心概念7·错误控制」与「案例2 粉红塔与圆柱体插座」【原文】，锚点：四.（二）7释义与边界、案例2关键机制与成人迁移、九.（二）自纠错系统设计模型、九.（三）学校教育/产品设计场景
+— 依据1912年版Chapter XII pp.169–172有关十个圆柱体插座及自我纠错的讨论；原始蒸馏稿未定位，内部节号待核。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-错误控制把"对错"从人际权威转移到客观事物：把反馈机制物理化地内置进材料，使使用者无需教师告知就能自我修正。这是评价权的一次让渡——从"老师说你对"变成"材料本身告诉你对"。
+错误控制是把可检验的反馈线索嵌入材料或流程，让学习者有机会自行发现差异。它可以减少教师逐项纠错，但不意味着教师退出教学；1912年文本明确要求教师观察、准备并指导儿童的活动。
 
-机制是"让错误可见且可自证"：粉红塔堆错会倒塌，圆柱体放错放不进去，错误不是被批评出来的，而是被事物本身呈现出来的。它对抗的是依赖外部裁判的系统——那种系统里，使用者学会讨好评价者而非校准自己的判断，教师也被困在逐一批改的重复劳动中。
+机制是“让差异可见”：1912年文本的圆柱体插座材料通过尺寸匹配提供直接反馈。材料只能对其设计所覆盖的维度提供反馈；它有助于减少教师逐项纠错，但不能替代教师的观察、示范和解释。
 
-作者判断：错误是自我修正的燃料，教育的最高技艺是设计自纠错的系统。这一模型可迁移到任何有客观对错的领域——工业防呆（Poka-yoke）、软件即时输入校验、自动化测试、评价系统自我核对。关键边界明确：仅适用于有客观对错的领域（数学、感官），文学、伦理、开放性问题上缺乏自纠错材料的设计空间——没有标准答案，就没有内置裁决。
+把反馈内置到材料或系统，是本卡提炼的设计原则；“错误是自我修正的燃料”属于蒸馏者概括。它适用于目标和判据明确的子任务，例如尺寸匹配、拼写校验或流程防错；文学、伦理和开放创作的整体质量不能被单一自动判据裁决。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：粉红塔与圆柱体插座（案例2）
+### 案例 1：十个圆柱体的插座材料（Chapter XII）
 - **问题**：如何让孩子不依赖教师告知对错就能自我修正？
-- **方法论的使用**：粉红塔由10块边长递减的立方体组成，堆错会倒塌；圆柱体插座每块只有一个维度变化，放错放不进去——材料本身给出裁决。
-- **结论**：教师被材料"替代"，讲授环节消失，观察环节强化。
-- **结果**：评价权从人际权威转移到客观事物，消除对成人评判的依赖与讨好。
+- **方法论的使用**：原著描述一个带有十个不同尺寸圆柱体的木块，儿童取出、混合后再逐一放回；尺寸不匹配时，材料本身暴露错误，儿童通过比较和试放自行修正。1912年文本没有提到“粉红塔”，该材料不作为本书案例。
+- **结论**：在圆柱体尺寸匹配这一明确任务中，材料可以控制错误并支持儿童自我修正；教师仍需准备材料、观察过程并提供必要指导。
+- **结果**：在材料能提供可靠反馈的任务中，儿童有更多机会自行发现差异；不能据此声称对成人评价的依赖被完全消除。
 
 ### 案例 2：成人迁移——防呆与即时校验（案例2成人迁移、九.（三）产品设计）
 - **问题**：产品/系统用户学习成本高、弃用率高，依赖客服与监督。
@@ -63,7 +63,7 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m125-prepared-environment` 的区别：错误控制是有准备环境五原则之一，本 skill 深入到"反馈内置"这一条的设计细节。
+- 与 `cangjie-m125-prepared-environment` 的区别：本Skill聚焦材料或流程如何提供纠错线索；“五原则”是蒸馏者对环境设计的归纳，不是原著明确编号。
 - 与 `cangjie-m125-sensory-foundation-first` 的区别：感官地基讲"从具体到抽象的学习顺序"，本 skill 讲"反馈由谁给出"，二者可叠加但不相同。
 
 ---
@@ -89,16 +89,16 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 
 ### 不要在以下情况使用此 skill
 
-- 文学、伦理、开放性问题——无客观对错，无法内置裁决。
+- 文学、伦理和开放性任务的整体判断不能被单一自动标准裁决；其中明确的子任务仍可设置局部反馈。
 - 需要培养判断力而非执行正确率的创造性任务——过度自纠错会扼杀探索。
 - 错误代价极高且不可逆的场合——需冗余防护而非仅靠即时反馈。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 把评价权留在人际权威手里，造成对成人评判的依赖与讨好。
 - 在无对错领域强行设计"标准答案"，扭曲开放性问题。
 
-### 作者的盲点 / 时代局限
+### 证据边界与时代限制（分析者评注）
 
 - 明确自承仅适用于有客观对错领域，覆盖范围有限。
 - 成书于1909年，未预见数字环境中反馈设计的新问题（如游戏化即时反馈的成瘾风险）。
@@ -118,6 +118,12 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.核心概念7、案例2粉红塔与圆柱体插座、九.（二）自纠错模型、九.（三）产品/学校场景多处佐证）／V2 ✓（可外推到防呆设计、软件校验、自动化测试等书中明列的成人迁移场景）／V3 ✓（"评价权从权威让渡给事物本身"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源核验状态**：1912年英文版Chapter XII pp.169–172明确讨论十个圆柱体插座、材料控制错误与儿童自我修正；粉红塔不属于该书案例。防呆、软件校验和自动化测试属于蒸馏者迁移。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。

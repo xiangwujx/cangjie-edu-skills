@@ -2,17 +2,17 @@
 name: cangjie-m85-ought-from-is
 description: |
   当你从一个"事实描述"直接跳到"价值应当"（如"数据显示更整合，所以更道德/更应该这样"），想检查这个跨越是否合法时使用——识别自然主义谬误，自觉区分描述与规范。语言信号：「数据说明就该这样」「科学证明这是对的」「事实等于价值」「从 is 到 ought」。适用于政策论证、研究结论审查、伦理辩论、任何从实然推应然的场合；不适用于纯事实陈述或纯价值表态（无跨越可言）。英文触发：is-ought / naturalistic fallacy / descriptive vs normative / from is to ought.
-source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第4章「从是到应该篇：自然主义谬误的自觉跨越（1971）」；第3章「F3 规范框架」；第6章「核心论点6」；第7章「前提审计」
+source_book: Kohlberg, L. (1971). “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development,” in T. Mischel (Ed.), Cognitive Development and Epistemology, pp.151–235. Reprinted in Kohlberg, L. (1981), Essays on Moral Development, Vol. I: The Philosophy of Moral Development: Moral Stages and the Idea of Justice, pp.101–189. Chinese edition of Vol. I:《道德教育的哲学》，魏贤超、柯森等译，浙江教育出版社，2000，414页，ISBN 7-5338-3250-7.
+source_chapter: Kohlberg (1971) original chapter, pp.151–235; 1981 Vol. I reprint, Chapter “From Is to Ought,” pp.101–189. The “F3 normative framework,” argument map, and audit checklist are 2026 distillation-manuscript sections, not original-book chapter headings.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [is-ought, naturalistic-fallacy, normative, descriptive, philosophical-audit]
 related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test, cangjie-m85-stage-diagnosis-lens]
 ---
 
 # 从是到应该的自觉：识别"事实推出价值"的非法跨越
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；原文标题另行标注）
 
-> 「从是到应该：自然主义谬误的自觉跨越——心理描述与哲学规范的联姻。」「最高阶段的充分性主张……规范与描述的纠缠——不可检验。」【原文】
+> “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development.”【1971年原文标题；修辞性标题，不等于作者自认已犯自然主义谬误】
 
 — 据解析文本「第4章 从是到应该篇（1971）」「第3章 F3 规范框架」与「第6章 核心论点6」【原文】，锚点：第4章方法论自觉篇（1971）、第3章F3、第6章核心论点6、第7章前提审计
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## I — 方法论骨架 (Interpretation)
 
-"从是到应该"是一个自我暴露的审计工具：柯尔伯格在 1971 年论文标题里就坦白自己"犯了自然主义谬误并试图逃脱"——他要用"分化与整合程度提高、矛盾减少、可普遍化"这些**事实性**标准，论证后期阶段在**规范上**"更充分"，从而从"是"（发展事实）过渡到"应当"（道德理想）。
+“从是到应该”论文以挑衅性标题提出一个哲学难题，并非作者坦白自己已经犯下自然主义谬误。Kohlberg试图说明，发展心理学的阶段描述如何与道德充分性判断建立论证联系；其中涉及普遍化、可逆性和正义等规范标准。该论证是否成功，必须分别检验经验前提与规范前提，不能把“发展更复杂”直接等同于“道德上更好”。
 
-这一自觉的价值在于：它把"描述"与"规范"的边界摆到台面上。解析文本指出，这是全书最强也最脆弱的一环——阶段6既是心理终点又是道德理想，一旦经验上无人达到（雷斯特的实证），规范大厦的塔尖就悬空；而"更整合即更应当"的跳跃，正是休谟"是—应当"难题的现代翻版。
+这一论证把描述与规范之间的桥接问题公开化。Stage 6在Kohlberg后期论述中仍保留为推测性理想，但经验支持有限；相关二手研究指出，Kohlberg因哲学批评与经验依据不足而将实证阶段序列收缩到五阶段，同时仍把Stage 6保留为尚待证明的理想。Colby与Kohlberg 1987评分手册未将Stage 6作为常规独立评分阶段，不等于Kohlberg或Rest已彻底放弃该理论构想。
 
 作为工具，它教你识别一切"从实然到应然"的非法跨越：数据说"更分化整合"，不等于"就更道德"；描述一个发展顺序，不自动给出"应该追求它"的规范结论。它对抗的是把价值判断伪装成科学结论的常见话术。反过来说，柯尔伯格的勇敢在于他没有绕过这道鸿沟，而是正面搭桥——桥是否搭成仍有争论。
 
@@ -32,17 +32,17 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：1971 年《从是到应该》的架桥（第4章 从是到应该篇）
-- **问题**：如何为"后期阶段更充分"提供非任意的标准，从发展事实过渡到道德应当？
-- **方法论的使用**：以"分化整合提高、矛盾解决、可普遍化"三标准论证更充分，试图搭起 is 到 ought 的桥。
-- **结论**：作者自认搭成了桥，批评者认为桥墩是空的。
-- **结果**：成为全书最勇敢也最受攻击的一步，构成 F3 规范框架。
+### 案例 1：1971年论文的实然—应然论证（原著论证）
+- **问题**：如何论证道德发展阶段的规范充分性，而不把经验顺序直接当成价值标准？
+- **方法论的使用**：重建Kohlberg如何引入可普遍化、可逆性和正义等规范标准，并检查这些标准与发展心理学描述之间的论证关系。
+- **结论边界**：作者提出了桥接论证，不代表他宣称已无争议地解决休谟问题；该论证仍受到哲学与经验研究批评。
+- **结果**：将经验描述与规范评价分开检验。
 
-### 案例 2：阶段6的塔尖悬空（第3章 论证结构审计、第7章）
-- **问题**：阶段6既是心理终点又是道德理想，这一双重身份能否成立？
-- **方法论的使用**：审计"规范主张与经验描述的纠缠"——经验上无人稳定达到阶段6，规范大厦失去参照。
-- **结论**：描述与规范无法分离检验，塔尖悬空。
-- **结果**：雷斯特实证放弃阶段6，暴露"从是到应该"跨越的脆弱性。
+### 案例 2：Stage 6的理论地位与评分边界
+- **问题**：Stage 6在理论模型与实证评分中处于什么位置？
+- **方法论的使用**：区分Kohlberg的规范性/理论性讨论、经验研究的支持程度，以及Colby与Kohlberg（1987）评分手册的操作规则。
+- **结论边界**：Stage 6作为推测性理想仍被讨论，但缺乏稳定经验支持，且未作为常规独立评分阶段；不能说“Rest实证放弃Stage 6”。
+- **结果**：避免把测量规则、经验支持与理论立场混为一谈。
 
 ---
 
@@ -94,14 +94,14 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 - 纯价值表态（如"我偏好 X"）——不声称从事实推出。
 - 只需快速决策、无论证审查需求的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的论证风险（非作者原话）
 
 - 把"更整合"直接当"更应当"，落入自然主义谬误（第3章F3、解析文本存疑项）。
-- 用"理论需要终点"代替证据，保留经验上缺席的阶段6（第7章）。
+- 把Stage 6的规范性理想与经验支持程度混为一谈，或把评分手册未单独评分理解成理论已被彻底放弃。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
-- 柯尔伯格本人未能真正解决 is-ought 难题，只是"保留但软化"阶段6。
+- 本文论证是否成功跨越is-ought难题仍有争议；Stage 6的理论保留与经验支持不足须分别表述。
 - "更分化整合即更道德"的标准被指以西方自由主义正义观为标尺，跨文化终点差异显著。
 
 ### 容易混淆的邻近方法论
@@ -118,6 +118,6 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章从是到应该篇、第3章F3、第6章核心论点6、第7章前提审计多处佐证）／V2 ✓（可外推到政策论证、研究审查、伦理辩论等书中点明的场景）／V3 ✓（"作者自认犯了自然主义谬误并试图逃脱、塔尖悬空"为反直觉判断）
+- **三重验证**：V1 ✓（Kohlberg 1971原文pp.151–235及1981 Vol. I重印pp.101–189已定位；阶段6边界另对照1984 Vol. II与Colby & Kohlberg 1987）／V2 ✓（政策论证、研究审查、伦理辩论属于方法迁移）／V3 ✓（规范论证与经验支持必须分开检验）
 - **来源文件**：劳伦斯·科尔伯格《道德教育的哲学》.md
 - **蒸馏时间**：2026-12-18

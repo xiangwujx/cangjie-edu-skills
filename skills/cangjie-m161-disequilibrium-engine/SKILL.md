@@ -2,8 +2,8 @@
 name: cangjie-m161-disequilibrium-engine
 description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 六.第四步"创设冲突（Provoke）"与第五步"供给活动（Operate）"；4.2"图式—同化—顺应—平衡化"；9.1"失衡—重构引擎"；1.2立论一
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 1, “The Genesis of the New Methods,” pp.139–150, with Part II, Chapter 2, pp.151–180. The operational conflict cycle is a distiller synthesis, not a named Piaget procedure.
 tags: [cognitive-conflict, equilibration, accommodation, schema, restructuring]
 related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-attribution, cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder]
 ---
@@ -20,15 +20,15 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 ## I — 方法论骨架 (Interpretation)
 
-失衡—重构引擎揭示认知发展的内部动力学：图式通过同化（把新经验纳入旧框架）与顺应（改造旧框架以接纳新经验）的往复运动，在平衡化的调节下从低级走向高级。关键在于——顺不会发生在新经验被顺利同化的时候，只会发生在旧图式"失效"、产生失衡的时候。这解释了为什么讲得再清楚也常常无效：清晰的语言只被同化进旧结构，没有触及结构本身。
+失衡—重构是本Skill对同化、顺应和平衡化的教学化解释。新经验可能被同化；若出现不协调，主体可能通过调节、补偿或顺应改变原有结构。不能断言顺应只会在旧图式完全“失效”时发生，也不能把认知冲突视为唯一动力。
 
-它的机制是"先让旧解释撞墙，再给新材料重建"：制造可观察的反常，使对方自己的预测失败，被迫放弃旧图式，再提供操作材料让其在新基础上重构。它对抗的是"覆盖式纠错"——直接告诉对方"你错了"，旧解释未被撼动，一换情境就回来。
+本Skill把可观察的反例作为一种可能的调节触发方式：先了解学习者原有解释，再比较它与新证据的适用范围，最后提供重组支持。不能强迫学习者放弃旧图式，也不能假定直接讲解必然无效。
 
-边界同样重要：冲突必须建立在对方已有图式之上。结构完全空白时没有可失效的东西，此时应先供给活动积累图式（交给再发明与阶梯步骤）。冲突强度也要可控——过弱无触动，过强导致回避。解析文本把"主动寻找让自己失衡的材料"上升为成人自我教学法，可迁移到自学、培训与观念更新。
+边界：反例只有在学习者理解任务、拥有必要先备知识且能获得解释支持时才有意义。过强冲突可能导致困惑或回避；缺少先备知识时应先提供必要信息和操作经验。主动寻找反例是本Skill的迁移方法，不是Piaget规定的成人自学程序。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论概括与蒸馏者示例
 
 ### 示例 1：认知冲突破解分数整数直觉（蒸馏者构造示例）
 - **问题**：学生以整数图式判断"1/3 比 1/2 大"，讲规则无效。

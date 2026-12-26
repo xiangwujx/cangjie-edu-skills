@@ -2,19 +2,19 @@
 name: cangjie-m168-intervention-revalidation-loop
 description: |
   当你提出教育/管理改进建议却不知道是否有效、或做完一轮干预就想收工，需要"小范围试行—再观察—修正"的闭环时使用。语言信号：「建议提了没效果」「怎么验证有没有用」「做完就结束了」「要不要再改一版」。适用于教育干预、产品迭代、团队改进、培训方案优化、任何A/B式小实验；不适用于无法观察结果或成本极高的不可逆决策。英文触发：intervention and revalidation / test small / plan-do-check-act / iterate from observation / before-after comparison.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第五节「问题与操作化」五步可复用流程④⑤；第四节第十五章第九节「我所做的两个初步试验」；第三节「论证结构审计」；第五节真问题二
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Lower volume Chapter 15, “学习方法的研究” (1933 reprint). The discussion of Book & Nowell’s 124 university students appears at printed p.159; Chen’s own understanding-learning test (172 pupils, 7 invalid; valid n=165) appears at printed p.177. The author’s two preliminary experiments are mirror drawing and understanding-based learning; they are distinct from the prior whole/part-method literature review.
 tags: [intervention, revalidation, iteration, experiment, before-after]
 related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-theory-case-conclusion, cangjie-m168-environment-enrichment]
 ---
 
-# 干预回验闭环：每次干预都是下一次研究的起点
+# 干预回验闭环：从小范围试行到回验修正
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「把每一次干预都变成下一次研究的起点。」【转述·推断】
+> 蒸馏者总结：干预后应回到观察，检验建议是否产生预期变化。
 
-— 据解析文本「第五节 五步可复用流程⑤回验修正（落地提示）」与「第四节 第十五章第九节：我所做的两个初步试验」【转述·推断】，锚点：第五节④⑤、第四节第十五章第九节、第三节、第五节真问题二
+— 本句为本Skill的操作性概括，非陈鹤琴原文。原著依据须分别引用第十五章具体试验及相应章节。
 
 ---
 
@@ -22,19 +22,19 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 
 干预回验是陈鹤琴"观察—描述—解释—应用—方法自觉"实证弧线的收口环节。五步流程的第四步要求依程序与机制提出教育/管理建议并"先小范围试行"，建议必须小到可执行、可观察；第五步要求干预后再观察，比较前后记录，修正结论——"把每一次干预都变成下一次研究的起点"。它对抗的是"建议提完即结案"的一次性思维。
 
-机制是"小步试行—前后对照—回验修正"的循环。最强证据在第十五章：陈鹤琴不满足于引用仆克与脑弗尔的研究，而是自做两个初步试验（分散学习与整体法、分段法之比较），用试验裁决教学方法，方法自觉程度在同时代东亚罕有其匹。这使"教育建议"从经验之谈升级为可检验命题。
+“小步试行—前后对照—回验修正”是蒸馏者从研究与教育实践中提炼的现代流程，不应归为陈鹤琴原样提出的五步法。第十五章中，作者先讨论全体法与分段法的既有研究，再介绍Book与Nowell对124名大学生的学习条件研究（印刷页159，男48、女76）；随后明确报告自己所做的两项初步试验：镜画试验与理解性学习法。两项自做试验不等于分散学习与全体/分段法比较。镜画试验以两名侄子为对象；理解性学习测验在附属小学施测172人，其中7人因未遵守试验规程而判为无效，即有效样本165人（印刷页177）。这两组样本属于不同研究，不得混并。该章可支持作者开展过具体试验，不能据此作“同时代东亚罕有其匹”等未经比较的宏大判断。
 
 边界在于验证强度：个案与初步试验适合"发现假说"，不适合"验证定律"；对不可逆、高成本或低可观察性的决策，应缩小干预范围或改用其他验证方式。迁移到产品迭代、团队改进、培训优化时，核心纪律是"建议必须小到可观察、干预后必须回测"。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究材料与蒸馏者回验流程
 
-### 案例 1：自做两个初步试验（第四节第十五章第九节）
-- **问题**：分散学习与整体法/分段法孰优，中国儿童身上是否成立？
-- **方法论的使用**：不满足于引述仆克（Book）与脑弗尔（Nowell）的试验，亲自做两个初步试验，以试验裁决学习途径与时间分配。
-- **结论**：学习方法的有效性须由试验裁决，而非权威断言。
-- **结果**：第十五章成为全书方法自觉的最强环节，确立"建议须从观察与试验中来"的原则。
+### 案例 1：第十五章的两项自做初步试验
+- **材料区分**：全体法/分段法讨论与Book—Nowell研究属于前述文献综述；陈鹤琴随后报告的两项自做试验是镜画试验、理解性学习法。
+- **镜画试验**：作者以两名侄子为对象，观察感觉—动作学习。
+- **理解性学习法**：作者在附属小学施测172人，7人因未遵守规程而无效，故有效样本为165人（印刷页177）。
+- **结论边界**：这些材料可作为早期学习实验史案例；不能把两项试验改写为分散学习与全体/分段法的直接比较，也不能当作现代随机对照试验。
 
 ### 案例 2：五步流程的④⑤两步（第五节）
 - **问题**：如何让教育建议避免空泛、无法验证？
@@ -94,11 +94,12 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 - 结果不可观察或反馈周期过长的场景。
 - 干预对象数量极小且不存在可比基线的纯个案叙事。
 
-### 作者在书中警告的失败模式
+### 本Skill识别的误用风险
 
-- 建议必须"从观察与试验中来"，不能凭经验拍脑袋（第二节核心立论其六）。
-- 建议若大到不可执行、不可观察，就无法回验（第五节④落地提示）。
-- 干预后不再观察，把"做完"当"有效"。
+- 把作者引用的既有研究误记为作者亲自实施的试验。
+- 把镜画试验、理解性学习法与全体法/分段法研究混成同一组实验。
+- 把蒸馏者设计的“小范围试行—前后对照—回验修正”流程误称为陈鹤琴原著中的固定程序。
+- 把一次个案或初步试验的结果外推为普遍教育定律。
 
 ### 作者的盲点 / 时代局限
 

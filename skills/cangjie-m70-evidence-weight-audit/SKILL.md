@@ -2,8 +2,8 @@
 name: cangjie-m70-evidence-weight-audit
 description: |
   当你看到用一个间接指标（注视时长、行为表现、神经信号）直接推出一个强理论结论（"婴儿会算术""有数感"），想审计这个推断是否超载、竞争解释是否被排除时使用。语言信号：「这个结论是不是推过头了」「测的是能力还是表现」「有没有别的解释」「相关不等于因果」。适用于研究评审、数据结论审查、实验设计、AI评测指标反思；不适用于指标与结论同层直接对应的简单测量。英文触发：evidence weight / indirect measure / overinterpretation / performance vs competence / replication.
-source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 5.3「论证结构审计·最脆弱一环」；7.2「前提审计」；7.5「纠偏·误读三」；6.3金句第6条【转述·推断】
+source_book: 论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (November 2000), DOI 10.1037/0003-066X.55.11.1233. This is an award address; the editor’s note states it was not peer reviewed. Supplementary: Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x. External critiques: Carey & Xu (2001), “Infants’ Knowledge of Objects: Beyond Object Files and Object Tracking”; Leibovich, Katzin, Harel & Henik (2017), “From ‘Sense of Number’ to ‘Sense of Magnitude’.”
+source_chapter: 2000 article editor’s note and sections “Core Knowledge of Objects,” “Core Knowledge of Numerosity,” “Learning of Number Words and the Counting Routine,” and “Conclusion.” External evidence critiques are identified separately.
 tags: [evidence-weight, indirect-measure, replication, overinterpretation, audit]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-domain-specificity-check, cangjie-m70-building-blocks-lens]
 ---
@@ -14,17 +14,17 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-domain-spec
 
 > 「注视时间范式可作为'能力之窗'的默认假设。」【转述·推断】
 
-— 据解析文本「6.3 原文金句第6条·【转述·推断】本文方法论默认前提」与「5.3 论证结构审计·最脆弱一环」【转述·推断】，锚点：7.2前提审计其一、5.3数量域算术解释、7.5误读三、7.3 Simon et al. 1995
+— 据Spelke（2000）正文的任务控制和多方法证据；注意编辑说明指出该文为获奖演讲稿，未经同行评审。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-"证据承重审计"针对的是全文最脆弱一环：从注视时间到"婴儿在做加减"的推断链过长，刺激控制不封闭，竞争解释从未被排除。核心洞见："间接测量承担了超出其承载力的理论重量。"
+“证据承重审计”提醒研究者：注视时间是间接指标，不能单独等同于算术能力。Spelke（2000）并非只依赖注视时间；她还讨论了物体身份变化、位置变化、连续量控制，以及手动搜索和爬行选择等不同反应任务。结论强度应与控制和多方法证据相匹配。
 
 审计对象是"默认前提"：①注视时间是能力的窗口（绩效与能力不分，是全部婴儿推断的阿喀琉斯之踵）；②跨物种行为同构蕴含机制同源（同形未必同质）；③任务特异性失败足以证明系统分仓；④四域分类穷尽初始状态；⑤组合无需解释（7.2）。它对抗的是"指标即结论"的跳跃——把绩效指标直接读成能力、把预期违背直接读成算术。
 
-作者给出教科书级反例：Simon、Hespos与Rochat 1995对Wynn 1992算术实验加入轨迹与身份控制后，"算术"效应消失，证明原效应可由知觉因素驱动；Carey & Xu 2001提出对象档案的节俭解释；Leibovich 2017质疑数量系统的数特异性。
+原稿对Simon、Hespos与Rochat（1995）的解释颠倒了结果：该研究复制Wynn（1992），发现婴儿在物体身份变化时仍对数量结果作出反应，Spelke（2000）将其作为支持数量表征的证据。Koechlin、Dehaene与Mehler（1998）进一步控制物体位置。Carey与Xu（2001）讨论婴儿物体表征与成人object files的关系，不是对婴儿算术的直接反驳。真正对数量特异性提出挑战的外部研究之一是Leibovich、Katzin、Harel与Henik（2017），他们强调连续量与数量判断难以完全分离。
 
 这一技术可迁移到研究评审、数据结论审查、AI评测指标反思，凡"用代理指标推强结论"处皆可用：拆链条、查控制、找竞争解释。
 
@@ -32,17 +32,17 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-domain-spec
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：数量域算术解释的崩塌（5.3 最脆弱一环 / 7.3）
+### 案例 1：Wynn（1992）与Simon等（1995）的证据链
 - **问题**：Wynn 1992"婴儿会加减"是否成立？
-- **方法论的使用**：审计推断链——注视时间→预期违背→"婴儿做加减"，三步跳跃；Simon、Hespos & Rochat 1995加入轨迹与身份控制后效应消失，说明可由知觉因素驱动；Carey & Xu 2001以对象档案（上限3）节俭解释抽掉地基。
-- **结论**：间接测量超载，算术解释是过度推论。
-- **结果**：成为全文最脆弱一环——"婴儿算术证明婴儿会算术"被列为误读三（7.5）。
+- **方法论的使用**：审计推断链——注视时间→预期违背→"婴儿做加减"，三步跳跃；Simon等（1995）控制物体特征变化后仍观察到数量效应；Spelke（2000）还引用位置控制与不同反应任务的证据。Carey与Xu（2001）讨论物体表征与object files的关系，不能用作“算术效应消失”的证据。
+- **结论**：间接测量超载，应区分婴儿对少量物体的精确追踪/加减预期，与后来的符号自然数和算术概念；不能把两者等同。
+- **结果**：注视指标仍需结合任务控制与其他反应方式；该论文并未证明婴儿已掌握成人式符号算术。
 
-### 案例 2：几何域为何是"最硬一环"（5.3 最强部分）
+### 案例 2：多方法与连续量控制如何提高证据承重
 - **问题**：为什么几何域的证据能承重，数量域不能？
-- **方法论的使用**：对照——再定向任务设计干净（矩形房间凭几何、无视墙色）、刺激控制封闭、汇聚四类被试与跨文化研究，竞争解释被逐步排除。
+- **方法论的使用**：Spelke（2000）讨论物体追踪的注视、手动搜索和爬行选择任务，并在近似数量实验中控制密度、亮度、表面积和元素大小等连续变量。
 - **结论**：证据承重取决于控制是否封闭、竞争解释是否被排除。
-- **结果**：几何域与数量域形成承重能力的鲜明对照，是审计的正面样板。
+- **结果**：不同方法和刺激控制可提高证据强度，但仍需区分近似数量辨别、精确对象追踪与符号算术。
 
 ---
 
@@ -119,6 +119,6 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-domain-spec
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（5.3最脆弱/最强一环、7.2前提审计、7.3 Simon et al./Carey & Xu/Leibovich、7.5误读三、6.3金句6多处佐证）／V2 ✓（可外推到研究评审、数据结论审查、AI评测指标反思等书中未明说场景）／V3 ✓（"间接测量承担超出承载力的理论重量""绩效≠能力"为反直觉判断）
-- **来源文件**：伊丽莎白·斯林·斯佩尔克《核心知识》Y.md
+- **三重验证**：V1：Spelke（2000）英文全文、编辑说明及Simon等（1995）等外部研究已核对；该文未经同行评审，Y.md与中文逐页映射待补／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（结论强度与证据边界相匹配）
+- **来源文件**：本卡原标注Y.md；当前未在仓库分支或资料库中找到；英文论文及相关外部研究已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18

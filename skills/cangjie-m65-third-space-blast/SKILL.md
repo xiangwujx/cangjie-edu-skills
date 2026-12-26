@@ -1,18 +1,18 @@
 ---
 name: cangjie-m65-third-space-blast
 description: |
-  当你发现自己被困在"严管/放任""自由/安全""计划/市场"式二选一，想强制打开第三空间时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.
-source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 三.环4重构二元对立；六.主权解题八步法·解空间爆破；九.启示五反二分法思维程序；增补一·案例3站着换尿布
+  当你发现自己被困在"严管/放任""自由/安全""计划/市场"式二选一，想检查是否存在第三选项时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.
+source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
+source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86, including the author’s “third option” discussion; Chapter 5, “Parenting Without Rules,” pp.87–98. “Third space” and the option-generation sequence are distiller labels. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [false-dichotomy, third-space, creativity, reframing, problem-solving]
 related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, cangjie-m65-knowledge-sovereignty-lens]
 ---
 
-# 反二分法爆破：在"管/放"之外强制搜索第三空间
+# 第三选项搜索：在"管/放"之外扩展解空间
 
 ## R — 原文 (Reading)
 
-> 「'管制/放任'是虚假二分——真正的替代物是可退出的双赢协作，它需要比执法更高的智力投入。」【原文·短句】
+> 「作者在规则与放任之外提出继续寻找第三种解决方案的思路；“第三空间”是本卡的命名，原书讨论的是第三选项与双赢问题解决。」【转述】
 > 「规则关闭了对更好解的搜索，转而接受一定量的痛苦——我们的孩子难道不值得那场搜索吗？」【原文·短句】
 
 — 据解析文本「三 环4 重构二元对立」与「九 启示五 反二分法思维程序」【原文·短句】，锚点：六.解空间爆破、增补一案例3
@@ -21,15 +21,15 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 
 ## I — 方法论骨架 (Interpretation)
 
-这是一套"爆破虚假二分"的思维程序。作者反复强调：人们之所以在亲子、管理、政策议题上僵持，是因为把选择框定在"管制/放任"的虚假光谱里，而真正的第三空间——可退出的双赢协作——被规则思维提前关闭了。
+这是一套"爆破虚假二分"的思维程序。作者以亲子冲突说明，规则执行与完全放任并非唯一选项；本卡把这种搜索命名为“第三空间”。它是启发式，不保证所有冲突都能立即形成双赢，也不能把真实安全约束误判为虚假二分。
 
 机制分三步：约束重述（把对立改写为双方共同问题）→解空间爆破（环境重构、序列调整、游戏化、条件置换）→条件置换（换一个维度重新组合）。核心动作是"强制生成第三选项"——当脑海里只剩 A 或 B 时，拒绝接受穷尽，追问"在什么条件下我们可以既不 A 也不 B 地合作"。它对抗的是"二选一即穷尽"的思维惰性。
 
-作者的原型案例是"站着换尿布"：躺/不躺看似无解，一旦压制终止、解空间开启，双赢解自然浮现。这一程序可迁移到一切"X vs Y"式对举——自由/安全、计划/市场、效率/公平——是双赢解题八步法中"解空间爆破"那一步的独立强化版。
+作者以“站着换尿布”说明第三选项搜索：改变条件后出现了新方案；这是家庭案例，不证明所有二分都能被消解。这一搜索策略可用于检查部分“X vs Y”式对举；真实互斥、资源有限或紧急约束时，不应强行制造第三选项。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 案例 1：站着换尿布——解空间爆破原型（增补一·案例3）
 - **问题**：孩子抗拒躺着换尿布，"躺/不躺"看似二选一无解。
@@ -37,11 +37,11 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 - **结论**：僵局不是无解，而是被规则思维提前宣布无解。
 - **结果**：共同发现"站着换"的双赢方案。
 
-### 案例 2：反二分法思维程序的通用化（九.启示五）
+### 示例 2：将第三选项搜索迁移到其他领域（蒸馏者扩展）
 - **问题**：面对"严管/放任""自由/安全"式对举如何破局？
-- **方法论的使用**：约束重述→解空间爆破→条件置换，强制搜索第三空间。
+- **方法论的使用**：约束重述→方案扩展→条件置换，尝试搜索第三选项；这是本卡的操作化流程。
 - **结论**：虚假二分是思维陷阱，不是现实约束。
-- **结果**：成为可迁移到组织、政策、自我管理的认知程序。
+- **结果**：这是蒸馏者提出的跨领域迁移建议，须结合具体约束验证。
 
 ---
 
@@ -64,7 +64,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m65-win-win-solver` 的区别：八步法是完整流程，本 skill 只强化其中"解空间爆破"这一步，可独立用于破二元僵局。
+- 与 `cangjie-m65-win-win-solver` 的区别：八检查点是完整操作清单，本skill只强化第三选项搜索。
 - 与 `cangjie-m65-opt-out-legitimacy` 的区别：本 skill 负责生成第三方案，可退出性是判断方案是否合法的判据，先后衔接。
 
 ---
@@ -92,12 +92,12 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 - 紧急情境需要立即二选一取舍。
 - 资源硬约束确实只容一种方案。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险
 
 - 把"不强制"误当"不作为"——第三空间仍有安全、健康、秩序。
 - 用"第三方案"之名拖延决断——爆破不是无限搜索。
 
-### 作者的盲点 / 时代局限
+### 理论边界与本卡迁移限制
 
 - "解空间总有第三解"在某些零和硬冲突中不成立，作者对此处理是劝诫性的。
 - 第三方案往往需要更高智力投入与资源，门槛未充分讨论。

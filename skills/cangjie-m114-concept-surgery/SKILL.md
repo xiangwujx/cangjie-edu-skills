@@ -2,8 +2,8 @@
 name: cangjie-m114-concept-surgery
 description: |
   当一场争论卡在一个含混词上、大家各说各话无法判断，或想把一个抽象原则变成可操作标准时使用。语言信号：「这词到底什么意思」「各说各话争不清」「怎么把原则落地」「定义之争」。适用于概念澄清、争论梳理、制度/标准制定、把理念翻译成判据；不适用于争论焦点在事实数据而非概念定义，或只需执行既定标准的场合。英文触发：conceptual analysis / conceptual surgery / procedural definition / operational definition / definition dispute.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明
 tags: [conceptual-analysis, procedural-definition, concept-surgery, operationalization, clarification]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-boundary, cangjie-m114-seven-criteria-test]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-bou
 
 全书最漂亮、也最容易被跳过的一步是"概念手术"：把一个日常含混词切开——把"价值"分成"价值指示物"与"价值"，再给后者列出可检验条件。功能是把一场说不出对错的争论，变成可操作的判断。
 
-配套的第二步是"程序性定义"：不给"什么是好价值"（内容定义），只给"怎样才算价值"（过程定义）。这是一个政治性的技术选择——在多元社会大家对内容没有共识，于是先把过程定下来，以"中立"换"可推广"。代价是放弃了纠错能力：走完过程的坏东西也算价值。
+配套的第二步是"程序性定义"：不给"什么是好价值"（内容定义），只给"怎样才算价值"（过程定义）。解析稿将其解释为多元社会中的一种程序优先选择：先描述价值形成过程，而暂不规定统一的价值内容。批评者担心，这种做法可能弱化对价值内容的实质性伦理评价；但不能据此断言作者主张放弃一切道德判断。
 
 它对抗的是概念不清导致的空转争论——名词没切开，后面的技术全是空话。解析文本特别以 value indicators 的漏译为例：一旦把指示物误译成"价值"，整个区分失效，判据无处落脚。可迁移到任何"争论卡在定义"的场景：制度制定、标准编写、理念落地——先切词、再给过程定义、最后列判据。
 
@@ -117,6 +117,6 @@ related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-bou
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§5.1一/二、§3.2定理式总结、§7.5漏译说明多处佐证）／V2 ✓（可外推到制度制定、标准编写、理念落地等书中未明说场景）／V3 ✓（"以中立换可推广、代价是放弃纠错""最大贡献与最大危险同一件事"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§5.1一/二、§3.2定理式总结、§7.5漏译说明多处佐证）／V2 ✓（可外推到制度制定、标准编写、理念落地等书中未明说场景）／V3 ✓（"以中立换可推广、代价是放弃纠错""最大贡献与最大危险同一件事"为反直觉判断）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18

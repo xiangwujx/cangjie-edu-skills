@@ -2,8 +2,8 @@
 name: cangjie-m70-building-blocks-lens
 description: |
   当你面对一项复杂认知成就（阅读、数学、科学）或某个学习困难，想追问"它建立在哪些更早、更基础的认知系统之上"，或想给教学找地基时使用。语言信号：「这个能力到底建在什么之上」「地基是什么」「为什么怎么教都教不会」「数的概念从哪来」。适用于课程设计、学习困难诊断、概念起源分析、教育方案设计；不适用于纯技能动作训练或没有可分解底层结构的任务。英文触发：building blocks / core knowledge / foundations of cognition / what does reading build on / innate building blocks.
-source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（building block systems 逐字核验）；3.1「建构块模型」；2.2核心立论第1、6条；6.1核心论点第1条
+source_book: 论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (November 2000), DOI 10.1037/0003-066X.55.11.1233. This is an award address; the editor’s note states it was not peer reviewed. Supplementary: Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x.
+source_chapter: 2000 article abstract; sections “Core Knowledge of Objects,” “Core Knowledge of Numerosity,” “Learning of Number Words and the Counting Routine,” “Sources of Mathematical Thinking in Adults,” and “Conclusion.” The 2007 Spelke–Kinzler review is a supplementary source for the four/five-system framing.
 tags: [building-blocks, core-knowledge, foundations, learning-diagnosis, education]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination-flexibility, cangjie-m70-five-step-discovery-loop, cangjie-m70-evidence-weight-audit]
 ---
@@ -14,27 +14,27 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination
 
 > "Complex cognitive skills such as reading and calculation ... may depend on a set of building block systems that emerge early in human ontogeny and phylogeny."（诸如阅读与计算这样的复杂认知技能……可能依赖一组在个体发生与种系发生上都出现极早的建构块系统。）【原文·摘要逐字核验】
 
-— 据解析文本「6.3 原文金句第1条·摘要·PubMed逐字核验」与「3.1 建构块模型」【原文】，锚点：摘要、2.2核心立论1/6、3.1建构块模型、6.1核心论点1
+— 据Spelke（2000）摘要及正文开篇；2007年Spelke与Kinzler综述补充了系统分类。当前未找到原标注Y.md，中文逐页映射待补。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-斯佩尔克的核心主张：人类复杂认知不是白板写上去的，也不是基因写好的成品，而是少数几个进化预置的"核心知识系统"经组合而生——先天给的是建构块，灵活性来自组合。复杂技能（阅读、计算）与成就（形式科学、数学）都依赖"出现极早的建构块系统"。
+Spelke（2000）的主张是：复杂认知技能与成就可能依赖早期出现的核心知识系统，并通过重新组合这些系统的表征发展出新能力。文章开篇列出物体及其运动、人及其行动、空间布局及几何关系、数量及数值关系四类内容；但正文主要以物体表征和近似数量表征为案例，不能把四类都说成在该文中获得同等程度的实证展开。Spelke与Kinzler（2007）另提出四个系统并讨论可能的第五个社会伙伴系统。
 
 建构块透镜把"某能力从哪来"改写成可操作的问题：先问它建在哪些早期系统上，再看这些系统是否齐备。它对抗的是"白板论"（一切靠教）与"全先天论"（一切靠基因）两个极端——前者解释不了婴儿的物理直觉，后者解释不了文化成就的新颖性。四核心域是：物体及运动、人及行为、空间及欧氏几何、数量及数值关系。
 
-作者醒目的条件是："地基论不保证上层必然建成——组合需要额外机制（语言、符号系统），2000文对组合机制语焉不详"。所以透镜只定位地基，不承诺建成。
+边界：2000年文章对自然数概念的形成给出较具体的组合解释——物体系统、近似数量系统与数词/计数语言共同作用；但它没有提供适用于所有复杂技能的通用组合算法。因此，定位早期系统不能直接推出上层能力必然形成。
 
-这一技术可迁移到课程设计（数形结合为何有效）、学习困难诊断（先看哪个建构块缺席）、概念起源分析，凡问"地基在哪"处皆可用。
+这一技术可迁移到课程设计（数形结合为何有效）、学习困难分析（提出可能涉及哪些基础表征，再用独立测评验证）、概念起源分析，凡问"地基在哪"处皆可用。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：四域支撑"丰富初始状态"论（1.3 写作处境）
+### 案例 1：四类早期表征与两类数量建构块（2000年论文）
 - **问题**：白板论与全先天论对峙两千年，如何给出可检验的中间理论？
-- **方法论的使用**：以四个证据域为柱——物体（Baillargeon遮挡实验）、数量（Starkey–Spelke–Gelman抽象化与Wynn加减法）、行为体（目标指向行为识别）、几何（Hermer–Spelke再定向实验），共同支撑"丰富初始状态"。
+- **方法论的使用**：论文开篇列出物体、行为体、空间和数量四类早期表征；正文进一步聚焦物体持续性系统与近似数量系统，并讨论婴儿、非人灵长类和成人的证据。Baillargeon、Wynn、Hermer等研究是相关外部研究脉络，不应全部写成该文自身实验。
 - **结论**：复杂认知的地基是几个早期核心系统，不是白板。
 - **结果**：把哲学僵局转写为可检验的领域分类学与"初始状态清单"。
 
@@ -77,10 +77,10 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination
 2. **追溯建构块**：问"它依赖哪些更早出现的基础系统"，参照四核心域逐条对照。
    - 完成标准：列出至少两个候选建构块（如数量＋几何）。
    - 判停条件：若该能力无明确底层系统，说明不适合用本透镜，停止。
-3. **验证早期性**：检查候选系统是否在发展早期/跨物种出现（最小年龄验证）。
+3. **检查发展起点**：整理候选系统出现的年龄范围、学习经验和跨物种证据；早期出现本身不等于先天。
    - 完成标准：每个候选有"出现早"的证据或标注【转述·推断】。
-4. **检查地基齐备**：判断学习者是否具备这些建构块，找出缺席的那块。
-   - 完成标准：产出"所需建构块／学习者是否具备"两栏。
+4. **检查学习证据**：结合任务表现、语言理解、经验与教学条件，评估哪些基础表征可能构成障碍；不能仅凭一次失败判断建构块缺席。
+   - 完成标准：产出“候选基础表征／支持证据／其他可能解释”三栏。
 5. **设计顺应支架**：按建构块安排教学顺序，标注哪些需额外符号/语言机制。
    - 完成标准：给出一条"先建哪块、再组合"的教学路径。
 
@@ -92,7 +92,7 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination
 
 - 纯动作技能训练（如软件点击步骤），无认知建构块可分解。
 - 没有可识别底层系统的全新人工任务。
-- 把"有建构块"误当"上层必然建成"——本文对组合机制语焉不详。
+- 把“早期出现”直接等同“完全先天”，或把基础系统存在等同复杂技能必然形成。
 
 ### 作者在书中警告的失败模式
 
@@ -120,6 +120,6 @@ related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（摘要金句1逐字核验、2.2立论1/6、3.1建构块模型、6.1论点1、2.4现实启发多处佐证）／V2 ✓（可外推到课程设计、学习困难诊断、概念起源分析等书中未明说场景）／V3 ✓（"复杂认知依赖早期建构块""先天给块、灵活来自组合"为反直觉判断）
-- **来源文件**：伊丽莎白·斯林·斯佩尔克《核心知识》Y.md
+- **三重验证**：V1：Spelke（2000）英文全文与2007年Spelke–Kinzler综述已核对；2000文为未经同行评审的获奖演讲，Y.md及中文逐页映射待补／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（关键判断为研究启发，不当作作者原句）
+- **来源文件**：本卡原标注Y.md；当前未在仓库分支或资料库中找到；英文论文及补充研究已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18

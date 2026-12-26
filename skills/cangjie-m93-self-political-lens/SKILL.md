@@ -2,15 +2,17 @@
 name: cangjie-m93-self-political-lens
 description: |
   当你写完一段自我反思却发现它只是私人抒情，或想把"我的经历"升级为"谁的经验被代表、被排除"的结构分析时使用。语言信号：「这只是我个人的感受吗」「怎么避免写成自恋」「性别/阶层在里头起了什么作用」「谁的声音被排除了」。适用于性别与课堂研究、组织诊断、课程选择分析、教育叙事的政治维度补强；不适用于纯技术流程复盘或无权力关系的私人日记。英文触发：self is political / positionality / gender and curriculum / whose experience counts.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 1980—90年代性别与政治诸篇；第二节论9；第三节M3与表3-2；第六节J8/J9；第七节；第五节表5-3
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); 中文工作译名《自传、政治与性》，不得将“Sexuality”直接窄化为“性别”
+source_chapter: 1980—90年代关于性／性主体性与政治的论文（具体篇目待核）；第二节论9；第三节M3与表3-2；第六节J8/J9；第七节；第五节表5-3
 tags: [political, gender, positionality, self-study, structure]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewriting, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute]
 ---
 
 # 自我—政治双层透镜：让自传不停在私人层面
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994），跨时期论文集；中文工作译名建议保留英文题名并将Sexuality译为“性/性意识”，不宜自动缩窄为“性别”。Currere四阶段源头须追溯Pinar与Grumet 1976年前后的原始文本。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号”等为内部编号。
 
 > 「没有政治维度的自传，只是'自恋'；把'我'写得再细，若不接上性别与制度，仍是私人日记。」【原文·短句】
 
@@ -30,7 +32,7 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：性别与课堂（第三节表3-2）
+### 案例 1：性／性别议题与课堂（第三节表3-2；具体论文归属待核）
 - **问题**：课堂互动中的性别期待如何运作？
 - **方法论的使用**：用 M3 追问"为什么女生更常沉默"，把个人沉默接回性别期待与制度安排（第四节表4-1第6步"接政治"）。
 - **结论**：性别是课程的一部分，不是附加题（第六节J9）。
@@ -96,13 +98,13 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 - 用户明确只想记录私人心情，且不涉及公共课程或组织议题。
 - 时间极紧、只需一次性事实答复的场合。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 把政治当表态：贴标签、喊口号，没有制度机制（第六节表6-3）。
 - 把结构问题心理化——政治批判翼对自传的核心指控（第七节表7-1）。
 - 认为"性别很重要"就够了，而不分析"性别在此处如何运作"（第五节三）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 政治链是全书最弱一环：构成机制不清，读者常得到断言而非分析（第五节三）。
 - 自我观过于完整，与后结构"主体分裂"冲突；"普遍化经验"易遮蔽差异（第七节表7-1）。
@@ -124,6 +126,6 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节论9、第三节M3表3-2、第六节J8/J9、第七节表7-1、第五节表5-3多处佐证）／V2 ✓（可外推到组织诊断、课程选择分析、多元团队决策等书中未逐项展开的场景）／V3 ✓（"没有政治维度的自传只是自恋"为反直觉判断，且"自我是政治的"与"政治须配自我批判"构成同盟内张力）
+- **三重验证**：V1 待核（未取得原始蒸馏MD及对应论文全文，当前解析稿锚点不足以独立支持来源验收）（第二节论9、第三节M3表3-2、第六节J8/J9、第七节表7-1、第五节表5-3多处佐证）／V2 ✓（可外推到组织诊断、课程选择分析、多元团队决策等书中未逐项展开的场景）／V3 ✓（"没有政治维度的自传只是自恋"为反直觉判断，且"自我是政治的"与"政治须配自我批判"构成同盟内张力）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18
