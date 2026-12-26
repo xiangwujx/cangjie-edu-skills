@@ -2,7 +2,7 @@
 name: cangjie-m109-assimilation-typing
 description: |
   当你设计一个新概念/新单元的教学，不确定该用演绎讲解、归纳概括还是并列比较，或想判断学生把新知挂进旧知的方式时使用。语言信号：「该归纳还是演绎」「新旧知识什么关系」「这是类属还是总括」「怎么教这个概念」。适用于概念教学、单元设计、课件结构编排；不适用于范式跃迁式学习（需摧毁旧框架）或纯技能程序训练。英文触发：subordinate learning / superordinate learning / assimilation / concept hierarchy.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 三「推论二·同化」；4.2「同化（Assimilation）与三类学习」；第6章「STEP 2 同化类型判定」；4.3案例1「派生类属与相关类属的分野」
 tags: [assimilation, subordinate, superordinate, concept-learning, instructional-path]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-meaning-form-matrix, cangjie-m109-five-step-lesson-loop]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-int
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）。本卡“第4.2节、6.3分类表”等为现代解析文本内部编号，不是原书章节；原始解析文件未在Library定位。下位、上位、并列组合学习属于奥苏贝尔理论；本卡的教学路径建议属于蒸馏者应用。
+**版本线索：**本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的*Educational Psychology: A Cognitive View*（1978年第二版）；1968年为Ausubel单著初版。本卡“第4.2节、6.3分类表”等为现代解析文本内部编号，不是原书章节；原始解析文件未在Library定位。下位、上位、并列组合学习属于奥苏贝尔理论；本卡的教学路径建议属于蒸馏者应用。
 
 > 「新知被纳入已有认知结构的三种方式——下位类属学习（派生类属/相关类属）、上位学习（由具体例证归纳一般原理）、并列组合学习（新旧知识处于联合但非从属关系）。」【原文】
 
