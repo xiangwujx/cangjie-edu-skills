@@ -2,8 +2,8 @@
 name: cangjie-m84-name-first
 description: |
   当孩子说了一句看似"胡思乱想""没意义"的话或做了奇怪的事，你需要先给它正名、判断它究竟属于哪类童年哲学文本，而不是急着纠正或敷衍时使用。语言信号：「这算不算胡思乱想」「孩子说怪话」「他问这个没意义吧」「先别急着否定」。适用于亲子对话、课堂提问处理、儿童行为解读、把童年现象当作哲学文本；不适用于单纯的行为管理与安全规训。英文触发：name it first / not mere nonsense / childhood philosophy / reframe the question.
-source_book: 《童年哲学》 加雷斯·B·马修斯（刘晓东译，三联书店2015年版）
-source_chapter: 解析稿内部锚点（非原著章节）：6「童年哲学守护九步闭环·第一步正名Name」；9.1「正名优先律」；4.1「引言·开悟」；7.1论点七
+source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
+source_chapter: 引言「Getting the Idea」及第1章「A Philosopher's View of Childhood」；“正名优先律”和九步闭环第一步为蒸馏者提出的操作标签
 tags: [naming, reframe, childhood-philosophy, validation, first-step]
 related_skills: [cangjie-m84-no-standard-age, cangjie-m84-gauge-domain-audit, cangjie-m84-amnesia-return]
 ---
@@ -22,9 +22,9 @@ related_skills: [cangjie-m84-no-standard-age, cangjie-m84-gauge-domain-audit, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-正名优先律是全书九步闭环的第一步：面对孩子的发问或怪异行为，先在心里给它一个正确的名字——"这是童年哲学的原生文本"，而不是"胡思乱想"。名字一改，回应方式随之改变。
+本卡把“先辨认儿童表达中的哲学问题，再决定如何回应”概括为正名优先。九步闭环及“正名优先律”是蒸馏者设计的操作框架，不是马修斯在原著中明列的步骤。名字一改，回应方式随之改变。
 
-机制是"**命名决定姿态**"：把它叫"哲学"，你就不会敷衍；把它叫"胡闹"，你就会打发。它对抗的是成人默认的贬义命名习惯——"瞎问""没用""长大就懂"——这些名字先把问题判了死刑，再假装是在回答。马修斯主张"归属于儿童自己的哲学"：哲学本就栖居于儿童的追问里，成人的工作是发现、倾听、保护、接话，而非从零灌注。
+机制是"**命名决定姿态**"：把它叫"哲学"，你就不会敷衍；把它叫"胡闹"，你就会打发。它对抗的是成人默认的贬义命名习惯——"瞎问""没用""长大就懂"——这些名字先把问题判了死刑，再假装是在回答。马修斯强调应认真对待儿童的哲学潜能；本卡据此提出先辨认、后回应的实践建议，但不能把所有儿童表达都自动认定为哲学问题。
 
 它和《幼童与哲学》的"请帖识别"相近但更根本：正名是对整个童年现象的存在论定性（孩子是哲学主体），请帖识别是对单个问句的分类。正名是学科层面的立场——童年不是成年的预备役，而是独立的哲学形态。
 
