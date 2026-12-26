@@ -2,18 +2,17 @@
 name: cangjie-m65-voluntary-indicator
 description: |
   当你分不清"对方是真的理解了还是在服从强制"，想检验习惯/内化是否真实发生时使用。语言信号：「撤了监督就不做了」「是不是装的」「到底真懂还是应付」「没有奖励还会做吗」。适用于自律自检、习惯养成评估、员工内驱力判断、孩子理解程度观察；不适用于需要即时服从的应急场景。英文触发：voluntary behavior as indicator / internalization test / does behavior persist without coercion / authentic understanding.
-source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 四.(B)6无理解服从指示器原理；七.核心观点；九.启示四；增补一·案例5屏幕自由、案例6无固定睡前；增补三·启示1
+source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
+source_chapter: Chapter 4, “The Four Problems with Rules,” especially p.81, where voluntary action is described as “one of the best indicators” of understanding; Chapter 3, “Watching What They Want (Screens),” pp.39–62, provides family anecdotes.
 tags: [indicator, internalization, voluntary, measurement, self-audit]
 related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-rule-reflexivity-audit, cangjie-m65-scarcity-disenchantment]
 ---
 
-# 自愿性指示器：撤走强制后行为是否还在
+# 自愿行为：理解的一项重要线索
 
 ## R — 原文 (Reading)
 
-> 「在没有强制威胁的情况下自愿行事，是一个人真正理解该行为价值的最佳指示器。」【原文·短句】
-> 「无强制下的自愿行事，是真正理解的最佳指示器。」【原文·短句】
+> 「作者将无强制时仍自愿采取行动称为理解的一个重要指标（one of the best indicators），并未称其为唯一指标。」【转述】
 
 — 据解析文本「四.(B)6 无理解服从指示器原理」与「七 核心观点」【原文·短句】，锚点：九.启示四、增补一案例5/6
 
@@ -21,11 +20,11 @@ related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-rule-reflex
 
 ## I — 方法论骨架 (Interpretation)
 
-这是全书的可证伪性检验装置，也是一把"理解的测量仪"。它的核心命题极简：强制恰恰遮蔽了理解是否发生——凡需要强制才能维持的"好习惯"，都尚未成为理解。因此判断内化的黄金标准是：撤走所有奖惩与外部监督后，这个行为还会不会发生。
+这是全书的可证伪性检验装置，也是一把"理解的测量仪"。它的核心命题极简：强制恰恰遮蔽了理解是否发生——凡需要强制才能维持的"好习惯"，都尚未成为理解。因此，自愿行动可以作为理解或认同的一项线索；它不是唯一或充分的判断标准。
 
-机制是"以自愿反推理解"：既然理解不可从外部观察、只能由主体内部建构，那么唯一可靠的外部信号，就是在没有强制时的自发选择。它对抗的是"把表面对齐当作真实内化"的错觉——一个被时间表管出来的好习惯，与一个被理解的习惯，在强制在场时无法区分，撤走强制后才显形。
+机制是"以自愿反推理解"：既然理解不可从外部观察、只能由主体内部建构，那么一个有价值的外部线索，是在没有强制时仍出现的自发选择；还须结合解释、迁移和情境因素。它对抗的是"把表面对齐当作真实内化"的错觉——一个被时间表管出来的好习惯，与一个被理解的习惯，在强制在场时无法区分，撤走强制后才显形。
 
-作者判断：若撤走后崩塌，不是品格失败，而是理解未完成；重建路径不是加强管控，而是回到"我为什么认为此事值得"的论证现场。这一指示器可用于自检自律、评估员工内驱、观察孩子理解，是知识主权透镜的配套测量工具。
+作者判断：若撤走后行为改变，只能说明当前行为依赖外部条件，不能直接断言理解未发生；应进一步询问理由、能力、情境与替代选项。这一指示器可用于自检自律、评估员工内驱、观察孩子理解，是知识主权透镜的配套测量工具。
 
 ---
 
@@ -39,8 +38,8 @@ related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-rule-reflex
 
 ### 案例 2：自律自检——撤走自己的家规（增补三·启示1）
 - **问题**：我的自律是真理解还是外部强制的余温？
-- **方法论的使用**：撤走打卡、奖惩、外部监督，看行为是否存续。
-- **结论**：崩塌说明尚未内化，不是品格失败。
+- **方法论的使用**：减少打卡、奖惩或外部监督后，观察行为是否存续；同时询问理由并检查现实约束。
+- **结论**：行为改变提示需要继续分析，不能单凭这一点判断尚未内化。
 - **结果**：重建回到"为什么值得"的论证，完成从"服从自我警察"到"主权者认同"的迁移。
 
 ---
