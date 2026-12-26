@@ -2,7 +2,7 @@
 name: cangjie-m64-case-representativeness
 description: |
   当一篇论证用一个生动个案推出"某类人全都如此"的结论，你想检验这个样本能否代表总体、反证是否被处理时使用。语言信号：「一个人这样就说所有人都这样」「拿个例当证据」「以偏概全」。适用于公共辩论、 Policy 论证、舆论事件分析、数据叙事辨析；不适用于个案本身就是研究对象的质性研究。英文触发：representativeness / generalization / anecdotal evidence / sampling error / cherry picking.
-source_book: 井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月；国立国会图书馆另记1893年5月再版；SY.md未标明采用哪一版本）
+source_book: 井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月初版；另有同年4月增补2版及5月再版记录；SY.md未标明采用哪一版本）
 source_chapter: SY.md分析稿第二节论点E、第四节模型四、第六节缺陷三；这些是解析稿小节名，不是已核实的原书章名，原版页码尚未映射。
 tags: [representativeness, generalization, anecdote, sampling, counterevidence]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cangjie-m64-polemic-triage, cangjie-m64-invented-tradition]
