@@ -61,7 +61,7 @@ related_skills: [cangjie-m115-naming-method, cangjie-m115-mismatch-attribution, 
 - 「总有一天用得上 / 先学着以后再说」
 - 「报了班但没动力 / 不知道为何要学」
 - 「是需求还是喜欢 / 要不要取舍」
-- 英文：need versus desire / false goal / why learn this / intrinsic motivation
+- 英文：（蒸馏者构造的跨Skill迁移示例，非原著案例）need versus desire / false goal / why learn this / intrinsic motivation
 
 ### 与相邻 skill 的区分
 
@@ -117,6 +117,6 @@ related_skills: [cangjie-m115-naming-method, cangjie-m115-mismatch-attribution, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（一.2立论三、4.1 Part1、六.第四步、五.Q6、七.1论点三多处佐证）／V2 ✓（可外推到报班选课、团队培训动机评估）／V3 ✓（"总有一天用得上靠不住"为反直觉判断，且 Q6 自设边界）
+- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到报班选课、团队培训动机评估）／V3 ✓（"总有一天用得上靠不住"为反直觉判断，且 Q6 自设边界）
 - **来源文件**：斋藤孝《学会学习：从认知自我到高效学习》.md
 - **蒸馏时间**：2026-12-18
