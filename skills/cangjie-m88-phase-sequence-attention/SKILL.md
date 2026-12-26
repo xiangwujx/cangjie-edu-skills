@@ -2,7 +2,7 @@
 name: cangjie-m88-phase-sequence-attention
 description: |
   当你想理解思维如何由概念的相继激活构成、注意如何在序列中起作用，或要设计引导认知流程的铺垫时使用。语言信号：「思维到底是怎么串起来的」「怎么让人集中注意」「先铺垫什么再看什么」「注意力的机制」。适用于认知流程设计、教学引入顺序、演示/叙事编排、注意力管理；不适用于只需静态呈现单一信息或强调顿悟不可分解的场景。英文触发：phase sequence / attention as facilitation / stream of thought / cognitive sequencing.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 引言纲要「相位序列」；2.2「核心立论3」；3.1「相位序列模型」；3.3「实操方法论其三」；6.1「论点3」
 tags: [phase-sequence, attention, thinking, facilitation, sequencing]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivation, cangjie-m88-dual-trace-memory, cangjie-m88-bridging-construction]
