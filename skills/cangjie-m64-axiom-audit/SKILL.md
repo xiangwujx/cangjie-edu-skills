@@ -28,7 +28,7 @@ related_skills: [cangjie-m64-binary-pressure-test, cangjie-m64-polemic-triage, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿框架与蒸馏者示例
 
 ### 示例 1：把论证起点重建为可检验命题（解析稿概括）
 - **问题**：一个仪式争议为何能上升为政治问题？
