@@ -34,6 +34,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 
 ### 案例 1：Blatt—Kohlberg课堂道德讨论研究（1975）
 - **研究设计**：实验组接受12周、共12小时的课堂道德讨论，与控制组比较道德判断水平变化。
+- **样本边界**：本卡不写该研究的样本数；当前可核验的摘要页没有提供样本量。不得把Kohlberg（1975）“Moral Education for a Society in Moral Transition”的50名芝加哥男孩，或Kohlberg（1968）“The Child as a Moral Philosopher”的75名男孩，移植到Blatt—Kohlberg 1975课堂干预研究。
 - **结果**：研究报告实验组较控制组出现向较高道德判断水平移动的趋势。
 - **结论边界**：研究支持课堂道德讨论具有促进潜力，但没有直接比较+1与+2的不同跨度，也不能证明“讨论是助产士”是作者原话或+1是唯一有效机制。
 
