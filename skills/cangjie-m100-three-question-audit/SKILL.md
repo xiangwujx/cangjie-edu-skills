@@ -2,7 +2,7 @@
 name: cangjie-m100-three-question-audit
 description: |
   当你评估一个教育科技产品、平台、采购方案或数字化项目，想拆解"中立工具"幻觉、看清背后的利益结构时使用。语言信号：「这工具到底谁受益」「数据归谁」「谁付钱谁获利」「是不是又是资本收割」。适用于教育科技尽调、采购评估、政策分析、写批判性评论；不适用于纯技术功能测评或已定案的快速采购执行。英文触发：who benefits who pays whose data / political economy of edtech / power analysis / critical technology audit.
-source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
+source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实
 source_chapter: 第2节核心立论其四「技术作为社会过程：谁受益、谁付费、数据归谁」；第4节F4技术即社会过程；第5节炒作冷却法第三步；第7节纠偏三（三问非情绪化）；第8节认知迁移「三问审计」
 tags: [political-economy, power, data-ownership, edtech, audit, stakeholders]
 related_skills: [cangjie-m100-hundred-year-analogy, cangjie-m100-four-layer-definition, cangjie-m100-second-level-divide, cangjie-m100-institutional-assumption-audit]
