@@ -2,15 +2,15 @@
 name: cangjie-m124-mindful-guard
 description: |
   当你明白美育/感情教育重要，却总让它被作业和绩效挤占、想用日常小行动守住它时使用。语言信号：「没时间搞艺术」「美育总排最后」「想每天留点审美时间」「道理都懂就是做不到」。适用于个人日常审美习惯、家庭美育守护、防止目的被手段吞噬；不适用于需要制度设计的方案层面（那用双重地位守护）。英文触发：daily aesthetic practice / attentiveness as guardianship / small daily beauty / 留意即守护。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 结论「不可不留意」；第8节认知迁移·留意即守护；第8节实操方法论·美育守护
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [daily-practice, attentiveness, aesthetic, habit]
 related_skills: [cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-complete-person-audit, cangjie-m124-five-step-purpose-design]
 ---
 
 # 留意即守护：每天十分钟，让美育不停摆
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 「美育的守护不是运动而是留意：一天里给感情留十分钟——一首诗、一段乐、一片云。留意不可替代制度，但制度的改变从每个人的留意开始。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-complete-p
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著结语与蒸馏者日常实践
 
 ### 案例 1："不可不留意"的百年欠债（结论、第6节金句其七）
 - **问题**：王国维为何用"留意"这样轻的词收尾？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-complete-p
 - 追求可测量的审美成果——美育守护拒绝量化。
 - 把美育当艺术技能考级的场景——那是技能教育。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 框架幻觉——以为立了框架就完成了教育，留意不开始则框架只是一张纸。
 - 把"留意"当制度——它是道德劝告，无法律效力，不可全押。
 - 美育工具化——被作业挤占、被德育吞并，完美之域无限推迟。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
 - "留意"是弱要求，王国维未给出制度化的制衡机制（第3节）。
 - 个人主义不等于自主的张力在美育守护中同样存在——集体语境下个人留意如何转化为制度，书中未答。
