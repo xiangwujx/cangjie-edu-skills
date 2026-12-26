@@ -3,7 +3,7 @@ name: cangjie-m65-third-space-blast
 description: |
   当你发现自己被困在"严管/放任""自由/安全""计划/市场"式二选一，想检查是否存在第三选项时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86, including the author’s “third option” discussion; Chapter 5, “Parenting Without Rules,” pp.87–98. “Third space” and the option-generation sequence are distiller labels.
+source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86, including the author’s “third option” discussion; Chapter 5, “Parenting Without Rules,” pp.87–98. “Third space” and the option-generation sequence are distiller labels. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [false-dichotomy, third-space, creativity, reframing, problem-solving]
 related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, cangjie-m65-knowledge-sovereignty-lens]
 ---
