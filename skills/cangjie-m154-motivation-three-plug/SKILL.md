@@ -2,19 +2,19 @@
 name: cangjie-m154-motivation-three-plug
 description: |
   当学生或下属"不买账、不投入、没动力"，或你想诊断"动机为什么断电"时使用。语言信号：「学生不学」「没兴趣」「 Motivation 不足」「怎么调动积极性」「他根本不在乎」。适用于课堂激励、培训动员、团队管理、家长激发孩子；不适用于动机质量（自主vs受控）的深度诊断（本 skill 只管"量"的三要素）。英文触发：motivation / value relevance / expected success / supportive environment / expectancy value。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第三章（原理三）；第二节原理三分条；第五节论点三／金句表第三章／核心概念表「动机三要素」；第四节五步流程③燃；第六节具名对手（SDT之辩）
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 3, “What Factors Motivate Students to Learn?” pp.66–90; Figures 3.1 p.70 and 3.2 p.80. The book's three elements are value, expectancy, and perceived environmental support. Self-determination theory is not identified as a named opponent in the book's text.
 tags: [motivation, expectancy-value, value-relevance, supportive-environment, engagement]
 related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
 
 # 动机三相插头：别骂机器懒，先查电源
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
-> 「学生的动机决定、指引和维持他们的学习活动。」【原文】
+> 「学生的动机决定、指引和维持他们的学习活动。」【蒸馏者概括】
 
-— 据解析文本「第五节 原文金句·第三章」与「第二节 原理三」【原文】，锚点：第三章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点三、核心概念表「动机三要素」、第四节五步③燃
+— 据解析文本「第五节 原文金句·第三章」与「第二节 原理三」【蒸馏者概括】，锚点：第三章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点三、核心概念表「动机三要素」、第四节五步③燃
 
 ---
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著原则与蒸馏者操作示例
 
 ### 案例 1：五步流程"燃"诀——查三根管子（第四节五步③燃）
 - **问题**：学生不投入、动机断电，教师无从下手。
@@ -94,13 +94,13 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 - 动机问题实为能力缺失或旧知断裂时——应先探旧知、补基础。
 - 高度情感化或关系性危机中——先联结后诊断。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 骂学生懒——把供电问题道德化为性格缺陷。
 - 以为三要素齐全动机就一定健康——忽略外部奖励对内在动机的侵蚀（SDT具名对手）。
 - 只修一脚——三脚缺一即断电，单点努力无效。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 三要素模型不管动机质量，SDT（在藏《内在动机》）补此缺口——本书自身列为具名对手。
 - 默认教师有权调节动机环境，标准化考试制度下这一调节权有限。
