@@ -2,15 +2,15 @@
 name: cangjie-m160-convergence-decision
 description: |
   当团队要做重大决策、想区分"真正的共识"与"先对齐后的回声"时使用。语言信号：「大家都同意」「先统一口径」「独立判断再汇总」「怎么防止从众」。适用于团队决策、评审、预测汇总、避免群体思维；不适用于时间紧迫需快速决断或需要明确领导的危机场合。英文触发：independent judgment / convergence / groupthink / red team / wisdom of crowds.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 3.4底层框架四「发生的收敛」结论③；5.1论点⑥；7.1模型四（收敛模型）；7.2④收敛性→团队决策；7.4「独立—收敛决策法」
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter III (classical epistemological problems); convergence as an argument about objectivity is distinguished from a decision protocol. The independent-convergence decision procedure is a distiller-created transfer. Exact original page mapping not yet verified.
 tags: [convergence, decision, groupthink, independent-judgment, objectivity]
 related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
 
 # 独立—收敛决策：先各自建，再汇总比对
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「重大决策要求成员独立形成判断后再汇总——独立建构后的收敛才是信息，先对齐后的共识只是回声。」【转述·推断】（据7.2④概括，为解析文本凝练表述）
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, 
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：收敛作为客观性的发生学证明（3.4 / 5.1）
 - **问题**：没有先天正确、也没有经验成功作判据，凭什么说一个结构是有效的？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, 
 - 需要明确领导拍板、不容分歧的执行场合。
 - 团队成员缺乏独立思考能力，独立判断只会产生噪声。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"先对齐的共识"当信息——收敛快不核查，实为回声（7.2④）。
 - 把收敛性当绝对客观性——忽视文化/教育变量对自发收敛的污染（6.1）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 跨文化证据显示学校变量深度污染"自发收敛"，收敛性比皮亚杰以为的小（6.1）。
 - 个体差异被"认识论主体"悬置，对决策中的个体差异不敏感（6.1）。
