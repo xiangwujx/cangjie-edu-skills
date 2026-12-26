@@ -2,7 +2,7 @@
 name: cangjie-m132-developmental-locator
 description: |
   当你担心孩子"是不是发育慢了/落后了"，想在焦虑前先查一张冷静的发展时间表、又不想把年龄常数当判决书时使用。语言信号：「这个年龄该会了吗」「是不是发育迟缓」「别人家孩子都会了」「 developmentally 正常吗」。适用于育儿焦虑校准、发展里程碑参照、教学设计基线设定、学困前史核查；不适用于个体化诊断结论或对超常/特殊需要的深度评估。英文触发：developmental milestones / age norms / developmental locator / typical development / maturity vs teaching.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
 source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：2.3认知贡献·发展定位器；三、全书思维框架·九环；4.1分章核心论点；9.1发展定位器；9.2亲子场景。教材原文页码尚未逐项核验。
 tags: [milestones, development, age-norms, baseline, maturity]
 related_skills: [cangjie-m132-indicator-audit, cangjie-m132-constraints-three-factors, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-paradigm-selector]
