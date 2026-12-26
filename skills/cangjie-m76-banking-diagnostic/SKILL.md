@@ -2,13 +2,13 @@
 name: cangjie-m76-banking-diagnostic
 description: |
   当你想判断一个课堂、会议、家庭或组织是不是"一人讲众人听"的驯化现场，想知道权力藏在流程哪里时使用。语言信号：「全是我在讲」「他们只听不说话」「谁在思考」「学生太乖了」。适用于课堂诊断、组织沟通审计、亲子关系检查、会议设计复核；不适用于知识传递本身必要且正当的场景（如安全规程讲解），也不把一切讲授都判为压迫。英文触发：banking education / banking diagnostic / teacher-student contradiction / who is thinking / critical pedagogy.
-source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 第2章「储蓄式教育批判与提问式教育」；2.2「理论革新」十大征象清单；2.3「认知贡献」储蓄诊断表；4.2 核心概念「储蓄式教育」；9.1 六个终身可用思维模型
+source_book: Paulo Freire, *Pedagogy of the Oppressed* (Myra Bergman Ramos trans., 30th Anniversary ed., Continuum, 2000; originally published in Portuguese in 1968 and in English in 1970; ISBN 9780826412768); Chinese translation《被压迫者教育学》（顾建新、赵友华、何曙荣译，华东师范大学出版社，2001，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8）。另有2014年修订版，ISBN 9787567516281（正文177页）。实际蒸馏底本尚未确认。
+source_chapter: 第2章“The ‘Banking’ Concept of Education as an Instrument of Oppression”及其对问题提出式教育的对照。十项诊断征象是本卡从章节论述中提炼的检查表，不是作者列出的正式十项量表。
 tags: [banking-education, diagnostic, power, asymmetry, pedagogy]
 related_skills: [cangjie-m76-consciousness-ladder, cangjie-m76-dialogue-five-conditions, cangjie-m76-liberation-nine-step]
 ---
 
-# 储蓄诊断表：用十大征象检查可能存在的单向知识关系
+# 储蓄式教育诊断表：用十项蒸馏指标检查单向知识关系
 
 ## R — 来源锚点与文本状态 (Reading)
 
@@ -17,7 +17,7 @@ related_skills: [cangjie-m76-consciousness-ladder, cangjie-m76-dialogue-five-con
 > 「教师灌输得越多，他越是一个好教师；学生的承受能力越大，他越是一个好学生——这是教育的悲剧定义。」【解析稿转述；非逐字引文，待译本核验】
 > 「学生存储教师灌输的知识越多，发展批判意识的可能性就越小。」【原文】
 
-— 据解析文本「第2章 储蓄式教育批判」「2.2 十大征象清单」「4.2 储蓄式教育」【原文】，锚点：第2章、2.2理论革新、4.2核心概念精释、7.2核心短句、9.1储蓄诊断表
+— 据原著第2章“储蓄式教育概念作为压迫工具”及“提问式教育作为解放手段”核对；十项征象为蒸馏者检查表。
 
 ---
 
@@ -37,7 +37,7 @@ related_skills: [cangjie-m76-consciousness-ladder, cangjie-m76-dialogue-five-con
 
 **案例状态：**以下原著章节内容摘要与解析稿迁移案例须分开。凡家庭作业、团队、组织等场景，若无原书页码和事实出处，均视为蒸馏者构造的应用示例；九步闭环、诊断表、罗盘和阶梯等工具须明确标注其重建性质。
 
-### 案例 1：储蓄式教育十大征象清单（第2章、2.2理论革新）
+### 案例 1：储蓄式教育十项蒸馏者诊断指标（第2章、2.2理论革新）
 - **问题**：如何一眼看出一所学校是否在复制压迫结构，而不陷入抽象控诉？
 - **方法论的使用**：提出十大征象清单——教师教/学生被教、教师思考/学生被考虑、教师是主体/学生是客体等，逐条对照课堂。
 - **结论**：这张表可能是教育史上最被广泛引用的清单，一张表即可诊断一所学校。
@@ -125,7 +125,7 @@ related_skills: [cangjie-m76-consciousness-ladder, cangjie-m76-dialogue-five-con
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第2章、2.2理论革新十大征象、2.3认知贡献、4.2核心概念、7.2核心短句、9.1模型多处佐证）／V2 ✓（可外推到会议、家庭、组织沟通等书中未明说场景）／V3 ✓（"这是教育的悲剧定义""灌输越多批判意识越小"为反直觉判断，且作者自设"知识传递无罪"边界）
-- **来源文件**：保罗·弗莱雷《被压迫者教育学》@.md
+- **审计状态**：2001年30周年纪念版与2014年修订版书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：版本与实际章节来源已核，中文页码/原始MD待补／V2：跨场景迁移为蒸馏者扩展／V3：作者概念与诊断工具已分层。
+- **来源文件**：原标注《被压迫者教育学》@.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
