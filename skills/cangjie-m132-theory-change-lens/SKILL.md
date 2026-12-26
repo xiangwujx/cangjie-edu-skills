@@ -2,7 +2,7 @@
 name: cangjie-m132-theory-change-lens
 description: |
   当学生的错误概念讲了也改不掉、你想理解"错误为何顽固"并设计能让它自己崩塌的干预时使用。语言信号：「错了还坚持」「讲了多少遍还是错」「前概念改不掉」「儿童像科学家」。适用于科学概念教学、错误概念纠正、科普、组织观念更新；不适用于纯技能操作流程或无先前知识的新任务。英文触发：theory change / naive theory / children as scientists / theory-like / conceptual change / cognitive conflict.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
 source_chapter: 蒸馏稿锚点（非教材章节/页码）：1.2核心立论·理论变化观；2.2理论革新·儿童如科学家；4.2核心概念精释·理论变化观；7.1论点三；9.1六个终身可用思维模型·理论顽固律。教材原文页码尚未逐项核验。
 tags: [theory-change, naive-theory, conceptual-change, cognitive-conflict, stubbornness]
 related_skills: [cangjie-m132-paradigm-selector, cangjie-m132-metacognition-os, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-constraints-three-factors]
