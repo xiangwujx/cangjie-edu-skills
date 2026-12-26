@@ -2,7 +2,7 @@
 name: cangjie-m100-institutional-assumption-audit
 description: |
   当一个教育技术宣称"将解决某个教育问题"、你想弄清它为何可能重蹈百年落空的覆辙——即它暗含的制度假设（评价制度、课时结构、师资培训）是否真的改变时使用。语言信号：「为什么买了没效果」「技术改变教育了吗」「它假设了什么制度条件」「会不会又是叠加图层」。适用于教育信息化规划评估、技术采购论证、政策分析、写批判评论；不适用于纯技术功能测评。英文触发：institutional assumption audit / school grammar / technology layered onto unchanged institutions / why edtech fails / institutional inertia.
-source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
+source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实
 source_chapter: 第5节真问题一「制度假设审计」与「百年承诺史落空机制」；第2节核心立论其二「制度惯性论」；第7节具名对手（泰克与古巴的学校语法）；第8节应用②
 tags: [institutional-inertia, school-grammar, assumptions, edtech, policy, failure]
 related_skills: [cangjie-m100-hundred-year-analogy, cangjie-m100-three-question-audit, cangjie-m100-four-layer-definition, cangjie-m100-hype-cycle-positioning]
