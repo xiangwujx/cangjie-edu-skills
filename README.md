@@ -42,7 +42,7 @@
 | m76 | 《被压迫者教育学》（2001年30周年纪念译本；2014年修订版）保罗·弗莱雷 | m76-banking-diagnostic, m76-consciousness-ladder, m76-dialogue-five-conditions, m76-domination-compass, m76-liberation-nine-step, m76-praxis-spiral, m76-thematic-investigation |
 | m77 | 《我们如何学习》 克努兹·伊列雷斯 | m77-barrier-unblock, m77-kolb-cycle-check, m77-learning-type-diagnostic, m77-nine-step-design-loop, m77-nonlearning-detective, m77-tacit-channel, m77-triadic-checkup |
 | m78 | 《始于家庭：关怀与社会政策》 内尔·诺丁斯 | m78-caring-relation, m78-concept-rebuttal, m78-home-conditions-audit, m78-inversion-method, m78-needs-distinction, m78-place-lens, m78-relational-self |
-| m79 | 《学会关心》 内尔·诺丁斯 | m79-care-completion-check, m79-care-critique-audit, m79-care-education-four, m79-engrossment-listening, m79-ethical-care-recall, m79-motivational-displacement, m79-relation-first-lens |
+| m79 | 《学会关心》 内尔·诺丁斯 | —（原七卡因来源错配删除，待基于本书重审） |
 | m80 | 《思维与语言》 列夫·谢苗诺维奇·维果茨基 | m80-concept-dual-track, m80-concept-formation-stages, m80-internalization-from-outside-in, m80-language-mediation, m80-private-speech-protection, m80-scaffold-fade-rhythm, m80-zpd-zone-locator |
 | m81 | 《教育心理学》 列夫·谢苗诺维奇·维果茨基 | m81-five-step-translation-loop, m81-foreign-theory-critique, m81-instruction-leads-development, m81-stimulus-history-diagnosis, m81-teachability-design, m81-use-before-manual-reading, m81-version-boundary-citation |
 | m82 | 《社会中的心理》 列夫·维果茨基 | m82-internalization-two-stage, m82-mediation-boundary-guard, m82-mediation-triangle, m82-steelman-pairing-critique, m82-symbol-ladder-design, m82-unit-double-stimulation, m82-zpd-calibration |
