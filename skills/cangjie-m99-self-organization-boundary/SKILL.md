@@ -2,7 +2,7 @@
 name: cangjie-m99-self-organization-boundary
 description: |
   当你要组织一场研讨/项目式学习/共创，想"放手让学生自组织"又怕放成放任自流、空谈或活动主义，想知道该设哪些边界条件时使用。语言信号：「自组织是不是就是放手讨论」「怕放成一锅粥」「放手又不管怎么设计」「助产士该做什么」。适用于项目式学习、研讨式教学、开放工作坊主持；不适用于需要直接讲授的新手入门或刚性流程。英文触发：self-organization boundary / facilitator as midwife / structured freedom / conditions for emergence / avoid activity-ism.
-source_book: 《后现代课程观》 小威廉姆·E·多尔
+source_book: William E. Doll Jr., A Post-Modern Perspective on Curriculum (Teachers College Press, 1993); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版书号另有变化）
 source_chapter: 结论章「教师作为助产士；自组织中的共舞」；4R章（F4-F7 自组织四要素）；第7节纠偏三「自组织课堂不是放手讨论」；第8节认知迁移「自组织的支持条件与边界」；第1节案例（严密性重定义）
 tags: [self-organization, facilitation, boundary, project-based, midwife, emergence]
 related_skills: [cangjie-m99-track-to-conversation, cangjie-m99-four-r-audit, cangjie-m99-rigor-anchor, cangjie-m99-recursion-design]
