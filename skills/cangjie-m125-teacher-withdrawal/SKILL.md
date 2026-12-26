@@ -5,10 +5,10 @@ description: |
 source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
 source_chapter: Chapter V “Discipline” (pp.86–105), Chapter VI “How the Lesson Should Be Given” (pp.107–116), Chapter XXI “General Review of Discipline” (pp.346–370), and Chapter XXII “Conclusions and Impressions” (pp.371–376); “withdrawal” is a distiller summary, not a formal named method.
 tags: [withdrawal, minimum-intervention, discipline, autonomy, observation]
-related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error, ]
+related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error]
 ---
 
-# 教师退隐：最高技艺是知道何时不介入
+# 教师的观察与适时介入：减少不必要的干预
 
 ## R — 原文 (Reading)
 
