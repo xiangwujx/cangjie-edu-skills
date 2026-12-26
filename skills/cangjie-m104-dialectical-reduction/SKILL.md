@@ -3,12 +3,12 @@ name: cangjie-m104-dialectical-reduction
 description: |
   当你面对一个模糊的学习/协作问题（如"学生不发言""学习不好"），想判断它到底出在个人认知、互动、制度还是文化层，或想避免用单一原因草率解释时使用。语言信号：「问题到底出在哪一层」「他是不想还是不会」「沉默是不是就是不努力」「只看分数够不够」。适用于学习困难诊断、课堂/组织问题归因、研究问题定位；不适用于已经明确单一层次、需要立即执行的问题。英文触发：dialectical reduction / multi-level analysis / levels of analysis / competing explanations / units of analysis.
 source_book: Frank Fischer, Susan R. Goldman, Cindy E. Hmelo-Silver and Peter Reimann, "Introduction: Evolution of Research in the Learning Sciences," in International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594), pp. 1–8; "dialectical reductionism" is the editors’ tentative phrase, not a formal standalone method
-source_chapter: 2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链
 tags: [multi-level, diagnosis, reduction, competing-explanations, systems]
 related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budget, cangjie-m104-shared-regulation, cangjie-m104-scaffolding-fading]
 ---
 
-# 辩证还原：把问题拆层，但别把层当答案
+# 辩证式还原论：把问题拆层，但别把层当答案
 
 ## R — 来源锚点与编著性质 (Reading)
 
