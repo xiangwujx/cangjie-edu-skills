@@ -14,7 +14,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-
 
 > 「叙事的想象力——经文学进入他者处境的感知能力，是公共理性的体温。」【转述·推断】
 
-— 据解析文本「第4节 F3 叙事想象力」与「第6节 核心论点3、金句④」【转述·推断】，锚点：第2节核心立论"文学的叙事想象力"、F3、第5节五步流程第二步、第7节波斯纳批评
+— 依据1997年英文版Chapter III “The Narrative Imagination”及Chapter IV–VII的跨文化课程案例；换位阅读步骤为蒸馏者应用，原始蒸馏稿未定位。
 
 ---
 
