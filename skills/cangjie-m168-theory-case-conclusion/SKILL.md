@@ -2,15 +2,15 @@
 name: cangjie-m168-theory-case-conclusion
 description: |
   当你写研究报告、案例分析或文章，只会堆理论或堆故事，需要把"学说—自己的数据—结论"组织成有辨析力的论证时使用。语言信号：「理论和案例对不上」「只会抄理论」「案例讲完没结论」「怎么写出自己的判断」。适用于研究报告、用户洞察、教学案例、论文写作、复盘文章；不适用于纯叙述性故事或只需引用权威的应景文案。英文触发：theory-case-conclusion / triangulate theory with data / case study structure / argument from evidence / theory-driven analysis.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第三节「全书思维框架与论证结构审计」；第三节递进式闭环逻辑链条；第五节「五步可复用流程」③对照理论；第四节「关键核心概念」；第二节「总纲与学术坐标」
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Distiller synthesis across the book, with specific source anchors in lower-volume Chapter 11 (curiosity/questions; 1933 reprint pp.11–12), Chapter 14 (568-child knowledge test; 1933 reprint pp.102–103), and Chapter 15 (learning studies; 1933 reprint pp.159, 177). “Theory—research—conclusion” is a distiller writing framework, not a verified fixed structure used in every chapter.
 tags: [argument-structure, case-study, theory-testing, triangulation, writing]
 related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-intervention-revalidation-loop, cangjie-m168-environment-enrichment]
 ---
 
 # 学说—研究—结论三段式：用一手数据对勘理论
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 蒸馏者总结：将已有理论与具体观察材料逐项对照，再区分证据、解释与结论。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著局部论证材料与蒸馏者写作框架
 
 ### 案例 1：第十五章的研究材料组织
 - **既有研究**：作者讨论Book与Nowell等人的学习研究，以及全体法/分段法相关文献。
