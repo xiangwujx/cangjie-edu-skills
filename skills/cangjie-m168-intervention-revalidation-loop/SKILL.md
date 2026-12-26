@@ -2,15 +2,15 @@
 name: cangjie-m168-intervention-revalidation-loop
 description: |
   当你提出教育/管理改进建议却不知道是否有效、或做完一轮干预就想收工，需要"小范围试行—再观察—修正"的闭环时使用。语言信号：「建议提了没效果」「怎么验证有没有用」「做完就结束了」「要不要再改一版」。适用于教育干预、产品迭代、团队改进、培训方案优化、任何A/B式小实验；不适用于无法观察结果或成本极高的不可逆决策。英文触发：intervention and revalidation / test small / plan-do-check-act / iterate from observation / before-after comparison.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第五节「问题与操作化」五步可复用流程④⑤；第四节第十五章第九节「我所做的两个初步试验」；第三节「论证结构审计」；第五节真问题二
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Lower volume Chapter 15, “学习方法的研究” (1933 reprint). The discussion of Book & Nowell’s 124 university students appears at printed p.159; Chen’s own understanding-learning test (172 pupils, 7 invalid; valid n=165) appears at printed p.177. The author’s two preliminary experiments are mirror drawing and understanding-based learning; they are distinct from the prior whole/part-method literature review.
 tags: [intervention, revalidation, iteration, experiment, before-after]
 related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-theory-case-conclusion, cangjie-m168-environment-enrichment]
 ---
 
 # 干预回验闭环：从小范围试行到回验修正
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 蒸馏者总结：干预后应回到观察，检验建议是否产生预期变化。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究材料与蒸馏者回验流程
 
 ### 案例 1：第十五章的两项自做初步试验
 - **材料区分**：全体法/分段法讨论与Book—Nowell研究属于前述文献综述；陈鹤琴随后报告的两项自做试验是镜画试验、理解性学习法。
