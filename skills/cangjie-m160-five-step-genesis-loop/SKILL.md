@@ -2,15 +2,15 @@
 name: cangjie-m160-five-step-genesis-loop
 description: |
   当你面对一个学习/教学/认知改造任务，想要一套从分类到有效性追认的端到端闭环——把学习从"信息搬运"改写为"结构改造"时使用。语言信号：「怎么才算真学会」「从零设计学习流程」「完整的建构步骤」「学完怎么验收」。适用于课程设计、深度学习规划、教学设计与自我学习验收；不适用于纯流程执行或只需现成结论的场合。英文触发：genetic learning loop / constructivism steps / structure transformation / learning validation.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 4.4「五步可复用流程（本书专属思维解题闭环）」；3.5递进式闭环逻辑链条；7.4落地清单；第9节终极总括
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Distiller synthesis across the three chapters of the 1981 Chinese edition (knowledge development; biological preconditions; classical epistemological problems). The five-step loop is not a procedure stated by Piaget. Exact original page mapping not yet verified.
 tags: [workflow, constructivism, genesis, validation, learning-design]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governance, cangjie-m160-conflict-design, cangjie-m160-genetic-audit]
 ---
 
 # 发生式五步闭环：把学习从信息搬运改写为结构改造
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「此五步闭环的深层机关在于：它把学习从『信息的搬运』改写为『结构的改造』——改造必有阵痛，阵痛即是发生的证据。」【转述·推断】（据4.4结尾概括，措辞微异从严标注）
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governanc
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：五步流程作为解题闭环（4.4）
 - **问题**：如何把本书方法落成一个可复用的通用流程？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governanc
 - 只需现成结论、无学习/改造目标的场景。
 - 时间极紧、来不及走完闭环的应急任务。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把学习当信息搬运——无阵痛、无冲突，结构未变（4.4）。
 - 把"发现学习"做成放任探索——绕过冲突机制（6.5）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 五步闭环是解析者提炼，非皮亚杰原文逐字步骤【转述·推断】。
 - 不适用于快速变化的技能领域，对成人学习指导力弱于儿童（6.4）。
