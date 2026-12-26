@@ -2,8 +2,8 @@
 name: cangjie-m77-nine-step-design-loop
 description: |
   当你从零设计一门课程/一次培训，或要系统改造一门"学不会"的课、需要一条完整闭环流程时使用。语言信号：「从零设计一门课」「系统改造」「学不会的课怎么救」「完整流程是什么」「设计培训方案」。适用于课程设计、培训开发、教学改革、学习项目规划；不适用于单点答疑或只需局部修补的场合。英文触发：learning design loop / instructional design / nine-step framework / course redesign / whole-course design.
-source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_chapter: 第六节「解决问题逻辑·全视角学习设计九步闭环」；9.2「从书本到方法论的迁移路径」；2.3「三大认知工具」
+source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese translation《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010，332页，ISBN 9787504146144）；第2版2014年，333页，ISBN 9787504190529；2021年版340页，ISBN 9787519124427。实际蒸馏底本未确认。
+source_chapter: 全书第3—14章的综合蒸馏；“九步学习设计闭环”不是Illeris在本书中提出的正式流程。
 tags: [instructional-design, nine-step, loop, course-redesign, whole-view]
 related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-learning-type-diagnostic, cangjie-m77-kolb-cycle-check, cangjie-m77-nonlearning-detective]
 ---
@@ -16,7 +16,7 @@ related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-learning-type-diagnost
 
 > 「将本书方法论提炼为一套'全视角学习设计九步闭环'，适用于课程设计、培训开发与一切'学习未如预期发生'的诊断改造场景。」【转述·推断】
 
-— 据解析文本「第六节 解决问题逻辑」与「9.2 迁移路径」【转述·推断】，锚点：第六节九步、第六节统计学课改造案例、9.2教学设计场景
+— 据全书学习过程、维度、类型、障碍、学习空间与社会条件等章节综合；九步设计闭环为蒸馏者重建，不是原著正式步骤。
 
 ---
 
@@ -133,7 +133,7 @@ related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-learning-type-diagnost
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核／V2 待核／V3 待核（原始蒸馏MD及原书逐页核验缺失；迁移性与原创性尚未完成独立验证）。
-- **来源文件**：克努兹·伊列雷斯《我们如何学习》.md
+- **审计状态**：2007年英文版与2010/2014/2021年中文版本书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：书目与章节结构已核，底本页码/原始MD待补／V2：跨场景迁移为蒸馏者扩展／V3：作者模型与本卡诊断工具已分层。
+- **来源文件**：原标注《我们如何学习》.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
