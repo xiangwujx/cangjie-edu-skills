@@ -28,7 +28,7 @@ related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-rule-reflex
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 案例 1：屏幕自由——自愿放下（增补一·案例5）
 - **问题**：如何判断孩子是否真理解了"该放下屏幕"？
