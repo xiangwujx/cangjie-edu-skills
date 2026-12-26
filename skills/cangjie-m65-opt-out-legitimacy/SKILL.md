@@ -41,7 +41,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-third-space-blast, cang
 - **问题**：如何防止双赢方案沦为新的强制？
 - **方法论的使用**：方案必须包含自愿退出权，退出路径是自愿性检查的一项条件，不是充分的合法性证书。
 - **结论**：无法退出的安排应被视为存在强制风险，仍需分析基本义务、必要照护和公共约束。
-- **结果**：可退出性成为八步法的合法性要件。
+- **结果**：退出路径成为八检查点中的一项自愿性审查条件，不是充分的合法性证明。
 
 ---
 
@@ -64,7 +64,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-third-space-blast, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m65-win-win-solver` 的区别：本 skill 提供"合法性判据"（能否退出），八步法是"产出方案"的完整流程，可退出性是其第五步。
+- 与 `cangjie-m65-win-win-solver` 的区别：本skill专门检查退出条件；八检查点是蒸馏者扩展的协作流程。
 - 与 `cangjie-m65-voluntary-indicator` 的区别：本 skill 检验方案设计是否合法，指示器检验行为是否内化，一个看制度、一个看行为。
 
 ---
@@ -108,12 +108,12 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-third-space-blast, cang
 
 ## 相关 skills
 
-- part-of: `cangjie-m65-win-win-solver`（八步法第五步的合法性要件）
+- part-of: `cangjie-m65-win-win-solver`（八检查点中的自愿性审查项）
 - composes-with: `cangjie-m65-third-space-blast`（爆破二分后为方案嵌退出权）
 - audited-by: `cangjie-m65-voluntary-indicator`（退出后是否留下即自愿成色）
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.(B)5、三.环5、七.核心观点、九.启示三、增补一案例9 多处佐证）／V2 ✓（可外推到制度设计、产品默认项、亲密关系等书中未明说场景）／V3 ✓（"不许退出的自愿即操纵""退出权是合法性证书"为反直觉判据）
+- **三重验证**：V1 ✓（四.(B)5、三.环5、七.核心观点、九.启示三、增补一案例9 多处佐证）／V2 ✓（可外推到制度设计、产品默认项、亲密关系等书中未明说场景）／V3 ✓（“退出成本高会削弱自愿性”是本卡的制度审查判据）
 - **来源文件**：亚伦·斯图普尔《主权儿童》.md
 - **蒸馏时间**：2026-12-18
