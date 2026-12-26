@@ -3,7 +3,7 @@ name: cangjie-m69-institution-spectrum-lens
 description: |
   当你想评估一个机构、平台或工具是"服务使用者的工具"还是"操控使用者的制度"，或判断某项公共服务是否"以公共之名行垄断之实"时使用。语言信号：「这个平台到底为谁设计」「使用者能自己决定怎么用吗」「说是公用其实是被绑住」「越用越离不开」。适用于机构评估、平台治理、公共服务审计、产品权力结构分析；不适用于只需比较价格功能优劣的普通选型，也不把光谱当成精确量表。英文触发：institutional spectrum / conviviality / false public utility / who controls the tool / platform governance.
 source_book: Ivan Illich, *Deschooling Society* (Harper & Row, 1971). Chinese bilingual edition:《去学校化社会》（吴康宁译，中国轻工业出版社，2017，ISBN 9787518414307）；earlier Taiwan translation:《非学校化社会》（吴康宁译，桂冠，1992，ISBN 9789575517038).
-source_chapter: Chapter 4, “Institutional Spectrum,” especially the sections “False Public Utilities” and “Schools as False Public Utilities.” “Convivial” is best rendered here as “共生性/自主协作性,” not “共生性.”
+source_chapter: Chapter 4, “Institutional Spectrum,” especially the sections “False Public Utilities” and “Schools as False Public Utilities.” “Convivial”在此译作“共生性/自主协作性”，不宜译作“共生性”。
 tags: [institutional-spectrum, conviviality, false-public-utility, platform-governance, evaluation]
 related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
 ---
@@ -77,7 +77,7 @@ related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopol
 2. **问自主度四问**：使用者能否决定怎么用、何时用、用到什么程度、能否退出？
    - 完成标准：四问各有"能/不能"判定与证据。
    - 判停条件：若四问皆"能"，对象接近欢愉端，停止深挖，避免为批判而批判。
-3. **定位光谱**：在"欢愉性工具←→操控性制度"线上给出相对位置及理由。
+3. **定位光谱**：在"共生性工具←→操控性制度"线上给出相对位置及理由。
    - 完成标准：位置可比较（如"偏操控端"），且理由来自第2步证据。
 4. **识别名实落差**：检查是否"以公共/服务之名，行垄断之实"，手段是否被当目的。
    - 完成标准：产出"名义定位／实际自主度"两栏。
@@ -94,14 +94,14 @@ related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopol
 - 需要精确量化评分的正式评估——光谱分类主观、可检验性低。
 - 高风险专业机构（医院、工程认证）的必要性评估，别因"偏操控"就否定专业门槛。
 
-### 作者在书中警告的失败模式
+### 本卡审计者识别的失败风险
 
 - 光谱两端被理想化（第三节表3-1失效条件），把"自主"神化、把"制度"妖魔化。
 - 把"公立"等同于"虚假公用事业"——反诘"公立学校确有公共性"（表6-2 J6）。
 
 ### 作者的盲点 / 时代局限
 
-- 欢愉性概念力强但分类粗、难量化（第七节表7-2），未预见平台与算法形成的新垄断。
+- 共生性概念力强但分类粗、难量化（第七节表7-2），未预见平台与算法形成的新垄断。
 - 隐含"制度化=异化"的线性逻辑，忽略制度的保护性功能（第五节隐藏前提二）。
 
 ### 容易混淆的邻近方法论
@@ -118,6 +118,6 @@ related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopol
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四章、第三节M2、表6-1、表6-2 J6/J9、表3-2多处佐证）／V2 ✓（可外推到平台治理、公共服务审计、产品权力结构分析等书中未明说场景）／V3 ✓（"虚假的公用事业""以公共之名行垄断之实"为反直觉判断）
-- **来源文件**：伊万·伊利奇《去学校化社会》SY.md
+- **三重验证**：V1：1971年英文第4章已核对；convivial译法与中文逐页映射待补／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（关键判断保留反直觉性，但不当作作者原句）
+- **来源文件**：本卡原标注SY.md；当前未在仓库分支或资料库中找到；英文原文关键章节已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18
