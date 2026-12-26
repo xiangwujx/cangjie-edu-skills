@@ -30,7 +30,7 @@ related_skills: [cangjie-m62-attunement, cangjie-m62-rig-interaction-format, can
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者批判性应用示例
 
 ### 示例 1：三个分析假设（蒸馏者批判性整理）
 - **问题**：为什么"调谐"技巧在某些家庭难以实现。
