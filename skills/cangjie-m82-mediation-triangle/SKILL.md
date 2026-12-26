@@ -2,8 +2,8 @@
 name: cangjie-m82-mediation-triangle
 description: |
   当你面对一个行为，想知道"中间到底是什么在替人记事、替人定向"，而不满足于"环境决定"或"天生如此"两种解释时使用。语言信号：「他靠什么记住的」「给个提示就好了」「文化到底怎么影响人」。适用于教学设计、工具/提示物设计、宣讲与培训、行为分析；不适用于无符号参与的纯反射或生理反应场景。英文触发：mediation triangle / psychological tool / stimulus-sign-response / mediated action.
-source_book: 《社会中的心智：高级心理过程的发展》 列夫·维果茨基（迈克尔·科尔、维拉·约翰-斯坦纳、西尔维娅·斯克里布纳、埃伦·苏伯曼编；麻彦坤译）
-source_chapter: 第1章「工具与符号」；第二节「总纲与学术坐标」L1、对话者二；第三节「认知迁移建构·模型一/迁移三」；第五节「框架与论证审计·最强处」；第六节 J1
+source_book: *Mind in Society: The Development of Higher Psychological Processes*（L. S. Vygotsky；Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编；Harvard University Press, 1978, xi+159 pp., ISBN 9780674576292）；中文《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。该书为编者选编与组织的论文选集，不是维果茨基按单一书稿写成的完整专著。
+source_chapter: 第1章「儿童发展中的工具与符号」；解析稿原始文件名写作“社会中的心理 LY.md”，与正式中文书名“社会中的心智”不一致，原文件未在Library定位；第二节「总纲与学术坐标」L1、对话者二；第三节「认知迁移建构·模型一/迁移三」；第五节「框架与论证审计·最强处」；第六节 J1
 tags: [mediation, sign, tool, behavior, cultural-origin]
 related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-symbol-ladder-design, cangjie-m82-mediation-boundary-guard, cangjie-m82-zpd-calibration]
 ---
@@ -38,8 +38,8 @@ related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-symbol-ladde
 
 ### 案例 1：柯勒的猿与人的符号（第二节·对话者二；表1-2）
 - **问题**：动物也会使用工具，人与动物的差别到底在哪？
-- **方法论的使用**：借猿的智慧说明工具使用是中介的生物学前身，但强调猿的工具不累积、不传递，因无符号；以"符号缺失"划界。
-- **结论**：差别不在有无心理，而在有无中介；符号使工具可累积、可传递。
+- **方法论的使用**：借猿的智慧说明工具使用是中介的生物学前身，但说明猿的工具使用与符号活动相互独立，再分析儿童如何通过言语把工具使用、计划和自我调节整合起来。
+- **结论**：差别不在动物是否会使用工具，而在人的工具活动如何与社会言语、符号中介及自我调节结合；不能把动物工具使用简单描述为完全没有社会传递或累积。
 - **结果**：确立第1章"工具与符号"作为全书总纲（表2-1 L1）。
 
 ### 案例 2：基层宣讲与培训——给符号而非给结论（3.3 迁移三；5.3 最强处）
