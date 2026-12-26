@@ -2,8 +2,8 @@
 name: cangjie-m137-four-stage-cognition
 description: |
   当你要设计一堂课、一次演讲、一份方案的结构，想让过程符合学习发生的真实认知条件而非套时间模板时使用。语言信号：「怎么设计一堂课」「讲课分几步」「教案怎么写」「演讲怎么组织」「环节齐全但没效果」。适用于教案设计、演讲结构、方案评审、培训流程；不适用于需机械照表的标准操作流程或纯事实记背。英文触发：four-stage lesson / formal stages / lesson plan structure / cognitive conditions of instruction.
-source_book: Herbart, J. F. (1806). Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet; Ziller and Rein are later contributors to the formal-stage lineage.
-source_chapter: 原著定位：1806年版《普通教育学》第二编第一章第二节，印刷页124–127（Klarheit、Association、System、Methode）；第二编第四章第二节，印刷页166–172（教学中的非严格先后关系及最小教学单元四项要求：Klarheit、Association、Anordnung、Durchlaufen dieser Ordnung）。后世谱系参照Seidenfaden“Formalstufen”词条及Ziller、Rein相关史料。
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Book II, Chapter I, Section II “Klarheit. Association. System. Methode,” printed pp.124–127; Book II, Chapter IV, Section II “Stufen des Unterrichts,” key passage printed pp.166–172. The first passage describes cognitive/mental movements; the second describes the articulation of instruction in the smallest teaching units, using “Klarheit, Association, Anordnung, Durchlaufen dieser Ordnung.” “Formalstufen” is a later label, not Herbart’s own term.
 tags: [lesson-design, four-stages, cognition, instructional-structure, transfer]
 related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-audit, cangjie-m137-educative-teaching]
 ---
