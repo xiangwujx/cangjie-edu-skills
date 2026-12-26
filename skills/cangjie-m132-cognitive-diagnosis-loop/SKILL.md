@@ -2,7 +2,7 @@
 name: cangjie-m132-cognitive-diagnosis-loop
 description: |
   当孩子/学生"学不会"被归因为"不努力、笨"，你想把道德判决还原为可排查的技术问题，逐环节定位并干预时使用。语言信号：「孩子就是不努力」「怎么教都不会」「到底卡在哪一步」「学不会的原因」。适用于学习困难归因、教学诊断、个性化辅导方案设计；不适用于情绪/动机为主因的问题或只需一次性讲解的场景。英文触发：cognitive diagnosis / learning difficulty assessment / locate explain measure / diagnose before intervene / learning problem归因.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
 source_chapter: 蒸馏稿锚点（非教材章节/页码）：六、解决问题逻辑·认知诊断九步闭环；2.4现实价值·对孩子不懂先问三个问题；9.2从书本到方法论的迁移路径·教育场景。教材原文页码尚未逐项核验。
 tags: [diagnosis, nine-steps, learning-difficulty, attribution, intervention]
 related_skills: [cangjie-m132-metacognition-os, cangjie-m132-indicator-audit, cangjie-m132-developmental-locator, cangjie-m132-paradigm-selector]
