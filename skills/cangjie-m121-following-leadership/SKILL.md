@@ -2,8 +2,8 @@
 name: cangjie-m121-following-leadership
 description: |
   当你带团队、做导师、带新人或创新项目，想以对方的方向与理论为起点，用专业判断回应与引导，而非下达指令时使用。语言信号：「怎么带才不越俎代庖」「我要不要放手」「跟着他走会不会失控」「导师/教练怎么当」。适用于导师制、团队带领、创新管理、亲子陪伴；不适用于方向性、时限紧或需明确命令的危机场景。英文触发：follow the child / facilitative leadership / mentor as partner / emergent leadership / guide on the side.
-source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
-source_chapter: 第9章「教师的基本角色」；第10章「观察型教师」；第八节「认知迁移体系·模型⑤追随式领导」；第五节「五步可复用流程」
+source_book: Carolyn Edwards, Lella Gandini & George Forman (eds.), The Hundred Languages of Children: The Reggio Emilia Experience in Transformation, 3rd ed. (Praeger, 2012); Chapter 9 by Carolyn Edwards, Chapter 10 by Lella Gandini, Chapter 13 by Carlina Rinaldi
+source_chapter: Chapter 9 “Teacher and Learner, Partner and Guide: The Role of the Teacher” (Edwards, pp.147–172); Chapter 10 “The Observant Teacher” (Gandini, pp.173–186); Chapter 13 “The Pedagogy of Listening” (Rinaldi, pp.233–246); “followership leadership” is a distiller's transfer, not an author-named Reggio method
 tags: [leadership, facilitation, mentoring, follow, partnership, guidance]
 related_skills: [cangjie-m121-child-image-first, cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-documentation-trace]
 ---
@@ -12,35 +12,35 @@ related_skills: [cangjie-m121-child-image-first, cangjie-m121-listening-four-mov
 
 ## R — 原文 (Reading)
 
-> 「以追随对象的兴趣与理论为起点，以专业判断回应引导——领导即陪伴的探究。」【原文·解析文本表述】
+> The Reggio chapters describe teachers as partners, guides, observers and listeners who make professional judgments in dialogue with children. “Leadership as accompanying inquiry” is this Skill’s transfer metaphor, not a verbatim statement from the anthology.
 
-— 据解析文本「第八节 认知迁移体系·模型⑤」与「第三节 F4 角色框架」【原文/转述·推断】，锚点：第9章教师的基本角色、第10章观察型教师、第三节F4、第五节流程
+— 依据第三版Chapter 9（Edwards）、Chapter 10（Gandini）与Chapter 13（Rinaldi）；本卡“追随式领导”属于跨领域蒸馏者迁移，原始蒸馏MD未定位。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-瑞吉欧的教师角色是"学习者、伙伴与指导者的复合体"（第三节F4）——不是知识的下发者，而是与儿童共同探究的伙伴，同时保有专业判断。把它迁移到带领场景，就是"追随式领导"：以追随对象的兴趣与理论为起点，以专业判断回应引导，领导即陪伴的探究（第八节模型⑤）。
+第三版第9章讨论教师作为学习者、伙伴和指导者，第10章讨论观察与专业发展，第13章由Rinaldi讨论倾听。把这些幼儿教育实践迁移为“追随式领导”，是本卡的跨领域类比，不是Reggio作者提出的通用领导理论。
 
-它对抗的是两种极端：一是"下指令式"——领导者定方向、被领导者执行，抹掉对方的主动性；二是"放任式"——完全不管、把追随误当撒手。真正的追随是高强度的专业活动：要观察（第10章观察型教师）、要倾听（第13章）、要纪录（第12—15章），在此基础上决定何时给材料、何时抛问题、何时退后。
+本卡用“指令式”和“放任式”作为分析对照。追随儿童的兴趣不等于放弃教师责任；教师仍需设定安全边界、提供知识与材料、提出挑战性问题，并根据观察和记录作出判断。
 
-关键边界：方向性事务不能完全追随（第八节模型⑤适用边界）。这套方法适用于导师制、带团队、产品创新——凡"创新来自被带者、领导负责创造条件"处皆可用。它的底色是"儿童形象先行"：你把对方看成富于潜能的主动探究者，还是待填充的容器，决定了你追随还是指挥。
+关键边界：在安全、法律、伦理和明确交付要求上，负责人不能把决策责任完全交给团队成员。导师制、团队创新和产品设计是蒸馏者的类比应用，需要按组织权责、专业能力和风险水平调整。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节与应用示例（案例归属待核）
 
-### 案例 1：教师是学习者、伙伴与指导者（第9—10章）
+### 案例 1：教师是学习者、伙伴与指导者（原著第9—10章）
 - **问题**：教师如何在"追随儿童"与"保持专业"之间定位？
 - **方法论的使用**：教师作为复合角色——既是共同探究的学习者与伙伴，又以观察型教师的专业判断提供材料与引导；观察是职业发展的核心工具。
 - **结论**："追随儿童"需要高强度的专业判断，而非降低要求。
 - **结果**：教与学在互动中互相生成，教师也被儿童改变（第三节F4）。
 
-### 案例 2：跟随兴趣的探究（第五节·倾听—回应闭环）
+### 案例 2：倾听与回应的工作流程（蒸馏者综合示例；对应第12—15章）
 - **问题**：如何把"追随"落成可执行的动作？
 - **方法论的使用**：悬置成人议程→多重倾听→纪录留证→以材料/好问题协商回应→再观察再修正；回应要轻，一个材料、一个好问题足矣。
-- **结论**：领导的技艺在于"回应"的分寸，而非指令的力度。
-- **结果**：形成可复用的追随式带领闭环，误判被记入反思档案用于修正形象。
+- **结论**：在适合探索性任务的情境中，回应的时机和方式会影响儿童继续探究；将其转为组织领导原则属于类比。
+- **结果**：形成一套供教师反思的观察—倾听—记录—回应流程；迁移到团队管理时需另行验证，不能视为已证实的领导效能模型。
 
 ---
 
@@ -94,13 +94,13 @@ related_skills: [cangjie-m121-child-image-first, cangjie-m121-listening-four-mov
 - 被带者完全没有相关经验且任务标准化——此时需要清晰示范。
 - 组织考核要求明确KPI与统一流程，追随空间很小。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 把"追随"误当"放任"——诗的解放性反转，课程覆盖与准备出问题（第五节真问题一）。
 - 无学科/专业深度的"儿童化"——追随若无专业判断，滑向智识稀释（第一节、结构透镜警告）。
 - 教师角色单一化——只当下发者或只当玩伴，失去复合角色的张力（第三节F4）。
 
-### 作者的盲点 / 时代局限
+### 证据边界与跨领域适用限制（分析者评注）
 
 - 追随式带领高度依赖教师专业素养，在师幼比大、流动性高的场景难以推广（第五节真问题二）。
 - 本书是"辩护性"研究，对教师工作强度与带领的时间成本着墨温和（第一节批判）。
@@ -121,6 +121,11 @@ related_skills: [cangjie-m121-child-image-first, cangjie-m121-listening-four-mov
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第9—10章、第三节F4、第五节流程、第八节模型⑤多处佐证）／V2 ✓（可外推到导师制、团队带领、产品创新等书中提示的场景）／V3 ✓（"领导即陪伴的探究""追随是高强度专业判断"为反直觉判断）
-- **来源文件**：洛利斯·马拉古齐《儿童的一百种语言》.md
+- **来源核验状态**：第三版Chapter 9、10、13的章节作者与页码已核；“追随式领导”及其五步闭环为蒸馏者跨领域迁移。原始蒸馏MD、中文译本和逐字引文未定位。本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏MD未在资料库定位；原著书目与分章作者见source_book/source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m121专项审计复核
+- 已核对第三版Chapter 9（Carolyn Edwards）、Chapter 10（Lella Gandini）和Chapter 13（Carlina Rinaldi）的章节作者与页码；“追随式领导”属于蒸馏者跨领域迁移，不是原著命名方法。
+- 原始蒸馏MD与中文译本/印次未定位；内部节号、原文逐字引文和团队管理迁移效果待核。本卡状态为“修改/待核”，不验收通过。
