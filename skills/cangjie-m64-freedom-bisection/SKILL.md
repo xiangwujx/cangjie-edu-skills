@@ -2,7 +2,7 @@
 name: cangjie-m64-freedom-bisection
 description: |
   当一项权利/自由被切成"内心可以、行为不行"两截，你想识别这种切分并评估它实际还剩多少内容时使用。语言信号：「你可以这么想但别这么做」「心里信就行别表现出来」「这是内心的事」。适用于言论自由、信仰自由、结社自由、表达权限制的政策分析；不适用于权利本就只保护内心活动的心理学讨论。英文触发：freedom bisection / inner versus outer / freedom of conscience / rights restriction / internal-external split.
-source_book: 井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月；国立国会图书馆另记1893年5月再版；SY.md未标明采用哪一版本）
+source_book: 井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月初版；另有同年4月增补2版及5月再版记录；SY.md未标明采用哪一版本）
 source_chapter: SY.md分析稿第二节论点C、第四节模型三、第六节问题一；这些是解析稿小节名，不是已核实的原书章名，原版页码尚未映射。
 tags: [freedom, rights, bisection, conscience, policy-analysis]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cangjie-m64-polemic-triage, cangjie-m64-institutional-echo]
