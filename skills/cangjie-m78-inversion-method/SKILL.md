@@ -3,7 +3,7 @@ name: cangjie-m78-inversion-method
 description: |
   当你设计社会政策、组织制度或服务体系，习惯从"理想目标/国家该管什么"出发却屡屡失效，想换个起点时使用。语言信号：「先画蓝图再落地」「政策怎么设计」「制度把人当数字」「从理想国出发」「换个思路重来」。适用于公共政策、组织制度设计、服务体系建设、教育目的重构；不适用于需要统一强制标准或紧急动员的场合。英文触发：inversion method / starting at home / from family to society / policy design / relational starting point.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 引论「始于家庭」；第一节「倒置法」；第三节「模型三：倒置」；2.2「论证骨架·倒置」；表5-1引论行
+source_chapter: 引论「Starting at Home」及第三编第11—14章社会政策外推；“倒置法”是本卡对作者论证方向的命名，不是原著正式方法名称；第三节、2.2、表5-1为解析稿内部标号
 tags: [inversion, policy-design, family-model, starting-point, social-policy]
 related_skills: [cangjie-m78-home-conditions-audit, cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-m78-relational-self]
 ---
@@ -24,7 +24,7 @@ related_skills: [cangjie-m78-home-conditions-audit, cangjie-m78-needs-distinctio
 
 本卡将诺丁斯从家庭经验出发讨论社会政策的论证路径概括为“倒置法”：先描述一个"最好的家"，再看这个家教会了我们什么，能否外推到社会。“倒置法”是本卡为其论证路径命名的分析标签，不是作者正式提出的通用方法名称。
 
-操作是两步：先想"最好的家是什么样"，再问"社会能不能给出同样的四样东西"——安全、连续、回应、可归。外推时只推"条件"不推"情感"：国家不能"爱"，机构不能"专注"，但可以提供安全、连续、回应、可归。
+操作方向是：先分析最佳家庭中哪些关系与实践值得保留，再逐项判断它们在社会政策中能否转化为制度条件。安全、连续、回应、可归是本卡选取的四个检查维度，并非原著唯一或完整的四项标准。外推时须区分可制度化的条件与依赖具体关系的情感实践。
 
 它对抗的是"从原则/机构出发"的政策设计——某些公共政策可能忽视具体关系与照护经验；不能把公共领域的失效一概归因于抽象个人主义。倒置法把评价从"投了多少"改成"有没有人被接住"。这是本书最富争议也最有启发的方向：risky，却提供了与"理想国"不同的思考路径。
 
@@ -69,7 +69,7 @@ related_skills: [cangjie-m78-home-conditions-audit, cangjie-m78-needs-distinctio
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m78-home-conditions-audit` 的区别：倒置法是"从家到社会"的方向与大原则，四条件审查是把四条件逐条打分的具体工具。
+- 与 `cangjie-m78-home-conditions-audit` 的区别：倒置法是"从家到社会"的方向与大原则，四维审查表是把本卡选取的若干家庭关系条件转成检查项的具体工具。
 - 与 `cangjie-m78-needs-distinction` 的区别：倒置法定方向，需要二分提供外推时"以表达需要为起点"的支点。
 
 ---
@@ -83,7 +83,7 @@ related_skills: [cangjie-m78-home-conditions-audit, cangjie-m78-needs-distinctio
 3. **逐条对照制度**：把四条件对照现有政策/制度/服务，标出哪条推不过去。
    - 完成标准：给出"推得过/推不过"的四行结论。
    - 判停条件：若某项必须靠情感才能成立，判为越界，不推。
-4. **以表达需要为起点重设**：用表达的需要替代"替人推断"的入口。
+4. **协商需要与权力边界**：认真听取表达需要，同时评估合理的推断需要、风险、资源与权利约束；不得把表达需要机械置于所有其他判断之上。
    - 完成标准：方案入口可追溯到当事人表达。
 5. **改指标**：把"服务量"指标改为"关系质量"指标（四项逐条打分）。
    - 完成标准：新指标可观察、可比较。
