@@ -2,7 +2,7 @@
 name: cangjie-m123-soma-reward-test
 description: |
   当你准备用金钱、积分、奖品、排名去"鼓励"一件事，或怀疑现有奖励已经把兴趣变成交易时使用。语言信号：「做完就给奖励」「积分换玩具」「奖金一停就没人干了」「不给钱谁做」。适用于育儿积分制、员工激励、课堂表扬与奖励设计、自我承诺奖励；不适用于安全底线类必须外部约束、以及信息性反馈为主的场景。英文触发：overjustification effect / rewards undermine intrinsic motivation / Soma puzzle / extrinsic rewards。
-source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (Putnam, 1995); 1996 Penguin paperback edition uses subtitle Understanding Self-Motivation. Chinese translation:《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社，2020，ISBN 9787111660231. The three-need SDT framework was developed by Deci and Richard M. Ryan; aspiration categories by Kasser & Ryan (1993/1996); reward meta-analysis by Deci, Koestner & Ryan (1999).
 source_chapter: 第2章「我只是为了钱」；2.4现实价值·索玛拼图实验；4.2索玛拼图与奖赏批判；论点二奖励批判论
 tags: [rewards, intrinsic-motivation, overjustification, incentive-design]
 related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-informational-reframe, cangjie-m123-motivation-nine-step]
@@ -120,5 +120,11 @@ related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-inform
 ## 审计信息
 
 - **三重验证**：V1 ✓（第2章、2.4索玛实验、4.2奖赏批判、论点二、7.2"奖赏会伤人"多处佐证）／V2 ✓（可外推到育儿积分、销售奖金、学习打卡、创作激励等场景）／V3 ✓（"奖励削弱内在动机""奖励撤走理由随之撤走"为反直觉判断）
-- **来源文件**：爱德华·L.德西等《内在动机：自主掌控人生的力量》.md
+- **来源文件**：原始蒸馏MD未在资料库定位；原著与外部研究来源见source_book及source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m123专项审计复核
+- 已核对1995年Putnam原著、1996年Penguin平装版副标题，以及2020年中文译本书目信息。需严格区分Deci/Flaste通俗理论阐述、Deci与Ryan共同发展的自我决定理论、Kasser与Ryan的目标内容研究，以及Deci、Koestner、Ryan的1999年奖励元分析。
+- 原始蒸馏MD未在资料库定位；内部节号和逐字引文待核。所有自建流程、清单与迁移案例均须标明为蒸馏者工具，不冒充原著固定程序。
+- 本卡状态为“修改/待核”，不验收通过。
