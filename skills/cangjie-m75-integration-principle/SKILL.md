@@ -2,8 +2,8 @@
 name: cangjie-m75-integration-principle
 description: |
   当你要推动一项终身教育/持续学习改革，纠结"改造现有制度还是另建新机构"，或发现新制度正在复制它要摧毁的旧壁垒时使用。语言信号：「另建一套还是改现行的」「学分会不会变成新文凭」「原则还是机构」。适用于教育政策评估、培训制度改革、组织学习体系设计、认证与资历框架判断；不适用于纯技术方案选型或无需制度设计的个人学习。英文触发：integration vs institution / principle not entity / credit framework / credentialism / institutional design.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之五「关于终身教育战略的建议」（第63页）；第一部分之六「集体的事业」（第75页）；第五节「三个真问题」真问题三；第四节 核心概念「一体化教育组织」「终身教育非实体论」
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part I, Chapter 3, “The significance of lifelong education”; Chapter 4, “Contents, dimensions and objectives”; and Chapter 5, “Suggestions for a strategy of lifelong education.” The author stresses the unity and organic interrelationship of education across life stages; “non-entity” is the distiller’s label, not the author’s term.
 tags: [integration, institutional-design, policy, credentialism, principle]
 related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-multi-channel-supply, cangjie-m75-dialogic-closure]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-multi-channel-supply
 > 「终身教育不是一种实体的教育制度，而是一个原则、一个概念，是一体化的组织原则而非新的学校类型。」【解析稿转述/蒸馏者推断，非原文引语】
 > 「当终身教育被做成新的考核体系（学时积分、继续教育学分），它可能复制它所要摧毁的文凭主义——制度化存在持续张力，不能据此断言至今无解或所有学分制度都会复制文凭主义。。」【转述·推断】
 
-— 据解析文本「第二节 非实体论」「第五节 真问题三」「第一部分之五 战略建议」【转述·推断】，锚点：第二部分之三正规教育第110页、第一部分之五第63页、第五节真问题三、第四节核心概念「一体化教育组织」
+— 据1975年英文增订版第一部分第3—5章核对：终身教育强调教育全过程的统一性、连续性与阶段间有机联系；“非实体”是蒸馏者概念标签。
 
 ---
 
@@ -126,6 +126,6 @@ related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-multi-channel-supply
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第一节非实体论、第一部分之五第63页、第二部分之三第110页、第五节真问题三、第四节核心概念多处佐证）／V2 ✓（可外推到政策评估、组织学习体系、认证框架等书中未明说场景）／V3 ✓（"不是实体制度而是组织原则""制度化会复制它要摧毁的文凭主义"为反直觉判断）
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者命题、经济学比喻与操作化工具已区分
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
