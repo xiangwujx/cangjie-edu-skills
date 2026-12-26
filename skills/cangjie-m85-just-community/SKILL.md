@@ -2,8 +2,8 @@
 name: cangjie-m85-just-community
 description: |
   当你发现课堂或组织中“道理都懂，行为不变”，需要检查群体规则、参与权和日常道德氛围时使用。语言信号：「懂道理做不到」「氛围怎么建」「规则谁来定」「是不是假民主」。适用于学校、班级自治与有真实成员参与条件的组织治理；团队/组织迁移属于后续操作化，不等于原研究已验证。英文触发：just community / moral atmosphere / democratic governance / hidden curriculum.
-source_book: Kohlberg, L. (1985). “The Just Community Approach to Moral Education in Theory and Practice,” in M. W. Berkowitz & F. Oser (Eds.), Moral Education: Theory and Application, pp. 27–87. Later synthesis: Power, Higgins, & Kohlberg (1991), Lawrence Kohlberg's Approach to Moral Education.
-source_chapter: Kohlberg (1985), chapter 2, especially Cambridge Cluster School (pp.44–56), Scarsdale Alternative School (pp.57–59), Judgment and Action (pp.60–73), Assessing the Just Community (pp.74–81), and Response to Habermas (p.82). Distillation-manuscript section labels are not original-book chapters.
+source_book: Kohlberg, L. (1985). “The Just Community Approach to Moral Education in Theory and Practice,” in M. W. Berkowitz & F. Oser (Eds.), Moral Education: Theory and Application, pp. 27–86. Later synthesis: Power, Higgins, & Kohlberg (1991), Lawrence Kohlberg's Approach to Moral Education.
+source_chapter: Kohlberg (1985), chapter 2, especially Cambridge Cluster School (pp.44–56), Scarsdale Alternative School (pp.57–59), Judgment and Action (pp.60–73), Assessing the Just Community (pp.74–81), and Response to Habermas (p.82). Distillation-manuscript section labels are not original-book chapters.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [just-community, moral-atmosphere, democratic-governance, hidden-curriculum, institution]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
@@ -86,7 +86,7 @@ Kohlberg在1985年“公正团体”章节中回顾了从两难讨论到参与�
 - audited-by: `cangjie-m85-moral-critical-four`（多来源批判视角）
 
 ## 审计信息
-- **V1**：Kohlberg (1985), “The Just Community Approach to Moral Education in Theory and Practice,” pp.27–87；案例锚点见pp.44–59。
+- **V1**：Kohlberg (1985), “The Just Community Approach to Moral Education in Theory and Practice,” pp.27–86；案例锚点见pp.44–59。
 - **V2**：团队/组织治理是O类迁移，不作为原著实证结论。
 - **V3**：参与式治理连接判断与行动是本Skill的解释性概括；不等于单一因果定律。
 - **来源文件**：原著章节及2026年解析稿；解析稿小节号不冒充原著章号。
