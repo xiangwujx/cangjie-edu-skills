@@ -2,8 +2,8 @@
 name: cangjie-m82-steelman-pairing-critique
 description: |
   当你评估一个理论/方案，想既不盲从也不轻率否定，而是"先把它放到最强位置，再补上它缺的另一半"时使用。语言信号：「这理论到底站不站得住」「怎么批判才有说服力」「它说不通的地方谁来补」。适用于理论评估、方案评审、学术写作、跨范式对话；不适用于需要立即执行的低风险决策。英文触发：steelman before critique / pairing critique / strongest version / theory evaluation.
-source_book: 《社会中的心智：高级心理过程的发展》 列夫·维果茨基（迈克尔·科尔、维拉·约翰-斯坦纳、西尔维娅·斯克里布纳、埃伦·苏伯曼编；麻彦坤译）
-source_chapter: 第七节「理性批判·一·先把维果茨基放到最强位置；二·六路反驳；三·逐条评断；四·成败评估」；合规说明第六条；第五节三、第七节三收束
+source_book: *Mind in Society: The Development of Higher Psychological Processes*（L. S. Vygotsky；Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编；Harvard University Press, 1978, xi+159 pp., ISBN 9780674576292）；中文《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。该书为编者选编与组织的论文选集，不是维果茨基按单一书稿写成的完整专著。
+source_chapter: 本卡的“最强版本—六路反驳—逐条评断—配对”是蒸馏者框架；参照编者前言、导论及全书第1—8章；解析稿原始文件名写作“社会中的心理 LY.md”，与正式中文书名“社会中的心智”不一致，原文件未在Library定位；合规说明第六条；第五节三、第七节三收束
 tags: [critique, steelman, evaluation, pairing, epistemology]
 related_skills: [cangjie-m82-mediation-boundary-guard, cangjie-m82-mediation-triangle, cangjie-m82-internalization-two-stage, cangjie-m82-zpd-calibration]
 ---
@@ -22,9 +22,9 @@ related_skills: [cangjie-m82-mediation-boundary-guard, cangjie-m82-mediation-tri
 
 ## I — 方法论骨架 (Interpretation)
 
-这是一套由解析稿提出的**评估框架**：先重建维果茨基理论的强版本，再组织不同学派的批评，最后逐条评估。它不是维果茨基原著中的方法，也不能预设所有理论争议都应以“配对”收束。第七节开头明说："公平的批判须先给对手最强版本"——维果茨基的最强版本是：一切关于学习的争论，若不分清"这一机能经由何种符号、由谁先在人际间完成"，就只是在争论表象。
+这是一套由解析稿提出的**评估框架**：先重建维果茨基理论的强版本，再组织不同学派的批评，最后逐条评估。它不是维果茨基原著中的方法，也不能预设所有理论争议都应以“配对”收束。第七节开头提出“公平的批判须先给对手最强版本”；本卡重建的维果茨基理论强版本是：一切关于学习的争论，若不分清"这一机能经由何种符号、由谁先在人际间完成"，就只是在争论表象。
 
-机制是四步：最强化（steelman）→ 六路反驳（皮亚杰派、活动理论后学、文献考据、情境学习、批判教育学、认知科学与测量学）→ 逐条评断（站得住的中介/两次登台/单元分析/教学引导；站不住的 ZPD 可测默许/内化单向/符号即语言/阶段断言）→ 配对（中介配活动、发生配分配）。
+机制是本卡整理的四步：最强化（steelman）→ 六路反驳（皮亚杰派、活动理论后学、文献考据、情境学习、批判教育学、认知科学与测量学）→ 逐条评断（站得住的中介/两次登台/单元分析/教学引导；站不住的 ZPD 可测默许/内化单向/符号即语言/阶段断言）→ 配对（中介配活动、发生配分配）。
 
 它对抗两种廉价批判：稻草人式打靶与"因为它有用所以全对"的辩护。合规说明第六条要求"具名反方只取有文献依据者，未核原文的评语标【待核实】，不虚构人名、书名与页码"——这是批判的诚信底线。第七节一还给出"最强位置"的正面表述：ZPD 不是口号，而是一条研究指令——去找那个"合作能成、独做不成"的缝隙，并记录缝隙如何被符号填平。
 
