@@ -2,19 +2,19 @@
 name: cangjie-m82-internalization-two-stage
 description: |
   当学生/学员"有人带着就会、自己就废"，或你想把"会说"变成"会想"、把外部要求变成自我调节时使用。语言信号：「有人陪着才会」「一放手就不行」「怎么让他自己会想」。适用于课堂提问、师徒带训、协作设计、自我调节能力培养；不适用于只需一次性演示的操作流程。英文触发：internalization / two-stage development / interpsychological to intrapsychological / self-regulation.
-source_book: 《社会中的心智：高级心理过程的发展》 列夫·维果茨基（迈克尔·科尔、维拉·约翰-斯坦纳、西尔维娅·斯克里布纳、埃伦·苏伯曼编；麻彦坤译）
-source_chapter: 第4章「内化」；第二节「总纲与学术坐标」第3条；第三节「模型二/迁移二/迁移五」；第五节「命题网络·发-3」；第六节 J3、误用表；附录B「两次登台」
+source_book: *Mind in Society: The Development of Higher Psychological Processes*（L. S. Vygotsky；Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编；Harvard University Press, 1978, xi+159 pp., ISBN 9780674576292）；中文《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。该书为编者选编与组织的论文选集，不是维果茨基按单一书稿写成的完整专著。
+source_chapter: 第4章「高级心理机能的内化」；第二节「总纲与学术坐标」第3条；第三节「模型二/迁移二/迁移五」；第五节「命题网络·发-3」；第六节 J3、误用表；附录B「两次登台」
 tags: [internalization, two-stage, collaboration, self-regulation, teaching-sequence]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-mediation-triangle, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-boundary-guard]
 ---
 
-# 两次登台：把"会说"变成"会想"的内化序列
+# 高级心理机能的两次出现：从社会关系到个体功能
 
 ## R — 来源锚点与编者文本状态 (Reading)
 
 **版本与文本性质：**目录原标为《社会中的心理》，书目核对显示本组对应的是《社会中的心智：高级心理过程的发展》（Mind in Society: The Development of Higher Psychological Processes），维果茨基著，迈克尔·科尔、维拉·约翰-斯坦纳、西尔维娅·斯克里布纳、埃伦·苏伯曼编，麻彦坤译，北京师范大学出版社2018年版，ISBN 9787303212866。英文版1978年由哈佛大学出版社出版。该书是编辑选编的文集，不是维果茨基亲自编定的单一完整专著；章节选择、编排、导论和后记须区分作者文本与编者工作。原始蒸馏MD及实际底本尚未取得，以下引号和章节定位待逐页核验。解析稿中的“第二节、第三节、第五节、第六节、第七节、附录B、J编号、表3-1”等均为解析稿内部编号，不是原书章节编号。
 
-> 「在儿童的文化发展中，每一种机能都两次登台：先作为社会关系，后作为个体机能的组织。」【转述·推断】
+> 「在儿童的文化发展中，每一种高级心理机能都两次出现：先作为社会关系，后作为个体机能的组织。」【转述·推断】
 
 — 据解析文本「第六节 六句金句式表述」与「第二节 总纲第3条」「第三节 模型二：两次登台」【转述·推断】，锚点：第4章内化、第五节发-3、6.1判断J3、附录B
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-mediation-triangle, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-两次登台是维果茨基的文化发展法则：任何机能先作为人与人之间的关系（心理间）出现，再作为个体内部的自我组织（心理内）出现（第二节第3条、6.1 判断 J3）。它对抗的是"先教后练"的常识——以为教师演示一遍、学生照做几遍就算内化；真正的关键是"共同活动中有真实的分工与对话"（3.4 边界三）。
+两次登台是维果茨基的文化发展法则：高级心理机能先在人与人之间的社会关系中出现（心理间）出现，再作为个体内部的自我组织（心理内）出现（第二节第3条、6.1 判断 J3）。它对抗的是"先教后练"的常识——以为教师演示一遍、学生照做几遍就算内化；真正的关键是"共同活动中有真实的分工与对话"（3.4 边界三）。
 
 机制是"从他人语言到自己语言的转换"：合作中出现的动作日后独自出现（表3-1 可观察标志），内化不是复制而是重构（6.1 判断 J4）。解析文本明确区分："内化不是模仿""内化是'自问自答'的组织重构"（第六节误用表）。因此判据不是"记住了"，而是同一机能是否在个体层面以自我组织形态复现。
 
