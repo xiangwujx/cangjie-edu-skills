@@ -10,7 +10,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-conflict-restoration-f
 
 # 理由结构提取：同答异理，区分讨论索引与正式评分
 
-## R — 原文 (Reading)
+## R — 蒸馏者概括（非作者逐字原文）
 
 > 蒸馏者总结：从结论转向理由，记录理由所依赖的规则、关系和适用范围。
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-conflict-restoration-f
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著访谈材料与解析稿迁移示例
 
 ### 案例 1：海因茨偷药故事作为理由访谈材料
 - **问题**：如何从开放回答中识别道德推理结构？
@@ -101,7 +101,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-conflict-restoration-f
 - 把采择视角直接等同于关怀或实际行为。
 - 用抽象两难给儿童或成人定级，忽略任务、语言和情境差异。
 
-### 作者的盲点 / 时代局限
+### 方法边界与后续研究限制（非作者自述）
 
 - 结构提取依赖语言表达，"说得清"未必等于"想得明"，对语言能力弱者不公平。
 - Kohlberg早期样本的性别代表性与文化覆盖存在限制；本Skill四类讨论索引又是蒸馏者简化，不宜宣称已验证其跨文化或性别效度。
