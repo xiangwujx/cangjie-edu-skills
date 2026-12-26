@@ -2,7 +2,7 @@
 name: cangjie-m69-radical-monopoly-test
 description: |
   当你怀疑某个行业/制度不只是份额高，而是垄断了"需求本身"、让人连"还能怎样"都想不出来，或想判断替代方案是否被制度性排除时使用。语言信号：「除了这样还能怎样」「想不出别的办法」「它不是做得大是把路堵死了」「替代根本没机会」。适用于行业结构诊断、标准/认证垄断审计、组织惯性分析、政策评估；不适用于普通市场份额竞争分析或替代选项本就开放的充分竞争市场。英文触发：radical monopoly / monopoly of the need itself / foreclosed alternatives / imagine no alternative.
-source_book: Cross-book source: Ivan Illich, *Tools for Conviviality* (Harper & Row, 1973; ISBN 9780060803087), Section III.2 “Radical Monopoly”; applied to the school monopoly discussed in *Deschooling Society* (Harper & Row, 1971), Chapters 1 and 4. The term “radical monopoly” is not used in *Deschooling Society*.
+source_book: Cross-book synthesis — Ivan Illich, *Tools for Conviviality* (Harper & Row, 1973; ISBN 9780060803087), Section III.2 “Radical Monopoly”; applied to the school monopoly discussed in *Deschooling Society* (Harper & Row, 1971), Chapters 1 and 4. The term “radical monopoly” is not used in *Deschooling Society*.
 source_chapter: *Tools for Conviviality* (1973), Section III.2 “Radical Monopoly”; *Deschooling Society* (1971), Chapters 1 and 4, for the school’s institutional monopoly and false-public-utility analysis. Applying the radical-monopoly concept to schooling is the distiller’s cross-book synthesis.
 tags: [radical-monopoly, foreclosed-alternatives, institution, diagnosis, critique]
 related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-learning-web-design, cangjie-m69-diagnosis-solution-gap-audit]
