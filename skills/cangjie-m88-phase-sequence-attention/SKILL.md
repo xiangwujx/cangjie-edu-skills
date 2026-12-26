@@ -2,7 +2,7 @@
 name: cangjie-m88-phase-sequence-attention
 description: |
   当你想理解思维如何由概念的相继激活构成、注意如何在序列中起作用，或要设计引导认知流程的铺垫时使用。语言信号：「思维到底是怎么串起来的」「怎么让人集中注意」「先铺垫什么再看什么」「注意力的机制」。适用于认知流程设计、教学引入顺序、演示/叙事编排、注意力管理；不适用于只需静态呈现单一信息或强调顿悟不可分解的场景。英文触发：phase sequence / attention as facilitation / stream of thought / cognitive sequencing.
-source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
+source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 引言纲要「相位序列」；2.2「核心立论3」；3.1「相位序列模型」；3.3「实操方法论其三」；6.1「论点3」
 tags: [phase-sequence, attention, thinking, facilitation, sequencing]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivation, cangjie-m88-dual-trace-memory, cangjie-m88-bridging-construction]
@@ -10,9 +10,11 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivatio
 
 # 相位序列与注意：思维是集合的相继激活，注意是序列内的易化
 
-## R — 原文 (Reading)
+## R — 来源锚点与文本状态 (Reading)
 
-> 「A series of such events constitutes a 'phase sequence'—the thought process… The central facilitation from one of these activities on the next is the prototype of 'attention.'」【原文·短句·逐字核验·引言】
+**版本状态：**理论底本为Hebb, *The Organization of Behavior: A Neuropsychological Theory*（1949，John Wiley & Sons）。本组尚未确认所用中文译本/翻译稿版本，原始蒸馏MD未在Library定位。解析稿中的“2.2、3.1、3.3、4.1—4.3、5.3、6.1、6.3、7.5、8.3”等均为蒸馏稿内部编号，不是原著章节编号；原著引文须以1949英文版页码逐条核验。
+
+> 「A series of such events constitutes a 'phase sequence'—the thought process… The central facilitation from one of these activities on the next is the prototype of 'attention.'」【英文原文引文；需按1949版具体页码复核】
 
 — 据解析文本「引言纲要」与「6.3 原文金句4」【原文·短句·逐字核验】，锚点：2.2核心立论3、3.1相位序列模型、3.3其三
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivatio
 
 赫布把"思维"从神秘领域拉回神经实体：思维不是额外装置，而是细胞集合的相继激活序列（相位序列）。一个集合可由前一集合、感觉事件或二者共同唤起；而"一个活动对下一个活动的中央易化"——就是注意的原型。
 
-机制是**集合 → 序列 → 易化**：思维有一条可追踪的链——前一集合为后一集合铺垫、易化，注意就是这条链上"对下一步的准备工作"。这对抗两种错觉：一是把思维当作不可分解的神秘整体；二是把注意当作虚无缥缈的"意志力"。在赫布这里，注意有实体——它是序列中的易化效应。
+机制是**集合 → 序列 → 易化**：某些思维过程可用相位序列模型描述——前一集合为后一集合铺垫、易化，在Hebb的理论框架中，集合之间的中央易化可作为理解注意的一种神经机制原型；它不能代表所有注意过程或全部注意理论。这对抗两种错觉：一是把思维当作不可分解的神秘整体；二是把注意当作虚无缥缈的"意志力"。在赫布这里，Hebb提出注意可由相位序列中的中央易化来解释，这是理论假设，不是注意的唯一机制或已完成的神经解释。
 
 赫布诚实承认这是全书的概念高地兼工程洼地：相位序列的"序列如何被控制"说明最模糊。也就是说，机制方向清楚，细节仍需补全。
 
@@ -30,7 +32,9 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivatio
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**拉什利、先天白内障和神经生理研究等须按原著与独立文献分别标注；间隔复习、睡眠安排、教学编排和五步理论建构等是解析稿迁移或后续研究，不是Hebb在1949年书中验证的教学案例。
 
 ### 案例 1：注意即易化的实操转化（3.3 实操方法论其三）
 - **问题**：想让人记住某个内容，如何安排认知顺序？
@@ -96,12 +100,12 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivatio
 - 强调顿悟、灵感不可分解的创造性场景。
 - 把序列当机械流程，忽略整体意义。
 
-### 作者在书中警告的失败模式
+### 理论边界与误用风险（解析稿归纳）
 
 - 把相位序列的"序列控制"当已解决问题——那是全书的概念高地兼工程洼地（3.1）。
 - 用神秘论解释思维，拒绝神经实体（2.3 范式意义）。
 
-### 作者的盲点 / 时代局限
+### 后续研究与蒸馏者评注（非作者自述）
 
 - 未处理注意的选择机制（7.4）。
 - 序列如何被控制的说明最模糊（3.1）。
@@ -121,6 +125,7 @@ related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivatio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（引言纲要金句4、2.2立论3、3.1、3.3其三、6.1论点3多处佐证）／V2 ✓（可外推到教学引入、叙事编排、产品引导等书中未明说场景）／V3 ✓（"注意是序列内易化的原型""思维是脱刺激的继续"为反直觉判断）
+- **审计状态**：英文原著书目已核；实际中文底本、原始蒸馏MD及逐页引文核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（引言纲要金句4、2.2立论3、3.1、3.3其三、6.1论点3多处佐证）／V2 ✓（可外推到教学引入、叙事编排、产品引导等书中未明说场景）／V3 ✓（"注意是序列内易化的原型""思维是脱刺激的继续"为反直觉判断）
 - **来源文件**：唐纳德·奥尔丁·赫布《行为的组织》Y.md
 - **蒸馏时间**：2026-12-18
