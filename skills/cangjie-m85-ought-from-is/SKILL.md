@@ -3,7 +3,7 @@ name: cangjie-m85-ought-from-is
 description: |
   当你从一个"事实描述"直接跳到"价值应当"（如"数据显示更整合，所以更道德/更应该这样"），想检查这个跨越是否合法时使用——识别自然主义谬误，自觉区分描述与规范。语言信号：「数据说明就该这样」「科学证明这是对的」「事实等于价值」「从 is 到 ought」。适用于政策论证、研究结论审查、伦理辩论、任何从实然推应然的场合；不适用于纯事实陈述或纯价值表态（无跨越可言）。英文触发：is-ought / naturalistic fallacy / descriptive vs normative / from is to ought.
 source_book: Kohlberg, L. (1971). “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development,” in T. Mischel (Ed.), Cognitive Development and Epistemology, pp.151–235. Reprinted in Kohlberg, L. (1981), Essays on Moral Development, Vol. I: The Philosophy of Moral Development: Moral Stages and the Idea of Justice, pp.101–189. Chinese edition of Vol. I:《道德教育的哲学》，魏贤超、柯森等译，浙江教育出版社，2000，414页，ISBN 7-5338-3250-7.
-source_chapter: Kohlberg (1971) original chapter, pp.151–235; 1981 Vol. I reprint, Chapter “From Is to Ought,” pp.101–189. The “F3 normative framework,” argument map, and audit checklist are 2026 distillation-manuscript sections, not original-book chapter headings.
+source_chapter: Kohlberg (1971) original chapter, pp.151–235; 1981 Vol. I reprint, Chapter “From Is to Ought,” pp.101–189. The “F3 normative framework,” argument map, and audit checklist are 2026 distillation-manuscript sections, not original-book chapter headings.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [is-ought, naturalistic-fallacy, normative, descriptive, philosophical-audit]
 related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test, cangjie-m85-stage-diagnosis-lens]
 ---
