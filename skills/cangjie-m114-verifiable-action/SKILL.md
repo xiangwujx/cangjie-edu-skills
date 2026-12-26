@@ -2,8 +2,8 @@
 name: cangjie-m114-verifiable-action
 description: |
   当你已经诊断出"道理都懂就是不做"，想把一个空洞的承诺/决心变成一个可被看见、可被检验、还能形成习惯的小行动时使用。语言信号：「说了要做却不做」「目标太大坚持不了」「怎么让他真的行动」「把承诺落地」。适用于习惯养成、承诺管理、培训转化、团队执行力提升；不适用于后果由他人承担需先立规则的底线问题，或对方完全无表达能力者。英文触发：verifiable action / action and repetition / commitment device / habit formation / behavior change.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §5.3 本书专属五步流程（设计一次可验证的行动、检验重复）；§4.2 场景A·类比失效处；§4.4 采纳表
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§5.3 本书专属五步流程（设计一次可验证的行动、检验重复）；§4.2 场景A·类比失效处；§4.4 采纳表
 tags: [verifiable-action, repetition, commitment, habit, execution]
 related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifying-questions, cangjie-m114-clarifier-boundary]
 ---
@@ -117,6 +117,6 @@ related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifying-quest
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§4.2场景A类比失效处、§5.3五步流程风险与失败方式、§2.4采纳表多处佐证）／V2 ✓（可外推到行动作业、习惯复盘、团队承诺落地等书中未明说场景）／V3 ✓（"一次是冲动、重复才是价值""把答应设计成可验证小承诺"为反直觉判据）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§4.2场景A类比失效处、§5.3五步流程风险与失败方式、§2.4采纳表多处佐证）／V2 ✓（可外推到行动作业、习惯复盘、团队承诺落地等书中未明说场景）／V3 ✓（"一次是冲动、重复才是价值""把答应设计成可验证小承诺"为反直觉判据）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18
