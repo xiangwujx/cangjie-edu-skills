@@ -24,7 +24,7 @@
 | m58 | 《教育过程》 杰罗姆·西摩·布鲁纳 | m58-four-principles-audit, m58-guided-discovery, m58-honest-translation, m58-intuition-guard, m58-spiral-curriculum, m58-structure-lens, m58-structure-teaching-loop |
 | m59 | 《首要教学原理》 M. 戴维·梅里尔 | m59-activation-interface, m59-demonstration, m59-five-question-audit, m59-guided-fading, m59-integration-transfer, m59-problem-centered, m59-ripple-design |
 | m60 | 《剑桥学习科学手册》第2版（2014） R. Keith Sawyer（主编） | m60-context-first-design, m60-deep-learning-target, m60-design-based-iteration, m60-evidence-weighting, m60-learning-design-loop, m60-preconception-diagnosis, m60-scaffolding-gradient |
-| m61 | 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编） | m61-cognitive-apprenticeship, m61-concept-change-loop, m61-design-research-loop, m61-five-variables-lens, m61-knowledge-building-version, m61-metacognition-calibration, m61-scaffolding-fading |
+| m61 | 《剑桥学习科学手册》第3版（2022） R. Keith Sawyer（主编） | m61-cognitive-apprenticeship, m61-concept-change-loop, m61-design-research-loop, m61-five-variables-lens, m61-knowledge-building-version, m61-metacognition-calibration, m61-scaffolding-fading |
 | m62 | 《婴幼儿的人际世界》 丹尼尔·N.斯特恩 | m62-attunement, m62-core-self-four-pillars, m62-four-selves-map, m62-language-split, m62-micro-analysis, m62-recognition-conditions-audit, m62-rig-interaction-format |
 | m63 | 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯 | m63-connectivism-boundary-guard, m63-decision-trace, m63-know-where-three-step, m63-network-lens, m63-pipeline-audit, m63-self-org-condition-design, m63-weak-tie-bridge |
 | m64 | 《教育与宗教的冲突》 井上哲次郎 | m64-axiom-audit, m64-binary-pressure-test, m64-case-representativeness, m64-freedom-bisection, m64-institutional-echo, m64-invented-tradition, m64-polemic-triage |
