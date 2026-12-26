@@ -20,7 +20,7 @@
 - B — Boundaries：理论边界、证据限制、常见误用与停止条件。
 
 每个文件还须包含：
-- `source_basis`：原著章节、页码和可追溯依据；
+- 原著依据：在 Skill 的 B — Boundaries 中明确列出章节、印刷页码和具体主张；frontmatter 的 `source_chapters` 用于章节索引。无需另设重复的 `source_basis` 字段。
 - `claim_status`：标记原著明示 / 文本概括 / 操作化扩展；
 - `quality_checks`：供使用者自检的验收条件。
 
