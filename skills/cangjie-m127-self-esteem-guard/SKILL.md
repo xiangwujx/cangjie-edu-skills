@@ -2,8 +2,8 @@
 name: cangjie-m127-self-esteem-guard
 description: |
   当你即将给出评价、打分、反馈、批评，担心它打击对方自信，或想让表扬真正激发自豪而非虚荣时使用。语言信号：「这分数会不会伤他」「怎么夸才有用」「一批评就垮了」「要不要公开点名」。适用于教师评分与评语、父母反馈、管理者绩效评价；不适用于需要客观事实核查的审计场景，也不把自尊守护等同于无原则夸奖。英文触发：self-esteem first / protect dignity / feedback that builds / golden rule of praise.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 2.2「理论革新·自尊优先的教育律」；4.2「自尊律（The Law of Self-esteem）」；7.1「论点四」；9.1「自尊温度计」；六「心灵教育九步闭环·第四步自尊守护」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “The first year—studying the children” (pp.15–30); Part Two “Give children the joy of success in study” (pp.195–211), especially the discussion of grades, success, self-worth and pride. The rose-dew metaphor is not a verified self-esteem quotation from this book.
 tags: [self-esteem, feedback, evaluation, motivation, dignity]
 related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-joy-calibration, cangjie-m127-five-education-lens]
 ---
@@ -121,3 +121,9 @@ related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-joy-calibrati
 - **三重验证**：V1 ✓（2.2自尊优先律、4.2自尊律、7.1论点四、9.1自尊温度计多处佐证）／V2 ✓（可外推到绩效反馈、公开点评等书中未明说场景）／V3 ✓（"分数首先是态度""不公正的 2 分教会欺骗"为反直觉判断）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
