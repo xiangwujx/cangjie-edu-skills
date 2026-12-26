@@ -28,7 +28,7 @@ related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indic
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 示例 1：棒棒糖罐——作者的家庭轶事（增补一·案例2）
 - **问题**：作者描述家中有一大罐可随时取用的棒棒糖。
