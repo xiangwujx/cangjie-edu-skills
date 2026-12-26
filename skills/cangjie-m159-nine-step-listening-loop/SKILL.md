@@ -2,19 +2,19 @@
 name: cangjie-m159-nine-step-listening-loop
 description: |
   当你面对"理解先于教育"的完整场景——亲子沟通、幼儿教学、任何要先听懂再回应对象的场合，需要一套从分类到反思的端到端流程时使用。语言信号：「怎么听懂孩子」「先听懂再教」「完整沟通流程」「每次都急着纠正」。适用于亲子对话、课堂教学设计、倾听式管理、沟通复盘；不适用于只需单次快速应答或纯事务性通知的场合。英文触发：listen before teach / nine-step listening loop / understand first / child-centered listening.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 六「解决问题逻辑：听懂儿童的九步闭环」（第一步功能定类至第九步反思误读）；2.4应用；9.2从书本到方法论的迁移路径
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: synthesis across Chapters I–III, pp.5–124. The nine-step listening loop is a distiller-created workflow; no nine-step procedure is presented by Piaget in the original book.
 tags: [listening, workflow, understanding-first, parenting, teaching-loop]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-decentering-drill]
 ---
 
 # 听懂九步闭环：理解先于教育的端到端流程
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「语言是思维的镜子——了解儿童如何思维，必先倾听儿童如何说话。」【原文·短句】
+> 「语言是思维的镜子——了解儿童如何思维，必先倾听儿童如何说话。」【蒸馏者概括】
 
-— 据解析文本「六 听懂儿童的九步闭环」与「7.2 核心短句」【原文·短句】，锚点：六第一步至第九步、2.4应用、9.2迁移路径、7.1论点七
+— 据解析文本「六 听懂儿童的九步闭环」与「7.2 核心短句」【蒸馏者概括】，锚点：六第一步至第九步、2.4应用、9.2迁移路径、7.1论点七
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的流程与示例
 
 ### 案例 1：植物角讨论的九步改造（六章 实操案例）
 - **问题**：大班讨论"种子发芽"气氛热烈，教师误判为"充分交流"。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 - 紧急决策、需要先行动后理解的场景。
 - 对方明确拒绝被"倾听/分析"的情境——流程需要对方配合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"理解先于教育"读成永远不干预——等待有边界（Q5）。
 - 把热闹讨论当充分理解，跳过复述检验直接宣告成功（六章案例）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 九步闭环是解析者从原书方法提炼的转译工具，非皮亚杰原书原文步骤【转述·推断】。
 - 不提供特殊需要儿童（语言迟缓、自闭谱系）的适配版本（8.5）。
