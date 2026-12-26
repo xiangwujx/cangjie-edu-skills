@@ -2,8 +2,8 @@
 name: cangjie-m111-mental-image-anchor
 description: |
   当你面对抽象概念（无穷、概率、递归、组织边界、导数）却"脑中没有画面"，想先造一个可运行的心理图像再上形式定义时使用。语言信号：「这概念太抽象想不出画面」「给我打个比方」「我脑里的图像对吗」。适用于学数学、理解抽象概念、讲解抽象理论、跨领域类比；不适用于本质不可图像化的高维/纯形式结构，或已有清晰图像的场景。英文触发：mental image / visualize concept / analogy / multiple mental models / make it concrete.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M4心理图像锚定模型；二.4原文金句C级；七.2前提审计表；六.2第10章视觉的艺术
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M4心理图像锚定模型；二.4原文金句C级；七.2前提审计表；六.2第10章视觉的艺术
 tags: [mental-image, visualization, analogy, abstract-concept, multi-model]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-system3-loop, cangjie-m111-child-pose]
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-system3-loop, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M4、二.4金句C级、七.2前提审计、六.2第10章多处佐证）／V2 ✓（可外推到概率/递归/组织边界等抽象概念）／V3 ✓（"先图像后符号、多图像互校"对抗定义优先的常规教学）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M4、二.4金句C级、七.2前提审计、六.2第10章多处佐证）／V2 ✓（可外推到概率/递归/组织边界等抽象概念）／V3 ✓（"先图像后符号、多图像互校"对抗定义优先的常规教学）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18
