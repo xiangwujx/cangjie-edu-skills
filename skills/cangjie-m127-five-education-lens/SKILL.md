@@ -2,8 +2,8 @@
 name: cangjie-m127-five-education-lens
 description: |
   当你设计一个教育活动、课程或产品，想检查它是否只触动单一维度、能否让人整体成长时使用。语言信号：「只教书不育人」「活动太单薄」「有没有更全面」「德智体美劳」。适用于课程与活动设计、研学营策划、产品体验审计、自我成长盘点；不适用于单科系统训练或专项技能打磨，也不把融合误解为取消分科。英文触发：whole child / five educations integration / one activity many dimensions / holistic check.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 1.2「核心立论·五育融合论」；4.2「五育融合（Integration of Five Educations）」；6「心灵教育九步闭环·第九步五育核对」；9.1「五育核对表」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “Each child is an artist” (pp.60–67) and “Caring for the living and the beautiful” (pp.68–76); Part Two “What is primary school?” (pp.116–120), “Health, health and once again health” (pp.121–134), and “Work inspired by noble feelings” (pp.289–310). The Chinese “德智体美劳” five-education lens is a distiller’s mapping, not an exact five-part taxonomy stated by the author.
 tags: [whole-child, integration, holistic, audit, design]
 related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, cangjie-m127-study-the-child]
 ---
@@ -121,3 +121,9 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 - **三重验证**：V1 ✓（1.2五育融合论、4.2五育融合释义与边界、六第九步、9.1五育核对表多处佐证）／V2 ✓（可外推到研学策划、产品体验审计、个人成长盘点等书中未明说场景）／V3 ✓（"一育带动全育""只触动一育是残缺教育"为反直觉判断）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
