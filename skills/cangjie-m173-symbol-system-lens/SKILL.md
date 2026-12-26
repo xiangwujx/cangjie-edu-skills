@@ -2,15 +2,15 @@
 name: cangjie-m173-symbol-system-lens
 description: |
   当你想理解孩子与艺术（或任何表达形式）的相遇本质上是什么，或需要把"画画、唱歌、讲故事"看作不同"语言"来分析时使用。语言信号：「艺术能力到底是什么」「画图唱歌讲故事是一回事吗」「儿童怎么进入艺术」「这是什么符号系统」。适用于课程规划、艺术启蒙、跨符号比较、符号素养分析；不适用于纯技能训练步骤，也不把艺术简化为情感宣泄。英文触发：symbol system / Goodman / art as symbol / notation / multiple languages.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」·核心立论其三；第4节（二）核心概念「符号能力」；第6节金句④；第5节领域分立五问法·第四步；符号章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: Revised 1994 English edition: Chapter 1, “The Three Systems,” pp.37–43; Chapter 2, “The Three Systems in Animals and Infants,” pp.53–82; Chapter 3, “From Mode to Symbol,” pp.88–124; Chapter 4, “The World of Symbols,” pp.125–177. Gardner's three systems are making, perceiving, and feeling; music, literature, and pictorial art are media discussed separately in Chapter 5. Do not transfer 1994 page numbers to other editions.
 tags: [symbol-system, goodman, art-as-symbol, notation, multiple-languages]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-cross-cultural-symbol-audit]
 ---
 
 # 符号系统透镜：艺术能力是符号能力的领域形态
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「艺术是符号能力的领域形态——儿童与艺术的相遇，是与符号系统的相遇：画图、唱歌、讲故事各有其『语言』。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著符号理论与蒸馏者示例
 
 ### 案例 1：三种艺术语言的确立（第2节·核心立论其三 / 符号章【转述·推断：归属】）
 - **问题**：音乐、图形、文学为何发展不同步？
@@ -92,12 +92,12 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 - 把艺术完全还原为情感宣泄的场合（本透镜反对这种简化）。
 - 只需即时审美反应的场景。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把艺术简化为表现主义情感论——忽略符号系统的组织性。
 - 用古德曼约定性抹平艺术的普遍性——与跨文化维度存在未处理的张力。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - "三领域"符号系统的选择未论证（舞蹈戏剧缺席）。
 - 古德曼符号理论与加德纳跨文化普遍性的张力未解决。
