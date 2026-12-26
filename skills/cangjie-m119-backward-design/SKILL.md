@@ -64,7 +64,7 @@ related_skills: [cangjie-m119-six-facets-audit, cangjie-m119-whereto-planning, c
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m119-whereto-planning` 的区别：逆向设计管三阶段的顺序与对齐，WHERETO 只管阶段三内部的教案要素；前者是骨架，后者是最后一步的装配。
-- 与 `cangjie-m119-grasps-task-designer` 的区别：逆向设计决定"证据必须先于教学"这一顺序，GRASPS 负责把阶段二的证据具体装配成表现性任务。
+- GRASPS是原著中用于设计表现性任务的框架，可作为阶段二的可选工具；当前仓库没有独立GRASPS Skill，不能建立失效的Skill链接。
 
 ---
 
