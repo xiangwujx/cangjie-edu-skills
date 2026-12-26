@@ -2,7 +2,7 @@
 name: cangjie-m113-objective-three-sources
 description: |
   当你要确定一门课程/培训"到底该达成什么目标"，却只有上级要求或学科清单、说不清目标从哪来时使用。语言信号：「这门课的目标怎么定」「目标从哪来」「为什么要教这个」「目标是不是拍脑袋定的」。适用于课程目标设计、培训需求梳理、项目立项定方向；不适用于目标已明确、只需执行或拆解任务的场合。英文触发：sources of objectives / needs assessment / learner needs / subject-matter specialists.
-source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
 source_chapter: 第一章「学校应力求达到何种教育目标」；核心观点与金句（目标三来源）；认知迁移体系·模型1目标三源
 tags: [objectives, needs-analysis, curriculum-design, three-sources, goal-setting]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-double-filter, cangjie-m113-two-dimension-objective]
@@ -116,6 +116,6 @@ related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-double-filter, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章、核心论点5、模型1目标三源多处佐证）／V2 ✓（可外推到产品需求、项目立项、培训目标梳理等书中未明说场景）／V3 ✓（"目标是被建构的而非给定的""谁的社会需要"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对书目信息及部分外部史料，但尚未取得2014年中英双语本逐页复核记录）（第一章、核心论点5、模型1目标三源多处佐证）／V2 ✓（可外推到产品需求、项目立项、培训目标梳理等书中未明说场景）／V3 ✓（"目标是被建构的而非给定的""谁的社会需要"为反直觉判断）
 - **来源文件**：拉尔夫·温弗雷德·泰勒《课程与教学的基本原理》.md
 - **蒸馏时间**：2026-12-18
