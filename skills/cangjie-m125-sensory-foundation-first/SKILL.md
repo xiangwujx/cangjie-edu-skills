@@ -63,7 +63,7 @@ related_skills: [cangjie-m125-control-of-error, cangjie-m125-prepared-environmen
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m125-sensitive-period-timing` 的区别：本 skill 讲"学习顺序的层级"（先具体后抽象），敏感期讲"学习时机的窗口"（何时投入）。
+- 本Skill聚焦感官与动作准备，不建立敏感期理论；1912年本书未提供敏感期的系统论述。
 - 与 `cangjie-m125-control-of-error` 的区别：本 skill 关注内容呈现顺序，错误控制关注反馈由谁给出；可叠加使用。
 
 ---
@@ -112,7 +112,7 @@ related_skills: [cangjie-m125-control-of-error, cangjie-m125-prepared-environmen
 
 ## 相关 skills
 
-- composes-with: `cangjie-m125-sensitive-period-timing`（先备地基，再顺时机爆发）
+
 - composes-with: `cangjie-m125-control-of-error`（地基材料应内置错误控制）
 - part-of: `cangjie-m125-prepared-environment`（地基材料需环境准备）
 - audited-by: `cangjie-m125-observation-first-loop`（用行为证据验证地基是否备好）
