@@ -2,7 +2,7 @@
 name: cangjie-m90-teleology-four-critiques
 description: |
   当你读到一段"从A一路进步到B"的教育史叙事，或写完一段历史分析想自查盲区时使用。语言信号：「这就是历史的必然趋势」「一路走向进步」「从落后到先进」「历史证明」。适用于教育史叙事审计、改革论证的批判性审查、任何"进步论"叙述的祛魅；不适用于没有历史叙事、纯当下方案设计的场合。英文触发：teleology critique / whig history / historical inevitability / four critiques / progress narrative.
-source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
+source_book: Durkheim, *L'Évolution pédagogique en France* (1904–1905 lectures; 1938 edition with Halbwachs introduction) as the historical narrative under review; external lenses: Raymond Aron, *Introduction à la philosophie de l'histoire* (1938); Bourdieu & Passeron, *La Reproduction* (1970); Foucault, *Surveiller et punir* (1975); Philippe Ariès, *L'Enfant et la vie familiale sous l'Ancien Régime* (1960). These are separate works, not critiques contained in Durkheim's text.
 source_chapter: 第7节「理性批判反思」具名对手四人；第3节「论证结构审计」；第8节「认知迁移体系」模型3 演进目的论警惕；第8节实操方法论⑤
 tags: [teleology, critique, historiography, blind-spots, counter-narrative]
 related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-discipline-vs-whole, cangjie-m90-social-origin-of-ideas, cangjie-m90-school-as-social-organ]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-discipline-vs-whol
 
 ## R — 来源锚点与编纂状态 (Reading)
 
-**版本与文本性质：**《教育思想的演进》（L'Évolution pédagogique en France）根据涂尔干1904—1905年巴黎大学讲授的法国中等教育史课程整理，1938年由莫里斯·哈布瓦赫、马塞尔·莫斯编辑出版；李康译本有上海人民出版社2006年版（ISBN 9787208063464）、商务印书馆2016年版（ISBN 9787100117517）及2020年涂尔干文集版。原始蒸馏MD及实际底本尚未取得。解析稿中的“第2节、第3节、第8节、F1—F5、模型、实操”等为蒸馏稿内部结构，不是原著讲次编号。部分概念还来自涂尔干其他著作及后世批评，必须标明来源，不能混归本书。
+**版本与文本性质：**《教育思想的演进》（*L'Évolution pédagogique en France*）源自涂尔干1904—1905年在巴黎大学讲授的法国中等教育史课程；据哈布瓦赫1938年导言，该课程此后还曾续讲。1938年F. Alcan初版分两卷（221页、226页），第一卷附莫里斯·哈布瓦赫导言。法国国家图书馆对原版的记录列哈布瓦赫为导言作者；2024年新版简介另称哈布瓦赫与莫斯参与编辑，但原版书目未将莫斯列为共同编者，本库暂按原版书目标注。李康译本有上海人民出版社2006年版（ISBN 9787208063464）、商务印书馆2016年版（ISBN 9787100117517）及后续涂尔干文集版；不同版本页码不可混用。原始蒸馏MD及实际底本尚未取得。解析稿中的“第2节、第3节、第8节、F1—F5、模型、实操”等为蒸馏稿内部结构，不是原著讲次编号。其他概念分别来自《教育与社会学》（1922，导言作者Paul Fauconnet）、《个人主义与知识分子》（1898年文章）及后世批评，必须标明来源，不能混归《教育思想的演进》。
 
 > 「历史叙事的高涨可能遮蔽断裂——审教育史叙事的终局预设；目的论作为启发不是罪，问题在把斜坡当楼梯。」【转述·推断】
 
