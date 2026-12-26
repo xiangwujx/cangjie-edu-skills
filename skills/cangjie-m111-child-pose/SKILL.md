@@ -2,7 +2,7 @@
 name: cangjie-m111-child-pose
 description: |
   当你在自己的专业领域变得"太懂而行不通"、看不见默认假设，或复盘项目/读经典时需要跳出专家身份问最基本问题时使用。语言信号：「我们一直都是这么做的」「这还用问吗」「怎么跳出固有框架」。适用于复盘项目、经典重读、创新与问题重构、专家盲区自查；不适用于需要专业训练才能判断的技术细节，也不等于放弃专业的无知。英文触发：child's pose / beginner's mind / naive question / challenge assumptions / unlearn.
-source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition. Related concept: “curse of knowledge” in Camerer, Loewenstein & Weber, 1989; not Bessis’s coined term
 source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M5孩童姿态模型；六.2第7章孩童的姿态、第13章装傻；三.2路径；五.3五步流程①
 tags: [beginners-mind, assumptions, unlearning, reframe, curiosity]
 related_skills: [cangjie-m111-mental-image-anchor, cangjie-m111-fear-diagnosis, cangjie-m111-writing-as-thinking]
