@@ -2,19 +2,19 @@
 name: cangjie-m124-aesthetic-dual-role-guard
 description: |
   当你要设计美育/审美/艺术相关方案，纠结它该独立发展感情还是为德育智育服务，或发现美育总被主科挤占、沦为工具时使用。语言信号：「美育有什么用」「艺术课给主科让路」「以美育人」「别把美育变成技能训练」。适用于美育课程设计、艺术活动定位、教育方案目的与手段梳理；不适用于纯艺术技能训练课或德育/智育的方案设计。英文触发：aesthetic education dual role / beauty as means and end / 美育双重地位 / melt affections。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 美育段「美育双重地位句」；第2节总纲·美育枢纽；第3节F4-F5美育目的/手段框架；第8节认知迁移·美育双重地位守护
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [aesthetic-education, dual-role, purpose-means, safeguard]
 related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design, cangjie-m124-mindful-guard]
 ---
 
 # 美育双重地位守护：既要封顶，也要辅德翼智
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「美育者一面使人之感情发达，以达完美之域；一面又为德育与智育之手段，此又教育者所不可不留意也。」【原文】
+> 「美育者一面使人之感情发达，以达完美之域；一面又为德育与智育之手段，此又教育者所不可不留意也。」【原文转述】
 
-— 据解析文本「美育段·美育双重地位句」及「第3节 F4-F5」【原文】，锚点：美育段、第6节金句其四、第7节双重地位裂缝、第8节模型4
+— 据解析文本「美育段·美育双重地位句」及「第3节 F4-F5」【原文转述】，锚点：美育段、第6节金句其四、第7节双重地位裂缝、第8节模型4
 
 ---
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-p
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著美育双重定位与蒸馏者制度设计
 
 ### 案例 1：美育双重地位句——全文枢纽（美育段、第3节）
 - **问题**：美育到底是独立目的还是辅助手段？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-p
 - 德育或智育的方案设计——本 skill 专管美育定位。
 - 目的与手段本就合一的简单活动——无需为制衡而制衡。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 工具性吞噬目的性——美育为德育服务，完美之域被无限推迟。
 - 把美育当艺术技能教育——技能化恰是工具化吞噬目的性的表现。
 - 误以为王国维反对德育——恰恰相反，美育为德育之手段，他反对的是美育沦为附庸。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
 - "完美之域"未规定——感情的完美是什么，王国维未答（第4节）。
 - "留意"是道德劝告不是制度保障——制衡机制缺失是百年祸根（第3节、第7节）。
