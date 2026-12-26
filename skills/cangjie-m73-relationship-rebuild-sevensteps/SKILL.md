@@ -98,7 +98,7 @@ related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-triple-dialogu
 ### 不要在以下情况使用此 skill
 
 - 单次、一次性纠错（如某道题讲错了）——杀鸡用牛刀。
-- 只需一个微技巧的场合（如仅想学会等待 3 秒）——用 listening-first-protocol。
+- 只需一个微技巧的场合（如仅想练习适度等待）——用 listening-first-protocol。
 - 纯制度/资源问题（师资严重短缺、设备缺失），关系改造无法替代资源投入。
 
 ### 风险提示（解析稿归纳，作者归属待核）
