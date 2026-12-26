@@ -2,8 +2,8 @@
 name: cangjie-m89-true-false-self-detect
 description: |
   当你面对"外表很成功/很会来事，却显得空虚、没有自发的生命力"的人，或想判断一个人的顺从是适应还是真假我错位时使用。语言信号：「他什么都好就是不像自己」「太懂事让人心疼」「成功了却觉得空」「他是不是在讨好」。适用于青少年教育、职场倦怠与"外在表现良好但主观体验疏离"的诊断、亲密关系中的自我压抑、人格与创作的生命力评估；不适用于只是礼貌、社交礼仪或阶段性角色适应的正常情形。英文触发：true self false self / false self disorder / compliant persona / spontaneous gesture / successful but empty.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
-source_chapter: 第二部「孩子与家庭」；第二节「总纲与学术坐标」其五；第三节「认知迁移建构」模型四：真我与假我；第六节表6-1「真我/假我」；附录A「true self / false self」
+source_book: D. W. Winnicott, “Ego Distortion in Terms of True and False Self” (1960), later collected in *The Maturational Processes and the Facilitating Environment* (1965); related family context in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_chapter: 1960年论文“Ego Distortion in Terms of True and False Self”；后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿内部编号不是原文页码
 tags: [true-self, false-self, spontaneity, compliance, vitality]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「若环境要求婴儿过早顺从，他会造一个『假我』来保护『真我』；假我可以成功，代价是生命力被藏起来。」【转述·推断】
 
@@ -79,7 +79,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
    - 完成标准：列出你此前用来夸他的"成功标签"，并暂时搁置。
 2. **找"松下来"的场合**：观察对方在哪些情境显得自发、放松、有生命力。
    - 完成标准：能指认至少一个具体场合。
-   - 判停条件：若找不到任何自发场合，警惕假我程度较深，需更长期的安全环境。
+   - 判停条件：若在多个情境中长期看不到自发表达，可进一步了解环境压力与个体体验；不能据此判断假我“程度”或作人格诊断。
 3. **回溯环境要求**：检查环境是否要求过早/过度顺从。
    - 完成标准：写出一条可能压迫自发的具体要求。
 4. **不贴道德标签**：把"虚伪/两面派"改写为"为应对环境而造的外壳"。
