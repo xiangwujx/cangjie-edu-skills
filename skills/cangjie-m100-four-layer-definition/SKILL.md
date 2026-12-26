@@ -2,7 +2,7 @@
 name: cangjie-m100-four-layer-definition
 description: |
   当讨论教育技术时大家只盯着设备/硬件、把"技术"等同于 gadgets，你想重新界定讨论对象、避免以偏概全时使用。语言信号：「技术不就是设备吗」「我们该买什么硬件」「讨论设备就够了」「技术到底指什么」。适用于产品评估、教育信息化规划、政策分析、写技术评论前的对象界定；不适用于具体硬件参数选型。英文触发：four layers of educational technology / technology as artifact knowledge activity system / more than devices / redefine edtech.
-source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
+source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实
 source_chapter: 第2节核心立论其一「定义的四分：器物、知识、活动、制度系统」；第4节F1定义四分；第6节核心论点1；第8节认知迁移「四分定义」；第5节炒作冷却法第二步
 tags: [definition, artifact, activity, system, edtech, framing]
 related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-analogy, cangjie-m100-institutional-assumption-audit, cangjie-m100-second-level-divide]
