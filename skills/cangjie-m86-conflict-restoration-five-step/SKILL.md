@@ -30,7 +30,7 @@ related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-stage-not-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的迁移示例
 
 ### 迁移示例 1：村民议事与村规民约修订（解析稿构造案例）
 - **问题**：基层协商中立场对立，如何不压服地形成规则？
