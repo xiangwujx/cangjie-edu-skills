@@ -116,7 +116,7 @@ related_skills: [cangjie-m112-values-vs-needs, cangjie-m112-behavior-window, can
 ## 相关 skills
 
 - composes-with: `cangjie-m112-values-vs-needs`（先分清可协商与否）
-- composes-with: `cangjie-m112-behavior-window`（冲突窗口进入本流程）
+- composes-with: `cangjie-m112-behavior-window`（双方共同拥有问题区进入本流程）
 - composes-with: `cangjie-m112-i-message`（用我信息界定需求）
 - audited-by: `cangjie-m112-shifting-gears`（共创中遇防御先换挡）
 
