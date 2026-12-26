@@ -8,7 +8,7 @@ tags: [output, retrieval, note-taking, teaching, consolidation]
 related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cangjie-m115-trial-match-learning]
 ---
 
-# 输出闭环：让输入必须抵达输出
+# 输出检验：用讲述、整理和写作检查理解
 
 ## R — 原文 (Reading)
 
@@ -117,6 +117,6 @@ related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cang
 
 ## 审计信息
 
-- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到读书会、培训转化、个人知识管理）／V3 ✓（"输入必须抵达输出才算闭环"对抗看完就算的惯性）
+- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到读书会、培训转化、个人知识管理）／V3 ✓（“输出可帮助检验理解，但不是所有学习任务的唯一终点”作为边界判断）
 - **来源文件**：斋藤孝《学会学习：从认知自我到高效学习》.md
 - **蒸馏时间**：2026-12-18
