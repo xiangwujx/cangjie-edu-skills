@@ -1,7 +1,7 @@
 ---
 name: cangjie-m60-preconception-diagnosis
 description: |
-  当你要教一个学生已有错误观念的主题、或在沟通变革前想摸清对方已有"理论"时使用。语言信号：「学生带着什么想法来」「前概念怎么查」「讲了还是误解」「怎么说服持旧观念的人」。适用于概念教学、前测设计、变革管理、沟通写作；不适用于 learner 完全空白的新主题，也不适用于纯技能操作训练。英文触发：preconception diagnosis / prior conceptions / conceptual change / diagnostic assessment / misalignment.
+  当你要教一个学生已有错误观念的主题、或在沟通变革前想摸清对方已有"理论"时使用。语言信号：「学生带着什么想法来」「前概念怎么查」「讲了还是误解」「怎么说服持旧观念的人」。适用于概念教学、前测设计、变革管理、沟通写作；不适用于纯技能操作训练；学习者缺少先备经验时应先提供经验和基本表征，而非把“无经验”视为无需诊断。，也不适用于纯技能操作训练。英文触发：preconception diagnosis / prior conceptions / conceptual change / diagnostic assessment / misalignment.
 source_book: 《剑桥学习科学手册》第2版（2014），R. Keith Sawyer主编
 source_chapter: 第5章“A History of Conceptual Change Research: Threads and Fault Lines”（Andrea A. diSessa）；前概念侦测步骤与跨场景迁移为蒸馏者操作化。
 tags: [conceptual-change, diagnostic, preconception, prior-knowledge, misconception]
@@ -30,13 +30,13 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-deep-learning-tar
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：儿童前概念的诊断与转变（第四节概念表·第5章配套案例）
+### 示例 1：儿童前概念的诊断与转变（依据第5章研究脉络整理，非单一原著实验）
 - **问题**：儿童带着与科学概念相悖的前概念进入课堂，直接讲授无效。
 - **方法论的使用**：先识别儿童已有解释，再判断是否需要设计概念转变活动。
 - **结论**：前概念转变是概念学习的主战场。
 - **结果**：成为第5章的标准演示——"学生不是白纸"。【转述·推断·依解析文本】
 
-### 案例 2：五步闭环"不诊断不开课"（第五节流程①）
+### 示例 2：前概念起点检查（蒸馏者操作化）
 - **问题**：教师跳过诊断直接开讲，学生误解未被发现。
 - **方法论的使用**：第一步即探学生已有观念及其解释依据；最近发展区属于另一理论概念，不与前概念诊断混为一谈，落地提示"不诊断不开课"。
 - **结论**：诊断是后续所有设计的前置条件。
@@ -118,6 +118,6 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-deep-learning-tar
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5章、第二节立论其四、第四节概念表、第五节流程①、第六节金句4、第八节模型③ 多处锚定前概念）／V2 ✓（可外推到变革管理、沟通写作等书中列举场景）／V3 ✓（"学生不是白纸""前概念有韧性不可强攻"为反直觉判断）
+- **来源边界**：第5章是概念转变研究的历史与争论综述；诊断流程及跨场景迁移属于蒸馏者操作化。
 - **来源文件**：R.基思·索耶《剑桥学习科学手册》.md
 - **蒸馏时间**：2026-12-18
