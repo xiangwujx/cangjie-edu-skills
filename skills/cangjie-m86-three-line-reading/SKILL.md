@@ -30,7 +30,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的阅读示例
 
 ### 迁移示例 1：阅读Kohlberg阶段论时的两种常见误用（解析稿案例）
 - **问题**：读者读六阶段时最容易犯什么错？
@@ -99,7 +99,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 - 把阶段6当理想人格，把标准化评分不独立区分阶段6误写成作者自认缺少实例。
 - 用"能否背出六级名称"检验理解，而非"能否给反例"（第9章自检）。
 
-### 作者的盲点 / 时代局限
+### 外部批评与适用边界（非作者自述）
 
 - 五层进阶与 SQ3R 是解析者给出的阅读脚手架，非作者自述。
 - 三线并读预设文本确有三条可分的线，对某些扁平文本未必适用。
