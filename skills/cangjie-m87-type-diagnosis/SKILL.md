@@ -2,8 +2,8 @@
 name: cangjie-m87-type-diagnosis
 description: |
   当你想判断一堂课、一次培训或一场讲解属于哪种形态，或困惑"为什么这堂课很热闹却没发生真正的学习"时使用。语言信号：「这堂课到底是哪一种」「学生只是在崇拜」「我讲得很精彩可学生没思考」「怎么改造我的课」。适用于听课评课、教学自检、培训设计、识别伪互动；不适用于纯流程性告知或只需传递标准答案的场景。英文触发：three types of education / Socratic vs didactic / master-disciple teaching / classroom diagnosis.
-source_book: 《什么是教育》（Was ist Erziehung? Ein Lesebuch，1977选编本；邹进译1991版/童可依译2021版） 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 第2章「教育的基本类型」；2.2「理论革新」；4.1「分章核心论点提取」；二.4「现实价值·三种教育类型的课堂识别」
+source_book: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*（Piper, 1977, 388 pp.; Textauswahl und Zusammenstellung von Hermann Horn，非Jaspers生前编定的同名专著）；中文《什么是教育》：邹进译，生活·读书·新知三联书店1991年版，178页，ISBN 7-108-00401-1；另有童可依译、三联书店2021年版，194页，ISBN 9787108070753。两种中文译本页码和措辞不可混用，2021版所据德文版次待进一步核实。
+source_chapter: 第2章「教育的基本类型」；经院式、师徒式、苏格拉底式为原著区分，课堂诊断表为蒸馏者应用
 tags: [diagnosis, socratic, classroom, teaching-type, maieutics]
 related_skills: [cangjie-m87-maieutic-questioning, cangjie-m87-authority-yielding, cangjie-m87-nine-step-loop, cangjie-m87-soul-signal-watch]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m87-maieutic-questioning, cangjie-m87-authority-yieldin
 
 ## R — 来源与文本性质警报 (Reading)
 
-**书目与编纂性质：**中文《什么是教育》并非雅斯贝尔斯生前亲自编定的一部同名教育学专著。1991年邹进译本据德文1977年版 *Was ist Erziehung? Ein Lesebuch* 翻译，书名中的“Ein Lesebuch”表明其为教育思想读本/选编；雅斯贝尔斯已于1969年去世。2021年三联书店另有童可依新译本。不同版本页码与措辞不能混用。**证据状态：**原始蒸馏MD和实际底本未取得，原文引号、章节定位与作者归属须逐项核对。解析稿中的“4.2、六.第一步至第九步、Q编号、9.1/9.2”等是蒸馏稿内部结构，不是原书章节。
+**书目与编纂性质：**德文 *Was ist Erziehung? Ein Lesebuch* 于1977年由Piper出版，388页；该书由Hermann Horn从Jaspers的著作中选文并编排，属于教育思想读本，不是Jaspers生前写成的同名教育学专著。Jaspers于1969年去世。1991年邹进译本（三联书店，178页，ISBN 7-108-00401-1）与2021年童可依译本（三联书店，194页，ISBN 9787108070753）是不同中文译本，页码与措辞不能混用；2021版所据德文版次仍待核。**证据状态：**原始蒸馏MD和具体底本未取得，原文引号、章节定位与作者归属须逐项核对。解析稿中的“4.2、六.第一步至第九步、Q编号、9.1/9.2”等是蒸馏稿内部结构，不是原书章节。
 
 > 「经院式教育仅限于'传授'知识……泯灭自己鲜活的个性；师徒式教育完全以教师为中心……学生对教师的爱戴带有绝对服从的特点；苏格拉底式教育中，教师和学生处于一个平等的地位，师生都可自由思索。」【解析稿所载短句，非逐字引文；待具体译本核验】
 
