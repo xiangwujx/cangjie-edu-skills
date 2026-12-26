@@ -10,7 +10,9 @@ related_skills: [cangjie-m103-verbal-bubble-test, cangjie-m103-disequilibrium-de
 
 # 动作先行，点睛后至：言语是标签，不是结构
 
-## R — 原文 (Reading)
+## R — 来源锚点与实验文本状态 (Reading)
+
+**版本核对：**原著为Bärbel Inhelder、Hermine Sinclair、Magali Bovet, *Learning and the Development of Cognition*（Harvard University Press, 1974；由法文*Apprentissage et structures de la connaissance*译出）。全书包括导论、八章实验研究、结论和附录；本组的“4.1、4.2、9.1、六·九步闭环、7.1论点”等均为解析稿内部编号，不是原书章节。原始蒸馏MD未在Library定位。该书报告的是日内瓦学派围绕守恒、类包含等概念的特定实验，不应将样本和任务结论扩展为所有学习、所有年龄或所有学科的普遍规律。
 
 > 「言语是结构的标签，不是结构本身。脱离操作的言语训练可产生即时正确反应，但延迟测验大幅消退；在过渡期中，简短的动作性演示（亲手倒、亲手比）即可带来稳定获得与泛化。」【原文·短句】
 
