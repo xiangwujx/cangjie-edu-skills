@@ -2,7 +2,7 @@
 name: cangjie-m99-relation-weaving
 description: |
   当你的课程/内容是"学科孤岛"、学到的东西跟生活和其它学科不发生关系，想做学科间、经验间、文化间的编织时使用。语言信号：「学的知识用不上」「各门课互相不搭」「怎么联系学生生活」「课程太孤立」「跨学科怎么设计」。适用于跨学科课程设计、项目式学习、生活化教学、内容串联；不适用于需要严格分科边界的认证考试备考。英文触发：relations / interdisciplinary weaving / connect to experience / cultural context / break subject silos / curriculum connectedness.
-source_book: 《后现代课程观》 小威廉姆·E·多尔
+source_book: William E. Doll Jr., A Post-Modern Perspective on Curriculum (Teachers College Press, 1993); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版书号另有变化）
 source_chapter: 4R章「F6 关联性：教育内部的学科关联；与文化的/宇宙的关联；反对课程孤岛」；第4节核心概念「关联性」行；第5节第四步「关联性编织」；第1节案例（文本与文化语境编织）
 tags: [relations, interdisciplinary, cultural-context, connectedness, curriculum, transfer]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-recursion-design, cangjie-m99-track-to-conversation, cangjie-m99-rigor-anchor]
