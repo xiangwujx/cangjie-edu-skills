@@ -3,7 +3,7 @@ name: cangjie-m100-second-level-divide
 description: |
   当"人人有设备/都通电了"之后你发现使用质量参差、有人用来学习有人只用来消费，想诊断接入之外的第二层鸿沟时使用。语言信号：「设备都有了怎么还不行」「有人用得好有人只会刷」「数字鸿沟解决了吗」「使用质量差在哪」。适用于数字公平评估、学习产品选型、教育信息化成效评估、算法个性化审查；不适用于尚处于接入短缺阶段的场景。英文触发：second-level digital divide / beyond access / usage skills benefits gap / digital equity / algorithmic personalization gap.
 source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实
-source_chapter: 第2节核心立论其六「数字鸿沟的双层结构：接入鸿沟之后是使用、技能与收益的鸿沟」；第4节F6鸿沟双层论；第5节真问题二；第7节具名对手（普伦斯基）；第8节认知迁移「鸿沟双层」
+source_chapter: 第2节核心立论其六「接入之后的数字不平等：技能/使用差异与结果/收益差异」；第4节F6鸿沟双层论；第5节真问题二；第7节具名对手（普伦斯基）；第8节认知迁移「鸿沟双层」
 tags: [digital-divide, equity, usage, skills, benefits, algorithmic]
 related_skills: [cangjie-m100-three-question-audit, cangjie-m100-digital-native-myth-debunk, cangjie-m100-institutional-assumption-audit, cangjie-m100-hype-cycle-positioning]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-digital-native-
 
 **版本线索：**Neil Selwyn, *Education and Technology: Key Issues and Debates*，Bloomsbury Academic，第三版2022年（ISBN 9781350145559；第一版2011、第二版2016）。第三版新增AI与大数据自动化教育章节，并扩展后数字化、个性化学习、数字劳动和可持续数字教育等内容。当前蒸馏所用中文译本/底本未确认，原始蒸馏MD未在Library定位。解析稿中的“第2节核心立论、第4节F1—F8、第5节炒作冷却法、第6节金句、第8节迁移”等均为解析稿内部编号，不是原书章节编号。四层定义、五相炒作周期、三问审计等若无原文明确列举，均应标为蒸馏者操作化。
 
-> 「接入鸿沟弥合之后，使用与收益的鸿沟才刚刚开始。」【转述·推断】
+> 「接入差异缩小后，技能、使用方式与结果收益差异仍可能持续。」【转述·推断】
 
 — 据解析文本「第6节 原文金句⑤」与「第2节核心立论其六」【转述·推断】，锚点：第2节核心立论其六、第4节F6、第5节真问题二、第8节"鸿沟双层"
 
