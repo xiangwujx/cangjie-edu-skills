@@ -17,7 +17,7 @@
 | 9 | bruner-learning-episode-design | 学习事件结构与信息密度设计 | 第3章 pp.48–51 |
 | 10 | bruner-structure-assessment | 学科结构导向的评价与考试设计 | 第2章 pp.29–30 |
 | 11 | bruner-curriculum-worthwhile-content | 课程内容价值与连续性审查 | 第3章 pp.52–54 |
-| 12 | bruner-teacher-intellectual-model | 教师作为学科榜样与思维示范者 | 第4章 pp.67–68；第6章 pp.89–90 |
+| 12 | bruner-teacher-intellectual-model | 教师作为学科榜样与思维示范者 | 第4章 pp.67–68；第6章 pp.89–91 |
 | 13 | bruner-educational-aims-curriculum-balance | 教育目标与课程平衡设计 | 第1章 pp.1–16；第5章 pp.75–80 |
 | 14 | bruner-curriculum-co-design | 学科专家与教育实践者协同编制课程 | 第1章 pp.2–3；第2章 pp.17–18；第3章 pp.47–48 |
 | 15 | bruner-curriculum-trial-revision | 课程试行、研究与迭代修订 | 全书六章，重点第2–6章 |
