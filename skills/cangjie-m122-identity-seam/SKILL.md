@@ -1,18 +1,18 @@
 ---
 name: cangjie-m122-identity-seam
 description: |
-  当青少年在"叛逆/频繁换身份"，或任何人卡在"童年给的身份"与"社会要的角色"之间，你想把它读成一次可承受的妥协而非寻找真我时使用。语言信号：「他到底是谁」「叛逆期怎么办」「找不到自己」「角色混乱」。适用于青少年工作、身份转型辅导、生涯规划、组织角色转换；不适用于需临床干预的身份解离或急性心理危机。英文触发：identity vs role confusion / identity formation / Erikson identity / who am I / adolescent identity.
+  当青少年在"叛逆/频繁换身份"，或任何人卡在"早期经验"与"社会角色期待"之间，你想把身份理解为持续整合过程，而非寻找一个预先存在的真我时使用。语言信号：「他到底是谁」「叛逆期怎么办」「找不到自己」「角色混乱」。适用于青少年工作、身份转型辅导、生涯规划、组织角色转换；不适用于需临床干预的身份解离或急性心理危机。英文触发：identity vs role confusion / identity formation / Erikson identity / who am I / adolescent identity.
 source_book: Erik H. Erikson, Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese translation:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records commonly list 440 pp.; verify against the physical copy). A distinct 1992 Chinese compilation by 罗一静等，学林出版社，ISBN 9787805107011，290 pp., has a selective contents and must not be treated as the complete 2018 translation. Related but separate work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968).
 source_chapter: 2018 Chinese edition, Chapter 6 “游戏与理智” section “同一性的出现” (contents listing p.215); Chapter 7, fifth psychosocial crisis “自我同一性对角色混乱” (p.240); Part IV, Chapters 8–11. The fuller identity theory in Identity: Youth and Crisis (1968) is a separate work and must be cited separately.
 tags: [identity, role-confusion, adolescent, compromise, seam, transition]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cangjie-m122-read-situation-four-questions, cangjie-m122-configuration-comparison]
 ---
 
-# 同一性接缝：在"童年给的"与"社会要的"之间妥协
+# 同一性接缝：在早期经验与社会期待之间持续整合
 
 ## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「同一性不是『找到自己』，而是在『童年给的』与『社会要的』两者接缝处达成的一次可承受的妥协。」【转述·推断】
+> 同一性不是找到一个预先存在的真我，而是个体在早期经验、身体成熟、社会期待、群体归属与未来承诺之间持续整合的过程。【蒸馏者概括；“接缝/妥协”是解释隐喻，不是Erikson的正式定义】
 
 — 据解析文本「第三节 模型五：同一性接缝」与「第六节 J8」【转述·推断】，锚点：第七章第五阶段「自我同一性对角色混乱」、第六节金句"同一性不是被给予的"
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cang
 
 “自我同一性”在《童年与社会》1963年第二版的“同一性的出现”与第五阶段中已有讨论；Erikson在1968年独立著作Identity: Youth and Crisis中作了更系统的展开。把identity概括为“关于我是谁的持续整合感”是解析者的工作性转述，不是本书逐字定义；它也不能被简化为童年经验与社会角色之间的一次妥协。
 
-机制是"接缝"：一边是童年给的身份与基本信任，一边是社会要的角色与期待；同一性就是在这两者之间达成一次能承受的妥协。它对抗的是"真我神话"——以为存在一个待发现的、纯粹的自我；也对抗把"叛逆"当毛病的做法——把叛逆读成"同一性关口"，不问"如何纠正"，问"他正在试验哪几种身份、哪一次试验被允许"（第三节迁移一）。
+“接缝”是本卡的解释隐喻。Erikson的同一性理论涉及早期经验、身体成熟、社会历史条件、群体归属和未来承诺的持续整合，不是一次性妥协，也不是在童年与社会之间简单折中。它反对“真我等待被发现”的单线叙事；理解青少年身份试验时，应观察其探索、承诺与社会承认，不把所有叛逆都解释为同一性危机。
 
 第五阶段涉及identity与role confusion的张力，基本力量通常概括为fidelity（忠诚/忠实）。不能把“能说出我是谁”作为单一诊断标准；身份连续性、社会承认和角色承诺需结合生活史理解。可迁移到青少年工作、生涯转型、组织角色转换。边界：同一性概念本身有历史条件——现代之前的"青少年期"并不普遍，并非所有文化都设此阶段（第七节）。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cang
 ### 案例 1：第五阶段"自我同一性对角色混乱"（第七章／第五节）
 - **问题**：青少年期的核心冲突是什么？
 - **方法论的使用**：把这一阶段列为关口——基本力量"忠诚"，基本脆弱"角色弥散"，社会的一端是"同伴与榜样"；强调同一性在接缝处形成，而非被给予。
-- **结论边界**：能否清晰表达身份只是一个观察线索，不是判断身份整合的充分标准。
+- **结论边界**：能否清晰表达身份只是观察线索之一；身份整合还涉及时间连续性、社会承认、承诺与角色试验，不能由单一问答判断。
 - **结果**：该概念成为全书影响最大的部分，后被专书展开。
 
 ### 案例 2：青少年试验身份的岗位（第三节·迁移一，分析者重建）
