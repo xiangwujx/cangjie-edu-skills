@@ -3,7 +3,7 @@ name: cangjie-m132-constraints-three-factors
 description: |
   当你要判断一项教育期待/发展目标的边界——什么受成熟限制、什么被加工容量限制、什么由文化工具定向，想超越"先天还是后天"的争论时使用。语言信号：「这是天生的还是教的」「前额叶没成熟所以没法」「文化差异还是普遍能力」「期待合不合理」。适用于教育政策制定、发展预期校准、天赋与环境之争的判断、课程边界设定；不适用于需要具体干预步骤的场景。英文触发：constraints theory / maturation constrains / experience draws / nature nurture / multiple constraints / neo-Piagetian.
 source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
-source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：1.2核心立论四·制约性理论；2.2理论革新·制约性理论；4.2核心概念精释·制约性理论；7.1论点七；9.1制约性三因观。教材原文页码尚未逐项核验。
+source_chapter: English 4th edition, Chapter 1 “Introduction,” pp.1–28, which surveys theoretical perspectives including constraint approaches. The fixed three-part classification (maturation / information-processing / sociocultural constraints) is a distiller synthesis, not a named three-factor model verified in the book.
 tags: [constraints, maturation, culture, nature-nurture, boundaries]
 related_skills: [cangjie-m132-developmental-locator, cangjie-m132-paradigm-selector, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-theory-change-lens]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m132-developmental-locator, cangjie-m132-paradigm-selec
 
 ---
 
-## A1 — 解析稿理论例示（原著页码与实证出处待核）
+## A1 — 原著理论视角与蒸馏者综合示例
 
 ### 案例 1：守恒失败的容量解释（解析稿理论例示）
 - **问题**：儿童守恒任务失败是否必然说明逻辑结构尚未形成？
