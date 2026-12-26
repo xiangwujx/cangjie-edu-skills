@@ -2,8 +2,8 @@
 name: cangjie-m68-ideological-critique
 description: |
   当你想把看似中性的词（教学、课程、纪律、教师、违纪）重新命名为政治词，揭示它背后的利益与权力、指出旧名的政治后果，从而提出新范畴时使用。语言信号：「这个词的中性说法掩盖了什么」「凭什么叫违纪不叫抵抗」「换个说法就不一样」「谁受益谁被排除」。适用于文本/政策分析、概念重构、话语分析、课程与制度批判；不适用于纯术语定义或需要维持日常稳定沟通的场合，也不以修辞替代论证。英文触发：ideological critique / reconceptualization / discourse analysis / rearticulation / critical pedagogy.
-source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 五.1表5（意识形态批判、概念重构）；三.3论点1；六.2审计（推理引擎）；四.1模型M1；表4观点采纳清单
+source_book: Cross-book synthesis: Henry A. Giroux, *Ideology, Culture, and the Process of Schooling* (1981); and *Theory and Resistance in Education* (1983; 2nd ed. Praeger, 2001, ISBN 9780897897969), Chapter 6 “Ideology, Culture, and Schooling.” The exact Chinese source translation/base edition is not specified.
+source_chapter: *Theory and Resistance in Education* (2001 2nd ed.), Chapter 6 “Ideology, Culture, and Schooling”; related analysis in *Ideology, Culture, and the Process of Schooling* (1981). The “neutral term → political term → new category” sequence is the distiller’s operationalization.
 tags: [ideological-critique, reconceptualization, discourse, critical-analysis, reframing]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-hidden-curriculum-lens, cangjie-m68-educated-hope]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-hidden-curric
 
 ## R — 原文 (Reading)
 
-> 「推理引擎是'意识形态批判＋概念重构'：把中性词（教学、课程、纪律）还原为政治词，再以新范畴（抵抗、边界、希望）重建。」【转述·推断】
+> 「意识形态批判关注知识、文化和学校制度中的权力关系；概念重构则可用于检验既有分类如何组织经验与排除其他解释。」【转述概括；非原文引句】
 
 — 据解析文本「六.2审计」与「五.1表5」【转述·推断】，锚点：三.3论点1、四.1模型M1、表5（意识形态批判/概念重构）、表4
 
@@ -20,21 +20,21 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-hidden-curric
 
 ## I — 方法论骨架 (Interpretation)
 
-意识形态批判与概念重构是吉鲁的"推理引擎"（六.2）：先用意识形态批判揭示课程与政策中未明说的价值与利益，再用概念重构把既有术语重新命名，指出旧名的政治后果，提出新范畴。具体地，就是把"教学法"重读为"文化政治"、把"违纪"重读为"抵抗"、把"教师"重读为"知识分子"（一.五层认知进阶）。
+本卡将Giroux的意识形态分析与概念重构整理为一套研究步骤。重命名必须经过证据检验：不能仅凭“违纪”“教学”等词就替换为“抵抗”“文化政治”；新范畴必须比旧范畴更能解释具体材料，并保留反例。
 
-它的机制是"以谁受益、谁被排除为检验"（五.1表5）：对任何中性术语追问它掩盖了什么利益、把什么排除在视野之外。所需材料是教材、政策文本、课堂惯例、既有术语及其假设；走向结论的路径是"指出知识政治→提出新范畴"。它对抗的是实证主义把知识当"中立信息"、把术语当"客观分类"的错觉。
+本卡建议追问术语的使用场景、默认前提、受益与排除效果；这些问题是蒸馏者的审查工具，不是每个术语都必然存在隐蔽利益。所需材料是教材、政策文本、课堂惯例、既有术语及其假设；走向结论的路径是"指出知识政治→提出新范畴"。它对抗的是实证主义把知识当"中立信息"、把术语当"客观分类"的错觉。
 
-但作者自己把"修辞大于论证"列为局限（七.1）——排比与宣言式语言容易动员，也容易掩盖逻辑跳跃。发声武器必须配论证。六.2的逻辑病征检查（概念滑移、因果倒置、循环论证、隐含前提）是对这套方法的自我约制。迁移到文本/政策分析与话语分析时，它是"把隐性权力显影、再重建范畴"的技术，但必须以证据与逻辑为缰绳，不能只靠重命名的快感。
+“修辞可能大于论证”是本卡审计者对相关论述的批评，不应写成Giroux对自己的自我评价。发声武器必须配论证。本卡增加概念滑移、因果倒置、循环论证和隐含前提检查，作为蒸馏者的论证质量控制。迁移到文本/政策分析与话语分析时，它是"把隐性权力显影、再重建范畴"的技术，但必须以证据与逻辑为缰绳，不能只靠重命名的快感。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：把"违纪"重读为"抵抗"（一.五层/表5概念重构）
+### 示例 1：检验“违纪”与“抵抗”两种分类解释
 - **问题**：学生的"违纪"标签把什么问题掩盖了。
-- **方法论的使用**：指出"违纪"这一旧名的政治后果——它把对无意义规训的能动回应病理化，再用"抵抗"重建范畴。
+- **方法论的使用**：比较“违纪”与“抵抗”两种解释，检验行为者意图、制度背景、实际后果及是否存在替代性表达；证据不足时保留原分类或标注未知。
 - **结论**：换个范畴，看到的不是纪律问题而是意义问题。
-- **结果**：新范畴要求区分抵抗与违纪，而非简单替换标签。
+- **结果**：新范畴只有在解释力优于旧分类时才可采用，不能把所有不服从都改称抵抗。
 
 ### 案例 2：方法清单的执行路径（五.1表5）
 - **问题**：意识形态批判与文化研究如何执行。
@@ -120,6 +120,6 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-hidden-curric
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（五.1表5、六.2审计、三.3论点1、四.1模型M1、表4多处佐证）／V2 ✓（可外推到政策文本分析、概念重构、话语分析）／V3 ✓（"把中性词还原为政治词"为反直觉判断，对抗中立常识）
+- **三重验证**：V1 暂缓（原标注《批判教育学》.md未在仓库分支或资料库中找到；原文逐页核验待补）／V2 ✓（可外推到政策文本分析、概念重构、话语分析）／V3 ✓（"把中性词还原为政治词"为反直觉判断，对抗中立常识）
 - **来源文件**：亨利·吉鲁《批判教育学》.md
 - **蒸馏时间**：2026-12-18
