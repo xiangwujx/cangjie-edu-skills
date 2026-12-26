@@ -2,7 +2,7 @@
 name: cangjie-m100-hype-cycle-positioning
 description: |
   当你面对一项教育技术热（慕课、AI 导师、智慧课堂），想判断它现在处于"承诺—试点—幻灭—遗忘—重启"的哪个相位，从而决定观望、捡漏还是入场时使用。语言信号：「现在入场还是再等等」「是不是过热了」「热度过了吗」「这是炒作高峰期吗」。适用于技术投资决策、政策时机判断、选课/采购时机、识别舆论周期；不适用于评估技术本身是否有效的实证研究。英文触发：hype cycle / promise pilot disillusionment / where are we in the cycle / technology buzz phase.
-source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
+source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实
 source_chapter: 第2节核心立论其三「炒作周期：承诺—试点—幻灭—被遗忘—下一代重启」；第4节F3炒作周期；第5节炒作冷却法第五步；第8节认知迁移「周期定位」
 tags: [hype-cycle, timing, buzz, disillusionment, investment, edtech]
 related_skills: [cangjie-m100-hundred-year-analogy, cangjie-m100-institutional-assumption-audit, cangjie-m100-three-question-audit, cangjie-m100-second-level-divide]
