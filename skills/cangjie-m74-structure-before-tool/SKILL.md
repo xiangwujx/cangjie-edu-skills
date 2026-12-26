@@ -112,7 +112,7 @@ related_skills: [cangjie-m74-tech-intervention-loop, cangjie-m74-dual-subject-co
 
 ### 容易混淆的邻近方法论
 
-- 与克拉克"媒体仅仅是载体"论不同：克拉克否认媒体有效，本 skill 主张媒体经结构而有效——只在"技术不直接生效"上同构。
+- 与Clark媒体论争的关系：需分别呈现Clark关于媒体与教学方法的论点，以及Kozma关于媒体特征与学习活动交互的回应；本卡的“结构中介”解释属于蒸馏者综合，不等同于任何一方原论。
 
 ---
 
