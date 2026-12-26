@@ -2,8 +2,8 @@
 name: cangjie-m87-maieutic-questioning
 description: |
   当你要引导学生/学员自己想明白，而不是把答案讲给他听，或想设计一场"提问而不告知"的探究时使用。语言信号：「怎么问才能让他自己想明白」「我一讲他就懂但不讲就不会」「别直接给答案」「精神助产」。适用于苏格拉底式教学、研学提问、教练式辅导、亲子启发；不适用于需要精确传递标准答案或安全操作规范的场景。英文触发：Socratic questioning / maieutics / ask don't tell / facilitated discovery.
-source_book: 《什么是教育》（Was ist Erziehung? Ein Lesebuch，1977选编本；邹进译1991版/童可依译2021版） 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 4.2「核心概念精释·精神助产术」；六.第三/四步「真问题点燃·精神助产」；论点三、四；7.2「核心短句」
+source_book: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*（Piper, 1977, 388 pp.; Textauswahl und Zusammenstellung von Hermann Horn，非Jaspers生前编定的同名专著）；中文《什么是教育》：邹进译，生活·读书·新知三联书店1991年版，178页，ISBN 7-108-00401-1；另有童可依译、三联书店2021年版，194页，ISBN 9787108070753。两种中文译本页码和措辞不可混用，2021版所据德文版次待进一步核实。
+source_chapter: 第2章「教育的基本类型」、第3章「直接传达与间接传达」、第7章「教育的意义与任务」及第11章「教育与语言」；“精神助产术”的提问清单为蒸馏者操作化
 tags: [socratic, questioning, facilitation, maieutics, discovery]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-authority-yielding, cangjie-m87-nine-step-loop, cangjie-m87-soul-signal-watch]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-authority-yielding, can
 
 ## R — 来源与文本性质警报 (Reading)
 
-**书目与编纂性质：**中文《什么是教育》并非雅斯贝尔斯生前亲自编定的一部同名教育学专著。1991年邹进译本据德文1977年版 *Was ist Erziehung? Ein Lesebuch* 翻译，书名中的“Ein Lesebuch”表明其为教育思想读本/选编；雅斯贝尔斯已于1969年去世。2021年三联书店另有童可依新译本。不同版本页码与措辞不能混用。**证据状态：**原始蒸馏MD和实际底本未取得，原文引号、章节定位与作者归属须逐项核对。解析稿中的“4.2、六.第一步至第九步、Q编号、9.1/9.2”等是蒸馏稿内部结构，不是原书章节。
+**书目与编纂性质：**德文 *Was ist Erziehung? Ein Lesebuch* 于1977年由Piper出版，388页；该书由Hermann Horn从Jaspers的著作中选文并编排，属于教育思想读本，不是Jaspers生前写成的同名教育学专著。Jaspers于1969年去世。1991年邹进译本（三联书店，178页，ISBN 7-108-00401-1）与2021年童可依译本（三联书店，194页，ISBN 9787108070753）是不同中文译本，页码与措辞不能混用；2021版所据德文版次仍待核。**证据状态：**原始蒸馏MD和具体底本未取得，原文引号、章节定位与作者归属须逐项核对。解析稿中的“4.2、六.第一步至第九步、Q编号、9.1/9.2”等是蒸馏稿内部结构，不是原书章节。
 
 > 「本卡借助助产术隐喻概括苏格拉底式教学取向；是否为雅斯贝尔斯逐字表述，待具体译本核验——通过持续而有目的的追问可帮助学生澄清理由与理解；“无尽提问”不应被理解为不提供知识或拒绝必要解释，促使学生从内部产生自动的力量，而非从外部施加压力；'不知'才是绝对的，师生一同向真理敞开。」【解析稿所载短句，非逐字引文；待具体译本核验】
 
