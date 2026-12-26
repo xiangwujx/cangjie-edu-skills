@@ -3,7 +3,7 @@ name: cangjie-m84-amnesia-return
 description: |
   当你无法理解孩子的行为、发现自己"想不起小时候怎么想"、或想疗愈成人自己遗失的惊奇与提问能力时使用。语言信号：「我完全不记得小时候了」「长大就忘了」「我想不起自己什么时候不再问为什么」「怎么重新像孩子一样看世界」。适用于成人自我反思、亲子共情、教育者恢复敏感性、死亡与终极之问的面对；不适用于把怀旧当逃避现实。英文触发：childhood amnesia / existential forgetting / recover childlike wonder / revisit your first questions.
 source_book: 《童年哲学》 加雷斯·B·马修斯（刘晓东译，三联书店2015年版）
-source_chapter: 4.2「童年健忘症（Childhood Amnesia as Existential Forgetting）」；6「第四步·回访Return、第五步·死亡与惊奇Face」；7.2核心短句；Q3「健忘症之问」
+source_chapter: 解析稿内部锚点（非原著章节）：4.2「童年健忘症（Childhood Amnesia as Existential Forgetting）」；6「第四步·回访Return、第五步·死亡与惊奇Face」；7.2核心短句；Q3「健忘症之问」
 tags: [childhood-amnesia, existential-forgetting, self-reflection, wonder-revisit, empathy]
 related_skills: [cangjie-m84-name-first, cangjie-m84-mutual-liberation, cangjie-m84-literature-art-lens]
 ---
@@ -32,23 +32,9 @@ related_skills: [cangjie-m84-name-first, cangjie-m84-mutual-liberation, cangjie-
 
 ---
 
-## A1 — 原著论述摘要与解析稿操作化示例 (Past Application)
+## A1 — 案例材料与来源边界 (Past Application)
 
-**案例状态：**儿童文学、艺术、成人回忆和儿童权利等原著论述须与解析稿构造的家庭、课堂和公共政策应用分开。凡“回忆复原”“命名优先”“互相解放”等模型，需明确为解析稿命名或整理，不能直接归为作者原有术语。
-
-### 案例 1：父亲读《小王子》答不上来"你记得小时候吗"（6 实操案例）
-- **问题**：8 岁女儿问父亲"爸爸，你记得你小时候吗？"父亲答不上来——他真的不记得了。
-- **方法论的使用**：教科书级的"童年健忘症"现场。父亲忍住"这有什么好想的"，回访式反问"你觉得人为什么会忘记小时候？"
-- **结论**：承认遗忘、直面追问，比用套话掩盖更接近童年哲学的核心。
-- **结果**：女儿答"因为长大以后忙着做大人，就把小孩藏起来了"；父亲在"我被解放的时刻"一栏写下"今晚她替我记得了我忘记的事"。
-
-### 案例 2：健忘症回访与双向档案（6第四、九步、9.1）
-- **问题**：如何持续对抗"存在的遗忘"而非一次性感动。
-- **方法论的使用**：每天问"孩子今天的哲学时刻"并记录；每周两栏档案——"孩子本周的哲学时刻"与"我本周被孩子解放的时刻"。
-- **结论**：遗忘症的药方是持续回访，把回访制度化。
-- **结果**：此后每月一次的家庭"夜谈"成为仪式，主题是女儿定的"我们聊聊那些没有答案的问题"——"将童年与成年间的裂缝弥补起来"的最小可行实践。
-
----
+**核验状态：**当前未取得可逐页核对的指定中文译本正文及原始蒸馏文件。为避免把解析稿构造的情景、案例或操作化示例误标为原著材料，本节暂不保留未经核验的案例。待取得底本后，逐项区分原著案例、解析稿转述和蒸馏者构造示例，再恢复本节。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
