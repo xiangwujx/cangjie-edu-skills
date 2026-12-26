@@ -2,7 +2,7 @@
 name: cangjie-m89-transitional-space
 description: |
   当你想保护孩子的游戏/幻想/依恋物、或为创意与探索保留一块"不必正确"的空间时使用。语言信号：「他就是离不开那条旧毯子」「别总纠正他玩的方式」「这有什么好幻想的」「要给他自由探索的空间吗」。适用于育儿（过渡物）、游戏与艺术教育、创意团队的心理安全区、设计"允许试错"的环境；不适用于需要精确执行的安全规程或事实纠错。英文触发：transitional space / transitional object / potential space / not-me / play and creativity.
-source_book: D. W. Winnicott, “Transitional Objects and Transitional Phenomena: A Study of the First Not-Me Possession” (1953); *Playing and Reality* (1971) for the later potential-space/play framework; related context in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_book: D. W. Winnicott, “Transitional Objects and Transitional Phenomena: A Study of the First Not-Me Possession” (1953); *Playing and Reality* (1971) for the later potential-space/play framework; related context in *The Child, the Family and the Outside World* (1964). 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 1953年论文“Transitional Objects and Transitional Phenomena”；1971年*Playing and Reality*进一步发展潜在空间与游戏理论；不得将“过渡性客体”“过渡现象”“潜在空间”混成同一概念
 tags: [transitional-space, play, creativity, intermediate-zone, psychological-safety]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
