@@ -5,7 +5,7 @@ title: 课程内容价值与连续性审查
 author: Jerome S. Bruner
 source_title: The Process of Education
 source_year: 1960
-source_chapters: ["2", "3", "5"]
+source_chapters: ["3"]
 tags: [课程内容选择, 教育价值, 知识连续性, 课程审查]
 claim_status: [原著明示, 文本概括, 操作化扩展]
 ---
