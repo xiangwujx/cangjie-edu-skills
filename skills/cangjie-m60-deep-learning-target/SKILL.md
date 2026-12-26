@@ -2,8 +2,8 @@
 name: cangjie-m60-deep-learning-target
 description: |
   当你写教学目标、评价方案或培训目标，想把目标从"记住"升级为"会用、能迁移、愿参与"时使用。语言信号：「教学目标怎么写」「怎么衡量真正理解」「目标只是记住」「从记忆到迁移」。适用于写目标、设计评价、课程大纲、培训目标；不适用于只需事实记忆的短期小测，也不适用于目标已包含迁移与参与的成熟方案。英文触发：deep learning / deeper understanding / learning objectives / transfer and participation / assessment design.
-source_book: 《剑桥学习科学手册》 R. 基思·索耶
-source_chapter: 第二节核心立论其三（深度学习目标论）；第13章「评估深层理解」；第五节五步流程②立深度学习目标；第四节核心概念表「深度学习」；第十二节终极总括
+source_book: 《剑桥学习科学手册》第2版（2014），R. Keith Sawyer主编；补充参照第1版（2006）第13章
+source_chapter: 第2版第12章“A Learning Sciences Perspective on the Design and Use of Assessment in Education”（James W. Pellegrino）、第36章“Conclusion”（R. Keith Sawyer）；第1版第13章“Assessing for Deep Understanding”（Sharon M. Carver）仅作补充来源。
 tags: [deep-learning, learning-objectives, transfer, assessment, understanding]
 related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-diagnosis, cangjie-m60-evidence-weighting, cangjie-m60-context-first-design]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 
 ## R — 原文 (Reading)
 
-> 「表层的事实记忆不是教育的目的，深度学习——理解、迁移、创造、参与实践共同体——才是。」【转述·推断】
+> 「深层理解的评价应关注学习者能否把所学用于有意义的任务。」【转述·推断】
 
 — 据解析文本「第二节 核心立论其三（深度学习目标论）」与「第四节 核心概念表·深度学习」【转述·推断】，锚点：第13章、第五节流程②、第36章结论
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 
 ## I — 方法论骨架 (Interpretation)
 
-深度学习是索耶手册的总目标：超越事实记忆的稳健理解、迁移、创造与实践参与。它要求把教学目标从"学生将知道……"改写为"学生将能用它做什么、能否在新情境迁移、是否愿意参与实践"。
+本卡把深层理解、迁移表现与实践参与整合为目标设计视角。它是对第二版多个章节的综合，不应称为Sawyer为全书规定的单一“深度学习总目标”。深层理解、迁移与参与实践共同相关，但属于不同分析维度，目标设计时应分别说明。
 
-机制是"写目标时先想测评情境"：目标是深是浅，看它能否落到可观察的迁移表现上。深度学习与布鲁姆高阶目标、中国核心素养话语相对照，但深层的判定标准跨学科不一（第四节边界界定）。它对抗的是"以知识点覆盖和事实记忆为目标"的教学惯性——手册判断：表层记忆不是教育目的，深度学习才是（第二节、第36章）。
+本卡建议写目标时同步考虑评价情境；但评价形式应与目标匹配，迁移不是所有学习目标唯一或必需的终点。深度学习与布鲁姆高阶目标、中国核心素养话语相对照，但深层的判定标准跨学科不一（第四节边界界定）。它对抗的是"以知识点覆盖和事实记忆为目标"的教学惯性——手册判断：表层记忆不是教育目的，深度学习才是（第二节、第36章）。
 
 这一改写贯彻全书：第13章专论"评估深层理解"，第五节要求"写目标时想测评情境"，第八节给普通读者的四问中"证据是哪一层的"也指向此。它可迁移到写教学目标、设计评价、课程大纲、培训目标。需注意：手册把深度学习设为"教育的正当总目标"是一价值论争点（第七节前提审计），且建构主义偏好须与认知负荷证据互相质证。
 
@@ -30,13 +30,13 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：五步闭环"写目标时想测评情境"（第五节流程②）
+### 示例 1：目标与评价情境对齐（蒸馏者操作化）
 - **问题**：目标写成"记住/了解"，无法判断深度学习是否发生。
 - **方法论的使用**：把目标从"记住"改写为"会用、能迁移、愿参与"，写目标时同步设想测评情境。
 - **结论**：目标的深度由测评情境决定。
 - **结果**：目标从知识点覆盖转向迁移表现。【转述·推断·依解析文本】
 
-### 案例 2：第13章"评估深层理解"（第三节F3·第12—13章）
+### 示例 2：深层理解评价（第二版第12章；与第一版第13章对读）
 - **问题**：评价只测事实记忆，测不出深层理解。
 - **方法论的使用**：以证据为中心设计评价，评估深层理解而非表层记忆。
 - **结论**：深层理解须有专门评价设计。
@@ -92,7 +92,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 - 目标已含迁移与参与的成熟方案——无需重写。
 - 资源与课时无法支撑迁移任务的场景（须校准前提）。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险
 
 - 把深度学习当口号——"深层"判定标准跨学科不一，须落到可评表现（第四节边界界定）。
 - 用表层评价测深层目标——目标与评价错位，深层理解测不出来（第13章）。
@@ -105,7 +105,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 
 ### 容易混淆的邻近方法论
 
-- 与布鲁姆分类学高阶目标相近，但索耶把"参与实践共同体"纳入深层，超出个体认知层级。
+- 与布鲁姆分类学高阶目标有交集；实践共同体参与是学习科学的社会维度，不宜直接作为深层理解的同义词。
 - 与中国核心素养话语对读：方向一致，但深层判定标准不同（第四节对比锚）。
 
 ---
