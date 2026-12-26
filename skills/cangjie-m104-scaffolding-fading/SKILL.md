@@ -3,7 +3,7 @@ name: cangjie-m104-scaffolding-fading
 description: |
   当你设计教学/培训支持，纠结"该给多少帮助、什么时候撤"，或发现支持太多学生不动脑、支持太少又进不去时使用。语言信号：「要不要给样例」「讲太多还是放手」「扶多久才撤架」「 Howe much guidance」。适用于备课、培训设计、挑战式任务设计、新手带教；不适用于已经能独立完成的任务（应撤离）或只需直接告知答案的场合。英文触发：scaffolding / fading / worked examples / cognitive responsibility / productive difficulty.
 source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): core ch. 19 "Research on Scaffolding" by Iris Tabak and Eleni A. Kyza, with adjacent chs. 17–18 and 20–22 by van Merriënboer & Kirschner; Dillenbourg et al.; van Gog & Rummel; Hmelo-Silver et al.; Linn et al.
-source_chapter: 3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3
 tags: [scaffolding, fading, worked-examples, cognitive-load, guidance]
 related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research]
 ---
