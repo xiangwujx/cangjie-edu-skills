@@ -2,8 +2,8 @@
 name: cangjie-m127-word-source-journey
 description: |
   当你教语言/写作/表达，学生只会照本宣科、词汇没有温度，或你想让语言学习从意义与美感而非规则开始时使用。语言信号：「先拼音还是先意义」「词没有感觉」「怎么让孩子爱上母语」「用词像背符号」。适用于母语与外语启蒙、写作教学、亲子词语对话、文案表达训练；不适用于应急的编码式扫盲或标准考试冲刺，也不否定技能训练本身。英文触发：journey to the sources of words / meaning before symbols / words with fragrance / poetic language teaching.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 2.2「理论革新·词语源头的旅行」；4.2「词语源头的旅行（Journey to the Sources of Words）」；6「心灵教育九步闭环·第六步词语旅行」；6「九步闭环实操·季娜第一篇文章」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “How we learnt to read and write” (pp.89–99), especially the journey to the source of words and the meadow “ЛУГ” exercise; Part Two “Love for our native language” (pp.243–265). The source text explicitly says that word-image integration does not exclude independent phonetic analysis.
 tags: [language, meaning-first, aesthetics, mother-tongue, writing]
 related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, cangjie-m127-study-the-child]
 ---
@@ -121,3 +121,9 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
 - **三重验证**：V1 ✓（2.2词语源头旅行、4.2释义与边界、六第六步、六季娜文章多处佐证）／V2 ✓（可外推到外语启蒙、写作与文案训练等书中未明说场景）／V3 ✓（"先意义美感后符号规则"的顺序律为反直觉判断）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
