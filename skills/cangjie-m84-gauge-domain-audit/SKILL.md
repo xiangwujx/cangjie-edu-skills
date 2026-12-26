@@ -3,7 +3,7 @@ name: cangjie-m84-gauge-domain-audit
 description: |
   当你看到"测评/量表/考试显示孩子（或某人）不行"的结论，想检查这个工具到底测的是什么、有没有把物理直觉误当哲学能力、有没有越界裁决时使用。语言信号：「数据说他不行」「测评结果表明他没有」「这题错了就是不会」「量表测出来就是这样」。适用于教育评价审查、能力误判纠正、测评设计、反驳越界推论；不适用于工具本身测的就是目标能力的正常评价。英文触发：measurement domain audit / category mistake / test measures the wrong thing / validity of assessment.
 source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
-source_chapter: 第4章「Piaget and Philosophy」与第5章「Piaget and Conservation」；“皮亚杰越界”“量表域审查”是解析稿分析标签
+source_chapter: 第4章「Piaget and Philosophy」与第5章「Piaget and Conservation」；“皮亚杰越界”“量表域审查”是解析稿分析标签；仓库原始蒸馏MD未在Library定位，当前仅核对书目与章节结构
 tags: [measurement-audit, category-mistake, assessment, domain-error, validity]
 related_skills: [cangjie-m84-no-standard-age, cangjie-m84-name-first, cangjie-m84-mutual-liberation]
 ---
