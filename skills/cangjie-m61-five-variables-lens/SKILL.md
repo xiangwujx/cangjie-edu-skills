@@ -109,7 +109,7 @@ related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-concept-change-loop
 
 ### 容易混淆的邻近方法论
 
-- 与 ADDIE 不同：ADDIE 是阶段流程，五变量是同时约束的设计条件，强调乘法而非顺序。
+- 与 ADDIE 不同：ADDIE 是阶段流程，五变量是并行检查的设计条件，不构成固定阶段顺序，也不构成经验证的乘法公式。
 
 ---
 
