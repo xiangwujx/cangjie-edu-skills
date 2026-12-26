@@ -8,7 +8,7 @@ tags: [observation, diagnosis, root-cause, environment, iteration]
 related_skills: [cangjie-m125-prepared-environment, cangjie-m125-teacher-withdrawal, cangjie-m125-control-of-error]
 ---
 
-# 观察优先八步闭环：遇到"人的问题"先诊断环境，再加码控制
+# 观察优先八步闭环：先记录事实，再判断与调整
 
 ## R — 原文 (Reading)
 
