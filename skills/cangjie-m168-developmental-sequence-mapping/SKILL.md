@@ -2,15 +2,15 @@
 name: cangjie-m168-developmental-sequence-mapping
 description: |
   当你面对孩子的成长、技能习得或用户旅程，想弄清"先发生什么、后发生什么"，而不是急着打分评级时使用。语言信号：「先会什么才会什么」「是不是落后了」「里程碑怎么排」「顺序乱了」。适用于婴幼儿发展评估、技能路径设计、用户旅程梳理、 curriculum 排序；不适用于需要绝对时限承诺的诊断，也不适用于缺乏纵向记录的场景。英文触发：developmental sequence / milestones / sequence before level / developmental map / order of acquisition.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第二章「幼稚期之意义」；第三、四章「一个儿童发展的程序（及续）」；第六章「一个儿童动作的发展」；第三节F1「发展程序框架」；第四节核心概念「发展程序（常模雏形）」；第五节「五步可复用流程」②建立程序图
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Upper volume: Chapter 2 “幼稚期之意义”; Chapters 3–4 “一个儿童发展的程序（及续）”; Chapter 6 “一个儿童动作的发展.” The 1930 reprint upper-volume printed p.147 records day 808. The 1925 first-edition end-page and exact wording “依照儿童的心理程序施教” remain unverified; do not attribute this phrase to the author without a direct page.
 tags: [developmental-sequence, milestones, curriculum-order, diagnosis, mapping]
 related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-intervention-revalidation-loop, cangjie-m168-theory-case-conclusion]
 ---
 
 # 发展程序图：从个案记录整理行为次序
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 蒸馏者总结：先整理个案中行为出现的先后，再讨论水平评价。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-interve
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著个案程序记录与蒸馏者发展图
 
 ### 案例 1：一鸣从出生至两岁余的程序记录（第三、四章）
 - **问题**：教育者凭什么说"从出生教起"而不是等孩子"懂事"？
