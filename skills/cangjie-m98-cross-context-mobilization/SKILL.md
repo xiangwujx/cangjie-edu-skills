@@ -2,7 +2,7 @@
 name: cangjie-m98-cross-context-mobilization
 description: |
   当学生"考试会做、换个情境就不会"、你想检验知识是否真的学会、或要设计"在不同场景反复调用"的学习时使用。语言信号：「一换题就不会」「会做不会用」「迁移能力」「怎么检验真学会了」。适用于教学设计、迁移能力培养、自我学习检验、培训效果评估；不适用于只需在单一场景执行的机械任务。英文触发：mobilization / transfer of learning / cross-context / over-contextualization / far transfer。
-source_book: 《学习的本质》 安德烈·焦尔当
+source_book: André Giordan, Apprendre! (Belin, 1998, ISBN 9782701124568); 中文译本《学习的本质》，杭零译，华东师范大学出版社2015年，ISBN 9787567530164
 source_chapter: 3.2「调用与迁移」；六·步骤六「设计跨情境调用」；4.2「概念五：调用/迁移」；7.1 论点五
 tags: [mobilization, transfer, cross-context, decontextualization, mastery-test]
 related_skills: [cangjie-m98-meaning-forging, cangjie-m98-prior-conception-diagnosis, cangjie-m98-cognitive-conflict-design, cangjie-m98-questioning-culture]
