@@ -2,7 +2,7 @@
 name: cangjie-m112-behavior-window
 description: |
   当对方来倾诉或冲突发生时，你不确定"该我倾听还是该我表达"，想先判断此刻是谁的问题再决定用什么沟通动作时使用。语言信号：「这是谁的问题」「我该安慰还是该说清楚」「一开口就帮倒忙」。适用于亲子、夫妻、职场沟通的入口判断；不适用于已明确该倾听或该表达的单一场景，也不替代后续具体技能。英文触发：behavior window / whose problem is this / problem ownership / who owns the problem / decide listen or express.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
 source_chapter: 一.2核心立论·立论一；四.2核心概念精释◆行为窗口；三 第一环至第六环；六 第一步窗口定诊
 tags: [diagnosis, problem-ownership, behavior-window, communication, routing]
 related_skills: [cangjie-m112-active-listening, cangjie-m112-i-message, cangjie-m112-shifting-gears]
@@ -118,6 +118,6 @@ related_skills: [cangjie-m112-active-listening, cangjie-m112-i-message, cangjie-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（一.2立论一、四.2行为窗口、三 第三/四/六环、六 第一步、七.1论点三多处佐证）／V2 ✓（可外推到夫妻、职场、自我对话）／V3 ✓（"先判断谁的问题再开口""判错则话术白费"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（一.2立论一、四.2行为窗口、三 第三/四/六环、六 第一步、七.1论点三多处佐证）／V2 ✓（可外推到夫妻、职场、自我对话）／V3 ✓（"先判断谁的问题再开口""判错则话术白费"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18
