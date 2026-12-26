@@ -2,7 +2,7 @@
 name: cangjie-m98-questioning-culture
 description: |
   当你想从"追求标准答案"转向"提出更好的问题"、想在团队/课堂中培养质疑氛围、或要判断"这个问题本身是否成立"时使用。语言信号：「标准答案」「为什么一定要这样」「先问是不是再问为什么」「答案文明」「怎么培养批判思维」。适用于课堂文化、团队复盘、创新研讨、AI时代的自我定位；不适用于需要快速执行既定流程的场合，也不用于"为质疑而质疑"的虚无讨论。英文触发：culture of questioning / question everything / answer civilization / critical stance / ask better questions。
-source_book: 《学习的本质》 安德烈·焦尔当
+source_book: André Giordan, Apprendre! (Belin, 1998, ISBN 9782701124568); 中文译本《学习的本质》，杭零译，华东师范大学出版社2015年，ISBN 9787567530164
 source_chapter: 3.3「质疑文化的建设」；1.5 层级价值「社会哲学层」；7.1 论点七；9.6「质疑者姿态」
 tags: [questioning-culture, critical-stance, problem-framing, lifelong-learning, epistemic-humility]
 related_skills: [cangjie-m98-allosteric-learning-lens, cangjie-m98-social-confrontation, cangjie-m98-cross-context-mobilization, cangjie-m98-meaning-forging]
