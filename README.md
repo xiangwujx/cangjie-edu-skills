@@ -99,7 +99,7 @@
 | m134 | 《一个称作学校的地方》 约翰·古德莱德 | m134-evaluation-depth-audit, m134-goal-focus-audit, m134-reform-root-audit, m134-sameness-alert, m134-simultaneous-renewal, m134-subject-integration-check, m134-talk-ratio-mirror |
 | m135 | 《可见的学习》 约翰·哈蒂 | m135-comparison-baseline, m135-effect-size-lens, m135-evidence-four-questions, m135-feedback-triplet, m135-resource-priority, m135-visible-learning, m135-visible-teaching |
 | m136 | 《人是如何学习的》 布兰斯福特、布朗、科金（主编） | m136-conditionalized-coding, m136-deep-knowledge-triad, m136-evidence-grading, m136-four-lens-design, m136-metacognition-loop, m136-prior-knowledge-diagnosis, m136-transfer-bridging |
-| m137 | 《普通教育学》 约翰·弗里德里希·赫尔巴特 | m137-apperception-bridge, m137-deduction-chain-audit, m137-educative-teaching, m137-four-stage-cognition, m137-interest-diagnosis, m137-near-far-goals, m137-three-means-audit |
+| m137 | 《普通教育学》（1806年初版） 约翰·弗里德里希·赫尔巴特 | m137-apperception-bridge, m137-deduction-chain-audit, m137-educative-teaching, m137-four-stage-cognition, m137-interest-diagnosis, m137-near-far-goals, m137-three-means-audit |
 | m138 | 《认知负荷理论》 约翰·斯威勒（John Sweller）等 | m138-design-review-loop, m138-element-interactivity, m138-guided-inquiry-boundary, m138-presentation-integrity, m138-scaffolding-fading, m138-three-ledgers-audit, m138-worked-example-first |
 | m139 | 《我们怎样思维》 约翰·杜威 | m139-attitude-skill-unity, m139-hypothesis-deduction, m139-inquiry-loop, m139-perplexity-first, m139-psychological-logical-bridge, m139-reflective-thinking-lens, m139-suspended-judgment |
 | m140 | 《民主主义与教育》 约翰·杜威 | m140-anti-preparationism, m140-embryonic-society-design, m140-experience-loop, m140-experience-redesign-seven-step, m140-five-question-filter, m140-miseducation-alert, m140-theory-translation |
