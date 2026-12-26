@@ -2,8 +2,8 @@
 name: cangjie-m89-good-enough-care
 description: |
   当你因"必须把孩子/学生/团队照顾到完美"而焦虑自责，或纠结"这次没做到位是不是害了他"时使用。语言信号：「我是不是做得不够好」「能不能一点错都不犯」「一出错就全盘否定自己」「要不要再补一点 / 再盯紧点」。适用于育儿焦虑、教师与管理者对"完美照顾"的执念、自我审查过重的照护者；不适用于真正的忽视、长期缺位或把"够好"当撒手不管的推卸。英文触发：good-enough mother / good-enough care / perfect parenting / graduated failure / self-blame.
-source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), Part I; the “good-enough mother” concept is also grounded in Winnicott's 1950s writings, commonly cited from 1953. 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
-source_chapter: 第一部「孩子与妈妈」；第二节「总纲与学术坐标」五句枢轴；第三节「认知迁移建构」模型一：足够好；附录B「什么叫足够好」
+source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), Part I; the “good-enough mother” concept is also grounded in Winnicott's 1950s writings, commonly cited from 1953. 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_chapter: 1964年文集第一部「孩子与妈妈」；“足够好的母亲”另核对1950年代相关论文/讲稿（常引1953年表述）；解析稿模型与附录编号不是原著章节
 tags: [good-enough, adaptation, graduated-failure, containment, caregiving]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-self-detect, cangjie-m89-reverse-the-rule, cangjie-m89-alone-in-presence]
 ---
