@@ -2,8 +2,8 @@
 name: cangjie-m89-true-false-self-detect
 description: |
   当你面对"外表很成功/很会来事，却显得空虚、没有自发的生命力"的人，或想判断一个人的顺从是适应还是真假我错位时使用。语言信号：「他什么都好就是不像自己」「太懂事让人心疼」「成功了却觉得空」「他是不是在讨好」。适用于青少年教育、职场倦怠与"外在表现良好但主观体验疏离"的诊断、亲密关系中的自我压抑、人格与创作的生命力评估；不适用于只是礼貌、社交礼仪或阶段性角色适应的正常情形。英文触发：true self false self / false self disorder / compliant persona / spontaneous gesture / successful but empty.
-source_book: D. W. Winnicott, “Ego Distortion in Terms of True and False Self” (1960), later collected in *The Maturational Processes and the Facilitating Environment* (1965); related family context in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
-source_chapter: 1960年论文“Ego Distortion in Terms of True and False Self”；后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿内部编号不是原文页码
+source_book: D. W. Winnicott, “Ego Distortion in Terms of True and False Self” (presented in 1960, published in the 1965 collection), later collected in *The Maturational Processes and the Facilitating Environment* (1965); related family context in *The Child, the Family and the Outside World* (1964). 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_chapter: 1960年报告/论文“Ego Distortion in Terms of True and False Self”（后收入1965年文集）；后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿内部编号不是原文页码
 tags: [true-self, false-self, spontaneity, compliance, vitality]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
 ---
