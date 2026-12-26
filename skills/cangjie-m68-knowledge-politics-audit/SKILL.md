@@ -2,8 +2,8 @@
 name: cangjie-m68-knowledge-politics-audit
 description: |
   当你面对一套课程、教材、培训内容或评价标准，想追问"它到底在传递谁的知识、谁的经验被静音"，而不是把它当作中立信息清单时使用。语言信号：「教材为什么选这些不选那些」「这个内容是谁的立场」「凭什么说这是标准答案」「谁被代表谁被忽略」。适用于课程审查、教材评估、干部/企业培训内容设计、公共文化项目；不适用于纯技术性知识核对或需要快速执行既定流程的场合，也不把一切选择都读成阴谋。英文触发：cultural politics / knowledge audit / whose knowledge / curriculum politics / hidden agenda.
-source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3哲学总论（论点1）；四.1模型M1文化政治分析模型；三.2表2（批判阶段）；五.3表6 S1；《抵抗的教育理论》
+source_book: Cross-book synthesis: Henry A. Giroux, *Theory and Resistance in Education* (1983; 2nd ed. Praeger, 2001, ISBN 9780897897969), especially Chapters 1, 3, and 6; *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning* (1988); and *Border Crossings: Cultural Workers and the Politics of Education* (1992). The four-part audit is the distiller’s synthesis, not one book’s formal model.
+source_chapter: Cross-book synthesis drawing on *Theory and Resistance in Education* (2001 2nd ed.), Chapters 1, 3, and 6; *Teachers as Intellectuals* (1988); and *Border Crossings* (1992). The four-part audit model (selection, identity, evaluation, exclusion) is the distiller’s synthesis.
 tags: [cultural-politics, knowledge-audit, curriculum, power, critique]
 related_skills: [cangjie-m68-hidden-curriculum-lens, cangjie-m68-ideological-critique, cangjie-m68-border-crossing-pedagogy]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-m68-hidden-curriculum-lens, cangjie-m68-ideological-cri
 
 文化政治审计把一套课程/教材从"中立知识清单"重新看成"被选择、被排序、被评价的文化"。核心动作是一个追问：**谁的知识被当作知识，谁的经验被静音**。它不是要否定知识传授，而是要把看似自然的选择还原为可追问的政治选择。
 
-它有四个要素：知识选择、身份表征、评价标准、排除项。机制是"先问谁的知识被当作知识，再问谁的经验被静音"（四.1 M1）。它对抗的是实证主义与技术理性把知识当"中立信息"的错觉——教材选谁的作品、历史怎么写、什么算"好学生"，都是选择，而选择总有受益方与被排除方。吉鲁的立场由葛兰西霸权概念支撑：支配通过文化取得同意，而非仅靠强制（三.3概念表 hegemony）。
+本卡把知识政治审计整理为四个观察维度：知识选择、身份表征、评价标准、排除项；这是蒸馏者的分析表，不是Giroux原书中已核实的正式四项模型。它对抗的是实证主义与技术理性把知识当"中立信息"的错觉——教材选材、历史叙述和评价标准都会产生分配效果；但不能预设每项选择都有单一受益方或有意排除对象，需用材料说明。吉鲁的立场由葛兰西霸权概念支撑：支配通过文化取得同意，而非仅靠强制（三.3概念表 hegemony）。
 
 关键边界：这套审计的失效处是"把一切选择都读成阴谋，陷入虚无"，误用是"以政治为名否定基础知识"（四.1 M1）。作者明确主张的是"更严格地追问什么知识、为谁"，而非取消系统知识（三.3、7.5误读一）。迁移到教材审查、课程设计、培训内容评估时，它是一件"揭示选择"的工具，不是"打倒知识"的武器。
 
@@ -30,16 +30,16 @@ related_skills: [cangjie-m68-hidden-curriculum-lens, cangjie-m68-ideological-cri
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：把"教学法"重读为"文化政治"（三.2表2/五.2）
+### 示例 1：将课程选择置于文化政治视角下分析
 - **问题**：如何拆解"教育只是教学技术"的默认前提。
 - **方法论的使用**：先批判实证主义、技术理性与"回到基础"的保守复兴，再揭示课程的选择性。
-- **结论**：教育学的本体论定位是文化政治，统摄隐藏课程、抵抗等概念。
+- **结论**：文化政治视角可帮助分析课程知识、身份与权力关系，但不能取代教学、学习和知识本身的专业分析。
 - **结果**：把课程研究推进政治哲学与文化研究的论域。
 
 ### 案例 2：三门培训场景的知识政治分析（四.2迁移场景）
 - **问题**：乡村课程、教师培训、干部/企业培训中，"什么算知识"。
-- **方法论的使用**：先问"谁的知识被当作知识"——统编教材是主流知识、本土经验是边界；只传递"正确答案"就是把学员当容器。
-- **结论**：课程若只传递单一答案，学员就是容器；让本地经验进入并改写，才是边界穿越。
+- **方法论的使用**：先问"谁的知识被当作知识"——统编教材是主流知识、本土经验是边界；若课程只允许复述预设答案，应进一步检查其是否压缩了学习者提问、解释和质疑的空间；不能仅凭讲授方式就断定学习者被当作容器。
+- **结论**：课程设计可纳入本地经验并与系统知识对话；这属于边界教育学的迁移建议，不能把它当作所有课程的唯一合法形式。
 - **结果**：给出"先审知识政治，再谈教学设计"的通用顺序。
 
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m68-hidden-curriculum-lens, cangjie-m68-ideological-cri
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.3论点1、四.1模型M1、三.2表2、五.3表6 S1、《抵抗的教育理论》多处佐证）／V2 ✓（可外推到教材审查、培训评估、公共文化项目）／V3 ✓（"课程即文化政治、非中立技术"为反直觉判断）
+- **三重验证**：V1 暂缓（原标注《批判教育学》.md未在仓库分支或资料库中找到；该卡为跨书综合，逐篇出处与页码待补）／V2 ✓（可外推到教材审查、培训评估、公共文化项目）／V3 ✓（"课程即文化政治、非中立技术"为反直觉判断）
 - **来源文件**：亨利·吉鲁《批判教育学》.md
 - **蒸馏时间**：2026-12-18
