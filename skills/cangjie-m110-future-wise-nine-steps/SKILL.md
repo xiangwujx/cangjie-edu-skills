@@ -2,7 +2,7 @@
 name: cangjie-m110-future-wise-nine-steps
 description: |
   当你要系统设计一门课程、一次研学或一轮自我学习，希望从"教什么"到"谁负责"完整闭环而非只做局部优化时使用。语言信号：「怎么系统设计一门课」「完整流程」「从教什么到怎么教」「研学怎么设计」。适用于课程设计、研学课程开发、系统自我学习；不适用于单节课微调或资源极度受限的场景。英文触发：course design framework / end-to-end learning design / nine-step loop / backward design.
-source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
+source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
 source_chapter: 六「未来智慧教学九步闭环」；六「九步闭环实操：三角函数改造」；9.2「从书本到方法论的迁移路径」
 tags: [nine-step, course-design, end-to-end, study-tour, learning-loop]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-driver-culture-handover]
@@ -129,6 +129,6 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-whole-game-design, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六九步闭环、六三角函数案例、9.2迁移路径多处佐证）／V2 ✓（可外推到研学课程开发、系统自我学习等9.2所列场景）／V3 ✓（"闭环完成处下一轮审计从今天开始""迁移测验优于单元成绩"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（六九步闭环、六三角函数案例、9.2迁移路径多处佐证）／V2 ✓（可外推到研学课程开发、系统自我学习等9.2所列场景）／V3 ✓（"闭环完成处下一轮审计从今天开始""迁移测验优于单元成绩"为反直觉判断）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
