@@ -2,7 +2,7 @@
 name: cangjie-m112-active-listening
 description: |
   当对方正被问题困住、来向你倾诉，你想先接住情绪、让他自己找到答案，而不是急着给建议或评判时使用。语言信号：「他一直说个不停我该怎么回」「我是不是该给点建议」「怎么让他自己想明白」。适用于孩子/伴侣/同事有困扰时的倾听、情绪接住、帮人自己解题；不适用于你自身困扰需要表达的场景，也不是无真诚的技巧表演。英文触发：active listening / reflective listening / listen to understand / hear them out / decode and feedback.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions. Related source: Carl Rogers’s person-centered/reflective listening tradition; Gordon adapts rather than originates the broad listening approach
 source_chapter: 四.2核心概念精释◆积极倾听；一.2立论二；三 第三环立耳；六 第三步积极倾听；四.1倾听单元
 tags: [active-listening, empathy, reflection, decoding, feedback]
 related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cangjie-m112-shifting-gears]
@@ -118,6 +118,6 @@ related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.2积极倾听、一.2立论二、三 第三环、六 第三步、七.1论点四多处佐证）／V2 ✓（可外推到夫妻、职场、朋友沟通）／V3 ✓（"目的不是给答案而是让对方自己找到""说出即疗愈"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（四.2积极倾听、一.2立论二、三 第三环、六 第三步、七.1论点四多处佐证）／V2 ✓（可外推到夫妻、职场、朋友沟通）／V3 ✓（"目的不是给答案而是让对方自己找到""说出即疗愈"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18
