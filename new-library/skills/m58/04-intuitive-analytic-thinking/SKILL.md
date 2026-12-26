@@ -12,7 +12,7 @@ claim_status: [原著明示, 文本概括, 操作化扩展]
 
 # R — Role
 
-设计既允许学习者提出快速猜想、发现问题和尝试新路径，又要求其使用分析方法检查结论的学习活动。
+设计既允许学习者提出快速猜想、发现问题和尝试新路径，又要求其使用分析方法检查结论的学习活动。本 Skill 关注直觉与分析两种认知路径如何衔接；具体启发式策略和算法的选择由 Skill bruner-heuristic-strategy-algorithm-selection 处理，教师如何反馈学生探索性错误由 Skill bruner-feedback-intuitive-errors-conjectures 处理。
 
 # I — Instructions
 
@@ -56,6 +56,7 @@ claim_status: [原著明示, 文本概括, 操作化扩展]
 - 不要把直觉等同于神秘灵感、天赋或随意猜测。
 - 不要要求学习者在每个探索步骤都立即给出完整形式证明；但最终结论必须符合该学科的证据标准。
 - 本书承认相关研究不足；不能宣称存在一套已被充分验证的直觉训练技术。
+- 不将本 Skill 扩展为启发式策略目录或教师反馈量表；前者由 Skill bruner-heuristic-strategy-algorithm-selection 处理，后者由 Skill bruner-feedback-intuitive-errors-conjectures 处理。
 
 ## Quality checks
 
