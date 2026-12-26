@@ -3,7 +3,7 @@ name: cangjie-m111-fear-diagnosis
 description: |
   当你或他人说"我不擅长数学/这个我学不会"，想判断到底是能力上限还是训练方式错配、并重建小成功经验时使用。语言信号：「我就是没天赋」「我数学恐惧」「我学不会这个」。适用于自我怀疑、数学焦虑、学习挫败、帮他人重建信心；不适用于严重焦虑需心理干预的情形，也不能据此否认个体差异。英文触发：math anxiety / fixed mindset / I'm not good at this / self-fulfilling fear / growth reframe.
 source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
-source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M7恐惧诊断模型；六.2第15章克服恐惧、第18章房间里的大象；五.3五步流程①悬置天赋标签；一.2天赋论压力
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M7恐惧诊断模型；六.2第1章关于数学恐惧与受挫的讨论、第18章房间里的大象；第15章实际标题为“Awe and Magic”，不得标作“克服恐惧”；五.3五步流程①悬置天赋标签；一.2天赋论压力
 tags: [fear, anxiety, fixed-mindset, attribution, confidence]
 related_skills: [cangjie-m111-motor-skill-practice, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m111-motor-skill-practice, cangjie-m111-official-secret
 
 > 「数学焦虑 = 天赋叙事 + 符号挫败 + 缺乏图像 → 自我封闭循环；遇到'我不擅长'先检查任务、教学、练习和反馈条件，再谨慎讨论能力差异；这是一条避免过早贴标签的启发式，不是诊断定律。」【转述·推断】
 
-— 据解析文本「四.1 M7恐惧诊断模型」与「五.3五步流程①悬置天赋标签」【转述·推断】，锚点：六.2第15章克服恐惧/第18章房间里的大象、一.2天赋论压力、六.3百米比喻
+— 据解析文本「四.1 M7恐惧诊断模型」与「五.3五步流程①悬置天赋标签」【转述·推断】，锚点：六.2第1章关于恐惧与受挫的讨论/第18章房间里的大象、一.2天赋论压力、六.3百米比喻
 
 ---
 
