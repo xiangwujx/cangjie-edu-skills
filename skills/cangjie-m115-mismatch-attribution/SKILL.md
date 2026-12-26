@@ -8,7 +8,7 @@ tags: [attribution, self-efficacy, diagnosis, learning-fit, reframe]
 related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-need-verify]
 ---
 
-# 错配归因器：把"我不行"改写成"方法不合"
+# 错配排查：先检查方法与环境，再评估知识基础和能力
 
 ## R — 原文 (Reading)
 
@@ -118,6 +118,6 @@ related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-l
 
 ## 审计信息
 
-- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到培训复盘、团队绩效、家长辅导等书中未明说的场景）／V3 ✓（"失败是试错成本而非能力判决"为反直觉判断，对抗努力万能论）
+- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到培训复盘、团队绩效、家长辅导等书中未明说的场景）／V3 ✓（“一次失败不足以判定能力，应检查方法、环境与知识基础”作为反直觉判断）
 - **来源文件**：斋藤孝《学会学习：从认知自我到高效学习》.md
 - **蒸馏时间**：2026-12-18
