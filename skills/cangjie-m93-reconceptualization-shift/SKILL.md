@@ -2,7 +2,7 @@
 name: cangjie-m93-reconceptualization-shift
 description: |
   当你发现一个议题被"怎么做、怎么开发、怎么交付"的技术话语垄断，想知道它背后是谁的理解、谁的经验时使用。语言信号：「这课该怎么上」「怎么设计/开发出来」「是不是只盯流程」「谁的经验被代表」。适用于教研转型、课程设计、论文选题升级、改革文本分析；不适用于需要立刻产出可执行方案的交付场合，也不把本 skill 当成否定技术开发的理由。英文触发：reconceptualization / from development to understanding / curriculum as text / whose knowledge.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); Chinese title is a working translation, and “Sexuality” should not be narrowed automatically to “gender”
 source_chapter: 《什么是概念重建？》（1978）；《课程理论化中的抽象和具体》（1979）；第二节论10与表2-2；第三节M4；第六节J10；第七节
 tags: [reconceptualization, curriculum-theory, Understanding, critique, paradigm-shift]
 related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-
 
 # 概念重建：把"怎么开发"改写为"如何理解"
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**本组对应William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994）。这是跨时期论文集，不是按单一方法体系写成的专著。目录原译名“自传、政治与性别”中的Sexuality不宜未经说明就缩窄为“性别”，建议采用“自传、政治与性/性意识”（工作译名）并保留英文题名。Currere四阶段方法的形成早于本论文集，须追溯Pinar与Grumet 1976年前后的原始论文/著作；本书中的重述不能取代方法首发出处。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号、五步闭环”等为内部结构，不是原著章节编号。
 
 > 「M4的操作化：把'这门课怎么上'改写为'这门课在理解什么'，再问'谁的经验被代表'。」【原文·短句】
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论文摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**个人回忆、课程改革、教师培训与组织诊断等当代应用场景若未注明原文页码，均为解析稿迁移示例。四阶段Currere、关键场景重写、三角互证、最强版本后反驳和迁移边界审计须区分原作者概念、其他学者方法与蒸馏者工具。
 
 ### 案例 1：1978年宣言《什么是概念重建？》（表1-1、表2-1）
 - **问题**：课程研究为何失去智力活力？
@@ -96,13 +100,13 @@ related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-
 - 纯行政流程审批、表格填报等只需按章执行的场合。
 - 议题尚无足够材料支撑"理解"层分析，强转会变成空谈。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 把概念重建读成"不要课程开发"——反对的是独占，不是存在（第三节四）。
 - 把政治/理解贴在文本上却无机制，沦为口号（第四节表4-2）。
 - 用术语替换冒充立场转换——"不是换一套术语，而是换一个提问的人"（第六节金句）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 立场难以证伪，"理解"本身缺乏判定标准（第二节三）。
 - 与开发传统长期对立，回应"实践需要方案"的反驳较弱（第七节表7-1）。
@@ -123,6 +127,7 @@ related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（《什么是概念重建？》1978、《课程理论化中的抽象和具体》1979、第二节论10与表2-2、第三节M4、第六节J10多处佐证）／V2 ✓（可外推到论文选题、改革文本分析、教研转型等书中未逐项展开的场景）／V3 ✓（"换提问的人而非换术语""理解是开发的前提"为反直觉判断）
+- **审计状态**：英文书目已核；原始蒸馏MD及具体论文逐篇核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（《什么是概念重建？》1978、《课程理论化中的抽象和具体》1979、第二节论10与表2-2、第三节M4、第六节J10多处佐证）／V2 ✓（可外推到论文选题、改革文本分析、教研转型等书中未逐项展开的场景）／V3 ✓（"换提问的人而非换术语""理解是开发的前提"为反直觉判断）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18
