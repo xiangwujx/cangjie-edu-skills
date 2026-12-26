@@ -2,7 +2,7 @@
 name: cangjie-m77-nonlearning-detective
 description: |
   当教学确实发生过、考试也过了，但行为没改变或一延迟就忘，或你想区分"没教好/没学好/不愿学"时使用。语言信号：「考完就忘」「课上全懂考全废」「培训没用」「会说不会做」「学没真发生」。适用于培训效果评估、教学效果验证、语言泡沫识别、学习归因；不适用于尚未发生任何教学的场合。英文触发：non-learning / learning and non-learning / verbal bubbles / delayed test / did learning occur.
-source_book: 《我们如何学习》 克努兹·伊列雷斯
+source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese editions: 《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010年，332页，ISBN 9787504146144）；2014年第2版，333页，ISBN 9787504190529；2021年版，340页，ISBN 9787519124427。实际蒸馏底本未确认。
 source_chapter: 全书副题及第9章「学习障碍」；本卡的延迟检验与三分归因是蒸馏者操作化；“4.2”“2.2”“9.1”“第六节”为解析稿内部标号
 tags: [non-learning, verification, delayed-test, behavior-change, attribution]
 related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-barrier-unblock, cangjie-m77-nine-step-design-loop, cangjie-m77-learning-type-diagnostic]
