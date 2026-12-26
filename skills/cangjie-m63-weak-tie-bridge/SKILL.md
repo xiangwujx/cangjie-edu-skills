@@ -2,7 +2,7 @@
 name: cangjie-m63-weak-tie-bridge
 description: |
   当你的圈子信息越来越同质、想跨出同温层获取新信息或在领域交界处找创新点时使用。语言信号：「圈子里都是一样的观点」「想跨领域找灵感」「怎么跳出信息茧房」。适用于研究选题、跨界创新、团队 diversity、个人网络体检；不适用于需要深度信任与高强度协作的核心任务（强连接更合适）。英文触发：weak ties / bridging social capital / cross-domain innovation / homophily / Serendipity.
-source_book: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9; first posted on eLearnspace, December 12, 2004.; weak-tie comparison additionally draws on Mark Granovetter (1973), “The Strength of Weak Ties.”
+source_book: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9; first posted on eLearnspace, December 12, 2004. Weak-tie comparison additionally draws on Mark Granovetter (1973), “The Strength of Weak Ties.”
 source_chapter: Siemens, “Networks, Small Worlds, Weak Ties,” journal pp.6–7; Granovetter (1973), “The Strength of Weak Ties,” American Journal of Sociology, 78(6), 1360–1380. The strong/weak tie division of labor and “bridge map” are distiller synthesis.
 tags: [weak-ties, bridging, innovation, cross-domain, homophily]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m63-self-org-condition-design, cangjie-m63-connectivism-boundary-guard]
@@ -30,7 +30,7 @@ Siemens第1项和第6项原则分别强调观点多样性与识别跨领域连�
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 示例 1：弱连接作为桥（Siemens原文与Granovetter外部研究）
 - **问题**：全篇多数主张缺实证，哪一条最硬？
@@ -72,16 +72,16 @@ Siemens第1项和第6项原则分别强调观点多样性与识别跨领域连�
 
 ## E — 可执行步骤 (Execution)
 
-1. **画现网**：写下解决一个真实问题时会求助的五个节点，标注强弱。
+1. **画现网**：写下解决问题时会求助的节点；五个是本卡练习建议，可按网络规模调整。
    - 完成标准：五节点可指名，且强弱两类都有。
 2. **测同温层**：检查这些节点是否集中在同一领域/立场/平台。
    - 完成标准：能说出"若去掉其中一个，其余是否高度重叠"。
    - 判停条件：若全为强连接，直接进入第4步补弱连接。
 3. **选桥目标**：挑两个与本领域相邻但不相同的领域。
    - 完成标准：每领域能指认一个关键节点（人或代表作）。
-4. **建桥**：每领域各读三篇代表作或建立一次弱联系，画"桥图"标出可互译概念。
+4. **建桥**：每领域选择若干代表性来源或建立弱联系，画“桥图”；每领域三篇是本卡练习建议，不是理论门槛。
    - 完成标准：产出至少两个"可互译概念"的配对。
-5. **维持**：把弱连接纳入定期弱互动（如每季度一次），避免只加不养。
+5. **维持**：为弱连接安排适度维护（如每季度一次；频率按关系与任务调整），避免只加不养。
    - 完成标准：桥图有"最近互动"标注。
 
 ---
