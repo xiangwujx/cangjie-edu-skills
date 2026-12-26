@@ -2,8 +2,8 @@
 name: cangjie-m90-five-step-genealogy
 description: |
   当你要完整分析一个教育制度/学校形态的历史演进，而不只是罗列年代时使用。语言信号：「这个制度怎么一步步变成今天这样」「梳理它的来龙去脉」「做个教育史分析」「它为什么会变成现在这样」。适用于教育史分析、制度演进研究、写综述或案例分析、理解某教育形态的当下成因；不适用于只需当下横断面描述或没有历史资料的情形。英文触发：educational genealogy / five-step historical analysis / institutional evolution / how did it become / history of education.
-source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_chapter: 第5节「问题与操作化」本书专属五步可复用流程；第3节「全书思维框架」；第8节实操方法论① 教育史分析
+source_book: Durkheim, *L'Évolution pédagogique en France* (1904–1905 lectures; 1938 F. Alcan, 2 vols., with Halbwachs introduction); the five-step genealogy is a distiller's reconstruction. Aron, Bourdieu/Passeron, Foucault and Ariès are separate boundary/critique sources.
+source_chapter: 解析稿第5节与第8节重构的五步教育史分析程序；这些编号不是原著讲次，五步流程不是Durkheim原文列出的固定方法
 tags: [genealogy, historical-analysis, institution, five-steps, education-history]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-social-origin-of-ideas, cangjie-m90-discipline-vs-whole, cangjie-m90-teleology-four-critiques]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m90-socialization-lens, cangjie-m90-social-origin-of-id
 
 ## R — 来源锚点与编纂状态 (Reading)
 
-**版本与文本性质：**《教育思想的演进》（L'Évolution pédagogique en France）根据涂尔干1904—1905年巴黎大学讲授的法国中等教育史课程整理，1938年由莫里斯·哈布瓦赫、马塞尔·莫斯编辑出版；李康译本有上海人民出版社2006年版（ISBN 9787208063464）、商务印书馆2016年版（ISBN 9787100117517）及2020年涂尔干文集版。原始蒸馏MD及实际底本尚未取得。解析稿中的“第2节、第3节、第8节、F1—F5、模型、实操”等为蒸馏稿内部结构，不是原著讲次编号。部分概念还来自涂尔干其他著作及后世批评，必须标明来源，不能混归本书。
+**版本与文本性质：**《教育思想的演进》（*L'Évolution pédagogique en France*）源自涂尔干1904—1905年在巴黎大学讲授的法国中等教育史课程；据哈布瓦赫1938年导言，该课程此后还曾续讲。1938年F. Alcan初版分两卷（221页、226页），第一卷附莫里斯·哈布瓦赫导言。法国国家图书馆对原版的记录列哈布瓦赫为导言作者；2024年新版简介另称哈布瓦赫与莫斯参与编辑，但原版书目未将莫斯列为共同编者，本库暂按原版书目标注。李康译本有上海人民出版社2006年版（ISBN 9787208063464）、商务印书馆2016年版（ISBN 9787100117517）及后续涂尔干文集版；不同版本页码不可混用。原始蒸馏MD及实际底本尚未取得。解析稿中的“第2节、第3节、第8节、F1—F5、模型、实操”等为蒸馏稿内部结构，不是原著讲次编号。其他概念分别来自《教育与社会学》（1922，导言作者Paul Fauconnet）、《个人主义与知识分子》（1898年文章）及后世批评，必须标明来源，不能混归《教育思想的演进》。
 
 > 「教育思想史分析程序：①定位历史阶段的社会需要→②析取该时期的教育理想→③追踪机构形态→④诊断张力→⑤评估遗产生效。」【转述·推断】
 
