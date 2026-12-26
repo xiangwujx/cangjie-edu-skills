@@ -2,8 +2,8 @@
 name: cangjie-m83-text-juxtaposition
 description: |
   当孩子说出一句让你震惊的"接不住"的话，你想让这份惊奇获得一个思想史坐标，或想重读经典、把儿童言语与哲学文本互照时使用。语言信号：「这话像哪位哲学家说的」「给孩子的问题找个出处」「孩子居然和古人想到一块」「想重读经典」。适用于亲子共读哲学、课堂引入哲学史、给孩子的惊奇定位、成人重读经典的理由；不适用于只是为了查证出处、或对孩子做过度解读的场合。英文触发：textual juxtaposition / child and philosopher / philosophy and the young child / philosophical lineage.
-source_book: 《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）
-source_chapter: 2.1「学科突破·文本对读的文体发明」；4.2「文本对读法（Textual Juxtaposition）」；6「哲学玩伴九步闭环·第五步文本对读Connect」
+source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+source_chapter: 2.1「学科突破·文本对读的文体发明」；4.2「文本对读法（Textual Juxtaposition）」；6「哲学玩伴九步闭环·第五步文本对读Connect」；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [textual-juxtaposition, philosophy-history, child-language, reread-classics, perspective-reversal]
 related_skills: [cangjie-m83-invitation-detector, cangjie-m83-probe-over-answer, cangjie-m83-underestimation-alert]
 ---
