@@ -2,7 +2,7 @@
 name: cangjie-m89-non-deprivation-handoff
 description: |
   当你负责入园、转学、住院、换岗、机构接手，担心对方（孩子/新人/学生）在新环境"从头再来、丢了原来的本事"时使用。语言信号：「一切归零重新来」「到了新地方就得守新规矩」「他以前那套没用了」「先让他适应我们的规矩」。适用于入园/入学衔接、住院与机构照护、组织交接与并购整合、转岗 onboarding；不适用于对方原有习惯本身有害、或必须彻底重建的紧急纠正场景。英文触发：non-deprivation / continuity of care / transition handoff / onboarding / don't strip achievements.
-source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), especially Part III “The Child and the Outside World”; the “non-deprivation” handoff checklist is a distiller's application. 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), especially Part III “The Child and the Outside World”; the “non-deprivation” handoff checklist is a distiller's application. 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 第三部「孩子与大千世界」；第二节「总纲」其L7（机构须不剥夺已有成就）；第三节「认知迁移建构」迁移五；第六节表6-2「J10」
 tags: [continuity, transition, handoff, institution, onboarding]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-good-enough-care, cangjie-m89-transitional-space, cangjie-m89-alone-in-presence]
