@@ -2,19 +2,19 @@
 name: cangjie-m159-monologue-respect
 description: |
   当你看到孩子或成人自言自语、大声思维、各说各话，本能想去制止、纠正"你怎么不跟别人说话"时，用这条尊重律判断该不该介入。语言信号：「不许自言自语」「别一个人嘟囔」「自言自语是不是有问题」「安静下来」。适用于幼儿教育、课堂纪律、自我学习出声思考、对"不许说话"纪律的反思；不适用于以规则秩序为硬约束或真正需要即时纠错的场合。英文触发：private speech / self-talk / monologue as thinking / don't stop self-talk / egocentric speech.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 1.4终极命题；2.4分析与应用；4.1论点一；4.2「自我中心言语」边界；六「第三步·不急于纠偏（Refrain）」；9.1「独白尊重律」；7.2核心短句
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: Chapter I, pp.13–20 (monologue and collective monologue), pp.34–43 (measurement and conclusions); Chapter II, pp.50–73 (conversation types). The recommendation to respect self-talk is a pedagogical inference, not an explicit author instruction.
 tags: [egocentric-speech, monologue, respect, self-talk, non-intervention]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop, cangjie-m159-decentering-drill]
 ---
 
 # 独白尊重律：自言自语是思维的脚手架
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「自我中心是发展的必经花园，不是待铲除的杂草。」【原文·短句】
+> 「自我中心是发展的必经花园，不是待铲除的杂草。」【蒸馏者概括】
 
-— 据解析文本「7.2 核心短句」与「9.1 独白尊重律」【原文·短句】，锚点：1.4终极命题、4.1论点一、4.2自我中心言语边界、六第三步、9.1独白尊重律
+— 据解析文本「7.2 核心短句」与「9.1 独白尊重律」【蒸馏者概括】，锚点：1.4终极命题、4.1论点一、4.2自我中心言语边界、六第三步、9.1独白尊重律
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著言语材料与解析稿示例
 
 ### 案例 1："我的火车去巴黎"（1.4 / 2.4 / 十一）
 - **问题**：孩子搭积木时自言自语"我搭了一列火车去巴黎"，旁人听不懂也不回应。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 - 需要建立基本课堂秩序、安全规则的场合——尊重不等于无规则。
 - 对方明确表示被打扰、希望停止的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把自我中心当病理或道德缺陷去铲除（1.2、4.2）。
 - 浪漫化自言自语、完全拒绝社会化引导——皮亚杰承认社会化规范最终要覆盖它。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 皮亚杰视自我中心言语为非社会性残余，维果茨基视为自我调节工具——当代共识是互补整合，非任一方全胜。
 - AI 作为"永不误解、无立场"的陪练，可能让去中心化失去对象（Q6）。
