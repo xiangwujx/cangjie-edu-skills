@@ -61,7 +61,7 @@ related_skills: [cangjie-m115-naming-method, cangjie-m115-mismatch-attribution, 
 - 「总有一天用得上 / 先学着以后再说」
 - 「报了班但没动力 / 不知道为何要学」
 - 「是需求还是喜欢 / 要不要取舍」
-- 英文：（蒸馏者构造的跨Skill迁移示例，非原著案例）need versus desire / false goal / why learn this / intrinsic motivation
+- 英文：need versus desire / false goal / why learn this / intrinsic motivation
 
 ### 与相邻 skill 的区分
 
