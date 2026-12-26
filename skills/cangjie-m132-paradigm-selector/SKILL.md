@@ -2,7 +2,7 @@
 name: cangjie-m132-paradigm-selector
 description: |
   当你面对一个认知/学习现象，多个理论各执一词（容量不足？文化缺位？朴素理论顽固？成熟未到？），想选对解释框架再决定对策时使用。语言信号：「这到底该怎么解释」「是哪个理论说得对」「用什么角度看」「归因决定怎么做」。适用于学习困难归因、教学方案选择、研究视角抉择、多理论整合判断；不适用于需要单一执行流程的场景。英文触发：paradigm selector / six perspectives / which framework explains / diagnosis before intervention / theoretical pluralism.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
 source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：1.3范式定位；2.2理论革新·六大范式；4.2核心概念精释·六大范式；9.1范式选择器；六·第二步范式定释。教材原文页码尚未逐项核验。
 tags: [paradigm, six-perspectives, explanation, theory-selection, pluralism]
 related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-theory-change-lens, cangjie-m132-constraints-three-factors, cangjie-m132-developmental-locator]
