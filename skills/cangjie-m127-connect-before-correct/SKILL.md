@@ -2,8 +2,8 @@
 name: cangjie-m127-connect-before-correct
 description: |
   当孩子（或下属、学生）做出看似违规、犯错、不可理喻的行为，你的第一反应是想斥责、纠正、立刻制止时使用。语言信号：「他怎么又这样」「先骂一顿再说」「 rule就是rule」「这孩子故意的吧」。适用于亲子冲突、课堂违纪管理、纠正性反馈、服务投诉处理；不适用于有即时安全危险、必须先制止再谈的场合，也不把理解当成纵容。英文触发：connect before correct / understand before discipline / hear the reason first / see the person before the mistake.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 2.4「现实价值·玫瑰与病中的奶奶」；4.2「完整儿童观」；6「心灵教育九步闭环·第四步自尊守护」；9.1「玫瑰三问」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “My students’ parents” (2016 English ed., pp.16–30) for family context; Part Two “Not a day without concern for others” (pp.280–287), especially the Sashko grief case and the teacher’s discreet support. The “understand before intervening” sequence is a distiller’s operationalization.
 tags: [connection, empathy, discipline, self-esteem, diagnosis]
 related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-study-the-child, cangjie-m127-five-education-lens]
 ---
@@ -121,3 +121,9 @@ related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-study-the-child, c
 - **三重验证**：V1 ✓（2.4玫瑰案例、4.2完整儿童观、六第四步、9.1玫瑰三问多处佐证）／V2 ✓（可外推到团队管理、客服投诉等书中未明说的场景）／V3 ✓（"先斥责会教会孩子恐惧与隐瞒"为反直觉判断）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
