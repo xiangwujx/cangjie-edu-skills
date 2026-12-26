@@ -2,8 +2,8 @@
 name: cangjie-m89-alone-in-presence
 description: |
   当你纠结"该不该一直陪着孩子/学生"、或发现自己的陪伴变成监视、对方无法独处时使用。语言信号：「我一走他就慌」「是不是陪得不够」「要不要时刻盯着」「他怎么不会自己待着」。适用于判断亲子/伴侣/师生关系的健康度、设计"在场但不干预"的陪伴、纠正过度陪伴或过度撤离；不适用于需要密集照护的婴儿、存在安全风险或尚未具备独处能力的情境；不得把独处要求强加给儿童。英文触发：capacity to be alone / alone in the presence of another / over-parenting / helicopter parenting / healthy relationship.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
-source_chapter: 第三节「认知迁移建构」模型五：独处能力；第三节四问之问句四；第六节表6-1「独处能力」；第六节表6-2「J7」
+source_book: D. W. Winnicott, “The Capacity to Be Alone” (1958), *International Journal of Psychoanalysis*, 39:416–420; related context in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_chapter: 1958年论文“The Capacity to Be Alone”；该文后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿内部编号不是原文页码
 tags: [solitude, presence, relationship-health, non-intrusion, autonomy]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-transitional-space, cangjie-m89-good-enough-care, cangjie-m89-true-false-self-detect]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-transitiona
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「能在另一个人的『在场』中独自待着，是关系健康标志；过度陪伴与过度撤离，同样破坏这一能力。」【转述·推断】
 
