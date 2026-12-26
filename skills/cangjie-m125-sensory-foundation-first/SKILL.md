@@ -8,7 +8,7 @@ tags: [sensory, concrete-to-abstract, manipulatives, sequencing, foundation]
 related_skills: [cangjie-m125-control-of-error, cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop]
 ---
 
-# 感官地基优先：抽象必须站在具体的肩膀上
+# 感官与动作准备：支持早期符号学习
 
 ## R — 原文 (Reading)
 
