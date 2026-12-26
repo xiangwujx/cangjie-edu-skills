@@ -1,6 +1,6 @@
 # SKILL-INDEX · 教育学
 
-- 册数 **128**，skill 总数 **895**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
+- 册数 **128**，skill 总数 **893**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
 - 命名规则：`cangjie-<册号>-<语义 slug>`；册号与书名见下表，slug 与其册号见字母索引。
 
 ## 按册索引
@@ -25,7 +25,7 @@
 | m116 | 《课程理论：课程的基础、原理与问题》 施良方 | 7 | cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five-step, cangjie-m116-definition-awareness, cangjie-m116-evaluation-mode, cangjie-m116-implementation-orientation, cangjie-m116-paradigm-positioning, cangjie-m116-three-foundation-audit |
 | m117 | 《教育目标分类学》 本杰明·塞缪尔·布卢姆 | 7 | cangjie-m117-affective-internalization, cangjie-m117-alignment-audit, cangjie-m117-behavioral-objective, cangjie-m117-cognitive-ladder, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility, cangjie-m117-verb-level-diagnosis |
 | m118 | 《教育的文化》 杰罗姆·西摩·布鲁纳 | 7 | cangjie-m118-culture-nine-step-loop, cangjie-m118-culture-toolkit-lens, cangjie-m118-folk-pedagogy-diagnosis, cangjie-m118-knowing-by-doing, cangjie-m118-narrative-lens, cangjie-m118-possibility-audit, cangjie-m118-three-time-curriculum |
-| m119 | 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰 | 7 | cangjie-m119-backward-design, cangjie-m119-big-idea-filter, cangjie-m119-essential-questions, cangjie-m119-grasps-task-designer, cangjie-m119-misconception-as-path, cangjie-m119-six-facets-audit, cangjie-m119-whereto-planning |
+| m119 | 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰 | 6 | cangjie-m119-backward-design, cangjie-m119-big-idea-filter, cangjie-m119-essential-questions, cangjie-m119-misconception-as-path, cangjie-m119-six-facets-audit, cangjie-m119-whereto-planning |
 | m120 | 《育儿脑科学：大脑发育的秘密与科学养育法》 池谷裕二 | 7 | cangjie-m120-mechanism-translator, cangjie-m120-nine-step-anxiety-loop, cangjie-m120-predictive-engine, cangjie-m120-process-feedback, cangjie-m120-three-times-imprinting, cangjie-m120-time-limited-patience, cangjie-m120-variance-bandwidth |
 | m121 | 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编） | 7 | cangjie-m121-child-image-first, cangjie-m121-documentation-trace, cangjie-m121-emergent-project, cangjie-m121-following-leadership, cangjie-m121-hundred-languages-lens, cangjie-m121-listening-four-moves, cangjie-m121-third-teacher-space |
 | m122 | 《童年与社会》 爱利克·埃里克森 | 7 | cangjie-m122-configuration-comparison, cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, cangjie-m122-identity-seam, cangjie-m122-read-situation-four-questions, cangjie-m122-zone-mode-form |
@@ -74,7 +74,7 @@
 | m165 | 《意识形态与课程》 迈克尔·W.阿普尔 | 7 | cangjie-m165-crack-resistance, cangjie-m165-curriculum-genealogy, cangjie-m165-hidden-curriculum-decode, cangjie-m165-labeling-audit, cangjie-m165-selective-tradition-lens, cangjie-m165-steelman-counterexample, cangjie-m165-technization-critique |
 | m166 | 《为思维而教》 郅庭瑾 | 7 | cangjie-m166-five-dimension-system, cangjie-m166-knowledge-base-checkup, cangjie-m166-nine-step-loop, cangjie-m166-question-reframing, cangjie-m166-teacher-first-self-check, cangjie-m166-thinking-classroom-three, cangjie-m166-thinking-ignition-point |
 | m167 | 《教育的目的》 阿尔弗雷德·诺思·怀特海 | 7 | cangjie-m167-few-but-deep, cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert-ideas-audit, cangjie-m167-interdisciplinary-integration, cangjie-m167-living-ideas-link, cangjie-m167-rhythm-three-stages, cangjie-m167-style-audit |
-| m168 | 《儿童心理之研究》 陈鹤琴 | 7 | cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-environment-enrichment, cangjie-m168-intervention-revalidation-loop, cangjie-m168-modeling-imitation-audit, cangjie-m168-nine-window-observation, cangjie-m168-theory-case-conclusion |
+| m168 | 《儿童心理之研究》 陈鹤琴 | 6 | cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-environment-enrichment, cangjie-m168-intervention-revalidation-loop, cangjie-m168-modeling-imitation-audit, cangjie-m168-theory-case-conclusion |
 | m169 | 《生活即教育》 陶行知 | 7 | cangjie-m169-good-life-standard, cangjie-m169-learning-by-doing, cangjie-m169-life-audit, cangjie-m169-lifelong-education, cangjie-m169-little-teacher, cangjie-m169-proposition-inversion, cangjie-m169-society-as-school |
 | m170 | 《多元智能》 霍华德·加德纳 | 7 | cangjie-m170-boundary-review, cangjie-m170-concept-engineering, cangjie-m170-criteria-sieve, cangjie-m170-double-dissociation, cangjie-m170-multi-entry-design, cangjie-m170-profile-not-rank, cangjie-m170-symbol-mediation |
 | m171 | 《智能的结构》 霍华德·加德纳 | 7 | cangjie-m171-combination-lens, cangjie-m171-cultural-activation, cangjie-m171-definition-reset, cangjie-m171-eight-criteria-gate, cangjie-m171-evidence-convergence, cangjie-m171-multi-channel-design, cangjie-m171-self-critique-chapter |
@@ -166,7 +166,7 @@ falsifiability-audit → m148；falsifiability-audit → m88；fear-diagnosis �
 
 ### G
 
-gauge-domain-audit → m84；gear-model → m157；genetic-audit → m160；goal-focus-audit → m134；golden-age-audit → m96；good-enough-care → m89；good-life-standard → m169；gowin-vee-dissection → m130；gradual-reform-path → m71；grasps-task-designer → m119；great-conversation → m96；growth-audit → m141；guided-discovery → m58；guided-fading → m59；guided-inquiry-boundary → m138
+gauge-domain-audit → m84；gear-model → m157；genetic-audit → m160；goal-focus-audit → m134；golden-age-audit → m96；good-enough-care → m89；good-life-standard → m169；gowin-vee-dissection → m130；gradual-reform-path → m71；great-conversation → m96；growth-audit → m141；guided-discovery → m58；guided-fading → m59；guided-inquiry-boundary → m138
 
 ### H
 
@@ -194,7 +194,7 @@ maieutic-questioning → m87；mastery-three-conditions → m154；maturity-trai
 
 ### N
 
-naive-practice-detector → m97；name-first → m84；naming-method → m115；narrative-imagination → m126；narrative-lens → m118；natural-consequence → m164；natural-logical-consequences → m180；near-far-goals → m137；need-verify → m115；needs-distinction → m78；negative-education → m158；network-lens → m63；neuromyth-detection → m147；neuronal-recycling → m147；nine-events-checklist → m149；nine-events-engine → m150；nine-step-anxiety-loop → m120；nine-step-creative-loop → m183；nine-step-design-loop → m77；nine-step-listening-loop → m159；nine-step-loop → m103；nine-step-loop → m166；nine-step-loop → m87；nine-window-observation → m168；no-lose-method → m112；no-standard-age → m84；non-anxious-presence → m92；non-deprivation-handoff → m89；non-evaluative-observation → m73；nonlearning-detective → m77；novel-appropriate-test → m172；novelty-automatization → m148；nuts-stressors → m92
+naive-practice-detector → m97；name-first → m84；naming-method → m115；narrative-imagination → m126；narrative-lens → m118；natural-consequence → m164；natural-logical-consequences → m180；near-far-goals → m137；need-verify → m115；needs-distinction → m78；negative-education → m158；network-lens → m63；neuromyth-detection → m147；neuronal-recycling → m147；nine-events-checklist → m149；nine-events-engine → m150；nine-step-anxiety-loop → m120；nine-step-creative-loop → m183；nine-step-design-loop → m77；nine-step-listening-loop → m159；nine-step-loop → m103；nine-step-loop → m166；nine-step-loop → m87；no-lose-method → m112；no-standard-age → m84；non-anxious-presence → m92；non-deprivation-handoff → m89；non-evaluative-observation → m73；nonlearning-detective → m77；novel-appropriate-test → m172；novelty-automatization → m148；nuts-stressors → m92
 
 ### O
 
