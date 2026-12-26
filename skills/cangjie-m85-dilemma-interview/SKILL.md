@@ -2,7 +2,7 @@
 name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
-source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232.
+source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232; Kohlberg (1968), “The Child as a Moral Philosopher”; Kohlberg (1975), “Moral Education for a Society in Moral Transition.”
 source_chapter: Kohlberg (1984), moral-stage theory and interview discussion; Colby & Kohlberg (1987), Standard Issue Scoring Manual. Old chapter labels refer to the distillation manuscript.
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue, cangjie-m85-reversibility-test]
@@ -103,7 +103,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue
 ### 外部批评与适用边界（非作者自述）
 
 - 两难故事生态效度有限：日常道德判断比抽象两难更情境化。
-- 早期样本全为男性，语言与社会赞许偏差影响评分。
+- Kohlberg最初的纵向样本以男孩/男性为对象，不能代表所有后续MJI研究样本；性别外推须逐项核对。语言、访谈情境与社会赞许也可能影响回答。
 
 ### 容易混淆的邻近方法论
 
