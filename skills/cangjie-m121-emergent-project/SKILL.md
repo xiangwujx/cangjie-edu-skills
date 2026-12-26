@@ -2,8 +2,8 @@
 name: cangjie-m121-emergent-project
 description: |
   当你想做一门"没有预设教案"的课、一个从参与者兴趣出发的项目或探究，却担心它流于随意时使用。语言信号：「课怎么生成」「没有教案会不会乱」「跟着兴趣走」「项目怎么展开」「生成课程」。适用于项目化学习、生成课程、创新工作坊、探究式教学；不适用于目标固定、须按标准流程交付的培训与合规训练。英文触发：progettazione / emergent curriculum / project approach / negotiated curriculum / inquiry-based.
-source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
-source_chapter: 第9章「教师的基本角色」；第14章「基于设计、档案记录和交谈的协商性学习」；第四节「方案活动（progettazione）」概念表；第五节「真问题二」
+source_book: Carolyn Edwards, Lella Gandini & George Forman (eds.), The Hundred Languages of Children: The Reggio Emilia Experience in Transformation, 3rd ed. (Praeger, 2012); Chapter 9 by Carolyn Edwards; Chapter 14 by George Forman & Brenda Fyfe
+source_chapter: Chapter 9 “Teacher and Learner, Partner and Guide: The Role of the Teacher” (Edwards, pp.147–172); Chapter 14 “Negotiated Learning through Design, Documentation, and Discourse” (Forman & Fyfe, pp.247–272); progettazione is a Reggio practice concept, not a fixed author-authored step sequence
 tags: [progettazione, emergent, project, inquiry, curriculum, negotiation]
 related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-trace, cangjie-m121-third-teacher-space, cangjie-m121-following-leadership]
 ---
@@ -12,27 +12,27 @@ related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-t
 
 ## R — 原文 (Reading)
 
-> 「课程作为师生共同展开的项目探究：起于儿童兴趣，经假设、调查、表征、修正而展开，无预设教案。」【原文·概念表转述】
+> Reggio project work can develop through observation, hypotheses, investigation, representation and revision; this is a synthesis of the approach, not a verbatim definition or a claim that teachers do no planning.
 
-— 据解析文本「第四节 核心概念·方案活动（progettazione）」与「第五节 真问题二」【转述·推断】，锚点：第9章教师的基本角色、第14章协商性学习、第四节概念表、第五节真问题二
+— 依据第三版Chapter 9（Edwards）与Chapter 14（Forman & Fyfe）；原始蒸馏MD未定位，内部节号和案例映射待核。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-方案活动（progettazione）是瑞吉欧课程的核心：课程不是预先写就的教案，而是师生共同展开的项目探究——起于儿童兴趣，经假设、调查、表征、修正而展开（第四节概念表）。教师以"伙伴与指导者"身份追随儿童的兴趣，其职责是提供丰富材料与关系，让儿童的"理论"在探究中自我展开（第五节真问题一）。
+方案活动（progettazione）强调教师、儿童和环境围绕真实问题持续设计、观察、讨论与调整。课程计划可以存在，但应保持可修订；项目起点可来自儿童兴趣，也需要教师的学科知识、课程目标、材料准备和社会文化情境共同参与。
 
-它最容易被误解成"随便玩"。书中专门设问："没有教案的教学如何不流于随意？"答案是：以方案活动与档案记录替代教案——教学是"为不确定性的准备"：教师预作材料与问题的准备，而非流程的准备；档案记录使每一次教学决策有据可循、可回访、可协商（第五节真问题二）。因此它的专业要求远高于教案教学，失效模式恰是"只有方案、没有教学"。
+这种做法容易被误解为“随便玩”或“完全没有计划”。较准确的理解是：教师不把全部过程和答案预先封闭，而是准备材料、问题与支持条件，并根据儿童的行动、记录和讨论调整下一步。档案记录支持教师解释与协商，但不能替代教师的教学责任和课程判断。
 
-机制是"兴趣起点—假设—调查—表征—修正"的循环，靠倾听（第13章）、纪录（第12—15章）与协商（第14章）三根支柱维持方向。它对抗的是"教师预设流程、儿童执行流程"的灌输惯性。可迁移到PBL、生成课程、创新工作坊：先找到真实的兴趣起点，准备好材料与好问题，再让过程自己长出来。
+本卡将方案活动整理为“观察兴趣—形成问题—提出假设—调查与表征—协商修订”的工作循环。它是对多章内容的操作化，不是所有项目都必须遵循的固定流程；儿童兴趣还须与课程目标、教师专业判断和可用资源协商。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节与应用示例（案例归属待核）
 
 ### 案例 1：项目活动中的概念建构（第五节·真问题一）
 - **问题**：儿童的潜能究竟有多大，教育该追随还是引导？
-- **方法论的使用**：全书答——潜能远大于成人想象，以追随为主、引导为辅；观察儿童在项目活动中的概念建构深度，追踪"儿童发起的活动"与"教师预设的活动"中儿童投入的对比。
+- **方法论的使用**：结合教师角色与协商性学习章节，观察儿童发起的问题，同时检查教师如何提供材料、提出问题、补充知识并调整项目方向；不能将其简化为“追随为主、引导为辅”的固定比例。
 - **结论**：追随不是放任；放任与引导的比例须依情境校准。
 - **结果**："追随儿童"被误读为"放任儿童"时，诗的解放性即告反转（威利斯等人的研究）。
 
@@ -40,7 +40,7 @@ related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-t
 - **问题**：无教案教学如何不流于随意？
 - **方法论的使用**：教师预作材料与问题的准备而非流程准备；用档案记录让教学决策可回访、可协商；分析优质项目纪录中教师决策的轨迹。
 - **结论**：方案教学对教师专业素养要求极高。
-- **结果**：在师幼比大、教师流动性高的园所，"无教案即无质量"——失效模式是"只有方案、没有教学"。
+- **结果**：项目质量依赖教师专业判断、协作时间和记录条件；不能从本案例推导“无教案即无质量”的普遍因果结论。
 
 ---
 
@@ -70,8 +70,8 @@ related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-t
 
 ## E — 可执行步骤 (Execution)
 
-1. **找兴趣起点**：观察并记录参与者反复回到的话题、动作与问题，不预设主题。
-   - 完成标准：起点来自真实观察，而非成人拍脑袋。
+1. **观察兴趣与课程目标**：记录儿童反复回到的话题、动作和问题，同时核对课程目标、学科内容和情境资源。
+   - 完成标准：说明兴趣起点来自哪些观察，并说明它与课程目标如何连接。
 2. **准备而非编排**：备好开放性材料与 2—3 个好问题，不写死流程。
    - 完成标准：产出"材料清单 + 问题清单"，无逐步脚本。
 3. **假设—调查循环**：让参与者提出假设并用材料、实验、表征去调查。
@@ -92,13 +92,13 @@ related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-t
 - 师幼比大、教师流动性高、无纪录支撑的环境（真问题二明确的高失效区）。
 - 时间极短、只需一次性传授既定结论的场合。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - "瑞吉欧没有课程，随便玩"——误；progettazione 以儿童兴趣为起点，但经教学协同与档案记录严密展开（第七节纠偏二）。
 - "只有方案、没有教学"——方案教学的典型失效模式（第五节真问题二）。
 - 完全追随导致课程覆盖与入学准备风险——比例须依情境校准（第五节真问题一）。
 
-### 作者的盲点 / 时代局限
+### 证据边界与外部批评（分析者评注）
 
 - 方案活动依赖教师高水平即时判断，是全书"最难迁移者"（第四节概念表边界）。
 - 全书终未给出可复制的"瑞吉欧教学法"定义，progettazione 是情境性的（第三节论证结构审计）。
@@ -119,6 +119,11 @@ related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-t
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第9、14章、第四节概念表、第五节真问题一/二多处佐证）／V2 ✓（可外推到PBL、创新工作坊、生成课程等书中提示的场景）／V3 ✓（"为不确定性的准备""无教案即无质量"为反直觉判断）
-- **来源文件**：洛利斯·马拉古齐《儿童的一百种语言》.md
+- **来源核验状态**：第三版Chapter 9和Chapter 14的章节作者与页码已核；方案活动流程为蒸馏者综合，不能将其表述为“无计划”或作者命名的固定步骤。原始蒸馏MD、中文译本和逐字引文未定位。本卡状态为“修改/待核”，不验收通过。
+- **来源文件**：原始蒸馏MD未在资料库定位；原著书目与分章作者见source_book/source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m121专项审计复核
+- 已核对第三版Chapter 9（Carolyn Edwards）与Chapter 14（George Forman、Brenda Fyfe）的章节作者和页码；方案活动不是“无计划教学”，而是持续设计、观察、协商与修订。
+- 原始蒸馏MD与中文译本/印次未定位；内部节号、原文逐字引文和具体案例对应待核。本卡状态为“修改/待核”，不验收通过。
