@@ -1,14 +1,14 @@
 ---
 name: cangjie-m90-discipline-vs-whole
 description: |
-  当你要判断一个教育方案/学校文化偏"纪律规训"还是偏"全人成长"，或想在这两极之间找平衡时使用。语言信号：「管得太严还是太松」「要纪律还是要个性」「这学校是规训还是育人」「两种方法哪个对」。适用于德育方案评估、学校文化诊断、课程与管理制度设计、比较不同教育传统；不适用于纯粹的事务管理或两极都不适用的中性情境。英文触发：discipline vs whole person / strict vs holistic education / school culture /规训 vs 全人.
+  当你要判断一个教育方案/学校文化偏"纪律规训"还是偏"全人成长"，或想在这两极之间找平衡时使用。语言信号：「管得太严还是太松」「要组织纪律还是要知识与人格的广度」「这学校是规训还是育人」「两种方法哪个对」。适用于德育方案评估、学校文化诊断、课程与管理制度设计、比较不同教育传统；不适用于纯粹的事务管理或两极都不适用的中性情境。英文触发：discipline vs humanist breadth / Jesuit education vs Renaissance humanism / school culture /规训 vs 全人.
 source_book: Durkheim, *L'Évolution pédagogique en France* (1904–1905 lectures; 1938 F. Alcan, 2 vols., with Maurice Halbwachs's introduction); Foucault, *Surveiller et punir* (1975) is a separate critical lens, not a response authored within Durkheim's book.
-source_chapter: 正文第二部分第I—III章（Rabelais的百科全书派与Erasmus的人文主义）及第V—VII章（耶稣会教育）；“纪律—全人”轴为蒸馏者分析模型
+source_chapter: 正文第二部分第I—III章（Rabelais的百科全书派与Erasmus的人文主义）及第V—VII章（耶稣会教育）；“纪律—人文广度”轴为蒸馏者分析模型
 tags: [discipline, whole-person, school-culture, tension, balance]
 related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-educate-for-person, cangjie-m90-teleology-four-critiques, cangjie-m90-socialization-lens]
 ---
 
-# 纪律—全人张力：审教育方案的重心落在哪一极
+# 纪律—人文广度张力：比较教育取向的组织重心
 
 ## R — 来源锚点与编纂状态 (Reading)
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-educate-for-person
 
 ## I — 方法论骨架 (Interpretation)
 
-涂尔干在本书中分析耶稣会教育的组织方式，并在同一部分讨论Rabelais的百科全书派与Erasmus的人文主义。Port-Royal不属于本书正文案例；它只在Halbwachs导言列举的另一门未收入本书的波尔多课程中出现。本卡将这些历史差异整理为“纪律—全人”分析轴，是蒸馏者的比较模型，不能称为涂尔干提出的永恒两极；波尔罗亚尔（非本书正文案例）也不能简单等同于现代全人教育。他没简单判谁对谁错，而是把它们读作"两种社会策略的对抗"——两种教育重心对应两种不同的社会整合方式。
+涂尔干在本书中分析耶稣会教育的组织方式，并在同一部分讨论Rabelais的百科全书派与Erasmus的人文主义。Port-Royal不属于本书正文案例；它只在Halbwachs导言列举的另一门未收入本书的波尔多课程中出现。本卡将这些历史差异整理为“纪律—全人”分析轴，是蒸馏者的比较模型，不能称为涂尔干提出的永恒两极；Port-Royal（仅见于另一门未收入本书的课程）（非本书正文案例）也不能简单等同于现代全人教育。他没简单判谁对谁错，而是把它们读作"两种社会策略的对抗"——两种教育重心对应两种不同的社会整合方式。
 
 机制是"两极诊断"：把任意一个教育方案放到"纪律—全人"这条轴上定位它的重心。它对抗的是"非此即彼"的常识——要么严管出成绩、要么放任育个性。本卡可比较不同教育组织的纪律、亲密、知识和社会化功能；各自效果与代价须根据历史材料具体分析，不作预设的单向判断。
 
@@ -98,7 +98,7 @@ related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-educate-for-person
 ### 作者在书中警告的失败模式
 
 - 整合读法遮蔽权力：涂尔干在纪律中看见整合，福柯看见规训—— integrate 面遮蔽了权力分析。
-- 波尔罗亚尔式全人的阶级前提未审（温情可能是阶级位置的再生产）。
+- Port-Royal不属于本书正文；若外部引用，须另找波尔多课程原始讲稿并独立核验。
 
 ### 作者的盲点 / 时代局限
 
