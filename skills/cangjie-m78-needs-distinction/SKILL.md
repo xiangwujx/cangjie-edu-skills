@@ -69,7 +69,7 @@ related_skills: [cangjie-m78-caring-relation, cangjie-m78-inversion-method, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m78-caring-relation` 的区别：关怀关系查四环节是否完成，本 skill 查"需要由谁定义"这一权力问题。
+- 与 `cangjie-m78-caring-relation` 的区别：关怀关系查三项判据是否具备，本 skill 查"需要由谁定义"这一权力问题。
 - 与 `cangjie-m78-inversion-method` 的区别：倒置法是从家庭外推社会的大方向，本 skill 是外推时"以表达需要为起点"的具体支点。
 
 ---
