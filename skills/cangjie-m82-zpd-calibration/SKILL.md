@@ -1,7 +1,7 @@
 ---
 name: cangjie-m82-zpd-calibration
 description: |
-  当你想把"跳一跳够得着""分组合作"这类模糊说法，变成一个可测、可撤、可复现的教学区间时使用。语言信号：「这题对他太难还是刚好」「分组就行了吧」「合作完怎么还是不会」。适用于难度设定、合作学习设计、帮扶撤援、培训梯度安排；不适用于只追求一次性答案或没有后续独立复测的场合。英文触发：zone of proximal development / ZPD measurement / assisted performance / fading help.
+  当你想把"跳一跳够得着""分组合作"这类模糊说法，变成一个可观察、可调整、可复核的教学判断时使用。语言信号：「这题对他太难还是刚好」「分组就行了吧」「合作完怎么还是不会」。适用于难度设定、合作学习设计、帮扶撤援、培训梯度安排；不适用于只追求一次性答案或没有后续独立复测的场合。英文触发：zone of proximal development / ZPD assessment / assisted performance / fading help.
 source_book: *Mind in Society: The Development of Higher Psychological Processes*（L. S. Vygotsky；Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编；Harvard University Press, 1978, xi+159 pp., ISBN 9780674576292）；中文《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。该书为编者选编与组织的论文选集，不是维果茨基按单一书稿写成的完整专著。
 source_chapter: 第6章「学习与发展之间的相互作用」；解析稿原始文件名写作“社会中的心理 LY.md”，与正式中文书名“社会中的心智”不一致，原文件未在Library定位；第三节「模型三：最近发展区/迁移一」；第四节三「弱点二：概念的测量缺口」；第五节「教-1」；第六节 J5/J7、误用表；第六节金句「今天在合作中能做到的，明天就能独立做到」
 tags: [zpd, calibration, assessment, assisted-performance, measurement]
@@ -40,7 +40,7 @@ related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-mediation-bo
 - **问题**：研学变成"看热闹"，儿童说不清到底看了什么。
 - **方法论的使用**：把"参观—听讲"改为"任务—工具—符号"结构：给每组一张观察记录卡（符号中介），带队者先示范填一格（合作水平），再让儿童独立填（独立水平）；两张水平之间的差就是可教区间。
 - **结论**：记录卡替儿童"记住该看什么"，把看热闹转为看得见差异。
-- **结果**：表3-2 给出可测指标——"示范前后正确率差"。
+- **结果**：表3-2 给出可观察指标——"示范前后正确率差"。
 
 ### 案例 2：合作塌陷为代做的边界（3.4 边界一；6.3 误用表）
 - **问题**：分组后成绩未提高，或合作中"完成了"但独立仍不会。
@@ -57,7 +57,7 @@ related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-mediation-bo
 1. 判断某任务对某学生是太难、太易还是刚好。
 2. 设计合作学习，但担心变成"强者代做、弱者旁观"。
 3. 帮扶/教练/带教后，想知道何时可以撤掉支持。
-4. 把"跳一跳够得着"这类口号改造成可测的区间。
+4. 把"跳一跳够得着"这类口号改造成可观察的区间。
 5. 培训梯度安排，想定出"示范—半做—独做"的刻度。
 
 ### 语言信号（出现这些就应激活）
