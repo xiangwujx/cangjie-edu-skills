@@ -2,15 +2,15 @@
 name: cangjie-m122-configuration-comparison
 description: |
   当你想比较两个文化、团队或组织，却不想落入"谁更先进/谁更好"的优劣判断，而是看各自的要素如何互相配合时使用。语言信号：「哪个更好」「两种做法怎么比」「为什么他们那样我们这样」「别评判对错」。适用于跨文化理解、组织诊断、家校沟通、制度比较研究；不适用于需要明确择优决策或紧急纠错的场景。英文触发：configuration comparison / compare don't rank / cultural configuration / patterning.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第三章「大草原上的猎人（苏族）」；第四章「鲑鱼河畔的渔民（尤洛克）」；第三节「模型三：配置比较」；第七节「边界三」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: 2018 Chinese edition, Part II: Chapter 3 “大草原上的猎人” (pp.93–144) and Chapter 4 “鲑鱼河畔的渔民” (pp.145–167; comparative summary p.160). These correspond to Chapters 3–4 of the 1963 revised second edition. The exact English-edition page mapping has not been checked.
 tags: [configuration, comparison, culture, pattern, no-ranking, institutions]
 related_skills: [cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, cangjie-m122-read-situation-four-questions, cangjie-m122-crisis-reframe]
 ---
 
 # 配置比较：比配置，不比优劣
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「比较文化时，不比『好坏』，比『配置』：育儿方式、家庭结构、财富观念、信仰体系如何互相配合。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著文化案例与蒸馏者迁移示例
 
 ### 案例 1：苏族与尤洛克对照（第三、四章）
 - **问题**：不同社会如何把制度写进儿童的身体节律？
@@ -92,13 +92,13 @@ related_skills: [cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, c
 - 涉及严重不公或伤害，需要价值判断与干预。
 - 信息严重不足，无法填写四栏。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把配置当"文化类型"标签，用一个词概括一个社会（第六节误用表）。
 - 把配置本质化——人类学批评部落材料二手、配置被固化（第七节反驳）。
 - 假定社会整合一致，忽略内部冲突配置（第五节隐藏前提一）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 部落材料来自他人田野与既有文献，非埃里克森本人长期田野（第四节弱点二）。
 - 后殖民批评指出配置描述易受原研究者框架影响（第七节反驳）。
