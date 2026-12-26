@@ -2,19 +2,19 @@
 name: cangjie-m137-three-means-audit
 description: |
   当一个组织/课堂里制度、业务、文化三种手段互相越位，出现"有秩序无灵魂""为纪律而纪律"或制度替代文化时，想诊断三者分工是否失衡时使用。语言信号：「制度很完备但没灵魂」「为考核而考核」「管理压过了业务」「文化空洞」「谁在越界」。适用于组织诊断、制度设计、课堂管理、企业文化建设；不适用于单一手段的局部优化或纯个人时间管理。英文触发：three-means audit / management-instruction-discipline / boundary audit / institutional overreach.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 4.2核心概念的学术式释义与边界（管理—教学—训育三手段）；7.1核心论点6；9.2思维模型；9.4案例分析
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Book I, Chapter I “Regierung der Kinder”; Book II, Chapter IV “Unterricht”; Book III, Chapter V “Zucht.” These are separate original locations for government, instruction and discipline; the corporate-management analogy and contemporary critical-pedagogy comparison are distiller extensions.
 tags: [organization, boundary-audit, governance, culture, role-separation]
 related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-educative-teaching, cangjie-m137-near-far-goals, cangjie-m137-four-stage-cognition]
 ---
 
 # 三手段越界审计：管理—教学—训育各安其位
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「管理以强制维持秩序（教育的前条件），教学扩展思想范围（教育的中心），训育养成性格（教育的完成）；三者分工协作、不可混同。」【原文】
+> 「管理以强制维持秩序（教育的前条件），教学扩展思想范围（教育的中心），训育养成性格（教育的完成）；三者分工协作、不可混同。」【原文转述】
 
-— 据解析文本「7.1 七条最底层核心论点」与「4.2 三手段释义」【原文】，锚点：4.2三手段边界、7.1论点6、7.2短句7、9.2三手段分工、9.4案例2
+— 据解析文本「7.1 七条最底层核心论点」与「4.2 三手段释义」【原文转述】，锚点：4.2三手段边界、7.1论点6、7.2短句7、9.2三手段分工、9.4案例2
 
 ---
 
