@@ -3,7 +3,7 @@ name: cangjie-m67-concept-vs-performance
 description: |
   当你面对一场"是不是真的会/懂"的争论——比如"是不懂还是没发挥好""是能力没到还是任务设计有问题""不同研究结论矛盾如何整合"，需要把争论改写成可测量、可比较的问题时使用。语言信号：「是真不懂还是没发挥好」「结论互相矛盾怎么整合」「先测什么再谈教」「任务效度靠谱吗」。适用于研究设计、诊断性评估、元分析式整合、政策争论澄清；不适用于只需执行既定流程或一次性判断的场合。英文触发：concept vs performance / task validity / meta-analysis / operationalize debate / measurement-first.
 source_book: Henry M. Wellman, *Making Minds: How Theory of Mind Develops* (Oxford University Press, 2014; print ISBN 9780199334919; online ISBN 9780190207472). Chinese working title in this library:《构建心智》.
-source_chapter: Chapters 1–2, 5–7 (2014 publisher contents). The five-step closure is the distiller’s synthesis. The 2001 false-belief meta-analysis is an external article, not a chapter-specific method in the book.
+source_chapter: Chapters 1–2, 5–7 (2014 publisher contents). The six-step checklist is the distiller’s synthesis. The 2001 false-belief meta-analysis is an external article, not a chapter-specific method in the book.
 tags: [diagnosis, task-validity, meta-analysis, operationalization, measurement-first]
 related_skills: [cangjie-m67-theory-theory-lens, cangjie-m67-theory-of-mind-window, cangjie-m67-five-task-scale]
 ---
