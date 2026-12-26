@@ -2,7 +2,7 @@
 name: cangjie-m99-rigor-anchor
 description: |
   当你开放了课堂/讨论/共创，担心"怎么都行"、解释泛滥、没有标准、质量失控，想既保持开放又不流于任意时使用。语言信号：「开放是不是就没标准了」「怎么都行」「讨论跑偏了」「怎么防止空谈」「开放性怎么验收」。适用于研讨课、开放性问题教学、共创工作坊、评价开放性成果；不适用于标准答案明确、需刚性验收的场合。英文触发：rigor without rigidity / openness is not arbitrariness / anchor open inquiry / standards in open conversation / rigor redefined.
-source_book: 《后现代课程观》 小威廉姆·E·多尔
+source_book: William E. Doll Jr., A Post-Modern Perspective on Curriculum (Teachers College Press, 1993); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版书号另有变化）
 source_chapter: 4R章「F7 严密性：自组织中的严谨，开放不等于任意」；第4节核心概念「严密性」行（本书最弱一环）；第5节第五步「严密性锚定」；第6节金句⑦；第1节案例（文本与共同体双重检验）
 tags: [rigor, openness, standards, validation, community, curriculum]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-recursion-design, cangjie-m99-self-organization-boundary]
