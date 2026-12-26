@@ -2,8 +2,8 @@
 name: cangjie-m111-writing-as-thinking
 description: |
   当你有一个模糊的直觉、写不出来或讲不清，想借写作把模糊逼成清晰、暴露思维缝隙时使用。语言信号：「我大概懂但写不出来」「写出来才发现有漏洞」「讲给外行听才真正懂」。适用于学术写作、代码注释、教学讲稿、费曼式短文、复盘记录；不适用于写作会替代必要验证的场景，或只需口头快速沟通的场合。英文触发：writing as thinking / clarify by writing / Feynman technique / expose gaps / teach to learn.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5
 tags: [writing, clarification, feynman, expose-gaps, understanding]
 related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
@@ -115,6 +115,6 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M6、三.1认知贡献、三.2 F7、四.3原则3、六.1 F5多处佐证）／V2 ✓（可外推到代码注释、教学讲稿、复盘记录）／V3 ✓（"写作是理解的发生地而非结果包装"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M6、三.1认知贡献、三.2 F7、四.3原则3、六.1 F5多处佐证）／V2 ✓（可外推到代码注释、教学讲稿、复盘记录）／V3 ✓（"写作是理解的发生地而非结果包装"为反直觉判断）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18
