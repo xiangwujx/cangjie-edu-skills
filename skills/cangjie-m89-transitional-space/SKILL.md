@@ -2,8 +2,8 @@
 name: cangjie-m89-transitional-space
 description: |
   当你想保护孩子的游戏/幻想/依恋物、或为创意与探索保留一块"不必正确"的空间时使用。语言信号：「他就是离不开那条旧毯子」「别总纠正他玩的方式」「这有什么好幻想的」「要给他自由探索的空间吗」。适用于育儿（过渡物）、游戏与艺术教育、创意团队的心理安全区、设计"允许试错"的环境；不适用于需要精确执行的安全规程或事实纠错。英文触发：transitional space / transitional object / potential space / not-me / play and creativity.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
-source_chapter: 第二节「总纲与学术坐标」其四（过渡现象）；第三节「认知迁移建构」模型三：过渡地带；第六节表6-1「过渡现象/过渡性客体」；附录A「transitional phenomena」
+source_book: D. W. Winnicott, “Transitional Objects and Transitional Phenomena: A Study of the First Not-Me Possession” (1953); *Playing and Reality* (1971) for the later potential-space/play framework; related context in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_chapter: 1953年论文“Transitional Objects and Transitional Phenomena”；1971年*Playing and Reality*进一步发展潜在空间与游戏理论；不得将“过渡性客体”“过渡现象”“潜在空间”混成同一概念
 tags: [transitional-space, play, creativity, intermediate-zone, psychological-safety]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「『我』与『非我』之间有一片中间地带——过渡现象（毯子、玩偶、哼唱、游戏），既不是幻觉也不是现实；游戏、艺术与文化在此生长。」【转述·推断】
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-过渡地带是温尼科特最具原创性的贡献：在"我"与"非我"之间存在一片中间区（旧毯子、玩偶等可作为过渡性客体的例子；涂鸦、哼唱、游戏属于更广的过渡现象/潜在空间，不宜全部归为同一类过渡性客体），过渡现象/潜在空间涉及主观创造与客观现实之间的中间经验领域；不应简单等同于“既非幻觉也非现实”的二分，也不是可直接定位的物理空间。孩子最早的一件"不是我的"东西，常常是一条旧毯子——它承载过渡现象，是健康的自我分化工具，而非恋物。
+过渡现象与潜在空间是温尼科特最有影响力的理论贡献之一：在"我"与"非我"之间存在一片中间区（旧毯子、玩偶等可作为过渡性客体的例子；涂鸦、哼唱、游戏属于更广的过渡现象/潜在空间，不宜全部归为同一类过渡性客体），过渡现象/潜在空间涉及主观创造与客观现实之间的中间经验领域；不应简单等同于“既非幻觉也非现实”的二分，也不是可直接定位的物理空间。孩子最早的一件"不是我的"东西，常常是一条旧毯子——它承载过渡现象，是健康的自我分化工具，而非恋物。
 
 机制是"允许不必解释、不必正确"：在这片地带里，成人应避免不必要的侵入和过早纠正，同时仍需提供安全边界、材料和适当支持；不意味着完全不介入。它对抗的是"处处纠正"的照料——若一切都被纠正、被教导，过渡地带就消失，游戏就死了，而游戏、艺术与文化恰恰在这里生长。
 
