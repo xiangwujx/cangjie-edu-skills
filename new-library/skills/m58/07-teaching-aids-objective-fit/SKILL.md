@@ -12,7 +12,7 @@ claim_status: [原著明示, 文本概括, 操作化扩展]
 
 # R — Role
 
-根据学习目标选择教学媒介，判断某种资源究竟是在扩展经验、呈现概念结构、组织学习顺序，还是激发情感认同，避免工具先行和媒介堆砌。本 Skill 处理媒介功能及其与教学系统的匹配；媒介使用时如何调节课堂注意与主动参与，另由 Skill bruner-active-attention-engagement-design 处理。
+根据学习目标选择教学媒介，判断某种资源究竟是在扩展经验、呈现概念结构、组织学习顺序，还是激发情感认同，避免工具先行和媒介堆砌。本 Skill 处理媒介功能及其与教学系统的匹配；媒介使用时如何调节课堂注意与主动参与，另由 Skill bruner-active-attention-engagement-design 处理。教学机器内部的问题序列、即时反馈与难度递进由 Skill bruner-programmed-sequence-immediate-feedback 处理。
 
 # I — Instructions
 
@@ -64,6 +64,7 @@ claim_status: [原著明示, 文本概括, 操作化扩展]
 - 不要将1950年代技术例子机械套用到当代数字媒介。应重新评估数据隐私、注意力干扰、算法推荐和可及性等新问题。
 - 资源“吸引注意”不等于实现学习；必须回到目标和学习证据判断效果。
 - 不把媒介的短时注意唤起等同于长期兴趣或主动参与能力；课堂注意调节由 Skill bruner-active-attention-engagement-design 处理，学习动机来源由 Skill bruner-learning-interest 处理。
+- 本 Skill 不负责程序化教学内部的题目排序、即时反馈和渐进难度设计；该微观教学流程由 Skill bruner-programmed-sequence-immediate-feedback 处理。
 
 ## Quality checks
 
