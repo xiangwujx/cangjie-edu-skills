@@ -2,8 +2,8 @@
 name: cangjie-m70-combination-flexibility
 description: |
   当你想解释人类/学习者为何能有灵活新颖的表现，或想设计复杂概念教学（数形结合、受力分析图），需要把多个基础系统"接起来"时使用。语言信号：「灵活性从哪来」「这个新能力是哪几种基础能力的组合」「怎么把两块知识接起来」「教学的目标该是什么」。适用于概念教学设计、创新能力分析、课程整合、教育目标设定；不适用于单一系统内的强化训练或组合机制完全未知时不加标注地硬套。英文触发：combination / flexibility / combine representations / building blocks combine / transfer by composition.
-source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（combining representations 逐字核验）；3.1「组合灵活性模型」；3.3实操方法论其一/其四；2.4对读二「教育的靶点应是组合」；6.1核心论点第4、7条
+source_book: 论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (November 2000), DOI 10.1037/0003-066X.55.11.1233. This is an award address; the editor’s note states it was not peer reviewed. Supplementary: Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x. Supplementary for the language/composition account: Spelke, “Core Knowledge, Language, and Number,” *Language Learning and Development*, 13(2), 147–170 (2017), DOI 10.1080/15475441.2016.1263572.
+source_chapter: 2000 article abstract; sections “Learning of Number Words and the Counting Routine” and “Sources of Mathematical Thinking in Adults.” The role of natural language is further developed in Spelke (2017), “Core Knowledge, Language, and Number.”
 tags: [combination, flexibility, teaching-design, composition, core-knowledge]
 related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-cross-species-convergence, cangjie-m70-five-step-discovery-loop]
 ---
@@ -14,17 +14,17 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-cross-species-con
 
 > "By combining representations from these systems, however, human cognition may achieve extraordinary flexibility."（然而，通过组合这些系统的表征，人类认知可以获得非凡的灵活性。）【原文·摘要逐字核验】
 
-— 据解析文本「6.3 原文金句第3条·摘要·PubMed逐字核验」与「3.1 组合灵活性模型」【原文】，锚点：摘要、3.1组合灵活性模型、3.3实操其一/其四、2.4对读二、9终极定理
+— 据Spelke（2000）摘要与数概念发展部分；2017年论文进一步讨论语言与数概念组合。当前未找到原标注Y.md，中文逐页映射待补。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-斯佩尔克的人类独特性假说：单一系统人与动物共享，唯有人类能组合多系统表征，由此获得非凡灵活性——这是人类知识独特性的来源。终极定理式收束："单系统归于进化，组合归于人类：复杂成就从不新增地基，只接通既有地基；而接通的方式，比地基本身更尊贵。"
+Spelke认为，组合不同核心系统的表征可能使人类认知获得非凡灵活性。不能据此断言只有人类能组合系统，也不能说复杂成就从不需要新的表征或学习机制。以自然数为例，物体表征、近似数量表征与人类语言共同支持精确自然数概念；2017年论文进一步强调语言在这一过程中的作用。
 
 操作化：教复杂概念前先问"它组合了哪几个建构块"——数形结合、受力分析图皆是组合式教学；评估学习成效看"能否跨系统组合运用"，而非单域刷题。教育靶点应是"组合"（把各系统表征接起来）而非单个系统的加速开发（2.4对读二）。
 
-它对抗的是"组合=把两个东西并排讲"的错觉——真正的组合是表征的接合，产生单一系统不具备的新能力。但作者坦诚这是"本文最富洞见也最欠机制的一环"："组合"的操作定义与发生机制未给出，是最大的未兑现支票（3.1、7.1）。
+它对抗的是"组合=把两个东西并排讲"的错觉——真正的组合是表征的接合，产生单一系统不具备的新能力。这是本卡审计者对一般组合机制仍需进一步解释的评价；2000年论文已对自然数概念的组合过程提供具体说明，但没有给出适用于所有复杂技能的统一机制。
 
 可迁移到概念教学设计、创新能力分析、课程整合，凡问"新能力从哪来"处皆可用：找地基→找接口→验新颖。
 
@@ -32,13 +32,13 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-cross-species-con
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：数形结合为何有效（2.4现实启发 / 3.3其一）
+### 示例 1：将表征组合思想迁移到数形结合教学
 - **问题**：为什么数形结合、受力分析图是有效的教学？
-- **方法论的使用**：把它们识别为"几何系统与数量系统的组合教学"——不是两套知识并排，而是表征的接合。
+- **方法论的使用**：把数形结合视为一种可能的跨表征组合教学；具体是否促进理解，须通过学习任务和效果数据验证，不能直接由核心知识理论推出。
 - **结论**：复杂成就是组合的产物，教育应顺着建构块搭支架、教组合。
 - **结果**：为数学、阅读、科学能力提供"建构块+组合"解释，教育靶点定在组合而非单域加速。
 
-### 案例 2：《如何开发潜能》书稿的六步法（3.2对读二）
+### 示例 2：把组合思想迁移到教学流程（蒸馏者构造）
 - **问题**：书稿"四大先天预设"与本文四系统权重不同，如何衔接？
 - **方法论的使用**：指出书稿的核心是"脚手架＋敏感期校准"，本文核心是"领域特异性＋组合"；书稿"六步法"实为组合机制的教学版，靶点应是"把各系统表征接起来"。
 - **结论**：教育的靶点在组合，而非单个系统的加速开发。
@@ -66,7 +66,7 @@ related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-cross-species-con
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m70-building-blocks-lens` 的区别：透镜找单块地基，本 skill 关注地基之间如何接合产生新能力。
-- 与 `cangjie-m70-cross-species-convergence` 的区别：跨物种汇聚证明单系统源的共同进化，本 skill 解释人类独有的组合灵活性。
+- 与 `cangjie-m70-cross-species-convergence` 的区别：跨物种汇聚证明单系统源的共同进化，本 skill 解释人类认知中的组合灵活性。
 
 ---
 
