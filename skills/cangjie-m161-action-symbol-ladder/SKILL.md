@@ -2,13 +2,13 @@
 name: cangjie-m161-action-symbol-ladder
 description: |
   当你或对方"道理都懂就是不会"、面对抽象概念卡住、或要把抽象知识退回可操作层面重新上手时使用。语言信号：「道理都懂就是不会」「太抽象了理解不了」「退回从头做一遍」「怎么从具体到抽象」。适用于数学与逻辑教学、抽象概念讲解、职场带教、自学破解难题；不适用于对方已稳固掌握运算、需直接进行符号推演的场合。英文触发：action representation symbol / concrete to abstract / enactive iconic symbolic / concrete manipulatives / scaffold abstraction.
-source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date. Comparison only: Bruner, Jerome S. (1966), Toward a Theory of Instruction (Cambridge, MA: Harvard University Press), for the separate enactive/iconic/symbolic representation scheme; this is not Piaget's named three-step ladder.
 source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The action/image/symbol ladder is a distiller's teaching organization; exact original page mapping and wording remain to be verified.
 tags: [abstraction-ladder, manipulatives, representation, symbol, scaffolding]
 related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-structure-diagnosis]
 ---
 
-# 动作—表象—符号阶梯：把抽象退回操作层再逐级上升
+# 行动—表征—符号：蒸馏者教学脚手架
 
 ## R — 来源摘录（解析稿转述，非逐字原文）
 
