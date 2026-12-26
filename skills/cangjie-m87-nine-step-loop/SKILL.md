@@ -2,8 +2,8 @@
 name: cangjie-m87-nine-step-loop
 description: |
   当你想对一节课/一次教学设计做完整自检与改造，从诊断到复盘走一遍闭环时使用。语言信号：「怎么系统地改造一节课」「教学设计自检清单」「从备课到复盘的流程」「这算不算真的教育」。适用于教学设计、公开课打磨、研学设计、培训机构教研；不适用于单点的快速判断（那时用具体子skill）或纯知识传递任务。英文触发：nine-step teaching loop / instructional self-audit / lesson design cycle / Socratic lesson redesign.
-source_book: 《什么是教育》（Was ist Erziehung? Ein Lesebuch，1977选编本；邹进译1991版/童可依译2021版） 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 解析稿内部的六“灵魂唤醒九步闭环”及9.2迁移路径；九步流程为蒸馏者整合，不是读本原有章节或雅斯贝尔斯提出的固定程序
+source_book: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*（Piper, 1977, 388 pp.; Textauswahl und Zusammenstellung von Hermann Horn，非Jaspers生前编定的同名专著）；中文《什么是教育》：邹进译，生活·读书·新知三联书店1991年版，178页，ISBN 7-108-00401-1；另有童可依译、三联书店2021年版，194页，ISBN 9787108070753。两种中文译本页码和措辞不可混用，2021版所据德文版次待进一步核实。
+source_chapter: 全书19章为思想材料范围；九步闭环是蒸馏者整合，不是读本原有章节或Jaspers提出的固定程序
 tags: [workflow, self-audit, lesson-design, reflection, loop]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cangjie-m87-maieutic-questioning, cangjie-m87-soul-signal-watch]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cang
 
 ## R — 来源与文本性质警报 (Reading)
 
-**书目与编纂性质：**中文《什么是教育》并非雅斯贝尔斯生前亲自编定的一部同名教育学专著。1991年邹进译本据德文1977年版 *Was ist Erziehung? Ein Lesebuch* 翻译，书名中的“Ein Lesebuch”表明其为教育思想读本/选编；雅斯贝尔斯已于1969年去世。2021年三联书店另有童可依新译本。不同版本页码与措辞不能混用。**证据状态：**原始蒸馏MD和实际底本未取得，原文引号、章节定位与作者归属须逐项核对。解析稿中的“4.2、六.第一步至第九步、Q编号、9.1/9.2”等是蒸馏稿内部结构，不是原书章节。
+**书目与编纂性质：**德文 *Was ist Erziehung? Ein Lesebuch* 于1977年由Piper出版，388页；该书由Hermann Horn从Jaspers的著作中选文并编排，属于教育思想读本，不是Jaspers生前写成的同名教育学专著。Jaspers于1969年去世。1991年邹进译本（三联书店，178页，ISBN 7-108-00401-1）与2021年童可依译本（三联书店，194页，ISBN 9787108070753）是不同中文译本，页码与措辞不能混用；2021版所据德文版次仍待核。**证据状态：**原始蒸馏MD和具体底本未取得，原文引号、章节定位与作者归属须逐项核对。解析稿中的“4.2、六.第一步至第九步、Q编号、9.1/9.2”等是蒸馏稿内部结构，不是原书章节。
 
 > 「将本书方法论提炼为一套'灵魂唤醒九步闭环'，适用于教学设计、课堂教学与一切'我正在做教育吗'的自检时刻。」【解析稿所载短句，非逐字引文；待具体译本核验】
 
