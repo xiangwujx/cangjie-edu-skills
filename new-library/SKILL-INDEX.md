@@ -2,7 +2,7 @@
 
 ## m58 — Jerome S. Bruner, *The Process of Education* (1960)
 
-原著语言：英语。正文六章。当前已建立 17 个新 Skill 候选文件。数量不是预设目标，后续若原著还存在可独立迁移的方法单元，可继续增加；若两个单元经核对并无独立决策功能，也可合并或调整。
+原著语言：英语。正文六章。当前已建立 18 个新 Skill 候选文件。数量不是预设目标，后续若原著还存在可独立迁移的方法单元，可继续增加；若两个单元经核对并无独立决策功能，也可合并或调整。
 
 | 序号 | Skill ID | 名称 | 原著依据 |
 |---:|---|---|---|
@@ -23,6 +23,7 @@
 | 15 | bruner-curriculum-trial-revision | 课程试行、研究与迭代修订 | 全书六章，重点第2–6章 |
 | 16 | bruner-learning-through-disciplinary-inquiry | 以学科探究活动组织真实学习 | 第1章 pp.13–14；第2章 pp.20–21 |
 | 17 | bruner-productive-question-design | 设计具有推进力的适度挑战问题 | 第3章 pp.39–40 |
+| 18 | bruner-selection-meritocracy-risk-review | 教育选拔与竞争激励的长期风险审查 | 第5章 pp.76–80 |
 
 ## 蒸馏说明
 
@@ -37,11 +38,11 @@
 
 ## 证据矩阵
 
-- 17 个 Skill 的逐项原著依据、印刷页码、文本概括、操作化扩展和误读风险见 sources/m58-claim-evidence-matrix.md。
+- 18 个 Skill 的逐项原著依据、印刷页码、文本概括、操作化扩展和误读风险见 sources/m58-claim-evidence-matrix.md。
 
 ## 状态说明
 
-- 已创建：17 个新 Skill 文件。
+- 已创建：18 个新 Skill 文件。
 - 已创建：独立新库 README、FRAMEWORK、原著来源档案。
 - 当前状态：首轮蒸馏稿已写入 GitHub；仍需完成全书覆盖复核、文件回读、Skill 边界与索引一致性检查。
 - 本书尚未验收，不计入完成书数。
