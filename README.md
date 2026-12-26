@@ -1,6 +1,6 @@
 # 仓颉 Skill 库 · 教育学
 
-> 129 本教育学经典名著，每本蒸馏 7 个可迁移的实用 Skill，共 **903 个**。
+> 当前目录收录 **128 本**教育学著作、**893 张有效 Skill**；各册数量以目录和全库索引为准。
 > 遵循仓颉 RIA++ 蒸馏范式，与本地数学/统计仓颉 Skill 库（m01–m57）同构。
 
 - 方法论框架：见 `FRAMEWORK.md`（能力分层与工作线）
@@ -8,8 +8,8 @@
 
 ## 规模
 
-- 书籍：129 本（编号段 m58–m186，每段对应一本书）
-- Skill：903 个（每本严格 7 个）
+- 书籍：128 本（编号范围 m58–m186；m105 已按审计结论移除）
+- Skill：893 张（按当前有效目录计数；各册数量不再假定严格为7张）
 - 蒸馏日期：2026-12-18（末本 m186 补入于 2026-12-22，本索引 2026-12-23 校数）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
@@ -81,7 +81,7 @@
 | m116 | 《课程理论：课程的基础、原理与问题》 施良方 | m116-alignment-chain, m116-course-analysis-five-step, m116-definition-awareness, m116-evaluation-mode, m116-implementation-orientation, m116-paradigm-positioning, m116-three-foundation-audit |
 | m117 | 《教育目标分类学》 本杰明·塞缪尔·布卢姆 | m117-affective-internalization, m117-alignment-audit, m117-behavioral-objective, m117-cognitive-ladder, m117-level-distribution-audit, m117-taxonomy-humility, m117-verb-level-diagnosis |
 | m118 | 《教育的文化》 杰罗姆·西摩·布鲁纳 | m118-culture-nine-step-loop, m118-culture-toolkit-lens, m118-folk-pedagogy-diagnosis, m118-knowing-by-doing, m118-narrative-lens, m118-possibility-audit, m118-three-time-curriculum |
-| m119 | 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰 | m119-backward-design, m119-big-idea-filter, m119-essential-questions, m119-grasps-task-designer, m119-misconception-as-path, m119-six-facets-audit, m119-whereto-planning |
+| m119 | 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰 | m119-backward-design, m119-big-idea-filter, m119-essential-questions, m119-misconception-as-path, m119-six-facets-audit, m119-whereto-planning |
 | m120 | 《育儿脑科学：大脑发育的秘密与科学养育法》 池谷裕二 | m120-mechanism-translator, m120-nine-step-anxiety-loop, m120-predictive-engine, m120-process-feedback, m120-three-times-imprinting, m120-time-limited-patience, m120-variance-bandwidth |
 | m121 | 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编） | m121-child-image-first, m121-documentation-trace, m121-emergent-project, m121-following-leadership, m121-hundred-languages-lens, m121-listening-four-moves, m121-third-teacher-space |
 | m122 | 《童年与社会》 爱利克·埃里克森 | m122-configuration-comparison, m122-crisis-reframe, m122-eight-stage-map, m122-history-relativity, m122-identity-seam, m122-read-situation-four-questions, m122-zone-mode-form |
@@ -130,7 +130,7 @@
 | m165 | 《意识形态与课程》 迈克尔·W.阿普尔 | m165-crack-resistance, m165-curriculum-genealogy, m165-hidden-curriculum-decode, m165-labeling-audit, m165-selective-tradition-lens, m165-steelman-counterexample, m165-technization-critique |
 | m166 | 《为思维而教》 郅庭瑾 | m166-five-dimension-system, m166-knowledge-base-checkup, m166-nine-step-loop, m166-question-reframing, m166-teacher-first-self-check, m166-thinking-classroom-three, m166-thinking-ignition-point |
 | m167 | 《教育的目的》 阿尔弗雷德·诺思·怀特海 | m167-few-but-deep, m167-freedom-discipline-calibration, m167-inert-ideas-audit, m167-interdisciplinary-integration, m167-living-ideas-link, m167-rhythm-three-stages, m167-style-audit |
-| m168 | 《儿童心理之研究》 陈鹤琴 | m168-continuous-observation-diary, m168-developmental-sequence-mapping, m168-environment-enrichment, m168-intervention-revalidation-loop, m168-modeling-imitation-audit, m168-nine-window-observation, m168-theory-case-conclusion |
+| m168 | 《儿童心理之研究》 陈鹤琴 | m168-continuous-observation-diary, m168-developmental-sequence-mapping, m168-environment-enrichment, m168-intervention-revalidation-loop, m168-modeling-imitation-audit, m168-theory-case-conclusion |
 | m169 | 《生活即教育》 陶行知 | m169-good-life-standard, m169-learning-by-doing, m169-life-audit, m169-lifelong-education, m169-little-teacher, m169-proposition-inversion, m169-society-as-school |
 | m170 | 《多元智能》 霍华德·加德纳 | m170-boundary-review, m170-concept-engineering, m170-criteria-sieve, m170-double-dissociation, m170-multi-entry-design, m170-profile-not-rank, m170-symbol-mediation |
 | m171 | 《智能的结构》 霍华德·加德纳 | m171-combination-lens, m171-cultural-activation, m171-definition-reset, m171-eight-criteria-gate, m171-evidence-convergence, m171-multi-channel-design, m171-self-critique-chapter |
