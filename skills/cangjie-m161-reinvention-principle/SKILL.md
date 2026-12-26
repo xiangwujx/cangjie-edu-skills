@@ -2,8 +2,8 @@
 name: cangjie-m161-reinvention-principle
 description: |
   当你想直接告诉对方答案、代他做好、或纠结"讲明白"与"让他自己想出来"之间如何取舍时使用。语言信号：「我直接告诉你吧」「讲了他还是不会自己做」「要不要手把手教」「怎么让他真正理解」。适用于亲子陪伴、带团队、教学、知识产品设计；不适用于时间极紧必须直接交付答案、或对方已具备结构只需示范标准动作的场合。英文触发：reinvention / construct yourself / guided discovery / don't tell the answer / active learning.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 4.2"活动教学法与再发明（Active Method & Reinvention）"；1.4终极命题；9.1"建构优先模型"与"再发明过滤器"；7.2核心短句
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The “reinvention” teaching protocol is a distiller's translation of active construction principles, not a verbatim Piaget procedure.
 tags: [reinvention, active-learning, construction, guidance, autonomy]
 related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-action-symbol-ladder, cangjie-m161-image-vs-operation]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibri
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与教学迁移示例
 
 ### 论点示例：活动教学法的理论根据（解析稿概括，非原著实验案例）
 - **问题**：20世纪初"活动教学法"多出于人道主义直觉，缺乏科学支撑。
