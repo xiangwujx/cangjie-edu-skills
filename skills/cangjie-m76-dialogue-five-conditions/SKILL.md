@@ -2,13 +2,13 @@
 name: cangjie-m76-dialogue-five-conditions
 description: |
   当你准备启动一场深度对话、家庭会议或师生研讨，担心"名义上在对话，实际上仍是操纵"时，用五要素做开场体检。语言信号：「我们一起探讨」「说是对话其实还是我说」「怎么才算真对话」「说错也没关系吗」。适用于师生对话、家庭会议、团队复盘、冲突调解、访谈设计；不适用于强制对话、紧急指令或一方明确拒绝参与的场景。英文触发：dialogue conditions / love humility trust hope / I-thou / dialogical relationship / critical thinking.
-source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 第3章「对话的本质与反对话关系」；4.2 核心概念「对话（Dialogue）」；2.2「理论革新」把爱谦虚信任希望列为对话构成要素；9.1 六个终身可用思维模型「对话五条件仪」；7.1 论点五
+source_book: Paulo Freire, *Pedagogy of the Oppressed* (Myra Bergman Ramos trans., 30th Anniversary ed., Continuum, 2000; originally published in Portuguese in 1968 and in English in 1970; ISBN 9780826412768); Chinese translation《被压迫者教育学》（顾建新、赵友华、何曙荣译，华东师范大学出版社，2001，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8）。另有2014年修订版，ISBN 9787567516281（正文177页）。实际蒸馏底本尚未确认。
+source_chapter: 第3章“Dialogics—the essence of education as the practice of freedom”，尤其是对话所需的爱、谦逊、对人的信念、希望与批判性思维。五条件检查表是本卡的操作化工具。
 tags: [dialogue, trust, humility, hope, relationship]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-domination-compass, cangjie-m76-thematic-investigation]
 ---
 
-# 对话五条件仪：启动深度对话前的五项检查
+# 对话五条件检查表：启动深度对话前的五项检查
 
 ## R — 来源锚点与文本状态 (Reading)
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-domination-compass,
 > 「爱是对话的基础和本体论条件。」【原文】
 > 「如果上帝般与死物般的状态有一个特征，那就是它不命名世界，也不改变世界。」【原文】
 
-— 据解析文本「第3章 对话的本质」「4.2 对话精释」「9.1 对话五条件仪」【原文】，锚点：第3章、4.2核心概念精释、2.2理论革新、7.1论点五、7.2核心短句
+— 据原著第3章“对话关系——教育作为自由实践的精髓”核对；爱、谦逊、信念、希望和批判性思维是对话的重要条件，五项体检表为蒸馏者操作化。
 
 ---
 
@@ -127,7 +127,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-domination-compass,
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第3章、4.2对话精释、2.2理论革新、7.1论点五、7.2核心短句、9.1模型多处佐证）／V2 ✓（可外推到家庭会议、团队复盘、冲突调解等书中未明说场景）／V3 ✓（"爱是对话的本体论条件""强制的对话是操纵的精致版""尊重拒绝也是对话精神"为反直觉判断）
-- **来源文件**：保罗·弗莱雷《被压迫者教育学》@.md
+- **审计状态**：2001年30周年纪念版与2014年修订版书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：版本与实际章节来源已核，中文页码/原始MD待补／V2：跨场景迁移为蒸馏者扩展／V3：作者概念与诊断工具已分层。
+- **来源文件**：原标注《被压迫者教育学》@.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
