@@ -29,7 +29,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 案例 1：站着换尿布——解空间爆破原型（增补一·案例3）
 - **问题**：孩子抗拒躺着换尿布，"躺/不躺"看似二选一无解。
