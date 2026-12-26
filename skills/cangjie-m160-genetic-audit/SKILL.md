@@ -2,15 +2,15 @@
 name: cangjie-m160-genetic-audit
 description: |
   当你评估一个信念/概念/判断"靠不靠谱"、想追问它的来源而非只问它对不对时使用。语言信号：「这到底怎么来的」「你怎么知道的」「这个结论可靠吗」「怎么形成的」。适用于知识管理、自我认知审计、团队判断审查、概念溯源；不适用于需要即时行动或来源无关紧要的场合。英文触发：genetic epistemology / genetic audit / how did this arise / origin tracing / construct vs given.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.1哲学级定调；2.2核心立论①；3.5递进式闭环；7.1模型一（发生模型）；7.2①发生学视角→知识管理；7.4落地清单「发生审计」；第9节终极总括
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapters I and III (genesis of knowledge and classical epistemological problems). The personal knowledge-source audit is a distiller-created transfer, not a Piaget procedure. Exact original page mapping not yet verified.
 tags: [genetic, origin-tracing, epistemology, belief-audit, construction]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesis-loop, cangjie-m160-equilibration-engine, cangjie-m160-convergence-decision]
 ---
 
 # 发生审计：追问"怎么来的"，比"是什么"更能揭示本质
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「认识论的正确问题不是『知识是什么』，而是『知识如何发生』——发生即有效性之所系。」【转述·推断】（据2.1哲学级定调概括，法文原句各家引文微异，从严不逐字引）
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：把认识论从规范改写为发生（2.2 / 第9节）
 - **问题**：传统认识论审问"知识是否符合实在"，发生与有效性长期对立。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 - 来源本身无关紧要、只看当前有效性的场景（如使用成熟工具）。
 - 对方会把溯源当成质疑其权威的攻击性场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"发生即有效"当万能公式——第9节明言答案被超越、问题未超越。
 - 用来源裁决全部真理，落入起源谬误（7.2①边界）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - "认识论主体"悬置个体差异，发生审计对个体认知差异不敏感（6.1）。
 - 婴儿核心知识研究显示部分架构先天，双杀名单漏了核心知识学派（6.2）。
