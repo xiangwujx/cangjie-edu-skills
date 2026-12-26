@@ -2,8 +2,8 @@
 name: cangjie-m161-maturity-training-match
 description: |
   当你想提前灌输超纲内容、或纠结"该等一等还是现在就教"、担心拔苗助长时使用。语言信号：「能不能提前教」「这么小能学会吗」「教了那么多怎么没用」「要不要等他长大点」。适用于课程难度定档、超前训练评估、教学时机决策、教材编排；不适用于成熟结构已具备、只需正常练习巩固的场合，也不作为消极等待的借口。英文触发：maturity vs training / readiness / teach ahead of development / pacing instruction / stage matching.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 4.2"认知成熟与训练（Maturity vs. Training）"；六.第三步"阶段匹配（Match）"；7.1论点六；2.2"认知成熟与训练"命题
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180; Part I, Chapters 1–8, pp.5–123, for the historical discussion of education and teaching since 1935. Exact age/teaching thresholds are not established by the bibliographic record alone.
 tags: [readiness, stage-matching, pacing, over-acceleration, timing]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attribution, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attr
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著教育原则与蒸馏者案例
 
 ### 示例 1：守恒任务与教学时机（解析稿应用示例，非已核原著教学实录）
 - **问题**：在守恒结构形成前教运算，儿童是否真能学会？
