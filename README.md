@@ -121,7 +121,7 @@
 | m156 | 《课堂生活》 菲利普·W·杰克逊 | m156-classroom-observation-five-steps, m156-four-critical-lens, m156-hidden-curriculum-awareness, m156-power-attention-lens, m156-praise-economy, m156-three-feature-scan, m156-waiting-audit |
 | m157 | 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert） | m157-body-syntonic, m157-debugging-culture, m157-gear-model, m157-inversion-principle, m157-microworld-design, m157-powerful-ideas-audit, m157-proteus-choice |
 | m158 | 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau） | m158-capacity-desire-ratio, m158-consequence-feedback-loop, m158-negative-education, m158-pollution-source-diagnosis, m158-premise-audit, m158-three-educations-audit, m158-window-timing |
-| m159 | 《儿童的语言和思维》 让·皮亚杰 | m159-clinical-probe, m159-decentering-drill, m159-monologue-respect, m159-nine-step-listening-loop, m159-retell-test, m159-speech-function-lens, m159-understanding-explanation-gap |
+| m159 | 《儿童的语言与思维》（1923） 让·皮亚杰（与A. Deslex、G. Guex等合作者） | m159-clinical-probe, m159-decentering-drill, m159-monologue-respect, m159-nine-step-listening-loop, m159-retell-test, m159-speech-function-lens, m159-understanding-explanation-gap |
 | m160 | 《发生认识论原理》 让·皮亚杰 | m160-conflict-design, m160-convergence-decision, m160-equilibration-engine, m160-five-step-genesis-loop, m160-genetic-audit, m160-knowledge-dichotomy, m160-schema-governance |
 | m161 | 《教育科学与儿童心理学》 让·皮亚杰 | m161-action-symbol-ladder, m161-disequilibrium-engine, m161-four-factor-attribution, m161-image-vs-operation, m161-maturity-training-match, m161-reinvention-principle, m161-structure-diagnosis |
 | m162 | 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫 | m162-distributed-cognition, m162-dual-scenario-training, m162-equivalence-check, m162-participation-map, m162-problem-deconstruction, m162-situation-audit, m162-transfer-cooling |
