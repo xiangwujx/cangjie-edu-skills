@@ -2,8 +2,8 @@
 name: cangjie-m161-disequilibrium-engine
 description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 六.第四步"创设冲突（Provoke）"与第五步"供给活动（Operate）"；4.2"图式—同化—顺应—平衡化"；9.1"失衡—重构引擎"；1.2立论一
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 1, “The Genesis of the New Methods,” pp.139–150, with Part II, Chapter 2, pp.151–180. The operational conflict cycle is a distiller synthesis, not a named Piaget procedure.
 tags: [cognitive-conflict, equilibration, accommodation, schema, restructuring]
 related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-attribution, cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论概括与蒸馏者示例
 
 ### 示例 1：认知冲突破解分数整数直觉（蒸馏者构造示例）
 - **问题**：学生以整数图式判断"1/3 比 1/2 大"，讲规则无效。
