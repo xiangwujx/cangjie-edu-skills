@@ -10,7 +10,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 
 # 高阶段推理对话：讨论的促进作用与适用边界
 
-## R — 原文 (Reading)
+## R — 蒸馏者概括（非作者逐字原文）
 
 > 蒸馏者总结：在讨论中呈现略高于当前推理水平的理由，可能为推理重组提供认知资源。
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 外部研究与迁移示例
 
 ### 案例 1：Blatt—Kohlberg课堂道德讨论研究（1975）
 - **研究设计**：实验组接受12周、共12小时的课堂道德讨论，与控制组比较道德判断水平变化。
@@ -100,7 +100,7 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview
 - 把维果茨基最近发展区与道德阶段加一直接等同。
 - 只增加高阶段材料而不检查理解、讨论氛围和实际参与。
 
-### 作者的盲点 / 时代局限
+### 外部证据与理论争议（非作者自述）
 
 - 效应量有限，短期讨论提升未必持久，更不保证行为改变。
 - 阶段序列的规范性前提可能受到价值澄清、品格教育等不同取向质疑；这是理论比较问题，不能归结为一项统一反对意见。
