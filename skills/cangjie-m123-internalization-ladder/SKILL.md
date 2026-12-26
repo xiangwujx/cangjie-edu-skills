@@ -2,7 +2,7 @@
 name: cangjie-m123-internalization-ladder
 description: |
   当有人必须做一件重要但无趣的事、只能靠"应该/必须"硬撑，或你想把外部要求变成对方真心认同的事时使用。语言信号：「我必须做但不想做」「都是被逼的」「应该的没办法」「怎么让他真心接受这件事」。适用于健康教育、合规培训、家庭规矩内化、组织变革落地；不适用于本就有趣的事或纯粹技能流程训练。英文触发：internalization / introjection vs integration / identified regulation / self-endorsed values。
-source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (Putnam, 1995); 1996 Penguin paperback edition uses subtitle Understanding Self-Motivation. Chinese translation:《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社，2020，ISBN 9787111660231. The three-need SDT framework was developed by Deci and Richard M. Ryan; aspiration categories by Kasser & Ryan (1993/1996); reward meta-analysis by Deci, Koestner & Ryan (1999).
 source_chapter: 第7章「当社会召唤时」；第8章「应该、必须、不得不」；4.2内摄与整合；论点五内化连续体论；9.1内化诊断仪
 tags: [internalization, introjection, integration, values, autonomy]
 related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-informational-reframe, cangjie-m123-autonomy-support-five]
@@ -120,5 +120,11 @@ related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-inform
 ## 审计信息
 
 - **三重验证**：V1 ✓（第7章、第8章、4.2内摄与整合、1.2立论三、9.1内化推进器多处佐证）／V2 ✓（可外推到康复、合规、家庭规矩、组织变革等场景）／V3 ✓（"规范不必服从或反抗而可被消化""被控制的内化制造虚假自我"为反直觉判断）
-- **来源文件**：爱德华·L.德西等《内在动机：自主掌控人生的力量》.md
+- **来源文件**：原始蒸馏MD未在资料库定位；原著与外部研究来源见source_book及source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m123专项审计复核
+- 已核对1995年Putnam原著、1996年Penguin平装版副标题，以及2020年中文译本书目信息。需严格区分Deci/Flaste通俗理论阐述、Deci与Ryan共同发展的自我决定理论、Kasser与Ryan的目标内容研究，以及Deci、Koestner、Ryan的1999年奖励元分析。
+- 原始蒸馏MD未在资料库定位；内部节号和逐字引文待核。所有自建流程、清单与迁移案例均须标明为蒸馏者工具，不冒充原著固定程序。
+- 本卡状态为“修改/待核”，不验收通过。
