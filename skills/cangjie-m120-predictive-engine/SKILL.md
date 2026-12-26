@@ -5,7 +5,7 @@ description: |
 source_book: Yuji Ikegaya, Papa wa Nō Kenkyūsha: Kodomo o Sodateru Nōkagaku (Crayon House, 2017)；中文译本《育儿脑科学：大脑发育的秘密与科学养育法》，吴怡文译，人民邮电出版社，2022，ISBN 9787115593887
 source_chapter: 中文译本1岁3个月条目（p.91）讨论预测与生存；预测引擎观为蒸馏者对相关论述的理论化解释，内部节号待原始蒸馏MD核验
 tags: [predictive-brain, repetition, internal-model, learning, exploration]
-related_skills: [cangjie-m120-three-times-imprinting, cangjie-m120-mechanism-translator, cangjie-m120-nine-step-anxiety-loop, cangjie-m120-variance-bandwidth]
+related_skills: [cangjie-m120-mechanism-translator, cangjie-m120-nine-step-anxiety-loop, cangjie-m120-variance-bandwidth]
 ---
 
 # 预测引擎观：重复是大脑在跑模型
@@ -65,7 +65,7 @@ related_skills: [cangjie-m120-three-times-imprinting, cangjie-m120-mechanism-tra
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m120-three-times-imprinting` 的区别：预测引擎观解释"重复为什么是学习"，三次刻模律给出"如何用重复立规矩"。
+- 与 `cangjie-m120-nine-step-anxiety-loop` 的区别：预测加工视角用于提出一种可能解释；九步流程用于组织观察、回应和复盘。
 - 与 `cangjie-m120-mechanism-translator` 的区别：机制翻译器把行为重读为阶段机制，预测引擎观重读为模型校验；前者重"阶段"，后者重"重复的功能"。
 
 ---
