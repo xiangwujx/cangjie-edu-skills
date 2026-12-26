@@ -1,14 +1,14 @@
 ---
 name: cangjie-m126-capability-first-design
 description: |
-  当你要设计课程、学习计划或评估体系，却陷入"该教哪些知识点/书单"的清单堆砌时使用。语言信号：「到底该教什么 content」「先定书单还是先定目标」「课程目标怎么写」「教完就忘怎么办」。适用于课程设计、通识教育改革、培训大纲、机构评估；不适用于纯技能操作流程或需要标准化知识清单的应试备考。英文触发：capability-first / backward design / educate the whole person / aims before content.
+  当你要设计课程、学习计划或评估体系，却陷入"该教哪些知识点/书单"的清单堆砌时使用。语言信号：「到底该教什么 content」「先定书单还是先定目标」「课程目标怎么写」「教完就忘怎么办」。适用于课程设计、通识教育改革、培训大纲、机构评估；不适用于纯技能操作流程或需要标准化知识清单的应试备考。英文触发：capacities-first / liberal-education aims / educate the whole person / aims before content.
 source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
 source_chapter: Introduction (pp.1–14), Chapters I–III (pp.15–112), and Conclusion (pp.293–304). The three capacities are educational aims for liberal education, not the later Capability Approach or the list of ten central capabilities.
-tags: [capability, curriculum-design, humanitas, aims, assessment]
+tags: [educational-capacities, curriculum-design, humanitas, aims, assessment]
 related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles]
 ---
 
-# 教育目的降级：从"教什么内容"降到"培养什么能力"
+# 教育目的先行：从内容清单回到人性培养
 
 ## R — 原文 (Reading)
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-se
 
 ## I — 方法论骨架 (Interpretation)
 
-教育目的降级把设计问题的层级从"教什么"降到"培养什么能力"：先确定要养成什么样的人（能批判、能同情、能担当的完整的人），再倒推内容与书单。努斯鲍姆的纲领是 humanitas——自由教育的目标不是信息传输或职业训练，而是人性的培养，它恰恰要求三种现代能力：苏格拉底式自我省察、叙事想象力、斯多亚式世界公民胸怀。
+教育目的先行把设计问题从“先列内容”转为“先说明教育要培养何种人”。Nussbaum在本书中提出三项自由教育能力：批判性自我省察、世界公民意识和叙事想象力。它们是本书讨论的教育能力，不等于她后来与Sen发展的Capability Approach，也不等于后期十项核心人类能力清单。
 
-机制是"目的是天花板，内容是地板"：内容服务于能力，能力服务于人性理想。它对抗两种坏教育——市场化教育把人变成零件（职业训练所），冻结经典的怀旧教育把人变成保管员（经典保管）。二者共同的错误是混淆了手段与目的：把信息存量、把经典背诵当成了教育目标。
+本卡把“教育目的先行”概括为：先明确希望培养的判断、理解和参与能力，再选择课程内容。把市场化教育称为“零件制造”、把怀旧教育称为“经典保管”是蒸馏者的比喻；原著批评工具化教育和冻结经典，但不能据此把所有职业训练或经典学习一概否定。
 
-作者判断：教育成就应以能力（能思考、能同情、能行动）而非信息存量衡量，与森的能力发展观打通。三种能力既是目标也是验收标准。这一框架可迁移到课程设计、培训大纲、机构评估：先问"这门课要把人培养成什么"，再问"读什么、讲什么"。边界须诚实：这是纲领性理想而非操作手册，能力评估的可测量性弱（想象力如何考核而不被考核摧毁）。
+本书的三项教育能力可以与Sen及Nussbaum后期的能力取向进行比较，但两套框架的理论对象和用途不同，不能直接等同。把三项能力转为课程目标和验收标准，是蒸馏者的设计应用，不是Nussbaum提供的标准化评估方案。该框架适合课程目标讨论；能力表现仍需结合具体课程、文本和情境判断。
 
 ---
 
@@ -32,15 +32,15 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-se
 
 ### 案例 1：两种坏教育的对照（导论、F1）
 - **问题**：八十至九十年代美国大学被市场逻辑改造成职业培训所，传统派又以经典之名冻结经典。
-- **方法论的使用**：用 humanitas 纲领同时定位两种对手——零件制造（市场化）与经典保管（怀旧教育），指出二者都丢了"完整的人"。
-- **结论**：教育目的不是传输信息或训练技能，而是培养能批判、能同情、能担当的人。
+- **方法论的使用**：以humanitas为纲领，比较工具化教育与冻结经典的教育倾向；“零件制造/经典保管”是本卡的分析比喻。
+- **结论**：自由教育不能被信息传输或职业技能训练完全取代，但知识与技能仍是教育的重要组成部分。
 - **结果**：三种能力框架成为通识教育改革（AAC&U 等）的纲领性参照，进入无数教学大纲。
 
 ### 案例 2：桑蒂尼克坦的整体教育（世界主义章、泰戈尔案例）
 - **问题**：殖民地印度该办什么样的学校？
-- **方法论的使用**：泰戈尔以印度古典传统、世界文学与自然科学并置的校园，实践既扎根又世界主义的教育——先问要培养什么样的人，再排课程。
+- **方法论的使用**：原著以泰戈尔的Santiniketan为案例，讨论本土传统、世界文学和自然科学如何共同支持世界公民教育；“先定三能力再排课程”是本卡的分析重构。
 - **结论**：世界公民教育不必是西方文化输出，可从非西方传统内部长出。
-- **结果**：成为"既要根又要翼"教育设计的示范案例：先定三种能力如何落地，再问课程清单。
+- **结果**：提供一个跨文化课程组织案例；不能把它简化为三能力清单的机械映射。
 
 ---
 
@@ -92,13 +92,13 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-se
 - 需要标准化知识清单的应试备考，信息存量本就是目标。
 - 时间极短、只需传递单一结论的微型任务。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - 市场化教育把人变成零件——"为了利润的教育的胜利"。
 - 冻结经典的怀旧教育把人变成保管员——把苏格拉底变成安保人员。
 - 把能力框架工具化，反而降低经典与知识的地位（布卢姆的反驳）。
 
-### 作者的盲点 / 时代局限
+### 证据边界与理论区分（分析者评注）
 
 - 纲领性理想，非操作手册；能力评估可测量性弱，难以标准化。
 - 1997年成书，未预见数字化、在线教育与PISA对能力取向的收编。
@@ -118,7 +118,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-se
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2节总纲、F1/F7、第8节教育目的降级多处佐证）／V2 ✓（可外推到课程设计、培训大纲、机构评估等书中明说场景）／V3 ✓（"教育目的不是传输信息而是培养完整的人"为反直觉判断）
+- **来源核验状态**：本书三项教育能力为批判性自我省察、世界公民意识、叙事想象力；它们不等同于后期Capability Approach。课程目标倒推与表现性验收是蒸馏者应用。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
 - **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
 
