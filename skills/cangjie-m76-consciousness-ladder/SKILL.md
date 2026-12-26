@@ -3,12 +3,12 @@ name: cangjie-m76-consciousness-ladder
 description: |
   当你想判断一个人或群体对某个不公/困境的理解停在哪个层次——听天由命、归咎个人，还是看出历史可改变——并想推动其上升一级时使用。语言信号：「这就是命」「都是我不够好」「没办法改」「他们觉悟了」。适用于扫盲与教育评估、组织成员意识盘点、社区工作、社会运动与自我反思；不适用于纯技能训练或事实性知识测验。英文触发：conscientization / consciousness levels / magical naive critical / critical awareness / attribution.
 source_book: Paulo Freire, *Education for Critical Consciousness* (English edition 1973; source for transitivity-of-consciousness distinctions), cross-referenced with *Pedagogy of the Oppressed* (30th Anniversary ed. 2000; Chinese 2001 translation details below). Chinese companion edition:《被压迫者教育学》（顾建新、赵友华、何曙荣译，华东师范大学出版社，2001，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8）。
-source_chapter: 跨文本来源：Paulo Freire, *Education for Critical Consciousness*（英文版1973，“Education as the Practice of Freedom”中关于intransitive/magical、naïve transitive、critical transitive consciousness的讨论）；并参照*Pedagogy of the Oppressed*第3章关于conscientization、对话与生成主题的论述。三阶梯是蒸馏者综合，不是《被压迫者教育学》中的正式模型。
+source_chapter: 跨文本来源：Paulo Freire, *Education for Critical Consciousness*（英文版1973，“Education as the Practice of Freedom”中关于intransitive/magical、naïve transitive、critical transitive consciousness的讨论）；并参照*Pedagogy of the Oppressed*第3章关于conscientization、对话与生成主题的论述。三状态对照是蒸馏者综合，不是《被压迫者教育学》中的正式模型。
 tags: [conscientization, consciousness, attribution, critical-awareness, assessment]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigation, cangjie-m76-praxis-spiral]
 ---
 
-# 意识层次对照：从魔幻解释到批判通达（跨文本综合）
+# 意识状态对照：从非通达到批判通达（跨文本综合）
 
 ## R — 来源锚点与文本状态 (Reading)
 
@@ -17,13 +17,13 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 > 「三种意识状态：非通达意识（听天由命，现实是命定）→单纯意识（意识到不公但归因于个人或超自然）→批判意识（现实是历史的、可变的，人能在行动中改造它）。」【转述·推断】
 > 「意识化即沉默者获得『命名世界』的能力。」【转述·推断】
 
-— 魔幻/非通达、朴素通达与批判通达意识的区分主要据Freire *Education for Critical Consciousness*；《被压迫者教育学》第3章用于补充意识化、对话和生成主题。三阶梯是蒸馏者整理。
+— 魔幻/非通达、朴素通达与批判通达意识的区分主要据Freire *Education for Critical Consciousness*；《被压迫者教育学》第3章用于补充意识化、对话和生成主题。三状态对照是蒸馏者整理。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-弗莱雷重视意识化与批判意识；但“非通达/朴素通达/批判通达”三阶段阶梯是否直接出自《被压迫者教育学》，须回到本书具体译本核对，并与其其他著作中关于意识形态/意识形态阶段的论述区分。暂将三阶梯标为解析稿的比较性整理，不作本书原有固定量表。通过批判性反思，将客观现实转化为历史现实中可改变的议题。解析稿将相关概念整理为意识状态对照——非通达意识（听天由命，现实是命定）→单纯意识（意识到不公但归因于个人或超自然）→批判意识（现实是历史的、可变的，人能在行动中改造它），不表示个体必然按固定顺序发展。
+弗莱雷重视意识化与批判意识；但“非通达/朴素通达/批判通达”三状态对照是否直接出自《被压迫者教育学》，须回到本书具体译本核对，并与其其他著作中关于意识形态/意识形态阶段的论述区分。暂将三状态对照标为解析稿的比较性整理，不作本书原有固定量表。通过批判性反思，将客观现实转化为历史现实中可改变的议题。解析稿将相关概念整理为意识状态对照——非通达意识（听天由命，现实是命定）→单纯意识（意识到不公但归因于个人或超自然）→批判意识（现实是历史的、可变的，人能在行动中改造它），不表示个体必然按固定顺序发展。
 
 机制是"看归因落在哪里"：同一困境，非通达意识说是命，单纯意识说是自己不够好或老板脾气差，批判意识则指出这是可改变的历史/制度安排。可把归因方式作为讨论线索，但不得将个体或群体固定归类；意识状态具有情境性、领域差异和变化性。它对抗的是把不公内化为个人缺陷的错觉，也对抗" consciousness-raising 一次觉醒就够"的错觉。
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 - **来源**：魔幻/非通达、朴素通达与批判通达意识的区分主要见于Freire *Education for Critical Consciousness*（英文版1973），不是《被压迫者教育学》的正式三阶段模型。
 - **方法论的使用**：本卡把这些意识状态整理为比较框架，用于分析人们如何解释现实；不得把它当作固定、线性或普遍适用的发展量表。
 - **结论**：识字不等于意识化；《被压迫者教育学》第3章强调通过对话和生成主题调查发展批判意识。
-- **结果**：这是跨文本综合，不能作为《被压迫者教育学》自身提出三阶梯的证据。
+- **结果**：这是跨文本综合，不能作为《被压迫者教育学》自身提出三状态对照的证据。
 
 ### 案例 2：Angicos成人扫盲实验（外部历史资料，非本书逐页核验案例）
 - **问题**：贫困农民长期把处境视为命定，如何使其从"读词"走向"读世界"？
@@ -70,7 +70,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m76-banking-diagnostic` 的区别：储蓄诊断表看关系结构（谁在教谁被教），意识三阶梯看认知归因（命/个人/历史）；一个诊断权力，一个诊断意识。
+- 与 `cangjie-m76-banking-diagnostic` 的区别：储蓄诊断表看关系结构（谁在教谁被教），意识三状态对照看认知归因（命/个人/历史）；一个诊断权力，一个诊断意识。
 - 与 `cangjie-m76-praxis-spiral` 的区别：本 skill 评估意识水位，praxis 螺旋推动意识上升——评估与推动先后衔接。
 
 ---
@@ -81,13 +81,13 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
    - 完成标准：议题具体到可讲述的真实事件，不含抽象大词。
 2. **收集归因原话**：让当事人用自己的话解释"为什么会这样"，记录原话。
    - 完成标准：至少一份可复述的原话式解释，含因果判断。
-3. **判定阶梯**：按非通达/朴素通达/批判通达三层归类，标出判定依据（命定词？个人归因？历史可变？）。
+3. **描述意识状态**：按非通达/朴素通达/批判通达三层归类，标出判定依据（命定词？个人归因？历史可变？）。
    - 完成标准：层位明确，依据来自原话而非推测。
    - 判停条件：若原话不足或当事人不愿解释，停止评估，先做对话五条件检查。
-4. **找上升一级的切口**：只推一级——从命定到"这可以讨论"，从个人归因为"哪些结构在起作用"。
+4. **寻找新的解释切口**：提出一个可讨论的新解释方向——从命定解释转向可讨论的问题，从个人归因转向考察制度和历史条件。
    - 完成标准：产出一个具体切口问题，不越级灌输批判结论。
 5. **交给 praxis 螺旋**：用小行动验证新归因，行动后再评估层位。
-   - 完成标准：产出"层位判定 + 切口问题 + 行动验证 + 复评日期"。
+   - 完成标准：产出"状态描述 + 切口问题 + 行动验证 + 复评日期"。
 
 ---
 
