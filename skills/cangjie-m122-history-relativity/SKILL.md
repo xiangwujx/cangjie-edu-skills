@@ -2,15 +2,15 @@
 name: cangjie-m122-history-relativity
 description: |
   当你想判断"同一个行为/症状"在不同处境、不同人生阶段是否有不同含义，避免用同一个标签套所有人时使用。语言信号：「同样的行为意思一样吗」「他在不同场合判若两人」「这个症状说明什么」「别一概而论」。适用于临床个案概念化、教育观察、人事评估、跨文化理解；不适用于需要统一标准的合规判定或快速筛查。英文触发：relativity of history / same symptom different meaning / case formulation / contextual diagnosis.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第一章「病史的相关性和相对性」；第四节「个案对照」；第二节「病史的相对性」论证强度；第六节「J1」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: 2018 Chinese edition, Chapter 1 “病史的相关性和相对性” (contents listing p.27): “A neurological crisis in a small boy: Sam” and “A combat crisis in a marine” are two different cases used to show the relevance of individual history and context.
 tags: [relativity, case-formulation, context, dual-case, diagnosis]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-comparison, cangjie-m122-read-situation-four-questions, cangjie-m122-zone-mode-form]
 ---
 
 # 病史相对性：同一症状，意义随处境而变
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「同一症状，在不同阶段与处境中意义不同。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著病例与蒸馏者操作化
 
 ### 案例 1：山姆与海军陆战队员（第一章／第四节）
 - **问题**：同一症状在不同年龄与社会处境中意义是否相同？
@@ -92,13 +92,13 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 - 急性风险处置，没有时间做处境辨析。
 - 症状有明确器质性病因，须走医学路径。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把症状当事实，脱离阶段与处境（第一节压力一、第七节最强版本）。
 - 证据类型混用——个案、民族志、史料以同一语气使用，使人高估确定性（第四节弱点一）。
 - 相对性滑向"什么都不可判断"，失去可操作的判据。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 民族志材料二手，配置描述易受原研究者框架影响（第四节弱点二）。
 - 观察者立场未被讨论——埃里克森如何选择材料未作反思（第五节隐藏前提三）。
