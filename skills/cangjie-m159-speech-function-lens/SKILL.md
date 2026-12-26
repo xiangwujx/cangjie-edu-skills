@@ -2,19 +2,19 @@
 name: cangjie-m159-speech-function-lens
 description: |
   当你听到一段话（孩子、会议、网络发言），想判断它到底是"说给自己听"还是"说给别人听"、想鉴别热闹讨论里有多少是真交流时使用。语言信号：「各说各话」「热闹但没交流」「这算讨论吗」「他是不是在自言自语」。适用于幼儿语言观察、会议复盘、亲子倾听、课堂讨论诊断；不适用于只需逐字记录或纯翻译的场合，也不把功能分类当成价值评判。英文触发：egocentric speech / socialized speech / collective monologue / functional classification of speech.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 第一部分「儿童言语的功能与自我中心语言」；4.1分部分核心论点；4.2「言语的功能分类」「自我中心言语」「社会化言语」；9.1「言语功能分类器」
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: Chapter I, pp.5–43, especially pp.9–20 and pp.34–43; Chapter II, pp.50–73. Age ranges and speech proportions must remain tied to the specific samples and chapters.
 tags: [speech-function, egocentric, socialized, observation, diagnosis]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangjie-m159-clinical-probe, cangjie-m159-nine-step-listening-loop]
 ---
 
 # 言语功能分类器：先判"说给谁听"，再决定如何回应
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「言语必须按功能而非形式分类——同一句话的功能可能截然相反（独白式提问 vs 真正的求答）；功能分类使不可见的思维获得了可统计、可追踪的显影剂。」【原文·短句】
+> 「言语必须按功能而非形式分类——同一句话的功能可能截然相反（独白式提问 vs 真正的求答）；功能分类使不可见的思维获得了可统计、可追踪的显影剂。」【蒸馏者概括】
 
-— 据解析文本「4.2 言语的功能分类」与「第一部分 儿童言语的功能与自我中心语言」【原文·短句】，锚点：4.1分部分核心论点、4.2自我中心言语/社会化言语、9.1言语功能分类器
+— 据解析文本「4.2 言语的功能分类」与「第一部分 儿童言语的功能与自我中心语言」【蒸馏者概括】，锚点：4.1分部分核心论点、4.2自我中心言语/社会化言语、9.1言语功能分类器
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangj
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著观察材料与解析稿示例
 
 ### 案例 1：集体独白的现场（2.4 经典案例）
 - **问题**：两个孩子并排搭积木，一个说"我搭了一列火车去巴黎"，另一个同时说"我的火车撞车了"，声音相接、节奏相应——这是交流吗？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangj
 - 单句脱离情境、无法观察说话者与听者关系的材料。
 - 需要对言语做道德/礼貌评价（分类器是描述工具，不是价值审判）。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 以交流标准误读独白——把孩子的自言自语当成"不礼貌、不合群"去纠正。
 - 为热闹讨论自满——把集体独白当充分交流写进观察记录（见六章"假讨论"案例）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 功能判断依赖研究者诠释，效度是百年方法论争论焦点，需与统计互证。
 - 维果茨基证明困难任务中自我中心言语会上升，比例不可机械划线。
