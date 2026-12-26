@@ -2,7 +2,7 @@
 name: cangjie-m113-evaluation-as-contrast
 description: |
   当你要判断课程/培训是否真的达成了目标，却只有期末考试或满意度打分，或想在教学前就设计好"怎么算成功"时使用。语言信号：「怎么知道有没有效」「怎么评价学习效果」「 Evaluation 提前设计」「考试只是排名吗」。适用于课程评价设计、培训效果评估、形成性反馈、逆向设计；不适用于只需一次性告知结果或纯排名选拔的场合。英文触发：evaluation / formative assessment / behavioral objectives alignment / backward design.
-source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
 source_chapter: 第四章「如何确定这些目标正在实现」；核心立论⑧⑨；认知迁移体系·模型5评价即对照
 tags: [evaluation, formative, assessment, alignment, backward-design]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-two-dimension-objective, cangjie-m113-organization-three-principles]
@@ -118,6 +118,6 @@ related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-two-dimension-ob
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四章、核心立论⑧⑨、模型5评价即对照多处佐证）／V2 ✓（可外推到培训复盘、项目复盘、形成性反馈等书中未明说场景）／V3 ✓（"评价是改进工具非排名""评价先于教学完成""对非预期结果盲视"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对书目信息及部分外部史料，但尚未取得2014年中英双语本逐页复核记录）（第四章、核心立论⑧⑨、模型5评价即对照多处佐证）／V2 ✓（可外推到培训复盘、项目复盘、形成性反馈等书中未明说场景）／V3 ✓（"评价是改进工具非排名""评价先于教学完成""对非预期结果盲视"为反直觉判断）
 - **来源文件**：拉尔夫·温弗雷德·泰勒《课程与教学的基本原理》.md
 - **蒸馏时间**：2026-12-18
