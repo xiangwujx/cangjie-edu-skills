@@ -3,7 +3,7 @@ name: cangjie-m104-evidence-chain-budget
 description: |
   当你要判断一个"学习有效/方案成功"的结论站不站得住，或发现数据很多却说不清到底证明了什么时使用。语言信号：「数据说明什么」「点击率高是不是就是学得好」「怎么证明真的有效」「研究结论可信吗」。适用于研究报告审计、评估设计、学习分析仪表盘审视、对"显著有效"结论做压力测试；不适用于只需描述性统计或数据尚未收集的早期。英文触发：evidence chain / inference budget / data is not evidence / competing explanations / learning analytics.
 source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): ch. 40 Assessment by James W. Pellegrino; ch. 44 Multivocal Analysis by Kristine Lund and Daniel Suthers; ch. 47 Video Research Methods by Derry et al.; ch. 49 Learning Analytics by Carolyn P. Rosé; ch. 50 Epistemic Network Analysis by David W. Shaffer; ch. 51 Statistical Methods by Bram De Wever and Hilde Van Keer
-source_chapter: 2.6「方法贡献：证据不是数据堆积，而是可追溯的论证」；4.1方法论立场；6.1论点7；4.6量化/学习分析/ENA；5.3推理引擎
+source_chapter: Chapter 50 Epistemic Network Analysis (David W. Shaffer), with related assessment/analytics methods in Chapters 40, 44, 47 and 49; “4.6” is an analysis-draft internal anchor, not an original chapter number.
 tags: [evidence-chain, inference, competing-explanations, assessment, research-audit]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-research, cangjie-m104-air-epistemic-audit, cangjie-m104-four-gears-loop]
 ---
