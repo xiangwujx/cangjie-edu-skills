@@ -2,15 +2,15 @@
 name: cangjie-m160-conflict-design
 description: |
   当你想让别人（或自己）真正理解一个概念、改变一个错误观念，而"讲清楚、多重复"都无效时，用受控的认知冲突制造不平衡再重建。语言信号：「讲了还是不懂」「记住了但不会用」「怎么让他真正明白」「直接告诉没用」。适用于概念教学、纠错、科普、培训、说服；不适用于纯技能流程训练或对方承载力不足、会引发系统失衡的场合。英文触发：cognitive conflict / controlled disequilibrium / conservation task / counter-example / misconception repair.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 4.1方法一「反事实的实验设计」与方法五；4.4五步流程第三步〔冲突设计〕；6.5纠偏误读三；7.2③平衡化→个人成长；7.4落地清单「守恒提问」「月度冲突配额」
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter I (knowledge development and formation); the relation between contradiction, regulation and cognitive restructuring is an interpretation across the book, not a named Piaget classroom procedure. Exact original page mapping not yet verified; the existing section anchors refer to the distillation manuscript.
 tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
 related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
 
 # 冲突设计：用受控的不平衡，逼出真正的重建
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「主动为旧图式制造受控的不平衡（反例、变式、错误呈现）——平衡化只被矛盾驱动，不被和平驱动。」【转述·推断】（据4.4第三步概括，措辞微异从严标注）
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：守恒实验作为受控冲突（4.1 方法五 / 5.2）
 - **问题**：儿童坚信"矮胖杯里的水变少了"，如何让他真正理解守恒？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 - 对方承载力不足、冲突会引发系统性失衡或防御崩溃。
 - 只需快速传递信息、无观念改变目标的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"发现学习"误用为无冲突的自由玩耍——恰好绕过机制（6.5纠偏三）。
 - 只有冲突没有重建——制造混乱却不促成更高整合。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 冲突剂量无精确标准，需匹配承载力，系统性失衡需专业支持（7.2③）。
 - 发现学习在民间被放大为"放任探索"——皮亚杰强调冲突而非浪漫化自由（6.4）。
