@@ -2,15 +2,15 @@
 name: cangjie-m122-zone-mode-form
 description: |
   当你想把抽象的社会影响/文化要求追溯到身体层面的具体节律（吃、睡、排、走、试），看照护方式如何塑形自我时使用。语言信号：「文化怎么进入一个人」「身体和行为有什么关系」「早期照护影响什么」「怎么做才有节律」。适用于儿童活动与研学设计、育儿与照护、教育动线设计、理解"社会化"的具体机制；不适用于纯观念层面的讨论或与身体无关的流程。英文触发：zones modes modalities / body to social / Erikson psychosexual modes / care patterns.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第二章「幼儿性欲理论」；第二节「区域—模式—形式」；第三节「模型二：区域—模式—形式」；第四节「追身体节律」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: 2018 Chinese edition, Chapter 2 “幼儿性欲理论” (contents listing pp.38–89); “区域、模式和形式” p.51; “生殖模式和空间形态” p.76. The English concepts are zones, organ modes, and social modalities; they are not a simple one-to-one causal chain.
 tags: [body, zones, modes, care, rhythm, mechanism]
 related_skills: [cangjie-m122-configuration-comparison, cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, cangjie-m122-read-situation-four-questions]
 ---
 
 # 区域—模式—形式：身体经验如何长成社会关系
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「身体区域（口、肛、生殖）对应照护模式（喂、把、放），模式再外化为社会形式（给予、保持、坚持）。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-configuration-comparison, cangjie-m122-eight-stage
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论结构与蒸馏者迁移示例
 
 ### 案例 1：区域—模式—形式的机制建构（第二章）
 - **问题**：身体经验如何转成社会关系？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m122-configuration-comparison, cangjie-m122-eight-stage
 - 把它当成刚性发展规律套用到每个个体。
 - 涉及需要医学处理的身体/发育问题。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把模式当成"性心理阶段"的刻板标签（第三节常见误读）。
 - 目的论倾向：把"未达成"读成"失败"（第四节弱点三）。
 - 证据类型混用，使人高估身体链的确定性（第四节弱点一）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 跨文化验证不足——身体链是否能普遍成立未经检验（第七节站不住）。
 - 以男性身体/职业轨迹为原型，性别分工未问题化（第七节女性主义反驳）。
