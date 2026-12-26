@@ -2,8 +2,8 @@
 name: cangjie-m66-critical-possibility-gate
 description: |
   当你写完一条批判却停在"然后呢"，或列出愿景却没人能落地，想给每个"还能怎样"加一道可执行闸门时使用。语言信号：「批判完了然后呢」「光有愿景不落地」「第一步是什么」「这个方案成本谁担」。适用于方案评审、政策评议、教研发言、个人改变的起步；不适用于纯批判性文本解读或不需要行动的建议。英文触发：critique must lead to action / first step / possibility with cost / from vision to plan.
-source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第三节·迁移边界三·可能语言须有成本核算；第四节·动作五写可能句；第五节·可能语言须有第一步；第七节·可能空转
+source_book: Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning* (Bergin & Garvey, 1988; ISBN 9780897891561 paperback / 9780897891578 hardback). Chinese working title used in this library:《教师作为知识分子：迈向批判教育学》；the source file does not identify its Chinese translation or base edition.
+source_chapter: Chapter 15, “Toward a Language of Critique and Possibility” (1988 edition publisher contents). The first-step checklist, cost accounting, indicators, and stop rules are the distiller’s operationalization, not verified author-prescribed steps.
 tags: [action, first-step, cost-accounting, possibility, decision]
 related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellectual, cangjie-m66-language-audit]
 ---
@@ -21,27 +21,27 @@ related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellect
 
 ## I — 方法论骨架 (Interpretation)
 
-这是把"命名"接到"施工"的闸门。吉鲁反复强调：批判必须接上可能，否则只是怨言；而可能语言若停在宣告、不给第一步，就是空转、就是修辞。全书的软肋恰在这里——第四部分给出方向（团结、希望、公民勇气），却几乎没有"如何在一个被问责制捆住的学校里开始"的说明。
+这是把"命名"接到"施工"的闸门。吉鲁以“批判与可能”组织教育论述，强调批判不应封闭替代性想象。本卡进一步把“可能”转成第一步、成本与风险检查；这些细化程序不能直接归为作者原有算法。全书的软肋恰在这里——第四部分给出方向（团结、希望、公民勇气），却几乎没有"如何在一个被问责制捆住的学校里开始"的说明。
 
 机制是"批判—可能—第一步"三段式，外加成本核算：每条批判后强制写一句"那么可以怎样，第一步是什么"，并对这个"可以怎样"追问时间从哪来、风险谁担、失败怎么办。它对抗的是两种失效：只拆不建的怨言，与只喊不做、无成本的口号。解析文本给吉鲁的最强辩护是："知识分子不是加班，是立场"，但即便如此，可能语言仍须可操作。
 
-作者判断（经解析文本整理）：读它若只学到姿态，就把批判当成身份表演；读它若学到"命名之后要施工"，才算用对。这一闸门可迁移到任何从批判/愿景走向行动的场景。
+本卡的判断：若用于方案设计，应把愿景继续转化为可检验的行动条件；这是实践性扩展，不是对吉鲁原话的转述。这一闸门可迁移到任何从批判/愿景走向行动的场景。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：写可能句（第四节·动作五）
+### 示例 1：将“可能语言”转化为行动问题（蒸馏者操作化）
 - **问题**：如何防止批判停留在否定？
-- **方法论的使用**：每条批判后面必须跟一句"那么可以怎样，第一步是什么"。
+- **方法论的使用**：在行动设计场景中，可在批判后追问“还有什么替代方案，第一步是什么”。
 - **结论**：可操作性是可能句的判据。
-- **结果**：成为五项技术动作之一，把批判接到建构。
+- **结果**：这是本卡设计的操作问题，不据此断言原书有一套“五项技术动作”。
 
-### 案例 2：成本核算作为迁移边界（第三节·边界三）
+### 示例 2：为替代方案补充资源与风险条件（蒸馏者扩展）
 - **问题**：为什么多数"愿景"落不了地？
-- **方法论的使用**：任何"还能怎样"都回答时间、风险、失败兜底。
+- **方法论的使用**：方案进入执行阶段时，补充时间、责任、风险与失败处置。
 - **结论**：无成本核算的可能语言就是修辞。
-- **结果**：三条迁移边界之一，防止批判教育学滑成"空喊解放"。
+- **结果**：作为本卡的实施约束，防止行动建议停留在口号。
 
 ---
 
@@ -91,14 +91,14 @@ related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellect
 - 尚在认知澄清阶段，过早要求第一步会打断理解。
 - 探索性研究，第一步尚未可知。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险
 
 - 可能语言空转：第四部分给方向却无"如何在问责制学校开始"的说明。
 - 把批判当身份表演——只学姿态，不学施工。
 
-### 作者的盲点 / 时代局限
+### 理论来源与证据边界
 
-- "可能语言须有成本核算"是解析文本对本书的补强，原书本身恰恰缺这一步。
+- 成本核算、第一步、量化指标和失败兜底均为蒸馏者增加的实施工具；不可误标为吉鲁原书的明确要求。
 - 教师时间、考试、问责之下，英雄模型的可操作性弱。
 
 ### 容易混淆的邻近方法论
