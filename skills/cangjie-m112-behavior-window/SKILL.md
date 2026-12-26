@@ -33,7 +33,7 @@ related_skills: [cangjie-m112-active-listening, cangjie-m112-i-message, cangjie-
 ### 案例 1：手机使用时间冲突的窗口定诊（解析稿现代迁移示例，非原著案例）
 - **问题**：青春期孩子深夜玩手机，父母要睡眠与规则，孩子要自主与社交。
 - **方法论的使用**：第一步窗口定诊——双方需求发生冲突；此时应转入无输家方法，而不是把“冲突窗口”列为行为窗口的第三个区域。
-- **结论**：属于双方共同拥有问题区，后续走无输家方法，而非单纯倾听或单向表达。
+- **结论**：双方共同拥有问题，后续走无输家方法，而非单纯倾听或单向表达。
 - **结果**：提醒父母先区分孩子拥有的问题、父母拥有的问题和双方需求冲突，再选择相应技能。
 
 ### 案例 2：九环中的窗口分诊（解析稿流程归纳，非原著固定九环）
@@ -114,7 +114,7 @@ related_skills: [cangjie-m112-active-listening, cangjie-m112-i-message, cangjie-
 - composes-with: `cangjie-m112-active-listening`（孩子窗口的执行动作）
 - composes-with: `cangjie-m112-i-message`（父母窗口的执行动作）
 - composes-with: `cangjie-m112-shifting-gears`（窗口动态切换时的换挡）
-- audited-by: `cangjie-m112-no-lose-method`（冲突窗口进入共创流程）
+- audited-by: `cangjie-m112-no-lose-method`（双方共同拥有问题区进入共创流程）
 
 ## 审计信息
 
