@@ -10,7 +10,7 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-reason-structure-ex
 
 # 定位而不定级：阶段是理由结构，不是人品标签
 
-## R — 原文 (Reading)
+## R — 蒸馏者概括（非作者逐字原文）
 
 > 蒸馏者总结：“定位而不定级”是对阶段理论使用边界的概括。Kohlberg原著直接支持的是：阶段识别应依据道德推理；阶段构念效度不是对个人道德价值的评分。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-reason-structure-ex
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿迁移与误读归纳示例
 
 ### 案例 1：村民议事中的标签化风险（解析稿迁移示例）
 - **问题**：基层协商中，如何用阶段思路而不压制不同意见？
