@@ -2,7 +2,7 @@
 name: cangjie-m115-output-loop
 description: |
   当你学了很多却记不住、说不出、用不上，或想让输入真正沉淀成能力时使用。语言信号：「学了就忘」「看懂了但讲不出来」「输入很多没有输出」「怎么把知识变成自己的」。适用于读书笔记、培训转化、知识管理、费曼式讲述；不适用于纯放松式消遣阅读，也不把输出等同于机械摘抄。英文触发：output-driven learning / learning by teaching / input-to-output / retrieval / Feynman technique.
-source_book: Takashi Saito, 偉人たちのブレイクスルー勉強術：ドラッカーから村上春樹まで (Bunshun, 2010, ISBN 9784163723501; Japanese paperback edition 2012, ISBN 9784167838065). Chinese translation《学会学习：从认知自我到高效学习》，张祎诺译，江西人民出版社2016年3月，ISBN 9787210081708; the Chinese title is a translated edition of the 2010 Japanese anthology, not a generic theory textbook
+source_book: 斋藤孝《偉人たちのブレイクスルー勉強術》（文藝春秋，2010，ISBN 9784163723501）；中文译本《学会学习：从认知自我到高效学习》，张祎诺译，江西人民出版社，2016，ISBN 9787210081708。
 source_chapter: 解析稿内部锚点（Part/§编号须以2016年中文译本目录复核）：三.第八环输出；六.第八步输出闭环；4.1 Part3剪报/耳学/聊天术；七.1论点七；8.2剪报学习法的数字时代；9.2输出闭环
 tags: [output, retrieval, note-taking, teaching, consolidation]
 related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cangjie-m115-trial-match-learning]
@@ -20,7 +20,7 @@ related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cang
 
 ## I — 方法论骨架 (Interpretation)
 
-输出闭环要求学习终点不是"看完/听懂"，而是"产出"——剪报、聊天、讲述、写作。输入必须以输出验收，方法才算闭环。这是全书九环的第八环，也是"原创"的前提。
+输出闭环要求学习终点不是"看完/听懂"，而是"产出"——剪报、聊天、讲述、写作。输入必须以输出验收，方法才算闭环。这是蒸馏稿整合的九步学习闭环中的第八环；九步框架属于蒸馏者的系统化重组，不能归为斋藤孝原著的固定结构。
 
 机制是"以出促入"：讲述、整理、写作迫使你把模糊理解压缩成清晰表达，暴露出真正没懂的地方。它对抗的是"看完就算"的错配（七·Q7 反身追问：你读这本书的方式是不是又一次"看完就算"）。
 
