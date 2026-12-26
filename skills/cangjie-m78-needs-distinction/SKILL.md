@@ -8,7 +8,7 @@ tags: [needs, expressed-inferred, paternalism, power, policy]
 related_skills: [cangjie-m78-caring-relation, cangjie-m78-inversion-method, cangjie-m78-home-conditions-audit, cangjie-m78-concept-rebuttal]
 ---
 
-# 需要二分：表达的需要在前，推断的需要在后
+# 需要二分：区分表达需要与推断需要，倾听、评估并协商
 
 ## R — 来源锚点与文本状态 (Reading)
 
@@ -85,8 +85,8 @@ related_skills: [cangjie-m78-caring-relation, cangjie-m78-inversion-method, cang
    - 判停条件：若推断项无否认出口，判为越权，回到第1步。
 4. **说明差距而非代替决定**：专业方说明"你要的"与"可能的"之间的差距。
    - 完成标准：产出"他要的/能给的"并列表。
-5. **以表达项为先落地**：方案从当事人说的需要起步。
-   - 完成标准：方案起点可追溯到当事人原话。
+5. **协商表达与推断需要**：把当事人的表达作为重要输入，同时说明任何推断需要的依据、限制与可质疑路径。
+   - 完成标准：方案说明如何听取表达、如何判断推断、如何协商分歧。
 6. **反思需要是否被制造**：检查表达需要是否受广告/舆论/权威塑造。
    - 完成标准：能识别一处可能的外部塑造。
 
@@ -121,7 +121,7 @@ related_skills: [cangjie-m78-caring-relation, cangjie-m78-inversion-method, cang
 ## 相关 skills
 
 - composes-with: `cangjie-m78-caring-relation`（动机移位的前提）
-- composes-with: `cangjie-m78-inversion-method`（倒置后政策以表达需要为起点）
+- composes-with: `cangjie-m78-inversion-method`（倒置后的政策需同时评估表达需要与推断需要）
 - audited-by: `cangjie-m78-home-conditions-audit`（制度审查须查需要来源）
 - contrasts-with: `cangjie-m78-concept-rebuttal`（用反例检验"推断=专业判断"）
 
