@@ -2,8 +2,8 @@
 name: cangjie-m83-invitation-detector
 description: |
   当孩子（或学生）抛出一个让你措手不及、"答不上来"或看着像胡思乱想的问题，你需要判断它究竟是要一个知识答案，还是一封邀请你进入哲学对话的请帖时使用。语言信号：「孩子问了个怪问题」「这算不算胡思乱想」「我该怎么接」「这是正经问题还是瞎问」。适用于亲子对话、课堂提问处理、判断哪些追问值得认真对待；不适用于明确的事实查询（如"太阳几点落山"）和纯流程操作问题。英文触发：philosophical invitation / spot a philosophical question / child's why / question vs answer.
-source_book: 《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）
-source_chapter: 2.3「认知贡献·请帖识别器」；4.2「问题请帖（The Invitation of Questions）」；6「哲学玩伴九步闭环·第一步请帖识别」；7.1论点四
+source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+source_chapter: 2.3「认知贡献·请帖识别器」；4.2「问题请帖（The Invitation of Questions）」；6「哲学玩伴九步闭环·第一步请帖识别」；7.1论点四；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [invitation-detection, philosophical-question, child-wonder, diagnosis, listening]
 related_skills: [cangjie-m83-probe-over-answer, cangjie-m83-underestimation-alert, cangjie-m83-playmate-cultivation]
 ---
