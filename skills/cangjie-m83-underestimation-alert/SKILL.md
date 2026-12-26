@@ -5,7 +5,7 @@ description: |
 source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
 source_chapter: 2.2「理论革新·系统批判低估偏向」；4.2「低估之谬（The Underestimation Fallacy）」；9.1「低估警报」；6「第八环·批判低估」；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [underestimation, measurement-bias, capability, children, diagnostic]
-related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, cangjie-m83-text-juxtaposition]
+related_skills: [cangjie-m83-invitation-detector, cangjie-m83-text-juxtaposition]
 ---
 
 # 低估警报：先怀疑自己的量表，再怀疑孩子的能力
@@ -103,7 +103,7 @@ related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, c
 ## 相关 skills
 
 - composes-with: `cangjie-m83-invitation-detector`（识别请帖时同步拉响低估警报）
-- composes-with: `cangjie-m83-five-six-window`（儿童对话中的概念区分与理由表达可作为观察材料，但不能推导年龄群体优劣）
+- composes-with: `cangjie-m83-invitation-detector`、`cangjie-m83-text-juxtaposition`（从提问意图与论证材料识别低估风险）
 - audited-by: `cangjie-m83-text-juxtaposition`（用文本对读反证"孩子没有哲学能力"）
 
 ## 审计信息
