@@ -2,8 +2,8 @@
 name: cangjie-m161-structure-diagnosis
 description: |
   当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：structure diagnosis / cognitive water level / conservation probe / reversibility test / stage check.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 六.第一步"结构诊断（Diagnose）"；2.3"阶段诊断镜"；9.1"阶段水位诊断器"；4.2"认知发展四阶段"
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part I, Chapters 1–8, “Education and Teaching Since 1935,” pp.5–123; Part II, Chapter 2, pp.151–180. The structure-diagnosis checklist is a distiller operationalization; exact original page mapping remains pending.
 tags: [diagnosis, conservation, reversibility, stage, prerequisite]
 related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-training-match, cangjie-m161-image-vs-operation, cangjie-m161-action-symbol-ladder]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者操作化与原著理论依据
 
 ### 示例 1：液体守恒任务（经典Piaget任务的简化说明，具体原著出处待核）
 - **问题**：给前运算阶段（约4—7岁）儿童看两杯等量的水，把其中一杯倒入高细杯，儿童断言"高杯的水更多"。
