@@ -2,15 +2,15 @@
 name: cangjie-m122-identity-seam
 description: |
   当青少年在"叛逆/频繁换身份"，或任何人卡在"童年给的身份"与"社会要的角色"之间，你想把它读成一次可承受的妥协而非寻找真我时使用。语言信号：「他到底是谁」「叛逆期怎么办」「找不到自己」「角色混乱」。适用于青少年工作、身份转型辅导、生涯规划、组织角色转换；不适用于需临床干预的身份解离或急性心理危机。英文触发：identity vs role confusion / identity formation / Erikson identity / who am I / adolescent identity.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第七章「人类发展的八个阶段·第五阶段」；第三节「模型五：同一性接缝」；第六节「J8」；第八节「《同一性：青少年与危机》」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: 2018 Chinese edition, Chapter 6 “游戏与理智” section “同一性的出现” (contents listing p.215); Chapter 7, fifth psychosocial crisis “自我同一性对角色混乱” (p.240); Part IV, Chapters 8–11. The fuller identity theory in Identity: Youth and Crisis (1968) is a separate work and must be cited separately.
 tags: [identity, role-confusion, adolescent, compromise, seam, transition]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cangjie-m122-read-situation-four-questions, cangjie-m122-configuration-comparison]
 ---
 
 # 同一性接缝：在"童年给的"与"社会要的"之间妥协
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「同一性不是『找到自己』，而是在『童年给的』与『社会要的』两者接缝处达成的一次可承受的妥协。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cang
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著身份议题与后续著作区分
 
 ### 案例 1：第五阶段"自我同一性对角色混乱"（第七章／第五节）
 - **问题**：青少年期的核心冲突是什么？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cang
 - 急性心理危机——先做安全处置。
 - 把"同一性"当成可强行安装的角色标签。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"同一性"当"真我"——以为存在待发现的本真自我（第六节误用表）。
 - 把"叛逆"当毛病，只问如何纠正（第三节迁移一）。
 - 以男性职业轨迹为原型，忽略关怀与关系维度（第七节女性主义反驳）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - "同一性"是现代社会的产物，普遍性受限——埃里克森自认（第七节反例压力测试）。
 - 历史三章（含青少年/青年传奇）的心理推断远超史料支持（第二节弱处）。
