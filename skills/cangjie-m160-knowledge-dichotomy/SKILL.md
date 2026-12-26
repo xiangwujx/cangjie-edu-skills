@@ -2,15 +2,15 @@
 name: cangjie-m160-knowledge-dichotomy
 description: |
   当你面对"学不会/教不会"、想搞清某类知识该用哪种学法（练变式还是做中学反思）、或想判断一个知识断言属于经验事实还是逻辑结构时使用。语言信号：「这该背还是该练」「学了很多却用不上」「这是事实还是规则」「两类知识混着教」。适用于学习方法设计、课程分类、知识管理、教学设计；不适用于无法区分主导成分的混合知识或只需统一处理流程的场合。英文触发：physical knowledge / logico-mathematical knowledge / knowledge dichotomy / learning by doing / variable practice.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.2核心立论②（知识的两类）；3.2双杀框架；4.4五步流程第一步〔知识分类〕；5.1论点②；5.2核心概念表「物理知识/守恒概念」；7.1模型二（二分模型）；7.2②二分学习方法卡
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter I (development and formation of knowledge); the physical/logico-mathematical distinction is a theoretical distinction, not a universal two-box taxonomy for every applied knowledge item. Exact original page mapping not yet verified.
 tags: [knowledge-types, dichotomy, learning-method, physical, logico-mathematical]
 related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-schema-governance, cangjie-m160-conflict-design]
 ---
 
 # 知识二分刀：物理知识问经验，逻辑数学知识问动作
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「物理知识与逻辑数学知识的区分：前者以客体的经验属性为内容（物体守恒），后者以主体动作为来源（计数、序列）——后者建构的规则回过来组织前者。」【转述·推断】（据2.2论点②概括，措辞微异从严标注）
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：为知识立法的二分（2.2 / 5.1）
 - **问题**：逻辑数学知识（数学、逻辑）无经验对应物，摹写论如何解释？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit
 - 只需统一流程处理、不需区分方法的场景。
 - 客体的经验属性与主体结构都同样关键的复杂技能。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 混淆两类知识的来源——把逻辑结构当经验事实去观察，注定学不到。
 - 用"变式练习"教结构知识，或用"反思抽象"教纯事实，导致低效（7.2②）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 知识二分的界线在现代模糊——统计学习与物理知识的边界使二分受损（5.2）。
 - 现代逻辑（命题、模态、概率推理）远超群集模型，逻辑刻画古朴（6.1）。
