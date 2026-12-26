@@ -2,8 +2,8 @@
 name: cangjie-m75-challenge-inventory
 description: |
   当你或组织陷入"来不及了""存量正在贬值"的焦虑，想把模糊的不安变成可处理的课题清单时使用。语言信号：「世界变得太快」「我这行是不是要完了」「哪些东西正在贬值」「先别谈方案，先看挑战」。适用于职业规划、组织战略盘点、课程与培训需求诊断、个人年度复盘；不适用于价值恒定的内在修养（品性、健康、信任）或需要立刻执行的紧急决策。英文触发：challenge inventory / change diagnosis / skills obsolescence / VUCA / future-proofing.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之一「现代人面临的各种挑战」（第19页）；第三节 F1挑战框架；第五节「三个真问题」真问题一；第八节「跨场景思维模型五条」①挑战清单法
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part I, Chapter 1, “Challenges that face modern man” (English edition p.25; Chinese 1985 edition chapter begins around p.19). The seven modern challenges listed are historically situated, not a timeless or exhaustive taxonomy.
 tags: [challenge, diagnosis, change, obsolescence, planning]
 related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-stock-flow-reframe, cangjie-m75-multi-channel-supply]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-stock-flow-reframe, 
 > 「对于人，对于所有的人来说，生存从来就是意味着一连串的挑战。」【解析稿所载原文转述；非逐字引文，待底本核验】
 > 「变化加速使部分知识与技能的适用性可能随环境变化而下降，正规学校教育难以单独覆盖人生各阶段的全部学习需要。」【解析稿转述/蒸馏者推断，非原文引语】
 
-— 据解析文本「第一部分之一 现代人面临的各种挑战」「第三节 F1挑战框架」「第八节 ①挑战清单法」【原文+转述·推断】，锚点：第一部分之一第19页、F1挑战框架、第五节真问题一、第八节跨场景思维模型①
+— 据1975年英文增订版第一部分第1章“Challenges that face modern man”核对；该章先区分长期存在的人生挑战，再列出当时的新型挑战。1985年中文译本页码逐页映射待原书扫描件核验。
 
 ---
 
@@ -124,6 +124,6 @@ related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-stock-flow-reframe, 
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第一部分之一第19页、第三节F1挑战框架、第五节真问题一、第八节模型①四处佐证）／V2 ✓（可外推到职业规划、组织战略、课程需求诊断等书中未明说的场景）／V3 ✓（"生存从来就是一连串挑战""焦虑写成清单即成课题"为反直觉判断，且作者自设基础素养失效边界）
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者明确命题与本卡操作化工具已分层
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
