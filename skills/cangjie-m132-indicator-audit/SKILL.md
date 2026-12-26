@@ -10,7 +10,7 @@ related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-development
 
 # 指标审查：测量方式限定结论
 
-## R — 原文 (Reading)
+## R — 核心表述（蒸馏者概括，非作者原文）
 
 > 蒸馏者总结：某项任务未测出行为，不能单独证明相应能力不存在；应检查任务要求和测量指标。
 
