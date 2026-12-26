@@ -2,15 +2,15 @@
 name: cangjie-m124-development-harmony-balance
 description: |
   当你评估一个成长方案或人生安排，纠结该"把长处推到极致"还是"补齐短板求均衡"，或怀疑自己顾此失彼时使用。语言信号：「要不要专精」「全面发展还是术业专攻」「是不是太偏了」「当前方案该侧重什么」。适用于成长规划、教育与培训方案评估、人生阶段取舍；不适用于单项竞技冲刺或明确需要扬长的场景。英文触发：development and harmony / depth vs balance / specialization vs well-rounded / 发达且调和。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: Wang Guowei, “On the Purpose of Education” (original essay); old sections 4 and 8 refer to the 2026 distillation manuscript, not original essay sections.
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [balance, development, specialization, growth-planning]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-five-step-purpose-design, cangjie-m124-know-feel-will-diagnosis]
 ---
 
 # 发达且调和之衡：纵向极致与横向平衡的尺
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 「谓人之能力无不发达且调和是也——发达是纵向的极致，调和是横向的平衡；偏科教育失发达，专制教育失调和。」【原文·短句 + 转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-five-step-purp
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著“发达且调和”论点与蒸馏者解释
 
 ### 案例 1：发达与调和的黄金双重规定（开头、第4节）
 - **问题**：什么叫"完全"？
