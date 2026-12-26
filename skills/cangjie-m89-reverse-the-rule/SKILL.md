@@ -2,7 +2,7 @@
 name: cangjie-m89-reverse-the-rule
 description: |
   当你要写一篇有洞察的文章、讲一堂课、做一次分享，想把一条人人相信的常识翻转过来露出被遮住的机制时使用。语言信号：「大家都觉得应该……但其实」「怎么把老生常谈讲出新意」「这个常识哪里不对」「破除误区」。适用于写作立意、教学破题、科普祛魅、产品文案、观点表达；不适用于需要稳妥陈述事实的公文、说明书或没有可翻转常识的场合。英文触发：reverse the rule / counterintuitive reframe / challenge the assumption / common myth / contrarian framing.
-source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), as the text corpus analyzed; “reverse-the-rule” is a distiller's method, not Winnicott's named clinical or educational method. 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), as the text corpus analyzed; “reverse-the-rule” is a distiller's method, not Winnicott's named clinical or educational method. 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 第四节「解析本书方法论·一、方法总骨架：场景还原＋反向提法＋临床描述」；第四节表4-1「反向提法」；第四节二、动作二「找被翻转的常识」
 tags: [reframe, counterintuitive, writing, teaching, myth-busting]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-holding-before-explanation, cangjie-m89-transitional-space, cangjie-m89-true-false-self-detect]
