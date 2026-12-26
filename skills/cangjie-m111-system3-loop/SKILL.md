@@ -2,8 +2,8 @@
 name: cangjie-m111-system3-loop
 description: |
   当你写作、编程、研究或决策时，卡在"既要想又要想得对"、直觉和逻辑互相打架，或想让模糊猜想被反复校正变清晰时使用。语言信号：「想不出又不敢乱写」「直觉告诉我这样但说不清」「怎么让想法越来越准」。适用于写作、编程、研究、决策、任何深度思考；不适用于高度陌生领域（直觉一开始不可靠）或只需一次性给出答案的场景。英文触发：system 3 / intuition and logic loop / refine by checking / metacognitive correction / spiral refinement.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程
 tags: [system3, metacognition, intuition, logic, spiral]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-anchor, cangjie-m111-writing-as-thinking]
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-an
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M2、二.1系统3主张、三.2 F4、六.1 F3、五.3五步多处佐证）／V2 ✓（可外推到写作、编程、研究、决策）／V3 ✓（"直觉先出稿逻辑后审""系统3为原创扩展"为反直觉且需审慎的判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M2、二.1系统3主张、三.2 F4、六.1 F3、五.3五步多处佐证）／V2 ✓（可外推到写作、编程、研究、决策）／V3 ✓（"直觉先出稿逻辑后审""系统3为原创扩展"为反直觉且需审慎的判断）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18
