@@ -2,15 +2,15 @@
 name: cangjie-m173-cross-cultural-symbol-audit
 description: |
   当你在解释儿童艺术发展差异时只强调普遍阶段、忽略文化工具与环境，或想审查"某符号形式的发展是否受可得性影响"时使用。语言信号：「全世界的孩子都一样吗」「文化会影响艺术发展吗」「这个阶段是普遍的吗」「环境提供了什么」。适用于比较教育、跨文化研究、课程资源配置审查；不适用于单一文化内的个体诊断，也不把文化当作唯一决定因素。英文触发：cross-cultural development / symbol availability / cultural variable / universal vs variable.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」·核心立论其五；第4节（二）核心概念「跨文化变量」；第5节领域分立五问法·第五步；第7节具名对手·古德曼；跨文化章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: No dedicated cross-cultural chapter is identified in the 1973/1994 table of contents. The cultural-variable and symbol-availability audit is a distiller-created research-design extension; Gardner's exact text/page support remains unverified. Do not present this as Gardner's explicit cross-cultural model.
 tags: [cross-cultural, symbol-availability, universal-vs-variable, context, audit]
 related_skills: [cangjie-m173-symbol-system-lens, cangjie-m173-three-domains-audit, cangjie-m173-five-question-domain-loop]
 ---
 
 # 跨文化符号审查：普遍性与可得性并认
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「发展的普遍性与文化变量须同时承认——符号系统的可得性（乐器、纸张、故事）塑造发展的路径。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m173-symbol-system-lens, cangjie-m173-three-domains-aud
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的跨文化研究设计示例
 
 ### 案例 1：符号可得性塑造路径（第2节·核心立论其五 / 跨文化章【转述·推断：归属】）
 - **问题**：艺术发展是普遍规律还是文化产物？
@@ -92,13 +92,13 @@ related_skills: [cangjie-m173-symbol-system-lens, cangjie-m173-three-domains-aud
 - 需要即时决策、无对照数据的场合。
 - 把文化当作唯一解释、否定任何普遍性的相对主义立场。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把某文化数据当全人类规律——普遍主义误用。
 - 用古德曼的约定性抹平普遍性——张力未处理。
 - 七十年代数据以美国语境为主，"普遍"边界未审。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 档案代表性有限（后续作品才补跨文化研究）。
 - 数字媒介下符号可得性的新形态未预见。
