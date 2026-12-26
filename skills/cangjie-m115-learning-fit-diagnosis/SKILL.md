@@ -61,7 +61,7 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-lea
 - 「我是晨型还是夜型 / 早上还是晚上学」
 - 「我适合自学还是群学 / 独自还是讨论」
 - 「怎么测出我的学习类型 / 学习风格」
-- 英文：lear（蒸馏者构造的跨Skill迁移示例，非原著案例）ning style diagnosis / chronotype / learning fit / self-assessment
+- 英文：learning style diagnosis / chronotype / learning fit / self-assessment
 
 ### 与相邻 skill 的区分
 
