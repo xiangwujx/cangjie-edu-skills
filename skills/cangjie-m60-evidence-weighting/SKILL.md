@@ -28,7 +28,7 @@ related_skills: [cangjie-m60-design-based-iteration, cangjie-m60-learning-design
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与操作化示例
 
 ### 示例 1：与Hattie研究对读（蒸馏者跨文献比较，不是本书案例）
 - **问题**：反馈为何高效？PBL为何效应平平？单一证据语言答不全。
