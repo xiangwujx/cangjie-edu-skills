@@ -8,7 +8,7 @@ tags: [kolb, experiential-learning, reflection, experimentation, completeness-ch
 related_skills: [cangjie-m77-learning-type-diagnostic, cangjie-m77-tacit-channel, cangjie-m77-nine-step-design-loop, cangjie-m77-triadic-checkup]
 ---
 
-# 库伯圈完整度检查：经验—反思—抽象—实验，缺一步即残缺
+# 库伯学习圈检查：经验—反思—抽象—实验，检查关键环节是否覆盖
 
 ## R — 来源锚点与文本状态 (Reading)
 
