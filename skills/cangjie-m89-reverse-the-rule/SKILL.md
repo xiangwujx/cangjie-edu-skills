@@ -2,7 +2,7 @@
 name: cangjie-m89-reverse-the-rule
 description: |
   当你要写一篇有洞察的文章、讲一堂课、做一次分享，想把一条人人相信的常识翻转过来露出被遮住的机制时使用。语言信号：「大家都觉得应该……但其实」「怎么把老生常谈讲出新意」「这个常识哪里不对」「破除误区」。适用于写作立意、教学破题、科普祛魅、产品文案、观点表达；不适用于需要稳妥陈述事实的公文、说明书或没有可翻转常识的场合。英文触发：reverse the rule / counterintuitive reframe / challenge the assumption / common myth / contrarian framing.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
+source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), as the text corpus analyzed; “reverse-the-rule” is a distiller's method, not Winnicott's named clinical or educational method. 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 第四节「解析本书方法论·一、方法总骨架：场景还原＋反向提法＋临床描述」；第四节表4-1「反向提法」；第四节二、动作二「找被翻转的常识」
 tags: [reframe, counterintuitive, writing, teaching, myth-busting]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-holding-before-explanation, cangjie-m89-transitional-space, cangjie-m89-true-false-self-detect]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-holding-before-explan
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「反向提法：把流行的育儿常识翻过来——『不必完美』『不必训练』『不必抢先解释』『不必一直抱着』——每翻一次，就露出一层被常识遮住的机制。」【转述·推断】
 
