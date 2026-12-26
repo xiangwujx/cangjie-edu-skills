@@ -28,7 +28,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与操作化示例
 
 ### 示例 1：项目式学习与问题式学习（第二版第14—15章主题概括）
 - **问题**：学习脱离真实任务，学生不知为何而学。
