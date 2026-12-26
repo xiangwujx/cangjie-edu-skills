@@ -2,7 +2,7 @@
 name: cangjie-m109-forgetting-rediagnosis
 description: |
   当学生或自己"学了又忘、背了还是混"，你想判断遗忘的真正机制再决定复习处方时使用。语言信号：「学了又忘」「背了还是记不住」「复习怎么安排」「为什么会混淆」。适用于复习计划设计、错题归因、个人知识库整理；不适用于程序性技能遗忘或痕迹衰退主导的简单记忆任务。英文触发：forgetting / obliterative subsumption / memory decay / interference / consolidation.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 2.2「遗忘的同化理论」；3.1案例2「遗忘曲线的再解释」；4.2「模糊性同化（Obliterative Subsumption）与保持」；7.2核心短句4
 tags: [forgetting, subsumption, retention, discriminability, review-strategy]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-advance-organizer, cangjie-m109-five-step-lesson-loop]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-int
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）。本卡“7.2、9.4”等为现代解析文本内部编号；原始解析文件未在Library定位。模糊性同化是奥苏贝尔提出的遗忘解释之一，不是全部遗忘机制。
+**版本线索：**本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的*Educational Psychology: A Cognitive View*（1978年第二版）；1968年为Ausubel单著初版。本卡“7.2、9.4”等为现代解析文本内部编号；原始解析文件未在Library定位。模糊性同化是奥苏贝尔提出的遗忘解释之一，不是全部遗忘机制。
 
 > 「【解析稿概括】奥苏贝尔讨论了模糊性同化（obliterative subsumption）导致新知识细节逐渐失去独立性的机制；这只是遗忘的一种解释，不能将所有遗忘都归为同化代价。」【原文】
 
