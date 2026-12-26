@@ -2,8 +2,8 @@
 name: cangjie-m161-four-factor-attribution
 description: |
   当你面对成长/学习瓶颈，想弄清"为什么不会"、避免把一切都归咎于"不努力"或"没天赋"时使用。语言信号：「他到底是没开窍还是没练」「是不是天赋不行」「资料给够了怎么还不会」「问题出在哪一环」。适用于学习困难归因、团队能力诊断、自我瓶颈分析、培训复盘；不适用于需要立即给出操作步骤的纯执行场景。英文触发：four-factor attribution / nature vs nurture / growth bottleneck / maturity experience equilibration / root cause of learning failure.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 六.第二步"机理归因（Explain）"；4.2"四因素发展模型"；9.1"四因素归因盘"；1.2立论三
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The four-factor framework must be distinguished from later Piaget texts and secondary summaries; exact page-level attribution remains pending.
 tags: [attribution, four-factors, equilibration, bottleneck, root-cause]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-reinvention-principle]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-trainin
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论结构与后续研究比较
 
 ### 示例 1：分数教学中的图式归因（蒸馏者构造示例）
 - **问题**：学生判断"1/3 比 1/2 大，因为 3 比 2 大"，学不会分数比较。
