@@ -2,15 +2,15 @@
 name: cangjie-m168-environment-enrichment
 description: |
   当孩子/团队学习机会不足、你想通过改造环境与材料而不是说教来促进发展时使用。语言信号：「环境怎么布置」「是不是该多给点刺激」「光说没用」「材料怎么选」。适用于家庭教育环境设计、教室布置、玩具与材料选择、团队学习氛围设计、产品使用环境优化；不适用于忽视成熟节律或个体差异的强行加码。英文触发：environment as education / enriched environment / learning opportunities / environment design / learning materials.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第二节「总纲与学术坐标」（核心立论其三·环境塑造论）；第四节核心概念「环境说」；第五节真问题二；第七、八、十四、十五章；第六节原文金句（环境愈复杂）
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Upper volume Chapter 2 on childhood/environment; Chapters 7–8 on imitation and suggestibility; Chapter 10 on toys. Lower volume Chapter 14 on children's knowledge tests and Chapter 15 on learning studies. These are separate chapters and study types; the environment→imitation/suggestion→practice chain is a distiller synthesis, not one unified experiment.
 tags: [environment, learning-opportunity, materials, enrichment, design]
 related_skills: [cangjie-m168-modeling-imitation-audit, cangjie-m168-intervention-revalidation-loop, cangjie-m168-theory-case-conclusion]
 ---
 
 # 环境与学习机会：原文主张及现代设计边界
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > “环境愈复杂，儿童期愈长，学习的机会愈多；学习的机会愈多，天赋的智力发展愈大。”【原文节录】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m168-modeling-imitation-audit, cangjie-m168-interventio
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著分章材料与蒸馏者综合
 
 ### 案例 1：不同章节材料的蒸馏者综合
 - **材料**：第七、八章讨论模仿与暗示；第十章讨论玩具；第十四章有儿童知识测验；第十五章含学习研究与作者的两项初步试验。
