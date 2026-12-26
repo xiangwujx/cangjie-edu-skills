@@ -30,7 +30,7 @@ related_skills: [cangjie-m62-core-self-four-pillars, cangjie-m62-attunement, can
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与蒸馏者迁移示例
 
 ### 案例 1：四层与四个关系领域（第二节·表2-2）
 - **问题**：如何把婴儿期切成既分区又不割裂的框架。
@@ -102,7 +102,7 @@ related_skills: [cangjie-m62-core-self-four-pillars, cangjie-m62-attunement, can
 - 把层当里程碑，用"达标/落后"框架施压。
 - 忽略"并存"，以为后来的层取代前面的层。
 
-### 作者的盲点 / 时代局限
+### 理论适用边界与本卡使用限制
 
 - 内容说"并存"，编排却按月龄顺序分章，形成"形式自相矛盾"。
 - 各层月龄界限在不同研究间不一致；样本以西方中产家庭为主。
