@@ -28,7 +28,7 @@ related_skills: [cangjie-m60-preconception-diagnosis, cangjie-m60-deep-learning-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与操作化示例
 
 ### 示例 1：教师用五步框架备课（蒸馏者构造示例）
 - **问题**：教师备课零散、无主线，上完即弃。
