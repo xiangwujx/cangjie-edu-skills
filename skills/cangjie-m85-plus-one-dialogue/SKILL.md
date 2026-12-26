@@ -3,7 +3,7 @@ name: cangjie-m85-plus-one-dialogue
 description: |
   当你想说服别人、推动对方道德推理发展，却发现“讲太深听不懂、讲太浅没触动”时，可尝试引入略高于当前理由结构的论证，并检查对方是否理解；不要把固定+1当作普遍规律。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
 source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially “Moral Stages and Moralization”; Blatt, M. M., & Kohlberg, L. (1975). “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment,” Journal of Moral Education, 4(2), 129–161. DOI 10.1080/0305724750040207.
-source_chapter: Kohlberg (1984), discussion and moral-stage change; Blatt & Kohlberg (1975), classroom discussion intervention. Old chapter labels refer to the distillation manuscript.
+source_chapter: Kohlberg (1984), discussion and moral-stage change; Blatt & Kohlberg (1975), classroom discussion intervention. Old chapter labels refer to the distillation manuscript.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [plus-one, dialogue, scaffolding, moral-education, persuasion]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview, cangjie-m85-just-community]
 ---
