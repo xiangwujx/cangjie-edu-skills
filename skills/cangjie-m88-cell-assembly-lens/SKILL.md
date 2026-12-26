@@ -2,7 +2,7 @@
 name: cangjie-m88-cell-assembly-lens
 description: |
   当你想理解一个概念/记忆/知识为何是"分布式、网络化"而非存在一个单点，或要设计能形成稳固表征的重复经验时使用。语言信号：「记忆到底存在哪里」「概念是不是一张网」「为什么找不到单一位置」「分布式表征」。适用于概念建模、知识图谱、记忆研究理解、学习系统设计；不适用于需要精确定位单点故障的简单排查场景。英文触发：cell assembly / distributed representation / engram / distributed memory.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 引言纲要「细胞集合」；2.2「核心立论2」；3.1「细胞集合模型」；6.1「论点2」；7.3「拉什利之争」
 tags: [cell-assembly, distributed, representation, memory, network]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-bridging-construction, cangjie-m88-falsifiability-audit]
@@ -37,7 +37,7 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 **案例状态：**拉什利、先天白内障和神经生理研究等须按原著与独立文献分别标注；间隔复习、睡眠安排、教学编排和五步理论建构等是解析稿迁移或后续研究，不是Hebb在1949年书中验证的教学案例。
 
 ### 案例 1：拉什利的印迹难题与赫布的答辩（7.3 具名对手）
-- **问题**：拉什利在《寻找记忆印迹》（1950）中找不到记忆的单一位置，据此怀疑一切突触理论。
+- **问题**：拉什利在《寻找记忆印迹》（1950）中未能定位单一、固定的记忆印迹，并提出整体作用与等势性等观点；这不等于他否定一切突触机制。
 - **方法论的使用**：赫布以本书回答——印迹弥散于细胞集合之中，不承诺单一位置，因此找不到单点恰恰符合预期。
 - **结论**："找不到痕迹位"不再是不可知论的理由，而是分布式表征的证据。
 - **结果**：拉什利至死保留怀疑，但赫布的答辩成为联结主义的起点。
