@@ -2,15 +2,15 @@
 name: cangjie-m173-three-domains-audit
 description: |
   当你评估一个孩子（或学生）的艺术能力却想用单一标准、单一作品或"整体水平"下结论时使用。语言信号：「这孩子画画好是不是音乐也好」「艺术天赋怎么评估」「单项差是不是整体不行」「用一把尺子量艺术」。适用于儿童艺术发展评估、天赋筛查、教育诊断；不适用于单一技能的达标考核或成人专业选拔。英文触发：domain-specific development / three domains / artistic assessment / uneven profile.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」；第4节（一）分单元核心论点；第5节领域分立五问法·第一步；三领域章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: Revised 1994 English edition: Chapter 1, “The Three Systems,” pp.37–43; Chapter 2, “The Three Systems in Animals and Infants,” pp.53–82; Chapter 5, “Experimental Research on Artistic Development,” pp.178–241. The three systems (making, perceiving, feeling) are not the same taxonomy as the art media (music, literature, pictorial art). Do not transfer 1994 page numbers to the 1973 or 1988 editions.
 tags: [domain-specificity, assessment, child-development, uneven-profile, music-visual-literary]
 related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-audit, cangjie-m173-five-question-domain-loop]
 ---
 
 # 三领域分立自查：先分领域，再谈水平
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「艺术发展是领域特定的发展——音乐、图形与文学各有其发展节律，不能被一般认知阶段论所统摄。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-a
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著三系统与艺术媒介区分示例
 
 ### 案例 1：三领域并置分析（第1节·三领域章【转述·推断：章节归属】）
 - **问题**：同一年龄孩子的艺术能力能否用一个统一标准衡量？
@@ -92,12 +92,12 @@ related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-a
 - 成人专业选拔，领域已高度专门化，分域画像价值有限。
 - 时间极紧、只需快速筛查的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把一般认知阶段直接映射为艺术阶段（画圆≠前运算的证据）——抹平艺术特殊性。
 - 用单一领域的表现代表整体，忽略领域不同步的常态。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - "三领域"的选择性未获论证——舞蹈与戏剧（身体-表演符号系统）缺席。
 - 七十年代的证据多为现象学描述，横向数据薄弱（后世研究才部分补强）。
