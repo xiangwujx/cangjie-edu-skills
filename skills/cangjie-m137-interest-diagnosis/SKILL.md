@@ -2,15 +2,15 @@
 name: cangjie-m137-interest-diagnosis
 description: |
   当学生不学、听者走神、培训没人投入，你想找到"教不会/学不进"背后真正的动机症结，而不是归咎于智力时使用。语言信号：「学生不感兴趣」「讲不动」「没动力学」「为什么教不会」「怎么调动积极性」。适用于学习动机诊断、课程设计、培训开场、说服与科普；不适用于技能已熟练只需流程优化，或纯机械记背任务。英文触发：interest diagnosis / motivation deficit / multifarious interest / engagement root cause.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 1.6案例分析（瑞士家庭教师的兴趣发现）；4.2核心概念的学术式释义与边界（多方兴趣）；7.1核心论点3；写作背景
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Book I, Chapter II “Eigentliche Erziehung” (purpose, interest and character); Book II, Chapter I “Begriff der Vielseitigkeit” (printed p.119 onward), Chapter II “Begriff des Interesse” (p.130 onward), and Chapter III “Gegenstände des vielseitigen Interesse” (p.138 onward). The 1797–1800 Swiss tutoring story is biographical context, not a narrative in these original chapters.
 tags: [interest, motivation, diagnosis, whole-person, engagement]
 related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-audit, cangjie-m137-four-stage-cognition]
 ---
 
 # 多方兴趣诊断：把"教不会"追到兴趣缺失这一根源
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 「兴趣就是观念的积极活动——兴趣意味着自我活动。教学须均衡培养认识兴趣（经验、思辨、审美）与同情兴趣（对人、社会、宗教的参与性关切），二者汇流方成全人。」【原文·合成】
 
