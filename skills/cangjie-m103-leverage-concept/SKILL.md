@@ -8,7 +8,7 @@ tags: [leverage, transfer, sequencing, curriculum-map, structural-channel]
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-verbal-bubble-test]
 ---
 
-# 杠杆概念策略：教一处，修多处
+# 相关概念间的条件性杠杆：训练迁移须按概念对检验
 
 ## R — 来源锚点与实验文本状态 (Reading)
 
