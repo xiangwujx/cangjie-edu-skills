@@ -28,7 +28,7 @@ related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribut
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 来源结构与应用示例（原著案例待核）
 
 ### 案例 1：考试审计（蒸馏者设计的应用场景，非已核实的原著案例）
 - **问题**：想确认最近一次考试题的分布是否与课程宣称的目标一致。
