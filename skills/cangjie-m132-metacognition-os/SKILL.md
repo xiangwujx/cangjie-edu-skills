@@ -2,19 +2,19 @@
 name: cangjie-m132-metacognition-os
 description: |
   当学习者"学了很多却用不出来"、你能背答案却不知自己懂没懂，或你想提升学习/教学中的自我监控时使用。语言信号：「以为自己懂了」「考完才发现没学会」「怎么知道学生听懂没」「学了不会用」。适用于自我学习审计、元记忆训练、理解监控、教学反馈设计；不适用于纯知识灌输或无需自我调节的机械任务。英文触发：metacognition / metacognitive monitoring / self-regulated learning / illusion of knowing / calibration.
-source_book: 《认知发展》 约翰·H·弗拉维尔、帕特丽夏·H·米勒
-source_chapter: 0.1关于作者·元认知奠基；1.2核心立论三·元认知核心论；4.2全书核心概念精释·元认知；7.2核心短句；9.1六个终身可用思维模型·元认知操作系统观
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_chapter: 蒸馏稿锚点（非教材章节/页码）：0.1关于作者·元认知奠基；1.2核心立论三·元认知核心论；4.2全书核心概念精释·元认知；7.2核心短句；9.1六个终身可用思维模型·元认知操作系统观。教材原文页码尚未逐项核验。
 tags: [metacognition, monitoring, self-assessment, strategy, calibration]
 related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-indicator-audit, cangjie-m132-developmental-locator, cangjie-m132-theory-change-lens]
 ---
 
 # 元认知操作系统：策略×监控×自我评估
 
-## R — 原文 (Reading)
+## R — 核心表述（蒸馏者概括，非作者原文）
 
-> 「元认知——对认知的认知——是学习能力的操作系统。」【原文·短句】
+> 「元认知——对认知的认知——是学习能力的操作系统。」【蒸馏者概括】
 
-— 据解析文本「7.2 核心短句」与「4.2 核心概念精释·元认知」【原文·短句】，锚点：0.1作者、1.2元认知核心论、9.1元认知操作系统观
+— 据解析文本「7.2 核心短句」与「4.2 核心概念精释·元认知」【蒸馏者概括】，锚点：0.1作者、1.2元认知核心论、9.1元认知操作系统观
 
 ---
 
