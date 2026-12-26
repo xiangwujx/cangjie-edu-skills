@@ -2,7 +2,7 @@
 name: cangjie-m101-domain-split-design
 description: |
   当你要为不同性质的学习目标选择教学策略——判断该"校准直觉"还是该"搭符号桥"，避免用一种方法教所有内容时使用。语言信号：「直觉类的能早教吗」「概念类的怎么教」「两种内容能用一套教法吗」「教学策略怎么选」。适用于课程与教学设计、早教方案、区分直觉训练与符号概念教学；不适用于目标性质未查明或单一策略已够用的场合。英文触发：domain-split / calibration vs bootstrapping / intuitive targets / conceptual targets / teaching strategy selection.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 3.2对读三（与《如何开发潜能》书稿）；3.3实操方法论其二；2.4四维价值·现实启发；6.2核心概念谱系「系统内学习」「自举」
 tags: [domain-split, teaching-strategy, calibration-vs-bootstrapping, curriculum-design, early-education]
 related_skills: [cangjie-m101-within-core-calibration, cangjie-m101-bootstrapping-bridge, cangjie-m101-logic-triad-audit, cangjie-m101-dual-case-juxtaposition]
