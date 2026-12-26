@@ -28,7 +28,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-context-first-des
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与操作化示例
 
 ### 示例 1：课堂设计研究的一般循环（依据Barab第8章的方法论概括）
 - **问题**：实验室结论难以直接改善真实课堂。
