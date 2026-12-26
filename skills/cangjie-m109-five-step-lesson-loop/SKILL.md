@@ -2,7 +2,7 @@
 name: cangjie-m109-five-step-lesson-loop
 description: |
   当你要完整设计一堂课、一次培训或任一知识传递过程，希望从诊断到落地形成闭环而非凭经验拼凑时使用。语言信号：「怎么设计一节课」「备课流程」「教案怎么审查」「培训怎么安排」。适用于备课、企业内训、研学课程设计；不适用于动作技能与态度养成、学前儿童直接应用。英文触发：lesson design / instructional design / teaching loop / five-step planning.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 六「解决问题逻辑：五步闭环」；6.1案例1「从奥斯威戈到概念图学校」与案例2「组织者滥用标本」；9.3「教师层：五步闭环备课」
 tags: [instructional-design, five-step, lesson-planning, teaching-loop, meaning-learning]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-assimilation-typing, cangjie-m109-advance-organizer, cangjie-m109-differentiation-integration]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-assimilation-typing
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）。本卡“6 STEP1—5、9.4”等为现代解析文本内部编号；原始解析文件未在Library定位。五步备课闭环为蒸馏者综合工具，不是奥苏贝尔原书模型。
+**版本线索：**本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的*Educational Psychology: A Cognitive View*（1978年第二版）；1968年为Ausubel单著初版。本卡“6 STEP1—5、9.4”等为现代解析文本内部编号；原始解析文件未在Library定位。五步备课闭环为蒸馏者综合工具，不是奥苏贝尔原书模型。
 
 > 「闭环检验：新知是否锚定于真实旧知（非任意联系）？锚点是否稳定且可辨别？学习者能否脱离字面、以己之言复述？」【原文】
 
