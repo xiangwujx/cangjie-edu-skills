@@ -2,7 +2,7 @@
 name: cangjie-m85-reversibility-test
 description: |
   当你要检验一条规则、一个决定或一项主张是否真的"公平/正义"，而不只是听起来冠冕堂皇时，用立场互换的程序做一次可逆性检验。语言信号：「这公平吗」「换个位置你同意吗」「凭什么对你例外」「justice 怎么论证」。适用于规则制定、政策评估、伦理审查、契约设计、日常争议裁决；不适用于需要照顾关怀与具体关系的情境（可逆性偏冷峻），也不把形式正义当道德全部。英文触发：reversibility test / role reversal / veil of ignorance / procedural justice / golden rule.
-source_book: Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development: Moral Stages and the Idea of Justice; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232; Rawls (1971), A Theory of Justice, as a separate comparison source.
+source_book: Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development: Moral Stages and the Idea of Justice; Colby, A., & Kohlberg, L. (1987). The Measurement of Moral Judgment, Vol. I–II; Snarey, J. R. (1985). “Cross-Cultural Universality of Social-Moral Development,” Psychological Bulletin, 97(2), 202–232; Rawls (1971), A Theory of Justice, as a separate comparison source; Gilligan, C. (1982), In a Different Voice, as an external critique of justice-centered moral-development frameworks.
 source_chapter: Kohlberg (1981), chapter “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Development”; Stage 5/6 scoring limits are checked against Colby & Kohlberg (1987) and Snarey (1985). The old chapter labels below refer to the 2026 distillation manuscript.
 tags: [reversibility, justice, role-reversal, rawls, procedural-fairness]
 related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
@@ -101,7 +101,7 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 ### 后续测量限制与外部批评（非作者自述）
 
 - 阶段6在后续标准化评分手册中未被独立评分，潜在阶段6回答按阶段5处理；这说明其经验评分地位受限，不能推成“无人达到”或“作者晚年自认没有实例”。
-- 形式正义以男性样本校准，被指含性别偏见。
+- Kohlberg早期纵向样本以男孩/男性为对象；Gilligan（1982）进一步质疑以正义推理为中心的框架可能低估关怀取向。该批评是理论争议，不等于所有后续研究都只使用男性样本，也不代表争议已被单一结论解决。
 
 ### 容易混淆的邻近方法论
 
