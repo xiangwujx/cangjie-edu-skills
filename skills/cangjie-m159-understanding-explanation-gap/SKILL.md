@@ -2,19 +2,19 @@
 name: cangjie-m159-understanding-explanation-gap
 description: |
   当你遇到"说不出≠不懂"的情形——孩子/学生答不上来你就以为他没学会，或你自己懂却讲不清时，用这条差意识校准判断与期待。语言信号：「说不出来就是不懂吧」「他明明懂却讲不清」「我懂但说不明白」「表达追不上理解」。适用于教学评价、亲子沟通、自我学习、沟通耐心校准；不适用于需要外显产出作为交付物的场合。英文触发：understanding precedes expression / comprehension vs production / receptive before expressive / wait for expression.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 2.2理论革新「提出理解早于解释」；4.1分部分核心论点（论点五）；4.2「理解的假象」边界；7.1论点五；7.2核心短句；9.1「理解—解释差意识」
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: Chapter III, pp.79–124, especially the explainer/reproducer method and coefficients α, β, γ, δ (pp.89–99); Chapter IV, pp.127–157. The book distinguishes task-level understanding, expression, and reproduction; it does not establish a universal comprehension-before-expression law.
 tags: [comprehension, expression, developmental, patience, assessment]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-monologue-respect, cangjie-m159-nine-step-listening-loop]
 ---
 
 # 理解—解释差意识：说不出，不等于不懂
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「理解的发展先于解释的能力——儿童能懂的东西远多于能讲清的东西。」【原文·短句】
+> 「理解的发展先于解释的能力——儿童能懂的东西远多于能讲清的东西。」【蒸馏者概括】
 
-— 据解析文本「4.1 分部分核心论点·论点五」与「2.2 理论革新」【原文·短句】，锚点：4.1论点五、2.2理解早于解释、7.2核心短句、9.1理解—解释差意识
+— 据解析文本「4.1 分部分核心论点·论点五」与「2.2 理论革新」【蒸馏者概括】，锚点：4.1论点五、2.2理解早于解释、7.2核心短句、9.1理解—解释差意识
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验与方法论归纳
 
 ### 案例 1：理解早于解释的发现（2.2 / 4.1论点五）
 - **问题**：儿童答不出、讲不清，是不是就没懂？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 - 用"他只是说不出"长期回避必要的表达训练。
 - 时间紧迫、必须以行为结果决策的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"复述失败"直接当理解缺失——忽略记忆与语言产出的限制（8.3）。
 - 把"理解先于教育"读成"永远等待"——等待有边界（Q5的园丁何时松土之问）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 差意识基于观察性推断，缺乏对"理解"的独立测量金标准。
 - 数字化表达的多样形式（画图、交互）未被原书覆盖，需自行扩展低表达通道。
