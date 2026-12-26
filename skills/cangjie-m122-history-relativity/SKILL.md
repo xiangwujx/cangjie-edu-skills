@@ -2,7 +2,7 @@
 name: cangjie-m122-history-relativity
 description: |
   当你想判断"同一个行为/症状"在不同处境、不同人生阶段是否有不同含义，避免用同一个标签套所有人时使用。语言信号：「同样的行为意思一样吗」「他在不同场合判若两人」「这个症状说明什么」「别一概而论」。适用于临床个案概念化、教育观察、人事评估、跨文化理解；不适用于需要统一标准的合规判定或快速筛查。英文触发：relativity of history / same symptom different meaning / case formulation / contextual diagnosis.
-source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_book: Erik H. Erikson, Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese translation:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records commonly list 440 pp.; verify against the physical copy). A distinct 1992 Chinese compilation by 罗一静等，学林出版社，ISBN 9787805107011，290 pp., has a selective contents and must not be treated as the complete 2018 translation. Related but separate work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968).
 source_chapter: 2018 Chinese edition, Chapter 1 “病史的相关性和相对性” (contents listing p.27): “A neurological crisis in a small boy: Sam” and “A combat crisis in a marine” are two different cases used to show the relevance of individual history and context.
 tags: [relativity, case-formulation, context, dual-case, diagnosis]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-comparison, cangjie-m122-read-situation-four-questions, cangjie-m122-zone-mode-form]
@@ -121,3 +121,9 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 - **三重验证**：V1 ✓（第一章、第四节个案对照、第六节J1、第一节压力一多处佐证）／V2 ✓（可外推到教育观察、人事评估、跨文化理解等书中提示的场景）／V3 ✓（“病例史不能脱离个体与社会历史”是本Skill的审查原则，不将不同病例误写为同一症状实验）
 - **来源文件**：爱利克·埃里克森《童年与社会》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m122专项审计复核
+- 1963年英文第二版（修订增补版）445页、2018年中文译本与1992年罗一静等编译本已作版本区分；1992年本为290页选译/编译，不能与2018年译本混用章节和页码。
+- 原始蒸馏文件LY.md未在资料库定位；本轮以1963年英文版目录、馆藏书目和2018年中文目录信息复核。个别操作流程与案例属于蒸馏者工具，不得冒充Erikson原著命名方法。
+- 本卡状态为“修改/待核”，不验收通过。
