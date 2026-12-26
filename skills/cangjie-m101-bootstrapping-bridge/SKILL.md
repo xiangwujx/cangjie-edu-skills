@@ -2,7 +2,7 @@
 name: cangjie-m101-bootstrapping-bridge
 description: |
   当学习者已有粗略直觉，却要获得精确符号概念（整数、分数、数词系统），且"讲了定义还是不会用"时使用。语言信号：「数概念怎么教」「符号阶段能跳过吗」「有直觉但到不了精确」「怎么从模糊到精确」。适用于数学概念教学、符号系统引入、从近似量到精确量的跨越设计；不适用于直觉类精细校准或纯技能操作流程。英文触发：bootstrapping / number words / symbolic scaffolding / conceptual discontinuity / exact integer.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 第二部分（凯里执笔）；2.2核心立论第4条；3.1自举跨越模型；3.3实操方法论其二；6.2核心概念谱系「自举」；6.3金句7
 tags: [bootstrapping, number-concept, symbolic-scaffolding, discontinuity, exact-integer]
 related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calibration, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
