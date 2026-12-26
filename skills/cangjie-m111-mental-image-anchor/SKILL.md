@@ -2,7 +2,7 @@
 name: cangjie-m111-mental-image-anchor
 description: |
   当你面对抽象概念（无穷、概率、递归、组织边界、导数）却"脑中没有画面"，想先造一个可运行的心理图像再上形式定义时使用。语言信号：「这概念太抽象想不出画面」「给我打个比方」「我脑里的图像对吗」。适用于学数学、理解抽象概念、讲解抽象理论、跨领域类比；不适用于本质不可图像化的高维/纯形式结构，或已有清晰图像的场景。英文触发：mental image / visualize concept / analogy / multiple mental models / make it concrete.
-source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition. Related source: William P. Thurston, “On Proof and Progress in Mathematics” (1994), for the discussion of multiple understandings of the derivative
 source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M4心理图像锚定模型；二.4原文金句C级；七.2前提审计表；六.2第10章视觉的艺术
 tags: [mental-image, visualization, analogy, abstract-concept, multi-model]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-system3-loop, cangjie-m111-child-pose]
