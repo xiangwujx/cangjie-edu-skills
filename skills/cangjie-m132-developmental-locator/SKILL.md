@@ -28,7 +28,7 @@ related_skills: [cangjie-m132-indicator-audit, cangjie-m132-constraints-three-fa
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿与外部研究示例（教材原著页码待核）
 
 ### 论证例 1：客体概念时间表的改写（解析稿的测量比较）
 - **问题**：仅凭皮亚杰的主动搜索任务概括客体永久性出现时间，可能忽略其他测量范式。
