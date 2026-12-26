@@ -14,7 +14,7 @@
 | 6 | bruner-teacher-subject-mastery | 教师学科掌握与教学判断 | 第1、6章，pp.15–16、81–92 |
 | 7 | bruner-teaching-aids-fit | 教学媒介与教育目标匹配 | 第6章，pp.81–92 |
 | 8 | bruner-discovery-learning | 发现式学习任务设计 | 第2章 pp.19–21；第3章 pp.50–51 |
-| 9 | bruner-learning-episode-design | 学习事件结构与认知负荷安排 | 第3章 pp.48–51 |
+| 9 | bruner-learning-episode-design | 学习事件结构与信息密度设计 | 第3章 pp.48–51 |
 | 10 | bruner-structure-assessment | 学科结构导向的评价与考试设计 | 第2章 pp.29–30 |
 | 11 | bruner-curriculum-worthwhile-content | 课程内容价值与连续性审查 | 第3章 pp.52–54；第5章 pp.77–80 |
 | 12 | bruner-teacher-intellectual-model | 教师作为学科榜样与思维示范者 | 第4章 pp.67–68；第6章 pp.89–90 |
