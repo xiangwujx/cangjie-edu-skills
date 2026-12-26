@@ -2,19 +2,19 @@
 name: cangjie-m137-deduction-chain-audit
 description: |
   当你要评估一个教育方案、培训项目、课程主张或管理措施"到底站不站得住"，想找出它在哪一环断了论证时使用。语言信号：「这方案凭什么有效」「说不清为什么」「口号听着对但落不了地」「到底想达成什么」。适用于方案评审、教学设计审查、政策/制度论证、识别教育口号；不适用于纯执行性清单核对或只需快速执行的成熟流程。英文触发：deduction chain audit / purpose-means-mechanism / justify an educational claim / logic gap detection.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 1.7应用启示；3.2应用启示（演绎链自检模板）；六「解决问题逻辑：五步闭环」；1.2核心立论
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: The six-node chain “purpose → means → mechanism → content → procedure → three means” is a distiller reconstruction, not a single chain stated in the 1806 book. Relevant original locations: Introduction (pedagogy, purpose and the educator’s psychology); Book I, Chapters I–II (government and proper education); Book II, Chapters I–V (interest and instruction); Book III, Chapters I–V (moral character and discipline). Exact page-by-page derivation has not been established.
 tags: [audit, purpose, mechanism, justification, systems-thinking]
 related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-four-stage-cognition, cangjie-m137-three-means-audit, cangjie-m137-near-far-goals]
 ---
 
 # 演绎链五格审计：把"听着对"拆成目的—手段—机制—内容—程序
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「任何教育方案应能回答三问——目的何在（伦理层）？心理机制何在（为什么有效）？程序何在（如何执行）？三问缺一，方案即不完整。」【原文】
+> 「任何教育方案应能回答三问——目的何在（伦理层）？心理机制何在（为什么有效）？程序何在（如何执行）？三问缺一，方案即不完整。」【原文转述】
 
-— 据解析文本「1.7 应用启示」与「3.2 应用启示」【原文】，锚点：1.2核心立论、3.2演绎链自检模板、六.五步闭环、1.4终极命题
+— 据解析文本「1.7 应用启示」与「3.2 应用启示」【原文转述】，锚点：1.2核心立论、3.2演绎链自检模板、六.五步闭环、1.4终极命题
 
 ---
 
