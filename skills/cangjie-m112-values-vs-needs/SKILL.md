@@ -111,7 +111,7 @@ related_skills: [cangjie-m112-no-lose-method, cangjie-m112-behavior-window, cang
 ## 相关 skills
 
 - composes-with: `cangjie-m112-no-lose-method`（需求冲突走六步共创）
-- composes-with: `cangjie-m112-behavior-window`（先判冲突窗口）
+- composes-with: `cangjie-m112-behavior-window`（先判断双方是否共同拥有问题）
 - contrasts-with: `cangjie-m112-i-message`（价值观用示范分享，非表达改变诉求）
 
 ## 审计信息
