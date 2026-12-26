@@ -3,7 +3,7 @@ name: cangjie-m84-no-standard-age
 description: |
   当你（或他人）想用"这问题对孩子太难了""年龄还没到""等他长大了再讲"来搁置孩子的哲学问题，或想判断某话题是否适合某个年龄时使用。语言信号：「这对他太难了吧」「 age 还没到」「等长大再讲」「几岁才适合谈这个」。适用于儿童哲学启蒙、话题难度判断、反驳"成熟论"、保护孩子的发问勇气；不适用于确有发展顺序的物理技能与语言训练。英文触发：no standard age / age-appropriateness myth / too young for philosophy / readiness fallacy.
 source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
-source_chapter: 引言「Getting the Idea」、第2章「Theories and Models of Childhood」、第4章「Piaget and Philosophy」及第5章「Piaget and Conservation」；“无标准年龄”是蒸馏者的概括标签
+source_chapter: 引言「Getting the Idea」、第2章「Theories and Models of Childhood」、第4章「Piaget and Philosophy」及第5章「Piaget and Conservation」；“无标准年龄”是蒸馏者的概括标签；仓库原始蒸馏MD未在Library定位，当前仅核对书目与章节结构
 tags: [no-standard-age, age-myth, readiness, philosophical-capacity, children]
 related_skills: [cangjie-m84-name-first, cangjie-m84-gauge-domain-audit, cangjie-m84-mutual-liberation]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m84-name-first, cangjie-m84-gauge-domain-audit, cangjie
 
 **书目线索：**本组对应Gareth B. Matthews, *The Philosophy of Childhood*（1994），中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，ISBN 9787108053244，218页。**证据状态：**原始蒸馏MD及实际底本逐页核验未完成。解析稿中的“1.2、2.1、4.2、7.1、9.1、Q编号、模型/闭环”等均为内部结构，不是原著章节或作者正式模型编号；引号内容暂不视为逐字引文。
 
-> 「马修斯质疑把发展阶段和年龄标签直接当作儿童哲学能力的总裁决。原著引言提到儿童的探究精神常在八九岁前后减弱，并追问其原因；这是一种需要解释的现象，不是普遍年龄阈值，也不证明成熟必然导致思考僵化。」【解析稿转述；非逐字引文，待译本核验】
+> 「马修斯质疑把发展阶段和年龄标签直接当作儿童哲学能力的总裁决。出版社对本书的介绍以“儿童的探究精神常在八九岁前后减弱”为问题背景；这应作为待解释的趋势性描述，而非普遍年龄阈值或已证实的因果规律，仍须回到原著译本核验。」【解析稿转述；非逐字引文，待译本核验】
 
 — 据解析文本「4.2 无标准年龄·释义」与「1.2 立论二」【原文】，锚点：4.2无标准年龄、1.2立论二、6第二步Check、9.1无标准年龄警报
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m84-name-first, cangjie-m84-gauge-domain-audit, cangjie
 
 ## I — 方法论骨架 (Interpretation)
 
-"无标准年龄"是对皮亚杰式"成熟论"的正面清算：把哲学能力纳入年龄量表、给哲学问题设"适宜年龄"，是测量工具的越界。第4、5章对皮亚杰及守恒问题的讨论，要求读者区分特定认知任务与哲学思考；不能把这扩张成“所有儿童在任何哲学问题上都没有发展差异”。
+“无固定年龄门槛”是本卡对马修斯批评年龄化总裁决的概括：不能仅凭年龄或某项发展任务，预先禁止儿童参与哲学对话。年龄、语言、经验和论证训练仍会影响具体表现；这不是对发展差异的否认。
 
 机制是"**年龄—能力解绑**"：当有人说"这问题对他太难"，先拆成两问——是**物理学直觉**太难，还是**哲学本无年龄**？守恒、分类、序列这类任务测的是物理与逻辑直觉的成熟，与"什么是多""这样公平吗""你怎么知道"这类哲学问题无关。把"尚未形式运算"推论为"不能哲学思考"，是范畴错误。
 
