@@ -3,7 +3,7 @@ name: cangjie-m65-rule-reflexivity-audit
 description: |
   当你怀疑"这条规定是不是反而制造了它想禁止的问题"，或要系统诊断一条规则/制度的副作用时使用。语言信号：「越禁越泛滥」「规定越多问题越多」「上有政策下有对策」「这条规则到底有没有用」。适用于团队制度审查、家规复盘、公共政策评估、自我管理清单体检；不适用于一次性临时指令或纯技术性安全规程。英文触发：rule reflexivity / forbidden fruit effect / rules create the behavior they forbid / unintended consequences audit.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86. The “Foul Four” is the author’s conceptual taxonomy; any numeric threshold for abolishing a rule is a distiller heuristic.
+source_chapter: Chapter 4, “The Four Problems with Rules,” pp.63–86. The “Foul Four” is the author’s conceptual taxonomy; any numeric threshold for abolishing a rule is a distiller heuristic. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [diagnostic, rules, unintended-consequences, governance, audit]
 related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indicator, cangjie-m65-knowledge-sovereignty-lens]
 ---
