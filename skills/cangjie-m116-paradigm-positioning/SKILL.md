@@ -2,8 +2,8 @@
 name: cangjie-m116-paradigm-positioning
 description: |
   当你在做课程/教育方案，却说不清自己是在"工程化开发"还是"诠释性理解"、或想引入批判视角审视方案时使用。语言信号：「我们是在做工程还是做诠释」「课程能不能被设计出来」「要不要引入批判视角」「这只是技术活吗」。适用于课程研究定位、方案哲学反思、引入再概念化视角；不适用于纯操作执行，也不把范式之争当非此即彼。英文触发：curriculum development vs understanding / reconceptualization / paradigm positioning / currere / Pinar.
-source_book: 《课程理论：课程的基础、原理与问题》 施良方
-source_chapter: 2.总纲·核心立论⑧⑨；8.认知迁移体系·模型5范式定位；问题篇（开发范式到理解范式、再概念化引介）；7.理性批判·张华/派纳再概念化
+source_book: 施良方，《课程理论：课程的基础、原理与问题》，教育科学出版社1996年初版，ISBN 9787504116109（337页）；2020年教育科学出版社出版第二版，ISBN 9787519123475。当前技能所据具体印次未能从原始蒸馏文件确认
+source_chapter: 解析稿内部锚点（章节名及序号须以所用版次目录核对）：2.总纲·核心立论⑧⑨；8.认知迁移体系·模型5范式定位；问题篇（开发范式到理解范式、再概念化引介）；7.理性批判·张华/派纳再概念化
 tags: [paradigm, reconceptualization, curriculum-understanding, critical-reflection, Pinar]
 related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analysis-five-step, cangjie-m116-definition-awareness]
 ---
@@ -118,6 +118,6 @@ related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analys
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.核心立论⑧⑨、8.模型5、问题篇、7.张华/派纳多处佐证）／V2 ✓（可外推到组织制度设计、产品哲学反思）／V3 ✓（"课程不是工程而是文本与经验"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对1996年初版及2020年第二版书目信息，但尚未取得所用版本正文逐页复核记录）（2.核心立论⑧⑨、8.模型5、问题篇、7.张华/派纳多处佐证）／V2 ✓（可外推到组织制度设计、产品哲学反思）／V3 ✓（"课程不是工程而是文本与经验"为反直觉判断）
 - **来源文件**：施良方《课程理论：课程的基础、原理与问题》.md
 - **蒸馏时间**：2026-12-18
