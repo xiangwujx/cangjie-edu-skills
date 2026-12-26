@@ -1,7 +1,7 @@
 ---
 name: cangjie-m59-activation-interface
 description: |
-  当你讲新知识前想找到它与学习者已有经验的连接点、避免"讲了还是不会"时使用。语言信号：「怎么导入」「学生没有基础怎么办」「以前学过吧」「新知识和旧知识怎么接」。适用于讲课开场、概念教学、培训破冰、写作时预判读者已有观念；不适用于学习者对该主题完全零经验或纯机械记忆任务。英文触发：activation / prior knowledge / activate prior experience / advance organizer / bridging.
+  当你讲新知识前想找到它与学习者已有经验的连接点、避免"讲了还是不会"时使用。语言信号：「怎么导入」「学生没有基础怎么办」「以前学过吧」「新知识和旧知识怎么接」。适用于讲课开场、概念教学、培训破冰、写作时预判读者已有观念；不适用于纯机械记忆任务；学习者缺少先备经验时，应先提供相关经验或组织结构。英文触发：activation / prior knowledge / activate prior experience / advance organizer / bridging.
 source_book: 《首要教学原理》 M. 戴维·梅里尔
 source_chapter: 原理部分「激活」；第二节「一、全书核心立论的完整表述」其二；第三节「一、五个可迁移的模型·模型二激活」；第六节「二、五条原理逐条审计」；表3-1、表6-2
 tags: [activation, prior-knowledge, schema, bridging, concept-teaching]
