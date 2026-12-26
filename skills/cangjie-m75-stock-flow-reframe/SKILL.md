@@ -2,8 +2,8 @@
 name: cangjie-m75-stock-flow-reframe
 description: |
   当你评估一个人、一份资产、一个团队或自己时，习惯问"现在有多少"，想改成问"还能否继续增长"时使用。语言信号：「有证书就够了」「存量很厚」「会不会贬值」「还能长吗」。适用于人才评价、资产观、学习与职业规划、组织能力盘点；不适用于健康、信任等存量本身即根本、不宜流量化的对象。英文触发：stock vs flow / growth mindset / depreciation of knowledge / self-realization / lifelong learning.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之三「终身教育的重要意义」（第42页）；第二节 终极命题「价值尺度由存量翻转为流量」；第四节 核心概念「教育由存量转向生长」；第八节「跨场景思维模型五条」②存量—流量翻转
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part I, Chapter 3, “The significance of lifelong education”; Chapter 4, “Contents, dimensions and objectives”; and Part II, Chapter 2, “Content and methods.” The source criticises encyclopaedic stockpiling of knowledge and stresses continuous development; “stock-to-flow” is an economic metaphor introduced by the distiller.
 tags: [stock-flow, growth, evaluation, self-realization, mindset]
 related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-challenge-inventory, cangjie-m75-integration-principle]
 ---
@@ -16,7 +16,7 @@ related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-challenge-inventory, ca
 
 > 「教育的真正意义不在于获得一堆知识，而在于个人的发展和作为连续经验的结果得到越来越充分的自我实现——一个人有了一定的知识和技能便可以终身应付自如的观念已经过时。」【解析稿转述/蒸馏者推断，非原文引语】
 
-— 据解析文本「第二节 终极命题」「第一部分之三 终身教育的重要意义」「第八节 ②存量—流量翻转」【转述·推断】，锚点：第二节终极命题（1965—1970反复申述）、第一部分之三第42页、第四节核心概念表、第八节模型②
+— 据1975年英文增订版第一部分第3、4章及第二部分第2章核对；原文批评知识堆积式的百科全书主义并强调持续发展，“存量—流量”是蒸馏者借用的经济学比喻。
 
 ---
 
@@ -124,6 +124,6 @@ related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-challenge-inventory, ca
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第二节终极命题、第一部分之三第42页、第四节核心概念表、第八节模型②四处佐证）／V2 ✓（可外推到人才评价、资产观、课程设计等书中未明说场景）／V3 ✓（"价值尺度从存量翻转为流量""有一技终身受用已过时"为反直觉判断，且作者自设基础素养不流量化边界）
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者命题、经济学比喻与操作化工具已区分
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
