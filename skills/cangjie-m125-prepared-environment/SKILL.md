@@ -63,7 +63,7 @@ related_skills: [cangjie-m125-control-of-error, cangjie-m125-teacher-withdrawal,
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m125-environment-mismatch-diagnosis` 的区别：诊断判断"是否错配"，本 skill 给出"如何重构"的处方。
+- 本Skill聚焦空间、材料和可及性的安排，不承担独立的行为诊断或临床解释。
 - 与 `cangjie-m125-control-of-error` 的区别：本Skill讨论整体空间与材料安排；错误控制只处理材料或流程中可明确反馈的任务维度。“五原则”是蒸馏者检查表，不是原著编号。
 
 ---
@@ -113,8 +113,8 @@ related_skills: [cangjie-m125-control-of-error, cangjie-m125-teacher-withdrawal,
 
 ## 相关 skills
 
-- composes-with: `cangjie-m125-environment-mismatch-diagnosis`（先诊断错配再重构）
-- part-of: `cangjie-m125-control-of-error`（错误控制是五原则之一）
+
+- composes-with: `cangjie-m125-control-of-error`（材料反馈是环境设计中的一个可选检查维度；“五原则”不是原著编号）
 - composes-with: `cangjie-m125-teacher-withdrawal`（环境就绪后教师才能退隐）
 - part-of: `cangjie-m125-observation-first-loop`（八步闭环第4步的环境准备）
 
