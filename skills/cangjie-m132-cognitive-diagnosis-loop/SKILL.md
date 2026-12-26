@@ -2,19 +2,19 @@
 name: cangjie-m132-cognitive-diagnosis-loop
 description: |
   当孩子/学生"学不会"被归因为"不努力、笨"，你想把道德判决还原为可排查的技术问题，逐环节定位并干预时使用。语言信号：「孩子就是不努力」「怎么教都不会」「到底卡在哪一步」「学不会的原因」。适用于学习困难归因、教学诊断、个性化辅导方案设计；不适用于情绪/动机为主因的问题或只需一次性讲解的场景。英文触发：cognitive diagnosis / learning difficulty assessment / locate explain measure / diagnose before intervene / learning problem归因.
-source_book: 《认知发展》 约翰·H·弗拉维尔、帕特丽夏·H·米勒
-source_chapter: 六、解决问题逻辑·认知诊断九步闭环；2.4现实价值·对孩子不懂先问三个问题；9.2从书本到方法论的迁移路径·教育场景
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_chapter: 蒸馏稿锚点（非教材章节/页码）：六、解决问题逻辑·认知诊断九步闭环；2.4现实价值·对孩子不懂先问三个问题；9.2从书本到方法论的迁移路径·教育场景。教材原文页码尚未逐项核验。
 tags: [diagnosis, nine-steps, learning-difficulty, attribution, intervention]
 related_skills: [cangjie-m132-metacognition-os, cangjie-m132-indicator-audit, cangjie-m132-developmental-locator, cangjie-m132-paradigm-selector]
 ---
 
 # 认知诊断九步：把"不努力"还原为"不会学"
 
-## R — 原文 (Reading)
+## R — 核心表述（蒸馏者概括，非作者原文）
 
-> 「把'不努力'还原为'不会学'——一词之差，孩子从被告变成了被教者。认知诊断的意义：把道德判决还原为技术问题。」【原文·短句】
+> 「把'不努力'还原为'不会学'——一词之差，孩子从被告变成了被教者。认知诊断的意义：把道德判决还原为技术问题。」【蒸馏者概括】
 
-— 据解析文本「六、解决问题逻辑·应用结果」与「六·认知诊断九步闭环」【原文·短句】，锚点：2.4现实价值、9.2教育场景、六·九步实操案例
+— 据解析文本「六、解决问题逻辑·应用结果」与「六·认知诊断九步闭环」【蒸馏者概括】，锚点：2.4现实价值、9.2教育场景、六·九步实操案例
 
 ---
 
