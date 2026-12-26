@@ -2,7 +2,7 @@
 name: cangjie-m93-key-scene-rewriting
 description: |
   当你想写教育叙事、个案故事或复盘一个塑造了自己的关键事件，却总是写成流水账或漂亮回忆录时使用。语言信号：「那件事我一直忘不了」「写成了流水账」「如果重来我会怎么做」「怎么把故事写出分析」。适用于教育叙事研究、督导复盘、个人成长写作、关键事件访谈；不适用于只需客观记录事实的报告，也不用于追求文学性的虚构写作。英文触发：key scene / critical incident / autobiographical writing / rewrite the scene.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); Chinese title is a working translation, and “Sexuality” should not be narrowed automatically to “gender”
 source_chapter: 《自传与自我的建构》（1985）；《贝内特先生和布朗夫人》（1973）；第三节M2与表3-2；第四节表4-1/表4-2；第六节表6-3
 tags: [autobiography, key-scene, narrative, critical-incident, rewrite]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-self-political-lens, cangjie-m93-autobiography-triangulation]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-self-political-len
 
 # 关键场景重写：把故事写成可分析的自传材料
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**本组对应William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994）。这是跨时期论文集，不是按单一方法体系写成的专著。目录原译名“自传、政治与性别”中的Sexuality不宜未经说明就缩窄为“性别”，建议采用“自传、政治与性/性意识”（工作译名）并保留英文题名。Currere四阶段方法的形成早于本论文集，须追溯Pinar与Grumet 1976年前后的原始论文/著作；本书中的重述不能取代方法首发出处。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号、五步闭环”等为内部结构，不是原著章节编号。
 
 > 「M2的操作化：选一个'关键场景'（被表扬、被羞辱、被忽略），写清人物、对话、身体感受，再写'如果重来，我会怎么做'；'重写'是自传方法的关键，不是'回忆'。」【原文·短句】
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-self-political-len
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论文摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**个人回忆、课程改革、教师培训与组织诊断等当代应用场景若未注明原文页码，均为解析稿迁移示例。四阶段Currere、关键场景重写、三角互证、最强版本后反驳和迁移边界审计须区分原作者概念、其他学者方法与蒸馏者工具。
 
 ### 案例 1：《贝内特先生和布朗夫人》（1973）以"人"质疑课程（表5-1）
 - **问题**：课程的文化批评如何不停留在抽象概念？
@@ -96,13 +100,13 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-self-political-len
 - 用户明确追求文学性、虚构性的创作。
 - 涉及未处理的创伤且用户表示不适——语言有边界，重写不能替代专业支持。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 把自传当回忆录，只求故事完整（第三节四、表6-3）。
 - 第一人称书写滑向抒情，场景选择带来偏差（第四节表4-2）。
 - 把"自我"当"私我"，只谈内心不接结构（表6-3）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 隐含"经验可被语言完整捕捉"；身体、沉默、创伤难以言说时被边缘化（第五节三、表5-3）。
 - 单人称叙述无法复核"这是否真实"，选择偏差无法自证（第四节三）。
@@ -123,6 +127,7 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-self-political-len
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（《自传与自我的建构》1985、《贝内特先生和布朗夫人》1973、第三节M2、第四节表4-1/4-2、第六节表6-3多处佐证）／V2 ✓（可外推到关键事件访谈、督导复盘、成长写作等书中未逐项展开的场景）／V3 ✓（"重写而非回忆""回忆录求讲得好、自传求看得清"为反直觉判断）
+- **审计状态**：英文书目已核；原始蒸馏MD及具体论文逐篇核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（《自传与自我的建构》1985、《贝内特先生和布朗夫人》1973、第三节M2、第四节表4-1/4-2、第六节表6-3多处佐证）／V2 ✓（可外推到关键事件访谈、督导复盘、成长写作等书中未逐项展开的场景）／V3 ✓（"重写而非回忆""回忆录求讲得好、自传求看得清"为反直觉判断）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18
