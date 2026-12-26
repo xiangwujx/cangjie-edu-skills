@@ -2,15 +2,15 @@
 name: cangjie-m173-five-question-domain-loop
 description: |
   当你需要对一个孩子的艺术发展（或多能力发展）做一次完整、可复用的系统评估，而手头只有零散观察时，按"领域分立五问法"一步步走完闭环。语言信号：「怎么系统评估艺术发展」「从哪几步入手」「给我一套检查流程」「完整诊断一遍」。适用于儿童发展评估、课程设计审查、教研诊断的完整流程；不适用于单点快速判断，也不输出笼统的整体分数。英文触发：five-question loop / systematic assessment / domain audit workflow / development checklist.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·五步可复用流程（领域分立五问法）；第8节认知迁移体系「实操方法论」；第12节行动指引与验证清单；三领域章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: Distiller-created synthesis across the book's chapters; no five-question loop is presented by Gardner. Its first question must distinguish the three systems (making, perceiving, feeling) from art media (music, literature, pictorial art).
 tags: [workflow, assessment-loop, five-questions, systematic, checklist]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-audit]
 ---
 
 # 领域分立五问法：一次走完的艺术发展评估闭环
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「三领域自查→领域测试→阶段审查→符号清单→跨文化对照——凡评估孩子的艺术发展，先分领域再比较，单项的早慧/迟滞不等于整体水平。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者构造的五问流程
 
 ### 案例 1：领域分立五问法（第5节·五步可复用流程）
 - **问题**：如何把全书方法论落为一次可执行的评估？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-
 - 证据严重不足、无法走完五问的场合。
 - 需要给出规范性课程方案的场合（本书停在方向，工具稀薄）。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 用整体标签代替分领域评估——单项迟滞不等于整体。
 - 把五问当僵硬清单逐项打勾——须理解每问的审查意图。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 第四领域（舞蹈戏剧）缺席，清单需自行补齐。
 - 七十年代数据的描述性使"内在顺序"的证据薄弱。
