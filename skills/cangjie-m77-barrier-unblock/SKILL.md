@@ -2,8 +2,8 @@
 name: cangjie-m77-barrier-unblock
 description: |
   当学习者"明明有条件却抗拒改变"、怕失败、环境惩罚尝试，或学了错误的东西还顽固坚持时使用。语言信号：「他知道但就是不做」「一让他试就退缩」「怎么教都拧不过来」「学歪了还改不回来」。适用于纠正性教学、组织变革、培训阻力处理、自我成长卡点；不适用于能力完全欠缺或纯粹信息缺乏的场合。英文触发：barriers to learning / defense resistance / wrong learning / unblock / why change is resisted.
-source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_chapter: 第9—11章「学习障碍；学习、性向与前提；学习与生命历程」；4.2「学习障碍（Barriers to Learning）」；第六节「第七步障碍排查（Unblock）」
+source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese translation《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010，332页，ISBN 9787504146144）；第2版2014年，333页，ISBN 9787504190529；2021年版340页，ISBN 9787519124427。实际蒸馏底本未确认。
+source_chapter: 第9章“Learning barriers”；并参照第10章“Learning, dispositions and prerequisites”和第11章“Learning and the life course”。作者区分误学、学习防御与矛盾心理、学习抵抗；本卡的拆障流程为操作化。
 tags: [barriers, defense, resistance, wrong-learning, unblocking]
 related_skills: [cangjie-m77-nonlearning-detective, cangjie-m77-triadic-checkup, cangjie-m77-tacit-channel, cangjie-m77-nine-step-design-loop]
 ---
@@ -14,9 +14,9 @@ related_skills: [cangjie-m77-nonlearning-detective, cangjie-m77-triadic-checkup,
 
 **证据状态：**本卡依据解析稿章节/小节标号及转述整理；尚未取得《我们如何学习》原始蒸馏MD及实际使用版次逐页核对。下方引号内容除明确标注外，不得视为已完成逐字校勘。解析稿中的“2.2、2.3、4.2、7.1、7.2、9.1、9.2、第六节”等标号属于解析稿内部结构，不是原著章节编号。版本线索：克努兹·伊列雷斯著，孙玫璐译，教育科学出版社2014年第二版，ISBN 9787504190529；2021年另有新版书目，实际蒸馏底本待确认。
 
-> 「学习是改变，而改变会遭遇抵抗——心理的防御（害怕失败、自我怀疑）、社会的阻抗（环境惩罚学习者的尝试）、错误学习（学到错误的东西并顽固保持）。」【转述·推断】
+> 「学习是改变，而改变会遭遇抵抗——误学（mislearning）、学习防御与矛盾心理（learning defence and ambivalence）、学习抵抗（resistance to learning）（学到错误的东西并顽固保持）。」【转述·推断】
 
-— 据解析文本「4.2 学习障碍」与「第9章 学习障碍」【转述·推断】，锚点：4.2学习障碍、第9—11章、第六节第七步
+— 据原著第9章“学习障碍”核对：区分误学（mislearning）、学习防御与矛盾心理（learning defence and ambivalence）、学习抵抗（resistance to learning）；“拆障流程”是本卡工具。
 
 ---
 
@@ -125,7 +125,7 @@ related_skills: [cangjie-m77-nonlearning-detective, cangjie-m77-triadic-checkup,
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核／V2 待核／V3 待核（原始蒸馏MD及原书逐页核验缺失；迁移性与原创性尚未完成独立验证）。
-- **来源文件**：克努兹·伊列雷斯《我们如何学习》.md
+- **审计状态**：2007年英文版与2010/2014/2021年中文版本书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：书目与章节结构已核，底本页码/原始MD待补／V2：跨场景迁移为蒸馏者扩展／V3：作者模型与本卡诊断工具已分层。
+- **来源文件**：原标注《我们如何学习》.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
