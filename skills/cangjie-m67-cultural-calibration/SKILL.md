@@ -2,8 +2,8 @@
 name: cangjie-m67-cultural-calibration
 description: |
   当你要把一套测评/课程/任务从一个文化或群体搬到另一个文化或群体，担心"翻了句子却没翻对概念"、或者发现发展速度不同就误以为普遍规律被推翻时使用。语言信号：「跨文化还准吗」「翻译过来能用吗」「为什么这个群体慢一些」「是不是文化决定的」。适用于跨文化研究、量表本地化、多元群体评估、课程本土化；不适用于只在同一同质群体内使用，也不把速度差异当成序列失效。英文触发：cross-cultural calibration / measurement invariance / cultural variation / localization / sequence universality.
-source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 4.3五步可复用流程第4步；2.2核心立论第5/7条；3.1文化稳健模型；6.2核心概念谱系（文化稳健性）；7.5纠偏三
+source_book: Henry M. Wellman, *Making Minds: How Theory of Mind Develops* (Oxford University Press, 2014; print ISBN 9780199334919; online ISBN 9780190207472). Chinese working title in this library:《构建心智》.
+source_chapter: Chapter 5, “Extended Progressions in Theory-of-Mind Understanding,” and Chapter 7, “Alternatives and Extensions” (2014 publisher contents). Cross-cultural claims are checked against Wellman et al. (2006) and Fang et al. (2009), external studies.
 tags: [cross-cultural, calibration, localization, measurement-invariance, universality]
 related_skills: [cangjie-m67-five-task-scale, cangjie-m67-language-scaffold, cangjie-m67-concept-vs-performance]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m67-five-task-scale, cangjie-m67-language-scaffold, can
 
 ## R — 原文 (Reading)
 
-> 「中国儿童的量表研究支持序列的文化稳健性，同时发现速度差异——发展的顺序普适、节奏因文化经验而异。」【锚点·Wellman, Fang, Liu, Zhu & Liu 2006, Psychological Science 17(12):1075–1081·多源核验】
+> 「2006年中美比较研究发现，儿童心理理论任务表现呈现共同的发展趋势，同时存在社会文化差异；2009年中国儿童纵向研究进一步发现，中国与美国样本中‘不同信念’和‘知与不知’两项的难度次序发生互换。」【研究结果概括】
 
 — 据解析文本「2.2核心立论」与「4.3五步流程第4步」【原文·短句】，锚点：3.1文化稳健模型、7.5误读三、Wellman 1998 对 Lillard 答复
 
@@ -20,17 +20,17 @@ related_skills: [cangjie-m67-five-task-scale, cangjie-m67-language-scaffold, can
 
 ## I — 方法论骨架 (Interpretation)
 
-文化校准把"跨文化搬用"从一个翻译问题，改写成一个"概念是否等价"的问题。威尔曼的操作原则极简而有力："跨文化复制前先校准任务——翻译的不是句子，是概念"（4.3第4步）。中国儿童研究显示：序列稳健（顺序普适），但速度因文化经验而异（2.2第5条）。
+文化校准把跨文化搬用从文字翻译问题，改写为构念等价、任务理解和测量可比性问题。Wellman等（2006）比较140名北京儿童与135名美国、澳大利亚英语儿童，发现共同的发展趋势与社会文化差异并存。Fang等（2009）的纵向研究进一步报告，中国儿童的次序为不同愿望→知与不知→不同信念→错误信念→隐藏情绪；美国样本则为不同愿望→不同信念→知与不知→错误信念→隐藏情绪。两者在第二、第三项的顺序不同。
 
-它的机制是"分离顺序与速度"：先验证任务在新文化中测的是同一概念（顺序是否保持），再单独解释节奏差异，而不是把速度差误读成规律失效。它对抗的是两种极端——文化决定论（认为框架因文化而异、普遍序列不成立）和粗暴照搬（认为译了句子就能直接比较）。威尔曼对利拉德的立场是"框架普适、速度有异"（7.3、7.5误读三），给两派各留阵地。
+本卡建议分别检验：任务是否测量相近构念、各项目难度排序是否相同、达到各项目的年龄/速度是否不同，以及语言和家庭互动经验是否改变任务表现。顺序差异不能被简化为只有速度差异。它对抗文化决定论与粗暴照搬，但不能预设所有群体共享完全相同的任务次序。不同文化群体可呈现部分共同性与有意义的次序差异；应由数据决定哪些层次稳定、哪些受经验影响。
 
-作者承认的边界：与利拉德的论战未终结，民间心理学的文化变异深度仍是开放问题（3.1）；量表的跨文化不变性假设在更广泛非西方样本中受检验（7.1）。迁移到量表本地化、多元团队评估、课程本土化时，这套"先校准概念、再分离顺序与速度"的程序是通用的。
+理论边界：跨文化样本的任务排序并非完全相同；翻译、家庭对话、教育经验和社会互动都可能影响表现。跨文化比较须做本地化验证，不能仅凭一次翻译或一组样本宣称测量不变。迁移到量表本地化、多元团队评估、课程本土化时，这套"先校准概念、再分离顺序与速度"的程序是通用的。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：中国儿童量表研究（2.2/6.2）
+### 案例 1：2006年中国儿童与英语儿童比较
 - **问题**：五任务序列是否只适用于西方儿童？
 - **方法论的使用**：在中国儿童中施测，检验顺序稳健性与速度差异。
 - **结论**：序列稳健、速度因经验而异。
@@ -117,6 +117,6 @@ related_skills: [cangjie-m67-five-task-scale, cangjie-m67-language-scaffold, can
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.3第4步、2.2第5/7条、3.1文化稳健模型、7.5误读三、2006中国研究）／V2 ✓（可外推到量表本地化、多元团队评估、课程本土化）／V3 ✓（"翻译的不是句子是概念""顺序普适速度各异"为反直觉判断）
+- **三重验证**：V1 暂缓（Y.md与指定底本未找到；2006、2009年外部研究已独立核验，不能替代原书校勘）／V2 ✓（可外推到量表本地化、多元团队评估、课程本土化）／V3 ✓（"翻译的不是句子是概念""顺序普适速度各异"为反直觉判断）
 - **来源文件**：亨利·M.威尔曼《构建心智》Y.md
 - **蒸馏时间**：2026-12-18
