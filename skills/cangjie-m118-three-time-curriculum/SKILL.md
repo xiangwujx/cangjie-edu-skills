@@ -8,7 +8,7 @@ tags: [curriculum, three-times, past-present-future, design, balance]
 related_skills: [cangjie-m118-culture-toolkit-lens, cangjie-m118-possibility-audit, cangjie-m118-narrative-lens, cangjie-m118-culture-nine-step-loop]
 ---
 
-# 课程三时态：现在、过去与可能的完整时间轴
+# 课程中的现在、过去与可能：时间维度的教学视角
 
 ## R — 原文 (Reading)
 
@@ -95,7 +95,7 @@ Bruner在第四章讨论“现在、过去与可能”如何进入人文教育�
 
 ### 使用风险与理论边界（分析者归纳）
 
-- 三时缺一：无现在则空、无过去则浮、无可能则死。
+- 将三时框架绝对化，要求所有课程必须同时覆盖现在、过去与可能。
 - 僵硬配比：不依学段调整，把三时平均切块。
 
 ### 理论局限与后续问题（分析者评注）
@@ -106,7 +106,7 @@ Bruner在第四章讨论“现在、过去与可能”如何进入人文教育�
 ### 容易混淆的邻近方法论
 
 - 与"螺旋课程"不同：螺旋讲同一结构的学段回归，本 skill 讲同一课的三时并存。
-- 与"历史叙事教学"不同：后者偏重"过去"一栏，本 skill 要求三时齐备并配学段比例。
+- 与“历史叙事教学”不同：历史叙事教学主要处理过去维度；本skill还追问课程是否需要联系当下经验与未来可能，但不规定固定比例。
 
 ---
 
