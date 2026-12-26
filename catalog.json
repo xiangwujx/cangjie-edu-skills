@@ -352,7 +352,7 @@
     ]
   },
   "m88": {
-    "book": "《行为的组织》 唐纳德·奥尔丁·赫布",
+    "book": "Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation not pinned",
     "skills": [
       "cangjie-m88-bridging-construction",
       "cangjie-m88-cell-assembly-lens",
@@ -364,7 +364,7 @@
     ]
   },
   "m89": {
-    "book": "《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）",
+    "book": "D. W. Winnicott, The Child, the Family and the Outside World (1964); Chinese edition used by the distillation not pinned. Related concepts may derive from separate Winnicott papers/books (1953, 1958, 1960, 1971), which must be separately sourced.",
     "skills": [
       "cangjie-m89-alone-in-presence",
       "cangjie-m89-good-enough-care",
@@ -388,7 +388,7 @@
     ]
   },
   "m91": {
-    "book": "《大教学论》 夸美纽斯",
+    "book": "《大教学论》（Didactica Magna，1657年拉丁文版）夸美纽斯；中文常用傅任敢译本，教育科学出版社2014年版（ISBN 9787504190574），本组实际底本待确认",
     "skills": [
       "cangjie-m91-bounded-discipline",
       "cangjie-m91-class-teaching-system",
@@ -400,7 +400,7 @@
     ]
   },
   "m92": {
-    "book": "《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊",
+    "book": "William Stixrud & Ned Johnson, The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives (2018); Chinese translation/version used by distillation not pinned",
     "skills": [
       "cangjie-m92-consultant-parent",
       "cangjie-m92-decision-boundary",
@@ -412,7 +412,7 @@
     ]
   },
   "m93": {
-    "book": "《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳",
+    "book": "William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); Chinese working title:《自传、政治与性/性意识》（不宜将Sexuality直接窄化为“性别”）",
     "skills": [
       "cangjie-m93-autobiography-triangulation",
       "cangjie-m93-currere-four-stages",
@@ -424,7 +424,7 @@
     ]
   },
   "m94": {
-    "book": "《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼",
+    "book": "William F. Pinar, William M. Reynolds, Patrick Slattery & Peter M. Taubman, Understanding Curriculum: An Introduction to the Study of Historical and Contemporary Curriculum Discourses (1995 first ed.; 2004 second ed.); specific edition used by distillation not pinned",
     "skills": [
       "cangjie-m94-conversation-facilitation",
       "cangjie-m94-currere-four-step",
@@ -436,7 +436,7 @@
     ]
   },
   "m95": {
-    "book": "《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）",
+    "book": "National Research Council, How People Learn: Brain, Mind, Experience, and School (Expanded Edition, 2000), edited by John D. Bransford, Ann L. Brown, and Rodney R. Cocking; Chinese edition/version not pinned",
     "skills": [
       "cangjie-m95-big-idea-anchor",
       "cangjie-m95-conditionalized-knowledge",
@@ -460,7 +460,7 @@
     ]
   },
   "m97": {
-    "book": "《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）",
+    "book": "Anders Ericsson & Robert Pool, Peak: Secrets from the New Science of Expertise (2016); Chinese edition《刻意练习：如何从新手到大师》，王正林译，2016年版（具体印次待核）",
     "skills": [
       "cangjie-m97-deliberate-practice-loop",
       "cangjie-m97-mental-representation-engine",
@@ -472,7 +472,7 @@
     ]
   },
   "m98": {
-    "book": "《学习的本质》 安德烈·焦尔当",
+    "book": "André Giordan, Apprendre! (French original; publication/version details and Chinese translation metadata to be confirmed); Chinese working title:《学习的本质》",
     "skills": [
       "cangjie-m98-allosteric-learning-lens",
       "cangjie-m98-cognitive-conflict-design",
@@ -484,7 +484,7 @@
     ]
   },
   "m99": {
-    "book": "《后现代课程观》 小威廉姆·E·多尔",
+    "book": "William E. Doll Jr., A Post-Modern Perspective on Curriculum (1993, Teachers College Press); Chinese title《后现代课程观》，王红宇译本信息及实际版次待核",
     "skills": [
       "cangjie-m99-four-r-audit",
       "cangjie-m99-recursion-design",
@@ -496,7 +496,7 @@
     ]
   },
   "m100": {
-    "book": "《教育与技术：关键议题与争论》 尼尔·塞尔温",
+    "book": "Neil Selwyn, Education and Technology: Key Issues and Debates (Third Edition, Bloomsbury Academic, 2022, ISBN 9781350145559); Chinese edition/version used by distillation not pinned",
     "skills": [
       "cangjie-m100-digital-native-myth-debunk",
       "cangjie-m100-four-layer-definition",
