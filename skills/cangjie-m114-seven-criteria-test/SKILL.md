@@ -2,8 +2,8 @@
 name: cangjie-m114-seven-criteria-test
 description: |
   当你要判断一句承诺、一个决心或一种态度是不是"真的"——对方会不会照做、能不能坚持——时使用。语言信号：「他是不是说说而已」「说的话算不算数」「怎么判断真承诺」「嘴上答应事后不动」。适用于识别承诺可信度、自我决心检验、团队执行力诊断、教育中的价值判断；不适用于只需一次性告知信息，或对方从无选择空间的场合。英文触发：values clarification / seven criteria / value indicators / commitment test / prized and acted upon.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §2.1 全书一句话；§3.3 七条核心论点；§4.1 模型一·七项判据（真价值检验）
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§2.1 全书一句话；§3.3 七条核心论点；§4.1 模型一·七项判据（真价值检验）
 tags: [values-clarification, seven-criteria, commitment, diagnosis, authenticity]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-verifiable-action]
 ---
@@ -119,6 +119,6 @@ related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-qu
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§2.1、§3.3、§4.1模型一、§6.1框架三多处佐证）／V2 ✓（可外推到用人、合作、自我管理等书中未明说的场景）／V3 ✓（"不看对错只看过程""七项串联断一环即定位"为反直觉判据）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§2.1、§3.3、§4.1模型一、§6.1框架三多处佐证）／V2 ✓（可外推到用人、合作、自我管理等书中未明说的场景）／V3 ✓（"不看对错只看过程""七项串联断一环即定位"为反直觉判据）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18
