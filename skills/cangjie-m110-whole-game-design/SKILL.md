@@ -2,7 +2,7 @@
 name: cangjie-m110-whole-game-design
 description: |
   当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；不适用于要素必须先行打底的零基础阶段。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
-source_book: 《为未知而教，为未来而学》 戴维·珀金斯
+source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
 source_chapter: 4.2「全局游戏（The Whole Game）」；4.2「要素病与理解病（Elementitis and Aboutitis）」；六「第二步·全局游戏选择」；9.1「全局游戏设计器」
 tags: [whole-game, elementitis, whole-task, threshold-experience, authentic-task]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
