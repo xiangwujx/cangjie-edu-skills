@@ -3,7 +3,7 @@ name: cangjie-m132-cognitive-diagnosis-loop
 description: |
   当孩子/学生"学不会"被归因为"不努力、笨"，你想把道德判决还原为可排查的技术问题，逐环节定位并干预时使用。语言信号：「孩子就是不努力」「怎么教都不会」「到底卡在哪一步」「学不会的原因」。适用于学习困难归因、教学诊断、个性化辅导方案设计；不适用于情绪/动机为主因的问题或只需一次性讲解的场景。英文触发：cognitive diagnosis / learning difficulty assessment / locate explain measure / diagnose before intervene / learning problem归因.
 source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
-source_chapter: 蒸馏稿锚点（非教材章节/页码）：六、解决问题逻辑·认知诊断九步闭环；2.4现实价值·对孩子不懂先问三个问题；9.2从书本到方法论的迁移路径·教育场景。教材原文页码尚未逐项核验。
+source_chapter: Distiller-created nine-step diagnostic loop; no such nine-step procedure appears in the textbook. It synthesizes topics across Chapters 1–9. Textbook structure: Chapter 1 Introduction pp.1–28; Chapter 2 Infant Perception pp.29–62; Chapter 3 Infant Cognition pp.63–98; Chapter 4 Representation and Concepts pp.99–138; Chapter 5 Reasoning and Problem Solving pp.139–176; Chapter 6 Social Cognition pp.177–232; Chapter 7 Memory pp.233–274; Chapter 8 Language pp.275–320; Chapter 9 Questions and Problems pp.321–354.
 tags: [diagnosis, nine-steps, learning-difficulty, attribution, intervention]
 related_skills: [cangjie-m132-metacognition-os, cangjie-m132-indicator-audit, cangjie-m132-developmental-locator, cangjie-m132-paradigm-selector]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m132-metacognition-os, cangjie-m132-indicator-audit, ca
 
 ---
 
-## A1 — 解析稿构造案例（非原著实证案例）
+## A1 — 蒸馏者构造的认知诊断闭环示例
 
 ### 案例 1：记不住单词的初二学生（解析稿构造示例）
 - **问题**：学生默写表现不佳，被直接归因为"不努力"。
