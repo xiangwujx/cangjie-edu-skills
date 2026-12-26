@@ -2,7 +2,7 @@
 name: cangjie-m101-logic-triad-audit
 description: |
   当你面对一个关于"人如何获得某种能力/知识"的发展理论、学习方案或教育主张，想判断它是否逻辑完整、缺哪一块时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 开篇总起句（全文PDF逐字核验）；2.2核心立论第1-2条；3.1逻辑三段论框架；6.1核心论点2；6.3金句2
 tags: [theory-audit, development, learning-mechanism, necessary-conditions, explanatory-framework]
 related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-dual-case-juxtaposition, cangjie-m101-domain-split-design]
