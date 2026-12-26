@@ -2,8 +2,8 @@
 name: cangjie-m161-action-symbol-ladder
 description: |
   当你或对方"道理都懂就是不会"、面对抽象概念卡住、或要把抽象知识退回可操作层面重新上手时使用。语言信号：「道理都懂就是不会」「太抽象了理解不了」「退回从头做一遍」「怎么从具体到抽象」。适用于数学与逻辑教学、抽象概念讲解、职场带教、自学破解难题；不适用于对方已稳固掌握运算、需直接进行符号推演的场合。英文触发：action representation symbol / concrete to abstract / enactive iconic symbolic / concrete manipulatives / scaffold abstraction.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 六.第七步"符号提升（Abstract）"；9.1"动作—表象—符号阶梯"；4.2"运算"；六.第五步"供给活动（Operate）"
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The action/image/symbol ladder is a distiller's teaching organization; exact original page mapping and wording remain to be verified.
 tags: [abstraction-ladder, manipulatives, representation, symbol, scaffolding]
 related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-structure-diagnosis]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者教学示例
 
 ### 示例 1：分数概念的动作—表象—符号上升（蒸馏者构造示例）
 - **问题**：学生背下 1/2 > 1/3 的符号结论，却没有运算支撑。
