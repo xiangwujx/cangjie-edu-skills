@@ -2,7 +2,7 @@
 name: cangjie-m122-read-situation-four-questions
 description: |
   当你忍不住想给一个人下判断/贴标签，想先把"评价人"改成"读处境"，用四个问题快速定位他面对的关口时使用。语言信号：「他到底怎么了」「我该怎么评价他」「这是他的选择还是处境」「别急着下结论」。适用于教育辅导、家校沟通、管理带人、自我反思；不适用于需要快速事实裁决或紧急处置的场合。英文触发：read the situation / four questions / case formulation / what choice / Erikson four questions.
-source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_book: Erik H. Erikson, Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese translation:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records commonly list 440 pp.; verify against the physical copy). A distinct 1992 Chinese compilation by 罗一静等，学林出版社，ISBN 9787805107011，290 pp., has a selective contents and must not be treated as the complete 2018 translation. Related but separate work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968).
 source_chapter: Distiller synthesis across 2018 Chinese edition Chapters 1–4 and 7. The four-question checklist is not an Erikson procedure or a named four-question framework in the original book.
 tags: [four-questions, situation, formulation, judgment-suspension, gate, seam]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, cangjie-m122-configuration-comparison]
@@ -123,3 +123,9 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-history-relativity, c
 - **三重验证**：V1 ✓（第三节四问、第十节三追问、第七节最强版本多处佐证）／V2 ✓（可外推到管理带人、自我反思等解析者重建的场景）／V3 ✓（"凡不能落到四问之一就是贴标签""读处境而非评价人"为反直觉判断）
 - **来源文件**：爱利克·埃里克森《童年与社会》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m122专项审计复核
+- 1963年英文第二版（修订增补版）445页、2018年中文译本与1992年罗一静等编译本已作版本区分；1992年本为290页选译/编译，不能与2018年译本混用章节和页码。
+- 原始蒸馏文件LY.md未在资料库定位；本轮以1963年英文版目录、馆藏书目和2018年中文目录信息复核。个别操作流程与案例属于蒸馏者工具，不得冒充Erikson原著命名方法。
+- 本卡状态为“修改/待核”，不验收通过。
