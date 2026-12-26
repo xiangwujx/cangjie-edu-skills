@@ -3,7 +3,7 @@ name: cangjie-m104-shared-regulation
 description: |
   当你的小组"分组了却不协作"、各干各的、或组内最自律的人只是独自做了更多活时使用。语言信号：「分组了但不协作」「他怎么不参与」「组长一个人扛」「怎么让团队一起监控进度」。适用于小组学习、团队协作、项目式学习、人机团队设计；不适用于个人独立任务，也不适用于只需分工拼贴的一次性汇报。英文触发：shared regulation / co-regulation / collaborative learning / group monitoring / social shared regulation.
 source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): ch. 13 by Sanna Järvelä, Allyson Hadwin, Jonna Malmberg and Mariel Miller; ch. 34 by Daniel Bodemer, Jeroen Janssen and Lenka Schnaubert; ch. 35 by Chee-Kit Looi and Lung-Hsiang Wong
-source_chapter: 3.6「模型五：自我调节×共同调节×社会共享调节」；第13、34、35章；6.1论点4；6.2社会共享调节概念表
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：3.6「模型五：自我调节×共同调节×社会共享调节」；第13、34、35章；6.1论点4；6.2社会共享调节概念表
 tags: [shared-regulation, collaboration, co-regulation, group-processing, team-learning]
 related_skills: [cangjie-m104-scaffolding-fading, cangjie-m104-dialectical-reduction, cangjie-m104-four-gears-loop, cangjie-m104-design-based-research]
 ---
