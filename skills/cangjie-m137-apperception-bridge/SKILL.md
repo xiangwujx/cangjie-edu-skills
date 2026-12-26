@@ -2,19 +2,19 @@
 name: cangjie-m137-apperception-bridge
 description: |
   当你讲新东西对方"接不住"、学生记不住、汇报说服无效，想知道如何先激活对方已有知识再让新知挂靠时使用。语言信号：「讲了记不住」「对牛弹琴」「怎么让他听进去」「先讲什么铺垫」「对方没有概念基础」。适用于教学导入、汇报说服、写作承接、知识管理、培训；不适用于全新无先前经验可挂靠的纯机械记背或需彻底抛弃旧框架的范式断裂。英文触发：apperception / prior knowledge activation / advance organizer / bridge from known to new.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 4.2核心概念的学术式释义与边界（统觉与思想范围）；7.2核心短句；9.2思维模型；2.6案例分析
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Book II, Chapter I, Section II “Klarheit. Association. System. Methode,” printed pp.124–127. “Gedankenkreis” also appears in Book III, Chapter IV, Section II on its influence on character; exact printed page for that section should be checked against the same scan before quoting. Ausubel’s advance organizer and later cognitive-development theories are separate later sources, not Herbart’s original evidence.
 tags: [apperception, prior-knowledge, transfer, explanation, communication]
 related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-near-far-goals]
 ---
 
 # 统觉联结桥：先激活旧观念，再让新知挂靠
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「新观念只有在与既有观念群（思想范围）发生联结时才能被理解并保持；思想范围是个体已有的全部观念储备，决定其学习的可能性边界。」【原文】
+> 「新观念只有在与既有观念群（思想范围）发生联结时才能被理解并保持；思想范围是个体已有的全部观念储备，决定其学习的可能性边界。」【原文转述】
 
-— 据解析文本「4.2 核心概念的学术式释义与边界」与「7.2 十条核心短句」【原文】，锚点：4.2统觉与思想范围、7.2短句第5条、2.2统觉理论、9.2统觉联结模型
+— 据解析文本「4.2 核心概念的学术式释义与边界」与「7.2 十条核心短句」【原文转述】，锚点：4.2统觉与思想范围、7.2短句第5条、2.2统觉理论、9.2统觉联结模型
 
 ---
 
