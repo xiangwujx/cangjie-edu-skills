@@ -2,8 +2,8 @@
 name: cangjie-m75-four-forces-audit
 description: |
   当你要推动一项变革却卡在"明明该做却推不动"，想搞清谁在帮、谁在挡、阻力从何而来时使用。语言信号：「推不动」「阻力太大」「到底谁在反对」「光有热情不够」。适用于组织变革、政策倡导、课程革新、个人转型的阻力分析；不适用于 purely 技术性故障排查或无利益相关方的个人习惯养成。英文触发：force field analysis / change resistance / stakeholder forces / drivers and barriers.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之二「起作用的力量」（第31页）；第三节 F2力量框架；第二节 核心立论「四种力量论」；第五节「五步可复用流程」②盘点力量
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part I, Chapter 2, “The forces at work” (English edition p.38; Chinese 1985 edition around p.31). The text explicitly identifies four decisive factors: political revolutions, consumers’ contestation, development and its problems, and adult education.
 tags: [force-field, resistance, change-management, stakeholders, advocacy]
 related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-principle, cangjie-m75-dialogic-closure]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-princi
 > 「政治革命、消费者的论战、发展及其问题、成人教育，是对教育体系变革起决定性作用的四种因素。」【解析稿转述/蒸馏者推断，非原文引语】
 > 「变革是阻力与推力的合奏；保守力量阻碍教育变革，成人教育是先锋力量。」【转述·推断】
 
-— 据解析文本「第一部分之二 起作用的力量」「第二节 核心立论四种力量论」「第三节 F2力量框架」【转述·推断】，锚点：第一部分之二第31页、F2力量框架、第二节四种力量论、第五节流程②
+— 据1975年英文增订版第一部分第2章“The forces at work”核对；原文明确列出四项决定性因素。将其转化为审计矩阵属于本卡工具。
 
 ---
 
@@ -125,6 +125,6 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-princi
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第一部分之二第31页、第二节四种力量论、第三节F2力量框架、第五节流程②四处佐证）／V2 ✓（可外推到组织变革、政策倡导、课程革新等书中未明说场景）／V3 ✓（"变革是阻力与推力的合奏""成人教育是先锋而非中心"为反直觉判断）
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者明确命题与本卡操作化工具已分层
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
