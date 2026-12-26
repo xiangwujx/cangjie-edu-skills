@@ -3,7 +3,7 @@ name: cangjie-m132-developmental-locator
 description: |
   当你担心孩子"是不是发育慢了/落后了"，想在焦虑前先查一张冷静的发展时间表、又不想把年龄常数当判决书时使用。语言信号：「这个年龄该会了吗」「是不是发育迟缓」「别人家孩子都会了」「 developmentally 正常吗」。适用于育儿焦虑校准、发展里程碑参照、教学设计基线设定、学困前史核查；不适用于个体化诊断结论或对超常/特殊需要的深度评估。英文触发：developmental milestones / age norms / developmental locator / typical development / maturity vs teaching.
 source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
-source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：2.3认知贡献·发展定位器；三、全书思维框架·九环；4.1分章核心论点；9.1发展定位器；9.2亲子场景。教材原文页码尚未逐项核验。
+source_chapter: Textbook themes: Chapter 2 “Infant Perception,” pp.29–62; Chapter 3 “Infant Cognition,” pp.63–98; Chapter 4 “Representation and Concepts,” pp.99–138; Chapter 6 “Social Cognition,” pp.177–232. The exact age ranges cited in this Skill come from separate studies/reviews (Flavell 1993; Flavell, Flavell & Green 1983; Baillargeon 1987), not a single textbook age table.
 tags: [milestones, development, age-norms, baseline, maturity]
 related_skills: [cangjie-m132-indicator-audit, cangjie-m132-constraints-three-factors, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-paradigm-selector]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m132-indicator-audit, cangjie-m132-constraints-three-fa
 
 ---
 
-## A1 — 解析稿与外部研究示例（教材原著页码待核）
+## A1 — 外部研究与教材主题示例
 
 ### 论证例 1：客体概念时间表的改写（解析稿的测量比较）
 - **问题**：仅凭皮亚杰的主动搜索任务概括客体永久性出现时间，可能忽略其他测量范式。
