@@ -2,7 +2,7 @@
 name: cangjie-m89-holding-before-explanation
 description: |
   当你想用"讲道理/解释/纠正"去安抚一个正处于情绪中的人，却越讲越糟时使用。语言信号：「先跟他把道理讲清楚」「你怎么不听解释」「抱有什么用，得说清楚」「一哭就讲道理」。适用于婴儿照护、安抚情绪中的孩子/学生/伴侣/下属、危机现场的第一响应；不适用于对方已平静、需要理性决策或纯事务沟通的场合。英文触发：holding before explanation / holding environment / physical holding / containment / don't explain first.
-source_book: D. W. Winnicott, “The Theory of the Parent-Infant Relationship” (1960); later collected in *The Maturational Processes and the Facilitating Environment* (1965); related discussion in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_book: D. W. Winnicott, “The Theory of the Parent-Infant Relationship” (1960); later collected in *The Maturational Processes and the Facilitating Environment* (1965); related discussion in *The Child, the Family and the Outside World* (1964). 该1964年文集的中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 1960年论文“The Theory of the Parent-Infant Relationship”；后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿“抱持先于解释”为操作化概括
 tags: [holding, containment, pre-verbal, body-first, nonjudgment]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-transitional-space, cangjie-m89-reverse-the-rule]
