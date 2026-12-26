@@ -1,7 +1,7 @@
 ---
 name: cangjie-m69-learning-web-design
 description: |
-  当你想为一个学习/成长需求设计支持，却只会"开一门课"，或想把资源连接成开放网络而非依赖单一机构供给时使用。语言信号：「除了上课还能怎么学」「找不到合适的学习资源」「有没有同伴/高手可以带」「不要只给我一门课」。适用于学习平台设计、社区教育、企业学习体系、知识共享组织；不适用于高风险专业系统训练或质量/认证/安全无底线的纯自发场景。英文触发：learning webs / four networks / skill exchange / peer matching / connect don't produce.
+  当你想为一个学习/成长需求设计支持，却只会"开一门课"，或想把资源连接成开放网络而非依赖单一机构供给时使用。语言信号：「除了上课还能怎么学」「找不到合适的学习资源」「有没有同伴/高手可以带」「不要只给我一门课」。适用于学习平台设计、社区教育、企业学习体系、知识共享组织；不适用于高风险专业系统训练或质量/认证/安全无底线的纯自发场景。英文触发：learning webs / four networks / skill exchange / peer matching / access and connect learning resources.
 source_book: Ivan Illich, *Deschooling Society* (Harper & Row, 1971). Chinese bilingual edition:《去学校化社会》（吴康宁译，中国轻工业出版社，2017，ISBN 9787518414307）；earlier Taiwan translation:《非学校化社会》（吴康宁译，桂冠，1992，ISBN 9789575517038).
 source_chapter: Chapter 6, “Learning Webs,” especially “Four Networks”: (1) reference services to educational objects, (2) skill exchanges, (3) peer-matching, and (4) reference services to educators.
 tags: [learning-networks, four-resources, peer-matching, skill-exchange, design]
@@ -20,7 +20,7 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-radical-monop
 
 ## I — 方法论骨架 (Interpretation)
 
-伊利奇提出四类网络：教育物品参考服务、技能交换、同伴匹配、教育者参考服务。它们让学习者依自身目标接触资源、同伴和有经验者。 “学习不需要被生产，只需要被连接”是本卡的压缩口号，不是原文引句。
+伊利奇提出四类网络：教育物品参考服务、技能交换、同伴匹配、教育者参考服务。它们让学习者依自身目标接触资源、同伴和有经验者。 “学习支持应从资源可及与连接出发”是本卡的压缩口号，不是原文引句。
 
 操作化四问：把需求拆成"要接触什么物品／要学什么技能／要找什么样的同伴／要请什么样的向导"，四类分别找资源，而不是只找"一门课"。它反对把课程供给视为学习支持的唯一形式；伊利奇并未否定一切有计划的教学，他明确承认复杂技能在适当条件下可以受益于有计划的指导。
 
@@ -58,7 +58,7 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-radical-monop
 
 - 「除了上课还能怎么学 / 不要只给我一门课」
 - 「找不到合适的学习资源 / 有没有同伴或高手带」
-- 「搭一个互相学习的网络 / 连接而不是生产」
+- 「搭一个互相学习的网络 / 资源可及与连接」
 - 英文：learning webs / four networks / peer matching / skill exchange / connect not produce
 
 ### 与相邻 skill 的区分
