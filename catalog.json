@@ -781,13 +781,11 @@
     ]
   },
   "m125": {
-    "book": "《蒙台梭利教学法》 玛丽亚·蒙台梭利",
+    "book": "Maria Montessori, The Montessori Method (1912 English edition, trans. Anne E. George; based on 1909 Italian original; Chinese translation used in distillation not identified)",
     "skills": [
       "cangjie-m125-control-of-error",
-      "cangjie-m125-environment-mismatch-diagnosis",
       "cangjie-m125-observation-first-loop",
       "cangjie-m125-prepared-environment",
-      "cangjie-m125-sensitive-period-timing",
       "cangjie-m125-sensory-foundation-first",
       "cangjie-m125-teacher-withdrawal"
     ]
