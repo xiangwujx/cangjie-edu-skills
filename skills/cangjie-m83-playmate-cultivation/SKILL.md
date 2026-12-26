@@ -2,8 +2,8 @@
 name: cangjie-m83-playmate-cultivation
 description: |
   当你想成为能"接得住"孩子哲学发问的成人、反思自己是否配得上与孩子对话，或想用真诚示弱代替现成答案时使用。语言信号：「我配得上跟他聊吗」「我只会说长大你就懂了」「我答不上来很尴尬」「怎么当个好玩伴」。适用于父母自我修养、教师对话姿态、任何与孩子/新手的哲学对话；不适用于不愿提升修养、只想让孩子闭嘴的场景。英文触发：philosophical playmate / adult cultivation / admit I don't know / be a worthy conversation partner.
-source_book: 《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）
-source_chapter: 4.2「哲学玩伴（The Philosophical Playmate）」；1.2「立论四·玩伴资格论」；6「第六步共同困惑Share、第九步自我修养Grow」；9.1「玩伴资格自检」
+source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+source_chapter: 4.2「哲学玩伴（The Philosophical Playmate）」；1.2「立论四·玩伴资格论」；6「第六步共同困惑Share、第九步自我修养Grow」；9.1「玩伴资格自检」；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [playmate, self-cultivation, humility, shared-confusion, adult-learning]
 related_skills: [cangjie-m83-invitation-detector, cangjie-m83-probe-over-answer, cangjie-m83-wonder-archive]
 ---
