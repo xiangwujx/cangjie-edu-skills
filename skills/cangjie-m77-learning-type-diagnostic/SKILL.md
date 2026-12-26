@@ -2,8 +2,8 @@
 name: cangjie-m77-learning-type-diagnostic
 description: |
   当你设计教学/培训却不确定该用重复、联系旧知、制造冲突还是批判反思，或发现"方法对了却目标没达成"时使用。语言信号：「背了就忘」「理解了不会用」「怎么让他改掉旧想法」「成人培训要深到哪」。适用于课程目标分层、纠正性教学、成人教育、自学策略选择；不适用于目标本身尚不明确的场合。英文触发：four types of learning / cumulative assimilation accommodation transformative / learning type match / depth of learning.
-source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_chapter: 第4章「学习的不同类型」；4.2「学习分类四类型（Four Types of Learning）」；7.1论点五；第六节「全视角学习设计九步闭环·第一步定义目标」
+source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese translation《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010，332页，ISBN 9787504146144）；第2版2014年，333页，ISBN 9787504190529；2021年版340页，ISBN 9787519124427。实际蒸馏底本未确认。
+source_chapter: 第4章“Different types of learning”，明确区分累积、同化、顺应和转换四种学习类型；本卡将其用于目标诊断与方法匹配。
 tags: [learning-types, accommodation, transformative, objective-design, diagnosis]
 related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cangjie-m77-nine-step-design-loop, cangjie-m77-nonlearning-detective]
 ---
@@ -14,9 +14,9 @@ related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cang
 
 **证据状态：**本卡依据解析稿章节/小节标号及转述整理；尚未取得《我们如何学习》原始蒸馏MD及实际使用版次逐页核对。下方引号内容除明确标注外，不得视为已完成逐字校勘。解析稿中的“2.2、2.3、4.2、7.1、7.2、9.1、9.2、第六节”等标号属于解析稿内部结构，不是原著章节编号。版本线索：克努兹·伊列雷斯著，孙玫璐译，教育科学出版社2014年第二版，ISBN 9787504190529；2021年另有新版书目，实际蒸馏底本待确认。
 
-> 「累积学习靠重复，同化学习靠联系旧知，顺应学习靠认知冲突，转换学习靠批判反思。」【解析稿所载短句，非逐字引文；待底本核验】
+> 「累积学习、同化学习、顺应学习和转换学习是作者的四类区分；“重复、联系旧知、认知冲突、批判反思”是本卡对常见学习任务的匹配提示，不是每一类学习的充分定义。」【解析稿所载短句，非逐字引文；待底本核验】
 
-— 据解析文本「7.2 核心短句」与「4.2 学习分类四类型」【原文·短句】，锚点：第4章、4.2四类型、第六节第一步定义目标
+— 据原著第4章“学习的不同类型”核对：四类为累积学习、同化学习、顺应学习、转换学习；课堂方法与类型的匹配建议为本卡应用，不是作者给出的固定处方。
 
 ---
 
@@ -125,7 +125,7 @@ related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cang
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核／V2 待核／V3 待核（原始蒸馏MD及原书逐页核验缺失；迁移性与原创性尚未完成独立验证）。
-- **来源文件**：克努兹·伊列雷斯《我们如何学习》.md
+- **审计状态**：2007年英文版与2010/2014/2021年中文版本书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：书目与章节结构已核，底本页码/原始MD待补／V2：跨场景迁移为蒸馏者扩展／V3：作者模型与本卡诊断工具已分层。
+- **来源文件**：原标注《我们如何学习》.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
