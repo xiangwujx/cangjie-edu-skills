@@ -2,7 +2,7 @@
 name: cangjie-m132-constraints-three-factors
 description: |
   当你要判断一项教育期待/发展目标的边界——什么受成熟限制、什么被加工容量限制、什么由文化工具定向，想超越"先天还是后天"的争论时使用。语言信号：「这是天生的还是教的」「前额叶没成熟所以没法」「文化差异还是普遍能力」「期待合不合理」。适用于教育政策制定、发展预期校准、天赋与环境之争的判断、课程边界设定；不适用于需要具体干预步骤的场景。英文触发：constraints theory / maturation constrains / experience draws / nature nurture / multiple constraints / neo-Piagetian.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
 source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：1.2核心立论四·制约性理论；2.2理论革新·制约性理论；4.2核心概念精释·制约性理论；7.1论点七；9.1制约性三因观。教材原文页码尚未逐项核验。
 tags: [constraints, maturation, culture, nature-nurture, boundaries]
 related_skills: [cangjie-m132-developmental-locator, cangjie-m132-paradigm-selector, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-theory-change-lens]
