@@ -2,7 +2,7 @@
 name: cangjie-m110-whole-game-design
 description: |
   当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；不适用于要素必须先行打底的零基础阶段。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
-source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
+source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
 source_chapter: 4.2「全局游戏（The Whole Game）」；4.2「要素病与理解病（Elementitis and Aboutitis）」；六「第二步·全局游戏选择」；9.1「全局游戏设计器」
 tags: [whole-game, elementitis, whole-task, threshold-experience, authentic-task]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
@@ -14,7 +14,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 > 「学习应从'初级版的全局游戏'开始——简化但完整的真实任务；全局游戏让学习有意义、让难点自然显形、让迁移有锚点。」【转述·推断】
 
-— 据解析文本「4.2 全局游戏」与「4.2 要素病与理解病」【转述·推断】，锚点：六第二步、9.1全局游戏设计器、续作七原则第一/二条
+— 据解析文本「4.2 全局游戏」与「4.2 要素病与理解病」【转述·推断】，锚点：六第二步、9.1全局游戏设计器、《Making Learning Whole》（2009）第一、二原则
 
 ---
 
@@ -118,6 +118,6 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2全局游戏、4.2要素病与理解病、六第二步、9.1设计器、续作七原则多处佐证）／V2 ✓（可外推到技能训练起步、研学任务设计等9.2所列场景）／V3 ✓（"先森林后树木逆转传统顺序""要素与全局是时序非对立"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（4.2全局游戏、4.2要素病与理解病、六第二步、9.1设计器、《Making Learning Whole》（2009）第一、二原则与相关章节参照）／V2 ✓（可外推到技能训练起步、研学任务设计等9.2所列场景）／V3 ✓（"先森林后树木逆转传统顺序""要素与全局是时序非对立"为反直觉判断）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
