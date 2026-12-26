@@ -2,8 +2,8 @@
 name: cangjie-m127-living-knowledge
 description: |
   当学生问"学这个有什么用"、知识停留在纸上不会用，或你想把抽象概念接到真实生活时使用。语言信号：「学这个有什么用」「只会做题不会用」「死知识」「分苹果量菜地」。适用于数学/科学教学、职业培训、项目式学习、成人技能迁移；不适用于纯抽象理论推导或高阶形式训练的必经阶段，也不把生活化当放弃系统训练。英文触发：living knowledge / knowledge from life / real-life problems / learn when needed.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 2.2「理论革新·活的习题集」；4.2「活的习题集（Living Problem Book）」；6「心灵教育九步闭环·第七步活的知识」；6「九步闭环实操·为奶奶菜园算播种量」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “A school under the open sky” (pp.31–46); Part Two “Three hundred pages of the Book of Nature” (pp.152–172), “What comes from where?” (pp.173–175), “A thousand problems from the maths book of life” (pp.176–187), and “Our journeys around the globe” (pp.188–194).
 tags: [knowledge, real-life, problem-based, mathematics, transfer]
 related_skills: [cangjie-m127-word-source-journey, cangjie-m127-five-education-lens, cangjie-m127-joy-calibration]
 ---
@@ -121,3 +121,9 @@ related_skills: [cangjie-m127-word-source-journey, cangjie-m127-five-education-l
 - **三重验证**：V1 ✓（2.2活的习题集、4.2释义与边界、六第七步、六季娜菜园播种量多处佐证）／V2 ✓（可外推到职业培训、项目式学习、科学教学等书中未明说场景）／V3 ✓（"知识在被需要时被学习""劳动是手段不是目的"为反直觉判断）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
