@@ -8,7 +8,7 @@ tags: [learning-by-doing, collaboration, agency, reflection, culture]
 related_skills: [cangjie-m118-folk-pedagogy-diagnosis, cangjie-m118-narrative-lens, cangjie-m118-culture-nine-step-loop, cangjie-m118-possibility-audit]
 ---
 
-# 知即行：理解在行动与协作中建构
+# 知行关系：理解如何在行动与协作中展开
 
 ## R — 原文 (Reading)
 
@@ -116,7 +116,7 @@ Chapter 8的“Knowing as Doing”讨论知识与行动、理解与实践之间�
 - composes-with: `cangjie-m118-narrative-lens`（先讲故事建意义，再做中建理解）
 - composes-with: `cangjie-m118-possibility-audit`（行动中点燃"事情可以是别的样子"）
 - part-of: `cangjie-m118-culture-nine-step-loop`（九步闭环第五、六步）
-- audited-by: `cangjie-m118-folk-pedagogy-diagnosis`（诊断教学观是否已转向建构型）
+- audited-by: `cangjie-m118-folk-pedagogy-diagnosis`（诊断关于学习者心智的朴素模式是否得到反思与整合）
 
 ## 审计信息
 
