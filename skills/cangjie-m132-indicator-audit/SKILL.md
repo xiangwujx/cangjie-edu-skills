@@ -2,7 +2,7 @@
 name: cangjie-m132-indicator-audit
 description: |
   当你据"孩子做不到/答错了"就断定"他不会"，或测量结果与你看到的现实矛盾，想检查是不是测量方式而非能力出了问题时使用。语言信号：「他明明不会」「测出来不行」「找不到就是没有」「换个方法测」。适用于教育评估反思、儿童能力观察、问卷/指标设计、任何"能力—表现"鸿沟的判断；不适用于测量工具可靠且需直接行动的场合。英文触发：measurement tool determines what you see / ability-performance gap / habituation / change the indicator / false negative.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
+source_book: Textbook context: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. (Prentice Hall). Separate primary sources: Piaget, J. (1952), The Origins of Intelligence in Children, trans. Margaret Cook; Baillargeon, R. (1987), “Object Permanence in 3½- and 4½-Month-Old Infants,” Developmental Psychology 23(5), 655–664. Chinese translation of textbook: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.
 source_chapter: Textbook context: Chapters 2–3, pp.29–98. Separate primary sources: Piaget, The Origins of Intelligence in Children (1952 English translation), and Baillargeon (1987), “Object Permanence in 3½- and 4½-Month-Old Infants,” Developmental Psychology 23(5), 655–664. This comparison is an external research synthesis, not a single Flavell textbook procedure.
 tags: [indicator, measurement, ability-performance, habituation, assessment]
 related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-developmental-locator, cangjie-m132-paradigm-selector, cangjie-m132-metacognition-os]
