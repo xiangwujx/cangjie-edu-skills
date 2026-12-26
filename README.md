@@ -48,8 +48,8 @@
 | m82 | 《社会中的心理》 列夫·维果茨基 | m82-internalization-two-stage, m82-mediation-boundary-guard, m82-mediation-triangle, m82-steelman-pairing-critique, m82-symbol-ladder-design, m82-unit-double-stimulation, m82-zpd-calibration |
 | m83 | 《幼童与哲学》 加雷斯·B·马修斯 | m83-five-six-window, m83-invitation-detector, m83-playmate-cultivation, m83-probe-over-answer, m83-text-juxtaposition, m83-underestimation-alert, m83-wonder-archive |
 | m84 | 《童年哲学》 加雷斯·B·马修斯 | m84-amnesia-return, m84-gauge-domain-audit, m84-literature-art-lens, m84-mutual-liberation, m84-name-first, m84-no-standard-age, m84-rights-subject |
-| m85 | 《道德教育的哲学》 劳伦斯·柯尔伯格 | m85-dilemma-interview, m85-just-community, m85-moral-critical-four, m85-ought-from-is, m85-plus-one-dialogue, m85-reversibility-test, m85-stage-diagnosis-lens |
-| m86 | 《道德发展阶段》 劳伦斯·科尔伯格 | m86-conflict-restoration-five-step, m86-judgment-action-gap, m86-reason-structure-extraction, m86-six-fallacy-audit, m86-stage-not-label, m86-three-line-reading, m86-withdrawal-condition |
+| m85 | 《道德教育的哲学》（1981年Vol. I；中译本2000） 劳伦斯·柯尔伯格 | m85-dilemma-interview, m85-just-community, m85-moral-critical-four, m85-ought-from-is, m85-plus-one-dialogue, m85-reversibility-test, m85-stage-diagnosis-lens |
+| m86 | 《道德发展心理学：道德阶段的本质与确证》（1984年Vol. II；中译本2004） 劳伦斯·科尔伯格 | m86-conflict-restoration-five-step, m86-judgment-action-gap, m86-reason-structure-extraction, m86-six-fallacy-audit, m86-stage-not-label, m86-three-line-reading, m86-withdrawal-condition |
 | m87 | 《什么是教育》 卡尔·西奥多·雅斯贝尔斯 | m87-authority-yielding, m87-bildung-soaking, m87-maieutic-questioning, m87-nine-step-loop, m87-outsourcing-audit, m87-soul-signal-watch, m87-type-diagnosis |
 | m88 | 《行为的组织》 唐纳德·奥尔丁·赫布 | m88-bridging-construction, m88-cell-assembly-lens, m88-dual-trace-memory, m88-falsifiability-audit, m88-hebbian-coactivation, m88-perceptual-learning-window, m88-phase-sequence-attention |
 | m89 | 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott） | m89-alone-in-presence, m89-good-enough-care, m89-holding-before-explanation, m89-non-deprivation-handoff, m89-reverse-the-rule, m89-transitional-space, m89-true-false-self-detect |
