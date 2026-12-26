@@ -2,15 +2,15 @@
 name: cangjie-m154-development-climate-fit
 description: |
   当同样的教学行为对不同学生效果迥异、课堂气氛影响学习，或你想诊断"是不是场域不对"时使用。语言信号：「同一招对不同人效果不同」「课堂气氛」「学生当前有哪些发展条件与支持需求」「文化差异」「氛围不对」。适用于差异化教学、课堂气氛经营、跨文化/多元辅导、判断教学行为的适配性；不适用于把结构性不公平简单归因为个体差异的场合（须警惕个体化）。英文触发：developmental level / classroom climate / social emotional climate / cultural position / differential teaching。
-source_book: Ambrose, S. A., Bridges, M. W., DiPietro, M., Lovett, M. C., & Norman, M. K. (2010). How Learning Works: Seven Research-Based Principles for Smart Teaching. Jossey-Bass.
-source_chapter: Chapter 6, Principle 6 (“Why do student development and course climate matter for student learning?”); additional critique and operational sections refer to the 2026 distillation manuscript.
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 6, “Why Do Student Development and Course Climate Matter for Student Learning?” pp.153–187. The chapter discusses intellectual development, social identity, and social/emotional/intellectual course climate; developmental models are contextual lenses, not individual diagnostic labels. Chinese 2012 page mapping has not been verified.
 tags: [developmental-level, classroom-climate, social-emotional, cultural-position, differentiation]
 related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
 
 # 发展×气氛适配：同一行为，对不同学生意义不同
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
 > 「学生的发展水平与课程的社会、情感、智力气氛相互作用，共同影响学习：同一教学行为对不同发展水平、不同文化位置的学生意义不同。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原理六原著情境与蒸馏者批判延伸
 
 ### 解析者的批判性延伸：社会文化因素对原理六的追问（非原书案例）
 - **问题**：教师把"气氛"与"发展水平"当作可调节的教学变量。
@@ -100,7 +100,7 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 - 把气氛与水平当作教师单方可调的变量——忽略课堂文化由师生共同生成。
 - 心理学化处理把结构问题个体化——这是本书未展开的裂缝。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 默认美国精英大学情境，大班、资源匮乏、文化多元场景覆盖薄（第六节前提审计）。
 - 案例以研究型大学为原型，向中小学与资源匮乏环境转译需读者自行完成。
