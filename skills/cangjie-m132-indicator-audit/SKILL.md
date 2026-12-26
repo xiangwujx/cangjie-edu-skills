@@ -28,7 +28,7 @@ related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-development
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 外部原始研究与解析稿示例
 
 ### 案例 1：Baillargeon 1987旋转屏幕研究（独立原始研究）
 - **问题**：皮亚杰判定客体概念 8—12 个月才出现。
