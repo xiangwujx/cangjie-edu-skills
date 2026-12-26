@@ -3,12 +3,12 @@ name: cangjie-m84-literature-art-lens
 description: |
   当你陪孩子读儿童文学、看儿童画，想把它们当作哲学文本而非"识字工具/涂鸦"来解读，或想借故事与艺术抵达孩子的思想深度时使用。语言信号：「这故事有什么深意」「孩子画得乱七八糟」「读完问他学到了什么」「怎么跟他聊这本书/这幅画」。适用于亲子共读、儿童文学教学、儿童艺术欣赏、透过作品理解儿童心灵；不适用于把审美事件硬拆成知识点、或做作品技法训练。英文触发：children's literature as philosophy / child art visual epistemology / read beyond the moral / see with a child's eye.
 source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
-source_chapter: 第10章「Literature for Children」与第11章「Child Art」；“文学作为哲学文本”“视觉认识论”“双透镜”等为蒸馏者的解读标签
+source_chapter: 第10章「Literature for Children」与第11章「Child Art」；“文学作为哲学文本”“视觉认识论”“双透镜”等为蒸馏者的解读标签；仓库原始蒸馏MD未在Library定位，当前仅核对书目与章节结构
 tags: [childrens-literature, child-art, philosophical-reading, visual-epistemology, aesthetic]
 related_skills: [cangjie-m84-name-first, cangjie-m84-amnesia-return, cangjie-m84-no-standard-age]
 ---
 
-# 文学与艺术透镜：儿童文学是哲学文本，儿童画是另一种认识论
+# 儿童文学与艺术：从作品中观察儿童的哲学思考
 
 ## R — 来源锚点与文本状态 (Reading)
 
