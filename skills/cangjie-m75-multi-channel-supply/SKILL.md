@@ -2,8 +2,8 @@
 name: cangjie-m75-multi-channel-supply
 description: |
   当你要安排学习或培养路径，却发现只有"上课/培训"一条通道，想配置正式、非正式、工作现场、闲暇学习等多条路径时使用。语言信号：「只有上课这一条路」「还有别的学法吗」「校企怎么衔接」「学习生态」。适用于个人学习设计、组织培训体系改造、企业与学校衔接、课程项目设计；不适用于需要深度刻意练习、不宜碎片化的技能训练。英文触发：multiple learning pathways / learning ecosystem / informal learning / workplace learning / blended provision.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第二部分之二「内容和方法」（第96页）；第二部分之四「着眼于企业管理的学校教育与终身教育」（第119页）；第三节 F6方法框架、F8对话落地框架；第八节「跨场景思维模型五条」③多通道供给
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part II, Chapters 1–5 (“Aims linked with lifelong education”; “Content and methods”; “A special case: formal education”; “School and lifelong education with a view to business management”; “Stones and men”), with Part I, Chapter 6, “A collective enterprise.” The channel map is a distiller synthesis across these chapters, not an author-named taxonomy.
 tags: [pathways, learning-ecosystem, informal-learning, workplace, provision]
 related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-integration-principle, cangjie-m75-challenge-inventory]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-integration-principle, 
 > 「终身教育没有固定的方法，提倡动用多种方法并吸收校外环境中形成的经验。」【解析稿转述/蒸馏者推断，非原文引语】
 > 「不给任何成长设唯一通道，正式学习之外还可利用工作、家庭、社区及非正式经验等多种学习来源；“六七条暗线”是解析稿的形象化表述，不是作者提出的固定数量。」【转述·推断】
 
-— 据解析文本「第二部分之二 内容和方法」「第八节 ③多通道供给」「第二部分之四 企业管理的学校教育与终身教育」【转述·推断】，锚点：第二部分之二第96页、第二部分之四第119页、F6方法框架、第八节模型③
+— 据1975年英文增订版第二部分第1—5章及第一部分第6章核对；学校、家庭、工作、媒体、闲暇和社会文化环境等渠道的整合图式为本卡综合。
 
 ---
 
@@ -125,6 +125,6 @@ related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-integration-principle, 
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核／V2 待核／V3 待核（原始底本缺失，且“多通道供给”属于蒸馏者操作化，不能以原审计勾选代替验证）。
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者命题、经济学比喻与操作化工具已区分
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
