@@ -3,7 +3,7 @@ name: cangjie-m84-amnesia-return
 description: |
   当你无法理解孩子的行为、发现自己"想不起小时候怎么想"、或想疗愈成人自己遗失的惊奇与提问能力时使用。语言信号：「我完全不记得小时候了」「长大就忘了」「我想不起自己什么时候不再问为什么」「怎么重新像孩子一样看世界」。适用于成人自我反思、亲子共情、教育者恢复敏感性、死亡与终极之问的面对；不适用于把怀旧当逃避现实。英文触发：childhood amnesia / existential forgetting / recover childlike wonder / revisit your first questions.
 source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
-source_chapter: 第8章「Childhood Amnesia」及第9章「Childhood and Death」；“存在的遗忘”“回访闭环”等为解析稿的哲学延伸与操作化，不是原著章节名或临床诊断
+source_chapter: 第8章「Childhood Amnesia」及第9章「Childhood and Death」；“存在的遗忘”“回访闭环”等为解析稿的哲学延伸与操作化，不是原著章节名或临床诊断；仓库原始蒸馏MD未在Library定位，当前仅核对书目与章节结构
 tags: [childhood-amnesia, existential-forgetting, self-reflection, wonder-revisit, empathy]
 related_skills: [cangjie-m84-name-first, cangjie-m84-mutual-liberation, cangjie-m84-literature-art-lens]
 ---
