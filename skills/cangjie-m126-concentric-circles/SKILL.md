@@ -2,8 +2,8 @@
 name: cangjie-m126-concentric-circles
 description: |
   当你要把关怀/责任从"自己人"扩展到更远的人，却担心世界主义会稀释本土忠诚时使用。语言信号：「这和我有关系吗」「管好自己人就行了」「世界公民是不是不爱国」「怎么把关怀扩大」。适用于公益参与、全球议题入门、多元共存教育、组织社会责任设计；不适用于需要用历史叙事维系的具体归属关系，也不能替代对本土忠诚的真诚理解。英文触发：concentric circles / cosmopolitanism / world citizen / widen the circle of concern.
-source_book: 《培养人性》 玛莎·努斯鲍姆
-source_chapter: 第4节 世界主义章（F4斯多亚同心圆、F8跨文化验收）；第5节 五步流程第三步·同心圆扩展；第6节 金句②第欧根尼"我是世界公民"；第8节 认知迁移体系「同心圆练习」
+source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
+source_chapter: Chapter II “Citizens of the World” (pp.50–84), especially the discussion of Diogenes, Stoic cosmopolitanism and Hierocles’ concentric circles; the circle-expansion exercise is a distiller’s application.
 tags: [cosmopolitanism, concentric-circles, world-citizen, care, global]
 related_skills: [cangjie-m126-narrative-imagination, cangjie-m126-three-capabilities-audit, cangjie-m126-capability-first-design, cangjie-m126-canonical-internal-critique]
 ---
@@ -118,5 +118,11 @@ related_skills: [cangjie-m126-narrative-imagination, cangjie-m126-three-capabili
 ## 审计信息
 
 - **三重验证**：V1 ✓（第6节金句②⑥、F4、第5节第三步、第8节同心圆练习、F8桑蒂尼克坦多处佐证）／V2 ✓（可外推到公益参与、组织社会责任、多元共存教育等书中明列场景）／V3 ✓（"世界公民不排斥本土忠诚、伦理任务是把外圈拉近"为反直觉判断）
-- **来源文件**：玛莎·努斯鲍姆《培养人性》Y.md
+- **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m126专项审计复核
+- 已按1997年Harvard University Press英文版目录核对章节：导论；Chapter I Socratic Self-Examination；Chapter II Citizens of the World；Chapter III The Narrative Imagination；Chapter IV–VIII为具体课程/校园案例；结语The New Liberal Education。
+- 原著的三项教育能力为批判性自我省察、世界公民意识、叙事想象力；不得与Nussbaum后期的Capability Approach及十项核心能力清单混为一谈。
+- 原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
