@@ -2,15 +2,15 @@
 name: cangjie-m122-eight-stage-map
 description: |
   当你想用一张"生命关口序列图"理解一个人一生中反复出现的主题，或为教育/辅导/社工建立整体框架，同时警惕把它当成年龄刻度尺时使用。语言信号：「这是哪个阶段」「几岁该做什么」「一生怎么发展」「他卡在哪一关」。适用于发展心理学入门、教育框架、社会工作、生命周期回顾；不适用于按年龄硬性评判个体或做临床诊断。英文触发：eight stages / psychosocial development / Erikson stages / life cycle / identity vs role confusion.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第七章「人类发展的八个阶段」；第五节「表5-2 八阶段与力量／脆弱对照」；第三节「模型四：八阶段」；第一节「八阶段定稿」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: 2018 Chinese edition, Chapter 7 “人类发展的八个阶段,” contents listing pp.227–251, including the epigenetic chart p.249. These are chapter/page anchors, not fixed age cutoffs.
 tags: [eight-stages, life-cycle, developmental, strength-vulnerability, framework, nonlinear]
 related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-identity-seam, cangjie-m122-zone-mode-form, cangjie-m122-read-situation-four-questions]
 ---
 
 # 八阶段地图：一生的关口序列，而非年龄刻度尺
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「每一阶段的『过度成功』与『过度失败』都留后患，故健康的标准是『倾向一侧而保有另一侧』。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-identity-seam, cangji
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著阶段框架与蒸馏者迁移示例
 
 ### 案例 1：八阶段总表（第七章／第五节）
 - **问题**：如何把一生的关口排成可讨论的序列？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-identity-seam, cangji
 - 作为临床诊断工具——八阶段不是量表。
 - 需要具体干预方案的急性问题。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把阶段当年龄刻度尺——最常见的误用（第三节边界一、第六节误用表）。
 - 目的论：把"未达成"读成"失败"（第四节弱点三）。
 - 只背八阶段名称，略过身体经验如何转社会关系的技术枢纽（第二节纠偏）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 八阶段普遍性未经跨文化检验，"同一性"有历史条件（第七节站不住、反例压力测试）。
 - 生命历程社会学批评其忽略队列与历史时期效应（第七节最强反驳）。
