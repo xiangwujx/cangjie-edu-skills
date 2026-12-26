@@ -2,29 +2,7 @@
 name: cangjie-m69-concept-reversal-audit
 description: |
   当你面对一个被奉为天经地义的等式（"X就是Y"），想判断它是真洞见还是制度自我证明，或想给一个制度批判找"反转常识"的锋利切口时使用。语言信号：「这不就是天经地义吗」「学校就是教育」「它凭什么垄断这个定义」「把常识倒过来看」。适用于制度批判、产品定位反思、行业默认假设审计、写评论文章；不适用于只是换个说法的文字游戏或需要正面建设方案的场合。英文触发：concept reversal / question the default / deschooling / institutional critique / take the common sense apart.
-source_book: Ivan Illich, *Deschooling Society* (Harper & Row, 1971). Chinese bilingual edition:《去学校化社会》（吴康宁译，中国轻工业出版社，2017，ISBN 9787518414307）；earlier Taiwan translation:《非学校化社会》（吴康宁译，桂冠，1992，ISBN 9789575517038).
-source_chapter: Chapter 1, “Why We Must Disestablish School.” The five-step concept-reversal audit is the distiller’s checklist, not a method explicitly numbered by Illich.
-tags: [concept-reversal, institutional-critique, diagnosis, first-principles, rhetoric]
-related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-diagnosis-solution-gap-audit]
----
-
-# 概念反转审计：把常识等式倒过来，看它是不是制度的自我证明
-
-## R — 原文 (Reading)
-
-> 「学校不是教育，而是教育的一种制度形式。」【转述】
-
-— 据《去学校化社会》第1章“我们为什么必须废除学校”概括；当前可核对1971年英文文本，原标注SY.md及中文逐页映射未找到。
-
----
-
-## I — 方法论骨架 (Interpretation)
-
-本卡把“反转默认等式”整理为审计起手式；这不是伊利奇在原书中提出的编号六步法。反转句只能提出问题，仍须用制度材料和历史证据检验。它的判断标准很硬——**反转须有制度依据**，否则只是修辞。
-
-它对抗的是在默认定义内部打转：默认"学校=教育"之后，一切讨论都变成"学校怎么办得更好"，而"为什么只有学校算数"这个真问题被封死。反转的价值不在于否定常识，而在于把常识从"自然事实"还原为"制度安排"，从而重新打开被关闭的替代选项。
-
-伊利奇在第1章明确分析了过程与实质、教学与学习、年级晋升与教育、文凭与能力、流利表达与说出新内容、服务与价值等混淆。本卡把这些批判压缩为“学校≠教育”等审计句式；“公共≠公立”是进一步迁移，不是该章原列的一组等式。每一次反转都指向一个"制度把手段变成目的"的机制。作者自己警告：反转易被当作口号（表4-2），单靠震惊不足以构成论证。
+source_book: Ivan Illich, *Deschooling Society* (Harper & Row, 1971). Chinese bilingual edition:《去学校化社会》（吴康宁译，中国轻工业出版社，2017，ISBN 9787518414307）；earlier Taiwan translation:《非学校化社会》，单靠震惊不足以构成论证。
 
 这一技术可迁移到任何"默认等式"审计——行业惯例、产品定义、组织口号，凡需"先拆再建"处皆可用：先找等式，再问它服务谁。
 
@@ -94,14 +72,14 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-s
 - 定义本身无制度垄断、反转只带来文字游戏的场合。
 - 高风险专业领域（如医学、工程）需要系统训练时，别把"制度可批判"当"专业可废弃"。
 
-### 作者在书中警告的失败模式
+### 本卡审计者识别的失败风险
 
-- 概念反转易被当作口号：制造注意力，却无制度分析支撑（表4-2「易被当作口号」）。
-- 把"废除"读成"不上学"：对全书最粗暴的误读（第三节迁移边界一）。
+- 概念反转易被当作口号：制造注意力，却无制度分析支撑。
+- 把"废除"读成"不上学"：对全书最粗暴的误读。
 
 ### 作者的盲点 / 时代局限
 
-- 以"逻辑上可能"替代"经验上可行"——反事实不可检验（第四节弱点三）：反转不保证替代真的更好。
+- 以"逻辑上可能"替代"经验上可行"——反事实不可检验：反转不保证替代真的更好。
 - "制度单因"：反转把问题全归于制度，忽略市场、国家与阶层策略。
 
 ### 容易混淆的邻近方法论
@@ -118,6 +96,6 @@ related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-s
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章、第四节表4-1第1步、第十节表10-1、表6-2 J1多处佐证）／V2 ✓（可外推到行业默认审计、产品定位反思、评论写作等书中未明说场景）／V3 ✓（"反转须有制度依据""学校不是教育"为反直觉判断，非常识）
-- **来源文件**：伊万·伊利奇《去学校化社会》SY.md
+- **三重验证**：V1 ✓／V2 ✓（可外推到行业默认审计、产品定位反思、评论写作等书中未明说场景）／V3 ✓（"反转须有制度依据""学校不是教育"为反直觉判断，非常识）
+- **来源文件**：本卡原标注SY.md；当前未在仓库分支或资料库中找到；1971年英文原文关键章节已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18
