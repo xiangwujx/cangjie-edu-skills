@@ -2,8 +2,8 @@
 name: cangjie-m160-equilibration-engine
 description: |
   当你想理解一个系统/信念/团队为何停滞或升级、需要诊断"是什么在推动变化"、或想解释"平静其实是停滞"时使用。语言信号：「为什么一直没进步」「舒服区待久了」「矛盾反而带来了突破」「系统怎么进化的」。适用于个人成长诊断、组织变革分析、学习瓶颈分析、系统思维；不适用于只需静态快照或需立即止损的危机处置。英文触发：equilibration / assimilation accommodation / cognitive conflict / disequilibrium / self-regulation.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.2核心立论④⑥；3.3机制框架（同化—顺应—平衡化）；5.1论点④⑤；5.2核心概念表「平衡化」；7.1模型三（平衡化模型）；7.2③平衡化→个人成长
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter I (psychological genesis and formation of knowledge); equilibration is discussed as regulation/coordination in knowledge development. Exact original page mapping not yet verified; current section anchors refer to the distillation manuscript.
 tags: [equilibration, system-change, cognitive-conflict, diagnosis, self-regulation]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, cangjie-m160-genetic-audit, cangjie-m160-five-step-genesis-loop]
 ---
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：平衡化作为发展机制（解析稿理论归纳，非独立实证案例）
 - **问题**：发展的动力与有效性的担保从何而来？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 - 系统性失衡已造成危害、需要止损而非"制造更多矛盾"的危机。
 - 矛盾纯属人际冲突、与认知结构升级无关的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把平衡化当状态而非过程——把"已经平衡"当智慧存款（金句③）。
 - 用"更高平衡"事后解释一切，使理论近乎不可证伪（3.6）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 平衡化解释力强、预测力弱，未达公理化——阿喀琉斯之踵，当代计算建模试图收紧（3.6）。
 - 内隐学习、深度网络的"无平衡化学习"真实存在，机制非唯一（6.3）。
