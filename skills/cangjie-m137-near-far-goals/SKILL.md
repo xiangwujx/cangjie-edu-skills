@@ -2,19 +2,19 @@
 name: cangjie-m137-near-far-goals
 description: |
   当你有一个长期价值目标却不知如何落到日常执行，或担心"近程指标架空了远程目的"时使用。语言信号：「长期目标怎么拆」「OKR怎么定」「指标完成了但方向偏了」「怎么衡量进展」「人才培养阶梯」。适用于OKR设计、人才培养、长期主义管理、个人成长规划；不适用于短期一次性任务或纯操作性目标。英文触发：near-far goals / goal laddering / proximal distal goals / OKR design / intermediate indicators.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 7.2核心短句（较近/较远目的）；六.STEP2（目的分层）；7.4应用启示；9.2思维模型
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Book I, Chapter II “Eigentliche Erziehung” (the plurality of educational aims and moral character); Book II, Chapters I–III (multifarious interest, the concept of interest, and its objects). The “near/far goal” terminology and goal-ladder procedure are distiller interpretations, not Herbart’s named two-level goal model.
 tags: [goal-setting, OKR, long-termism, indicators, laddering]
 related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-audit, cangjie-m137-interest-diagnosis, cangjie-m137-apperception-bridge]
 ---
 
 # 远近目的链：给长期价值目标配可观察的近程指标
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「较近的目的是多方面的兴趣，较远的目的是美德。」【原文】
+> 「较近的目的是多方面的兴趣，较远的目的是美德。」【原文转述】
 
-— 据解析文本「7.2 十条核心短句」与「六 STEP 2 目的分层」【原文】，锚点：7.2短句6、六.STEP2、7.4应用启示、9.2远近目的链
+— 据解析文本「7.2 十条核心短句」与「六 STEP 2 目的分层」【原文转述】，锚点：7.2短句6、六.STEP2、7.4应用启示、9.2远近目的链
 
 ---
 
