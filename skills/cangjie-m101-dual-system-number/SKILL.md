@@ -2,7 +2,7 @@
 name: cangjie-m101-dual-system-number
 description: |
   当你要判断一个人的数量直觉来自哪套系统——是精确数小集合、还是近似大数量感，或要解释"能分辨几个 vs 会估算多少"的差异时使用。语言信号：「他是怎么数数的」「小集合和大数量一样吗」「数感是哪来的」「近似和精确怎么回事」。适用于数量认知诊断、婴幼儿数量能力评估、设计数量教学起点；不适用于语言符号系统与精确整数概念本身的获得了（那走自举）。英文触发：object files / approximate number system / numerosity / subitizing / quantity representation.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 第二部分（凯里执笔）；2.2核心立论第4条；3.1数量双系统模型；6.2核心概念谱系「对象档案」「模拟数量系统」；1.3数量案例
 tags: [object-files, approximate-number, numerosity, quantity, dual-system]
 related_skills: [cangjie-m101-bootstrapping-bridge, cangjie-m101-core-system-lens, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
