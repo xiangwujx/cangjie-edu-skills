@@ -2,7 +2,7 @@
 name: cangjie-m104-evidence-chain-budget
 description: |
   当你要判断一个"学习有效/方案成功"的结论站不站得住，或发现数据很多却说不清到底证明了什么时使用。语言信号：「数据说明什么」「点击率高是不是就是学得好」「怎么证明真的有效」「研究结论可信吗」。适用于研究报告审计、评估设计、学习分析仪表盘审视、对"显著有效"结论做压力测试；不适用于只需描述性统计或数据尚未收集的早期。英文触发：evidence chain / inference budget / data is not evidence / competing explanations / learning analytics.
-source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
+source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594): ch. 40 Assessment by James W. Pellegrino; ch. 44 Multivocal Analysis by Kristine Lund and Daniel Suthers; ch. 47 Video Research Methods by Derry et al.; ch. 49 Learning Analytics by Carolyn P. Rosé; ch. 50 Epistemic Network Analysis by David W. Shaffer; ch. 51 Statistical Methods by Bram De Wever and Hilde Van Keer
 source_chapter: 2.6「方法贡献：证据不是数据堆积，而是可追溯的论证」；4.1方法论立场；6.1论点7；4.6量化/学习分析/ENA；5.3推理引擎
 tags: [evidence-chain, inference, competing-explanations, assessment, research-audit]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-research, cangjie-m104-air-epistemic-audit, cangjie-m104-four-gears-loop]
@@ -14,9 +14,9 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 
 **版本线索：**本组对应Frank Fischer、Cindy E. Hmelo-Silver、Susan R. Goldman、Peter Reimann主编的 *International Handbook of the Learning Sciences*（Routledge, 2018，ISBN 9781138831763）。这是多作者研究手册，各章作者不同，不能将所有理论归给四位编者。原始蒸馏MD未在Library定位；解析稿中的“第4章F2、六步循环、四齿轮、证据链预算、辩证还原”等须区分原章概念与蒸馏者综合。AIR框架、DBR、共享调节等有各自独立的理论来源，须追溯到具体作者与原始论文。
 
-> 「数据只有在构念、情境、编码和推断规则明确时才支持主张；网络更密、点击更多或预测更准都不自动等于学得更好。」【原文·短句】
+> 「数据只有在构念、情境、编码和推断规则明确时才支持主张；网络更密、点击更多或预测更准都不自动等于学得更好。」【解析稿转述·推断，非逐字引文】
 
-— 据解析文本「6.1 论点7」与「2.6 方法贡献」【原文·短句】，锚点：4.1推断句、4.6 ENA、5.3推理引擎
+— 据解析文本「6.1 论点7」与「2.6 方法贡献」【解析稿转述·推断】，锚点：4.1推断句、4.6 ENA、5.3推理引擎
 
 ---
 
