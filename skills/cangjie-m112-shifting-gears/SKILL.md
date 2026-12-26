@@ -2,7 +2,7 @@
 name: cangjie-m112-shifting-gears
 description: |
   当你发出我信息后对方立刻防御、顶撞或沉默，对话从理解滑向对抗，想及时切换到倾听、降温后再回来时使用。语言信号：「我一说他就炸」「越说越僵怎么收场」「刚才不该那么说」。适用于表达受阻、对抗升温、同一对话里双方窗口来回切换；不适用于对方冷静顺畅接受的场合，也不是迂回施压的技巧。英文触发：shifting gears / switch from expressing to listening / defuse conflict / de-escalate / repair the conversation.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
 source_chapter: 四.2核心概念精释◆换挡；三 第五环立界；六 第四步换挡校准；二.2理论革新
 tags: [shifting-gears, de-escalation, repair, listening, dynamic]
 related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-m112-behavior-window]
@@ -118,6 +118,6 @@ related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.2换挡、三 第五环、六 第四步、四.1表达单元多处佐证）／V2 ✓（可外推到职场、夫妻的"越说越僵"现场）／V3 ✓（"遇防御即切回倾听""对抗循环转理解循环"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（四.2换挡、三 第五环、六 第四步、四.1表达单元多处佐证）／V2 ✓（可外推到职场、夫妻的"越说越僵"现场）／V3 ✓（"遇防御即切回倾听""对抗循环转理解循环"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18
