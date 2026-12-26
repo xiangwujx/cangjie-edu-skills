@@ -2,7 +2,7 @@
 name: cangjie-m100-second-level-divide
 description: |
   当"人人有设备/都通电了"之后你发现使用质量参差、有人用来学习有人只用来消费，想诊断接入之外的第二层鸿沟时使用。语言信号：「设备都有了怎么还不行」「有人用得好有人只会刷」「数字鸿沟解决了吗」「使用质量差在哪」。适用于数字公平评估、学习产品选型、教育信息化成效评估、算法个性化审查；不适用于尚处于接入短缺阶段的场景。英文触发：second-level digital divide / beyond access / usage skills benefits gap / digital equity / algorithmic personalization gap.
-source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
+source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (Bloomsbury Academic, 2022, ISBN 9781350145559); 中文工作译名《教育与技术：关键议题与争论》，正式中文译本/底本未核实
 source_chapter: 第2节核心立论其六「数字鸿沟的双层结构：接入鸿沟之后是使用、技能与收益的鸿沟」；第4节F6鸿沟双层论；第5节真问题二；第7节具名对手（普伦斯基）；第8节认知迁移「鸿沟双层」
 tags: [digital-divide, equity, usage, skills, benefits, algorithmic]
 related_skills: [cangjie-m100-three-question-audit, cangjie-m100-digital-native-myth-debunk, cangjie-m100-institutional-assumption-audit, cangjie-m100-hype-cycle-positioning]
