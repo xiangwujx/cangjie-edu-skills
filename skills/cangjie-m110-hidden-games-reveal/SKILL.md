@@ -2,7 +2,7 @@
 name: cangjie-m110-hidden-games-reveal
 description: |
   当学生学了学科表层内容却无法迁移到新情境，你想找出那门学科真正支配应用的深层结构时使用。语言信号：「怎么迁移」「学过不会用」「这科背后的逻辑是什么」「深层结构是什么」。适用于跨学科教学设计、迁移能力培养、教师专业研修；不适用于只需表层事实记忆的场景。英文触发：hidden games / deep structure / transferable structure / disciplinary thinking.
-source_book: 《为未知而教，为未来而学》 戴维·珀金斯
+source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
 source_chapter: 4.2「隐藏游戏（Hidden Games）」；六「第五步·隐藏游戏显化」；9.1「隐藏游戏显化术」；2.2续作七原则第五
 tags: [hidden-games, deep-structure, transfer, disciplinary-thinking, strategy]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
