@@ -2,7 +2,7 @@
 name: cangjie-m68-border-crossing-pedagogy
 description: |
   当你的课堂/培训面对文化、城乡、民族或经验差异，想让学习者从自己的经验出发进入并改写"主流知识"，而不是被主流知识抹平或被简单同化时使用。语言信号：「学生经验和教材接不上」「怎么处理文化差异」「是不是在强加主流视角」「让他进入又改写」。适用于多元文化课堂、通识教育、城乡/民族差异教学、跨文化培训；不适用于没有差异张力的同质保真教学，也不把"边界"当作放弃系统知识的借口。英文触发：border pedagogy / cultural difference / crossing borders / decentering canon / multicultural education.
-source_book: Henry A. Giroux, *Border Crossings: Cultural Workers and the Politics of Education* (Routledge, 1992; revised 2nd edition 2005/2007). Related essay: “Postmodernism as Border Pedagogy: Redefining the Boundaries of Race and Ethnicity,” in *Postmodernism, Feminism, and Cultural Politics* (1991). Chinese translation:《跨越边界：文化工作者与教育政治学》（华东师范大学出版社，2002；ISBN 7561730349).
+source_book: Henry A. Giroux, *Border Crossings: Cultural Workers and the Politics of Education* (Routledge, 1992; revised 2nd edition 2007). Related essay: “Postmodernism as Border Pedagogy: Redefining the Boundaries of Race and Ethnicity,” in *Postmodernism, Feminism, and Cultural Politics* (1991). Chinese translation:《跨越边界：文化工作者与教育政治学》（华东师范大学出版社，2002；ISBN 7561730349).
 source_chapter: *Border Crossings* (1992), especially its discussions of educational discourse, cultural difference, border pedagogy, and cultural workers; related 1991 essay on postmodernism as border pedagogy. The four-part classroom sequence and “safe space” checklist are distiller operationalizations.
 tags: [border-pedagogy, cultural-difference, voice, decentering, inclusive-teaching]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-educated-hope, cangjie-m68-transformative-intellectual]
