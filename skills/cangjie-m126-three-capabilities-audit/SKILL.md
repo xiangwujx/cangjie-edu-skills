@@ -2,8 +2,8 @@
 name: cangjie-m126-three-capabilities-audit
 description: |
   当你想给自己的教育经历、学习计划或育儿方案做一次"培养成了什么样的人"的体检，找出最该补的一环时使用。语言信号：「我到底被培养成了什么」「三能力是什么」「最该补哪块」「年度自我复盘」。适用于个人学习计划、子女教育设计、年度/季度自评、教育项目验收；不适用于纯技能考证的进度跟踪，也不是心理测量的替代品。英文触发：three-capabilities audit / self-assessment / examine-imagine-world / education self-check.
-source_book: 《培养人性》 玛莎·努斯鲍姆
-source_chapter: 第2节 总纲（humanitas三能力）；第5节 五步流程第五步·教育自检；第6节 应用"三能力审计报告"；第8节 认知迁移体系「三能力自评」、第12节行动指引
+source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
+source_chapter: Introduction (pp.1–14), Chapters I–III (pp.15–112), and Conclusion (pp.293–304). The annual/quarterly self-audit routine is a distiller’s operationalization, not a schedule prescribed by Nussbaum.
 tags: [self-assessment, three-capabilities, audit, humanitas, reflection]
 related_skills: [cangjie-m126-capability-first-design, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles]
 ---
@@ -118,5 +118,11 @@ related_skills: [cangjie-m126-capability-first-design, cangjie-m126-socratic-sel
 ## 审计信息
 
 - **三重验证**：V1 ✓（第2节总纲、第5节第五步、第6节应用、第8节三能力自评、第12节行动指引多处佐证）／V2 ✓（可外推到个人学习、育儿设计、项目验收等书中明说场景）／V3 ✓（"培养成零件、保管员，还是人"为反直觉的自检框架）
-- **来源文件**：玛莎·努斯鲍姆《培养人性》Y.md
+- **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m126专项审计复核
+- 已按1997年Harvard University Press英文版目录核对章节：导论；Chapter I Socratic Self-Examination；Chapter II Citizens of the World；Chapter III The Narrative Imagination；Chapter IV–VIII为具体课程/校园案例；结语The New Liberal Education。
+- 原著的三项教育能力为批判性自我省察、世界公民意识、叙事想象力；不得与Nussbaum后期的Capability Approach及十项核心能力清单混为一谈。
+- 原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
