@@ -1,18 +1,18 @@
 ---
 name: cangjie-m65-scarcity-disenchantment
 description: |
-  当你发现"越藏越想、越禁越抢"，想用丰饶与自由替代稀缺管控来给欲望去魅时使用。语言信号：「越藏越想」「一放开就疯抢」「禁果特别甜」「怎么戒掉执念」。适用于零食/屏幕/信息管理、成瘾与节食反弹自查、组织信息封锁评估；不适用于资源真实匮乏需配给的硬约束场景。英文触发：forbidden fruit effect / scarcity breeds obsession / abundance disenchantment / reactance.
-source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 增补一·案例1冰淇淋月、案例2棒棒糖罐、案例4奥利奥与晚餐；七.核心观点；九.启示五禁果透镜；增补三·启示5
+  当你发现某些低风险偏好因限制而更受关注，想评估宽松接触是否有帮助时使用。语言信号：「越藏越想」「一放开就疯抢」「禁果特别甜」「怎么戒掉执念」。适用于低风险日常偏好与信息限制的讨论；不适用于成瘾治疗、进食障碍、营养或代谢疾病、药物/酒精/尼古丁使用、食物不安全或真实资源匮乏。英文触发：forbidden fruit effect / scarcity breeds obsession / abundance disenchantment / reactance.
+source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
+source_chapter: Chapter 1, “Eating What They Want,” pp.15–28; Chapter 2, “Sleeping When They Want,” pp.29–38; Chapter 3, “Watching What They Want (Screens),” pp.39–62. Ice-cream/lollipop stories are family anecdotes, not controlled experiments; “interoception” is not the author’s term.
 tags: [scarcity, forbidden-fruit, desire, disenchantment, diagnostic]
 related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indicator, cangjie-m65-third-space-blast]
 ---
 
-# 禁果透镜：用丰饶给执念去魅
+# 限制与欲望：检视宽松接触假设
 
 ## R — 原文 (Reading)
 
-> 「稀缺与强制制造执念：匮乏与禁令是欲望放大器（禁果机制）；丰饶与自由是欲望的'去魅装置'（棒棒糖效应）。」【原文·短句】
+> 「作者通过家庭饮食和屏幕使用轶事提出：某些限制可能增强对象吸引力，较宽松的接触有时会改变兴趣。」【作者观点概括】
 
 — 据解析文本「七 核心观点」与「增补一 案例1/案例2」【原文·短句】，锚点：九.启示五、增补三·启示5
 
@@ -22,25 +22,25 @@ related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indic
 
 这是一副看待"欲望为何失控"的透镜。常识把执念归因于对象本身诱人，作者却指出：执念往往是管控结构的产品——藏匿、禁令、稀缺本身在向被管理者发送"这东西极有价值"的信号。管控行为完成了对客体的价值加冕。
 
-机制是"饱和—去魅"：当某物不再稀缺，感官会诚实反馈过量信号，内感受器（interoception）在真实后果反馈中重新校准。棒棒糖从疯抢到弃置、冰淇淋月从大量食用到自发恢复均衡，都是这一机制的演示。它对抗的是"替对方的感受系统抢班夺权"——家长用管控代替孩子身体的真实反馈。
+本卡将作者轶事概括为一个待检验假设：限制可能增强关注，较宽松的接触可能改变兴趣。书中没有提供控制实验；“内感受器校准”是外加的神经科学解释，不应归给作者。它对抗的是"替对方的感受系统抢班夺权"——家长用管控代替孩子身体的真实反馈。
 
-作者判断：管制的第一受益人往往是被禁物本身。这一透镜可用于一切"管制—泛滥"议题：零食、屏幕、酒类、信息、职场封锁，乃至成人节食—暴食循环，共享同一函数。
+作者判断：管制的第一受益人往往是被禁物本身。这一透镜可用于一切"管制—泛滥"议题：零食、屏幕、酒类、信息、职场封锁，乃至成人节食—暴食循环，不能据此推断不同领域共享同一机制。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：棒棒糖罐——禁令经济学（增补一·案例2）
-- **问题**：家里一大罐棒棒糖，孩子最初疯抢。
+### 示例 1：棒棒糖罐——作者的家庭轶事（增补一·案例2）
+- **问题**：作者描述家中有一大罐可随时取用的棒棒糖。
 - **方法论的使用**：不藏不禁，让丰饶暴露真实反馈。
 - **结论**：管控本身给糖果加了价值光环。
-- **结果**：几天后孩子彻底无视，糖果沦为普通物品。
+- **结果**：作者称孩子常常连一根也吃不完；原文未提供“几天后彻底无视”的对照实验。
 
-### 案例 2：冰淇淋月——饱和去魅（增补一·案例1）
-- **问题**：一个月自由吃冰淇淋，家长会担心失控。
-- **方法论的使用**：允许大量食用，信任内感受器的校准。
-- **结论**：当某物不再稀缺，感官会诚实反馈过量信号。
-- **结果**：孩子随后自发恢复饮食均衡。
+### 示例 2：五岁孩子连续数月主要吃冰淇淋（作者轶事，增补一·案例1）
+- **问题**：作者记述五岁儿子连续数月几乎只吃冰淇淋。
+- **方法论的使用**：作者没有限制该食物，并观察孩子的饮食与身体状态；这不是临床营养干预。
+- **结论**：作者据此提出限制可能强化欲望的假设。
+- **结果**：作者报告孩子后来改变了饮食偏好；这是个人观察，不能推断所有儿童都会自我调节。
 
 ---
 
@@ -49,7 +49,7 @@ related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indic
 ### 用户会在什么情境下需要这个 skill？
 
 1. 越藏越想、越禁越抢，管控反而放大欲望。
-2. 想自查节食—暴食循环、报复性刷手机的成瘾机制。
+2. 讨论低风险限制是否造成反效果；不得将其用于节食—暴食、成瘾或临床问题。
 3. 评估组织中信息封锁、查手机、封杀某人的反效果。
 4. 面对"管制—泛滥"的公共议题，想看管控是否反噬。
 5. 想用"自由时段 + 真实反馈"替代禁令时间表。
@@ -78,7 +78,7 @@ related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indic
    - 完成标准：给出"自由接触 + 后果可见"的安排。
 4. **观察去魅**：记录欲望强度随时间的变化，等待饱和信号。
    - 完成标准：出现从疯抢到无视、从过量到自发的转折。
-5. **迁移自查**：把同一函数套到成瘾、信息封锁等场景。
+5. **限定迁移**：只在低风险、可逆的偏好场景试行；不同领域需独立验证，不能直接套用同一函数。
 
 ---
 
@@ -87,7 +87,7 @@ related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indic
 ### 不要在以下情况使用此 skill
 
 - 资源真实匮乏、需要公平配给的硬约束（贫困、配额）。
-- 即时危险物质的无监管暴露（有毒、致害物）。
+- 即时危险物质的无监管暴露，以及药物、酒精、尼古丁和其他成瘾性物质。
 - 外部法律强制禁止的对象。
 
 ### 本卡使用时的安全边界
@@ -98,7 +98,7 @@ related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indic
 ### 理论与证据边界
 
 - "想吃就吃、想买就买"以物质丰裕为前提，贫困家庭可行性未被处理。
-- 对屏幕等成瘾性设计的商业推力估计不足。
+- 对屏幕等产品的商业诱导机制估计不足；本书家庭轶事不能替代成瘾或营养问题的专业评估。
 
 ### 容易混淆的邻近方法论
 
