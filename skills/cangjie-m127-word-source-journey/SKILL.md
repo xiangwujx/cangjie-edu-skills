@@ -1,7 +1,7 @@
 ---
 name: cangjie-m127-word-source-journey
 description: |
-  当你教语言/写作/表达，学生只会照本宣科、词汇没有温度，或你想让语言学习从意义与美感而非规则开始时使用。语言信号：「先拼音还是先意义」「词没有感觉」「怎么让孩子爱上母语」「用词像背符号」。适用于母语与外语启蒙、写作教学、亲子词语对话、文案表达训练；不适用于应急的编码式扫盲或标准考试冲刺，也不否定技能训练本身。英文触发：journey to the sources of words / meaning before symbols / words with fragrance / poetic language teaching.
+  当你教语言/写作/表达，学生只会照本宣科、词汇没有温度，或你想把词语意义、感知经验与语音/文字规则结合起来时使用。语言信号：「先拼音还是先意义」「词没有感觉」「怎么让孩子爱上母语」「用词像背符号」。适用于母语与外语启蒙、写作教学、亲子词语对话、文案表达训练；不适用于应急的编码式扫盲或标准考试冲刺，也不否定技能训练本身。英文触发：journey to the sources of words / meaning-and-symbol integration / words with fragrance / poetic language teaching.
 source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
 source_chapter: Part One “How we learnt to read and write” (pp.89–99), especially the journey to the source of words and the meadow “ЛУГ” exercise; Part Two “Love for our native language” (pp.243–265). The source text explicitly says that word-image integration does not exclude independent phonetic analysis.
 tags: [language, meaning-first, aesthetics, mother-tongue, writing]
@@ -79,7 +79,7 @@ related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, ca
    - 判停条件：若孩子毫无经验基础，先补真实体验再回来。
 4. **整合符号训练**：把语音、字母/拼写和语法与有意义的词语经验结合；根据儿童水平安排先后，不无限期推迟技能训练。
    - 完成标准：学习者既能理解词语所指，也能进行必要的语音、拼写或语法分析。
-5. **真实表达**：让孩子用词写一两句自己的话（如季娜写奶奶的菜园）。
+5. **真实表达**：让孩子用词写一两句自己的话（如描述“ЛУГ”草地中的景物、声音和感受）。
    - 完成标准：表达中出现个人的情感与画面。
 
 ---
