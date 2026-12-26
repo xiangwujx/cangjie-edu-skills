@@ -2,7 +2,7 @@
 name: cangjie-m104-dialectical-reduction
 description: |
   当你面对一个模糊的学习/协作问题（如"学生不发言""学习不好"），想判断它到底出在个人认知、互动、制度还是文化层，或想避免用单一原因草率解释时使用。语言信号：「问题到底出在哪一层」「他是不想还是不会」「沉默是不是就是不努力」「只看分数够不够」。适用于学习困难诊断、课堂/组织问题归因、研究问题定位；不适用于已经明确单一层次、需要立即执行的问题。英文触发：dialectical reduction / multi-level analysis / levels of analysis / competing explanations / units of analysis.
-source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
+source_book: Frank Fischer, Susan R. Goldman, Cindy E. Hmelo-Silver and Peter Reimann, "Introduction: Evolution of Research in the Learning Sciences," in International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594), pp. 1–8; "dialectical reductionism" is the editors’ tentative phrase, not a formal standalone method
 source_chapter: 2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链
 tags: [multi-level, diagnosis, reduction, competing-explanations, systems]
 related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budget, cangjie-m104-shared-regulation, cangjie-m104-scaffolding-fading]
@@ -22,7 +22,7 @@ related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budge
 
 ## I — 方法论骨架 (Interpretation)
 
-导论提出一种"辩证还原"的解释策略：为解释学习，必须把多层系统分解为成分及其协调；但低层过程只有放回高层活动才获得意义——抬手可以是舞蹈也可以是指挥交通，单看肌肉无法决定其意义。因此还原是分析步骤，不是最终本体论。
+导论作者暂称一种"辩证还原论"（dialectical reductionism），并特别说明这是“for lack of a better word”的暂定说法；本卡把它作为跨层解释的分析取向，不将其包装成已定型的独立方法：为解释学习，必须把多层系统分解为成分及其协调；但低层过程只有放回高层活动才获得意义——抬手可以是舞蹈也可以是指挥交通，单看肌肉无法决定其意义。因此还原是分析步骤，不是最终本体论。
 
 它同时拒绝两种捷径：一是"脑区或点击流就是学习"的向上冒名，二是"文化情境太复杂所以机制分析无效"的向下封闭。正确做法是让分析在层次间往返：用高层实践规定低层指标的意义，再用低层过程解释高层表现如何生成。多层模型不是把所有变量塞进回归，而是明确跨层推断规则。
 
