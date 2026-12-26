@@ -2,7 +2,7 @@
 name: cangjie-m123-aspiration-compass
 description: |
   当你在人生选择、职业取舍或自我审计中分不清"我真的想要"还是"社会要我追逐"，或想判断一个目标会带来成长还是耗竭时使用。语言信号：「别人都这么卷」「我要财务自由 / 出名」「成功了却空虚」「我到底在为什么奔跑」。适用于人生目标盘点、职业规划、育儿目标设定、物质主义觉察；不适用于短期战术选择或纯资源权衡。英文触发：intrinsic vs extrinsic aspirations / Kasser Ryan aspirations / materialism costs / value orientation。
-source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (Putnam, 1995); 1996 Penguin paperback edition uses subtitle Understanding Self-Motivation. Chinese translation:《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社，2020，ISBN 9787111660231. The three-need SDT framework was developed by Deci and Richard M. Ryan; aspiration categories by Kasser & Ryan (1993/1996); reward meta-analysis by Deci, Koestner & Ryan (1999).
 source_chapter: 第9章「'美国梦'的代价」；4.2六种人生愿望；2.2理论革新·六种愿望框架；论点六；9.1六种愿望罗盘
 tags: [aspirations, intrinsic-goals, extrinsic-goals, materialism, values]
 related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-internalization-ladder, cangjie-m123-motivation-nine-step]
@@ -120,5 +120,11 @@ related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-internalization-la
 ## 审计信息
 
 - **三重验证**：V1 ✓（第9章、4.2六种人生愿望、2.2六种愿望框架、论点六、9.1愿望罗盘多处佐证）／V2 ✓（可外推到职业规划、育儿目标、组织使命等场景）／V3 ✓（"物质主义成功可能是动机空转""外在目标导向焦虑耗竭"为反直觉判断）
-- **来源文件**：爱德华·L.德西等《内在动机：自主掌控人生的力量》.md
+- **来源文件**：原始蒸馏MD未在资料库定位；原著与外部研究来源见source_book及source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m123专项审计复核
+- 已核对1995年Putnam原著、1996年Penguin平装版副标题，以及2020年中文译本书目信息。需严格区分Deci/Flaste通俗理论阐述、Deci与Ryan共同发展的自我决定理论、Kasser与Ryan的目标内容研究，以及Deci、Koestner、Ryan的1999年奖励元分析。
+- 原始蒸馏MD未在资料库定位；内部节号和逐字引文待核。所有自建流程、清单与迁移案例均须标明为蒸馏者工具，不冒充原著固定程序。
+- 本卡状态为“修改/待核”，不验收通过。
