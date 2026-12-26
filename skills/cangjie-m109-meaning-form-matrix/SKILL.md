@@ -2,7 +2,7 @@
 name: cangjie-m109-meaning-form-matrix
 description: |
   当团队陷入"讲授还是探究""模仿还是原创""集权还是授权"这类形式之争，你想把争论拉回"是否有意义"这一性质问题时使用。语言信号：「讲授好还是探究好」「形式重要还是实质重要」「是不是机械学习」「怎么终结这场争论」。适用于教研争论裁决、学习方法选择、管理路线辨析；不适用于与形式/性质无关的其他维度争论。英文触发：meaningful vs rote / reception vs discovery / orthogonal matrix / form versus substance.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 1.3「范式定位」；2.2「理论革新·2×2正交分类」；7.2核心短句3；7.4「应用启示·路线之争的终结条款」；9.4案例2
 tags: [matrix, orthogonality, meaningful-learning, debate-triage, conceptual-tool]
 related_skills: [cangjie-m109-assimilation-typing, cangjie-m109-anchor-diagnosis, cangjie-m109-five-step-lesson-loop]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-assimilation-typing, cangjie-m109-anchor-diagnosis
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）。本卡“2.2矩阵、4.2、6.4”等为现代解析文本内部编号；原始解析文件未在Library定位。接受/发现与有意义/机械的2×2区分为奥苏贝尔理论，现代教学法对照为后续迁移。
+**版本线索：**本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的*Educational Psychology: A Cognitive View*（1978年第二版）；1968年为Ausubel单著初版。本卡“2.2矩阵、4.2、6.4”等为现代解析文本内部编号；原始解析文件未在Library定位。接受/发现与有意义/机械的2×2区分为奥苏贝尔理论，现代教学法对照为后续迁移。
 
 > 「【解析稿摘要】奥苏贝尔区分接受/发现两种学习形式与有意义/机械两种学习性质；该2×2区分是理论框架，所引句为解析稿概括，不作为逐字引文。」【原文】
 
