@@ -2,7 +2,7 @@
 name: cangjie-m110-lifeworthy-audit
 description: |
   当你要决定"教什么、学什么"，怀疑某些内容只是"以防万一"囤积的知识、学生付出大量时间却几乎用不上时使用。语言信号：「学这个有什么用」「什么时候用得上」「该不该教这个」「课程值不值得」。适用于课程设计、研学项目筛选、家长选课、自我学习取舍；不适用于扫盲与基础普及的底线场景、审美德行等不可计算价值。英文触发：lifeworthy / relevance audit / opportunity cost / what's worth teaching.
-source_book: 《为未知而教，为未来而学》 戴维·珀金斯
+source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
 source_chapter: 2.4「经典案例：二次方程式听证会」；4.2「生活价值审计（Audit of Lifeworthy Knowledge）」；六「第一步·生活价值审计」；9.1「生活价值审计表」
 tags: [lifeworthy, audit, opportunity-cost, relevance, curriculum]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps, cangjie-m110-future-wise-lens]
