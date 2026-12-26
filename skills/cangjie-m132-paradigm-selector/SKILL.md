@@ -3,7 +3,7 @@ name: cangjie-m132-paradigm-selector
 description: |
   当你面对一个认知/学习现象，多个理论各执一词（容量不足？文化缺位？朴素理论顽固？成熟未到？），想选对解释框架再决定对策时使用。语言信号：「这到底该怎么解释」「是哪个理论说得对」「用什么角度看」「归因决定怎么做」。适用于学习困难归因、教学方案选择、研究视角抉择、多理论整合判断；不适用于需要单一执行流程的场景。英文触发：paradigm selector / six perspectives / which framework explains / diagnosis before intervention / theoretical pluralism.
 source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
-source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：1.3范式定位；2.2理论革新·六大范式；4.2核心概念精释·六大范式；9.1范式选择器；六·第二步范式定释。教材原文页码尚未逐项核验。
+source_chapter: English 4th edition, Chapter 1 “Introduction,” pp.1–28. The introduction surveys a broad spectrum including Piaget, information-processing/connectionism, dynamic systems, contextual/sociocultural, theory-change, neo-Piagetian, evolutionary, neuroscience and constraint approaches. The six-item selector is a distiller shortlist, not the book's exhaustive taxonomy.
 tags: [paradigm, six-perspectives, explanation, theory-selection, pluralism]
 related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-theory-change-lens, cangjie-m132-constraints-three-factors, cangjie-m132-developmental-locator]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-theory-chan
 
 ---
 
-## A1 — 解析稿理论例示（原著页码待核）
+## A1 — 原著理论视角与蒸馏者选择器示例
 
 ### 案例 1：守恒失败的两种解释（4.2新皮亚杰主义／2.2理论革新）
 - **问题**：儿童守恒任务失败，是逻辑缺位还是别的？
