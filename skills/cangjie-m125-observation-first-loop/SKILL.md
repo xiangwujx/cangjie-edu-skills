@@ -2,8 +2,8 @@
 name: cangjie-m125-observation-first-loop
 description: |
   当你面对一个"人的问题"（孩子拖延、学生不学、员工没主动性、自己半途而废），第一反应是想"加强管教/加码控制/讲更多道理"时使用。语言信号：「我该怎么管他」「说了多少遍都不听」「要不要加考核」「是不是他态度有问题」。适用于家庭教育、班级管理、团队管理、自我改变；不适用于纯粹的技术故障排除或需要立即止损的紧急事件。英文触发：observe before judging / diagnose the environment / root cause not blame / iterative environment.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 六、解决问题逻辑：本书专属思维解题闭环（八步闭环）；九.（二）四大思维模型「观察先于判断模型」；四.（二）学科突破
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter IV “Pedagogical Methods Used in the Children’s Houses” (pp.72–84), Chapter VI “How the Lesson Should Be Given” (pp.107–116), Chapter XXI “General Review of Discipline” (pp.346–370), and Chapter XXII “Conclusions and Impressions” (pp.371–376); the eight-step loop is a distiller synthesis.
 tags: [observation, diagnosis, root-cause, environment, iteration]
 related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepared-environment, cangjie-m125-teacher-withdrawal, cangjie-m125-control-of-error]
 ---
@@ -122,5 +122,11 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
 ## 审计信息
 
 - **三重验证**：V1 ✓（六.八步闭环、四.（二）学科突破、九.（二）观察先于判断模型多处佐证）／V2 ✓（可外推到团队管理、自我学习、家庭教育等书中明列的迁移场景）／V3 ✓（"答案不在更用力控制而在诊断环境"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。
