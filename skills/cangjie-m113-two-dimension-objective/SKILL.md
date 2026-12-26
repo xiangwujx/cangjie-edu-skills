@@ -2,7 +2,7 @@
 name: cangjie-m113-two-dimension-objective
 description: |
   当你写出的课程/培训目标含糊空泛（如"理解""掌握""培养素养"），无法据以检验是否达成时使用。语言信号：「目标怎么写」「怎么算达成」「理解到底算不算目标」「目标太虚了」。适用于课程目标表述、教学目标撰写、KPI/学习成果定义、评估标准设计；不适用于目标内容尚未筛选确定，或只需定性描述的场合。英文触发：behavioral objectives / two-dimension objective / observable behavior / behavioral objective taxonomy.
-source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
 source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·二维目标表述；关键核心概念·二维目标表
 tags: [objectives, behavioral, two-dimension, measurable, assessment]
 related_skills: [cangjie-m113-double-filter, cangjie-m113-evaluation-as-contrast, cangjie-m113-objective-three-sources]
@@ -116,6 +116,6 @@ related_skills: [cangjie-m113-double-filter, cangjie-m113-evaluation-as-contrast
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章、核心立论③、二维目标表多处佐证）／V2 ✓（可外推到KPI定义、岗位能力、评分量规等书中未明说场景）／V3 ✓（"理解须外化为行为""行为化有化约风险"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对书目信息及部分外部史料，但尚未取得2014年中英双语本逐页复核记录）（第一章、核心立论③、二维目标表多处佐证）／V2 ✓（可外推到KPI定义、岗位能力、评分量规等书中未明说场景）／V3 ✓（"理解须外化为行为""行为化有化约风险"为反直觉判断）
 - **来源文件**：拉尔夫·温弗雷德·泰勒《课程与教学的基本原理》.md
 - **蒸馏时间**：2026-12-18
