@@ -2,7 +2,7 @@
 name: cangjie-m112-no-lose-method
 description: |
   当双方需求正面冲突、你不想用权力压制（我赢）也不想一味妥协（你赢），想让双方需求都被满足、共创出都能接受的方案时使用。语言信号：「要么听我的要么听你的」「我不想赢了他」「怎么找个都满意的办法」。适用于亲子冲突、夫妻分歧、跨部门资源冲突；不适用于安全/法律/健康的紧急底线情境，也不适用于纯价值观分歧。英文触发：no-lose conflict resolution / method III / win-win / joint problem solving / collaborative solution.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
 source_chapter: 四.2核心概念精释◆无输家冲突解决；一.2立论四；二.4现实价值案例；六 第六至八步；三 第七/八环
 tags: [no-lose, win-win, conflict-resolution, collaboration, method-iii]
 related_skills: [cangjie-m112-values-vs-needs, cangjie-m112-behavior-window, cangjie-m112-i-message]
@@ -122,6 +122,6 @@ related_skills: [cangjie-m112-values-vs-needs, cangjie-m112-behavior-window, can
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.2无输家、一.2立论四、二.4案例、六 第六至八步、三 第七/八环多处佐证）／V2 ✓（可外推到夫妻、职场、跨部门冲突）／V3 ✓（"取消输赢而非分胜负""惩罚制造输家妥协制造怨恨"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（四.2无输家、一.2立论四、二.4案例、六 第六至八步、三 第七/八环多处佐证）／V2 ✓（可外推到夫妻、职场、跨部门冲突）／V3 ✓（"取消输赢而非分胜负""惩罚制造输家妥协制造怨恨"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18
