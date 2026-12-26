@@ -3,7 +3,7 @@ name: cangjie-m61-cognitive-apprenticeship
 description: |
   当你要把专家头脑里"看不见"的判断过程教给别人，或发现学员只会照步骤模仿、遇到新情况就不会时使用。语言信号：「专家怎么想的教不出来」「只会照做不会判断」「怎么把经验传下去」「隐性知识怎么显形」。适用于师徒带教、专业训练、写作/研究/诊断教学、复盘专家决策；不适用于纯操作动作模仿或标准化流程执行。英文触发：cognitive apprenticeship / expert modeling / making thinking visible / decision annotations.
 source_book: 《剑桥学习科学手册》第3版（2022），R. Keith Sawyer主编，ISBN 978-1-108-84098-9
-source_chapter: 第8章“Cognitive Apprenticeship”（Allan Collins、Manu Kapur，pp.156–174）；“决策注释”与“外显→共做→撤架→独立”流程为蒸馏者操作化。
+source_chapter: 第8章“Cognitive Apprenticeship”（Allan Collins、Manu Kapur，pp.156–174）；六种传统教学方法的理论源头还应参照Collins、Brown与Newman（1989）；“决策注释”与“外显→共做→撤架→独立”流程为蒸馏者操作化。
 tags: [cognitive-apprenticeship, expert-modeling, thinking-visible, tacit-knowledge, situated-learning]
 related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-knowledge-building-version, cangjie-m61-five-variables-lens, cangjie-m61-metacognition-calibration]
 ---
@@ -96,7 +96,7 @@ related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-knowledge-building-
 - 标准化流程执行，不允许个人判断。
 - 专家本人无法或拒绝说明推理，且无替代观察数据。
 
-### 作者在书中警告的失败模式
+### 本卡使用时的风险（蒸馏者提示）
 
 - 只模仿步骤、不理解决策——学生说出的是动作序列而非理由。
 - 把专家直觉当成天然正确，未用学习者错误校正示范。
