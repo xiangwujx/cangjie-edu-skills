@@ -2,7 +2,7 @@
 name: cangjie-m88-perceptual-learning-window
 description: |
   当你要设计早期技能训练（语音、乐器、运动、视觉辨别），或想评估某项知觉能力是否受经验塑造、是否存在任务特异的敏感期时使用。语言信号：「是不是越早学越好」「为什么大龄 learner 发音难改」「关键期/敏感期」「这个能力天生还是练的」。适用于儿童技能启蒙、语言语音训练、知觉训练、敏感期课程设计；不适用于纯知识记忆，或在缺乏任务特异证据时要求断言普遍关键期的场景。英文触发：perceptual learning / critical period / early experience / learned skill.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 1.3「写作处境·先天白内障案例」；2.2「核心立论5」；3.1「知觉学习模型」；3.3「实操方法论其二」；6.1「论点5」
 tags: [perceptual-learning, early-experience, critical-period, skill, feedback]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-dual-trace-memory, cangjie-m88-falsifiability-audit, cangjie-m88-bridging-construction]
