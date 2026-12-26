@@ -2,7 +2,7 @@
 name: cangjie-m122-configuration-comparison
 description: |
   当你想比较两个文化、团队或组织，却不想落入"谁更先进/谁更好"的优劣判断，而是看各自的要素如何互相配合时使用。语言信号：「哪个更好」「两种做法怎么比」「为什么他们那样我们这样」「别评判对错」。适用于跨文化理解、组织诊断、家校沟通、制度比较研究；不适用于需要明确择优决策或紧急纠错的场景。英文触发：configuration comparison / compare don't rank / cultural configuration / patterning.
-source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_book: Erik H. Erikson, Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese translation:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records commonly list 440 pp.; verify against the physical copy). A distinct 1992 Chinese compilation by 罗一静等，学林出版社，ISBN 9787805107011，290 pp., has a selective contents and must not be treated as the complete 2018 translation. Related but separate work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968).
 source_chapter: 2018 Chinese edition, Part II: Chapter 3 “大草原上的猎人” (pp.93–144) and Chapter 4 “鲑鱼河畔的渔民” (pp.145–167; comparative summary p.160). These correspond to Chapters 3–4 of the 1963 revised second edition. The exact English-edition page mapping has not been checked.
 tags: [configuration, comparison, culture, pattern, no-ranking, institutions]
 related_skills: [cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, cangjie-m122-read-situation-four-questions, cangjie-m122-crisis-reframe]
@@ -122,3 +122,9 @@ related_skills: [cangjie-m122-history-relativity, cangjie-m122-zone-mode-form, c
 - **三重验证**：V1 ✓（第三、四章、第三节模型三、边界三、第四节配置图多处佐证）／V2 ✓（可外推到组织诊断、家校沟通等解析者重建的场景）／V3 ✓（“比较关系而非文化高低”是本Skill的审查原则，仍须保留案例内部差异）
 - **来源文件**：爱利克·埃里克森《童年与社会》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m122专项审计复核
+- 1963年英文第二版（修订增补版）445页、2018年中文译本与1992年罗一静等编译本已作版本区分；1992年本为290页选译/编译，不能与2018年译本混用章节和页码。
+- 原始蒸馏文件LY.md未在资料库定位；本轮以1963年英文版目录、馆藏书目和2018年中文目录信息复核。个别操作流程与案例属于蒸馏者工具，不得冒充Erikson原著命名方法。
+- 本卡状态为“修改/待核”，不验收通过。
