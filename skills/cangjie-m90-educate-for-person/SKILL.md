@@ -2,7 +2,7 @@
 name: cangjie-m90-educate-for-person
 description: |
   当你设计课程或教育方案，想校准"这到底是为人，还是为考试/为国家/为劳动力市场"时使用。语言信号：「教育是为了人还是为了分数」「这课程对人有什么用」「别把孩子当工具」「全人教育怎么落地」。适用于课程设计校准、教育目的反思、人文教育论证、审视教育的异化；不适用于纯技能训练或目标明确的中性培训。英文触发：educate for the person / cult of man / humanistic education / whole person / education for what.
-source_book: 《教育思想的演进》（1904—1905年讲稿，1938年编订）＋《个人主义与知识分子》（1898），埃米尔·涂尔干（Émile Durkheim）；本卡为跨文本蒸馏
+source_book: Durkheim, *L'Évolution pédagogique en France* (1904–1905 lectures; 1938 edition with Halbwachs introduction) + “L'individualisme et les intellectuels” (1898 article; direct source for “culte de l'homme”); cross-text distillation.
 source_chapter: 《教育思想的演进》的文艺复兴教育史材料；“人的崇拜/对人的崇敬”须另锚定1898年《个人主义与知识分子》，两者为蒸馏者跨文本整合，解析稿内部章节编号不是原著章节
 tags: [humanism, curriculum-design, whole-person, purpose, cult-of-man]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-discipline-vs-whole, cangjie-m90-five-step-genealogy, cangjie-m90-school-as-social-organ]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m90-socialization-lens, cangjie-m90-discipline-vs-whole
 
 ## R — 来源锚点与编纂状态 (Reading)
 
-**版本与文本性质：**《教育思想的演进》（L'Évolution pédagogique en France）根据涂尔干1904—1905年巴黎大学讲授的法国中等教育史课程整理，1938年由莫里斯·哈布瓦赫、马塞尔·莫斯编辑出版；李康译本有上海人民出版社2006年版（ISBN 9787208063464）、商务印书馆2016年版（ISBN 9787100117517）及2020年涂尔干文集版。原始蒸馏MD及实际底本尚未取得。解析稿中的“第2节、第3节、第8节、F1—F5、模型、实操”等为蒸馏稿内部结构，不是原著讲次编号。部分概念还来自涂尔干其他著作及后世批评，必须标明来源，不能混归本书。
+**版本与文本性质：**《教育思想的演进》（*L'Évolution pédagogique en France*）源自涂尔干1904—1905年在巴黎大学讲授的法国中等教育史课程；据哈布瓦赫1938年导言，该课程此后还曾续讲。1938年F. Alcan初版分两卷（221页、226页），第一卷附莫里斯·哈布瓦赫导言。法国国家图书馆对原版的记录列哈布瓦赫为导言作者；2024年新版简介另称哈布瓦赫与莫斯参与编辑，但原版书目未将莫斯列为共同编者，本库暂按原版书目标注。李康译本有上海人民出版社2006年版（ISBN 9787208063464）、商务印书馆2016年版（ISBN 9787100117517）及后续涂尔干文集版；不同版本页码不可混用。原始蒸馏MD及实际底本尚未取得。解析稿中的“第2节、第3节、第8节、F1—F5、模型、实操”等为蒸馏稿内部结构，不是原著讲次编号。其他概念分别来自《教育与社会学》（1922，导言作者Paul Fauconnet）、《个人主义与知识分子》（1898年文章）及后世批评，必须标明来源，不能混归《教育思想的演进》。
 
 > 【蒸馏者跨文本概括，非原著引文】涂尔干讨论文艺复兴教育观念的变化；他在1898年《个人主义与知识分子》中使用“人的崇拜”概念。把这两条文本线索转化为现代课程目的校准工具，是蒸馏者的跨文本应用。
 
