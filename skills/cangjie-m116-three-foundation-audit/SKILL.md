@@ -2,8 +2,8 @@
 name: cangjie-m116-three-foundation-audit
 description: |
   当你拿到一份政策、方案或课程设计，想审查它站在什么预设之上、是否偏颇时使用。语言信号：「这个方案依据是什么」「有没有考虑社会需求和学生心理」「价值立场站哪边」「方案的地基牢不牢」。适用于课程文件审查、政策分析、组织方案评估；不适用于纯执行性任务，也警惕把三基础当固定地形而非地图。英文触发：three foundations / social-philosophical-psychological / policy audit / foundational assumptions / curriculum bases.
-source_book: 《课程理论：课程的基础、原理与问题》 施良方
-source_chapter: 2.总纲·三大基础；4.关键核心概念·三大基础；5.问题与操作化真问题一；8.认知迁移体系·模型1三基础审计
+source_book: 施良方，《课程理论：课程的基础、原理与问题》，教育科学出版社1996年初版，ISBN 9787504116109（337页）；2020年教育科学出版社出版第二版，ISBN 9787519123475。当前技能所据具体印次未能从原始蒸馏文件确认
+source_chapter: 解析稿内部锚点（章节名及序号须以所用版次目录核对）：2.总纲·三大基础；4.关键核心概念·三大基础；5.问题与操作化真问题一；8.认知迁移体系·模型1三基础审计
 tags: [audit, foundations, policy-analysis, assumptions, curriculum]
 related_skills: [cangjie-m116-definition-awareness, cangjie-m116-course-analysis-five-step, cangjie-m116-paradigm-positioning]
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m116-definition-awareness, cangjie-m116-course-analysis
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.三大基础、4.概念表、5.真问题一、8.模型1多处佐证）／V2 ✓（可外推到政策审查、组织制度设计）／V3 ✓（"审预设而非审结论""地图不是地形"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对1996年初版及2020年第二版书目信息，但尚未取得所用版本正文逐页复核记录）（2.三大基础、4.概念表、5.真问题一、8.模型1多处佐证）／V2 ✓（可外推到政策审查、组织制度设计）／V3 ✓（"审预设而非审结论""地图不是地形"为反直觉判断）
 - **来源文件**：施良方《课程理论：课程的基础、原理与问题》.md
 - **蒸馏时间**：2026-12-18
