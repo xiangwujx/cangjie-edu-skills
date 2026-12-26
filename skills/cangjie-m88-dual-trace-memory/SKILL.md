@@ -2,7 +2,7 @@
 name: cangjie-m88-dual-trace-memory
 description: |
   当你要解释"为什么刚学完能记住、睡一觉就忘"或设计从短期维持到长期巩固的复习/睡眠安排时使用。语言信号：「为什么隔天就忘了」「睡觉能不能帮记忆」「短期和长期记忆是一回事吗」「怎么巩固」。适用于复习计划、记忆巩固设计、睡眠与学习安排、教学节奏设计；不适用于只需即时短期表演的记忆任务。英文触发：dual-trace memory / memory consolidation / reverberation / sleep replay.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 第4章「双痕迹机制的可能性」p.61；2.2「核心立论4」；3.1「双痕迹模型」；6.1「论点4」
 tags: [memory, consolidation, dual-trace, sleep, reverberation]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit]
@@ -22,7 +22,7 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 
 ## I — 方法论骨架 (Interpretation)
 
-赫布区分了两种记忆痕迹：短时痕迹靠回返性回路的持续活动（反荡/reverberation）维持，长时痕迹靠持久的结构改变（突触生长）沉淀。核心命题是——短时与长期是两种不同机制，而非同一痕迹的强弱。
+赫布区分了两种记忆痕迹：短时痕迹靠回返性回路的持续活动（反荡/reverberation）维持，长时痕迹靠持久的结构或代谢变化沉淀；Hebb原文提出growth process or metabolic change，不应缩窄成已确定的突触生长机制。核心命题是——短时与长期是两种不同机制，而非同一痕迹的强弱。
 
 机制是**活动维持 → 结构沉淀**：反荡性活动的持续或重复，倾向于诱导增加稳定性的持久细胞变化（金句1）。这解释了记忆的时间分层——短时保持和长时巩固涉及不同机制的假设；不能仅凭一次遗忘就断定结构改变尚未发生。它对抗的是"记忆是一个从弱到强的单一痕迹"的常识错觉。
 
@@ -38,7 +38,7 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-at
 
 ### 案例 1：反荡活动诱导持久变化（第4章 p.61 / 6.3 金句1）
 - **问题**：短暂的神经活动如何变成持久记忆？
-- **方法论的使用**：提出假设——反荡性活动的持续/重复诱导持久细胞变化，增加痕迹稳定性；精确表述为突触效率增强。
+- **方法论的使用**：提出假设——反荡性活动的持续/重复诱导持久细胞变化，增加痕迹稳定性；应保留为Hebb提出的结构/代谢变化假设，不能把后来的突触效率表述倒灌成1949年已证实机制。
 - **结论**：短时活动与长时结构是两层机制。
 - **结果**：成为全书"假设极小、可证伪、后果极大"的最强部分（5.3）。
 
