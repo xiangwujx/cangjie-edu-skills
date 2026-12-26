@@ -64,7 +64,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, can
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m65-win-win-solver` 的区别：八步法是完整流程，本 skill 只强化其中"解空间爆破"这一步，可独立用于破二元僵局。
+- 与 `cangjie-m65-win-win-solver` 的区别：八检查点是完整操作清单，本skill只强化第三选项搜索。
 - 与 `cangjie-m65-opt-out-legitimacy` 的区别：本 skill 负责生成第三方案，可退出性是判断方案是否合法的判据，先后衔接。
 
 ---
