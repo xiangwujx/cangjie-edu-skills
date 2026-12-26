@@ -8,11 +8,13 @@ tags: [transitional-period, readiness, diagnosis, adaptive-instruction, teachabl
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-nine-step-loop, cangjie-m103-action-before-verbal, cangjie-m103-leverage-concept]
 ---
 
-# 过渡期窗口：只教"将成未成"的临界者
+# 过渡期窗口：识别特定概念上的准备状态，并为不同发展水平选择合适支持
 
-## R — 原文 (Reading)
+## R — 来源锚点与实验文本状态 (Reading)
 
-> 「学习以一定的心理结构为基础——只有当儿童处于'过渡期'（亚结构部分具备、部分失衡）时，训练才能生效；结构远未具备时，训练只能产出暂时的言语模仿。」【原文·短句】
+**版本核对：**原著为Bärbel Inhelder、Hermine Sinclair、Magali Bovet, *Learning and the Development of Cognition*（Harvard University Press, 1974；由法文*Apprentissage et structures de la connaissance*译出）。第4章讨论连续量守恒的言语训练程序；“窗口Age、六·第二步、1.2立论”等为解析稿内部编号。原始蒸馏MD未在Library定位。
+
+> 「学习以一定的心理结构为基础——【解析稿摘要】本书在特定守恒任务中发现，处于中间/过渡水平的儿童对某些训练更敏感；这不是“只有过渡期训练才有效”的普遍规律，也不应将过渡期理解为固定年龄窗口。」【原文·短句】
 
 — 据解析文本「1.2 立论一（结构约束律）」与「4.2 过渡期」【原文·短句】，锚点：7.1论点一、1.4终极命题、六·第二步窗口定位
 
@@ -24,7 +26,7 @@ related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-nine-step-loo
 
 它对抗两种对称的错误：结构门槛前空等（成熟决定论的消极）与门槛后蛮灌（行为主义"任何知识皆可教给任何年龄"的催熟）。作者的判断是：好教学不与心智时节为敌，而在门槛线上点燃——"一次好的教学，抵得上半个发展阶段"。
 
-关键边界：过渡期是概念特异状态，不是年龄标签。同一儿童在守恒上已过渡、在类包含上可能未过渡，诊断必须逐概念进行。这一发现与维果茨基"最近发展区"跨学派呼应，可迁移到培训对象筛选、带教资源分配——把有限资源倾斜给"快会而不会"的临界者，而非平均用力。
+关键边界：过渡期是概念特异状态，不是年龄标签。同一儿童在守恒上已过渡、在类包含上可能未过渡，诊断必须逐概念进行。这一实验发现可与维果茨基最近发展区作比较，但两者理论定义、研究设计和推论范围不同，不能等同，可迁移到培训对象筛选、带教资源分配——把有限资源倾斜给"快会而不会"的临界者，而非平均用力。
 
 ---
 
