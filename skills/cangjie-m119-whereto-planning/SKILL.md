@@ -66,7 +66,7 @@ WHERETO帮助设计者检查第三阶段的学习计划是否提供必要支持�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m119-backward-design` 的区别：逆向设计管三阶段的顺序与对齐，WHERETO 只管阶段三内部的教案要素。
-- 与 `cangjie-m119-grasps-task-designer` 的区别：GRASPS 设计阶段二的评估证据，WHERETO 安排阶段三的教学经验。
+- 与逆向设计的区别：逆向设计统筹三阶段并先定证据；WHERETO只帮助检查第三阶段的学习经验。GRASPS属于阶段二可选的表现性任务模板，不是当前仓库的独立Skill。
 
 ---
 
