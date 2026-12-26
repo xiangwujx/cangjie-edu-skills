@@ -2,13 +2,13 @@
 name: cangjie-m75-dialogic-closure
 description: |
   当你完成一个方案/计划/课程却想用封闭结论收尾，或需要定期修订却总在"交付即结束"处停住时使用。语言信号：「方案定稿了」「结束就结束了」「要不要再复盘」「谁来挑毛病」。适用于团队复盘、咨询交付、课程收尾、个人季度回顾、政策评估；不适用于需限时收口的紧急决策或一次性告知任务。英文触发：dialogic closure / open dialogue / ongoing revision / never graduate / reflective review.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第二部分之六「与作者的谈话」（第136页）；第三节 F8对话落地框架；第五节「五步可复用流程」⑤在对话中修正；第八节「跨场景思维模型五条」⑤对话式收束
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part II, Chapter 6, “Conversation with the author” (English edition p.150; Chinese 1985 edition around p.136). This is an interview/Q&A section, not a formal dialogue method proposed by Lengrand.
 tags: [dialogue, review, revision, closure, lifelong]
 related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-learn-to-learn, cangjie-m75-integration-principle]
 ---
 
-# 对话式收束：以开放对话替代封闭结论
+# 作者对话：以访谈补充和检验理论问题
 
 ## R — 来源锚点与文本状态 (Reading)
 
@@ -17,7 +17,7 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-learn-to-learn, ca
 > 「以开放对话收束与重启，永不停业。」【解析稿转述/蒸馏者推断，非原文引语】
 > 「以访谈体收束，把论证还给对话；一部以呼吁开始的宣言，以对话结束，本身就是终身教育『永不毕业』的形式隐喻。」【转述·推断】
 
-— 据解析文本「第二部分之六 与作者的谈话」「第三节 F8对话落地框架」「第八节 ⑤对话式收束」【转述·推断】，锚点：第二部分之六第136页、F8对话落地框架、第五节流程⑤、第三节递进式闭环逻辑链条
+— 据1975年英文增订版第二部分第6章“Conversation with the author”核对；本卡的“对话复核”流程是对访谈结构的蒸馏者解释，不是作者正式方法。
 
 ---
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-learn-to-learn, ca
 - **问题**：一部动员式宣言如何避免以封闭教条收尾，而保持终身教育"永不毕业"的精神？
 - **方法论的使用**：以答问体（与作者的谈话）收束全书，把论证重新打开，让读者/对话者成为修订者。
 - **结论**：论证的终点不是定论，而是对话。
-- **结果**：形成"前言提出问题—谈话重新打开"的首尾呼应，全书弧线以对话闭合，本身就是形式隐喻。
+- **结果**：形成"前言提出问题—谈话重新打开"的首尾呼应，全书弧线以对话复核，本身就是形式隐喻。
 
 ### 案例 2：每季度跨界对话复盘（第五节流程⑤、第八节实操方法论）
 - **问题**：个人学习计划如何避免"定了就束之高阁"？
@@ -126,6 +126,6 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-learn-to-learn, ca
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第二部分之六第136页、第三节F8对话落地框架、第五节流程⑤、第八节模型⑤与第三节闭环链条多处佐证）／V2 ✓（可外推到团队复盘、咨询交付、课程收尾等书中未明说场景）／V3 ✓（"以对话结束的宣言是永不毕业的形式隐喻""方案在答问中修订"为反直觉判断，且自设紧急决策须限时收口边界）
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者明确命题与本卡操作化工具已分层
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
