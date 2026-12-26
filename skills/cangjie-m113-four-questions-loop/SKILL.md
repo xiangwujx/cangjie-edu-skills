@@ -2,7 +2,7 @@
 name: cangjie-m113-four-questions-loop
 description: |
   当你要从零规划一门课程、一个培训项目或一套教学方案，需要一条完整而极简的开发主线时使用。语言信号：「这门课怎么从头设计」「课程开发流程」「先定什么后定什么」「一个完整的教学设计框架」。适用于课程规划、培训体系搭建、教学设计入门；不适用于单节课的局部优化、纯粹的内容讲授或只需罗列知识清单的场合。英文触发：curriculum development / four fundamental questions / Tyler rationale / instructional planning.
-source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
 source_chapter: 第一章至第四章「四个基本问题」；总纲与学术坐标；认知迁移体系（四问循环）
 tags: [curriculum-design, four-questions, planning, tyler-rationale, systems-engineering]
 related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-experience-not-content, cangjie-m113-evaluation-as-contrast]
@@ -116,6 +116,6 @@ related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-experience-n
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章至第四章四问、总纲与学术坐标、认知迁移体系多处佐证）／V2 ✓（可外推到培训、项目、产品规划等书中未明说的场景）／V3 ✓（"四问循环而非线性食谱""评价即反馈"为反直觉判断，非常识）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对书目信息及部分外部史料，但尚未取得2014年中英双语本逐页复核记录）（第一章至第四章四问、总纲与学术坐标、认知迁移体系多处佐证）／V2 ✓（可外推到培训、项目、产品规划等书中未明说的场景）／V3 ✓（"四问循环而非线性食谱""评价即反馈"为反直觉判断，非常识）
 - **来源文件**：拉尔夫·温弗雷德·泰勒《课程与教学的基本原理》.md
 - **蒸馏时间**：2026-12-18
