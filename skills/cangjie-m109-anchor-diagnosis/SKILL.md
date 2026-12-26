@@ -2,7 +2,7 @@
 name: cangjie-m109-anchor-diagnosis
 description: |
   当你要教、要讲、要培训之前，想先探明对方"已经知道了什么"并据此施教时使用。语言信号：「学生基础怎么样」「他们已经懂什么」「为什么讲了没用」「怎么做学情诊断」。适用于备课学情分析、培训需求分析、用户研究、面试评估；不适用于完全零基础的全新领域或只需单向告知的场合。英文触发：prior knowledge / learner diagnosis / readiness / cognitive structure audit.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 1.2「核心立论」；第6章「STEP 1 锚定诊断」；4.2「认知结构三变量」；9.4「个人三性年度审计」
 tags: [diagnosis, prior-knowledge, schema, readiness, three-properties]
 related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typin
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**原著为David P. Ausubel, *Educational Psychology: A Cognitive View*（Holt, Rinehart and Winston, 1968）。本组解析稿中的“第6章STEP1、4.2三变量、9.4年度审计”等是现代解析文本内部编号，不是原书章节；该解析文本原始文件未在Library定位。三变量诊断属于蒸馏者操作化，须与奥苏贝尔原理区分。中文底本与版次待确认。
+**版本线索：**原著以David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）初版为起点；本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的1978年第二版，具体印次仍须核版权页。本组解析稿中的“第6章STEP1、4.2三变量、9.4年度审计”等是现代解析文本内部编号，不是原书章节；该解析文本原始文件未在Library定位。三变量诊断属于蒸馏者操作化，须与奥苏贝尔原理区分。中文底本与版次待确认。
 
 > 「如果要把教育心理学的全部内容归结为一条原理：影响学习最重要的单一因素，是学习者已经知道了什么。探明这一点，并据此施教。」【原文】
 
