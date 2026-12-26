@@ -59,3 +59,42 @@ The Preface says the book arose from the September 1959 Woods Hole Conference. B
 - Do not turn Bruner's “any subject ... any child at any stage” into a claim that every concept is equally easy for every learner; the text makes this a bold curriculum hypothesis and emphasizes intellectually honest representation.
 - Do not equate intuition with guessing without knowledge. Bruner connects effective intuition with substantial familiarity/mastery and calls for analytic checking.
 - Do not claim the book provides a fully validated step-by-step teaching procedure. It repeatedly identifies unresolved questions and the need for research.
+
+
+## 逐章方法单元补充（本轮原文复核）
+
+以下页码均为书内印刷页码，不是 PDF 阅读器页码。新增 Skill 是对原著中不同决策对象的拆分，并非对原著目录进行机械一章一 Skill。
+
+### 第2章：结构、发现、评价与课程组织（pp.17–32）
+
+- 发现式学习任务设计：原著讨论让学生自行发现数学操作背后的概括，并与教师先陈述命题、再要求学生完成证明的方式对照；作者明确指出发现法耗时、两种方式的适当平衡尚不清楚，仍需要研究（pp.19–21）。第3章的社会研究课堂案例补充了“先形成解释，再对照来源核验”的任务结构（pp.50–51）。
+- 结构导向评价：原著指出琐碎考试会诱导碎片化教学和死记硬背；客观题与论述题都可以考查基本原理，也可以在具体事实题中检查事实之间的联系（pp.29–30）。
+- 结构与记忆：基本原理和理论可以帮助学习者在细节遗忘后重建知识（pp.24–25）。这项内容已纳入“学科结构识别与迁移设计”的知识组织部分，暂不另立 Skill，避免重复。
+- 课程编制的学科专家参与：原著主张课程编制应有学科中具有深刻理解的专家参与，同时考虑不同年级学生的学习能力（pp.17–18）。该要求已纳入教师学科掌握 Skill 的专业知识部分。
+
+### 第3章：学习准备、学习事件、内容价值与连续性（pp.33–54）
+
+- 学习事件设计：原著区分知识获得、转化和评价三个过程，讨论事件的长度、信息密度、理解回报和不同学习者的适配（pp.48–51）。相关研究不足是作者反复强调的限制。
+- 课程内容价值审查：原著提出内容发展成熟后是否值得成人继续理解、儿童早期学习是否有助于其未来发展等判断问题；并将课程放在重要问题、原则和价值的长期发展中考察（pp.52–54）。
+- 表征和发展阶段：本章借鉴 Piaget 及日内瓦学派的儿童发展研究。新 Skill 将阶段描述作为历史性理论背景和教学诊断线索，不把年龄阶段当作固定、普遍的个体测量标准。
+- 获得—转化—评价：该三分法用于分析学习事件，不被扩大解释为原著已经建立一套普适的教学步骤。
+
+### 第5章：动机与学科多元性（pp.69–80）
+
+- 对学习兴趣、主动注意、卓越追求、竞争风险及人文学科地位的讨论，分别进入“学习兴趣与多元动机维护”及“课程内容价值与连续性审查”。前者主要处理学习者动机，后者主要处理课程结构与资源分配，二者问题对象不同。
+
+### 第6章：教学媒介与教学系统（pp.81–92）
+
+- 原著区分替代经验媒介、模型设备、序列程序、戏剧化设备及教学机器，并强调教学资源要与教材、实验、课堂和教师形成协调系统（pp.81–87）。
+- 媒介与教师关系已分别纳入“教学媒介与教育目标匹配”和“教师学科掌握与教学判断”。后续继续核对教学机器的即时反馈与程序序列；若只是媒介功能细分，不为凑数量而单列。
+
+## 本轮证据锚点
+
+- 原著全文可检索扫描：PDF 版权页确认 1960 版权及经 Harvard University Press 安排重印；前言说明本书源自 1959 年 Woods Hole 会议，由 Bruner 作为主席撰写报告，并广泛使用工作组报告和会议讨论。
+- 第2章发现法：印刷 pp.19–21。
+- 第2章考试：印刷 pp.29–30。
+- 第3章学习事件：印刷 pp.48–51。
+- 第3章课程内容价值与连续性：印刷 pp.52–54。
+- 第5章动机多元性：印刷 pp.77–80。
+- 第6章教学设备类别、程序与整合：印刷 pp.81–87、91–92。
+- 原文扫描 URL 见本档案上文。托管网站并非出版社平台，来源限制仍然有效。
