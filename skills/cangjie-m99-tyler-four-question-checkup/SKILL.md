@@ -2,7 +2,7 @@
 name: cangjie-m99-tyler-four-question-checkup
 description: |
   当你拿到一份课程标准、教案、培训大纲、绩效方案，想识别它暗藏的控制预设（目标垄断、线性组织、外部控制、结果测量），判断它是"脚手架"还是"工程蓝图"时使用。语言信号：「这份大纲是不是太控制」「目标是不是垄断了一切」「怎么批判一份课程文件」「识别控制预设」。适用于课程文件批判阅读、制度文本审计、方案评估；不适用于快速执行一份已认可的流程。英文触发：Tyler rationale critique / four questions target experience organization evaluation / hidden control assumptions / curriculum document audit.
-source_book: 《后现代课程观》 小威廉姆·E·多尔
+source_book: William E. Doll Jr., A Post-Modern Perspective on Curriculum (Teachers College Press, 1993); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版书号另有变化）
 source_chapter: 现代范式章「四个预设：目标、线性、控制、测量；泰勒原理为原型」；第3节F1现代范式批判；第4节案例「《课程与教学基本原理》四问的结构解剖」；第5节第一步「泰勒四问体检」；第7节具名对手（克利巴德问题）
 tags: [tyler-rationale, critique, control, curriculum, paradigm, document-audit]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-self-organization-boundary, cangjie-m99-rigor-anchor]
