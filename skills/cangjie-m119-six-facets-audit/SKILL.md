@@ -65,7 +65,7 @@ related_skills: [cangjie-m119-backward-design, cangjie-m119-misconception-as-pat
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m119-grasps-task-designer` 的区别：六侧面是"理解的分析语法"，告诉你有哪些侧面；GRASPS 是"任务的装配器"，把某个侧面做成可评分的任务。
+- 与逆向设计的区别：六侧面描述理解可能呈现的方式；逆向设计负责确定预期结果、评估证据和学习计划。GRASPS可作为原著中的表现性任务模板，但当前仓库没有独立GRASPS Skill。
 - 与 `cangjie-m119-big-idea-filter` 的区别：六侧面审计"是否理解"的证据，大概念过滤器解决"该理解什么"的内容取舍。
 
 ---
