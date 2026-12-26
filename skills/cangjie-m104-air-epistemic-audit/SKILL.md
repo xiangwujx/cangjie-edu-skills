@@ -3,7 +3,7 @@ name: cangjie-m104-air-epistemic-audit
 description: |
   当你要判断一份信息/知识是否可信，或发现学生"会查资料却不会判断好坏"、面对多来源信息不知如何取舍时使用。语言信号：「这个说法可信吗」「怎么判断哪个来源靠谱」「搜了一堆还是不知道信谁」「怎么才算好答案」。适用于信息素养教学、多源阅读、AI时代来源判断、研究选题起点；不适用于争夺事实已无争议、只需执行的场合，也不替代具体学科知识。英文触发：epistemic cognition / AIR model / source evaluation / criteria for good knowledge / information literacy.
 source_book: Frank Fischer et al. (eds.), International Handbook of the Learning Sciences (Routledge, 2018, ISBN 9781138670594), ch. 3 "Epistemic Cognition and Epistemic Development" by Clark Chinn and William Sandoval, pp. 24–33; AIR model’s earlier formulation is associated with Chinn, Buckland & Samarapungavan (2011), not solely with the chapter authors
-source_chapter: 3.2「模型一：AIR认识论认知」；2.4认知贡献；第3章pp.28—30（Chinn与Sandoval）；6.2认识论认知概念表
+source_chapter: 解析稿内部锚点（后列原书章节另行标注）：3.2「模型一：AIR认识论认知」；2.4认知贡献；第3章pp.28—30（Chinn与Sandoval）；6.2认识论认知概念表
 tags: [epistemic-cognition, AIR, source-evaluation, criteria, judgment]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-evidence-chain-budget, cangjie-m104-scaffolding-fading, cangjie-m104-four-gears-loop]
 ---
