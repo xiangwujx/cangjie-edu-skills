@@ -14,7 +14,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-canonical-i
 
 > 「未经省察的生活不值得人过。」【转述·推断】——苏格拉底语，柏拉图《申辩》38a；省察不是相对主义，而是经过检验的忠诚。【转述·推断】
 
-— 据解析文本「第6节 金句①」与「第4节 F2 苏格拉底式省察」【转述·推断】，锚点：第2节核心立论其二、F2、第5节五步流程第一步、第8节"省察会议替代述职"
+— 依据1997年英文版Chapter I “Socratic Self-Examination”与Chapter VIII “Socrates in the Religious University”；省察会议流程为蒸馏者应用，原始蒸馏稿未定位。
 
 ---
 
