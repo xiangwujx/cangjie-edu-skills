@@ -1,6 +1,6 @@
 # SKILL-INDEX · 教育学
 
-- 册数 **129**，skill 总数 **903**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
+- 册数 **128**，skill 总数 **895**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
 - 命名规则：`cangjie-<册号>-<语义 slug>`；册号与书名见下表，slug 与其册号见字母索引。
 
 ## 按册索引
@@ -38,7 +38,7 @@
 | m129 | 《正面管教》 简·尼尔森 | 7 | cangjie-m129-connect-before-correct, cangjie-m129-democratic-meeting-ritual, cangjie-m129-encouragement-not-praise, cangjie-m129-kind-and-firm-matrix, cangjie-m129-mistaken-goal-decoder, cangjie-m129-repair-over-blame, cangjie-m129-solution-focus-3r1h |
 | m130 | 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文 | 7 | cangjie-m130-cognitive-load-budget, cangjie-m130-concept-map-five-steps, cangjie-m130-gowin-vee-dissection, cangjie-m130-metacognitive-revision, cangjie-m130-teaching-learning-fallacy, cangjie-m130-tool-lineage-audit, cangjie-m130-understanding-as-structure |
 | m131 | 《充实三元模型》 约瑟夫·伦祖利（Joseph S. Renzulli） | 7 | cangjie-m131-consumer-producer-shift, cangjie-m131-defensibility-case, cangjie-m131-enrichment-triad-funnel, cangjie-m131-flow-connection, cangjie-m131-prototype-backward-design, cangjie-m131-three-real-test, cangjie-m131-three-ring-behavior |
-| m132 | 《认知发展》 约翰·H·弗拉维尔、帕特丽夏·H·米勒 | 7 | cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-constraints-three-factors, cangjie-m132-developmental-locator, cangjie-m132-indicator-audit, cangjie-m132-metacognition-os, cangjie-m132-paradigm-selector, cangjie-m132-theory-change-lens |
+| m132 | 《认知发展》（第四版） 约翰·H·弗拉维尔、帕特丽夏·H·米勒、斯科特·A·米勒 | 7 | cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-constraints-three-factors, cangjie-m132-developmental-locator, cangjie-m132-indicator-audit, cangjie-m132-metacognition-os, cangjie-m132-paradigm-selector, cangjie-m132-theory-change-lens |
 | m133 | 《高等教育哲学》 约翰·S.布鲁贝克 | 7 | cangjie-m133-academic-freedom-boundary, cangjie-m133-common-base-point, cangjie-m133-experience-over-logic, cangjie-m133-five-step-legitimacy-loop, cangjie-m133-limited-courage, cangjie-m133-meaning-community-lens, cangjie-m133-two-pole-map |
 | m134 | 《一个称作学校的地方》 约翰·古德莱德 | 7 | cangjie-m134-evaluation-depth-audit, cangjie-m134-goal-focus-audit, cangjie-m134-reform-root-audit, cangjie-m134-sameness-alert, cangjie-m134-simultaneous-renewal, cangjie-m134-subject-integration-check, cangjie-m134-talk-ratio-mirror |
 | m135 | 《可见的学习》 约翰·哈蒂 | 7 | cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-questions, cangjie-m135-feedback-triplet, cangjie-m135-resource-priority, cangjie-m135-visible-learning, cangjie-m135-visible-teaching |
