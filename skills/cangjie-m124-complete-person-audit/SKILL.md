@@ -2,19 +2,19 @@
 name: cangjie-m124-complete-person-audit
 description: |
   当你想对自己或孩子做一次"全人"体检、发现只长了一维（知识猛进而身体或感情枯萎）时使用。语言信号：「我是不是偏科了」「只知道读书」「怎么培养完整的人」「发展全不全面」。适用于个人季度自省、家庭教育盘点、成长方案体检；不适用于单项技能的专项训练或短期冲刺目标。英文触发：complete person / whole-person audit / balanced development / 发达且调和。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 开头「完全之人物」定义句；第2节总纲·完全之人物定义；第8节认知迁移·完全人物自查表
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [whole-person, self-audit, balanced-development, education-aim]
 related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design]
 ---
 
 # 完全人物自查表：季度审计你的四维成长
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「教育之宗旨何在？在使人为完全之人物而已。何谓完全之人物？谓人之能力无不发达且调和是也。」【原文】
+> 「教育之宗旨何在？在使人为完全之人物而已。何谓完全之人物？谓人之能力无不发达且调和是也。」【原文转述】
 
-— 据解析文本「开头·宗旨句与完全之定义句」及「第2节 总纲」【原文】，锚点：开头、第6节原文金句其一其二、第8节自查表模型1
+— 据解析文本「开头·宗旨句与完全之定义句」及「第2节 总纲」【原文转述】，锚点：开头、第6节原文金句其一其二、第8节自查表模型1
 
 ---
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-fee
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著教育理想与蒸馏者自查工具
 
 ### 案例 1：完全之人物作为全文地基（开头、第2节）
 - **问题**：教育到底要培养什么人？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-fee
 - 需要精确测量的场景——"完全"是理想型，不可量化。
 - 只想解决某个具体问题的场合，不需要全人框架。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"完全"当考核标准——当完全成为标准，它变成新的专制（全面发展挤压个性）。
 - 偏科教育——尚武（偏身）、尚实（偏技）都失之偏枯。
 - 常见误读：把美育当艺术技能教育——技能化恰是工具化吞噬目的性。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
 - 1906年无教育心理学、无教育测评——"发达与调和"无可测指标，完全人物无法考核（第7节时代边界）。
 - 三分法大厦对制度与权力的抵抗力为零（第7节前提审计）。
