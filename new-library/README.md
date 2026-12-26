@@ -8,14 +8,14 @@
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
-- 当前蒸馏：已建立 15 个新 Skill 文件。数量由原著中可独立识别的方法单元决定，不设固定数量，也不以旧 Skills 数量为目标。
+- 当前蒸馏：已建立 17 个新 Skill 文件。数量由原著中可独立识别的方法单元决定，不设固定数量，也不以旧 Skills 数量为目标。
 - 当前状态：首轮蒸馏稿已写入 GitHub；仍需整书覆盖核对、来源页码核对、Skill 间边界检查和文件验收后，才计入完成书数。
 
 ## 目录
 
 - FRAMEWORK.md：新库蒸馏与质量标准
 - sources/：原著版本、来源、可得范围、章节证据与 Skill 证据矩阵
-- skills/m58/：从《教育过程》蒸馏的新 Skills
+- skills/m58/：从《教育过程》蒸馏的新 Skills（当前17条候选）
 
 ## 单本完成标准
 
