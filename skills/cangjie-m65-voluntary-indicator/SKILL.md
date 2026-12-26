@@ -3,7 +3,7 @@ name: cangjie-m65-voluntary-indicator
 description: |
   当你分不清"对方是真的理解了还是在服从强制"，想检验习惯/内化是否真实发生时使用。语言信号：「撤了监督就不做了」「是不是装的」「到底真懂还是应付」「没有奖励还会做吗」。适用于自律自检、习惯养成评估、员工内驱力判断、孩子理解程度观察；不适用于需要即时服从的应急场景。英文触发：voluntary behavior as indicator / internalization test / does behavior persist without coercion / authentic understanding.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 4, “The Four Problems with Rules,” especially p.81, where voluntary action is described as “one of the best indicators” of understanding; Chapter 3, “Watching What They Want (Screens),” pp.39–62, provides family anecdotes.
+source_chapter: Chapter 4, “The Four Problems with Rules,” especially p.81, where voluntary action is described as “one of the best indicators” of understanding; Chapter 3, “Watching What They Want (Screens),” pp.39–62, provides family anecdotes. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [indicator, internalization, voluntary, measurement, self-audit]
 related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-rule-reflexivity-audit, cangjie-m65-scarcity-disenchantment]
 ---
