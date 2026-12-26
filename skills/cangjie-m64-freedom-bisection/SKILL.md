@@ -30,7 +30,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cang
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿框架与蒸馏者示例
 
 ### 示例 1：解析稿对信教自由内外区分的重建
 - **问题**：宪法第28条明定信教自由，如何还能要求基督徒行礼？
