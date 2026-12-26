@@ -8,7 +8,7 @@ tags: [symbol, writing, scaffold, representation, ladder]
 related_skills: [cangjie-m82-mediation-triangle, cangjie-m82-internalization-two-stage, cangjie-m82-mediation-boundary-guard, cangjie-m82-unit-double-stimulation]
 ---
 
-# 符号阶梯：根据学习者已有表征与任务需要选择图画、口语、动作和书写等符号资源，用低一级符号做阶梯
+# 符号阶梯（蒸馏者工具）：手势、游戏、绘画与书写的支持设计
 
 ## R — 来源锚点与编者文本状态 (Reading)
 
