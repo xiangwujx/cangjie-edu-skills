@@ -6,7 +6,7 @@ author: Jerome S. Bruner
 source_title: The Process of Education
 source_year: 1960
 source_chapters: ["5"]
-tags: [学习动机, 兴趣, 求知, 卓越, 多元发展]
+tags: [学习动机, 兴趣, 求知, 内在动机, 外部动机]
 claim_status: [原著明示, 文本概括, 操作化扩展]
 ---
 
