@@ -2,8 +2,8 @@
 name: cangjie-m84-mutual-liberation
 description: |
   当你设计教育、公益或帮助他人的方案，想检验它究竟是在解放对方还是单向占有，或想理解为什么"帮助孩子"也会反过来改变成人时使用。语言信号：「这到底是在帮谁」「是不是我们一厢情愿」「单向付出为什么累」「怎么让双方都成长」。适用于教育设计、亲子关系、公益/帮扶项目、导师制、组织赋能；不适用于纯单向的服务交付场景。英文触发：mutual liberation / who is being liberated / one-way help critique / reciprocal growth.
-source_book: 《童年哲学》 加雷斯·B·马修斯（刘晓东译，三联书店2015年版）
-source_chapter: 解析稿内部锚点（非原著章节）：4.2「双向解放（Mutual Liberation）」；1.2「立论四·双向解放论」；6「第九步·双向记录Archive」；9.1「双向解放律」
+source_book: *The Philosophy of Childhood*（Gareth B. Matthews，Harvard University Press, 1994, 136 pp., ISBN 0674664809 / 9780674664807）；中文《童年哲学》，刘晓东译，生活·读书·新知三联书店2015年版，218页，ISBN 9787108053244。
+source_chapter: 引言「Getting the Idea」关于童年哲学对儿童与成人的意义；第7章「Children's Rights」提供权利议题；“双向解放律”“第九步双向记录”为蒸馏者概括
 tags: [mutual-liberation, reciprocity, education-ethics, reflexivity, relational]
 related_skills: [cangjie-m84-amnesia-return, cangjie-m84-rights-subject, cangjie-m84-no-standard-age]
 ---
@@ -22,11 +22,11 @@ related_skills: [cangjie-m84-amnesia-return, cangjie-m84-rights-subject, cangjie
 
 ## I — 方法论骨架 (Interpretation)
 
-双向解放是全书的解放论：以哲学的方式阐述童年、认知儿童的哲学潜能，在解放儿童的同时也解放成人；成人与幼童的哲学对话，不只让孩子受益，也让成人受益。它弥合的是童年与成年之间的裂缝。
+马修斯在引言中强调，哲学地理解童年、承认儿童的哲学潜能，既有助于儿童，也能促使成人反思自身的童年观。本卡将这一思想概括为“双向解放”；“双向解放律”和每周双栏记录是蒸馏者的操作化，不是作者提出的固定程序。
 
 机制是一个**反省探针**："这场教育/帮助在解放谁？"——如果只有对方被"改造"、施助者毫发无损，那多半是单向的占有；真正哲学性的相遇，双方都被改变。九步闭环的第九步"双向记录"就是操作化：每周两栏档案——"孩子的哲学时刻"与"我本周被孩子解放的时刻"。
 
-它对抗的是"帮助＝单向施予"的错觉，也对抗更深的自欺：把孩子当"疗愈自己的精神 SPA"（Q4 之疑）——所以书中特别强调解放的次序与动机洁癖：先还儿童以权利主体地位，成人的解放是副产品而非动机。
+它可用于检查帮助关系是否承认儿童主体性；“先权利、后成人受益”的次序是本卡的规范性建议，不应直接归为作者的完整程序或动机理论。
 
 边界：双向解放不是互惠交易——不能把"我也受益"变成继续占有的理由。这套反省可迁移到任何"帮助者—被助者"关系：公益、管理、导师制、医患、亲子——凡需警惕"我在帮你其实在消费你"处皆可用。
 
