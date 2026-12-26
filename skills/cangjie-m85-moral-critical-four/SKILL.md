@@ -3,7 +3,7 @@ name: cangjie-m85-moral-critical-four
 description: |
   当你需要审查一套道德教育方案是否遗漏关怀、公共论证、经验依据或品格实践时使用。它提供四个不同来源的批判视角，不是Kohlberg提出的四路分类，也不代表四位作者形成统一阵营。语言信号：「这套方案有什么盲点」「关怀呢」「证据够吗」「只讲判断、不练习惯吗」。适用于德育方案评估、课程体系审查和理论批判性阅读；不适用于把四个视角当作正式量表或单一评分系统。英文触发：care ethics critique / discourse ethics / cross-cultural evidence / character education.
 source_book: Multi-source distiller synthesis: Gilligan (1982), In a Different Voice; Habermas (1990 English edition), Moral Consciousness and Communicative Action; Snarey (1985), “Cross-Cultural Universality of Social-Moral Development”; Lickona (1991), Educating for Character. These works have different aims and are not one unified critique.
-source_chapter: 2026 distillation manuscript, sections on named critics and critical-use procedure. This four-lens framework is distiller-created, not a Kohlberg-authored classification.
+source_chapter: 2026 distillation manuscript, sections on named critics and critical-use procedure. This four-lens framework is distiller-created, not a Kohlberg-authored classification.；对应的原始中文蒸馏MD未在Library定位；本Skill引用的各项材料须按本行逐一核对，不能将外部文献归入1981 Vol. I
 tags: [critical-audit, care-ethics, discourse-ethics, cross-cultural-evidence, character-education]
 related_skills: [cangjie-m85-ought-from-is, cangjie-m85-reversibility-test, cangjie-m85-just-community]
 ---
@@ -16,7 +16,7 @@ related_skills: [cangjie-m85-ought-from-is, cangjie-m85-reversibility-test, cang
 
 1. **关怀视角**：Gilligan (1982)质疑以正义推理为中心的道德发展研究是否遗漏关系、责任和关怀经验，并指出原有研究样本与理论表达存在性别偏向。此视角不等于证明正义取向无效。
 2. **话语视角**：Habermas的商谈伦理强调规范主张需要在参与者之间通过理由交换获得可辩护性。它与Kohlberg的道德阶段理论存在哲学对话；Kohlberg在1985年公正团体章节中设有“Response to Habermas”（约p.82）。不得把两套理论合并成同一程序。
-3. **实证视角**：Snarey (1985)综述45项跨文化研究、27个文化区域（38项横断、7项纵向）。其结论对阶段顺序提供总体支持，同时指出样本类型、文化适配、后习俗阶段覆盖和评分范围存在限制。标准化评分不再独立区分阶段5与6，属于评分体系的测量边界，不等于“阶段6无人达到”。
+3. **实证视角**：Snarey (1985)综述44项研究、26个文化区域；若计入Kohlberg最初的美国研究，则为45项、27个区域。该综述统计38项横断研究、7项纵向研究；不同统计口径应在引用时说明。其结论对阶段顺序提供总体支持，同时指出样本类型、文化适配、后习俗阶段覆盖和评分范围存在限制。标准化评分不再独立区分阶段5与6，属于评分体系的测量边界，不等于“阶段6无人达到”。
 4. **品格视角**：Lickona (1991)的品格教育强调道德认知、情感、习惯与行动的结合。它可作为对单纯强调判断推理的补充视角，不应被写成对Kohlberg理论的直接实证反驳。
 
 ## I — 方法论骨架（Interpretation）
