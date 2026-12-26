@@ -15,7 +15,7 @@
 
 - FRAMEWORK.md：新库蒸馏与质量标准
 - sources/：原著版本、来源、可得范围、章节证据与 Skill 证据矩阵
-- skills/m58/：从《教育过程》蒸馏的新 Skills（当前17条候选）
+- skills/m58/：从《教育过程》蒸馏的新 Skills（当前27条候选）
 
 ## 单本完成标准
 
