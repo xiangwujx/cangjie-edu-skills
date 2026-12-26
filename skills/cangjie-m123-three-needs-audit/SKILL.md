@@ -2,7 +2,7 @@
 name: cangjie-m123-three-needs-audit
 description: |
   当你面对自己或他人"明明有条件却提不起劲""奖惩都用尽了还是不动"、想先诊断动机为何凋敝而不急着开药方时使用。语言信号：「怎么突然没动力了」「给他加了奖励反而更懒」「不知道问题出在哪」「怎么让他自己想做」。适用于自我激励诊断、育儿与教学的动机排查、团队士气会诊；不适用于能力不足或资源匮乏导致的"做不了"，也不替代抑郁等临床干预。英文触发：intrinsic motivation / basic psychological needs / autonomy competence relatedness / motivation audit。
-source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (Putnam, 1995); 1996 Penguin paperback edition uses subtitle Understanding Self-Motivation. Chinese translation:《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社，2020，ISBN 9787111660231. The three-need SDT framework was developed by Deci and Richard M. Ryan; aspiration categories by Kasser & Ryan (1993/1996); reward meta-analysis by Deci, Koestner & Ryan (1999).
 source_chapter: 1.2立论一（需要论）；4.2三种基本心理需要；9.1三需要温度计；六、动机保护九步闭环·第二步需要审计
 tags: [motivation, needs-audit, autonomy, competence, relatedness]
 related_skills: [cangjie-m123-soma-reward-test, cangjie-m123-autonomy-support-five, cangjie-m123-motivation-nine-step]
@@ -121,5 +121,11 @@ related_skills: [cangjie-m123-soma-reward-test, cangjie-m123-autonomy-support-fi
 ## 审计信息
 
 - **三重验证**：V1 ✓（1.2立论一、4.2三种基本心理需要、9.1三需要温度计、六.第二步多处佐证）／V2 ✓（可外推到自我管理、团队士气、亲子沟通等书中未逐一展开的场景）／V3 ✓（"动机问题十有八九是营养问题而非意志问题""奖金补不了营养"为反直觉判断）
-- **来源文件**：爱德华·L.德西等《内在动机：自主掌控人生的力量》.md
+- **来源文件**：原始蒸馏MD未在资料库定位；原著与外部研究来源见source_book及source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m123专项审计复核
+- 已核对1995年Putnam原著、1996年Penguin平装版副标题，以及2020年中文译本书目信息。需严格区分Deci/Flaste通俗理论阐述、Deci与Ryan共同发展的自我决定理论、Kasser与Ryan的目标内容研究，以及Deci、Koestner、Ryan的1999年奖励元分析。
+- 原始蒸馏MD未在资料库定位；内部节号和逐字引文待核。所有自建流程、清单与迁移案例均须标明为蒸馏者工具，不冒充原著固定程序。
+- 本卡状态为“修改/待核”，不验收通过。
