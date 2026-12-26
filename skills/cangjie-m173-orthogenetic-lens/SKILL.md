@@ -2,13 +2,13 @@
 name: cangjie-m173-orthogenetic-lens
 description: |
   当你需要描述一项能力、一个作品或一个孩子"如何生长"，却只有"进步/退步"这样的粗糙词汇，或想把发展理解为从混沌到分化的组织化过程时使用。语言信号：「他到底怎么长起来的」「从乱到有章法」「发展就是越来越复杂吗」「怎么用一句话描述进步」。适用于发展描述、作品分析、成长叙事、评估反馈；不适用于只需静态评价结果，也不把分化等同于价值高低。英文触发：orthogenetic principle / from globule to differentiation / development description / organization.
-source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_book: Primary source: Werner, Heinz (1957), “The Concept of Development from a Comparative and Organismic Point of View,” in D. B. Harris (ed.), The Concept of Development (Minneapolis: University of Minnesota Press), orthogenetic principle at p.126. Context source only: Gardner, Howard, The Arts and Human Development (Wiley, 1973); Gardner's explicit adoption of Werner's principle in this book has not been verified.
 source_chapter: The orthogenetic principle originates with Heinz Werner (1957), not Gardner. Gardner's 1973 book is a context for artistic development; an explicit Gardner adoption of Werner's principle has not been verified. Treat this Skill as an external analytical lens, not Gardner's named method.
 tags: [orthogenetic, development, differentiation, werner, description]
 related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-lens, cangjie-m173-five-question-domain-loop]
 ---
 
-# 正发生透镜：从混溶到分化的组织化
+# Werner正发生原则：艺术发展的分化与整合分析透镜
 
 ## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
@@ -20,29 +20,23 @@ related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-le
 
 ## I — 方法论骨架 (Interpretation)
 
-加德纳借维尔纳的"正发生原则"（orthogenetic principle）为艺术发展提供机制描述：发展不是简单"变多"，而是从混溶（globule，未分化的整体）走向分化与层级组织——各部分逐渐获得独立功能，又被更高层整合。
+正发生原则（orthogenetic principle）源自Heinz Werner，而非Gardner。Werner将发展描述为：从相对整体性、缺少分化的状态，走向更高程度的分化、清晰表达和层级整合。原文关键词是“globality”，不能误写为“globule”。
 
-机制是"用分化程度描述成长"：观察一个系统从"混沌一团"到"要素分离"再到"层级整合"的过程。它对抗的是"阶段刚性"——把发展切成离散台阶；也对抗"进步=更复杂"的粗糙等式——分化不等于价值高低，只是组织方式改变。加德纳把它与皮亚杰的阶段框架、古德曼的符号理论拼接使用：皮亚杰提供总体参照，维尔纳提供机制语言，古德曼提供符号工具（拼接的紧密性本身是批评对象）。
+本Skill把Werner的原则作为分析艺术发展过程的外部透镜：观察某项能力的组成要素如何分化、形成相对独立的功能，再如何重新协调。它不是价值等级表，也不意味着所有发展都必然按单一线性路线前进。
 
-这一透镜可迁移到任何需要"描述成长过程"的场景：技能习得、作品演进、组织成长、儿童发展叙事——凡需回答"怎么长起来的"，用分化与整合来替代"进步/退步"。
-
----
+Gardner的《The Arts and Human Development》提供艺术发展、符号系统和不同艺术媒介的讨论背景；目前未核实Gardner在该书中明确采用Werner正发生原则。因此不能把“Gardner借用Werner”或“Piaget—Werner—Goodman三重焊接”写成已证实的作者理论。
 
 ## A1 — Werner理论与蒸馏者应用示例
 
-### 案例 1：正发生原则作为机制描述（第2节·核心立论其二 / 框架章【转述·推断：归属】）
-- **问题**：艺术发展若不能用刚性阶段描述，该用什么语言？
-- **方法论的使用**：引入维尔纳"发展＝从混溶到分化的组织化"，作为艺术能力生长的通用机制描述。
-- **结论**：艺术发展可纳入发展科学而不丧失其特殊性。
-- **结果**：与皮亚杰的阶段参照、古德曼的符号工具构成"三重焊接"的理论框架。
+### 案例 1：正发生原则的原始定义（Werner 1957）
+- **问题**：如何描述发展中的组织变化，而不只说“越来越多”？
+- **方法论的使用**：用相对整体性/低分化，到分化、清晰化和层级整合描述变化。
+- **结论边界**：这是Werner提出的元理论原则，不是Gardner原创概念；“globality”不应误译为“globule”。
 
-### 案例 2：领域内的组织化节律（第5节·真问题一）
-- **问题**：各符号系统的"内在顺序"是什么？
-- **方法论的使用**：以分化—整合描述音乐、图形、文学各自内部的组织化过程，而非借用外部统一阶段。
-- **结论**：有内在顺序但无跨领域统一阶段。
-- **结果**：为艺术发展提供"领域特殊+组织化"的描述框架。
-
----
+### 案例 2：艺术能力的过程描述（蒸馏者构造示例）
+- **问题**：如何描述儿童在某种艺术媒介中的能力变化？
+- **方法论的使用**：记录制作、感知或情感表现中哪些成分逐渐分化，又如何形成更协调的组织。
+- **结论边界**：这是把Werner原则迁移到艺术发展分析的示例，不证明音乐、图像和文学各自都遵循相同顺序，也不代表Gardner原著案例。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
