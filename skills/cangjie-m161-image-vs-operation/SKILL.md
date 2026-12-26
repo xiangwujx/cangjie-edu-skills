@@ -2,8 +2,8 @@
 name: cangjie-m161-image-vs-operation
 description: |
   当你分不清对方是"看懂了直观演示"还是"真的能逻辑运算"、或想把教学从看图/听讲升级到真正理解时使用。语言信号：「看图他都懂，做题就不会」「演示看明白了」「是不是只会死记」「怎么判断真懂假懂」。适用于直观教学评估、图表/演示设计、数学与逻辑教学诊断；不适用于本就只需识别图像或记忆外观的任务。英文触发：image vs operation / figurative vs operative / intuitive image / reversible operation / visual understanding trap.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
-source_chapter: 4.1上篇③"认知的两个方面：图像与操作"；六.第四环"辨析"；7.1论点五；2.2"区分认知的图像与运算"
+source_book: Piaget, Jean. Psychologie et pédagogie (Paris: Denoël, 1969). English translation: Science of Education and the Psychology of the Child, trans. Derek Coltman (New York: Orion Press, 1970), 186 pp. Chinese edition:《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页。The volume has two parts: “Education and Teaching Since 1935” (English ed. pp.5–123) and “The New Methods: Their Psychological Foundations” (pp.139–180); the 1935/1965 essay history should not be confused with the 1969 compilation date.
+source_chapter: English 1970 edition, Part II, Chapter 2, “Education Principles and Psychological Data,” pp.151–180. The image/operation distinction is a theoretical interpretation; the classroom comparison procedure is a distiller operationalization.
 tags: [image-operation, representation, intuition, reversibility, understanding-test]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle, cangjie-m161-maturity-training-match]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者示例
 
 ### 示例 1：守恒任务中的知觉干扰（经典任务的简化说明，具体原著出处待核）
 - **问题**：同一杯水倒入高细杯，儿童断言"高杯更多"。
