@@ -8,7 +8,7 @@ tags: [fear, anxiety, fixed-mindset, attribution, confidence]
 related_skills: [cangjie-m111-motor-skill-practice, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
 
-# 恐惧诊断：把"我不擅长"归因到训练，而非能力
+# 数学学习恐惧排查：先检查训练条件，再谨慎讨论能力差异
 
 ## R — 原文 (Reading)
 
