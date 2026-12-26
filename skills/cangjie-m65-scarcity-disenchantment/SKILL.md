@@ -3,7 +3,7 @@ name: cangjie-m65-scarcity-disenchantment
 description: |
   当你发现某些低风险偏好因限制而更受关注，想评估宽松接触是否有帮助时使用。语言信号：「越藏越想」「一放开就疯抢」「禁果特别甜」「怎么减少限制反效果」。适用于低风险日常偏好与信息限制的讨论；不适用于成瘾治疗、进食障碍、营养或代谢疾病、药物/酒精/尼古丁使用、食物不安全或真实资源匮乏。英文触发：forbidden fruit effect / scarcity effect / reactance；仅作低风险行为假设，不指临床成瘾。
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 1, “Eating What They Want,” pp.15–28; Chapter 2, “Sleeping When They Want,” pp.29–38; Chapter 3, “Watching What They Want (Screens),” pp.39–62. Ice-cream/lollipop stories are family anecdotes, not controlled experiments; “interoception” is not the author’s term.
+source_chapter: Chapter 1, “Eating What They Want,” pp.15–28; Chapter 2, “Sleeping When They Want,” pp.29–38; Chapter 3, “Watching What They Want (Screens),” pp.39–62. Ice-cream/lollipop stories are family anecdotes, not controlled experiments; “interoception” is not the author’s term. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [scarcity, forbidden-fruit, desire, disenchantment, diagnostic]
 related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indicator, cangjie-m65-third-space-blast]
 ---
