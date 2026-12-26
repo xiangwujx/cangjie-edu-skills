@@ -2,7 +2,7 @@
 name: cangjie-m123-autonomy-support-five
 description: |
   当你是父母、教师或管理者，想"支持自主"却不知具体怎么做，或担心支持自主等于放任纵容时使用。语言信号：「我想让他自己决定」「管太紧怕反弹，不管又怕失控」「怎么授权又不失控」「支持自主是不是就是不管」。适用于亲子管教、课堂管理、团队授权、健康行为促进；不适用于需要成人承担全部决定权的幼儿或高风险情境。英文触发：autonomy support / autonomy-supportive parenting / self-determination theory management / structure without control。
-source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (Putnam, 1995); 1996 Penguin paperback edition uses subtitle Understanding Self-Motivation. Chinese translation:《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社，2020，ISBN 9787111660231. The three-need SDT framework was developed by Deci and Richard M. Ryan; aspiration categories by Kasser & Ryan (1993/1996); reward meta-analysis by Deci, Koestner & Ryan (1999).
 source_chapter: 第10章「从他人的角度出发：如何促进自主」；4.2支持自主；第九环方法论（第10—11章）；9.2管理场景·自主支持型领导五原则
 tags: [autonomy-support, parenting, management, structure, boundaries]
 related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-informational-reframe, cangjie-m123-motivation-nine-step]
@@ -122,5 +122,11 @@ related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-inform
 ## 审计信息
 
 - **三重验证**：V1 ✓（第10章、4.2支持自主、第九环方法论、9.2管理场景、7.2短句多处佐证）／V2 ✓（可外推到亲子、课堂、团队授权、健康促进等场景）／V3 ✓（"支持自主不等于纵容、设定界限不等于苛责""有效环境=结构+自主"为反直觉判断）
-- **来源文件**：爱德华·L.德西等《内在动机：自主掌控人生的力量》.md
+- **来源文件**：原始蒸馏MD未在资料库定位；原著与外部研究来源见source_book及source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m123专项审计复核
+- 已核对1995年Putnam原著、1996年Penguin平装版副标题，以及2020年中文译本书目信息。需严格区分Deci/Flaste通俗理论阐述、Deci与Ryan共同发展的自我决定理论、Kasser与Ryan的目标内容研究，以及Deci、Koestner、Ryan的1999年奖励元分析。
+- 原始蒸馏MD未在资料库定位；内部节号和逐字引文待核。所有自建流程、清单与迁移案例均须标明为蒸馏者工具，不冒充原著固定程序。
+- 本卡状态为“修改/待核”，不验收通过。
