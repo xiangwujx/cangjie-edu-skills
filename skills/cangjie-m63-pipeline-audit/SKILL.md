@@ -2,8 +2,8 @@
 name: cangjie-m63-pipeline-audit
 description: |
   当你怀疑自己的信息获取"管道"堵了、单一或过期，想诊断来源是否多元、可更新、有过滤时使用。语言信号：「信息源太单一」「订阅了一堆却没更新」「怎么避免被算法喂信息」。适用于信息 diet 审计、团队协作信息流、研报错位、媒体素养；不适用于一次性、低频的知识查询。英文触发：information pipeline / source diversity / filter bubble / information diet / feed audit.
-source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节一「模型二管道」；第三节二「四问·问句三」；第四节二「动作二验管」；第二节一「核心立论其五」
+source_book: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9; first posted on eLearnspace, December 12, 2004.
+source_chapter: Principle 1 (diversity of opinions) and principle 7 (currency), journal pp.7–8; Conclusion, p.9 (“the pipe is more important than the content”). The three-factor audit of diversity, updating, and filtering is distiller-created.
 tags: [pipeline, information-diet, filter-bubble, source-diversity, audit]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-know-where-three-step, cangjie-m63-weak-tie-bridge, cangjie-m63-connectivism-boundary-guard]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-know-where-three-step, ca
 
 ## R — 原文 (Reading)
 
-> 「把学习比作输水：管道的通量、过滤与更新，比此刻桶里有多少水更重要；判断学习系统的标准是'能不能持续拿到新的、对的'。」【转述·推断】（解析文本据论文实践含义与原则4、7重建）
+> 「Siemens在结论中以管道与内容作比，强调当知识快速变化时，能否在需要时接入相关来源很重要。」【转述】“多元—更新—过滤”三问是蒸馏者对多样性、时效性与信息筛选的操作化。
 
 — 据解析文本「第三节 认知迁移建构·模型二管道」「第四节 五项技术动作·验管」，锚点：原则4、原则7、表3-1、表4-2
 
@@ -22,9 +22,9 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-know-where-three-step, ca
 
 "管道比内容更重要"是西蒙斯最具迁移性的判据之一：能否持续获得、筛选、更新，胜过此刻装了多少。管道审计把抽象的"我的信息流健康吗"拆成三个可评估项——多元、更新、过滤。
 
-解析文本给出验管动作：为一个领域列出三个信息源，问"是否多元、是否更新、是否有过滤"。多元指来源不集中在单一平台或立场；更新指信息源本身在换、在刷新；过滤指有机制筛掉噪声而非来者不拒。机制是"通量—过滤—更新"：管道的通量决定获取量，过滤决定纯度，更新决定时效。
+本卡将验管动作整理为多元、更新、过滤三项：多元参照原则1，更新参照原则7，过滤则是本卡补充的信息质量控制要求。三项并非Siemens在论文中命名的管道模型。机制是"通量—过滤—更新"：管道的通量决定获取量，过滤决定纯度，更新决定时效。
 
-它对抗的是"把管道当多订阅"的误读——源越多越好。源多而无过滤等于噪声淹没；源多而不更新等于一潭死水。作者判断：知识半衰期缩短，更新能力比存量更耐用；对成人学习与职业培训尤其有效。
+它对抗的是"把管道当多订阅"的误读——源越多越好。源多而无过滤等于噪声淹没；源多而不更新等于一潭死水。本卡的适用判断是：在知识快速变化的领域，信息源更新能力值得单独审查；在稳定知识或一次性任务中，管道建设未必优于直接掌握内容。
 
 这一工具可迁移到信息饮食审计、团队协作信息流、研究综述的来源结构检查。
 
@@ -94,12 +94,12 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-know-where-three-step, ca
 - 已有高度可靠的封闭信息源（如监管报送系统）。
 - 纯粹的事实记忆目标。
 
-### 作者在书中警告的失败模式
+### 本卡识别的误用风险
 
 - 把管道当"多订阅"：源越多越好，忽略过滤与更新。
 - 把"联通"浪漫化为"网络天然平等"：忽略平台偏见与 gatekeeper。
 
-### 作者的盲点 / 时代局限
+### 原文未覆盖与本卡补充的部分
 
 - "什么算管道通"缺少可操作测量——解析文本列为最弱处之一（建-2）。
 - 数字不平等前提缺席：无设备、带宽、时间者无法维护管道。
@@ -119,6 +119,6 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-know-where-three-step, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节模型二管道、第三节四问问句三、第四节动作二验管、表6-3 J2多处佐证）／V2 ✓（可外推到信息饮食、团队信息流、媒体素养等场景）／V3 ✓（"管道比内容更重要"为反直觉判断，常识重存量）
+- **三重验证**：V1：原文支持多样性、知识更新及管道隐喻；多元—更新—过滤三因素审计为蒸馏者工具。／V2 ✓（可外推到信息饮食、团队信息流、媒体素养等场景）／V3 ✓（"管道比内容更重要"为反直觉判断，常识重存量）
 - **来源文件**：乔治·西蒙斯《连通主义学习理论》SY.md
 - **蒸馏时间**：2026-12-18
