@@ -61,7 +61,7 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-learning-fit-di
 - 「这么多方法到底选哪个 / 纠结选哪种」
 - 「试了两天没效果就换了 / 三分钟热度」
 - 「试错是不是浪费时间 / 怎么验证适合我」
-- 英文：trial a（蒸馏者构造的跨Skill迁移示例，非原著案例）nd match / A/B trial / method selection / two-week observation
+- 英文：trial and match / A/B trial / method selection / two-week observation
 
 ### 与相邻 skill 的区分
 
