@@ -2,7 +2,7 @@
 name: cangjie-m132-metacognition-os
 description: |
   当学习者"学了很多却用不出来"、你能背答案却不知自己懂没懂，或你想提升学习/教学中的自我监控时使用。语言信号：「以为自己懂了」「考完才发现没学会」「怎么知道学生听懂没」「学了不会用」。适用于自我学习审计、元记忆训练、理解监控、教学反馈设计；不适用于纯知识灌输或无需自我调节的机械任务。英文触发：metacognition / metacognitive monitoring / self-regulated learning / illusion of knowing / calibration.
-source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. Prentice Hall. ISBN 0137915756. (Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.)
+source_book: Textbook: Flavell, J. H., Miller, P. H., & Miller, S. A. (2002). Cognitive Development, 4th ed. (Prentice Hall), Chapter 7 “Memory,” especially the “Metamemory” section. Foundational separate article: Flavell, J. H. (1979). “Metacognition and Cognitive Monitoring: A New Area of Cognitive-Developmental Inquiry.” American Psychologist, 34(10), 906–911. The three-part “operating system” model in this Skill is a distiller synthesis, not a named Flavell model. Chinese translation: 邓赐平、刘明译，华东师范大学出版社，2002，ISBN 9787561729663.
 source_chapter: Textbook Chapter 7 “Memory,” especially “Metamemory,” pp.233–274 (section begins around p.261). Foundational separate source: Flavell (1979), “Metacognition and Cognitive Monitoring: A New Area of Cognitive-Developmental Inquiry,” American Psychologist 34(10), 906–911. The three-part operating-system structure is a distiller synthesis, not Flavell's named three-component model.
 tags: [metacognition, monitoring, self-assessment, strategy, calibration]
 related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-indicator-audit, cangjie-m132-developmental-locator, cangjie-m132-theory-change-lens]
@@ -20,11 +20,11 @@ related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-indicator-a
 
 ## I — 方法论骨架 (Interpretation)
 
-元认知是"对认知的认知"，弗拉维尔毕生的研究主线，也是全书的暗线。它包含三元：元记忆（我知道我记得吗？）、理解监控（我读懂了吗？）、策略调节（我该用什么方法？）。它不是某一块知识，而是决定知识能否被提取、迁移与运用的操作系统——学习能力的核心变量不是知识量，而是元认知。
+元认知通常指对自身认知活动的知识与监控。Flavell（1979）是该领域的重要奠基来源；《Cognitive Development》第七章“Memory”中的“Metamemory”部分讨论相关内容。本Skill把元记忆、理解监控和策略调节整理为三个操作面向，是蒸馏者的工作框架，不是Flavell命名的三元模型。“操作系统”是比喻，不表示元认知单独决定学习成效。
 
-机制是"校准"：把主观信心与客观表现对照，暴露"熟悉感＝掌握"的幻觉。它对抗的是学习中最普遍的错觉——把"看过、听懂、能复述"当成"学会"。幼儿高估自己的记忆（乐观偏差），学龄期才逐步校准；成人同样受困于元认知错觉。
+机制是“校准”：把主观信心与实际表现对照，检查熟悉感是否被误当成掌握。不同年龄的元记忆判断会随任务和经验变化；不能把“幼儿普遍高估记忆、学龄期才校准”写成不带任务条件的统一发展规律。
 
-关键边界：元认知的发展是渐进的，且它本身也需要被学习（递归）。可迁移到任何"要让学习真正发生"的场景：自我学习、教学反馈、AI 时代的理解监控——生成式 AI 使答案的流畅性冒充理解的流畅性，元认知危机空前突出。
+关键边界：元认知知识和监控能力会发展，也受任务、语言和领域知识影响；不能把学习困难一概归因于元认知。可迁移到自我学习和AI辅助学习，但“AI答案流畅导致元认知危机”是当代迁移议题，不是2002年教材的原始论断。
 
 ---
 
@@ -36,11 +36,11 @@ related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-indicator-a
 - **结论边界**：原卡中的再认表现及预测—成绩相关关系没有附原始数据、样本和测量记录，相关定量结果已删除，不作为实证证据。
 - **结果**：该例仅演示元认知监控的检查路径，不证明特定学生存在元记忆缺失。
 
-### 案例 2：幼儿记忆判断的校准问题（解析稿理论概括，研究出处待核）
-- **问题**：学习者的主观熟悉感是否足以代表实际记忆表现？
-- **方法论的使用**：比较学习者的预测与实际测验结果，检查信心和表现是否一致。
-- **结论边界**：原卡对"幼儿普遍高估记忆"的概括没有附具体研究、任务和年龄范围，不能作为普遍发展规律。
-- **结果**：保留"信心与表现需要校准"这一方法原则；具体年龄效应待原始研究核验。
+### 案例 2：信心—表现校准（蒸馏者构造示例）
+- **问题**：学习者觉得自己“肯定记住了”，实际回忆却不稳定。
+- **方法论的使用**：先记录信心预测，再进行延迟回忆或迁移任务，比较预测与结果。
+- **结论边界**：这是演示校准方法的构造案例，不提供儿童年龄常模，也不代表Flavell原著实验。
+- **结果**：把“我觉得会了”转成可检查的预测。
 
 ---
 
