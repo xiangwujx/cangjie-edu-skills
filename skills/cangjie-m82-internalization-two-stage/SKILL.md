@@ -3,7 +3,7 @@ name: cangjie-m82-internalization-two-stage
 description: |
   当学生/学员"有人带着就会、自己就废"，或你想把"会说"变成"会想"、把外部要求变成自我调节时使用。语言信号：「有人陪着才会」「一放手就不行」「怎么让他自己会想」。适用于课堂提问、师徒带训、协作设计、自我调节能力培养；不适用于只需一次性演示的操作流程。英文触发：internalization / two-stage development / interpsychological to intrapsychological / self-regulation.
 source_book: *Mind in Society: The Development of Higher Psychological Processes*（L. S. Vygotsky；Michael Cole、Vera John-Steiner、Sylvia Scribner、Ellen Souberman编；Harvard University Press, 1978, xi+159 pp., ISBN 9780674576292）；中文《社会中的心智：高级心理过程的发展》，麻彦坤译，北京师范大学出版社2018年版，203页，ISBN 9787303212866。该书为编者选编与组织的论文选集，不是维果茨基按单一书稿写成的完整专著。
-source_chapter: 第4章「高级心理机能的内化」；第二节「总纲与学术坐标」第3条；第三节「模型二/迁移二/迁移五」；第五节「命题网络·发-3」；第六节 J3、误用表；附录B「两次登台」
+source_chapter: 第4章「高级心理机能的内化」；解析稿原始文件名写作“社会中的心理 LY.md”，与正式中文书名“社会中的心智”不一致，原文件未在Library定位；第二节「总纲与学术坐标」第3条；第三节「模型二/迁移二/迁移五」；第五节「命题网络·发-3」；第六节 J3、误用表；附录B「两次登台」
 tags: [internalization, two-stage, collaboration, self-regulation, teaching-sequence]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-mediation-triangle, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-boundary-guard]
 ---
