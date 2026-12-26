@@ -2,7 +2,7 @@
 name: cangjie-m122-zone-mode-form
 description: |
   当你想把抽象的社会影响/文化要求追溯到身体层面的具体节律（吃、睡、排、走、试），看照护方式如何塑形自我时使用。语言信号：「文化怎么进入一个人」「身体和行为有什么关系」「早期照护影响什么」「怎么做才有节律」。适用于儿童活动与研学设计、育儿与照护、教育动线设计、理解"社会化"的具体机制；不适用于纯观念层面的讨论或与身体无关的流程。英文触发：zones modes modalities / body to social / Erikson psychosexual modes / care patterns.
-source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_book: Erik H. Erikson, Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese translation:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records commonly list 440 pp.; verify against the physical copy). A distinct 1992 Chinese compilation by 罗一静等，学林出版社，ISBN 9787805107011，290 pp., has a selective contents and must not be treated as the complete 2018 translation. Related but separate work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968).
 source_chapter: 2018 Chinese edition, Chapter 2 “幼儿性欲理论” (contents listing pp.38–89); “区域、模式和形式” p.51; “生殖模式和空间形态” p.76. The English concepts are zones, organ modes, and social modalities; they are not a simple one-to-one causal chain.
 tags: [body, zones, modes, care, rhythm, mechanism]
 related_skills: [cangjie-m122-configuration-comparison, cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, cangjie-m122-read-situation-four-questions]
@@ -124,3 +124,9 @@ Erikson把Freud的口腔、肛门和生殖等身体区域（zones），与器官
 - **三重验证**：V1 ✓（第二章、第二节技术枢纽、第三节模型二、第四节动作二多处佐证）／V2 ✓（可外推到研学设计、育儿照护等解析者重建的场景）／V3 ✓（区分身体区域、器官模式和社会心理形式，有助于避免把不同理论层级混为一谈）
 - **来源文件**：爱利克·埃里克森《童年与社会》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m122专项审计复核
+- 1963年英文第二版（修订增补版）445页、2018年中文译本与1992年罗一静等编译本已作版本区分；1992年本为290页选译/编译，不能与2018年译本混用章节和页码。
+- 原始蒸馏文件LY.md未在资料库定位；本轮以1963年英文版目录、馆藏书目和2018年中文目录信息复核。个别操作流程与案例属于蒸馏者工具，不得冒充Erikson原著命名方法。
+- 本卡状态为“修改/待核”，不验收通过。
