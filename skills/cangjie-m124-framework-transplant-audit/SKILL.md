@@ -2,15 +2,15 @@
 name: cangjie-m124-framework-transplant-audit
 description: |
   当你把一个外来理论框架（如西方的三分法、模型、分类）移植到本地语境，想审计它哪些地方严丝合缝、哪些地方机械失真时使用。语言信号：「这套理论适合我们吗」「照搬会不会水土不服」「框架很整齐但不对劲」「本土化怎么改」。适用于跨文化理论移植、框架本地化、借鉴他人模型、学术概念旅行分析；不适用于框架本身尚未理解或只需直接套用的场景。英文触发：framework transplant / concept travel / local adaptation audit / 康德三分法中国化。
-source_book: 《论教育之宗旨》 王国维
-source_chapter: 第1节思想线·康德三分法移植；第2节总纲·概念旅行；第7节前提审计与时代边界；第8节对读三·席勒
+source_book: Wang Guowei, “论教育之宗旨” (published in《教育世界》第56号, August 1903; short essay, not a monograph). Primary text: Tsinghua University archival transcription. Important source-genealogy correction: Xu Jun (2023), “德智体美劳五育并举正源,”《现代教育论丛》(5):5–20, argues that the “完全之人物” and body/mind plus know-feel-will framework were assembled from earlier Japanese educational texts, including works associated with Makise Goichiro and Tachibana Sen Saburo. Do not attribute the whole framework to Kant's three Critiques. Wang's explicit mapping of true/good/beautiful to intellect/feeling/will is his textual construction; it is not an established psychological measurement model.
+source_chapter: Original essay structure only: opening definition of “完全之人物”; sections “一、智育,” “二、德育,” “三、美育”; concluding paragraph on the interweaving of 知、情、意 and bodily training. The numbered sections used elsewhere in this Skill are distillation-manuscript anchors, not original essay chapter numbers.
 tags: [framework-transplant, concept-travel, localization, critique]
 related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-development-harmony-balance, cangjie-m124-five-step-purpose-design]
 ---
 
 # 框架移植审计：康德三层楼，移植到中国会不会歪？
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 「这个定调的三分法大厦是精密的移植工程：康德的三大批判结构被翻译为教育学的楼层图……同样是'发达且调和'，席勒面对现代性的分裂，王国维面对科举废除后的人格真空——同一德国药方，两个民族病情。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-development
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著来源谱系与蒸馏者移植审计
 
 ### 案例 1：康德三大批判的教育学翻译（第1节、第2节）
 - **问题**：如何为中国教育立一个人格理想框架？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-development
 - 只需直接套用成熟框架、不涉及本地化。
 - 需要快速决策、无暇做批判性审计的场景。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 机械移植——把分析工具当心理事实（三分是分析工具不是心理事实）。
 - 对应教条化——真专属知、善专属意的纯净对应被审美中的真、道德中的知打破。
 - 忽略历史与社会——对制度与权力零抵抗力，是四个前提的共同盲区。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究批评（蒸馏者判断）
 
 - 王国维自己未言明楼层图是分析工具还是存在论事实（第3节）。
 - 他对曾经发生的移植（康德→中国）做了实践，但未形成可复用的审计方法论——本 skill 是从其裂缝中【转述·推断】提炼的。
