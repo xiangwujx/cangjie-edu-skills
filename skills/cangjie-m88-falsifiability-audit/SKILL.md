@@ -2,7 +2,7 @@
 name: cangjie-m88-falsifiability-audit
 description: |
   当你看到一条广为流传的科学口号、金句或"某某证明了某某"，想核验它是否为原话、是否被过度简化或误读时使用。语言信号：「这句话真是他说的吗」「这不是被证明了吗」「一起放电一起连接」「这个说法靠谱吗」。适用于科普核验、引用审校、理论评估、识别伪科学口号；不适用于需要直接采用已核验结论的常规场景。英文触发：falsifiability / misquote audit / fire together wire together myth / claim verification.
-source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
+source_book: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory* (New York: John Wiley & Sons, 1949, 335 pp.); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 合规说明「纠偏」；6.3「原文金句·逐字核验」；7.5「纠偏·常见误读三则」；7.1「理论局限与时代边界」
 tags: [falsifiability, verification, misquote, myth-busting, rigor]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construction, cangjie-m88-perceptual-learning-window, cangjie-m88-dual-trace-memory]
