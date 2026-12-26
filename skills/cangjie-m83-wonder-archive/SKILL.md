@@ -2,8 +2,8 @@
 name: cangjie-m83-wonder-archive
 description: |
   当你想长期保护孩子（或自己）的惊奇与提问勇气，把转瞬即逝的哲学问句留下来，或想营造一个"先追问后回答"的家庭/班级发问环境时使用。语言信号：「怎么保护孩子的好奇心」「这些童言童语想记下来」「家里没人认真听他问」「读完就忘了可惜」。适用于亲子记录、班级"问题时光"、研学留"未济之问"、自我惊奇回访；不适用于只重结论、不重过程的应试记录。英文触发：preservation of wonder / question archive / protect curiosity / wonder journal.
-source_book: 《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）
-source_chapter: 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」
+source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+source_chapter: 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [wonder, question-archive, environment, curiosity, preservation]
 related_skills: [cangjie-m83-five-six-window, cangjie-m83-invitation-detector, cangjie-m83-playmate-cultivation]
 ---
@@ -55,7 +55,7 @@ related_skills: [cangjie-m83-five-six-window, cangjie-m83-invitation-detector, c
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m83-five-six-window` 的区别：窗口模型解释发问为何衰退，本 skill 提供延长与保存的具体操作。
+- 本卡聚焦问题记录与持续探究，不依赖未经核实的年龄窗口或发问衰退模型。
 - 与 `cangjie-m83-playmate-cultivation` 的区别：玩伴修养是成人自身能力的提升，本 skill 是外部档案与环境的制度设计。
 
 ---
