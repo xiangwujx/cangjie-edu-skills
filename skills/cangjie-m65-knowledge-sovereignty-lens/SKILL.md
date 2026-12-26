@@ -34,13 +34,13 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 - **问题**：为何外部讲解、规则、奖惩无法让孩子"真正理解"？
 - **方法论的使用**：把学习界定为个体内部建构的主权行为，外部反馈必要但动能须在内。
 - **结论**：强制灌输不能保证理解；应提供可检验的解释与材料，守护学习者自主建构的条件。
-- **结果**：全书方法论从"技术清单"升维为"应用认识论"。
+- **结果**：这是解析者对全书的理论归纳，不是作者自称的学科定位。
 
 ### 示例 2：屏幕自由——作者的家庭轶事（增补一·案例5）
 - **问题**：设限是否真能让孩子学会自律？
 - **方法论的使用**：不对屏幕设限时，先给予主权，观察理解是否真实发生。
-- **结论**：只有主权能检验理解；强制时间表永远提供不了这个信息。
-- **结果**：孩子在初期尽情使用后，出现主动放下、转向其他活动的时刻。
+- **结论**：自愿行为可以提供理解线索；强制时间表本身不能证明理解已经发生。
+- **结果**：作者报告孩子在初期大量使用后，后来出现主动转向其他活动的时刻；这是家庭观察，不是控制实验。
 
 ---
 
@@ -64,7 +64,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m65-voluntary-indicator` 的区别：本透镜是"理解不可灌输"的世界观；自愿性指示器是"理解是否发生"的检验工具，前者定姿态、后者做测量。
-- 与 `cangjie-m65-win-win-solver` 的区别：透镜回答"为什么不能灌输"，八步法回答"那冲突时具体怎么做"。
+- 与 `cangjie-m65-win-win-solver` 的区别：透镜提供认识论立场，八检查点提供冲突处理的蒸馏者流程。
 
 ---
 
@@ -109,7 +109,7 @@ related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, ca
 
 ## 相关 skills
 
-- composes-with: `cangjie-m65-win-win-solver`（透镜定姿态，八步法给流程）
+- composes-with: `cangjie-m65-win-win-solver`（透镜定姿态，八检查点给操作参考）
 - audited-by: `cangjie-m65-voluntary-indicator`（用自愿性检验理解是否发生）
 - contrasts-with: `cangjie-m65-rule-reflexivity-audit`（透镜立建构论，审查揭规则之害）
 
