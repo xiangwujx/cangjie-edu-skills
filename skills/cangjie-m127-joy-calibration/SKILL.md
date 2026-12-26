@@ -2,8 +2,8 @@
 name: cangjie-m127-joy-calibration
 description: |
   当你设计一节课、一个活动、一次会议或一段亲子时光，想判断它是否真的有效、而不是"上完了就算"时使用。语言信号：「孩子是熬到结束还是盼着明天」「怎么让活动有吸引力」「兴致最高时收尾」「上完都没感觉」。适用于课程与活动设计、团队会议、家庭教育、研学营设计；不适用于纯安全演练或必须完成的苦役式任务，也不把快乐等同放纵或轻松。英文触发：joy as signal / end at peak interest / look forward to tomorrow / delight calibration.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 2.2「理论革新·快乐学校范式」；4.2「快乐学校（The School of Joy）」；6「心灵教育九步闭环·第三步快乐设计」；9.1「快乐校准器」；7.2「核心短句·在兴致最高处结束」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “School of Joy” and “The first year—studying the children” (pp.1–30); Part Two “Give children the joy of success in study” (pp.195–211). The “end while interest is high” rule is a distiller’s heuristic, not a verified direct quotation.
 tags: [joy, engagement, activity-design, motivation, calibration]
 related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-five-education-lens, cangjie-m127-study-the-child]
 ---
@@ -121,3 +121,9 @@ related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-five-education-len
 - **三重验证**：V1 ✓（2.2快乐学校范式、4.2快乐学校边界、六第三步、7.2短句、9.1快乐校准器多处佐证）／V2 ✓（可外推到会议、团建、研学等书中未明说场景）／V3 ✓（"快乐是教育有效的第一信号""在兴致最高处结束"为反直觉判断）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
