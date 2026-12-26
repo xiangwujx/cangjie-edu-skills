@@ -2,19 +2,19 @@
 name: cangjie-m132-paradigm-selector
 description: |
   当你面对一个认知/学习现象，多个理论各执一词（容量不足？文化缺位？朴素理论顽固？成熟未到？），想选对解释框架再决定对策时使用。语言信号：「这到底该怎么解释」「是哪个理论说得对」「用什么角度看」「归因决定怎么做」。适用于学习困难归因、教学方案选择、研究视角抉择、多理论整合判断；不适用于需要单一执行流程的场景。英文触发：paradigm selector / six perspectives / which framework explains / diagnosis before intervention / theoretical pluralism.
-source_book: 《认知发展》 约翰·H·弗拉维尔、帕特丽夏·H·米勒
-source_chapter: 1.3范式定位；2.2理论革新·六大范式；4.2核心概念精释·六大范式；9.1六个终身可用思维模型·范式选择器；六·第二步范式定释
+source_book: Flavell, J. H., Miller, P. H., & Miller, S. A. (4th ed.). Cognitive Development. Prentice Hall. ISBN 0137915756.（书目目录常记2002；部分销售目录列2001，引用时以所用实物版权页为准。）
+source_chapter: 以下均为蒸馏稿锚点，不是教材章节/页码：1.3范式定位；2.2理论革新·六大范式；4.2核心概念精释·六大范式；9.1范式选择器；六·第二步范式定释。教材原文页码尚未逐项核验。
 tags: [paradigm, six-perspectives, explanation, theory-selection, pluralism]
 related_skills: [cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-theory-change-lens, cangjie-m132-constraints-three-factors, cangjie-m132-developmental-locator]
 ---
 
 # 范式选择器：诊断即范式选择，归因决定处方
 
-## R — 原文 (Reading)
+## R — 核心表述（蒸馏者概括，非作者原文）
 
-> 「范式整合≠范式混用——每个范式有其解释疆域；成熟的读者问'这个现象归谁解释'，而非'哪个范式赢'。」【原文·短句】
+> 「范式整合不等于范式混用；每个范式有其解释疆域。」
 
-— 据解析文本「4.2 核心概念精释·六大范式」与「9.1 范式选择器」【原文·短句】，锚点：1.3范式定位、2.2理论革新、六·第二步范式定释
+— 此句是蒸馏稿对多范式关系的概括，不是已核实的Flavell逐字引文；原著对应页码待核。
 
 ---
 
