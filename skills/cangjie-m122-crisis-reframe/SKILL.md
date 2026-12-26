@@ -2,7 +2,7 @@
 name: cangjie-m122-crisis-reframe
 description: |
   当你想把一个孩子/学生/员工的"问题行为"或一次"崩溃"重新看成必须作出选择的成长关口，而不是贴病理标签时使用。语言信号：「他是不是有问题」「这孩子坏了」「怎么纠正他」「这是叛逆还是病」。适用于青少年工作、教育辅导、心理咨询入门、组织中的成长危机理解；不适用于需要临床诊断或安全处置的真实危机。英文触发：crisis as turning point / developmental crisis / not pathology / Erikson crisis.
-source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_book: Erik H. Erikson, Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese translation:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records commonly list 440 pp.; verify against the physical copy). A distinct 1992 Chinese compilation by 罗一静等，学林出版社，ISBN 9787805107011，290 pp., has a selective contents and must not be treated as the complete 2018 translation. Related but separate work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968).
 source_chapter: 2018 Chinese edition, Chapter 1 “病史的相关性和相对性” (contents listing p.27) and Chapter 7 “人类发展的八个阶段” (p.227 onward). The Sam and Marine cases are distinct clinical histories, not the same symptom repeated in two subjects.
 tags: [crisis, turning-point, development, reframing, strength, vulnerability]
 related_skills: [cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, cangjie-m122-identity-seam, cangjie-m122-read-situation-four-questions]
@@ -124,3 +124,9 @@ Erikson把“危机”从单纯病理标签扩展为发展转折点：个体在�
 - **三重验证**：V1 ✓（第一章山姆/陆战队员、第六节金句、第七章、第三节模型一多处佐证）／V2 ✓（可外推到青少年工作、组织成长等书中提示的场景）／V3 ✓（"危机是转折点不是灾难""陪过关口而非纠错"为反直觉判断）
 - **来源文件**：爱利克·埃里克森《童年与社会》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m122专项审计复核
+- 1963年英文第二版（修订增补版）445页、2018年中文译本与1992年罗一静等编译本已作版本区分；1992年本为290页选译/编译，不能与2018年译本混用章节和页码。
+- 原始蒸馏文件LY.md未在资料库定位；本轮以1963年英文版目录、馆藏书目和2018年中文目录信息复核。个别操作流程与案例属于蒸馏者工具，不得冒充Erikson原著命名方法。
+- 本卡状态为“修改/待核”，不验收通过。
