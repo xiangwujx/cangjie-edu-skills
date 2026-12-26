@@ -63,7 +63,7 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-teacher-withdra
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m125-environment-mismatch-diagnosis` 的区别：本 skill 是完整的八步决策流程，环境错配诊断只是其中第3步的专项工具。
+- 本Skill本身包含环境条件检查，但八步流程是蒸馏者综合模型，不再依赖独立的“环境错配诊断”卡。
 - 与 `cangjie-m125-teacher-withdrawal` 的区别：教师退隐聚焦第5步"最小干预"的时机技艺；本 skill 覆盖从观察到迭代的全周期。
 
 ---
@@ -114,7 +114,7 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-teacher-withdra
 
 ## 相关 skills
 
-- part-of: `cangjie-m125-environment-mismatch-diagnosis`（第3步的专项诊断工具）
+
 - composes-with: `cangjie-m125-prepared-environment`（第4步的环境重构技术）
 - composes-with: `cangjie-m125-teacher-withdrawal`（第5步的最小干预技艺）
 - audited-by: `cangjie-m125-control-of-error`（第6步用行为证据验证）
