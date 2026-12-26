@@ -2,19 +2,19 @@
 name: cangjie-m137-educative-teaching
 description: |
   当你要检查一门课、一次培训或任何"教学"是否在传递价值、是否需要为价值后果负责，或想落实"课程育人/课程思政"时使用。语言信号：「只教技巧行不行」「知识是中立的吗」「这门课在塑造什么样的人」「课程思政怎么落到专业课上」。适用于课程育人设计、价值观教育、教师反思、培训内容审查；不适用于纯工具性技能演示的即时操作说明。英文触发：educative teaching / value-laden instruction / curriculum moral education / teaching is never neutral.
-source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 7.2核心短句（教育性教学）；3.1案例分析（压力测试）；4.2核心概念释义；7.3案例分析（课程思政）
+source_book: Herbart, Johann Friedrich. Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet. Göttingen: Johann Friedrich Röwer, 1806. First edition, X + 482 pp. Primary digital witness used for this audit: ETH-Bibliothek Zürich, Rar 38744, e-rara DOI 10.3931/e-rara-88018. The 1806 copies show pagination variants; all page numbers in a Skill must name the exact scanned witness and must not be mixed with later reprints or modern editions.
+source_chapter: 1806 edition, Introduction, printed p.17: “keinen Begriff zu haben von Erziehung ohne Unterricht ... keinen Unterricht anerkenne, der nicht erzieht.” Compare Book I, Chapter I “Regierung der Kinder,” Book II, Chapter IV “Unterricht,” and Book III, Chapter V “Zucht” to preserve the distinction between government, instruction and discipline.
 tags: [educative-teaching, values, moral-education, curriculum, responsibility]
 related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-interest-diagnosis]
 ---
 
 # 教育性教学：不存在"无教育的教学"，故须为价值后果负责
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
-> 「我想不到有任何无教学的教育，正如反过来，我不承认有任何无教育的教学。」【原文】
+> 「我想不到有任何无教学的教育，正如反过来，我不承认有任何无教育的教学。」【原文转述】
 
-— 据解析文本「7.2 十条核心短句」与「4.2 教育性教学释义」【原文】，锚点：7.2短句2、4.2教育性教学边界、3.1案例1、7.1论点2、7.3案例
+— 据解析文本「7.2 十条核心短句」与「4.2 教育性教学释义」【原文转述】，锚点：7.2短句2、4.2教育性教学边界、3.1案例1、7.1论点2、7.3案例
 
 ---
 
