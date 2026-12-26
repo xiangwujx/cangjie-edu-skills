@@ -2,7 +2,7 @@
 name: cangjie-m110-driver-culture-handover
 description: |
   当学生总是被动听讲、缺乏自主性，或你想把学习的责任从教师移交给学生、教其"学会学习"时使用。语言信号：「怎么让学生主动学」「总是被动听讲」「怎么学会学习」「一放手就学不好」。适用于自主学习设计、翻转课堂、自我学习管理、家庭教育；不适用于零基础阶段（需乘客式脚手架）。英文触发：driver vs passenger culture / self-regulated learning / learn how to learn / autonomy.
-source_book: 《为未知而教，为未来而学》 戴维·珀金斯
+source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
 source_chapter: 4.2「驾驶员文化（Driver Culture）」；六「第八步·驾驶员移交」；9.1「驾驶员移交律」；7.1论点七
 tags: [driver-culture, autonomy, self-regulated-learning, learn-to-learn, handover]
 related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-steps, cangjie-m110-understanding-performance]
