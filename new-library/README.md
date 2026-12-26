@@ -9,7 +9,7 @@
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
 - 当前蒸馏：已建立 27 个新 Skill 文件。数量由原著中可独立识别的方法单元决定，不设固定数量，也不以旧 Skills 数量为目标。
-- 当前状态：首轮蒸馏稿已写入 GitHub；仍需整书覆盖核对、来源页码核对、Skill 间边界检查和文件验收后，才计入完成书数。
+- 当前状态：27/27 个候选 Skill 已完成首轮逐项回读与内容核验；若干跨项边界已收敛。整书覆盖、原著页码与主张逐项复核、文件及索引最终验收仍在进行，尚不计入完成书数。
 
 ## 目录
 
