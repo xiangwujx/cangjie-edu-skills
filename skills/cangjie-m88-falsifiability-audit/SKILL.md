@@ -2,7 +2,7 @@
 name: cangjie-m88-falsifiability-audit
 description: |
   当你看到一条广为流传的科学口号、金句或"某某证明了某某"，想核验它是否为原话、是否被过度简化或误读时使用。语言信号：「这句话真是他说的吗」「这不是被证明了吗」「一起放电一起连接」「这个说法靠谱吗」。适用于科普核验、引用审校、理论评估、识别伪科学口号；不适用于需要直接采用已核验结论的常规场景。英文触发：falsifiability / misquote audit / fire together wire together myth / claim verification.
-source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
+source_book: Donald O. Hebb, The Organization of Behavior: A Neuropsychological Theory (1949, John Wiley & Sons); Chinese translation/edition used by the distillation has not been pinned
 source_chapter: 合规说明「纠偏」；6.3「原文金句·逐字核验」；7.5「纠偏·常见误读三则」；7.1「理论局限与时代边界」
 tags: [falsifiability, verification, misquote, myth-busting, rigor]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construction, cangjie-m88-perceptual-learning-window, cangjie-m88-dual-trace-memory]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construc
 
 # 可证伪审计：区分原典精确表述与流行口号
 
-## R — 原文 (Reading)
+## R — 来源锚点与文本状态 (Reading)
+
+**版本状态：**理论底本为Hebb, *The Organization of Behavior: A Neuropsychological Theory*（1949，John Wiley & Sons）。本组尚未确认所用中文译本/翻译稿版本，原始蒸馏MD未在Library定位。解析稿中的“2.2、3.1、3.3、4.1—4.3、5.3、6.1、6.3、7.5、8.3”等均为蒸馏稿内部编号，不是原著章节编号；原著引文须以1949英文版页码逐条核验。
 
 > 「'一起放电一起连接'是赫布名言——错，这是 Shatz 1992 年的口号；赫布原文强调'参与激发'，因果时序在其内。」【原文·短句·纠偏】
 
@@ -20,17 +22,19 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construc
 
 ## I — 方法论骨架 (Interpretation)
 
-这本解析对赫布理论做了一件极有价值的事：把"赫布真正说了什么"与"流传的赫布口号"严格分开。最著名的一例——"Neurons that fire together wire together（一起放电一起连接）"——经多源核实是 Shatz 1992 年创造的口号，并非赫布原话；赫布原文写的是"参与激发（takes part in firing）"，因果时序暗含其中，反而比口号更严谨。
+这本解析对赫布理论做了一件极有价值的事：把"赫布真正说了什么"与"流传的赫布口号"严格分开。最著名的一例——"Neurons that fire together wire together（一起放电一起连接）"——常被归于Carla Shatz在1992年前后的表述/传播，但具体首创出处仍需核对原始文献，不能仅凭二手引述断言“创造”，并非赫布原话；Hebb原文强调突触前细胞反复或持续参与激发突触后细胞，并伴随效率变化；应按完整句子解释，不能将其简化成纯时间共现，反而比口号更严谨。
 
 机制是**逐字核验 + 溯源锚点 + 识别误读**：金句精确到页码锚点（第4章 pp.61–66、p.62、p.63、p.70），每条标注核验状态；对伪句、误读、过度简化逐一纠偏。它对抗的是"流行即真"的错觉——最响亮的口号往往是对原理论最不精确的改写。
 
-书中还给出另两类误读：误读二"赫布证明学习发生在突触"——他只提出可检验假设，验证迟至 LTP（1973）；误读三把"智力 A/B"实证化为"A=遗传、B=环境"——Jensen 式借刀，A 从来不可直接测量。加上对理论本身局限的审计（只增强不减弱、动机章最弱），构成一套完整的"可证伪 + 溯源"思维纪律。
+书中还给出另两类误读：误读二“Hebb已证明学习完全发生在突触”——Hebb提出可检验的突触假设；Bliss与Lømo 1973年的LTP研究提供了相关突触可塑性证据，但不是对Hebb全部理论的直接证明；误读三把"智力 A/B"实证化为"A=遗传、B=环境"——Jensen 式借刀，A 从来不可直接测量。加上对理论本身局限的审计（只增强不减弱、动机章最弱），构成一套完整的"可证伪 + 溯源"思维纪律。
 
 此技术可迁移到科普写作、引用审校、学术诚信、信息时代辨别伪科学口号——凡需回答"这话到底是谁说的、准不准确"的场景。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**拉什利、先天白内障和神经生理研究等须按原著与独立文献分别标注；间隔复习、睡眠安排、教学编排和五步理论建构等是解析稿迁移或后续研究，不是Hebb在1949年书中验证的教学案例。
 
 ### 案例 1："一起放电一起连接"的溯源纠偏（6.3 金句5 / 7.5 误读一）
 - **问题**：这句被无数人当作赫布名言，是真的吗？
@@ -96,13 +100,13 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construc
 - 纯创作/隐喻语境，口号本就不追求精确。
 - 把"未证实"错当"已证伪"——两者不同。
 
-### 作者在书中警告的失败模式
+### 理论边界与误用风险（解析稿归纳）
 
 - 把口号当原话——抹掉原文的因果精度（7.5误读一）。
 - 把"提出假设"当"已证明"——忽略验证的历史时差（7.5误读二）。
 - 把分析性区分当实证测量——Jensen 式偷换（7.5误读三）。
 
-### 作者的盲点 / 时代局限
+### 后续研究与蒸馏者评注（非作者自述）
 
 - 核验依赖原典与学术史资料的可得性，普通用户未必能获取。
 - 对"灵魂/语义"等不可操作化概念的核验力有限。
@@ -122,6 +126,7 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construc
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（合规说明纠偏、6.3金句核验、7.5三则误读、7.1/7.3多处佐证）／V2 ✓（可外推到科普核验、引用审校、辟谣等书中未明说场景）／V3 ✓（"最响亮的口号是最不精确的改写""提出假设≠已证明"为反直觉判断）
+- **审计状态**：英文原著书目已核；实际中文底本、原始蒸馏MD及逐页引文核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（合规说明纠偏、6.3金句核验、7.5三则误读、7.1/7.3多处佐证）／V2 ✓（可外推到科普核验、引用审校、辟谣等书中未明说场景）／V3 ✓（"最响亮的口号是最不精确的改写""提出假设≠已证明"为反直觉判断）
 - **来源文件**：唐纳德·奥尔丁·赫布《行为的组织》Y.md
 - **蒸馏时间**：2026-12-18
