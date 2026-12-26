@@ -8,13 +8,13 @@ tags: [taxonomy, cognitive-domain, hierarchy, objective-design, higher-order-thi
 related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-verb-level-diagnosis, cangjie-m117-taxonomy-humility]
 ---
 
-# 认知六层级：把目标排成由简入繁的思维阶梯
+# 认知目标六类：分类学习结果，不等同于固定发展阶梯
 
 ## R — 原文 (Reading)
 
 > 1956年Handbook I将认知领域教育目标分为知识、领会、应用、分析、综合、评价六类。【原著分类结构的概述；不是对三领域作者归属或普遍学习规律的引文】
 
-— 据解析文本「第6节 核心观点与金句·核心论点1/2/5」与「第2节 总纲与学术坐标」【原文·短句】，锚点：第5节五步流程·③归层级、知识章/领会章/应用章/分析章/综合章/评价章
+— 依据Bloom等（1956）Handbook I认知领域六类结构概括；当前技能所列蒸馏稿章节号与中文术语待原文件定位后核验。
 
 ---
 
@@ -98,9 +98,9 @@ related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribut
 - 把层级当"布鲁姆金字塔"固定顺序使用——层级顺序的学科间不稳定，分析与综合未必有序。
 - 把知识简单等同"最低级行为"——知识实为理解的对象，其地位在 2001 修订中被重估。
 
-### 作者的盲点 / 时代局限
+### 框架的局限与适用边界
 
-- 层级假设（低阶为高阶之基）的经验验证留待后世，本身较薄弱。
+- 分类类别的复杂度排序不能直接等同于普遍心理发展顺序；具体任务的层级判定仍依赖内容、情境与判断规则。
 - 行为化目标对教育整体性有切割风险（艾斯纳的表现性目标批判）。
 
 ### 容易混淆的邻近方法论
@@ -120,7 +120,7 @@ related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribut
 ## 审计信息
 
 - **来源核验状态**：原始蒸馏MD未在资料库定位；当前复核依据现存Skill文本与可核对的书目/后续研究资料。V1原文页码核验未完成，不能以Skill自述的章节锚点自证；本卡状态为“修改/待核”，不验收通过。
-- **来源文件**：本杰明·塞缪尔·布卢姆《教育目标分类学》@.md
+- **来源文件**：原始蒸馏MD尚未定位；原著书目分别见本卡source_book字段
 - **蒸馏时间**：2026-12-18
 
 
