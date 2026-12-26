@@ -2,8 +2,8 @@
 name: cangjie-m93-self-political-lens
 description: |
   当你写完一段自我反思却发现它只是私人抒情，或想把"我的经历"升级为"谁的经验被代表、被排除"的结构分析时使用。语言信号：「这只是我个人的感受吗」「怎么避免写成自恋」「性别/阶层在里头起了什么作用」「谁的声音被排除了」。适用于性别与课堂研究、组织诊断、课程选择分析、教育叙事的政治维度补强；不适用于纯技术流程复盘或无权力关系的私人日记。英文触发：self is political / positionality / gender and curriculum / whose experience counts.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 1980—90年代性别与政治诸篇；第二节论9；第三节M3与表3-2；第六节J8/J9；第七节；第五节表5-3
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); 中文工作译名《自传、政治与性》，不得将“Sexuality”直接窄化为“性别”
+source_chapter: 1980—90年代关于性／性主体性与政治的论文（具体篇目待核）；第二节论9；第三节M3与表3-2；第六节J8/J9；第七节；第五节表5-3
 tags: [political, gender, positionality, self-study, structure]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewriting, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute]
 ---
@@ -32,7 +32,7 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：性别与课堂（第三节表3-2）
+### 案例 1：性／性别议题与课堂（第三节表3-2；具体论文归属待核）
 - **问题**：课堂互动中的性别期待如何运作？
 - **方法论的使用**：用 M3 追问"为什么女生更常沉默"，把个人沉默接回性别期待与制度安排（第四节表4-1第6步"接政治"）。
 - **结论**：性别是课程的一部分，不是附加题（第六节J9）。
