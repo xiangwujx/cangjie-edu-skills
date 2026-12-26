@@ -3,7 +3,7 @@ name: cangjie-m65-win-win-solver
 description: |
   当你陷入"要么管、要么放"的冲突僵局，想把"孩子/下属的问题"重述为共同解题并找到双赢方案时使用。语言信号：「怎么办都不对」「不管不行管也不行」「怎么让他配合」「反正说不通」。适用于亲子冲突、团队协作、职场管理、产品设计中的控制难题；不适用于需即时安全干预或一次性无争议执行。英文触发：win-win conflict resolution / sovereign problem solving / stop enforcing / collaborative problem solving.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 5, “Parenting Without Rules,” pp.87–98. The author describes a four-step problem-solving process and explicitly rejects a fixed algorithm; the eight-step workflow here is a distiller expansion.
+source_chapter: Chapter 5, “Parenting Without Rules,” pp.87–98. The author describes a four-step problem-solving process and explicitly rejects a fixed algorithm; the accessible PDF names three numbered steps while referring to a four-step process. The eight-step workflow here is a distiller expansion.
 tags: [conflict-resolution, collaboration, workflow, win-win, problem-solving]
 related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-legitimacy, cangjie-m65-third-space-blast]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-leg
 
 ## I — 方法论骨架 (Interpretation)
 
-作者第5章介绍四步问题解决思路，并提醒不存在固定算法。本卡把其思路扩展为八个检查点：悬置强制反应、共同界定问题、理解各方理由、扩展方案、检查自愿性、小步测试、处理暂时无解、复盘。八点不是作者提出的八步算法。它把"如何让孩子服从"改写为"我们如何共同解决一个问题"。
+作者第5章称其为四步问题解决过程并提醒不存在固定算法；可访问PDF文本中只清楚标出三个编号步骤，第四步的独立编号尚不明确。本卡把其思路扩展为八个检查点：悬置强制反应、共同界定问题、理解各方理由、扩展方案、检查自愿性、小步测试、处理暂时无解、复盘。八点不是作者提出的八步算法。它把"如何让孩子服从"改写为"我们如何共同解决一个问题"。
 
 机制是"先冻结、再重述、后爆破、再迭代"：冲突出现时先冻结规则与惩罚反应，防止关系伤害扩大；把"孩子的问题"重述为"父母与孩子共同面对的问题"；把孩子的理由当同权候选解释；明确拒绝"管制/放任"二选一，强制生成第三选项；方案须嵌入自愿退出权；接受失败并把暴露的约束当下一轮信息；找不到双赢解时由管理者承担解题失败责任；最后把单次解题沉淀为家庭/团队的认知资产。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-leg
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与蒸馏者迁移示例
 
 ### 示例 1：站着换尿布（作者家庭案例）
 - **问题**：孩子抗拒躺着换尿布，形成僵局。
@@ -118,6 +118,6 @@ related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-leg
 
 ## 审计信息
 
-- **三重验证**：V1：原书第5章介绍四步问题解决思路，并提醒不存在固定算法；八检查点为蒸馏者扩展。／V2：组织、制度和产品设计迁移属于蒸馏者扩展，须另行检验权力差异、法律义务和退出成本。／V3 ✓（“暂时无解时说明约束并重新协商”是本卡的责任处理建议）
+- **三重验证**：V1：原书第5章称四步问题解决过程且否认固定算法；可访问文本仅清楚标出三个编号步骤；八检查点为蒸馏者扩展。／V2：组织、制度和产品设计迁移属于蒸馏者扩展，须另行检验权力差异、法律义务和退出成本。／V3 ✓（“暂时无解时说明约束并重新协商”是本卡的责任处理建议）
 - **来源文件**：亚伦·斯图普尔《主权儿童》.md
 - **蒸馏时间**：2026-12-18
