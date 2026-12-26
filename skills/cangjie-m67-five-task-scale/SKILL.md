@@ -2,8 +2,8 @@
 name: cangjie-m67-five-task-scale
 description: |
   当你要评估一项发展中的能力，单道题误判率高、无法排序、无法前后测追踪，需要一套按难度排列的任务序列时使用。语言信号：「怎么测准」「一道题不准」「能不能排出水平」「前后测怎么对比」「量尺」。适用于儿童社会认知评估、 Intervention 前后测、能力分级量尺、跨个体发展曲线；不适用于一次性趣味测试或没有难度梯度的任务集合。英文触发：theory of mind scale / five-task battery / developmental assessment / item response / longitudinal tracking.
-source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 2.2核心立论第4条；6.2核心概念谱系（五任务量表）；3.3实操其二；5.1四个底层框架；6.3原文金句第2条
+source_book: Henry M. Wellman, *Making Minds: How Theory of Mind Develops* (Oxford University Press, 2014; print ISBN 9780199334919; online ISBN 9780190207472). Chinese working title in this library:《构建心智》.
+source_chapter: Chapters 2 and 5, especially “Universal Belief-Desire Understanding” and “Extended Progressions in Theory-of-Mind Understanding” (2014 publisher contents). The five-task scale is documented in the external Wellman & Liu (2004) article.
 tags: [assessment, scale, measurement, item-response, longitudinal]
 related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, cangjie-m67-concept-vs-performance]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, ca
 
 ## R — 原文 (Reading)
 
-> 「五任务量表（不同愿望、不同信念、知识获取、内容错误信念、隐藏情绪）按难度排序，可绘个体发展曲线。」【锚点·Wellman & Liu 2004, Child Development 75(2):523–541·多源核验】
+> 「Wellman与Liu（2004）提出的五任务量表包括不同愿望、不同信念、知识获取、内容错误信念和隐藏情绪；其任务表现可用于研究学前儿童心理理论理解的序列。」【研究结果概括】
 
 — 据解析文本「2.2核心立论」与「6.3原文金句第2条」【原文·短句】，锚点：6.2核心概念谱系、3.3实操其二、Wellman & Liu 2004
 
@@ -20,19 +20,19 @@ related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-五任务量表把"测一项能力"从单题判断，改写成一套**按难度排序的任务序列**：不同愿望、不同信念、知识获取、内容错误信念、隐藏情绪。因为任务有难度梯度，通过哪些题就指示了个体处在发展序列的哪个位置，可绘出发展曲线。
+五任务量表包括：不同愿望（DD）、不同信念（DB）、知识获取（KA）、内容错误信念（CFB）和隐藏情绪（HE）。Wellman与Liu（2004）在7项候选任务中经测量分析保留5项。它用于研究学前儿童心理理论理解的相对序列；个体通过模式不能被直接当作全面能力诊断或稳定发展曲线。
 
-它的机制是"以序代点"：单个任务只能给通过/失败的点估计，误判率高；序列任务给出的是 ordinal 刻度，能排序、能前后对比、能跨文化使用。它对抗的是"单一错误信念题定结论"的做法——3.3 实操明确说"评估儿童社会认知发展用五任务量表而非单一错误信念题——单题误判率高"。量表是可教、可测、可追踪的能力工具，而非天赋标签（7.5误读二）。
+它的机制是"以序代点"：单个任务只能给通过/失败的点估计，误判率高；序列任务给出的是 ordinal 刻度，能排序、能前后对比、能跨文化使用。它提醒研究者不要用单一错误信念题代表整个心理理论。五任务量表的序列也不是跨文化固定不变：美国样本中DB通常先于KA，中国样本研究中KA先于DB。量表是研究特定心理理论理解的测量工具，不等于全面、临床或教育诊断工具。
 
-作者给的边界同样清晰：任务序列假设跨文化不变，但速度差异使比较研究复杂化（3.1量表测量学模型边界）；项目反应分析支持排序，但量表商业化授权限制部分研究者使用（7.4）。迁移到任何发展性能力测评时，这套"设计难度序列—排序—绘曲线"的方法是通用范式。
+边界：原始研究支持特定样本与任务条件下的排序，不能自动推广为所有文化、年龄段或所有社会认知维度的标准量表。跨文化使用需核对项目顺序与测量等价性；本卡未核实所谓商业授权限制，删除该说法。迁移到任何发展性能力测评时，这套"设计难度序列—排序—绘曲线"的方法是通用范式。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：五任务量表成为全球标准测量工具（2.2/6.3）
-- **问题**：领域急需一套可排序、可跨文化使用的任务序列。
-- **方法论的使用**：Wellman & Liu 2004 发表五任务量表，按难度排序，配项目反应分析。
+### 案例 1：Wellman与Liu（2004）五任务量表的形成
+- **问题**：研究者需要比较学前儿童对不同心理状态的理解序列。
+- **方法论的使用**：Wellman & Liu 2004 研究先测试7项任务，再依据Guttman与Rasch测量模型分析，最终保留5项形成量表。
 - **结论**：心智理论变成可测量、可排序的发展状态。
 - **结果**：成为该领域全球使用最广的测评工具，绘出个体发展曲线。
 
@@ -119,6 +119,6 @@ related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2第4条、6.3金句2、6.2谱系、3.3其二、Wellman & Liu 2004多处佐证）／V2 ✓（可外推到各类发展性能力的前后测与排序）／V3 ✓（"单题误判率高、需序列替代"为反直觉判据）
+- **三重验证**：V1 暂缓（Y.md与指定底本未找到；Wellman & Liu 2004外部论文已独立核验）／V2 ✓（可外推到各类发展性能力的前后测与排序）／V3 ✓（"单题误判率高、需序列替代"为反直觉判据）
 - **来源文件**：亨利·M.威尔曼《构建心智》Y.md
 - **蒸馏时间**：2026-12-18
