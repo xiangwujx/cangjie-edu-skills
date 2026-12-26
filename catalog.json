@@ -722,13 +722,12 @@
     ]
   },
   "m120": {
-    "book": "《育儿脑科学：大脑发育的秘密与科学养育法》 池谷裕二",
+    "book": "池谷裕二《育儿脑科学：大脑发育的秘密与科学养育法》：日文原著《パパは脳研究者》2017；吴怡文译，人民邮电出版社2022，ISBN 9787115593887；本组六张Skill保留，固定三次习惯律已删除",
     "skills": [
       "cangjie-m120-mechanism-translator",
       "cangjie-m120-nine-step-anxiety-loop",
       "cangjie-m120-predictive-engine",
       "cangjie-m120-process-feedback",
-      "cangjie-m120-three-times-imprinting",
       "cangjie-m120-time-limited-patience",
       "cangjie-m120-variance-bandwidth"
     ]
