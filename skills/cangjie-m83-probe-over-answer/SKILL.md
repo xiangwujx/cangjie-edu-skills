@@ -2,8 +2,8 @@
 name: cangjie-m83-probe-over-answer
 description: |
   当你识别出孩子（或学生）的一个哲学问题，想让他的思考继续往下长，而不是给一个现成答案把它终结时使用。语言信号：「我该直接回答吗」「怎么引导他自己想」「讲完答案他就不问了」「怎么把问题还给他」。适用于亲子对话、课堂讨论、启发式教学、教练式反馈；不适用于紧急安全问题和需要确定答案的事实查询。英文触发：probe don't answer / Socratic questioning / hold the answer / ask 'what do you think'.
-source_book: 《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）
-source_chapter: 4.2「问题请帖·边界（玩伴的技艺是追问而非回答）」；6「哲学玩伴九步闭环·第三步延缓回答Hold、第四步追问延伸Probe」；1.4终极命题
+source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+source_chapter: 4.2「问题请帖·边界（玩伴的技艺是追问而非回答）」；6「哲学玩伴九步闭环·第三步延缓回答Hold、第四步追问延伸Probe」；1.4终极命题；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [socratic-questioning, probe, hold-answer, facilitation, dialogue]
 related_skills: [cangjie-m83-invitation-detector, cangjie-m83-playmate-cultivation, cangjie-m83-text-juxtaposition]
 ---
