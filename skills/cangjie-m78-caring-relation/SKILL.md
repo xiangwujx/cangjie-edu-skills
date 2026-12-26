@@ -114,7 +114,7 @@ related_skills: [cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-
 
 ### 容易混淆的邻近方法论
 
-- 与"同理心沟通"不同：同理心强调感受对方，本 skill 强调关系四环节的完整与回应的必要性，判据是关系是否完成。
+- 与"同理心沟通"不同：同理心强调感受对方，本 skill 强调关系三项判据及回应的重要性，判据是关系是否完成。
 
 ---
 
