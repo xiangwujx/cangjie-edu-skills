@@ -3,7 +3,7 @@ name: cangjie-m65-win-win-solver
 description: |
   当你陷入"要么管、要么放"的冲突僵局，想把"孩子/下属的问题"重述为共同解题并找到双赢方案时使用。语言信号：「怎么办都不对」「不管不行管也不行」「怎么让他配合」「反正说不通」。适用于亲子冲突、团队协作、职场管理、产品设计中的控制难题；不适用于需即时安全干预或一次性无争议执行。英文触发：win-win conflict resolution / sovereign problem solving / stop enforcing / collaborative problem solving.
 source_book: Aaron Stupple with Logan Chipkin, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents* (Conjecture Institute, first edition, 2025), ISBN 9781544547978 (paperback) / 9781544547985 (ebook).
-source_chapter: Chapter 5, “Parenting Without Rules,” pp.87–98. The author describes a four-step problem-solving process and explicitly rejects a fixed algorithm; the accessible PDF names three numbered steps while referring to a four-step process. The eight-step workflow here is a distiller expansion.
+source_chapter: Chapter 5, “Parenting Without Rules,” pp.87–98. The author describes a four-step problem-solving process and explicitly rejects a fixed algorithm; the accessible PDF names three numbered steps while referring to a four-step process. The eight-step workflow here is a distiller expansion. Evidence note: Chapter 10 states that the recommendations do not come from empirical research but from epistemology; the family examples are anecdotes, not controlled studies.
 tags: [conflict-resolution, collaboration, workflow, win-win, problem-solving]
 related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-legitimacy, cangjie-m65-third-space-blast]
 ---
