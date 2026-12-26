@@ -2,8 +2,8 @@
 name: cangjie-m114-clarifier-boundary
 description: |
   当你要判断"这件事该让对方自己选，还是我必须干预"，尤其在启发式沟通与坚持原则/底线之间拿捏分寸时使用。语言信号：「管到什么程度」「尊重他的选择还是干预」「不评判会不会没立场」「涉及底线怎么办」。适用于基层工作、德育、调解、管理授权、亲子沟通中的分寸判断；不适用于纯规则执行（直接按章办）或纯自选无关他人的场合。英文触发：clarifier vs judge / non-directive / boundaries of facilitation / locus of consequence / intervention threshold.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §3.1 第三段；§4.1 模型五·澄清者与裁判者的界线（角色纪律）；§5.3 风险与替代方案；§7.4 误读三
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§3.1 第三段；§4.1 模型五·澄清者与裁判者的界线（角色纪律）；§5.3 风险与替代方案；§7.4 误读三
 tags: [boundary, facilitation, role-discipline, intervention, ethics]
 related_skills: [cangjie-m114-clarifying-questions, cangjie-m114-seven-criteria-test, cangjie-m114-concept-surgery]
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m114-clarifying-questions, cangjie-m114-seven-criteria-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§3.1第三段、§4.1模型五、§5.3风险与替代方案、§7.4误读三多处佐证）／V2 ✓（可外推到管理授权、基层工作、亲子等书中未明说的场景）／V3 ✓（"界线在谁承担后果而非说不说对错""澄清是方法不是免责"为反直觉判据；且标注为分析者补充）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§3.1第三段、§4.1模型五、§5.3风险与替代方案、§7.4误读三多处佐证）／V2 ✓（可外推到管理授权、基层工作、亲子等书中未明说的场景）／V3 ✓（"界线在谁承担后果而非说不说对错""澄清是方法不是免责"为反直觉判据；且标注为分析者补充）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18
