@@ -2,8 +2,8 @@
 name: cangjie-m83-underestimation-alert
 description: |
   当你发现自己（或他人）用"幼稚""长大了就懂""这题太难他不会"来打发孩子（或新手、外行）的表现，或某个测评显示"不行"而你怀疑测错了对象时使用。语言信号：「他怎么会不懂」「这么简单都不会」「测评说他不行」「这问题太幼稚」。适用于评价儿童能力、审视测评结论、纠正对新手的低估、保护提问勇气；不适用于确实存在能力差距且需要如实补偿的场景。英文触发：underestimation bias / measurement blind spot / don't judge too young / capability myth.
-source_book: 《哲学与幼童》 加雷斯·B·马修斯（陈国容译、蒋永宜校译，三联书店2015年版）
-source_chapter: 2.2「理论革新·系统批判低估偏向」；4.2「低估之谬（The Underestimation Fallacy）」；9.1「低估警报」；6「第八环·批判低估」
+source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
+source_chapter: 2.2「理论革新·系统批判低估偏向」；4.2「低估之谬（The Underestimation Fallacy）」；9.1「低估警报」；6「第八环·批判低估」；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [underestimation, measurement-bias, capability, children, diagnostic]
 related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, cangjie-m83-text-juxtaposition]
 ---
@@ -26,7 +26,7 @@ related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, c
 
 机制是" inverted 归因"：当孩子表现"不行"，先把箭头从"孩子能力不足"转向"我的测量工具是否有盲区"。它对抗的是"测量盲区＝理解盲区"的错觉——我们把自己的看不见，误认成对方的没有。
 
-最有说服力的证据是"五六岁现象"：被实用主义教育磨平后，十三四岁孩子反而不如五六岁孩子爱问哲学问题；成人却拿"磨平后的后果"证明"孩子本来就不会"。低估警报就是在这类时刻拉响：同时检查测量工具、任务语言、发展阶段、领域知识和个体差异，再作结论。
+马修斯的儿童对话材料显示，年幼儿童也可能提出具有概念区分和推理结构的问题；这提醒成人不要仅凭年龄或表达方式就把问题判为“幼稚”。但这些对话不能证明五六岁儿童普遍优于青少年，也不能单凭个别案例概括社会化导致发问能力衰退。低估警报应检查测量工具、任务语言、发展阶段、领域知识和个体差异，再作结论。
 
 边界很重要：批判低估不等于否认发展差异。孩子的哲学思考确实缺少系统概念与论证训练，玩伴的责任是"接着聊"，不是"拔苗考"。这套警报可迁移到任何评价场景——招聘、考核、教学评估、跨文化交流中，凡有"测不到＝没有"的推论处皆可用。
 
@@ -56,7 +56,7 @@ related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, c
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m83-invitation-detector` 的区别：请帖识别分类单个问句，本 skill 审查"能力判定"背后的评价偏差。
-- 与 `cangjie-m83-five-six-window` 的区别：五六岁现象是一个具体的反直觉经验发现，本 skill 是从中抽象出的通用归因警报。
+- 本卡不再依赖“5—6岁优于13—14岁”的年龄比较；该比较未找到可核验的原著页码，已从本组移除。
 
 ---
 
@@ -103,7 +103,7 @@ related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, c
 ## 相关 skills
 
 - composes-with: `cangjie-m83-invitation-detector`（识别请帖时同步拉响低估警报）
-- composes-with: `cangjie-m83-five-six-window`（五六岁现象是低估偏向的最强证据）
+- composes-with: `cangjie-m83-five-six-window`（儿童对话中的概念区分与理由表达可作为观察材料，但不能推导年龄群体优劣）
 - audited-by: `cangjie-m83-text-juxtaposition`（用文本对读反证"孩子没有哲学能力"）
 
 ## 审计信息
