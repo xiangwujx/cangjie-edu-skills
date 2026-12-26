@@ -3,7 +3,7 @@ name: cangjie-m76-liberation-nine-step
 description: |
   当你要设计一项包含诊断、对话、共同命名、行动反思与权力移交的参与式改造时，可参考这套蒸馏者整合框架；不把九步当成所有场景都适用的固定顺序。语言信号：「从哪一步开始」「怎么让他自己接管」「改造流程」「撤出之后怎么办」。适用于课堂教学改造、亲子关系重建、社区工作、团队赋能、教练式辅导；不适用于一次性交易或当事人无意愿参与的强制场景。英文触发：liberation pedagogy / nine-step loop / decentering / facilitator withdrawal / from passive to active.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 第六节「解决问题逻辑：可复用的完整思维解题闭环」解放教育九步闭环；第三节「全书思维框架」九环；4.2 对话行动理论与主题调查；9.2 从书本到方法论的迁移路径
+source_chapter: 解析稿内部的第六节“解放教育九步闭环”、第三节“九环”及9.2迁移路径；这些不是弗莱雷原著章节编号或作者明列的九步模型
 tags: [nine-step, facilitation, decentering, empowerment, sequence]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigation, cangjie-m76-praxis-spiral, cangjie-m76-domination-compass]
 ---
