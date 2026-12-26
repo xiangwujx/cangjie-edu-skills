@@ -2,7 +2,7 @@
 name: cangjie-m109-differentiation-integration
 description: |
   当你要编排一门课程、一次培训或一篇演讲的结构，纠结"先讲什么后讲什么"以及"怎么把新旧知识连起来"时使用。语言信号：「先讲什么后讲什么」「知识怎么排序」「怎么把新旧知识连起来」「演讲结构怎么搭」。适用于课程设计、知识体系搭建、培训体系设计、演讲结构；不适用于纯事实清单罗列或需要频繁跳跃的探索式学习。英文触发：progressive differentiation / integrative reconciliation / curriculum sequencing / top-down teaching.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 2.2「课程组织的两大原则」；4.2「渐进分化与综合贯通」；第6章「STEP 4/STEP 5」；7.2核心短句6
 tags: [differentiation, integration, curriculum, sequencing, knowledge-structure]
 related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typin
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）。本卡“4.2、6.2、6.3”等为现代解析文本内部编号，不是原书章节；原始解析文件未在Library定位。渐进分化与综合贯通为奥苏贝尔理论原则；与认知负荷理论的连接是后续比较。
+**版本线索：**本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的*Educational Psychology: A Cognitive View*（1978年第二版）；1968年为Ausubel单著初版。本卡“4.2、6.2、6.3”等为现代解析文本内部编号，不是原书章节；原始解析文件未在Library定位。渐进分化与综合贯通为奥苏贝尔理论原则；与认知负荷理论的连接是后续比较。
 
 > 「【解析稿摘要】奥苏贝尔主张通过渐进分化与综合贯通组织有意义学习；“所有课程必须从最一般概念开始”是过度普遍化，具体顺序需考虑学科结构、先备知识与学习目标。」【原文】
 
