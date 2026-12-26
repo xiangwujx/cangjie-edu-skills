@@ -2,15 +2,15 @@
 name: cangjie-m173-domain-transfer-test
 description: |
   当你想知道一项能力或训练能否"迁移"到另一个领域，或怀疑"音乐训练能提升绘画/数学"这类跨领域假设时使用。语言信号：「学音乐会画画吗」「这个训练能迁移吗」「一通百通吗」「领域内还是跨领域」。适用于课程设计、训练方案评估、能力归因分析；不适用于已确认领域内的技能进阶，也不把迁移当作必然。英文触发：transfer of training / domain-specific vs domain-general / far transfer / cross-domain effect.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·真问题二「领域分立有多彻底」；第5节领域分立五问法·第二步；第8节认知迁移体系「领域测试」；三领域章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: Revised 1994 English edition, Chapter 5, “Experimental Research on Artistic Development,” pp.178–241; Music pp.187–198, Literature pp.198–215, Making of Pictorial Art pp.215–223. These are distinct art media studied in the book; the transfer-testing protocol is a distiller operationalization. Do not transfer 1994 page numbers to the 1973 or 1988 editions.
 tags: [transfer, domain-specificity, training-design, attribution, cross-domain]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-audit, cangjie-m173-five-question-domain-loop]
 ---
 
 # 领域测试：这项能力是领域内的，还是能跨领域迁移？
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「三领域的发展不同步是常态；但领域内的迁移（音乐训练助图形？）未被否认——迁移的程度是经验问题。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-au
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究主题与蒸馏者迁移示例
 
 ### 案例 1：美术与音乐的迁移检验（第5节·真问题二）
 - **问题**：领域分立有多彻底？音乐训练能否帮助绘画？
@@ -92,12 +92,12 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-au
 - 只需快速决策、没有检验条件的场合。
 - 主张本身不涉及能力关系（如审美偏好）。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"领域不同步"误读为"领域绝不迁移"——描述性发现被当成规范性禁令。
 - 把"一通百通"当默认前提——用相关冒充因果。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 七十年代迁移数据薄弱，本 skill 提供检验框架而非定论。
 - 领域一般性阵营的反驳（新皮亚杰主义）未被裁决，需读者自行跟进证据。
