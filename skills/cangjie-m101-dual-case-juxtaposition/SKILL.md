@@ -2,7 +2,7 @@
 name: cangjie-m101-dual-case-juxtaposition
 description: |
   当你要写一个综述、论证一个框架能容纳多种现象，或需要用两个立场互补的案例划清框架边界时使用。语言信号：「怎么写综述」「两个案例够不够」「怎么显示框架边界」「立场不同硬凑一致吗」。适用于综述写作、框架论证、对比案例设计、保留真实分歧的合著；不适用于单一案例深度研究或只需一个明确结论的场合。英文触发：dual-case juxtaposition / contrasting cases / framework boundary / review writing / productive tension.
-source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
+source_book: Chapter 3, "Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge," by Renée Baillargeon and Susan Carey, in Early Childhood Development and Later Outcome, ed. Sabina M. Pauen (Cambridge University Press, 2012), pp. 33–65, ISBN 9780521765503; Part I by Baillargeon, Part II by Carey
 source_chapter: 2.2核心立论第5-6条；3.1双案例并置模型；4.1应用了哪些方法（分工合著法）；4.3五步可复用流程；6.3金句8
 tags: [dual-case, juxtaposition, framework-boundary, review-writing, productive-tension]
 related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibration, cangjie-m101-bootstrapping-bridge, cangjie-m101-domain-split-design]
