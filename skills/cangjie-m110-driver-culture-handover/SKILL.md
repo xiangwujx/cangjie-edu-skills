@@ -2,7 +2,7 @@
 name: cangjie-m110-driver-culture-handover
 description: |
   当学生总是被动听讲、缺乏自主性，或你想把学习的责任从教师移交给学生、教其"学会学习"时使用。语言信号：「怎么让学生主动学」「总是被动听讲」「怎么学会学习」「一放手就学不好」。适用于自主学习设计、翻转课堂、自我学习管理、家庭教育；不适用于零基础阶段（需乘客式脚手架）。英文触发：driver vs passenger culture / self-regulated learning / learn how to learn / autonomy.
-source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
+source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
 source_chapter: 4.2「驾驶员文化（Driver Culture）」；六「第八步·驾驶员移交」；9.1「驾驶员移交律」；7.1论点七
 tags: [driver-culture, autonomy, self-regulated-learning, learn-to-learn, handover]
 related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-steps, cangjie-m110-understanding-performance]
@@ -14,7 +14,7 @@ related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-st
 
 > 「学习文化分两种：乘客文化（被运送、被安排、到站即忘）与驾驶员文化（握着方向盘、自选路线、为行程负责）；学会学习即把学生从乘客座位移到驾驶座。」【转述·推断】
 
-— 据解析文本「4.2 驾驶员文化」与「9.1 驾驶员移交律」【转述·推断】，锚点：六第八步、7.1论点七、续作第七原则
+— 据解析文本「4.2 驾驶员文化」与「9.1 驾驶员移交律」【转述·推断】，锚点：六第八步、7.1论点七、Perkins《Making Learning Whole》（2009）第七原则
 
 ---
 
@@ -36,7 +36,7 @@ related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-st
 - **结论**：自选真实问题让学习从乘客变为驾驶。
 - **结果**：可观察学生能否提出新的应用问题、说明选择依据并自我调整；本例不虚构成果展对话或实际移交成功率。
 
-### 案例 2：续作第七原则"学会学习"（4.2/4.1）
+### 案例 2：Perkins《Making Learning Whole》（2009）第七原则"学会学习"（跨书参照）
 - **问题**：如何把主动管理学习落实为可操作的文化？
 - **方法论的使用**：以驾驶员文化对比乘客文化，明确目标自定、策略自选、进度自评、责任自担四项移交内容。
 - **结论**：教师角色从司机转为副驾驶教练，指而不代。
@@ -117,6 +117,6 @@ related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-st
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2驾驶员文化、六第八步、9.1移交律、7.1论点七、续作第七原则多处佐证）／V2 ✓（可外推到翻转课堂、自我学习管理、家庭教育等9.2所列场景）／V3 ✓（"教师从司机变副驾驶教练""零基础不宜移交"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（4.2驾驶员文化、六第八步、9.1移交律、7.1论点七、续作第七原则多处佐证）／V2 ✓（可外推到翻转课堂、自我学习管理、家庭教育等9.2所列场景）／V3 ✓（"教师从司机变副驾驶教练""零基础不宜移交"为反直觉判断）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
