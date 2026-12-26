@@ -2,7 +2,7 @@
 name: cangjie-m113-experience-not-content
 description: |
   当你发现"教材发了、内容讲了，学生就是没长本事"，或设计教学时只想着"教什么"而没想到"学生经历什么"时使用。语言信号：「讲了但没学会」「教什么vs学什么」「设计什么活动」「怎么让学生真的经历」。适用于课程与活动设计、培训勘景、教学设计评审；不适用于纯知识传递的记背任务或只需分发材料的场合。英文触发：learning experience / learner-environment interaction / arrange experiences / experience vs content.
-source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
 source_chapter: 第二章「提供哪些教育经验」；核心立论④⑤；认知迁移体系·模型3经验而非内容
 tags: [learning-experience, interaction, activity-design, curriculum, facilitation]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-organization-three-principles, cangjie-m113-evaluation-as-contrast]
@@ -117,6 +117,6 @@ related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-organization-thr
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二章、核心立论④⑤、模型3经验而非内容多处佐证）／V2 ✓（可外推到培训勘景、入职体验、产品引导等书中未明说场景）／V3 ✓（"教师控制环境但不控制学习""教的不是教材是经验"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对书目信息及部分外部史料，但尚未取得2014年中英双语本逐页复核记录）（第二章、核心立论④⑤、模型3经验而非内容多处佐证）／V2 ✓（可外推到培训勘景、入职体验、产品引导等书中未明说场景）／V3 ✓（"教师控制环境但不控制学习""教的不是教材是经验"为反直觉判断）
 - **来源文件**：拉尔夫·温弗雷德·泰勒《课程与教学的基本原理》.md
 - **蒸馏时间**：2026-12-18
