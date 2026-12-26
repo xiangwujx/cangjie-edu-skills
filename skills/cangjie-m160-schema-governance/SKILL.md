@@ -8,11 +8,11 @@ tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
 
-# 图式治理：同化是消费，顺应是生产
+# 图式治理：区分同化与顺应
 
 ## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「学习的上限由图式的改造能力设定：同化是消费，顺应是生产——真正的学习发生在生产端。」【转述·推断】（据7.1模型五概括，为解析文本的凝练表述）
+> 「同化是既有图式对新经验的吸收，顺应是主体对图式的调整；两者是适应过程的不同功能，不宜简化为消费与生产的二分。」【蒸馏者概括】
 
 — 据解析文本「7.1 模型五·图式治理模型」与「3.3 机制框架」【转述·推断】，锚点：2.2论点④、3.3、5.2图式/同化、7.2⑤、7.4图式讣告
 
@@ -65,7 +65,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m160-conflict-design` 的区别：图式治理管"哪些旧图式要改造"的规划与诊断，冲突设计是促成改造的强介入手段——一个定对象，一个给催化。
-- 与 `cangjie-m160-equilibration-engine` 的区别：图式治理聚焦图式这个单元的消费/生产，平衡化引擎聚焦改造背后的动力——一个管单元，一个管引擎。
+- 与 `cangjie-m160-equilibration-engine` 的区别：图式治理聚焦同化与顺应的结构调整，平衡化引擎聚焦这些调整如何协调并形成新的平衡。
 
 ---
 
