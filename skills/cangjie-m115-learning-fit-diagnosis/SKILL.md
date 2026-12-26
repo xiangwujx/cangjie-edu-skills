@@ -2,8 +2,8 @@
 name: cangjie-m115-learning-fit-diagnosis
 description: |
   当你想搞清"我/他到底适合怎么学"，需要把学习个性拆成可操作维度时使用。语言信号：「我是晨型还是夜型」「我适合自学还是群学」「怎么测出自己的学习类型」「为什么同桌的方法对我没用」。适用于制定个人学习计划、入学/入职学习风格摸底、给他人配学习方法前；不适用于已经有明确有效方法、只需执行的场合，也不把类型标签当固定身份。英文触发：learning style diagnosis / chronotype / learning fit / self-assessment / personality-method matching.
-source_book: 《学会学习》 斋藤孝
-source_chapter: 一.2核心立论·立论二；4.2学习契合度（Learning Fit）；六.第二步个性诊断；三.第二环诊断；七.2核心短句
+source_book: Takashi Saito, 偉人たちのブレイクスルー勉強術：ドラッカーから村上春樹まで (Bunshun, 2010, ISBN 9784163723501; Japanese paperback edition 2012, ISBN 9784167838065). Chinese translation《学会学习：从认知自我到高效学习》，张祎诺译，江西人民出版社2016年3月，ISBN 9787210081708; the Chinese title is a translated edition of the 2010 Japanese anthology, not a generic theory textbook
+source_chapter: 解析稿内部锚点（Part/§编号须以2016年中文译本目录复核）：一.2核心立论·立论二；4.2学习契合度（Learning Fit）；六.第二步个性诊断；三.第二环诊断；七.2核心短句
 tags: [diagnosis, chronotype, learning-fit, self-assessment, personalization]
 related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-learning, cangjie-m115-isolation-method]
 ---
