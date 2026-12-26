@@ -3,7 +3,7 @@ name: cangjie-m69-institution-spectrum-lens
 description: |
   当你想评估一个机构、平台或工具是"服务使用者的工具"还是"操控使用者的制度"，或判断某项公共服务是否"以公共之名行垄断之实"时使用。语言信号：「这个平台到底为谁设计」「使用者能自己决定怎么用吗」「说是公用其实是被绑住」「越用越离不开」。适用于机构评估、平台治理、公共服务审计、产品权力结构分析；不适用于只需比较价格功能优劣的普通选型，也不把光谱当成精确量表。英文触发：institutional spectrum / conviviality / false public utility / who controls the tool / platform governance.
 source_book: Ivan Illich, *Deschooling Society* (Harper & Row, 1971). Chinese bilingual edition:《去学校化社会》（吴康宁译，中国轻工业出版社，2017，ISBN 9787518414307）；earlier Taiwan translation:《非学校化社会》（吴康宁译，桂冠，1992，ISBN 9789575517038).
-source_chapter: Chapter 4, “Institutional Spectrum,” especially the sections “False Public Utilities” and “Schools as False Public Utilities.” “Convivial”在此译作“共生性/自主协作性”，不宜译作“共生性”。
+source_chapter: Chapter 4, “Institutional Spectrum,” especially the sections “False Public Utilities” and “Schools as False Public Utilities.” “Convivial”在此译作“共生性/自主协作性”，不宜译作“欢愉性”。
 tags: [institutional-spectrum, conviviality, false-public-utility, platform-governance, evaluation]
 related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
 ---
