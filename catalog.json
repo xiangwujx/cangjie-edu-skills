@@ -253,15 +253,7 @@
   },
   "m79": {
     "book": "《学会关心》 内尔·诺丁斯",
-    "skills": [
-      "cangjie-m79-care-completion-check",
-      "cangjie-m79-care-critique-audit",
-      "cangjie-m79-care-education-four",
-      "cangjie-m79-engrossment-listening",
-      "cangjie-m79-ethical-care-recall",
-      "cangjie-m79-motivational-displacement",
-      "cangjie-m79-relation-first-lens"
-    ]
+    "skills": []
   },
   "m80": {
     "book": "《思维与语言》 列夫·谢苗诺维奇·维果茨基",
