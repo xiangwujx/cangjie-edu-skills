@@ -3,7 +3,7 @@ name: cangjie-m75-four-forces-audit
 description: |
   当你要推动一项变革却卡在"明明该做却推不动"，想搞清谁在帮、谁在挡、阻力从何而来时使用。语言信号：「推不动」「阻力太大」「到底谁在反对」「光有热情不够」。适用于组织变革、政策倡导、课程革新、个人转型的阻力分析；不适用于 purely 技术性故障排查或无利益相关方的个人习惯养成。英文触发：force field analysis / change resistance / stakeholder forces / drivers and barriers.
 source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
-source_chapter: Part I, Chapter 2, “The forces at work” (English edition p.38; Chinese 1985 edition around p.31). The text explicitly identifies four decisive factors: political revolutions, consumers’ contestation, development and its problems, and adult education.
+source_chapter: Part I, Chapter 2, “The forces at work” (English edition p.38; Chinese 1985 edition around p.31). The text explicitly identifies four decisive factors: political revolutions, the battle of the consumer, development and its problems, and adult education.
 tags: [force-field, resistance, change-management, stakeholders, advocacy]
 related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-principle, cangjie-m75-dialogic-closure]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-princi
 
 **证据状态：**本卡依据解析稿章节/小节及转述整理；尚未取得《终身教育引论》原始蒸馏MD及所用版本底本逐页核对。下方引号内容除明确标注外，不得视为已完成逐字校勘。解析稿中的“第二节、第三节、第五节、第八节、F1—F9、模型、流程”等标号属于解析稿内部结构，不是原著原有章节或模型编号。版本核对线索：保尔·朗格朗著，周南照、陈树清译，中国对外翻译出版公司，1985年，约145页；具体版本仍待原始底本确认。
 
-> 「政治革命、消费者的论战、发展及其问题、成人教育，是对教育体系变革起决定性作用的四种因素。」【解析稿转述/蒸馏者推断，非原文引语】
+> 「政治革命、消费者的抗争（the battle of the consumer）、发展及其问题、成人教育，是对教育体系变革起决定性作用的四种因素。」【解析稿转述/蒸馏者推断，非原文引语】
 > 「变革是阻力与推力的合奏；保守力量阻碍教育变革，成人教育是先锋力量。」【转述·推断】
 
 — 据1975年英文增订版第一部分第2章“The forces at work”核对；原文明确列出四项决定性因素。将其转化为审计矩阵属于本卡工具。
@@ -25,7 +25,7 @@ related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-princi
 
 朗格朗不把变革失败归因于"人们观念落后"，而是做力量类型学：变革现场同时存在保守力量与推动力量，政治革命、消费者的论战、发展及其问题、成人教育四种因素在作者的历史分析中具有重要作用；“决定性”须结合原文语境理解，不宜推成所有教育变革都由这四项因素穷尽决定。这把"推不动"从道德抱怨改写为可盘点、可借力、可绕行的力学问题。
 
-机制是"逐条自问哪条在帮我、哪条在挡我"：把抽象的"大环境"拆成四种可识别的力量——四项因素的现代操作化分类（政治变革、消费者相关诉求、发展及其问题、成人教育）属于本卡整理；正式使用前应逐项核对原文译词与语境。作者特别指出成人教育作为非强制性教育是教育革新的先锋，可为代沟问题提供合理方法——即变革往往从体制边缘的非正式实践先破局，再倒逼核心。
+机制是"逐条自问哪条在帮我、哪条在挡我"：把抽象的"大环境"拆成四种可识别的力量——四项因素的现代操作化分类（政治变革、消费者的抗争与诉求、发展及其问题、成人教育）属于本卡整理；正式使用前应逐项核对原文译词与语境。作者特别指出成人教育作为非强制性教育是教育革新的先锋，可为代沟问题提供合理方法——即变革往往从体制边缘的非正式实践先破局，再倒逼核心。
 
 它对抗的是两种错觉：一是"只要方案对就能推行"的技术理性错觉，二是"反对者都是坏人"的道德化错觉。朗格朗的判断是：变革是阻力与推力的合奏，因此策略不是消灭阻力，而是增强推力、转换阻力、找准突破口。
 
