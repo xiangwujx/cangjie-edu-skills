@@ -5,7 +5,7 @@ description: |
 source_book: Yuji Ikegaya, Papa wa Nō Kenkyūsha: Kodomo o Sodateru Nōkagaku (Crayon House, 2017)；中文译本《育儿脑科学：大脑发育的秘密与科学养育法》，吴怡文译，人民邮电出版社，2022，ISBN 9787115593887
 source_chapter: 九步流程为蒸馏者从全书月龄叙述与专栏综合出的工作流，不是作者命名的原著方法；2岁“不要不要期”对应中文译本专栏06，p.139
 tags: [nine-step, anxiety, problem-solving, workflow, reflection]
-related_skills: [cangjie-m120-mechanism-translator, cangjie-m120-variance-bandwidth, cangjie-m120-three-times-imprinting, cangjie-m120-time-limited-patience]
+related_skills: [cangjie-m120-mechanism-translator, cangjie-m120-variance-bandwidth, cangjie-m120-time-limited-patience, cangjie-m120-process-feedback]
 ---
 
 # 九步闭环：把焦虑兑换为理解的完整流程
@@ -40,7 +40,7 @@ related_skills: [cangjie-m120-mechanism-translator, cangjie-m120-variance-bandwi
 
 ### 案例 2：九步闭环的职场迁移（九、9.2 从书本到方法论的迁移路径）
 - **问题**：新员工"反复犯同样错误"，管理者想直接纠正。
-- **方法论的使用**：机制翻译（流程未刻模）+三次一致训练，套用同一闭环。
+- **方法论的使用**：结合发展机制的可能解释与稳定例程支持，观察儿童在不同情境下的反应；不设置固定重复次数。
 - **结论**：闭环不限于育儿，可迁移到职场与自我成长。
 - **结果**：以"月龄-机制"眼光看自己——拖延、焦虑、反复皆是神经系统的正常配置，理解即赦免，行动即重塑【转述·推断】。
 
