@@ -38,7 +38,7 @@
 | m72 | 《教师花传书：专家型教师的成长》（日文原著2009，中文译本2016）（陈静静译、钟启泉审校） | m72-classroom-event-research, m72-collegial-fact-culture, m72-craft-body-practice, m72-five-direction-learning, m72-flower-seed-diagnosis, m72-listening-base, m72-positioning-awareness |
 | m73 | 《静悄悄的革命》 佐藤学（李季湄译） | m73-listening-first-protocol, m73-listening-journal-audit, m73-moist-classroom-lens, m73-non-evaluative-observation, m73-relationship-rebuild-sevensteps, m73-subjectivity-myth-audit, m73-triple-dialogue-sequencing |
 | m74 | 《教育技术学》 何克抗、李文光 | m74-balanced-design, m74-definition-waypoint, m74-dual-subject-configuration, m74-experiment-touchstone, m74-five-category-skeleton, m74-structure-before-tool, m74-tech-intervention-loop |
-| m75 | 《终身教育引论》 保尔·朗格朗 | m75-challenge-inventory, m75-dialogic-closure, m75-four-forces-audit, m75-integration-principle, m75-learn-to-learn, m75-multi-channel-supply, m75-stock-flow-reframe |
+| m75 | 《终身教育引论》（1975英文增订版；1985中文译本）保尔·朗格朗 | m75-challenge-inventory, m75-dialogic-closure, m75-four-forces-audit, m75-integration-principle, m75-learn-to-learn, m75-multi-channel-supply, m75-stock-flow-reframe |
 | m76 | 《被压迫者教育学》 保罗·弗莱雷 | m76-banking-diagnostic, m76-consciousness-ladder, m76-dialogue-five-conditions, m76-domination-compass, m76-liberation-nine-step, m76-praxis-spiral, m76-thematic-investigation |
 | m77 | 《我们如何学习》 克努兹·伊列雷斯 | m77-barrier-unblock, m77-kolb-cycle-check, m77-learning-type-diagnostic, m77-nine-step-design-loop, m77-nonlearning-detective, m77-tacit-channel, m77-triadic-checkup |
 | m78 | 《始于家庭：关怀与社会政策》 内尔·诺丁斯 | m78-caring-relation, m78-concept-rebuttal, m78-home-conditions-audit, m78-inversion-method, m78-needs-distinction, m78-place-lens, m78-relational-self |
