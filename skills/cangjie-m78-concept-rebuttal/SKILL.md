@@ -3,7 +3,7 @@ name: cangjie-m78-concept-rebuttal
 description: |
   当你要收紧一个模糊概念的定义、区分易混词、检验"好心/关怀"这类看似自明的判断，或想从成功案例外推出一条原则却担心跳跃时使用。语言信号：「这算不算X」「概念太模糊」「怎么区分这两个词」「找个反例」「能不能推广」。适用于概念澄清、定义审计、政策论证、争论中的定义收紧、方法论反思；不适用于需要经验数据或制度细节的实证研究。英文触发：conceptual distinction / counterexample / definition audit / analogy extrapolation / clarify terms.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第四节「解析本书方法论·概念区分＋反例＋类比外推」；第四节「五项技术动作」；第四节「三处方法论弱点与纠偏」；表4-1/表4-2
+source_chapter: 本卡为蒸馏者对全书论证方式的整理；主要参照引论、第1章关怀、第3章需要、第4—5章社会理论与关系性自我、第7章处所及第11—14章社会政策应用；“第四节”“表4-1/表4-2”为解析稿内部标号
 tags: [concept-audit, counterexample, distinction, extrapolation, methodology]
 related_skills: [cangjie-m78-needs-distinction, cangjie-m78-caring-relation, cangjie-m78-inversion-method, cangjie-m78-home-conditions-audit]
 ---
@@ -28,7 +28,7 @@ related_skills: [cangjie-m78-needs-distinction, cangjie-m78-caring-relation, can
 
 解析稿进一步提炼出五项操作动作：先写下暂定定义，再寻找反例（反例成立改定义不改反例）、需要两栏、追回应、查连续性、做外推检查。这是蒸馏者将文本分析转化为可执行检查的尝试，不应归为作者明确列出的五步方法。
 
-边界明确：这本书提供的是概念审计，不提供经验数据，也不提供制度分析；外推跳跃、物质缺位、案例选择性三处须补。可迁移到概念澄清、定义争论、政策论证、任何"这个词到底指什么"的场合。
+边界明确：本书是规范伦理与社会政策论证，不是系统的经验评估研究，也不是完整的制度实施手册；书中仍使用案例、文献和政策讨论。外推跳跃、物质条件与资源分配、案例选择性三处需要结合外部经验研究补足。可迁移到概念澄清、定义争论、政策论证、任何"这个词到底指什么"的场合。
 
 ---
 
@@ -46,7 +46,7 @@ related_skills: [cangjie-m78-needs-distinction, cangjie-m78-caring-relation, can
 - **问题**：关怀与支配在"替人判断需要"处混淆。
 - **方法论的使用**：把"需要"拆成表达与推断两栏，推断项须有可被否认的出口。
 - **结论**：需要由谁定义成为可操作的区分，而非道德直觉。
-- **结果**：这一区分成为全书最可操作的工具，直接移植到社工、医疗、扶贫、教育。
+- **结果**：这一区分为社工、医疗、扶贫、教育等场景提供一个可迁移的分析起点；实际应用仍须结合专业证据与制度约束。
 
 ---
 
