@@ -3,14 +3,16 @@ name: cangjie-m104-four-gears-loop
 description: |
   当你想把"多层理解→设计→证据→再设计"变成一个可反复使用的工作台，或面对自学、备课、培训、组织改进等跨场景问题想要统一的操作框架时使用。语言信号：「这件事怎么系统推进」「从问题到方案到验证怎么串起来」「换个场景还能用吗」「可迁移的到底是什么」。适用于研究方案设计、教学设计、自学/培训规划、组织改进的总装流程；不适用于只需单一技巧或一次性执行的小任务。英文触发：four gears / LEARN loop / locate-explicate-architect / design-research loop / transferable reasoning.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_chapter: 3.1「总模型：层次—设计—证据—再设计的四齿轮」；4.8「本书专属五步可复用流程：LEARN闭环」；9.3留给普通读者的一件可执行之事；2.1九个命题
+source_chapter: 3.1「总模型：层次—设计—证据—再设计的四齿轮（解析稿综合模型）」；4.8「本书专属五步可复用流程：LEARN闭环」；9.3留给普通读者的一件可执行之事；2.1九个命题
 tags: [four-gears, LEARN-loop, workflow, transfer, research-design]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-research, cangjie-m104-evidence-chain-budget, cangjie-m104-scaffolding-fading]
 ---
 
 # 四齿轮 / LEARN 闭环：可迁移的是推理结构，不是外观
 
-## R — 原文 (Reading)
+## R — 来源锚点与编著性质 (Reading)
+
+**版本线索：**本组对应Frank Fischer、Cindy E. Hmelo-Silver、Susan R. Goldman、Peter Reimann主编的 *International Handbook of the Learning Sciences*（Routledge, 2018，ISBN 9781138831763）。这是多作者研究手册，各章作者不同，不能将所有理论归给四位编者。原始蒸馏MD未在Library定位；解析稿中的“第4章F2、六步循环、四齿轮、证据链预算、辩证还原”等须区分原章概念与蒸馏者综合。AIR框架、DBR、共享调节等有各自独立的理论来源，须追溯到具体作者与原始论文。
 
 > 「可迁移的是推理结构，不是WallCology、知识论坛或智能导师的外观。」「我是否把'我认为有效'推进为'我说明了对谁、在什么条件下、通过什么机制、依据什么证据有效，并知道何时需要改判'？」【转述·推断】
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著章节研究与解析稿迁移示例 (Past Application)
+
+**案例状态：**WallCology、协作探究、设计型研究和调节学习案例应标注具体章节作者、研究场景与证据；四齿轮循环、LEARN五步（蒸馏者自建缩写流程）、证据链预算和辩证还原等若未见于原章，均为蒸馏者工具，不得作为手册编者的正式模型。
 
 ### 案例 1：WallCology 的理论—设计—证据闭环（第30章 / 4.7）
 - **问题**：不是"技术能否吸引学生"，而是全班如何成为持续探究共同体。
@@ -93,13 +97,13 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 - 只需单一理论解释、无需设计/证据的完整场景。
 - 时间与数据条件不足以走完一轮闭环的应急决策。
 
-### 作者在书中警告的失败模式
+### 研究边界与风险提示（各章作者观点/解析稿归纳须区分）
 
 - 只转一个齿轮：只有理论停在解释、只有设计停在产品、只有数据停在描述、只有迭代停在忙碌（3.1）。
 - 照搬成功案例外观而非保留推理结构（3.1、7.4）。
 - 报告只写"有效"，不写无效、意外与未决问题（4.8第五步）。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与学习科学争议（非编者自述）
 
 - 闭环要求"解释力与实践责任同时提高"，但低成本的跨层整合规则尚缺（5.5）。
 - 不同章证据密度与规范立场不同，手册不是一项被51章共同证明的大理论（5.3）。
@@ -120,6 +124,7 @@ related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-r
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.1四齿轮、4.8 LEARN闭环、9.3最小闭环、2.1九命题多处佐证）／V2 ✓（3.10已列出自学/备课/团队协作/技术采用/组织改进五场景）／V3 ✓（"可迁移的是推理结构不是外观""写下何时改判"为反直觉判断）
+- **审计状态**：手册书目与编者信息已核；具体章节作者、原始蒸馏MD及逐页引文仍需核验。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（3.1四齿轮、4.8 LEARN闭环、9.3最小闭环、2.1九命题多处佐证）／V2 ✓（3.10已列出自学/备课/团队协作/技术采用/组织改进五场景）／V3 ✓（"可迁移的是推理结构不是外观""写下何时改判"为反直觉判断）
 - **来源文件**：弗兰克·费舍尔等《国际学习科学手册》.md
 - **蒸馏时间**：2026-12-18
