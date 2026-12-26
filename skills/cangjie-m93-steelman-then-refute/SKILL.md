@@ -2,7 +2,7 @@
 name: cangjie-m93-steelman-then-refute
 description: |
   当你要批判一个理论、方案或观点，却担心自己的反驳只是打稻草人；或想先给对手最强版本再判断它站不站得住时使用。语言信号：「怎么反驳才有说服力」「我是不是在打稻草人」「先说它最强的样子」「哪些站得住哪些站不住」。适用于文献综述、论战写作、方案评审、批判性阅读；不适用于需要快速表态或没有足够材料的仓促判断。英文触发：steelman / strongest version / refutation / fair critique / counterexamples.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); 中文工作译名《自传、政治与性》，不得将“Sexuality”直接窄化为“性别”
 source_chapter: 第七节「理性批判」一（先把派纳放到最强位置）、二（表7-1六路反驳）、三（逐条评断）；第五节四（表5-3反例压力测试）；合规说明七「批判伦理」
 tags: [steelman, critique, refutation, counterexamples, argument-audit]
 related_skills: [cangjie-m93-reconceptualization-shift, cangjie-m93-transfer-boundary-audit, cangjie-m93-autobiography-triangulation]
