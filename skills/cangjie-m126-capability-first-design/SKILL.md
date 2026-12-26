@@ -105,7 +105,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-se
 
 ### 容易混淆的邻近方法论
 
-- 与"能力本位教育（CBE）"不同：CBE 偏向可测量的职业技能，本 skill 的能力是省察/想象/世界关怀等人文能力，反对把人工具化。
+- 与"能力本位教育（CBE）"不同：CBE 偏向可测量的职业技能，本 skill 的能力是省察/想象/世界公民意识等人文能力，反对把人工具化。
 
 ---
 
