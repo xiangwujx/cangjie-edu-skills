@@ -5,7 +5,7 @@ description: |
 source_book: *Philosophy and the Young Child*（Gareth B. Matthews，Harvard University Press, 1980, 115 pp., ISBN 9780674644763）；中文《哲学与幼童》，陈国容译、蒋永宜校译，生活·读书·新知三联书店2015年版，ISBN 9787108053145；2020年另有新版/重印书目，ISBN 9787108069030。
 source_chapter: 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」；本行所列2.1/2.2/4.2/6/7/9等均为解析稿内部编号，不是原著章节编号；仓库原始文件名写作“幼童与哲学.md”，与正式中文题名《哲学与幼童》顺序不同，原始MD未在Library定位
 tags: [wonder, question-archive, environment, curiosity, preservation]
-related_skills: [cangjie-m83-five-six-window, cangjie-m83-invitation-detector, cangjie-m83-playmate-cultivation]
+related_skills: [cangjie-m83-invitation-detector, cangjie-m83-playmate-cultivation]
 ---
 
 # 惊奇存续：用记录与环境守护，让惊奇活得比教育者更久
@@ -101,7 +101,7 @@ related_skills: [cangjie-m83-five-six-window, cangjie-m83-invitation-detector, c
 
 ## 相关 skills
 
-- composes-with: `cangjie-m83-five-six-window`（用记录与环境守护延长发问窗口）
+- composes-with: `cangjie-m83-invitation-detector`、`cangjie-m83-playmate-cultivation`（识别提问并持续支持探究）
 - composes-with: `cangjie-m83-invitation-detector`（先识别出请帖，才值得存入档案）
 - composes-with: `cangjie-m83-playmate-cultivation`（档案与公约靠玩伴修养持续维护）
 
