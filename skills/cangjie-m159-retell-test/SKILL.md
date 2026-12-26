@@ -2,19 +2,19 @@
 name: cangjie-m159-retell-test
 description: |
   当你怀疑"大家以为听懂了其实没听懂"——课堂讨论、会议对齐、亲子沟通后想验证理解是否真的发生时使用。语言信号：「听懂了吗」「都明白了吧」「讨论很充分」「 repeating一下你说的」。适用于教学反馈、会议确认、亲子复述、培训验收；不适用于纯记忆性背诵查验或只需签字确认的流程场合。英文触发：illusion of understanding / retell test / comprehension check / peer understanding.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 第二部分「言语的理解」；2.2理论革新「证明儿童间的理解被高估」；2.4应用；4.1分部分核心论点；4.2「理解的假象」；9.1「复述检验仪」
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: Chapter III, pp.76–124; experimental method pp.79–85; sample/task description p.82; numerical results pp.94–99. The original task is an explainer/reproducer experiment using stories and mechanical explanations, not a simple spontaneous-speech retell test.
 tags: [comprehension, retell, illusion, verification, teaching]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-clinical-probe, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop]
 ---
 
 # 复述检验：戳破"理解的假象"
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「幼儿对话的表面热闹掩盖着理解的贫乏——儿童复述同伴话语的失败率远超预期……所谓"讨论"常是集体独白；成人同样高估自己被儿童理解的程度。」【原文·短句】
+> 「幼儿对话的表面热闹掩盖着理解的贫乏——儿童复述同伴话语的失败率远超预期……所谓"讨论"常是集体独白；成人同样高估自己被儿童理解的程度。」【蒸馏者概括】
 
-— 据解析文本「4.2 理解的假象」与「2.2 理论革新」【原文·短句】，锚点：第二部分言语的理解、4.1论点④⑤、2.4应用、9.1复述检验仪
+— 据解析文本「4.2 理解的假象」与「2.2 理论革新」【蒸馏者概括】，锚点：第二部分言语的理解、4.1论点④⑤、2.4应用、9.1复述检验仪
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-clinical-probe,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验材料与解析稿迁移示例
 
 ### 案例 1：复述实验揭示理解的贫乏（第二部分 / 2.2）
 - **问题**：成人相信幼儿之间"聊得很好"，如何检验这是幻觉？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-clinical-probe,
 - 只需流程性确认（签字、点头、已读回执）的场合。
 - 参与者因语言障碍或紧张无法产出时，单点结果不可作为判断依据。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 以"气氛热烈"当充分交流（六章"假讨论"案例）。
 - 以"能复述"当概念已转变——复述成功也可能是记忆复现。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 复述测验效度存疑：失败可能反映记忆与语言产出限制，理解的测量至今无金标准（8.3）。
 - 语料来自1920年代日内瓦中产阶级少量儿童，普适性受限。
