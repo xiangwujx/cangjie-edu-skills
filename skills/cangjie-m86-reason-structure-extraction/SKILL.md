@@ -2,8 +2,8 @@
 name: cangjie-m86-reason-structure-extraction
 description: |
   当一群人各执一词、你想从结论转向理由时使用。可用“怕罚/关系/秩序/原则”作为低精度讨论索引，但它不是Kohlberg正式六阶段评分系统，且可能遗漏工具性交换、社会契约等结构。适用于初步讨论、冲突梳理和质性编码；正式阶段评分须使用标准化访谈和评分手册。语言信号：「各执一词」「都在说对方错」「同答不同理」「他到底凭什么」。适用于冲突调解、道德分歧梳理、质性访谈编码、团队讨论引导；不适用于只需事实裁定或对方拒绝给出理由的场合。英文触发：reason structure / same answer different reasons / extract the why / moral reasoning coding.
-source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development. Chinese edition:《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社，2004. Measurement source: Colby, A., & Kohlberg, L. (1987), The Measurement of Moral Judgment, Vol. I–II, including the Standard Issue Scoring Manual.
-source_chapter: Kohlberg (1984), moral-stage theory and interview method; Colby & Kohlberg (1987), Standard Issue Scoring Manual. Old chapter labels refer to the 2026 distillation manuscript.
+source_book: Kohlberg, L. (1984). Essays on Moral Development, Vol. II: The Psychology of Moral Development. Chinese edition:《道德发展心理学：道德阶段的本质与确证》，中文《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社2004年版，711页，ISBN 7-5617-3893-5。 Measurement source: Colby, A., & Kohlberg, L. (1987), The Measurement of Moral Judgment, Vol. I–II, including the Standard Issue Scoring Manual.
+source_chapter: Kohlberg (1984), moral-stage theory and interview method; Colby & Kohlberg (1987), Standard Issue Scoring Manual. Old chapter labels refer to the 2026 distillation manuscript.；2026年Kohlberg解析稿原始MD未在Library定位；各项外部文献需分别引用，不得合并为1984 Vol. II原文
 tags: [reason-structure, conflict, same-answer-different-reason, interview, coding]
 related_skills: [cangjie-m86-stage-not-label, cangjie-m86-conflict-restoration-five-step, cangjie-m86-judgment-action-gap]
 ---
