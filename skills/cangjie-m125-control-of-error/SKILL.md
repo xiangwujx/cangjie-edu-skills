@@ -3,7 +3,7 @@ name: cangjie-m125-control-of-error
 description: |
   当你要设计一个"能自我纠错"的材料、流程或系统，想让对错由事物本身而不是由主管/教师的评判给出时使用。语言信号：「怎么让他自己发现错了」「能不能不靠我盯着」「减少反复批改/校验」「防呆设计」。适用于教具设计、流程自动化、产品即时校验、评价系统改造；不适用于文学、伦理、开放创意等没有客观对错的领域。英文触发：control of error / self-correcting / poka-yoke / build feedback into the system.
 source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
-source_chapter: Chapter XII “Education of the Senses” (pp.168–177), especially the passage where control and correction of errors are yielded to didactic material (pp.172–173); related material descriptions in Chapters XIII–XVII.
+source_chapter: Chapter XII “Education of the Senses” (pp.168–177), especially the cylinder-block example and the passage where control and correction of errors are yielded to didactic material (pp.169–172); related material descriptions in Chapters XIII–XVII.
 tags: [error-control, self-correction, feedback, poka-yoke, auto-validation]
 related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-teacher-withdrawal, cangjie-m125-sensory-foundation-first]
 ---
