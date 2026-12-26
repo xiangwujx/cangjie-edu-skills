@@ -2,7 +2,7 @@
 name: cangjie-m89-non-deprivation-handoff
 description: |
   当你负责入园、转学、住院、换岗、机构接手，担心对方（孩子/新人/学生）在新环境"从头再来、丢了原来的本事"时使用。语言信号：「一切归零重新来」「到了新地方就得守新规矩」「他以前那套没用了」「先让他适应我们的规矩」。适用于入园/入学衔接、住院与机构照护、组织交接与并购整合、转岗 onboarding；不适用于对方原有习惯本身有害、或必须彻底重建的紧急纠正场景。英文触发：non-deprivation / continuity of care / transition handoff / onboarding / don't strip achievements.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
+source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), especially Part III “The Child and the Outside World”; the “non-deprivation” handoff checklist is a distiller's application. 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 第三部「孩子与大千世界」；第二节「总纲」其L7（机构须不剥夺已有成就）；第三节「认知迁移建构」迁移五；第六节表6-2「J10」
 tags: [continuity, transition, handoff, institution, onboarding]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-good-enough-care, cangjie-m89-transitional-space, cangjie-m89-alone-in-presence]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-good-enough
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「机构接手时，须先问『他原来会什么』——机构须以『不剥夺已有成就』为原则，把原有能力与依赖对象接续过去。」【转述·推断】
 
