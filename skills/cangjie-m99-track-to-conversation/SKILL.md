@@ -2,7 +2,7 @@
 name: cangjie-m99-track-to-conversation
 description: |
   当你发现课堂/培训只是"按进度跑完教案"、师生各唱各的、学生被训练成"配速员"，想把课程从预设跑道改造成师生共同生成意义的对话时使用。语言信号：「课上完了但没人真的懂」「只是在赶进度」「怎么让学生真正参与进来」「课程是会话不是跑道」。适用于课堂形态 redesign、研讨课/工作坊设计、教学理念更新；不适用于需要严格按标准流程操作的技能训练或安全规程。英文触发：curriculum as conversation / track to conversation / meaning-making / co-generative dialogue / teacher as midwife.
-source_book: 《后现代课程观》 小威廉姆·E·多尔
+source_book: William E. Doll Jr., A Post-Modern Perspective on Curriculum (Teachers College Press, 1993); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版书号另有变化）
 source_chapter: 结论章「课程即复杂会话；教师作为助产士」；第6节金句②④；第8节认知迁移「跑道改会话」；第11节哲学收束
 tags: [conversation, classroom, meaning-making, teacher-role, postmodern, paradigm-shift]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-self-organization-boundary, cangjie-m99-rigor-anchor, cangjie-m99-tyler-four-question-checkup]
