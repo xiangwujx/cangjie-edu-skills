@@ -2,7 +2,7 @@
 name: cangjie-m86-conflict-restoration-five-step
 description: |
   当你遇到一场道德分歧，想"不吵架地把它想清楚"并落成可执行规则时使用——按还原冲突、提取理由、定位不定级、加一设计、氛围行动五步走。语言信号：「怎么不吵架地解决」「分歧理不清」「怎么达成共识」「把争论变规则」。适用于村民议事、班级规则共建、团队冲突调解、组织规则设计；不适用于无真实义务冲突或组织者预设标准答案的场合（会变成表演）。英文触发：conflict restoration / moral disagreement five steps / dilemma deliberation / consensus rule-making.
-source_book: Distiller-created five-step teaching model based on Kohlberg, L. (1984), Essays on Moral Development, Vol. II: The Psychology of Moral Development (Chinese edition:《道德发展心理学：道德阶段的本质与确证》，中文《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社2004年版，711页，ISBN 7-5617-3893-5。) and later moral-education literature. This is not a Kohlberg-authored procedure.
+source_book: Distiller-created five-step teaching model based on Kohlberg, L. (1984), Essays on Moral Development, Vol. II: The Psychology of Moral Development: The Nature and Validity of Moral Stages (Chinese edition:《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社2004年版，711页，ISBN 7-5617-3893-5。) and later moral-education literature. This is not a Kohlberg-authored procedure.
 source_chapter: 2026 distillation manuscript, chapter 4 section 3 and table 9; theoretical references should be cited separately.；2026年Kohlberg解析稿原始MD未在Library定位；各项外部文献需分别引用，不得合并为1984 Vol. II原文
 tags: [conflict-resolution, five-steps, consensus, dilemma, rule-making]
 related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-stage-not-label, cangjie-m86-judgment-action-gap]
