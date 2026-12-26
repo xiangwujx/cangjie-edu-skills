@@ -2,7 +2,7 @@
 name: cangjie-m86-three-line-reading
 description: |
   当你读一套"阶段论/发展论/心理学理论"，发现它极易被读成一张排行榜或等级表，想保持三线并读、不把它简化时使用——结构线、证据线、哲学线同时跟进。语言信号：「别读成排行榜」「这理论怎么读」「结构证据价值分不清」「他在说事实还是主张」。适用于读理论原典、学术审计报告、德育/发展心理学文本；不适用于只需速览结论或纯应用手册。英文触发：three-line reading / structure evidence philosophy / avoid ranking table / read theory critically.
-source_book: Distiller-created reading framework based on Kohlberg, L. (1984), Essays on Moral Development, Vol. II: The Psychology of Moral Development (Chinese edition:《道德发展心理学：道德阶段的本质与确证》，中文《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社2004年版，711页，ISBN 7-5617-3893-5。), Colby & Kohlberg (1987) scoring research, and later cross-cultural/moral-psychology studies. This is not a Kohlberg-authored reading method.
+source_book: Distiller-created reading framework based on Kohlberg, L. (1984), Essays on Moral Development, Vol. II: The Psychology of Moral Development: The Nature and Validity of Moral Stages (Chinese edition:《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社2004年版，711页，ISBN 7-5617-3893-5。), Colby & Kohlberg (1987) scoring research, and later cross-cultural/moral-psychology studies. This is not a Kohlberg-authored reading method.
 source_chapter: 2026 distillation manuscript, reading-method section, table 2 and completion checklist; original theoretical sources must be cited separately.；2026年Kohlberg解析稿原始MD未在Library定位；各项外部文献需分别引用，不得合并为1984 Vol. II原文
 tags: [reading-method, three-lines, critical-reading, theory, anti-ranking]
 related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, cangjie-m86-withdrawal-condition]
