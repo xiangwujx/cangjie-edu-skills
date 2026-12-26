@@ -2,8 +2,8 @@
 name: cangjie-m89-holding-before-explanation
 description: |
   当你想用"讲道理/解释/纠正"去安抚一个正处于情绪中的人，却越讲越糟时使用。语言信号：「先跟他把道理讲清楚」「你怎么不听解释」「抱有什么用，得说清楚」「一哭就讲道理」。适用于婴儿照护、安抚情绪中的孩子/学生/伴侣/下属、危机现场的第一响应；不适用于对方已平静、需要理性决策或纯事务沟通的场合。英文触发：holding before explanation / holding environment / physical holding / containment / don't explain first.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
-source_chapter: 第二节「总纲与学术坐标」其四（在适当情境中先提供稳定支持，再进行解释）；第三节「认知迁移建构」模型二：抱持；第六节表6-1「抱持」；附录A「holding」
+source_book: D. W. Winnicott, “The Theory of the Parent-Infant Relationship” (1960); later collected in *The Maturational Processes and the Facilitating Environment* (1965); related discussion in *The Child, the Family and the Outside World* (1964). 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
+source_chapter: 1960年论文“The Theory of the Parent-Infant Relationship”；后收入*The Maturational Processes and the Facilitating Environment*（1965）；解析稿“抱持先于解释”为操作化概括
 tags: [holding, containment, pre-verbal, body-first, nonjudgment]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-transitional-space, cangjie-m89-reverse-the-rule]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「抱持（holding）先于解释：身体先被抱住，心理才成形；自我最初是一种『被抱持的体验』，不是一套观念。」【转述·推断】
 
@@ -22,11 +22,11 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-"抱持"被流行读成"多抱抱"，温尼科特的核心纠偏是：抱持（holding/holding environment）不等于单纯身体拥抱，而涉及照护环境的可靠性、连续性和对婴儿状态的适切回应；“身体被托住、时间被守住、情绪不被评判”是解析稿的三项操作化概括。它是自我成形的前条件：在被抱持之前，婴儿还没有一个"我"；自我最初是一种被抱持的体验，而不是一套观念。
+"抱持"被流行读成"多抱抱"，温尼科特的核心纠偏是：抱持（holding/holding environment）不等于单纯身体拥抱，而涉及照护环境的可靠性、连续性和对婴儿状态的适切回应；“身体被托住、时间被守住、情绪不被评判”是解析稿的三项操作化概括。它是自我成形的前条件：婴儿早期自我组织与可靠照护环境密切相关；“自我最初是一种被抱持的体验”是理论性概括，不表示婴儿在被抱持前完全没有心理活动或主体性。
 
 机制是"先身体、后观念"：早期心理发展与身体照护和环境可靠性密切相关；在情绪激活时先稳定安全感通常有帮助，但不能把所有解释、信息和必要指令都推迟（holding environment），而不是急着讲道理。它对抗的是"解释崇拜"——以为把道理讲清楚就能安抚，实际上在对方未被托住时，解释只会变成另一种要求（要求他理解、要求他平静）。
 
-温尼科特判断：抱持先于解释，这一洞见被后来的婴儿观察研究反复印证，是全书强处之一。可迁移到任何"先稳住人再处理事"的场景——安抚情绪中的孩子、危机第一响应、带教中的挫败时刻。关键边界：抱持不是"抱着不放"；过度陪伴同样破坏成长，抱持的目的是让对方最终能成形、能独处。
+本卡概括为“抱持先于解释”；后续婴儿观察研究可提供部分相容证据，但不能说它们已经完整验证温尼科特的精神分析理论。可迁移到任何"先稳住人再处理事"的场景——安抚情绪中的孩子、危机第一响应、带教中的挫败时刻。关键边界：抱持不是"抱着不放"；过度陪伴同样破坏成长，抱持的目的是让对方最终能成形、能独处。
 
 ---
 
