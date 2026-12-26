@@ -3,7 +3,7 @@ name: cangjie-m77-learning-type-diagnostic
 description: |
   当你设计教学/培训却不确定该用重复、联系旧知、制造冲突还是批判反思，或发现"方法对了却目标没达成"时使用。语言信号：「背了就忘」「理解了不会用」「怎么让他改掉旧想法」「成人培训要深到哪」。适用于课程目标分层、纠正性教学、成人教育、自学策略选择；不适用于目标本身尚不明确的场合。英文触发：four types of learning / cumulative assimilation accommodation transformative / learning type match / depth of learning.
 source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese translation《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010，332页，ISBN 9787504146144）；第2版2014年，333页，ISBN 9787504190529；2021年版340页，ISBN 9787519124427。实际蒸馏底本未确认。
-source_chapter: 第4章“Different types of learning”，明确区分累积、同化、顺应和转换四种学习类型；本卡将其用于目标诊断与方法匹配。
+source_chapter: 第4章“Different types of learning”，明确区分累积、同化、顺应和转换四种学习类型；本卡将其用于描述学习过程中的主要变化类型；策略选择仍须结合学习者、任务和情境，不由类型标签单独决定。
 tags: [learning-types, accommodation, transformative, objective-design, diagnosis]
 related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cangjie-m77-nine-step-design-loop, cangjie-m77-nonlearning-detective]
 ---
@@ -24,7 +24,7 @@ related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cang
 
 伊列雷斯区分累积、同化、顺应和转换等学习类型；它们描述不同学习机制，不能简单排列成每个人都必须逐级上升的固定阶梯：累积（新元素简单叠加，如背单词）、同化（纳入既有图式）、顺应（重构图式）、转换（整体人格与世界观改变）。四类型可帮助分析学习过程中发生了何种变化，但不能仅凭任务表面形式机械指定唯一教学方法；应结合学习者已有知识结构、内容性质、情境与目标判断。类型分析是解释工具，不是处方表。
 
-它对抗的是"一种方法教到底"的错觉——“类型错配是教学失败的头号元凶”缺少原文与比较研究依据，改为可能的教学设计问题之一。统计学课案例中，教师按"同化"教（讲清知识体系），学生需要的是"顺应"（用统计思维重构直觉），于是"He understood but couldn't change how he thinks"。
+它对抗的是"一种方法教到底"的错觉——类型错配可能是教学设计问题之一，但不能据此推断其在所有教学失败中占首要地位。统计学课案例中，教师按"同化"教（讲清知识体系），学生需要的是"顺应"（用统计思维重构直觉），于是"He understood but couldn't change how he thinks"。
 
 四种类型不是每个人必须依次攀升的阶段，也不宜简单理解为单一深度连续体。同一学习过程可能交织不同类型；转换性学习涉及较大范围的图式、意义或身份重组，常发生于对学习者具有重要意义的特殊情境，不能简化为“批判反思”或一律追求的最高目标。
 
@@ -100,7 +100,7 @@ related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cang
 
 ### 风险提示（解析稿归纳，作者归属待核）
 
-- 类型错配——按同化教却要顺应，是教学失败头号元凶。
+- 将某个类型与某种教学法机械绑定，或把类型错配当作所有学习失败的首要原因。
 - 强灌顺应与转换——缺认知冲突、安全氛围、批判对话时不可强行推进。
 - 把四类型当隔离箱体——忽视同一课程可四型并存。
 
