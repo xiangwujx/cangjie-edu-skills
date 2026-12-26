@@ -2,8 +2,8 @@
 name: cangjie-m116-definition-awareness
 description: |
   当你面对"课程""培训""学习项目"这类概念却说不清它到底是什么、不同人对着同一方案各说各话时使用。语言信号：「我们说的课程到底指什么」「方案讨论总在鸡同鸭讲」「先定义再动手」「目标和内容混在一起」。适用于课程方案评审、项目立项澄清、教研讨论开场；不适用于定义已是共识、只需执行的场合，也警惕陷入纯语词之争。英文触发：definition awareness / what is curriculum / define before design / concept clarification / curriculum as plan.
-source_book: 《课程理论：课程的基础、原理与问题》 施良方
-source_chapter: 2.总纲核心立论①课程界定；4.关键核心概念·课程定义；5.操作化五步程序①；8.认知迁移体系·模型4定义自觉
+source_book: 施良方，《课程理论：课程的基础、原理与问题》，教育科学出版社1996年初版，ISBN 9787504116109（337页）；2020年教育科学出版社出版第二版，ISBN 9787519123475。当前技能所据具体印次未能从原始蒸馏文件确认
+source_chapter: 解析稿内部锚点（章节名及序号须以所用版次目录核对）：2.总纲核心立论①课程界定；4.关键核心概念·课程定义；5.操作化五步程序①；8.认知迁移体系·模型4定义自觉
 tags: [definition, concept-clarification, curriculum, scoping, analysis]
 related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analysis-five-step, cangjie-m116-alignment-chain]
 ---
@@ -117,6 +117,6 @@ related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analys
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.核心立论①、4.课程定义概念表、5.五步程序①、8.模型4定义自觉多处佐证）／V2 ✓（可外推到项目立项、跨部门方案评审）／V3 ✓（"定义决定方案、定义之争常为语词之争"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对1996年初版及2020年第二版书目信息，但尚未取得所用版本正文逐页复核记录）（2.核心立论①、4.课程定义概念表、5.五步程序①、8.模型4定义自觉多处佐证）／V2 ✓（可外推到项目立项、跨部门方案评审）／V3 ✓（"定义决定方案、定义之争常为语词之争"为反直觉判断）
 - **来源文件**：施良方《课程理论：课程的基础、原理与问题》.md
 - **蒸馏时间**：2026-12-18
