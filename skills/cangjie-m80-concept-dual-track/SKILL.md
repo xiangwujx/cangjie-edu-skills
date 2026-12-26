@@ -67,7 +67,7 @@ related_skills: [cangjie-m80-concept-formation-stages, cangjie-m80-zpd-zone-loca
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m80-concept-formation-stages` 的区别：本 skill 处理"两类概念如何相遇"；四阶段讲"单个概念如何从含混长成系统"。
+- 与 `cangjie-m80-concept-formation-stages` 的区别：本 skill 处理"两类概念如何相遇"；三大阶段及其内部形式讲"单个概念如何从含混长成系统"。
 - 与 `cangjie-m80-zpd-zone-locator` 的区别：三区定位判定任务难度区；本 skill 判定概念在哪条轨道上、是否会师。
 
 ---
