@@ -2,8 +2,8 @@
 name: cangjie-m125-sensory-foundation-first
 description: |
   当你要教一个抽象概念/符号系统却教不进去，或学新领域一上来就啃抽象理论受挫时使用。语言信号：「概念太抽象听不懂」「一上来就讲理论没用」「先讲还是先练」「怎么打地基」。适用于读写启蒙、数学教具、成人学编程/外语/乐器、产品新手引导；不适用于已经具备充分感知地基、需要直接抽象推演的进阶阶段。英文触发：concrete before abstract / sensory foundation / manipulatives / learning by doing / sensorial groundwork.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 四.关键核心概念（一）第9—13章感官教育、第14—16章智力教育与读写；四.（二）核心概念6工作与动作教育；案例4读写爆发；九.（三）成人自我学习/产品设计场景
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapters XII–XV “Education of the Senses” and “Intellectual Education” (pp.168–244); Chapter XVI “Method for the Teaching of Reading and Writing” (pp.246–270); Chapter XVII “Description of the Method and Didactic Material Used” (pp.271–307). The text introduces reading and writing together and allows individual differences in which emerges first.
 tags: [sensory, concrete-to-abstract, manipulatives, sequencing, foundation]
 related_skills: [cangjie-m125-sensitive-period-timing, cangjie-m125-control-of-error, cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop]
 ---
@@ -120,5 +120,11 @@ related_skills: [cangjie-m125-sensitive-period-timing, cangjie-m125-control-of-e
 ## 审计信息
 
 - **三重验证**：V1 ✓（案例4读写爆发、第9—13章感官教育、第14—16章读写、七.（二）短句多处佐证）／V2 ✓（可外推到成人学编程/外语/乐器、产品新手引导等书中明列场景）／V3 ✓（"先写后读""教得越少学得越多"为反直觉判断）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。
