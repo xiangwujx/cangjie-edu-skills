@@ -8,7 +8,7 @@ tags: [zpd, calibration, assessment, assisted-performance, measurement]
 related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-mediation-boundary-guard, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-triangle]
 ---
 
-# ZPD 校准：把"跳一跳"还原成可测的可教区间
+# ZPD 校准：把"跳一跳"转成可观察的教学判断
 
 ## R — 来源锚点与编者文本状态 (Reading)
 
