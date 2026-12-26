@@ -2,8 +2,8 @@
 name: cangjie-m126-canonical-internal-critique
 description: |
   当你要改革一个传统/经典/组织文化却遭到"这是祖传的、不能改"的抵制，或想为改革找到经典内部的正当性时使用。语言信号：「经典不能动」「这是我们的传统」「改革是不是背叛祖先」「经典里有没有支持改革的话」。适用于课程改革、文化传统更新、宗教/学派革新、企业史与组织文化的自我更新；不适用于证明诠释选择本身可能反向征用，也不能替代权力结构的实际改变。英文触发：internal critique of tradition / reform from within the canon / reclaim the classics / critical heritage.
-source_book: 《培养人性》 玛莎·努斯鲍姆
-source_chapter: 第3节 F5经典即改革资源；第4节 核心概念「经典即改革资源」；第5节 五步流程第四步·经典对话；第7节 纠偏误读一、真问题三
+source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
+source_chapter: Chapter I “Socratic Self-Examination” (pp.15–49), Chapter II “Citizens of the World” (pp.50–84), Chapter VIII “Socrates in the Religious University” (pp.257–292), and Conclusion (pp.293–304). The “internal critique of the canon” workflow is a distiller’s interpretation.
 tags: [canon, internal-critique, reform, tradition, hermeneutics]
 related_skills: [cangjie-m126-socratic-self-examination, cangjie-m126-concentric-circles, cangjie-m126-argument-audit, cangjie-m126-capability-first-design]
 ---
@@ -118,5 +118,11 @@ related_skills: [cangjie-m126-socratic-self-examination, cangjie-m126-concentric
 ## 审计信息
 
 - **三重验证**：V1 ✓（第3节F5、第4节核心概念、第5节第四步、第7节真问题三/纠偏一多处佐证）／V2 ✓（可外推到宗教/学派/企业史等任何传统的自我更新，第8节明列）／V3 ✓（"冻结经典即背叛经典、经典属于改革者"为反直觉判断）
-- **来源文件**：玛莎·努斯鲍姆《培养人性》Y.md
+- **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m126专项审计复核
+- 已按1997年Harvard University Press英文版目录核对章节：导论；Chapter I Socratic Self-Examination；Chapter II Citizens of the World；Chapter III The Narrative Imagination；Chapter IV–VIII为具体课程/校园案例；结语The New Liberal Education。
+- 原著的三项教育能力为批判性自我省察、世界公民意识、叙事想象力；不得与Nussbaum后期的Capability Approach及十项核心能力清单混为一谈。
+- 原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
