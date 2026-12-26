@@ -2,8 +2,8 @@
 name: cangjie-m75-learn-to-learn
 description: |
   当你要设定学习目标或课程目标，却只能列出"要掌握哪些知识点"，想把目标改写成"持续学会什么"时使用。语言信号：「学什么内容」「大纲怎么定」「教完就结束了」「学会学习」。适用于课程设计、培训目标设定、个人学习计划、组织能力建设；不适用于内容固定且一次掌握的记背任务（如安全规程、操作流程）。英文触发：learn to learn / learning how to learn /无固定内容 no fixed content / habit of learning / metacognition.
-source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第二部分之二「内容和方法」（第96页）；第三节 F6方法框架；第二节 核心立论「学会学习论」；第五节「三个真问题」真问题二
+source_book: Paul Lengrand, *An Introduction to Lifelong Education* (Croom Helm / UNESCO Press, 1975), New Enlarged Edition; material originally published under the same title by UNESCO in 1970. The 1985 Chinese translation is 保尔·朗格朗《终身教育引论》（周南照、陈树清译，中国对外翻译出版公司，1985，145页；该版目录含1975增订版第二部分第6章“与作者的谈话”，但1985版直接底本仍待版权页确认）。
+source_chapter: Part II, Chapter 2, “Content and methods” (English edition p.109; Chinese 1985 edition around p.96), read with Part I, Chapter 1 on technological change and Part I, Chapter 4 on educational objectives. The author warns that “learning to learn” can become a worn formula, then specifies capacities such as reflection, work organisation, analysis/synthesis, dialogue and teamwork.
 tags: [learn-to-learn, goal-setting, curriculum, metacognition, method]
 related_skills: [cangjie-m75-stock-flow-reframe, cangjie-m75-multi-channel-supply, cangjie-m75-dialogic-closure]
 ---
@@ -16,7 +16,7 @@ related_skills: [cangjie-m75-stock-flow-reframe, cangjie-m75-multi-channel-suppl
 
 > 「终身教育没有固定的内容，其重点是养成学习的习惯和获得继续学习所需要的各种能力，即『学会学习』；没有固定的方法，提倡动用多种方法并吸收校外环境中形成的经验。」【解析稿转述/蒸馏者推断，非原文引语】
 
-— 据解析文本「第二部分之二 内容和方法」「第三节 F6方法框架」「第二节 学会学习论」【转述·推断】，锚点：第二部分之二第96页、F6方法框架、第五节真问题二、第八节费曼式核心论点第3条
+— 据1975年英文增订版第二部分第2章“Content and methods”核对；“学会学习”并非空口号，作者进一步列出反思、组织工作、分析与综合、对话和团队合作等能力。
 
 ---
 
@@ -124,6 +124,6 @@ related_skills: [cangjie-m75-stock-flow-reframe, cangjie-m75-multi-channel-suppl
 ## 审计信息
 
 - **审计状态**：书目与译本线索已核；原始蒸馏MD和原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（第二部分之二第96页、第三节F6方法框架、第二节学会学习论、第五节真问题二、第八节核心论点3多处佐证）／V2 ✓（可外推到培训目标、个人计划、组织能力建设等书中未明说场景）／V3 ✓（"无固定内容、无固定方法""脱离内容的一般学习法迁移有限"为反直觉判断）
-- **来源文件**：保尔·朗格朗《终身教育引论》@.md
+- **三重验证**：V1：1975年英文增订版原文与章节结构已核；1985年中文版本书目已核，中文逐页映射待补／V2：迁移场景为蒸馏者扩展／V3：作者命题、经济学比喻与操作化工具已区分
+- **来源文件**：原标注的《终身教育引论》.md未在当前分支或资料库中找到；1975年英文原文可核，1985年中文逐页校勘待补
 - **蒸馏时间**：2026-12-18
