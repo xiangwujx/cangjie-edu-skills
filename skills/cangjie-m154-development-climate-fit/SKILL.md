@@ -24,7 +24,7 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 机制是"意义的情境性"：同一个提问、同一种反馈、同一条规则，对一个学生是挑战，对另一个是威胁；对一种文化是尊重，对另一种是冒犯。因此教学诊断应问：当前任务需要哪些认知准备？学生有哪些先备经验与社会情感支持需求？课程的社会、情感、智力气氛是支持还是抑制学习？文化和结构条件是否改变了教学行为的意义？不应据此给学生分配未经测量的阶段标签。
 
-它对抗的是"一套教法包打天下"的普遍主义幻觉。但作者在此留下最深的裂缝，并由人类学与社会文化批评（拉夫与温格一线，及本书人类学作者诺曼的内部张力）点破：把"课堂气氛"与"发展水平"当作教师可调的变量，预设了课堂是教师的领地；而课堂文化实由师生共同实践生成，"发展水平差异"往往铭刻着阶层与语言资本——原理六的心理学化处理可能把结构问题个体化。
+它对抗的是“一套教法包打天下”的普遍主义幻觉。后半段关于课堂文化共同生成、阶层与语言资本影响发展表现的批评，是蒸馏者引入Lave与Wenger等社会文化理论后的外部批判性延伸；不是Ambrose等作者在原理六中对自身理论的自我批评，也不能归为合著者Norman明确提出的反驳。
 
 ---
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 - 「同一招对不同人效果不同 / 因材施教」
 - 「课堂气氛 / 氛围不对 / 安全感」
-- 「他发展到哪个阶段 / 文化差异」
-- 英文：developmental level / classroom climate / social emotional climate / cultural position
+- 「当前任务需要哪些发展准备 / 学生的社会情感与文化经验如何影响参与」
+- 英文：developmental readiness / intellectual development / classroom climate / social-emotional climate / sociocultural identity
 
 ### 与相邻 skill 的区分
 
