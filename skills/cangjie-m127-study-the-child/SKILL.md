@@ -2,8 +2,8 @@
 name: cangjie-m127-study-the-child
 description: |
   当你接手一个新班级、新团队、新客户，或面对一个"教不会/管不动"的人，想弄清他到底是谁而不是急着上手时使用。语言信号：「先了解他的情况」「这孩子到底怎么了」「一人一档」「从爱具体的孩子开始」。适用于接班班主任、新管理者onboarding、个性化教学与销售、家庭教育；不适用于一次性、无需了解个体的标准化交易，也不把档案变成标签化监控。英文触发：study the child / know each individual / case profile / start from the concrete person.
-source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
-source_chapter: 3「全书思维框架·第一环研究孩子（第1—2章）」；4.1「分篇论点·研究孩子」；6「心灵教育九步闭环·第一步研究孩子」；6「九步闭环实操·季娜案例」
+source_book: Vasyl Sukhomlynsky, Serdtse otdaiu detiam (Сердце отдаю детям; first Russian edition, 1969). The 2012 Kyiv edition, prepared by Olga Sukhomlynska, is based on the author’s 1966 manuscript; Alan Cockerill’s 2016 English translation My Heart I Give to Children is based on that 2012 edition. Chinese editions include the 2022 Lijiang translation by Jin Fang and Du Linjie (ISBN 9787540791780) and a 2023 People’s Education Press edition (ISBN 9787107372810); the exact Chinese edition used by this distillation has not been identified. The author explicitly presents the book as an account of work with a specific cohort over five years, not a universal manual.
+source_chapter: Part One “The first year—studying the children” and “My students’ parents” (pp.15–30); the cohort of 31 six-year-olds and family visits are described at the beginning of the book. Part Two “Not a day without concern for others” (pp.280–287) provides later examples of understanding children’s grief.
 tags: [individualization, case-study, observation, onboarding, relationships]
 related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-five-education-lens, cangjie-m127-joy-calibration]
 ---
@@ -123,3 +123,9 @@ related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-five-educatio
 - **三重验证**：V1 ✓（3第一环、4.1研究孩子、六第一步、六季娜案例、0.1作者观察2700人多处佐证）／V2 ✓（可外推到团队onboarding、客户管理、医患等书中未明说场景）／V3 ✓（"一切教育从研究具体的孩子开始"为反直觉判断——先于方法）
 - **来源文件**：瓦西里·苏霍姆林斯基《把整个心灵献给孩子》.md
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m127专项审计复核
+- 已区分1969年俄文初版、2012年依据1966年手稿整理的俄文版、2016年Alan Cockerill英译本，以及不同中文译本；本次章节页码仅对应2016年英译本，不得直接套用到未确认的中文版本。
+- 作者在序言中明确说明本书记录的是特定儿童群体的五年教育实践，不是可直接套用的普遍手册。案例、经验判断与蒸馏者工具须分层标注。
+- 原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
