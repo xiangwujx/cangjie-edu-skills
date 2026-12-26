@@ -61,7 +61,7 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-learning-fit-di
 - 「这么多方法到底选哪个 / 纠结选哪种」
 - 「试了两天没效果就换了 / 三分钟热度」
 - 「试错是不是浪费时间 / 怎么验证适合我」
-- 英文：trial and match / A/B trial / method selection / two-week observation
+- 英文：trial a（蒸馏者构造的跨Skill迁移示例，非原著案例）nd match / A/B trial / method selection / two-week observation
 
 ### 与相邻 skill 的区分
 
@@ -117,6 +117,6 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-learning-fit-di
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（七.2短句、二.2相亲式、4.2定义、六.第三步、9.1试错律多处佐证）／V2 ✓（可外推到工具选型、方案比选等书中未明说场景）／V3 ✓（"试错是匹配成本不是失败记录"为反直觉判断）
+- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到工具选型、方案比选等书中未明说场景）／V3 ✓（"试错是匹配成本不是失败记录"为反直觉判断）
 - **来源文件**：斋藤孝《学会学习：从认知自我到高效学习》.md
 - **蒸馏时间**：2026-12-18
