@@ -1,18 +1,18 @@
 ---
 name: cangjie-m125-prepared-environment
 description: |
-  当你要为学习、工作或生活设计一个"能让人自己运转起来"的空间/系统，想减少依赖监督与反复提醒时使用。语言信号：「怎么布置才能让他自己来」「如何减少对人的监督」「环境该怎么设计」「怎样让人自主取用和归位」。适用于教室布置、居家学习角、团队办公结构、产品新手路径；不适用于无客观对错的开放伦理情境，也不替代必要的直接教学。英文触发：prepared environment / third teacher / child-sized design / self-education.
+  当你要为学习、工作或生活设计一个"能让人自己运转起来"的空间/系统，想减少依赖监督与反复提醒时使用。语言信号：「怎么布置才能让他自己来」「如何减少对人的监督」「环境该怎么设计」「怎样让人自主取用和归位」。适用于教室布置、居家学习角、团队办公结构、产品新手路径；不适用于无客观对错的开放伦理情境，也不替代必要的直接教学。英文触发：prepared environment / child-sized design / self-education.
 source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
 source_chapter: Chapter III “Inaugural Address…” (pp.48–70), Chapter IV “Pedagogical Methods Used in the Children’s Houses” (pp.72–84; environment and schoolroom furnishings at p.80), Chapter V “Discipline” (pp.86–105), and Chapter VI “How the Lesson Should Be Given” (pp.107–116). “Prepared environment” is a later summary label, not the 1912 book’s exact named five-principle model.
-tags: [environment-design, third-teacher, autonomy, order, child-sized]
-related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-control-of-error, cangjie-m125-teacher-withdrawal, cangjie-m125-observation-first-loop]
+tags: [environment-design, autonomy, order, child-sized, accessible-materials]
+related_skills: [cangjie-m125-control-of-error, cangjie-m125-teacher-withdrawal, cangjie-m125-observation-first-loop]
 ---
 
-# 有准备的环境：把环境设计成"第三位教师"
+# 有准备的环境：让空间支持儿童的独立活动
 
 ## R — 原文 (Reading)
 
-> 「环境不是容器而是'第三位教师'（与儿童、成人并列）；它通过秩序、美感、儿童尺度、自由选择、错误控制五原则，使儿童能够脱离成人直接指导而自我教育。」【原文】
+> Montessori讨论儿童之家中的空间布置、儿童尺度家具和可供儿童独立使用的材料；环境应为儿童活动提供条件与空间。【据1912年英译本Chapter III–IV意译；“第三位教师”不是本书用语】
 
 — 据解析文本「四.核心概念3·有准备的环境」与「第3—4章 儿童之家与历史方法」【原文】，锚点：四.（二）3释义与边界、四.（一）第3—4章"环境必须为儿童而建而非为儿童而设"、九.（三）家庭教育/学校教育场景
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-contr
 
 ## I — 方法论骨架 (Interpretation)
 
-有准备的环境把环境从"中性背景"提升为"构成性变量"——它是与儿童、成人并列的第三位教师。设计的目标不是让人被管好，而是让人能脱离成人的直接指导而自我教育。五条原则是：秩序、美感、主体尺度、自由选择、错误控制。
+“有准备的环境”是后世对Montessori环境设计思想的概括性标签；1912年文本具体讨论儿童之家、环境与教室陈设、纪律、材料和自由活动，但没有提出“第三位教师”概念，也没有列出统一的“五原则”。本卡把秩序、儿童尺度、材料可及、选择空间和反馈线索整理为设计检查项，属于蒸馏者工具。
 
-机制是"把成人的职能物化进环境"：把秩序交给空间布局，把对错交给材料反馈，把选择权交给可及的摆放，把节奏交给人自己。这样教师才能退隐为观察者与时机判断者。它对抗的是"为儿童而设却不为儿童而建"的成人尺度环境——家具、教具、动线都是成人规格，孩子只能不断求助与磕碰。
+环境通过家具尺度、物品可及性、空间秩序和材料安排，为儿童提供行动机会；它不能创造儿童能力，也不是决定行为的唯一变量。教师仍需示范、观察、指导并处理安全与关系问题。设计目标是减少不必要的依赖，让儿童在适当边界内自主活动。
 
-作者判断：环境不是教育发生的地方，而是教育发生的机制本身。这一技术可迁移到居家学习角、团队办公结构、产品新手引导等场景：凡希望"人自发运转、少靠监督"处，先把环境准备好。关键边界：高度依赖设计者的专业判断，"准备好"没有客观量表，保真度（fidelity）成为实施成效的分歧点——半吊子的准备可能比不准备更糟。
+本卡将儿童之家中的环境安排迁移到居家学习角、团队办公结构和产品新手路径，属于蒸馏者类比。环境设计需要持续观察和调整；“实施保真度”是后来的研究语言，不应写成Montessori在1912年原著中的结论。
 
 ---
 
@@ -32,15 +32,15 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-contr
 
 ### 案例 1：儿童之家的空间改造（第3—4章、案例1）
 - **问题**：圣洛伦佐贫民区空间恶劣，儿童被视为不可救药。
-- **方法论的使用**：家具、教具、动线全部儿童尺度化，空间"为儿童而建"，投放自纠错教具，形成秩序与自由选择的环境。
-- **结论**：环境是构成性变量，不是背景。
+- **方法论的使用**：原著描述儿童之家中儿童尺度的家具、可操作材料与教室组织；把它归纳为“空间—材料—可及性”设计，是本卡的分析框架。
+- **结论**：空间与材料会影响儿童能否独立行动，但不是儿童发展和行为的唯一决定因素。
 - **结果**：儿童脱离成人直接指导而自我教育，自发秩序与书写爆发出现。
 
 ### 案例 2：家庭教育中的儿童尺度功能区（九.（三）家庭教育场景）
 - **问题**：孩子不阅读、依赖催促、物品乱丢。
-- **方法论的使用**：设儿童尺度功能区——物品可及、可自主取放、可归位自纠，保留不被打断的自主时段。
-- **结论**：把秩序与选择权物化进环境，减少对人的监督。
-- **结果**：孩子可自行取阅与归位，专注时段得到保护。
+- **方法论的使用**：这是蒸馏者提出的家庭迁移示例：设置儿童可及的物品位置、明确归位方式，并在安全范围内保留自主活动时间。
+- **结论**：把物品位置、可及性和归位方式设计清楚，可能减少不必要的提醒，但不能取代成人指导。
+- **结果**：预期是减少不必要的求助与提醒；实际效果需观察，不能预设儿童一定会自发形成秩序。
 
 ---
 
@@ -59,12 +59,12 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-contr
 - 「怎么布置才能让他自己来 / 自主取用」
 - 「不要老盯着 / 减少对人的依赖」
 - 「环境该怎么设计 / 空间尺度 / 动线」
-- 英文：prepared environment / third teacher / self-service design / affordance
+- 英文：prepared environment / self-service design / affordance
 
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m125-environment-mismatch-diagnosis` 的区别：诊断判断"是否错配"，本 skill 给出"如何重构"的处方。
-- 与 `cangjie-m125-control-of-error` 的区别：错误控制是五原则之一，本 skill 覆盖秩序、美感、尺度、选择、纠错的完整设计。
+- 与 `cangjie-m125-control-of-error` 的区别：本Skill讨论整体空间与材料安排；错误控制只处理材料或流程中可明确反馈的任务维度。“五原则”是蒸馏者检查表，不是原著编号。
 
 ---
 
@@ -90,20 +90,20 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-contr
 
 ### 不要在以下情况使用此 skill
 
-- 无客观对错的开放伦理、文学、创意领域——难以内置错误控制。
+- 对开放伦理、文学和创意任务，不要把环境设计误当作自动判定正确答案的机制；空间与材料仍可支持探索。
 - 需要即时直接教学才能安全操作的高危任务。
 - 时间极紧、一次性完成的场合，不值得投入环境设计成本。
 
-### 作者在书中警告的失败模式
+### 使用风险与常见误读（审计者归纳）
 
 - "为儿童而设却不为儿童而建"——成人尺度的伪准备。
-- 低保真实施——"名为自由实为放羊"，效应最大者出现在高保真实施中。
+- 把“自由”误解为没有边界、没有观察和没有指导；实施质量需要结合具体情境评估，不能把后来的“保真度”研究冒充原著结论。
 - 把环境准备当成一次性布置，缺乏基于观察的持续微调。
 
-### 作者的盲点 / 时代局限
+### 证据边界与时代限制（分析者评注）
 
 - "准备好"无客观量表，高度依赖设计者专业判断，难以大规模复制。
-- 成书于1909年，未覆盖数字原住民、信息过载与屏幕环境对感官生态的重塑。
+- 1912年英文版形成于数字媒介出现之前，未讨论屏幕环境、信息过载和现代数字可及性问题。
 
 ### 容易混淆的邻近方法论
 
@@ -120,7 +120,7 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-contr
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.核心概念3、第3—4章儿童之家、九.（三）家庭/学校场景多处佐证）／V2 ✓（可外推到团队办公结构、产品新手路径等案例7明列迁移场景）／V3 ✓（"环境是第三位教师、不是背景"为反直觉命题）
+- **来源核验状态**：1912年版Chapter III–VI讨论儿童之家、环境陈设、纪律和课程活动；“第三位教师”不属于Montessori原著术语，五项检查表与家庭/团队/产品迁移均为蒸馏者工具。原始蒸馏稿未定位；本卡状态为“修改/待核”，不验收通过。
 - **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
 
