@@ -2,8 +2,8 @@
 name: cangjie-m126-capability-first-design
 description: |
   当你要设计课程、学习计划或评估体系，却陷入"该教哪些知识点/书单"的清单堆砌时使用。语言信号：「到底该教什么 content」「先定书单还是先定目标」「课程目标怎么写」「教完就忘怎么办」。适用于课程设计、通识教育改革、培训大纲、机构评估；不适用于纯技能操作流程或需要标准化知识清单的应试备考。英文触发：capability-first / backward design / educate the whole person / aims before content.
-source_book: 《培养人性》 玛莎·努斯鲍姆
-source_chapter: 第2节 总纲与学术坐标（humanitas纲领）；第3节 F1培养人性纲领、F7能力取向评估；第8节 认知迁移体系「教育目的降级」
+source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
+source_chapter: Introduction (pp.1–14), Chapters I–III (pp.15–112), and Conclusion (pp.293–304). The three capacities are educational aims for liberal education, not the later Capability Approach or the list of ten central capabilities.
 tags: [capability, curriculum-design, humanitas, aims, assessment]
 related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles]
 ---
@@ -119,5 +119,11 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-se
 ## 审计信息
 
 - **三重验证**：V1 ✓（第2节总纲、F1/F7、第8节教育目的降级多处佐证）／V2 ✓（可外推到课程设计、培训大纲、机构评估等书中明说场景）／V3 ✓（"教育目的不是传输信息而是培养完整的人"为反直觉判断）
-- **来源文件**：玛莎·努斯鲍姆《培养人性》Y.md
+- **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m126专项审计复核
+- 已按1997年Harvard University Press英文版目录核对章节：导论；Chapter I Socratic Self-Examination；Chapter II Citizens of the World；Chapter III The Narrative Imagination；Chapter IV–VIII为具体课程/校园案例；结语The New Liberal Education。
+- 原著的三项教育能力为批判性自我省察、世界公民意识、叙事想象力；不得与Nussbaum后期的Capability Approach及十项核心能力清单混为一谈。
+- 原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
