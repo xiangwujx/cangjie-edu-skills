@@ -2,8 +2,8 @@
 name: cangjie-m63-self-org-condition-design
 description: |
   当你要设计一门在线课、工作坊或学习活动，想从"定内容定顺序"改为"给条件让路径自己长出来"时使用。语言信号：「课程怎么设计」「学生没有主动性」「开放课流失率高」。适用于课程设计、cMOOC、企业培训、项目式学习；不适用于新手需要脚手架的基础技能教学、纯事实传递。英文触发：self-organization / connectivist course design / condition setting / cMOOC / enabling constraints.
-source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节一「模型四自组织」；第三节三「迁移二·课程设计」；第四节二「动作四设条件」；第三节四「边界二：自组织不是不设计」
+source_book: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” International Journal of Instructional Technology and Distance Learning, 2(1), January 2005, pp.3–9; first posted on eLearnspace, December 12, 2004.
+source_chapter: “An Alternative Theory,” journal p.6 (self-organization and open systems); “Connectivism,” pp.7–8 (networked knowledge and organizational knowledge flow). The source–task–gathering design framework and CCK08 case are distiller-created/later applications.
 tags: [self-organization, course-design, cMOOC, enabling-conditions, learning-ecology]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-m63-decision-trace, cangjie-m63-connectivism-boundary-guard]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-
 
 ## R — 原文 (Reading)
 
-> 「学习不是被'设计好的路径'送进去，而是在局部规则与反馈中自己长出来；设计者的工作是'给条件'，不是'给路线'。」【转述·推断】（解析文本据论文自组织观重建）
+> 「Siemens引入自组织理论，讨论学习系统如何在开放环境中形成结构与模式。」【转述】“给条件、不定路线”以及“源—任务—汇聚”三项设计框架，是蒸馏者将自组织概念迁移到课程设计的方案。
 
 — 据解析文本「第三节 认知迁移建构·模型四自组织」「第四节 动作四设条件」，锚点：原则1、导论自组织、表3-1
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-
 
 ## I — 方法论骨架 (Interpretation)
 
-自组织是论文借自复杂性科学的核心语汇：整体秩序由局部规则与反馈长出，而非自上而下设计。迁移到教学，就是把"定内容、定顺序"改为"定节点、定任务、定汇聚"——设计者提供条件，学习者自己长出路径。
+Siemens借助复杂性与自组织理论解释网络学习系统中结构和模式的形成；这不意味着教学设计可以完全取消目标、内容与支持。本卡把这一思想迁移为“定节点、定任务、定汇聚”的课程设计框架，属于蒸馏者的教学应用。
 
-解析文本把条件具体化为三件：源（可靠源）、任务（真实任务）、汇聚（让学生互相连的机制）。动作四要求："为一次学习活动设计'源、任务、汇聚'三件，而不是设计'课时与顺序'。"迁移二进一步给出做法：一门课设一个"公共产出"（如共建一份资源地图），并要求每人至少跨出一次同温层。
+本卡将课程条件具体化为三件：源（可靠信息源）、任务（真实任务）、汇聚（让学习者互相连接的机制）。公共产出、资源地图和跨同温层次数都是蒸馏者设计建议，不是Siemens在2005论文中提出的课程模板。
 
 它对抗的是两种误读：一是"自组织=不设计/放任"，二是把课程做成录播内容的传递。作者判断：课程应从"传递"转为"建网"；但解析文本明确警告"给条件本身就是设计：源要可靠、任务要真实、汇聚机制要在"。
 
@@ -32,13 +32,13 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：CCK08 cMOOC 实践（第一节年表、第七节成败评估）
+### 示例 1：CCK08 cMOOC后续实践（2008年案例，晚于Siemens 2005论文）
 - **问题**：2008 年西蒙斯与唐斯要验证"联通主义"能否落地为课程。
 - **方法论的使用**：开设 CCK08（早期 cMOOC），以建网与自治为特征，让学习者共建议题，而非按固定内容讲授。
 - **结论**：cMOOC 打开了开放课程的想象，是"从理论到课程"的关键一步。
-- **结果**：成为 MOOC 史的关键节点，但也暴露完成率低、结构弱的问题。
+- **结果**：成为后来cMOOC实践的代表案例；课程完成率与结构问题须引用2008年及后续研究，不能当作2005论文中的实证结果。
 
-### 案例 2：迁移二·课程设计（第三节，【转述·推断】分析者构造）
+### 示例 2：源—任务—汇聚课程框架（蒸馏者构造案例）
 - **问题**：课程以"定内容、定顺序"为中心，学生被动接收。
 - **方法论的使用**：改为"定节点、定任务、定汇聚"——给可靠源、给真实任务、给互相连的机制；设一个公共产出（共建资源地图），要求每人至少跨出一次同温层。
 - **结论**：课程从"传递"转为"建网"。
@@ -94,12 +94,12 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-
 - 低龄学习者——自主建网能力不足。
 - 纯事实传递（如背单词、记公式）。
 
-### 作者在书中警告的失败模式
+### 本卡识别的设计风险
 
 - 把"自组织"当"不设计"：取消结构与任务，导致 cMOOC 高流失。
 - 把"学习不必以完成为准"当成托词——解析文本评为"中：易成托词"。
 
-### 作者的盲点 / 时代局限
+### 原文未覆盖与本卡补充的部分
 
 - "谁来定条件"是课程政治问题，论文未处理。
 -  pedagogy 模糊：原则难落地为可保障的课程。
@@ -119,6 +119,6 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节模型四自组织、迁移二课程设计、第四节动作四、CCK08实践多锚佐证）／V2 ✓（可外推到工作坊、企业培训、项目式学习）／V3 ✓（"给条件不给路线""自组织不是不设计"为反直觉判断）
+- **三重验证**：V1：原文支持自组织、网络知识与组织知识流；源—任务—汇聚框架为蒸馏者设计，CCK08为2008年后续实践。／V2 ✓（可外推到工作坊、企业培训、项目式学习）／V3 ✓（"给条件不给路线""自组织不是不设计"为反直觉判断）
 - **来源文件**：乔治·西蒙斯《连通主义学习理论》SY.md
 - **蒸馏时间**：2026-12-18
