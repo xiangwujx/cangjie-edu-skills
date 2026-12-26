@@ -2,7 +2,7 @@
 name: cangjie-m64-polemic-triage
 description: |
   当你需要在短时间内判断一份文本是"研究"还是"动员/檄文"，或要系统拆解一篇"某价值与某群体必然冲突"的雄辩时使用。语言信号：「这篇文章是客观分析还是带节奏」「怎么快速看穿一篇檄文」「读书会怎么讨论这种文章」。适用于政策辩论、行业白皮书、公共声明、读书会、自我审查写作；不适用于前提公开、证据充分的实证论文。英文触发：polemic detection / rhetorical triage / research versus manifesto / propaganda analysis / critical reading checklist.
-source_book: 井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月；国立国会图书馆另记1893年5月再版；SY.md未标明采用哪一版本）
+source_book: 井上哲次郎《教育ト宗教ノ衝突》（敬業社，1893年4月初版；另有同年4月增补2版及5月再版记录；SY.md未标明采用哪一版本）
 source_chapter: SY.md分析稿第三节组织级体检表、第五节三把钥匙与九步操作、结语四问；这些是解析稿结构，不是已核实的原书章节或作者方法。
 tags: [polemic, triage, critical-reading, checklist, manifesto-detection]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cangjie-m64-freedom-bisection, cangjie-m64-case-representativeness]
