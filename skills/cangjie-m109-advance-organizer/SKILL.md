@@ -2,7 +2,7 @@
 name: cangjie-m109-advance-organizer
 description: |
   当你要把一块新知识/新内容讲给别人，却担心对方"没有接收框架、听了也挂不住"时使用。语言信号：「怎么导入」「怎么让新内容接得上」「桥怎么搭」「学生没有锚点」。适用于备课开场、汇报引入、写作承接、产品新手引导；不适用于纯机械记背、对方对领域完全陌生到无任何旧知可挂的场合。英文触发：advance organizer / cognitive bridge / anchoring / scaffolding new material.
-source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
+source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
 source_chapter: 第6章「STEP 3 组织者设计」；4.2「先行组织者（Advance Organizer）」；7.2核心短句5；6.2「组织者质量三检」
 tags: [advance-organizer, anchoring, bridge, meaningful-learning, instructional-design]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-five-step-lesson-loop, cangjie-m109-forgetting-rediagnosis]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-int
 
 ## R — 来源锚点与版本状态 (Reading)
 
-**版本线索：**原著为David P. Ausubel, *Educational Psychology: A Cognitive View*（Holt, Rinehart and Winston, 1968）。本组解析稿引用的“1.2、2.2、4.2、6 STEP1—5、7.2核心短句、9.4”等是现代解析文本内部编号，不是原书章节编号；该解析文本原始文件未在Library定位。先行组织者、认知结构、同化类型、渐进分化、综合贯通和模糊性同化可追溯奥苏贝尔理论；三变量诊断、五步备课闭环、固定检查表、案例和若干金句属于解析者/蒸馏者操作化，须分开归属。中文实际底本、译者和版次待确认。
+**版本线索：**原著以David P. Ausubel, *Educational Psychology: A Cognitive View*（1968）初版为起点；本组中文译本《教育心理学：认知观点》对应Ausubel、Novak与Hanesian合著的1978年第二版，具体印次仍须核版权页。本组解析稿引用的“1.2、2.2、4.2、6 STEP1—5、7.2核心短句、9.4”等是现代解析文本内部编号，不是原书章节编号；该解析文本原始文件未在Library定位。先行组织者、认知结构、同化类型、渐进分化、综合贯通和模糊性同化可追溯奥苏贝尔理论；三变量诊断、五步备课闭环、固定检查表、案例和若干金句属于解析者/蒸馏者操作化，须分开归属。中文实际底本、译者和版次待确认。
 
 > 「【解析稿三项质量检查】先行组织者通常应具有较高的概括/包摄水平，并能与学习者已有认知结构建立联系；“高于、包摄、锚定”三项检查是蒸馏者操作化，不作为奥苏贝尔逐字原句。」【原文】
 
