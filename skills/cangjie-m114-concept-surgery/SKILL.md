@@ -2,8 +2,8 @@
 name: cangjie-m114-concept-surgery
 description: |
   当一场争论卡在一个含混词上、大家各说各话无法判断，或想把一个抽象原则变成可操作标准时使用。语言信号：「这词到底什么意思」「各说各话争不清」「怎么把原则落地」「定义之争」。适用于概念澄清、争论梳理、制度/标准制定、把理念翻译成判据；不适用于争论焦点在事实数据而非概念定义，或只需执行既定标准的场合。英文触发：conceptual analysis / conceptual surgery / procedural definition / operational definition / definition dispute.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明
 tags: [conceptual-analysis, procedural-definition, concept-surgery, operationalization, clarification]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-boundary, cangjie-m114-seven-criteria-test]
 ---
@@ -117,6 +117,6 @@ related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-bou
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§5.1一/二、§3.2定理式总结、§7.5漏译说明多处佐证）／V2 ✓（可外推到制度制定、标准编写、理念落地等书中未明说场景）／V3 ✓（"以中立换可推广、代价是放弃纠错""最大贡献与最大危险同一件事"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§5.1一/二、§3.2定理式总结、§7.5漏译说明多处佐证）／V2 ✓（可外推到制度制定、标准编写、理念落地等书中未明说场景）／V3 ✓（"以中立换可推广、代价是放弃纠错""最大贡献与最大危险同一件事"为反直觉判断）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18
