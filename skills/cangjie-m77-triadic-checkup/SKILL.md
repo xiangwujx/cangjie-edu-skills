@@ -2,7 +2,7 @@
 name: cangjie-m77-triadic-checkup
 description: |
   当一门课/一次培训讲完了却没效果，或你想诊断自己/他人的学习为何卡住、该补什么时使用。语言信号：「讲了没用」「学不会」「不想学」「学而无用」「到底缺哪一环」。适用于教学设计诊断、培训复盘、自学体检、课程改造；不适用于单一知识点记忆或只需执行既定流程的场合。英文触发：three-dimensional diagnosis / content motivation interaction / learning checkup / why learning fails.
-source_book: 《我们如何学习》 克努兹·伊列雷斯
+source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese editions: 《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010年，332页，ISBN 9787504146144）；2014年第2版，333页，ISBN 9787504190529；2021年版，340页，ISBN 9787519124427。实际蒸馏底本未确认。
 source_chapter: 第3章「学习的过程与维度」；作者的三个维度为content、incentive、interaction；4.2、9.1及2.4为解析稿内部标号
 tags: [diagnosis, three-dimensions, motivation, interaction, learning-design]
 related_skills: [cangjie-m77-nine-step-design-loop, cangjie-m77-learning-type-diagnostic, cangjie-m77-nonlearning-detective, cangjie-m77-tacit-channel]
