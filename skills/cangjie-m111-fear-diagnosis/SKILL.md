@@ -2,8 +2,8 @@
 name: cangjie-m111-fear-diagnosis
 description: |
   当你或他人说"我不擅长数学/这个我学不会"，想判断到底是能力上限还是训练方式错配、并重建小成功经验时使用。语言信号：「我就是没天赋」「我数学恐惧」「我学不会这个」。适用于自我怀疑、数学焦虑、学习挫败、帮他人重建信心；不适用于严重焦虑需心理干预的情形，也不能据此否认个体差异。英文触发：math anxiety / fixed mindset / I'm not good at this / self-fulfilling fear / growth reframe.
-source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M7恐惧诊断模型；六.2第15章克服恐惧、第18章房间里的大象；五.3五步流程①悬置天赋标签；一.2天赋论压力
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M7恐惧诊断模型；六.2第15章克服恐惧、第18章房间里的大象；五.3五步流程①悬置天赋标签；一.2天赋论压力
 tags: [fear, anxiety, fixed-mindset, attribution, confidence]
 related_skills: [cangjie-m111-motor-skill-practice, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
@@ -117,6 +117,6 @@ related_skills: [cangjie-m111-motor-skill-practice, cangjie-m111-official-secret
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.1 M7、五.3流程①、六.2第15/18章、一.2天赋论、六.3百米比喻多处佐证）／V2 ✓（可外推到编程恐惧、演讲恐惧等"我不行"场景）／V3 ✓（"先归因训练再归因能力""差距非天赋"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，虽已核对中译本书目信息，但尚未取得所用本正文逐页复核记录）（四.1 M7、五.3流程①、六.2第15/18章、一.2天赋论、六.3百米比喻多处佐证）／V2 ✓（可外推到编程恐惧、演讲恐惧等"我不行"场景）／V3 ✓（"先归因训练再归因能力""差距非天赋"为反直觉判断）
 - **来源文件**：戴维·贝西《数学觉醒》.md
 - **蒸馏时间**：2026-12-18
