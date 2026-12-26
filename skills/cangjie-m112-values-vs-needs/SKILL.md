@@ -2,7 +2,7 @@
 name: cangjie-m112-values-vs-needs
 description: |
   当冲突涉及信仰、审美、生活方式，你不确定"这件事能不能商量、该不该坚持"，想分清可协商的需求与不可强加的价值观时使用。语言信号：「这能商量吗」「凭什么要听你的 beliefs」「三观不合怎么办」。适用于价值观分歧、代际观念冲突、夫妻审美差异、跨文化沟通；不适用于安全/法律/健康底线问题，也不替代需求冲突的共创。英文触发：values vs needs / clashes of values / agree to disagree / non-negotiable / can't be negotiated.
-source_book: 《P.E.T.父母效能训练》 托马斯·戈登
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
 source_chapter: 四.2核心概念精释◆需求冲突与价值观冲突；七.1论点七；八.4适用短板；四.1共创单元
 tags: [values, needs, boundary, negotiation, tolerance]
 related_skills: [cangjie-m112-no-lose-method, cangjie-m112-behavior-window, cangjie-m112-i-message]
@@ -116,6 +116,6 @@ related_skills: [cangjie-m112-no-lose-method, cangjie-m112-behavior-window, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四.2需求/价值观冲突、七.1论点七、四.1共创单元、八.4思维盲区多处佐证）／V2 ✓（可外推到跨文化、代际、职场价值观分歧）／V3 ✓（"价值观冲突不可协商、只能和平各自保留"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对2015年中文译本逐页复核；须确认所用本对应2000年修订版）（四.2需求/价值观冲突、七.1论点七、四.1共创单元、八.4思维盲区多处佐证）／V2 ✓（可外推到跨文化、代际、职场价值观分歧）／V3 ✓（"价值观冲突不可协商、只能和平各自保留"为反直觉判断）
 - **来源文件**：托马斯·戈登《P.E.T.父母效能训练》.md
 - **蒸馏时间**：2026-12-18
