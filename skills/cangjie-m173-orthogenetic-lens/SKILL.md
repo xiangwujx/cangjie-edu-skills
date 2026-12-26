@@ -2,15 +2,15 @@
 name: cangjie-m173-orthogenetic-lens
 description: |
   当你需要描述一项能力、一个作品或一个孩子"如何生长"，却只有"进步/退步"这样的粗糙词汇，或想把发展理解为从混沌到分化的组织化过程时使用。语言信号：「他到底怎么长起来的」「从乱到有章法」「发展就是越来越复杂吗」「怎么用一句话描述进步」。适用于发展描述、作品分析、成长叙事、评估反馈；不适用于只需静态评价结果，也不把分化等同于价值高低。英文触发：orthogenetic principle / from globule to differentiation / development description / organization.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」·核心立论其二；第4节（二）核心概念「正发生原则」；第6节金句⑤；框架章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: The orthogenetic principle originates with Heinz Werner (1957), not Gardner. Gardner's 1973 book is a context for artistic development; an explicit Gardner adoption of Werner's principle has not been verified. Treat this Skill as an external analytical lens, not Gardner's named method.
 tags: [orthogenetic, development, differentiation, werner, description]
 related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-lens, cangjie-m173-five-question-domain-loop]
 ---
 
 # 正发生透镜：从混溶到分化的组织化
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「发展是从混溶到分化的组织化过程。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-le
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — Werner理论与蒸馏者应用示例
 
 ### 案例 1：正发生原则作为机制描述（第2节·核心立论其二 / 框架章【转述·推断：归属】）
 - **问题**：艺术发展若不能用刚性阶段描述，该用什么语言？
@@ -92,12 +92,12 @@ related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-le
 - 非成长性对象的分析（如一次性作品的好坏判断）。
 - 明确的价值判断场景——分化不等于更好，本透镜不做价值裁决。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把"分化"误当"进步"——组织方式改变不等于价值提升。
 - 把维尔纳与皮亚杰、古德曼的拼接当成严密体系——理论拼盘松散是本书最脆弱一环。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 正发生原则源自维尔纳的一般发展心理学，其在艺术领域的适用性未经独立论证。
 - "从混溶到分化"的线性色彩，与本书反机械阶段的立场存在张力。
