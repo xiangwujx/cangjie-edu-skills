@@ -2,8 +2,8 @@
 name: cangjie-m110-hidden-games-reveal
 description: |
   当学生学了学科表层内容却无法迁移到新情境，你想找出那门学科真正支配应用的深层结构时使用。语言信号：「怎么迁移」「学过不会用」「这科背后的逻辑是什么」「深层结构是什么」。适用于跨学科教学设计、迁移能力培养、教师专业研修；不适用于只需表层事实记忆的场景。英文触发：hidden games / deep structure / transferable structure / disciplinary thinking.
-source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
-source_chapter: 4.2「隐藏游戏（Hidden Games）」；六「第五步·隐藏游戏显化」；9.1「隐藏游戏显化术」；2.2续作七原则第五
+source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
+source_chapter: 4.2「隐藏游戏（Hidden Games）」；六「第五步·隐藏游戏显化」；9.1「隐藏游戏显化术」；《Making Learning Whole》（2009）第五原则
 tags: [hidden-games, deep-structure, transfer, disciplinary-thinking, strategy]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-perf
 
 > 「每门学科表层之下都有隐藏的游戏——策略游戏、因果游戏、探究游戏、权力游戏；只学表层的学科内容，永远不会玩隐藏游戏——而隐藏游戏才是迁移的真正载体。」【转述·推断】
 
-— 据解析文本「4.2 隐藏游戏」与「9.1 隐藏游戏显化术」【转述·推断】，锚点：六第五步、2.2续作七原则第五
+— 据解析文本「4.2 隐藏游戏」与「9.1 隐藏游戏显化术」【转述·推断】，锚点：六第五步、2.2《Making Learning Whole》（2009）第五原则
 
 ---
 
@@ -117,6 +117,6 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-perf
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2隐藏游戏、六第五步、9.1显化术、2.2续作七原则多处佐证）／V2 ✓（可外推到跨学科课程设计、教师专业研修等10.2所列研究方向）／V3 ✓（"隐藏游戏才是迁移的真正载体""教师看不见就只能教表层"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（4.2隐藏游戏、六第五步、9.1显化术、2.2续作七原则多处佐证）／V2 ✓（可外推到跨学科课程设计、教师专业研修等10.2所列研究方向）／V3 ✓（"隐藏游戏才是迁移的真正载体""教师看不见就只能教表层"为反直觉判断）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
