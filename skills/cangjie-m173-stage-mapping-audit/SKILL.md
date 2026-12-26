@@ -2,15 +2,15 @@
 name: cangjie-m173-stage-mapping-audit
 description: |
   当你想把某个通用发展阶段理论（如皮亚杰阶段、年龄常模）直接套用到艺术或某具体领域，或发现"画圆就被判为前运算"这类机械贴标签时使用。语言信号：「画成这样就说明他在前运算阶段吗」「按年龄该到这一步了」「用发展阶段解释一切」「阶段论怎么套用」。适用于教研、发展评估、课程目标设定前的理论审查；不适用于否定一切发展顺序，也不用于纯知识记忆任务。英文触发：stage mapping / Piagetian stage / mechanistic application / developmental norm critique.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·真问题一；第5节领域分立五问法·第三步；第7节纠偏·误读一；第4节阶段单元；阶段章【转述·推断：归属】
+source_book: Gardner, Howard. The Arts and Human Development: A Psychological Study of the Artistic Process (New York: Wiley, 1973), 395 pp. Chinese edition:《艺术与人的发展》，蓝金仁译，光明日报出版社，1988，469页。Revised English edition: The Arts and Human Development, with a new introduction by the author (Basic Books, 1994), has different pagination; all page references must identify the edition. The actual Chinese copy used by the Skill has not been located in the Library.
+source_chapter: Revised 1994 English edition, Chapter 7, “The Relationship of the Arts to Science, Illness, and Truth,” pp.301–351; especially “Scientific Development as Described by Piaget” pp.301–306 and “Formal Operations and Art” pp.306–311. This discussion does not by itself establish that Gardner rejects all stage theories.
 tags: [stage-critique, piaget, developmental-norm, anti-mechanistic, audit]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-five-question-domain-loop]
 ---
 
 # 阶段审查：认知阶段是参照，不是主宰
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「认知阶段是参照而非主宰——不能把皮亚杰的阶段直接映射为艺术阶段（画圆≠前运算的证据）。」【转述·推断】
 
@@ -92,12 +92,12 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 - 已在本领域内经过严格验证的阶段模型。
 - 时间极紧、只需常识性判断的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把结构映射为阶段——用一般认知阶段直接替代艺术发展描述。
 - "加德纳反对阶段论"的误读——他反对机械映射，不反对发展顺序。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 皮亚杰框架的借用与边界本身复杂（师生之辩），加德纳未彻底解决合法性。
 - 螺旋式/U形曲线的完整形态在本书仅是雏形（正式提出在后作）。
