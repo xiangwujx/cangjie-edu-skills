@@ -101,7 +101,7 @@ related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-conflict-r
 
 ### 本Skill适用边界与外部模型说明（蒸馏者判断）
 
-- 该模型是〔模型〕分析者命名，作者本人着墨最少，属"埋得很深的主线"，理论化程度不高。
+- 判断—行为差距是一般道德心理学问题；四过程模型属于Rest，情境因素的补充检查属于本Skill的蒸馏者整合，不能归为Kohlberg的单一模型。
 - 判断与行为相关的实证强度受海特等质疑；情绪与直觉的作用被低估。
 
 ### 容易混淆的邻近方法论
@@ -119,5 +119,5 @@ related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-conflict-r
 ## 审计信息
 
 - **三重验证**：V1 ✓（Rest 1986四过程模型与Kohlberg 1984道德判断理论分别有来源；二者综合关系标为蒸馏者分析）／V2 ✓（培训转化、组织合规和个人习惯改变均为迁移应用）／V3 ✓（判断是道德行为的一个过程，不足以单独解释行动）
-- **来源文件**：劳伦斯·科尔伯格《道德发展阶段》LY.md
+- **来源文件**：2026年m86蒸馏稿；理论来源为Kohlberg 1984 Vol. II与Rest 1986，见source_book。
 - **蒸馏时间**：2026-12-18
