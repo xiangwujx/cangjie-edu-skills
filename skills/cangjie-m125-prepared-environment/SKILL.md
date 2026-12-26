@@ -2,8 +2,8 @@
 name: cangjie-m125-prepared-environment
 description: |
   当你要为学习、工作或生活设计一个"能让人自己运转起来"的空间/系统，想减少依赖监督与反复提醒时使用。语言信号：「怎么布置才能让他自己来」「如何减少对人的监督」「环境该怎么设计」「怎样让人自主取用和归位」。适用于教室布置、居家学习角、团队办公结构、产品新手路径；不适用于无客观对错的开放伦理情境，也不替代必要的直接教学。英文触发：prepared environment / third teacher / child-sized design / self-education.
-source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
-source_chapter: 四.关键核心概念（二）核心概念3有准备的环境；四.（一）第3—4章儿童之家与历史方法；九.（三）应用启示·家庭教育与学校教育场景
+source_book: Maria Montessori, The Montessori Method: Scientific Pedagogy as Applied to Child Education in “The Children’s Houses,” with Additions and Revisions by the Author, trans. Anne E. George, intro. Henry W. Holmes (Frederick A. Stokes, New York, 1912). Translated from the Italian Il Metodo della Pedagogia Scientifica applicato all’educazione infantile nelle Case dei Bambini (1909); Montessori’s 1912 preface states that the American edition incorporates two new chapters. Chinese translation/edition used by the distillation has not been identified.
+source_chapter: Chapter III “Inaugural Address…” (pp.48–70), Chapter IV “Pedagogical Methods Used in the Children’s Houses” (pp.72–84; environment and schoolroom furnishings at p.80), Chapter V “Discipline” (pp.86–105), and Chapter VI “How the Lesson Should Be Given” (pp.107–116). “Prepared environment” is a later summary label, not the 1912 book’s exact named five-principle model.
 tags: [environment-design, third-teacher, autonomy, order, child-sized]
 related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-control-of-error, cangjie-m125-teacher-withdrawal, cangjie-m125-observation-first-loop]
 ---
@@ -121,5 +121,11 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-contr
 ## 审计信息
 
 - **三重验证**：V1 ✓（四.核心概念3、第3—4章儿童之家、九.（三）家庭/学校场景多处佐证）／V2 ✓（可外推到团队办公结构、产品新手路径等案例7明列迁移场景）／V3 ✓（"环境是第三位教师、不是背景"为反直觉命题）
-- **来源文件**：玛丽亚·蒙台梭利《蒙台梭利教学法》@.md
+- **来源文件**：原始蒸馏@.md未在资料库定位；本轮以1912年英文版公开全文与目录核对。中文译本/印次未确认。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m125专项审计复核
+- 已按1912年Anne E. George英译本核对目录、章节与页码。该版译自1909年意大利文原著，并含作者增补修订；1912年序言说明美国版新增两章。
+- 本卡内容需区分原著陈述与蒸馏者操作化；原始蒸馏@.md未定位，内部节号与逐字引文待核。
+- 本卡状态为“修改/待核”，不验收通过。
