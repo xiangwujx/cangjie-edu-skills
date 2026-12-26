@@ -14,7 +14,7 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-withdrawal-conditio
 
 > 本Skill把对Kohlberg理论的批判性阅读整理为六类检查：概念使用、因果推断、证据选择、样本外推、循环论证和未明示前提。【2026年蒸馏者清单；非Kohlberg原文】
 
-— 据解析文本「第5章（三）六类谬误逐项检查」与「第7章 理性批判反思」【原文】，锚点：第5章（三）、第7章理论局限、表10
+— 据2026蒸馏稿“六类谬误逐项检查”与“理论局限”部分【蒸馏稿定位】，这些标题不是Kohlberg原著章节。
 
 ---
 
@@ -107,7 +107,7 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-withdrawal-conditio
 
 ### 容易混淆的邻近方法论
 
-- 与通用逻辑谬误清单不同：本 skill 的六项是结合科尔伯格文本"量身检查"的，每类都配了本书里的真实例子。
+- 与通用逻辑谬误清单不同：本Skill的六项是蒸馏者结合Kohlberg原著与外部批评构造的审查清单，案例来源必须逐项标明，不能都说成“本书真实例子”。
 
 ---
 
@@ -119,6 +119,6 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-withdrawal-conditio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Kohlberg 1984理论文本及Gilligan、Turiel、Snarey、Haidt等外部来源可分别核对；六类清单和三项前提为蒸馏者工具）／V2 ✓（可外推到论文评审、方案质检、论证审计等场景）／V3 ✓（"隐含前提三条都未充分辩护、恰是批评入口"为反直觉判据）
-- **来源文件**：劳伦斯·科尔伯格《道德发展阶段》LY.md
+- **三重验证**：V1 ✓（Kohlberg 1984理论文本及Gilligan、Turiel、Snarey、Haidt等外部来源可分别核对；六类清单和三项前提为蒸馏者工具）／V2 ✓（论文评审、方案质检和论证审计属于迁移应用）／V3 ✓（先把分析者重建的前提显性化，再分别检验其证据与反驳）
+- **来源文件**：2026年m86蒸馏稿；理论对象为Kohlberg 1984 Vol. II，外部批评来源见source_book。
 - **蒸馏时间**：2026-12-18
