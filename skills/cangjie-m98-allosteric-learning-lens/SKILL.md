@@ -2,7 +2,7 @@
 name: cangjie-m98-allosteric-learning-lens
 description: |
   当你想解释"为什么讲了一遍学生还是没学会"、想区分"传递知识"与"引发学习"、或要反思"讲清楚=学会了吗"时使用。语言信号：「讲了还是不会」「我一讲他就懂一听就会一做就错」「知识传递」「教会了却用不出来」。适用于教学设计、培训反思、自学方法审视、AI时代教育价值判断；不适用于纯信息查询或一次性告知类场景。英文触发：allosteric learning / knowledge is not transmissible / learning as transformation / conception change / teaching is not learning。
-source_book: 《学习的本质》 安德烈·焦尔当
+source_book: André Giordan, Apprendre! (Belin, 1998, ISBN 9782701124568); 中文译本《学习的本质》，杭零译，华东师范大学出版社2015年，ISBN 9787567530164
 source_chapter: 一「底层总纲·哲学级定调与范式定位」；1.1 全书哲学定调；1.4 终极命题；7.1 论点一
 tags: [allosteria, knowledge-transmission, learning-lens, phase-transition, pedagogy]
 related_skills: [cangjie-m98-prior-conception-diagnosis, cangjie-m98-cognitive-conflict-design, cangjie-m98-meaning-forging, cangjie-m98-questioning-culture]
