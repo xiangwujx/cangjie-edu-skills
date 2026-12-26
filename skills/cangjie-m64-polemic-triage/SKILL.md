@@ -8,7 +8,7 @@ tags: [polemic, triage, critical-reading, checklist, manifesto-detection]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cangjie-m64-freedom-bisection, cangjie-m64-case-representativeness]
 ---
 
-# 论战文本体检表：研究还是动员，半小时见分晓
+# 论战文本多维体检表：研究与动员如何并存
 
 ## R — 原文 (Reading)
 
@@ -99,7 +99,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cang
 - 内化后生犬儒：以为一切论战皆权力，从而不再辨析其中的真问题。
 - 把本书误读为"军国主义宣传"或"井上虚伪"——前者以1930年代反推1893，后者把制度教训简化为人格问题。
 
-### 作者的盲点 / 时代局限
+### 本卡的证据边界
 
 - 体检表基于论战文本，对"灰色地带"文本（既有研究也有动员）需谨慎定性。
 - 本解析结论限于论题层面，欲作文本细读须取1893原版或《井上哲次郎集》所收本。
