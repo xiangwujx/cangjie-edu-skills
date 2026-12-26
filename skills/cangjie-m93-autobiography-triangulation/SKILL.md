@@ -2,7 +2,7 @@
 name: cangjie-m93-autobiography-triangulation
 description: |
   当你写了自传/叙事/反思文本，却担心它只是"真诚的独白"、无法被他人核验；或要给自我研究补上信度与位置声明时使用。语言信号：「怎么证明这是真的」「会不会在自欺」「真诚够不够」「怎么让别人复核」「谁的声音没进来」。适用于教育叙事研究、个案研究、督导文本、自我研究的效度补强；不适用于已由客观数据充分支撑的报告，也不用于追求私密不可公开的个人日记。英文触发：triangulation / trustworthiness / positionality / autoethnography validity / member checking.
-source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
+source_book: William F. Pinar, Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992 (SUNY Press, 1994); Chinese title is a working translation, and “Sexuality” should not be narrowed automatically to “gender”
 source_chapter: 第四节三「三处方法论弱点与纠偏」与表4-3；第五节四「反例压力测试」表5-3；第七节三「逐条评断」；第九节三「仍未解决的问题」
 tags: [triangulation, validity, positionality, self-study, trustworthiness]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewriting, cangjie-m93-steelman-then-refute]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 
 # 自传三角互证：给"真诚"补上可核验的支架
 
-## R — 原文 (Reading)
+## R — 来源锚点与文集性质 (Reading)
+
+**版本与文本性质：**本组对应William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory 1972–1992*（SUNY Press, 1994）。这是跨时期论文集，不是按单一方法体系写成的专著。目录原译名“自传、政治与性别”中的Sexuality不宜未经说明就缩窄为“性别”，建议采用“自传、政治与性/性意识”（工作译名）并保留英文题名。Currere四阶段方法的形成早于本论文集，须追溯Pinar与Grumet 1976年前后的原始论文/著作；本书中的重述不能取代方法首发出处。原始蒸馏MD及实际底本未在Library定位。解析稿中的“2.1、3.2、4.1、Q编号、五步闭环”等为内部结构，不是原著章节编号。
 
 > 「自传是单人称叙述，他人无法复核'这是否真实'；派纳以'真诚'替代'效度'，但真诚不可验证。纠偏：以'三角互证'（日记、他人回访、作品）补足，并公开写作位置。」【原文·短句】
 
@@ -28,7 +30,9 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论文摘要与解析稿迁移示例 (Past Application)
+
+**案例状态：**个人回忆、课程改革、教师培训与组织诊断等当代应用场景若未注明原文页码，均为解析稿迁移示例。四阶段Currere、关键场景重写、三角互证、最强版本后反驳和迁移边界审计须区分原作者概念、其他学者方法与蒸馏者工具。
 
 ### 案例 1：弱点一"信度问题"的纠偏（第四节三、表4-3）
 - **问题**：自传是单人称叙述，他人无法复核"这是否真实"。
@@ -96,13 +100,13 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 - 用户明确要求私密、不公开的个人日记。
 - 涉及创伤回忆且回访会造成二次伤害的场景。
 
-### 作者在书中警告的失败模式
+### 风险提示（解析稿归纳，作者归属待核）
 
 - 用"真诚"替代"效度"，把不可验证当作可信赖（第四节三、表7-1）。
 - 政治维度流于标签：有词无机制（第四节三）——互证不能替代机制分析。
 - 把"他人回访"做成走过场，只找同意自己的人。
 
-### 作者的盲点 / 时代局限
+### 蒸馏者评注与课程理论争议（非作者自述）
 
 - 派纳本人未建立互证的标准化方案，纠偏由解析者提出（第四节三）。
 - 隐含"经验可被语言完整捕捉"，非语言经验（身体、创伤）互证困难（第五节表5-3）。
@@ -123,6 +127,7 @@ related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewritin
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四节三与表4-3、第五节表5-3、第七节三、第九节三多处佐证）／V2 ✓（可外推到质性研究、督导、autoethnography 评审等书中未逐项展开的场景）／V3 ✓（"真诚不可验证、须以三角互证补足"为反直觉判断，挑战了自传研究以真诚为最高标准的惯例）
+- **审计状态**：英文书目已核；原始蒸馏MD及具体论文逐篇核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
+- **三重验证**：V1 待核（第四节三与表4-3、第五节表5-3、第七节三、第九节三多处佐证）／V2 ✓（可外推到质性研究、督导、autoethnography 评审等书中未逐项展开的场景）／V3 ✓（"真诚不可验证、须以三角互证补足"为反直觉判断，挑战了自传研究以真诚为最高标准的惯例）
 - **来源文件**：威廉·派纳《自传、政治与性别》SY.md
 - **蒸馏时间**：2026-12-18
