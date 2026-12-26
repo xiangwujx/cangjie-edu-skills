@@ -1,7 +1,7 @@
 ---
 name: cangjie-m117-affective-internalization
 description: |
-  当你的目标涉及态度、价值观、兴趣、品格，想设计"从被动接受到内化成为性格"的进阶时使用。语言信号：「怎么培养价值认同」「态度目标怎么分层」「从接受到自觉怎么做」「情感目标怎么评」。适用于价值观教育、德育目标设计、态度/兴趣类培训目标分层；不适用于纯认知技能目标或只需短期服从的场合。英文触发：affective domain / value internalization / KRWQ taxonomy / character formation / attitude objectives.
+  当你的目标涉及态度、价值观、兴趣、品格，想设计"从被动接受到内化成为性格"的进阶时使用。语言信号：「怎么培养价值认同」「态度目标怎么分层」「从接受到自觉怎么做」「情感目标怎么评」。适用于价值观教育、德育目标设计、态度/兴趣类培训目标分层；不适用于纯认知技能目标或只需短期服从的场合。英文触发：affective domain / value internalization / Krathwohl–Bloom–Masia taxonomy / character formation / attitude objectives.
 source_book: D. R. Krathwohl, B. S. Bloom & B. B. Masia, Taxonomy of Educational Objectives: Handbook II: Affective Domain (1964)；本卡专指情感领域，不归为Bloom个人独著
 source_chapter: Handbook II: Affective Domain（1964）；原始蒸馏稿中的章节映射尚待原文件核验
 tags: [affective-domain, values, internalization, attitude, character]
@@ -28,16 +28,16 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objectiv
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 来源结构与应用示例（原著案例待核）
 
 ### 案例 1：第二分册《情感领域》的五级展开（1964）
 - **问题**：认知分册无法覆盖态度、价值、品格类目标，教育目标地图不完整。
 - **方法论的使用**：克拉思沃尔、布卢姆、马西亚按接受→反应→价值化→组织→性格化五级组织情感目标，并给出各亚类。
-- **结论**：情感目标同样有由浅入深的内化阶梯。
+- **结论**：五类分类呈现由接受到价值体系性格化的复杂度递进；不能据此断言个体必然按此顺序完成心理发展。
 - **结果**：为情感领域目标提供了独立的分类语言；它没有完成原计划中的动作技能领域分类。
 
 ### 案例 2：认知与情感领域分类的互补（跨分册比较）
-- **问题**：教育目标若只谈认知，会遗漏态度与技能。
+- **问题**：只使用认知领域分类，可能遗漏态度、兴趣与价值类目标。
 - **方法论的使用**：将认知、情感、动作技能作为后来教育目标研究中常用的领域区分；其中认知与情感分类有各自的作者和出版史，动作技能分类另有后续作者。
 - **结论**：三领域视角有助于提醒设计者关注不同类型的目标；是否需要三域并举，应由课程目的与任务性质决定。
 - **结果**：情感领域分类为后续目标设计提供了术语资源；与中国课程政策之间的直接传承关系尚需单独文献证明，本卡不作祖文本断言。
