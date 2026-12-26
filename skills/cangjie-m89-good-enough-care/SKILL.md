@@ -2,7 +2,7 @@
 name: cangjie-m89-good-enough-care
 description: |
   当你因"必须把孩子/学生/团队照顾到完美"而焦虑自责，或纠结"这次没做到位是不是害了他"时使用。语言信号：「我是不是做得不够好」「能不能一点错都不犯」「一出错就全盘否定自己」「要不要再补一点 / 再盯紧点」。适用于育儿焦虑、教师与管理者对"完美照顾"的执念、自我审查过重的照护者；不适用于真正的忽视、长期缺位或把"够好"当撒手不管的推卸。英文触发：good-enough mother / good-enough care / perfect parenting / graduated failure / self-blame.
-source_book: The Child, the Family and the Outside World (1964), D. W. Winnicott; Chinese edition used by the distillation is not pinned
+source_book: D. W. Winnicott, *The Child, the Family and the Outside World* (1964), Part I; the “good-enough mother” concept is also grounded in Winnicott's 1950s writings, commonly cited from 1953. 中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。
 source_chapter: 第一部「孩子与妈妈」；第二节「总纲与学术坐标」五句枢轴；第三节「认知迁移建构」模型一：足够好；附录B「什么叫足够好」
 tags: [good-enough, adaptation, graduated-failure, containment, caregiving]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-self-detect, cangjie-m89-reverse-the-rule, cangjie-m89-alone-in-presence]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-
 
 ## R — 来源锚点与概念来源状态 (Reading)
 
-**版本与概念边界：**原著为D. W. Winnicott, *The Child, the Family and the Outside World*（1964）。中文有不同译本/书名，例如《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023，ISBN 9787519298838）；本组实际底本未确认。更重要的是，“独处能力”常见原始出处为1958年论文“The Capacity to Be Alone”，“过渡现象”常见原始出处为1953年论文及1971年《游戏与现实》，“真我/假我”常见原始出处为1960年论文“Ego Distortion in Terms of True and False Self”。这些概念与本书主题相关，但必须分别核对是否收录于所用版本，不能只凭解析稿内部章节标号归为本书原文。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
+**版本与概念边界：**D. W. Winnicott, *The Child, the Family and the Outside World*（Tavistock Publications, 1964）由其面向家庭的广播讲稿/文章选编而成，不宜当作一部按单一论证连续写成的理论专著。中文译本包括《妈妈的心灵课：孩子、家庭和大千世界》（魏晨曦译，中国轻工业出版社2016年版，ISBN 9787518409129）及《孩子、家庭与人世间》（李仑译，世界图书出版公司2023年版，ISBN 9787519298838）；两者为不同译本，本组实际使用版本未确认。若使用“独处能力”，其经典原始出处是1958年论文“The Capacity to Be Alone”；“过渡性客体/过渡现象”主要见1953年论文“Transitional Objects and Transitional Phenomena”，而“潜在空间”及游戏理论须另参照1971年*Playing and Reality*；“抱持环境”应核对1960年“The Theory of the Parent-Infant Relationship”；“真我/假我”主要见1960年“Ego Distortion in Terms of True and False Self”；“足够好的母亲”见温尼科特1950年代相关论述（常引1953年表述）。这些概念不得只凭解析稿内部编号全部归入1964年书。原始蒸馏MD未在Library定位；下方引号为转述/推断，不作为逐字引文。
 
 > 「健康不是被完美照护，而是在恰到好处的失败中被接住，并由此长出『我』。」【转述·推断】
 
