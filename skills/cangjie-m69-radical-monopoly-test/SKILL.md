@@ -2,7 +2,7 @@
 name: cangjie-m69-radical-monopoly-test
 description: |
   当你怀疑某个行业/制度不只是份额高，而是垄断了"需求本身"、让人连"还能怎样"都想不出来，或想判断替代方案是否被制度性排除时使用。语言信号：「除了这样还能怎样」「想不出别的办法」「它不是做得大是把路堵死了」「替代根本没机会」。适用于行业结构诊断、标准/认证垄断审计、组织惯性分析、政策评估；不适用于普通市场份额竞争分析或替代选项本就开放的充分竞争市场。英文触发：radical monopoly / monopoly of the need itself / foreclosed alternatives / imagine no alternative.
-Cross-book source: Ivan Illich, *Tools for Conviviality* (Harper & Row, 1973; ISBN 9780060803087), Section III.2 “Radical Monopoly”; applied to the school monopoly discussed in *Deschooling Society* (Harper & Row, 1971), Chapters 1 and 4. The term “radical monopoly” is not used in *Deschooling Society*.
+source_book: Cross-book source: Ivan Illich, *Tools for Conviviality* (Harper & Row, 1973; ISBN 9780060803087), Section III.2 “Radical Monopoly”; applied to the school monopoly discussed in *Deschooling Society* (Harper & Row, 1971), Chapters 1 and 4. The term “radical monopoly” is not used in *Deschooling Society*.
 source_chapter: *Tools for Conviviality* (1973), Section III.2 “Radical Monopoly”; *Deschooling Society* (1971), Chapters 1 and 4, for the school’s institutional monopoly and false-public-utility analysis. Applying the radical-monopoly concept to schooling is the distiller’s cross-book synthesis.
 tags: [radical-monopoly, foreclosed-alternatives, institution, diagnosis, critique]
 related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-learning-web-design, cangjie-m69-diagnosis-solution-gap-audit]
@@ -38,7 +38,7 @@ Illich在《共生工具》第III.2节区分通常的企业/品牌垄断与激�
 - **结论**：激进垄断剥夺了替代可能，压缩了人的想象。
 - **结果**：这是跨书概念应用，不是《去学校化社会》原文直接使用“激进垄断”的案例。
 
-### 案例 2：把激进垄断用于发展援助诊断（第三节表3-2 / M4+M2）
+### 示例 2：把激进垄断用于发展援助诊断（蒸馏者迁移）（第三节表3-2 / M4+M2）
 - **问题**：发展援助项目为何常制造新依附？
 - **方法论的使用**：对援助问"它假设受助者缺什么"，发现"缺教育"常实为"缺制度通道"；用激进垄断视角看援助如何垄断了"何为发展"的定义。
 - **结论**：垄断需求本身比垄断商品更隐蔽、更有害。
@@ -94,7 +94,7 @@ Illich在《共生工具》第III.2节区分通常的企业/品牌垄断与激�
 - 高风险专业领域确需统一认证以保证安全（如医疗执业资格）。
 - 只想做常规市场份额/竞品分析，无意触及制度结构。
 
-### 作者在书中警告的失败模式
+### 本卡审计者识别的失败风险
 
 - 把"激进垄断"当"市场垄断"——只看份额，不看替代是否被排除（表6-3误用四）。
 - "制度单因"：把一切问题归于垄断，忽略市场、国家、阶层策略（第四节弱点二）。
@@ -120,6 +120,6 @@ Illich在《共生工具》第III.2节区分通常的企业/品牌垄断与激�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四、五章、表6-1、表6-2 J7、第三节表3-2、第五节表5-3多处佐证）／V2 ✓（可外推到行业标准、认证垄断、组织惯性与政策评估等书中未明说场景）／V3 ✓（"垄断需求本身""连还能怎样都想不出"为反直觉判断）
-- **来源文件**：伊万·伊利奇《去学校化社会》SY.md
+- **三重验证**：V1：1973年英文《Tools for Conviviality》III.2及1971年《Deschooling Society》第1、4章已核对；中文逐页映射待补／V2 ✓（迁移场景为蒸馏者扩展）／V3 ✓（关键判断保留反直觉性，但不当作作者原句）
+- **来源文件**：本卡原标注SY.md；当前未在仓库分支或资料库中找到；英文原文关键章节已核对，中文逐页映射待补
 - **蒸馏时间**：2026-12-18
