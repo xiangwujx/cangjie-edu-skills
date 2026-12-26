@@ -2,7 +2,7 @@
 name: cangjie-m123-controlling-informational-reframe
 description: |
   当你写一句表扬、定一条规则、发一份反馈，想知道它传递的是"控制"还是"信息"，或想把"你真乖/必须做"改写成不伤动机的说法时使用。语言信号：「你真棒，所以奖励你」「我都是为你好」「必须这么做」「怎么夸人才不让人依赖表扬」。适用于教师评语、父母沟通、管理者反馈、绩效面谈文案；不适用于纯粹的信息告知或紧急命令场合。英文触发：controlling vs informational / noncontrolling praise / informational feedback / autonomy-supportive language。
-source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (Putnam, 1995); 1996 Penguin paperback edition uses subtitle Understanding Self-Motivation. Chinese translation:《内在动机：自主掌控人生的力量》，王正林译，机械工业出版社，2020，ISBN 9787111660231. The three-need SDT framework was developed by Deci and Richard M. Ryan; aspiration categories by Kasser & Ryan (1993/1996); reward meta-analysis by Deci, Koestner & Ryan (1999).
 source_chapter: 2.2理论革新·控制性与信息性环境；4.2控制性与信息性；4.1第3—5章非控制性赞美；9.1控制/信息分析仪
 tags: [feedback, praise, language-reframe, autonomy-support]
 related_skills: [cangjie-m123-soma-reward-test, cangjie-m123-autonomy-support-five, cangjie-m123-internalization-ladder]
@@ -120,5 +120,11 @@ related_skills: [cangjie-m123-soma-reward-test, cangjie-m123-autonomy-support-fi
 ## 审计信息
 
 - **三重验证**：V1 ✓（2.2控制性/信息性环境、4.2控制性与信息性、4.1非控制性赞美、9.1分析仪多处佐证）／V2 ✓（可外推到绩效面谈、文案写作、自我对话等场景）／V3 ✓（"表扬可以是牢笼也可以是养分""意义维度决定动机命运"为反直觉判断）
-- **来源文件**：爱德华·L.德西等《内在动机：自主掌控人生的力量》.md
+- **来源文件**：原始蒸馏MD未在资料库定位；原著与外部研究来源见source_book及source_chapter字段
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m123专项审计复核
+- 已核对1995年Putnam原著、1996年Penguin平装版副标题，以及2020年中文译本书目信息。需严格区分Deci/Flaste通俗理论阐述、Deci与Ryan共同发展的自我决定理论、Kasser与Ryan的目标内容研究，以及Deci、Koestner、Ryan的1999年奖励元分析。
+- 原始蒸馏MD未在资料库定位；内部节号和逐字引文待核。所有自建流程、清单与迁移案例均须标明为蒸馏者工具，不冒充原著固定程序。
+- 本卡状态为“修改/待核”，不验收通过。
