@@ -2,7 +2,7 @@
 name: cangjie-m77-tacit-channel
 description: |
   当你面对"只可意会不可言传"的技能（手感、语感、直觉、品味），或发现讲得再清楚也学不会、必须靠做和泡才能掌握时使用。语言信号：「只可意会不可言传」「讲不清楚但会做」「手感/语感」「只给讲义不够」。适用于师徒制、技能训练、情境浸润、艺术与运动教学；不适用于可言明的规则性知识或纯理论记忆。英文触发：tacit knowledge / unconscious learning / polanyi / know-how / learning by immersion.
-source_book: 《我们如何学习》 克努兹·伊列雷斯
+source_book: Knud Illeris, *How We Learn: Learning and Non-learning in School and Beyond* (Routledge, 2007, 289 pp., ISBN 9780415438476). Chinese editions: 《我们如何学习：全视角学习理论》（孙玫璐译，教育科学出版社，2010年，332页，ISBN 9787504146144）；2014年第2版，333页，ISBN 9787504190529；2021年版，340页，ISBN 9787519124427。实际蒸馏底本未确认。
 source_chapter: 第2章「理解学习的基础」中关于默会知识与无意识学习的讨论；波兰尼默会知识为外部理论来源；4.2、9.1及“第六步”为解析稿内部标号
 tags: [tacit-knowledge, unconscious-learning, immersion, embodied, mentorship]
 related_skills: [cangjie-m77-kolb-cycle-check, cangjie-m77-triadic-checkup, cangjie-m77-nine-step-design-loop, cangjie-m77-barrier-unblock]
