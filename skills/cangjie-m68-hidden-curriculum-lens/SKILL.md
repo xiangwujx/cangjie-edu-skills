@@ -2,8 +2,8 @@
 name: cangjie-m68-hidden-curriculum-lens
 description: |
   当你想解释"学校/组织明明教了却没教好"、"为什么课堂之外还教会了服从、竞争、准时"这类隐性塑造，需要看见没写进课表的规矩与价值时使用。语言信号：「学校还在教什么没写出来的东西」「为什么学生学会的是服从」「氛围/潜规则怎么形成的」「显性之外的东西」。适用于课堂观察、校园文化诊断、组织文化分析、培训隐性效果评估；不适用于只看显性制度文本或把一切隐性影响都说成有意阴谋的场合。英文触发：hidden curriculum / implicit rules / school culture / discipline / unintended learning.
-source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3论点3；三.3概念表（hidden curriculum）；四.1模型M2；五.3表6 S2；《抵抗的教育理论》《教师作为知识分子》
+source_book: Cross-book synthesis: Henry A. Giroux and Anthony N. Penna, “Social Education in the Classroom: The Dynamics of the Hidden Curriculum” (1981); Henry A. Giroux, *Theory and Resistance in Education* (1983; 2nd ed. Praeger, 2001, ISBN 9780897897969), Chapter 3 “Schooling and the Politics of the Hidden Curriculum.” The concept also has an earlier curriculum-sociology history and is not Giroux’s invention.
+source_chapter: Giroux and Penna, “Social Education in the Classroom: The Dynamics of the Hidden Curriculum” (1981); *Theory and Resistance in Education* (2001 2nd ed.), Chapter 3 “Schooling and the Politics of the Hidden Curriculum.” The observation checklist is the distiller’s tool.
 tags: [hidden-curriculum, implicit-learning, discipline, school-culture, diagnosis]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-ideological-critique]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ## R — 原文 (Reading)
 
-> 「隐藏课程指学校日常中的规训、价值与期待——学校不只教课本，还教'准时、服从、竞争、谁更有教养'。」【转述】《抵抗的教育理论》
+> 「隐藏课程关注学校日常组织和互动中未被正式写明、却可能被学生习得的规范、价值与社会关系。」【转述概括；非原文引句】
 
 — 据解析文本「三.3论点3」与「三.3概念表 hidden curriculum」【转述·推断】，锚点：四.1模型M2、五.3表6 S2、《教师作为知识分子》
 
@@ -20,23 +20,23 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ## I — 方法论骨架 (Interpretation)
 
-隐藏课程透镜把"教育"从课本扩展到日常运作：日常作息、评价方式、分班、语言规范都在塑造身份，教的是"准时、服从、竞争、谁更有教养"这类没写进课表却真实传递的东西。它是文化政治的运作机制之一（三.3概念表）。
+隐藏课程概念把分析范围从正式课程扩展到学校日常组织、互动规则和社会关系。作息、评价、分班与语言规范可作为观察对象，但它们传递何种价值、影响谁，必须通过具体材料检验。隐藏课程概念早于Giroux；Giroux与Penna等人的贡献在于把它用于社会教育和文化政治分析。
 
-它的机制是"从制度性后果读价值信号"，而不是找某个人的有意设计。作者特别提醒：隐藏课程不等于"阴谋"，多是制度性、习惯性后果（三.3论点3限制、概念表边界）；五.3 S2 的质量检查点也是"区分制度后果与有意设计"。它对抗的是"只看显性课程就以为看清了教育"的错觉——学生学到的东西，远多于教师宣称要教的东西。
+本卡建议先观察制度性后果，再谨慎判断是否存在有意设计；不能把无意后果与有意政策混为一谈。它对抗的是"只看显性课程就以为看清了教育"的错觉——学生学到的东西，远多于教师宣称要教的东西。
 
-这套透镜与抵抗是一对：隐藏课程塑造身份，学生以抵抗回应（四.1 M2）。迁移到课堂观察、组织文化诊断、培训隐性效果评估时，它的价值在于把"氛围""潜规则""默认期待"变成可清单化的观察对象。关键边界是不把它们都归为阴谋，也不忽略其中的权力与身份塑造。
+这套透镜与抵抗是一对：隐藏课程与抵抗可以放在同一分析中考察，但两者并非必然的一一对应关系。迁移到课堂观察、组织文化诊断、培训隐性效果评估时，它的价值在于把"氛围""潜规则""默认期待"变成可清单化的观察对象。关键边界是不把它们都归为阴谋，也不忽略其中的权力与身份塑造。
 
 ---
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：学校日常分析的认知贡献（三.2）
+### 案例 1：Giroux与Penna对课堂隐性社会教育的分析
 - **问题**：学校到底在"教"什么，超出课本的部分如何被看见。
 - **方法论的使用**：把学校中的规训、分班、评价、教材选择作为分析对象，揭示隐藏课程与知识政治。
-- **结论**：隐藏课程传递文化资本与规训，是文化政治的运作机制。
+- **结论**：隐藏课程分析学校日常活动可能传递的社会规范和权力关系；文化资本与阶层再生产需要结合其他理论和证据。
 - **结果**：把教师从单纯执行者重设为能反思隐性塑造的专业者。
 
-### 案例 2：S2 揭示隐藏课程（五.3表6）
+### 案例 2：隐藏课程观察清单（蒸馏者工具）
 - **问题**：如何把隐藏课程落成一个可执行的诊断步骤。
 - **方法论的使用**：观察日常规训、评价、分班、语言规范，问"学校还在教什么没写出来的东西"，产出隐藏课程清单。
 - **结论**：质量检查点是区分制度后果与有意设计。
@@ -117,6 +117,6 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.3论点3、概念表、四.1模型M2、五.3表6 S2、《抵抗的教育理论》）／V2 ✓（可外推到组织文化、培训隐性效果评估）／V3 ✓（"隐藏课程不是阴谋而是制度性后果"为反直觉判断）
+- **三重验证**：V1 暂缓（原标注《批判教育学》.md未在仓库分支或资料库中找到；概念来源与相关章节已按书目重建，逐页核验待补）／V2 ✓（可外推到组织文化、培训隐性效果评估）／V3 ✓（"隐藏课程不是阴谋而是制度性后果"为反直觉判断）
 - **来源文件**：亨利·吉鲁《批判教育学》.md
 - **蒸馏时间**：2026-12-18
