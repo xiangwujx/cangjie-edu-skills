@@ -1,7 +1,7 @@
 ---
 name: cangjie-m86-withdrawal-condition
 description: |
-  当你在观点/立场/认识之间分不清——哪些是自己真正相信的、哪些只是偏好，或想让一个主张变得可检验、可被证据修正时使用——给每条立场附上"可观察的撤回条件"。语言信号：「凭什么信」「什么情况下我会改主意」「立场还是认识」「怎么算可证伪」。适用于读书笔记、决策复盘、研究假设、观点审计、认知偏误自查；不适用于无需论证的审美偏好或纯执行任务。英文触发：withdrawal condition / falsifiability / what would change my mind / stance vs knowledge.
+  当你需要检查重要经验主张或解释性观点是否能根据新证据修正时使用——明确证据基础、适用范围和可能促使修正的条件。语言信号：「什么证据会改变我的判断」「这项主张的适用边界是什么」「哪些反例需要回应」。适用于研究假设、决策复盘和理论阅读；不把纯审美偏好或终极价值承诺强行变成可证伪命题。英文触发：withdrawal condition / falsifiability / what would change my mind / stance vs knowledge.
 source_book: Distiller-created epistemic review method; not a Kohlberg-authored framework. Case material: Kohlberg, L. (1984), Essays on Moral Development, Vol. II: The Psychology of Moral Development, especially the discussion of Stage 6 as a speculative ideal (pp.270–274); Colby & Kohlberg (1987), The Measurement of Moral Judgment, for operational scoring boundaries. External philosophy-of-science comparisons: Popper (1959 English edition), The Logic of Scientific Discovery; Lakatos (1970), “Falsification and the Methodology of Scientific Research Programmes.” Chinese edition of Kohlberg Vol. II:《道德发展心理学：道德阶段的本质与确证》，郭本禹等译，华东师范大学出版社，2004.
 source_chapter: 2026 distillation manuscript, table 6 “my provisional framework,” completion self-check and field-question template. These are distiller-created materials. Kohlberg 1984 Vol. II pp.270–274 and Colby & Kohlberg 1987 are cited only as case material about Stage 6 theory/scoring status; Popper/Lakatos are external methodological comparisons.
 tags: [withdrawal-condition, falsifiability, epistemic-humility, stance-vs-knowledge, review]
@@ -95,7 +95,7 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-six-fallacy-audit, 
 
 - 把"待积累""再看看"当结论，永远不落到可观察条件（第十章第八问）。
 - 把未经检验的主张表述成确定知识，且不说明其依据和适用范围。
-- 阶段6"保留但软化"——以"理论需要"代替证据，是"理论完整性优先于经验诚实"的自白（第6章（三）金句六）。
+- Stage 6被保留为推测性理想但经验支持有限；“理论完整性优先于经验诚实”是蒸馏者的批判性解释，不是Kohlberg的自白。
 
 ### 本Skill适用边界与外部方法论说明（蒸馏者判断）
 
@@ -116,6 +116,6 @@ related_skills: [cangjie-m86-three-line-reading, cangjie-m86-six-fallacy-audit, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2026蒸馏稿表6与复检模板可回读；Kohlberg 1984 Vol. II pp.270–274及Colby & Kohlberg 1987作为Stage 6案例来源）／V2 ✓（可外推到决策复盘、研究假设、观点审计等书中点明场景）／V3 ✓（"给不出撤回条件的只是立场不算认识"为反直觉判据）
-- **来源文件**：劳伦斯·科尔伯格《道德发展阶段》LY.md
+- **三重验证**：V1 ✓（2026蒸馏稿表6与复检模板可回读；Kohlberg 1984 Vol. II pp.270–274及Colby & Kohlberg 1987作为Stage 6案例来源）／V2 ✓（研究假设、决策复盘和理论阅读属于迁移应用）／V3 ✓（重要主张应说明证据边界和修正条件，但不同主张类型适用不同检验标准）
+- **来源文件**：2026年m86蒸馏稿；Kohlberg Stage 6为案例材料，Popper/Lakatos为外部方法论对照，见source_book。
 - **蒸馏时间**：2026-12-18
