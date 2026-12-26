@@ -3,7 +3,7 @@ name: cangjie-m117-verb-level-diagnosis
 description: |
   当你看到目标或题目里的"分析""理解"等动词，想判断它到底落在哪个认知层级、是否被动词标签误导时使用。语言信号：「这题真的在分析层吗」「写了分析就算高阶吗」「动词能不能当层级」「这条目标到底多难」。适用于判读单条目标/试题的实际认知需求、纠正动词标签化误用；不适用于整体分布统计或目标撰写本身。英文触发：verb-level diagnosis / cognitive level of a task / Bloom's verbs misuse / depth of processing.
 source_book: Bloom et al. (1956), Handbook I: Cognitive Domain；Anderson & Krathwohl et al. (2001), revised taxonomy
-source_chapter: 第8节认知迁移体系·模型1「动词-层级诊断」与模型2「知识不等于低级」；第6节行为目标；第7节【纠偏】常见误读·动词标签化
+source_chapter: 1956年认知目标分类及2001年修订版的认知过程/知识维度；当前蒸馏稿章节映射待原文件定位后核验
 tags: [diagnosis, verb, cognitive-level, depth, misreading]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objectiv
 
 > 行为动词可以作为初步线索，但不能单独决定认知层级；须结合任务要求、材料和产出判断。【本卡操作原则，非原著直接引语】
 
-— 据解析文本「第8节 认知迁移体系·模型1」与「模型2 知识不等于低级」【原文·短句】，锚点：第6节行为目标、第7节【纠偏】动词标签化误读
+— 依据1956年分类结构与2001年修订版概括；当前技能所列蒸馏稿章节号待原文件定位后核验。
 
 ---
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objectiv
 
 动词可以帮助初步识别目标或题目的认知要求，但不能单凭一个动词确定层级。必须检查任务要求、材料、学生需要执行的认知操作及产出标准；同一个“分析”可能只是按既定步骤分类，也可能要求复杂推理。
 
-机制是"动词作线索，语境作裁决"：先看动词大致指向哪一层，再读任务的具体要求、材料与产出，确认它真正要求的认知操作。它对抗的是"布卢姆金字塔 PPT 化、动词标签化"的全球误用——把动词表当成自动分级机，见"评价"就高阶、见"知道"就低阶。布卢姆系的立场是：分类的对象是意图行为，判断必须落到行为发生的真实语境。
+机制是"动词作线索，语境作裁决"：先看动词可能提示的认知操作，再读任务要求、材料与产出，确认实际需要的认知过程。动词表不能充当自动分级机；同一动词可能对应不同复杂度的任务。
 
 需区分认知过程与知识内容。1956年版把“知识”列为认知领域首类；2001年修订版将知识内容另设为事实、概念、程序、元认知四类知识维度，并把“记忆”列为第一类认知过程。这不是简单宣告“知识不再低级”，也不意味着任何知识目标都具有高阶认知要求。
 
@@ -40,7 +40,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objectiv
 - **问题**：1956 版把知识居最底层，遭知识哲学质疑。
 - **方法论的使用**：区分知识内容维度与认知过程维度，结合具体任务判断认知要求；这属于对2001年修订版的应用。
 - **结论**：知识内容与认知过程应分别分析；知识维度丰富，不等于单纯回忆任务自动成为高阶任务。
-- **结果**：避免把"教知识"一律判为最低阶，也避免为知识Layer过度辩护。
+- **结果**：避免把知识内容简单等同于认知过程，也避免把知识目标一律判为低价值或高阶。
 
 ---
 
@@ -98,7 +98,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objectiv
 - 动词标签化：见"分析"就判高阶，忽略语境——这是"布鲁姆金字塔"误用的核心。
 - 把知识一律当最低级——忽视知识本身的深度差。
 
-### 作者的盲点 / 时代局限
+### 框架的局限与适用边界
 
 - 层级顺序的学科间不稳定，判层标准本身有争议。
 - "语境裁决"依赖判断者经验，缺少标准化量表。
@@ -120,7 +120,7 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objectiv
 ## 审计信息
 
 - **来源核验状态**：原始蒸馏MD未在资料库定位；当前复核依据现存Skill文本与可核对的书目/后续研究资料。V1原文页码核验未完成，不能以Skill自述的章节锚点自证；本卡状态为“修改/待核”，不验收通过。
-- **来源文件**：本杰明·塞缪尔·布卢姆《教育目标分类学》@.md
+- **来源文件**：原始蒸馏MD尚未定位；原著书目分别见本卡source_book字段
 - **蒸馏时间**：2026-12-18
 
 
