@@ -2,7 +2,7 @@
 name: cangjie-m116-alignment-chain
 description: |
   当你设计课程/培训/教案，发现目标、活动、评价各说各话、对不上号时使用。语言信号：「目标和考试对不上」「教的和考的两回事」「教案自检怎么查」「一致性怎么保证」。适用于教案自检、课程方案审查、培训项目对齐；不适用于需要留白生成的开放探究，也不把一致性做成僵化控制。英文触发：constructive alignment / objective-activity-assessment / curriculum chain / goal-implementation-evaluation alignment.
-source_book: 施良方，《课程理论：课程的基础、原理与问题》，教育科学出版社1996年初版，ISBN 9787504116109（337页）；2020年教育科学出版社出版第二版，ISBN 9787519123475。当前技能所据具体印次未能从原始蒸馏文件确认
+source_book: 施良方，《课程理论：课程的基础、原理与问题》，教育科学出版社，1996年初版（ISBN 9787504116109，337页）；2020年第二版（ISBN 9787519123475，324页）。当前技能依据的具体版次尚未由原始蒸馏稿确认。
 source_chapter: 解析稿内部锚点（章节名及序号须以所用版次目录核对）：2.总纲·编制链条；5.问题与操作化·真问题二；5.五步程序③走编制链条；8.认知迁移体系·模型2编制一致性；8.实操方法论③教师备课
 tags: [alignment, curriculum-design, consistency, backward-design, evaluation]
 related_skills: [cangjie-m116-evaluation-mode, cangjie-m116-course-analysis-five-step, cangjie-m116-implementation-orientation]
