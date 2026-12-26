@@ -30,7 +30,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cang
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿框架与蒸馏者示例
 
 ### 示例 1：内村事件作为论争中的重要个案（解析稿重建）
 - **问题**：抽象原理如何取信于人？
@@ -97,7 +97,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cang
 - 以一人推全体：内村一人拒礼被用作全体教徒"结构上不忠"的证据。
 - 未处理反证：内村自认忠诚、其他教徒忠于国家的事实被忽略。
 
-### 作者的盲点 / 时代局限
+### 原文核验边界与分析限制
 
 - 本解析自身也依赖研究性叙述，内村事件细节未获原书逐页核对——结论限于论题层面。
 - 警惕因反对"以偏概全"而否认个案在揭示结构问题上的价值。
