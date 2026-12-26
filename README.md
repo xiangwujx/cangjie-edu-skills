@@ -130,7 +130,7 @@
 | m165 | 《意识形态与课程》 迈克尔·W.阿普尔 | m165-crack-resistance, m165-curriculum-genealogy, m165-hidden-curriculum-decode, m165-labeling-audit, m165-selective-tradition-lens, m165-steelman-counterexample, m165-technization-critique |
 | m166 | 《为思维而教》 郅庭瑾 | m166-five-dimension-system, m166-knowledge-base-checkup, m166-nine-step-loop, m166-question-reframing, m166-teacher-first-self-check, m166-thinking-classroom-three, m166-thinking-ignition-point |
 | m167 | 《教育的目的》 阿尔弗雷德·诺思·怀特海 | m167-few-but-deep, m167-freedom-discipline-calibration, m167-inert-ideas-audit, m167-interdisciplinary-integration, m167-living-ideas-link, m167-rhythm-three-stages, m167-style-audit |
-| m168 | 《儿童心理之研究》 陈鹤琴 | m168-continuous-observation-diary, m168-developmental-sequence-mapping, m168-environment-enrichment, m168-intervention-revalidation-loop, m168-modeling-imitation-audit, m168-theory-case-conclusion |
+| m168 | 《儿童心理之研究》（1925年初版；1930/1933年再版） 陈鹤琴 | m168-continuous-observation-diary, m168-developmental-sequence-mapping, m168-environment-enrichment, m168-intervention-revalidation-loop, m168-modeling-imitation-audit, m168-theory-case-conclusion |
 | m169 | 《生活即教育》 陶行知 | m169-good-life-standard, m169-learning-by-doing, m169-life-audit, m169-lifelong-education, m169-little-teacher, m169-proposition-inversion, m169-society-as-school |
 | m170 | 《多元智能》 霍华德·加德纳 | m170-boundary-review, m170-concept-engineering, m170-criteria-sieve, m170-double-dissociation, m170-multi-entry-design, m170-profile-not-rank, m170-symbol-mediation |
 | m171 | 《智能的结构》 霍华德·加德纳 | m171-combination-lens, m171-cultural-activation, m171-definition-reset, m171-eight-criteria-gate, m171-evidence-convergence, m171-multi-channel-design, m171-self-critique-chapter |
