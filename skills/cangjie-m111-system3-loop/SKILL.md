@@ -2,13 +2,13 @@
 name: cangjie-m111-system3-loop
 description: |
   当你写作、编程、研究或决策时，卡在"既要想又要想得对"、直觉和逻辑互相打架，或想让模糊猜想被反复校正变清晰时使用。语言信号：「想不出又不敢乱写」「直觉告诉我这样但说不清」「怎么让想法越来越准」。适用于写作、编程、研究、决策、任何深度思考；不适用于高度陌生领域（直觉一开始不可靠）或只需一次性给出答案的场景。英文触发：system 3 / intuition and logic loop / refine by checking / metacognitive correction / spiral refinement.
-source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
+source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition. Related comparison: Daniel Kahneman’s System 1/System 2 framework; “System 3” here is Bessis’s conceptual extension, not Kahneman’s model
 source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程
 tags: [system3, metacognition, intuition, logic, spiral]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-anchor, cangjie-m111-writing-as-thinking]
 ---
 
-# 系统 3 螺旋校正：让直觉出稿、逻辑审校、再回写直觉
+# 系统3式螺旋校正：贝西提出的元认知实践
 
 ## R — 原文 (Reading)
 
