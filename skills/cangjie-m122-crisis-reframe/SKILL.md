@@ -2,15 +2,15 @@
 name: cangjie-m122-crisis-reframe
 description: |
   当你想把一个孩子/学生/员工的"问题行为"或一次"崩溃"重新看成必须作出选择的成长关口，而不是贴病理标签时使用。语言信号：「他是不是有问题」「这孩子坏了」「怎么纠正他」「这是叛逆还是病」。适用于青少年工作、教育辅导、心理咨询入门、组织中的成长危机理解；不适用于需要临床诊断或安全处置的真实危机。英文触发：crisis as turning point / developmental crisis / not pathology / Erikson crisis.
-source_book: 《童年与社会》 爱利克·埃里克森
-source_chapter: 第一节「三重压力与核心问题」；第二节「危机＝转折点」；第七章「人类发展的八个阶段」；第三节「模型一：危机观」
+source_book: Erikson, Erik H. Childhood and Society, 2nd ed., revised and enlarged (New York: W. W. Norton, 1963), 445 pp. Chinese edition:《童年与社会》，高丹妮、李妮译，世界图书出版公司，2018，ISBN 9787519239923 (catalogue records vary on total pagination; verify against the physical copy). A separate 1992 Chinese edition/compilation by Luo Yijing et al. (Xuelin Press, 290 pp.) exists and must not be mixed with the 2018 translation. Related work: Erikson, Identity: Youth and Crisis (New York: W. W. Norton, 1968), a separate monograph used only for the expanded identity discussion.
+source_chapter: 2018 Chinese edition, Chapter 1 “病史的相关性和相对性” (contents listing p.27) and Chapter 7 “人类发展的八个阶段” (p.227 onward). The Sam and Marine cases are distinct clinical histories, not the same symptom repeated in two subjects.
 tags: [crisis, turning-point, development, reframing, strength, vulnerability]
 related_skills: [cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, cangjie-m122-identity-seam, cangjie-m122-read-situation-four-questions]
 ---
 
 # 危机观：不是崩溃，是必须选择的关口
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「危机不是灾难，而是一个人必须选择、并且此后要为此负责的时刻。」【转述·推断】
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, 
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著病例与理论归纳
 
 ### 案例 1：山姆的神经症危机与陆战队员的战斗危机（第一章／第四节）
 - **问题**：同一"症状"在儿童与士兵身上意义是否相同？
@@ -94,13 +94,13 @@ related_skills: [cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, 
 - 需要即时制止的伤害行为——先制止再谈意义。
 - 把危机观当作放任不管的借口。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把危机当病态——凡冲突即判病理（第一节压力三、第六节误用表）。
 - 把危机观量表化——用它给人贴"未完成"标签（第七节成败评估）。
 - 用"力量／脆弱"掩盖对真实困境的具体干预。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 八阶段以男性职业轨迹为原型，性别分工未被问题化（第七节女性主义反驳）。
 - "危机"概念的普遍性未经跨文化检验，现代前的"青少年期"并不普遍（第七节站不住的部分）。
