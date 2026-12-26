@@ -2,8 +2,8 @@
 name: cangjie-m114-value-confusion-symptoms
 description: |
   当你看到一个人或群体言行无常、冷漠或从众，想判断这是"品行问题"还是"价值未成型"，从而找到对症入口时使用。语言信号：「人心散了」「冷漠从众」「反复无常」「这人是态度问题吗」。适用于团队/群体状态诊断、德育观察入口、组织文化判断；不适用于直接做道德评判或贴标签，也不用于临床心理诊断。英文触发：value confusion / value indicators / apathy / conformity / symptom diagnosis.
-source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §2.2 论证链·诊断；§3.3 核心论点6；§4.1 模型四·价值混乱的八种症状（诊断入口）
+source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
+source_chapter: 解析稿内部编号（§号不是原书章节编号）：§2.2 论证链·诊断；§3.3 核心论点6；§4.1 模型四·价值混乱的八种症状（诊断入口）
 tags: [diagnosis, symptoms, value-confusion, observation, organizational-culture]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-seven-criteria-test]
 ---
@@ -116,6 +116,6 @@ related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-qu
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（§2.2论证链①、§3.3核心论点6、§4.1模型四多处佐证）／V2 ✓（可外推到组织文化判断、团队状态诊断等书中未明说的场景）／V3 ✓（"过度顺从与过度对抗病根相同""行为问题未必是品行问题"为反直觉判断）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位；已核对原著与中文译本书目信息，但尚未取得2003年译本正文逐页复核记录）（§2.2论证链①、§3.3核心论点6、§4.1模型四多处佐证）／V2 ✓（可外推到组织文化判断、团队状态诊断等书中未明说的场景）／V3 ✓（"过度顺从与过度对抗病根相同""行为问题未必是品行问题"为反直觉判断）
 - **来源文件**：拉斯、哈明、西蒙《价值与教学》.md
 - **蒸馏时间**：2026-12-18
