@@ -2,19 +2,19 @@
 name: cangjie-m159-decentering-drill
 description: |
   当你想训练自己或孩子"站到别人立场上看"、化解自我中心、提升观点采择能力时使用。语言信号：「他只从自己角度看」「换位思考」「如果你是他会怎么想」「以自我为中心」。适用于亲子游戏、冲突调解、共情训练、写作视角转换、成人自我反思；不适用于需要坚持原则底线或对方立场有毒不宜采择的场合。英文触发：decentering / perspective taking / socio-centric shift / egocentrism / theory of mind.
-source_book: 《儿童的语言和思维》 让·皮亚杰
-source_chapter: 1.2核心立论「去中心化论」；4.1分部分核心论点（论点六）；4.2「去中心化」「自我中心主义」；六「第六步·观点采择练习（Perspectivize）」；9.1「去中心化终身观」
+source_book: Piaget, Jean (with collaborators A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget, and L. Veihl), Le langage et la pensée chez l'enfant (Neuchâtel/Paris: Delachaux et Niestlé, 1923). English translation: The Language and Thought of the Child, trans. Marjorie Warden (1926). Chinese edition:《儿童的语言与思维》，傅统先译，文化教育出版社，1980（书目记录322页；本Skill实际使用的中文印次尚未确认）。
+source_chapter: English 1926 edition: Chapter I, pp.34–43 (egocentrism measure and conclusions); Chapter II, pp.50–73 (conversation types and stages). “Decentering drill” and perspective-taking exercises are distiller operationalizations, not Piaget's named exercises in this book.
 tags: [decentering, perspective-taking, egocentrism, empathy, development]
 related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens, cangjie-m159-nine-step-listening-loop, cangjie-m159-understanding-explanation-gap]
 ---
 
 # 去中心化练习：观点采择是终身的温和训练
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
-> 「发展的方向是不断"去中心化"——从以己为世界中心，到逐步采择他人观点；社会化言语的成熟是去中心化的声学证据。」【原文·短句】
+> 「发展的方向是不断"去中心化"——从以己为世界中心，到逐步采择他人观点；社会化言语的成熟是去中心化的声学证据。」【蒸馏者概括】
 
-— 据解析文本「1.2 核心立论·去中心化论」与「4.2 去中心化」【原文·短句】，锚点：1.2立论四、4.1论点六、4.2去中心化/自我中心主义、六第六步、9.1去中心化终身观
+— 据解析文本「1.2 核心立论·去中心化论」与「4.2 去中心化」【蒸馏者概括】，锚点：1.2立论四、4.1论点六、4.2去中心化/自我中心主义、六第六步、9.1去中心化终身观
 
 ---
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿构造练习与迁移示例
 
 ### 案例 1："如果你是小熊"的游戏提问（六章 第六步）
 - **问题**：如何为尚不能自发采择观点的孩子提供练习场？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 - 对方立场有毒、操纵性强，采择只会被利用的场合。
 - 信息严重不足，切换视角只会变成臆测。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把自我中心当道德"自私"来谴责——它是认知未分化状态，是发展必经环节（4.2）。
 - 把去中心化当"一次完成"——成人亦有自我中心余绪，是终身练习（9.1）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 观点采择在前运算期的成熟年龄（7—8岁）来自特定样本，跨文化差异大。
 - 数字时代 AI 作为"永远迎合、无立场可采择"的对话对象，使去中心化路径被改写（Q6）。
