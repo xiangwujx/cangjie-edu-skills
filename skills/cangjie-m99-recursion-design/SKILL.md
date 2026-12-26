@@ -2,7 +2,7 @@
 name: cangjie-m99-recursion-design
 description: |
   当你的课程/学习是"线性一遍过"、学完就忘、复习只是机械重复，想让重复中生成新解时使用。语言信号：「学完就忘」「复习只是重复」「怎么设计螺旋式返回」「每次回来看出新的东西」。适用于复习课设计、长周期课程、螺旋式 curriculum、反思性写作；不适用于一次性告知型微内容或只需单次操作的流程。英文触发：recursion / spiral return / reflective repetition / revisit to generate new meaning / non-linear curriculum.
-source_book: 《后现代课程观》 小威廉姆·E·多尔
+source_book: William E. Doll Jr., A Post-Modern Perspective on Curriculum (Teachers College Press, 1993); 中文译本《后现代课程观》，王红宇译，教育科学出版社2000年，ISBN 7-5041-2022-7（后续重印版书号另有变化）
 source_chapter: 4R章「F5 回归性：螺旋返回而非线性前进」；第4节核心概念「回归性」行；第5节第三步「回归性设计」；第6节金句⑥；第8节认知迁移「回归性设计」
 tags: [recursion, spiral, reflection, review, revisit, curriculum-design]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-relation-weaving, cangjie-m99-rigor-anchor]
