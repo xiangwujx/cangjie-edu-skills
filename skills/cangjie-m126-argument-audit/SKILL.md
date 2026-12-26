@@ -2,8 +2,8 @@
 name: cangjie-m126-argument-audit
 description: |
   当你面对一个立场鲜明的主张（尤其人文/教育/公共议题），想既理解它的论证结构又找出它最脆弱的一环，而不只是站队时使用。语言信号：「这套说法站得住吗」「最薄弱的环节在哪」「反对者怎么说」「它默认了什么前提」。适用于论证分析、政策辩论、书评、论文级批判阅读；不适用于纯事实核查或需要立即行动的执行判断。英文触发：argument audit / steelman the opponent / identify premises / weakest link / critique.
-source_book: 《培养人性》 玛莎·努斯鲍姆
-source_chapter: 第3节 论证结构审计（三联引擎、最脆弱一环）；第7节 理性批判反思（前提审计、具名对手四组反驳、时代边界、纠偏）
+source_book: Martha C. Nussbaum, Cultivating Humanity: A Classical Defense of Reform in Liberal Education (Harvard University Press, 1997, 328 pp., ISBN 9780674179493). Chinese translation:《培养人性：从古典学角度为通识教育改革辩护》，李艳译，上海三联书店，2013，ISBN 9787542641397. The book’s three educational capacities are critical self-examination, world citizenship, and narrative imagination; do not conflate them with Nussbaum’s later Capability Approach or her list of central human capabilities.
+source_chapter: Introduction “The Old Education and the ThinkAcademy” (pp.1–14), Chapters I–III on the three educational capacities (pp.15–112), Chapters IV–VIII as university case studies (pp.113–292), and Conclusion “The New Liberal Education” (pp.293–304). The four-counterargument set in this Skill is a distiller’s audit framework, not a four-part list authored by Nussbaum.
 tags: [critical-reading, argument-audit, steelman, premises, counterargument]
 related_skills: [cangjie-m126-canonical-internal-critique, cangjie-m126-narrative-imagination, cangjie-m126-socratic-self-examination, cangjie-m126-three-capabilities-audit]
 ---
@@ -119,5 +119,11 @@ related_skills: [cangjie-m126-canonical-internal-critique, cangjie-m126-narrativ
 ## 审计信息
 
 - **三重验证**：V1 ✓（第3节论证结构审计、第7节前提审计/具名对手/纠偏多处佐证）／V2 ✓（可外推到书评、政策辩论、论文批判等批判阅读场景）／V3 ✓（"丰富例证不能替代机制论证""公平列出最强反方"为反直觉的批判纪律）
-- **来源文件**：玛莎·努斯鲍姆《培养人性》Y.md
+- **来源文件**：原始蒸馏Y.md未在资料库定位；本轮按1997年英文原著目录与2013年中文译本书目信息核对。内部节号待补证。
 - **蒸馏时间**：2026-12-18
+
+
+### 2026-12-26 m126专项审计复核
+- 已按1997年Harvard University Press英文版目录核对章节：导论；Chapter I Socratic Self-Examination；Chapter II Citizens of the World；Chapter III The Narrative Imagination；Chapter IV–VIII为具体课程/校园案例；结语The New Liberal Education。
+- 原著的三项教育能力为批判性自我省察、世界公民意识、叙事想象力；不得与Nussbaum后期的Capability Approach及十项核心能力清单混为一谈。
+- 原始蒸馏Y.md未定位；本卡状态为“修改/待核”，不验收通过。
