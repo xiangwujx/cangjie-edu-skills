@@ -8,7 +8,7 @@ tags: [diagnosis, chronotype, learning-fit, self-assessment, personalization]
 related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-learning, cangjie-m115-isolation-method]
 ---
 
-# 契合度三轴诊断：量出你的节律、场景与动机
+# 学习偏好三轴检查：节律、场景与动机
 
 ## R — 原文 (Reading)
 
@@ -118,6 +118,6 @@ related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-lea
 
 ## 审计信息
 
-- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到培训摸底、团队配置等书中未明说场景）／V3 ✓（"方法无好坏，只有合不合个性"对抗标准答案式推荐）
+- **三重验证**：V1 待复核（本轮未在当前可访问Library或仓库定位原始底本，尚不能独立复核正文、案例及章节归属；书目信息与公开目录仅作辅助核对）／V2 ✓（可外推到培训摸底、团队配置等书中未明说场景）／V3 ✓（“个人偏好可作为方法选择的起点，但不能当作固定学习类型”对抗标准答案式推荐）
 - **来源文件**：斋藤孝《学会学习：从认知自我到高效学习》.md
 - **蒸馏时间**：2026-12-18
