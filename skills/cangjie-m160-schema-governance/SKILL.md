@@ -2,15 +2,15 @@
 name: cangjie-m160-schema-governance
 description: |
   当你"学不动/吸收不了"新知识、想诊断是同化还是顺应不足、或想规划一轮深度学习要改造哪些旧观念时使用。语言信号：「学不进去」「听了就忘」「旧观念死活不改」「该更新认知了」。适用于学习规划、知识管理、认知更新、个人成长复盘；不适用于无需改造既有结构的纯增量记背。英文触发：schema / assimilation / accommodation / unlearn / cognitive restructuring.
-source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.2核心立论④；3.3机制框架（图式/同化/顺应）；5.2核心概念表「图式/同化/平衡化」；7.1模型五（图式治理模型）；7.2⑤图式治理→学习规划；7.4「图式讣告」
+source_book: Piaget, Jean. L'épistémologie génétique (Paris: Presses Universitaires de France, 1970). English translation: The Principles of Genetic Epistemology, trans. Wolfe Mays (London: Routledge & Kegan Paul, 1972), 98 pp. Chinese edition:《发生认识论原理》，王宪钿、张梅玲、刘静和、林嘉绥、余碧筠译，商务印书馆，1981（113页；译者说明明确根据Wolfe Mays英译本翻译）。Do not confuse with the separate 1970 Columbia University Press book Genetic Epistemology, translated by Eleanor Duckworth.
+source_chapter: Chinese 1981 edition, Chapter I (psychological genesis and formation of knowledge). The Chinese 1981 translators render schema as “格局” and operation as “运演”; this Skill uses the more common modern terms “图式/运算” and must identify them as terminology choices. Exact original page mapping not yet verified.
 tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
 
 # 图式治理：同化是消费，顺应是生产
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述，非作者逐字原文）
 
 > 「学习的上限由图式的改造能力设定：同化是消费，顺应是生产——真正的学习发生在生产端。」【转述·推断】（据7.1模型五概括，为解析文本的凝练表述）
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著理论依据与蒸馏者迁移示例
 
 ### 案例 1：学习的上限由图式改造能力设定（3.3 / 5.2）
 - **问题**：为什么"学不动"——是内容太难还是方法不对？
@@ -94,12 +94,12 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 - 改造承诺会过度规划、挤压必要探索的场合。
 - 旧图式仍有效、只是需要更多例证的场合。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 只同化不顺应——把一切新东西塞进旧框，认知僵硬（3.3）。
 - 把深度学习做成过度规划，忘掉"死亡需哀悼"的防御机制（7.2⑤）。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部批评（蒸馏者判断）
 
 - 图式的神经实现不明，当代仍无公认的图式神经基础（5.2）。
 - 同化与顺应的比例无法先验确定——平衡化的量化难题由此而来（5.2）。
