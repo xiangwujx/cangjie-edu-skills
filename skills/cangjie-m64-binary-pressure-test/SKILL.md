@@ -30,7 +30,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-case-representativeness, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿框架与蒸馏者示例
 
 ### 案例 1：国家主义／世界主义的对举（第二节论点A）
 - **问题**：冲突的实质是不是"仪式细节"？
@@ -99,7 +99,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-case-representativeness, c
 - 以"主义对主义"作骨架，使"既是信徒又是国民"的中间状态无处安放。
 - 把复杂的忠诚结构压成两项，属概念误置（大西祝的批评）。
 
-### 作者的盲点 / 时代局限
+### 原文核验边界与分析限制
 
 - 本解析的修正（改成连续谱）自身也是一种"分析者概括"，须标明非原文。
 - 警惕把一切二分都判为"虚假"——有些对立在特定语境下确实存在。
