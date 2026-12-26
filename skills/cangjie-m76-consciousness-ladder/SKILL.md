@@ -2,13 +2,13 @@
 name: cangjie-m76-consciousness-ladder
 description: |
   当你想判断一个人或群体对某个不公/困境的理解停在哪个层次——听天由命、归咎个人，还是看出历史可改变——并想推动其上升一级时使用。语言信号：「这就是命」「都是我不够好」「没办法改」「他们觉悟了」。适用于扫盲与教育评估、组织成员意识盘点、社区工作、社会运动与自我反思；不适用于纯技能训练或事实性知识测验。英文触发：conscientization / consciousness levels / magical naive critical / critical awareness / attribution.
-source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 2.2「理论革新」意识三阶段；4.2 核心概念「意识化（Conscientization）」；9.1 六个终身可用思维模型「意识三阶梯」；7.1 论点七
+source_book: Paulo Freire, *Education for Critical Consciousness* (English edition 1973; source for transitivity-of-consciousness distinctions), cross-referenced with *Pedagogy of the Oppressed* (30th Anniversary ed. 2000; Chinese 2001 translation details below). Chinese companion edition:《被压迫者教育学》（顾建新、赵友华、何曙荣译，华东师范大学出版社，2001，133页，ISBN 7-5617-2792-5 / 978-7-5617-2792-8）。
+source_chapter: 跨文本来源：Paulo Freire, *Education for Critical Consciousness*（英文版1973，“Education as the Practice of Freedom”中关于intransitive/magical、naïve transitive、critical transitive consciousness的讨论）；并参照*Pedagogy of the Oppressed*第3章关于conscientization、对话与生成主题的论述。三阶梯是蒸馏者综合，不是《被压迫者教育学》中的正式模型。
 tags: [conscientization, consciousness, attribution, critical-awareness, assessment]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigation, cangjie-m76-praxis-spiral]
 ---
 
-# 意识三阶梯：评估"他把这个世界看成什么"
+# 意识层次对照：从魔幻解释到批判通达（跨文本综合）
 
 ## R — 来源锚点与文本状态 (Reading)
 
@@ -17,7 +17,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 > 「意识三阶段：神秘意识（听天由命，现实是命定）→单纯意识（意识到不公但归因于个人或超自然）→批判意识（现实是历史的、可变的，人能在行动中改造它）。」【转述·推断】
 > 「意识化即沉默者获得『命名世界』的能力。」【转述·推断】
 
-— 据解析文本「4.2 意识化」「2.2 理论革新」「9.1 意识三阶梯」【转述·推断】，锚点：第2章、2.2意识三阶段、4.2核心概念精释、7.1论点七、9.1模型
+— 魔幻/非通达、朴素通达与批判通达意识的区分主要据Freire *Education for Critical Consciousness*；《被压迫者教育学》第3章用于补充意识化、对话和生成主题。三阶梯是蒸馏者整理。
 
 ---
 
@@ -125,7 +125,7 @@ related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigat
 
 ## 审计信息
 
-- **审计状态**：译本版本线索已核；实际底本、原始蒸馏MD及原书逐页核验未完成。原审计信息中的V1/V2/V3勾选不能替代本轮证据核验，暂不作为通过凭据。
-- **三重验证**：V1 待核（2.2意识三阶段、4.2意识化精释、7.1论点七、9.1意识三阶梯、2.4巴西扫盲案例多处佐证）／V2 ✓（可外推到组织意识盘点、社区工作、自我反思等书中未明说场景）／V3 ✓（"意识化不是一次觉醒而是持续praxis""反思无行动退回神秘化"为反直觉判断）
-- **来源文件**：保罗·弗莱雷《被压迫者教育学》@.md
+- **审计状态**：2001年30周年纪念版与2014年修订版书目已核；实际蒸馏底本、原始MD及中文原书逐页核验未完成。
+- **三重验证**：V1：版本与实际章节来源已核，中文页码/原始MD待补；三层意识框架为跨文本综合，主要来源不是《被压迫者教育学》／V2：跨场景迁移为蒸馏者扩展／V3：作者概念与诊断工具已分层。
+- **来源文件**：原标注《被压迫者教育学》@.md未在当前分支或资料库中找到；中文原书逐页校勘待补。
 - **蒸馏时间**：2026-12-18
