@@ -2,15 +2,15 @@
 name: cangjie-m168-modeling-imitation-audit
 description: |
   当你发现孩子或团队成员"学坏了"却说不出从哪学的、或你想让某种行为被模仿却屡教无效，需要审计"成人自身就是教材"的暗示源时使用。语言信号：「跟谁学的」「说多少遍都不听」「他自己就会了」「大人怎么做他就怎么学」。适用于家庭教育、课堂管理、团队文化建设、品牌与公众沟通、行为修正；不适用于无模仿通道的纯认知推理任务。英文触发：imitation / modeling / suggestibility / children imitate adults / lead by example / nonverbal cues.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第七章「模仿」；第八章「暗示感受性」；第三节F2「社会学习机制框架」；第四节第七、八章核心论点；第六节费曼式核心论点3；第七节具名对手（弗洛伊德、班杜拉）
+source_book: Chen Heqin,《儿童心理之研究》, Commercial Press, 1925, two volumes (first-edition scans exist for upper and lower volumes). Later reprints used for this audit: upper volume, 1930 reprint; lower volume, 1933 reprint. Do not transfer reprint pagination to the 1925 first edition. The exact 1925 first-edition page mapping for several quoted records remains pending.
+source_chapter: Upper volume Chapter 7 “模仿” and Chapter 8 “暗示感受性.” The chapter-level observations are individual case materials; Bandura’s later social-learning framework is an external comparison, not a source for Chen’s original claims.
 tags: [imitation, modeling, suggestibility, social-learning, behavior-audit]
 related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-continuous-observation-diary, cangjie-m168-intervention-revalidation-loop]
 ---
 
 # 模仿与暗示审计：成人自己就是教材
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；直接引文另行标注）
 
 > 蒸馏者总结：成人的可观察言行可能成为儿童模仿或受暗示的来源，需要结合具体情境检验。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-continuous-ob
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著模仿/暗示观察与蒸馏者审计
 
 ### 案例 1：一鸣模仿成人动作、表情的日记实例（第七章）
 - **问题**：儿童的社会化行为从何而来？
