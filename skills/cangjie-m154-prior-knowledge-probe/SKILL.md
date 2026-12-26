@@ -2,15 +2,15 @@
 name: cangjie-m154-prior-knowledge-probe
 description: |
   当你准备讲新课、做培训，却担心"讲了很多学生还是不会"，或想知道"学生到底带着什么旧观念来"时使用。语言信号：「我都讲过了还是不会」「学生已经有错误理解」「学生不是白纸」「先摸个底」「前概念」。适用于备课开场、教学诊断、培训前测、纠正错误前概念；不适用于创造性破冰或头脑风暴开场（过早探测会锚定思维）。英文触发：prior knowledge / prior conceptions / diagnostic pre-assessment / what students already know / misconceptions。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
-source_chapter: 第一章（原理一）；第二节原理一分条；第四节五步流程①探；第五节论点一／核心概念表「先前知识／前概念」；第七节「先探后教」模型
+source_book: Ambrose, Susan A., Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman. How Learning Works: Seven Research-Based Principles for Smart Teaching, 1st ed. (San Francisco: Jossey-Bass, 2010), 336 pp., ISBN 978-0-470-48410-4. Chinese edition:《聪明教学7原理：基于学习科学的教学策略》，庞维国、徐晓波、杨星星等译，华东师范大学出版社，2012，196页，ISBN 978-7-5617-9596-5. The book is primarily designed for college teaching; use in K–12, parenting, teams, or other settings is a transfer application, not the book's original validation scope.
+source_chapter: English 2010 edition, Chapter 1, “How Does Students’ Prior Knowledge Affect Their Learning?” pp.10–39. The seven-question diagnostic and cross-principle “three breaks” are distiller-created synthesis; the book itself discusses prior knowledge, preconceptions, and diagnostic assessment.
 tags: [prior-knowledge, misconception, diagnostic-assessment, pre-assessment, teaching]
 related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-feedback, cangjie-m154-development-climate-fit, cangjie-m154-self-regulated-handover]
 ---
 
 # 先探后教：学生不是空瓶，是满载的旧仓库
 
-## R — 原文 (Reading)
+## R — 核心概括（蒸馏者转述；逐字引文另行标注）
 
 > 「学生的已有知识会促进或阻碍学习：准确而激活的先备知识是学习的支点，错误的前概念则是静默的破坏者；教学必须先探明学生'已经在那里'的东西。」【转述·推断】
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例与蒸馏者诊断流程
 
 ### 案例 1："听懂了为什么还不会"的三段式诊断（第四节枢纽问题）
 - **问题**：教师讲解清晰、例题充分，测验却大面积失败。
@@ -95,13 +95,13 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 - 纯社交、情感联结场合——此时先联结后诊断。
 - 时间极紧、只需一次性告知结果的传达场景。
 
-### 作者在书中警告的失败模式
+### 蒸馏稿归纳的误用风险（非作者原话）
 
 - 把学生当空瓶、直接从教案开讲——忽略"学生已带着一个世界坐在那里"。
 - 把"讲过"当"教会"——只做信息供给，六问未答。
 - 只测正确答案、不暴露错误前概念——破坏者继续静默破坏。
 
-### 作者的盲点 / 时代局限
+### 本Skill适用边界与外部研究对读（蒸馏者判断）
 
 - 默认实验室结论可迁移到课堂，其学科、学段、文化边界书中未系统讨论。
 - 案例以美国研究型大学课堂为原型，向中小学转译需读者自行完成。
