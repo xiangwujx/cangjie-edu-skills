@@ -2,8 +2,8 @@
 name: cangjie-m70-cross-species-convergence
 description: |
   当你想论证某个认知能力是否有进化根源（确有先天基础），或想用多个不同被试/证据源汇聚来支撑一个结论时使用。语言信号：「这是不是天生的」「人和动物是不是都有」「多个证据能对上吗」「会不会只是巧合」。适用于认知起源论证、跨物种/跨人群证据整合、多选题源收敛判断、研究设计；不适用于同形可能来自不同机制的场合，也别把行为同构当机制同源。英文触发：cross-species convergence / evolutionary origin / comparative cognition / homologous behavior / convergence of evidence.
-source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（infants and nonhuman primates 逐字核验）；3.1「跨物种汇聚论证模型」；4.3五步流程第4步「跨物种对齐」；6.3金句第4条
+source_book: 论文：Elizabeth S. Spelke, “Core Knowledge,” *American Psychologist*, 55(11), 1233–1243 (November 2000), DOI 10.1037/0003-066X.55.11.1233. This is an award address; the editor’s note states it was not peer reviewed. Supplementary: Spelke & Kinzler, “Core Knowledge,” *Developmental Science*, 10(1), 89–96 (2007), DOI 10.1111/j.1467-7687.2007.00569.x. Supplementary cross-species review: Spelke & Kinzler (2007), “Core Knowledge,” *Developmental Science*, 10(1), 89–96.
+source_chapter: 2000 article sections “Core Knowledge of Objects” and “Core Knowledge of Numerosity,” which compare infants with nonhuman primates; the cross-species convergence checklist is the distiller’s method.
 tags: [cross-species, convergence, evolution, comparative, evidence]
 related_skills: [cangjie-m70-domain-specificity-check, cangjie-m70-combination-flexibility, cangjie-m70-five-step-discovery-loop]
 ---
@@ -14,17 +14,17 @@ related_skills: [cangjie-m70-domain-specificity-check, cangjie-m70-combination-f
 
 > "Studies of cognition in human infants and in nonhuman primates therefore may contribute to understanding unique features of human knowledge."（因此，对人类婴儿与非人灵长类认知的研究，可能有助于理解人类知识的独特之处。）【原文·摘要逐字核验】
 
-— 据解析文本「6.3 原文金句第4条·摘要·PubMed逐字核验」与「3.1 跨物种汇聚论证模型」【原文】，锚点：摘要、3.1跨物种汇聚论证模型、4.3第4步、5.1框架表、5.3几何域证据链
+— 据Spelke（2000）关于婴儿与非人灵长类物体表征和数量表征的比较；跨物种汇聚流程为蒸馏者整理。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-跨物种汇聚论证的逻辑：同一任务在人类婴儿与非人动物上出现同构表现，支持该系统源于共同进化、非语言习得。斯佩尔克用婴儿注视范式＋灵长类比较研究（Hauser等）的同步展开，使"哪些先天、如何组合"成为可裁决的问题。
+跨物种比较可为核心系统的进化历史提供证据。Spelke（2000）比较婴儿与恒河猴在物体追踪和数量表征任务中的表现，并考察任务限制是否相似。相似行为支持共享表征或共同进化历史的假设，但不能仅凭同一任务表现就证明底层机制完全同源。
 
-操作上这是五步流程第4步"跨物种对齐"：同一任务在动物与婴儿上同构，支持进化根源。它对抗的是"人类中心"错觉——把某能力当人类独有文化产物，而忽略它可能是共享的进化地基。反过来看，正因单系统与动物共享，人类的独特性才被定位在"组合"处。
+本卡把跨物种比较整理为证据检查：任务和刺激是否可比、行为限制是否相似、是否存在不同机制的替代解释。该步骤属于蒸馏者工具，不是Spelke提出的编号流程。它对抗的是"人类中心"错觉——把某能力当人类独有文化产物，而忽略它可能是共享的进化地基。反过来看，正因单系统与动物共享，人类的独特性才被定位在"组合"处。
 
-作者警示边界："同形未必同质——行为同构可来自不同机制（动态系统批评的核心）"。前提审计其二亦指出，默认跨物种行为同构蕴含机制同源是可疑的（7.2）。Thelen & Smith、Karmiloff-Smith都主张领域特异行为可由领域一般机制涌现。
+边界：跨物种行为相似并不自动证明机制同源。需结合相同任务、刺激控制、发展轨迹、神经/行为机制与系统发育证据；Thelen与Smith等领域一般机制观点属于外部理论比较。
 
 这一技术可迁移到认知起源论证、跨人群证据整合、多源研究收敛判断，凡问"多个 independent 证据能否支撑同一结论"处皆可用。
 
@@ -32,16 +32,16 @@ related_skills: [cangjie-m70-domain-specificity-check, cangjie-m70-combination-f
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：几何再定向任务的四类被试汇聚（5.3 最强部分）
+### 案例 1：婴儿与恒河猴的物体表征比较（Spelke 2000）
 - **问题**：几何模块是否源于共同进化？
-- **方法论的使用**：同一再定向任务（矩形房间凭几何寻目标、无视墙色）汇聚老鼠（Cheng 1986）、鸡、婴儿与成人四类被试，形成跨物种同构证据；Dehaene 2006的Munduruku跨文化研究事后支持普遍性。
-- **结论**：几何系统源于共同进化，跨物种共享。
+- **方法论的使用**：Spelke讨论婴儿与半自由活动恒河猴在遮挡物体追踪、物体数量和集合比较任务中的表现，并指出两者存在相似的任务限制。几何再定向和Munduruku研究属于其他研究脉络，不作为该文的直接案例。
+- **结论**：物体与数量表征的部分限制在婴儿和非人灵长类中相似，支持共享核心表征的假设。
 - **结果**：成为全文最硬一环，是跨物种汇聚论证的教科书式应用。
 
-### 案例 2：灵长类比较使汇聚论证成为可能（1.2 制度线）
+### 案例 2：跨物种证据与机制同源的边界
 - **问题**：如何裁决"婴儿知道什么"？
-- **方法论的使用**：1980年代注视范式成熟（Baillargeon违反预期范式）使定量裁决成为可能，灵长类比较研究（Hauser等）同步展开，二者结合使跨物种汇聚论证成立。
-- **结论**：婴儿与动物的同构表现可照亮人类知识独特性。
+- **方法论的使用**：1980年代注视范式成熟（Baillargeon违反预期范式）使定量裁决成为可能，比较婴儿与猴子在相同或可比任务中的表现，并检验物体特征变化、遮挡和数量限制是否产生相似影响。
+- **结论**：婴儿与动物的相似表现有助于研究核心表征的进化历史，但人类独特的符号和文化能力仍需单独解释。
 - **结果**：奠定"核心知识系统共享于婴儿与非人动物、早于语言"的判断（6.1论点6）。
 
 ---
