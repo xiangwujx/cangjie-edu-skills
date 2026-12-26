@@ -135,7 +135,7 @@
 | m170 | 《多元智能》 霍华德·加德纳 | m170-boundary-review, m170-concept-engineering, m170-criteria-sieve, m170-double-dissociation, m170-multi-entry-design, m170-profile-not-rank, m170-symbol-mediation |
 | m171 | 《智能的结构》 霍华德·加德纳 | m171-combination-lens, m171-cultural-activation, m171-definition-reset, m171-eight-criteria-gate, m171-evidence-convergence, m171-multi-channel-design, m171-self-critique-chapter |
 | m172 | 《艺术、心灵与大脑》 霍华德·加德纳 | m172-art-as-lab, m172-disciplined-intuition, m172-novel-appropriate-test, m172-symbol-system-analysis, m172-three-pillar-audit, m172-u-curve-observation, m172-zero-point-portfolio |
-| m173 | 《艺术与人的发展》 霍华德·加德纳 | m173-cross-cultural-symbol-audit, m173-domain-transfer-test, m173-five-question-domain-loop, m173-orthogenetic-lens, m173-stage-mapping-audit, m173-symbol-system-lens, m173-three-domains-audit |
+| m173 | 《艺术与人的发展》（1973；中译本1988） 霍华德·加德纳 | m173-cross-cultural-symbol-audit, m173-domain-transfer-test, m173-five-question-domain-loop, m173-orthogenetic-lens, m173-stage-mapping-audit, m173-symbol-system-lens, m173-three-domains-audit |
 | m174 | 《艺术般的涂鸦》 霍华德·加德纳 | m174-artful-activity-lens, m174-double-immunity, m174-four-stage-observation, m174-oscillation-permission, m174-scribble-archive, m174-scribble-observation-loop, m174-syntax-before-semantics |
 | m175 | 《教室里的哲学》 马修·李普曼 | m175-community-of-inquiry, m175-educational-novel, m175-p4c-nine-step-loop, m175-response-chain, m175-teacher-withdrawal, m175-thinking-teachability, m175-three-nature-checkup |
 | m176 | 《教育中的思维》 马修·李普曼 | m176-curiosity-graveyard-audit, m176-judgment-tentative, m176-philosophy-concept-toolkit, m176-seven-failures-diagnosis, m176-six-misconceptions-purifier, m176-three-dim-nine-step-loop, m176-three-dimension-model |
