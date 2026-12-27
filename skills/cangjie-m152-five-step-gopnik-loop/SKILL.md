@@ -2,7 +2,8 @@
 name: cangjie-m152-five-step-gopnik-loop
 description: |
   当你要研究"某个知识/能力到底怎么形成"，或要完整走一遍从追问成因到验证机制的解题流程时使用。语言信号：「这东西到底怎么来的」「怎么研究一个机制」「光有相关够不够」「有没有一套通用的解题流程」。适用于认知研究、产品用户研究、学习机制分析、复杂问题诊断；不适用于只需直接套用现成结论的例行任务。英文触发：Gopnik five-step / developmental origin / prediction failure / intervention / evolutionary function / causal explanation loop.
-source_book: 《宝宝也是哲学家》 艾莉森・高普尼克
+source_book: 《宝宝也是哲学家》 Alison Gopnik
+source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: 4.3「五步可复用流程（Gopnik 式解题闭环）」；4.2 问题—分析—解决路径；3.1 六大思维模型；5.1 五框架表
 tags: [problem-solving, mechanism, prediction-failure, intervention, evolutionary-function]
 related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-causal-probe, cangjie-m152-exploration-exploitation-childhood]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-caus
 
 # Gopnik 五步解题闭环：从"出厂状态"追到"进化功能"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
 > 「第1步回到出厂状态：研究任何成品的形成，先看它在童年如何被造出——发展是最好的机制实验。第2步寻找预测失败：理论工作的信号不是答对，而是意外后的修正行为。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-caus
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著中的研究、作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。心理学实验、哲学解释和教育应用不可混写为同一层级证据；解析文本中的编号不是原著表号。
 
 ### 案例 1：全书解题路径（4.2）
 - **问题**：知识、自我、意义从何而来，只能在成人成品上倒推。
@@ -94,13 +99,13 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-caus
 - 无法获得形成过程证据、只有横截面成品的场景。
 - 时间极紧、只需一次性答案的决策。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 只在成人成品上倒推，忽略发展过程的天然实验。
 - 把"答对"当理解，忽略预测失败的信息量。
 - 把计算层拟合当算法层证明（just-so 故事，Bowers & Davis 2012）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 默认计算层模型拟合即可支持算法层结论，此前提被批评（7.2）。
 - 默认结构同构（儿童≈科学家）蕴含机制同一（7.2）。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-caus
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.3、4.2、3.1、5.1、5.3 多处锚定）／V2 ✓（可外推到用户研究、机制诊断等书中未明说场景）／V3 ✓（"预测失败比答对更有信息量""发展是最好的机制实验"为反直觉判断）
-- **来源文件**：艾莉森・高普尼克《宝宝也是哲学家》.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
+- **原著底本**：Alison Gopnik, *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, Farrar, Straus and Giroux, 2009.
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本中的总括、模型和操作流程须标记为蒸馏者建构。
 - **蒸馏时间**：2026-12-18
