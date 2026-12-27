@@ -3,7 +3,7 @@ name: cangjie-m111-official-secret-lens
 description: |
   当你学数学或一门符号密集型专业，觉得"公式都背了还是不会用""看懂了但说不清"，想分清自己是在记文本还是在建图像时使用。语言信号：「符号都背了还是不会用」「看懂了却讲不出」「这只是官方说法」。适用于学数学、学编程、学任何专业、把内隐经验显性化；不适用于纯记忆任务或只需照抄执行的标准流程。英文触发：official vs secret math / tacit vs explicit knowledge / symbols vs intuition / surface understanding.
 source_book: David Bessis, Mathematica: Une aventure au cœur de nous-mêmes (Éditions du Seuil, 2022, ISBN 9782021493979); English translation by Kevin Frey, Mathematica: A Secret World of Intuition and Curiosity (Yale University Press, 2024, ISBN 9780300270884); Chinese translation《数学觉醒：学会更清晰地思考》，赵晓蕊译，人民邮电出版社2026年2月，ISBN 9787115690463; Chinese copyright page notes translation from the Yale English edition
-source_chapter: 解析稿内部锚点（M1–M7均为蒸馏者操作化模型，不是原著章节编号或作者正式命名的模型）：四.1 M1官方/秘密双层模型；二.1知觉优先主张；六.1底层框架F1官方/秘密二分；二.4原文金句C级
+source_chapter: French original chapter anchors (the “official/secret” contrast is this Skill’s analytic lens, not a verified author-named framework): Chapter 1 “Trois secrets”; Chapter 3 “Par la force de la pensée”; Chapter 4 “La vraie magie”; Chapter 10 “Apprendre à voir”; Chapter 11 “La balle et la batte”; Chapter 19 “Abstrait et mou”. The English edition’s subtitle “A Secret World of Intuition and Curiosity” is not the French title. French pagination not independently verified.
 tags: [dual-layer, tacit-knowledge, intuition, symbols, understanding]
 related_skills: [cangjie-m111-mental-image-anchor, cangjie-m111-system3-loop, cangjie-m111-writing-as-thinking]
 ---
