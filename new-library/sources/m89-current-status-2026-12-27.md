@@ -25,9 +25,10 @@ source_coverage：bibliographic_and_partial_text（直接正文约pp.1–10；�
 - transitional-space：正式来源“Transitional Objects and Transitional Phenomena”（1951），不在本书目录，迁移至对应作品审计。
 - true-false-self-detect：正式来源“Ego Distortion in Terms of True and False Self”（1960），不在本书目录，迁移至对应作品审计。
 
-## 下一步
+## 验收结论
 
-1. 从前两篇原文重建婴儿作为独特个体的观察方法和母亲/父亲支持方法。
-2. 其他33篇仅依据目录登记候选，不以标题虚构Skill流程。
-3. 将不属于本书的Winnicott概念迁移到对应原始论文/著作。
-4. 完成交叉审计与内部逻辑验收。
+m89已完成已读原文范围内的内部逻辑验收：2项Skill accepted。其余旧Skill迁移到对应Winnicott原始论文/著作或降为共享工具；本书其余33篇未读。
+
+source_coverage：bibliographic_and_partial_text（正文约pp.1–10）。
+验收范围：internal_coherence_only。
+最终报告：m89-final-acceptance-2026-12-27.md。
