@@ -7,7 +7,7 @@
 - ISBN：0-06-064760-4
 - catalog.json中文简称“《道德教育的哲学》”不够准确。
 
-## 已建立的Skill文件（3项既有验收项，4项来源受限候选）
+## 已建立的Skill文件（3项既有验收项，7项来源受限候选）
 
 1. `is-ought-normative-bridge-audit.md` — 从“是”到“应该”的规范论证审查。
 2. `justice-reversibility-principle-analysis.md` — 正义可逆性原则分析。
@@ -41,8 +41,8 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 - 来源审计：`../../sources/m85-kohlberg-philosophy-moral-development-source-audit-2026-12-27.md`
 - 第1章Skill证据：`../../sources/m85-chapter1-value-education-skill-evidence-2026-12-27.md`
 - 旧候选审计：`../../sources/m85-legacy-candidate-audit-2026-12-27.md`
-- 交叉审计：`../../sources/m85-core-skill-cross-audit-2026-12-27.md`
-- 最终验收：`../../sources/m85-final-acceptance-2026-12-27.md`
+- 全书交叉审计：`../../sources/m85-core-skill-cross-audit-2026-12-27.md`
+- 旧版最终验收：`../../sources/m85-final-acceptance-2026-12-27.md`（本轮继续创建后已不代表当前全书最终验收）
 
 - 第2章候选Skill证据：`../../sources/m85-chapter2-socratic-dialogue-skill-evidence-2026-12-27.md`
 
