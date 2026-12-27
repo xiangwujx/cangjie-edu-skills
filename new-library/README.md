@@ -100,3 +100,8 @@
 
 
 2026-12-27第6章新增待核验线索：Google Books内容索引出现Doid、Doex、Problem-Solving Event、Whole Problem Application等词项；Cook 2019论文基于Merrill 2013修订版提供领域操作化实例。可能存在“问题解决事件分析与整题应用事件编排”方法缺漏，暂不新增Skill，等待2012年第6章正文核验。
+
+
+2026-12-27第6–7章续审
+
+第6章Google Books索引/选页出现Doid、Doex、Problem-Solving Event及整题应用事件等线索，但没有正文，暂不新增Skill，继续登记为可能缺漏。第7章用Merrill 2009作者章节官方pp.53–55核验任务中心教学循环和与弱指导PBL的区别，已补强现有整体任务—成分教学序列Skill；这不构成2012第7章正文覆盖。m59继续保持进行中，15项候选全部draft。
