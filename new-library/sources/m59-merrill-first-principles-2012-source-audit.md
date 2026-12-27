@@ -154,3 +154,35 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Google Books 2012年版有限预览及Selected pages词项：<https://books.google.com/books?id=6PQBV4LUMF0C>
 
 **本轮判断不变：**新增入口提高了章节线索的可见度，但没有增加可核验的2012年图书连续正文页码。第2–22章仍未达到原著覆盖要求，m59保持进行中。
+
+
+## 4C. 2012版图书馆获取线索与作者2009年章节复核
+
+### 图书馆与电子馆藏线索
+
+1. 日本CiNii Books按ISBN 9780470900406检出该书，记录为Pfeiffer c2013、第一版、英语，馆藏列出东海大学附属图书馆中央馆和立命馆大学图书馆两处纸本。CiNii的c2013与Wiley/OverDrive所列2012年发行日期存在书目著录年份差异；同一ISBN和第一版记录不支持将其认定为另一个修订版。当前只确认馆藏线索，未取得正文。
+2. OverDrive/Libby存在该ISBN的2012年电子书发行记录（2012-10-06），页面指向合作图书馆借阅；当前页面未显示可直接读取的正文，也未确认用户可访问的具体馆藏。
+3. 清华大学教育部外国教材中心电子教材目录列出该书、作者M. David Merrill、Wiley、ISBN 9780470900406，馆藏单位为清华大学外教中心。该目录证明存在电子教材馆藏记录，但页面未揭示下载权限或全文开放状态，不能标记为已获得正文。
+
+### 2009年作者章节的直接文本复核（独立原始文本）
+
+已直接打开并复核Merrill 2009年收录于 *Instructional-Design Theories and Models*, Vol. III, Chapter 3的作者章节。该文可支持以下交叉核验，但不能替代2012年目标书：
+
+- 作者把“原理”界定为在适当条件下成立的关系，并明确说原理本身不是某一种教学模型或方法。
+- 五项原理包括任务中心、激活、示范、应用和整合；激活、示范、应用、整合构成四阶段循环。
+- 更深一层的结构循环是 structure–guidance–coaching–reflection；这可作为2012年目标书第2章的待核对线索，不得在未取得该章正文前声称2012年书中有完全相同的表述。
+- 作者明确区分 task-centered strategy 与弱指导的 problem-based learning：任务中心策略仍包含直接教学、成分技能教学和示范，发生在真实任务情境中。
+- 作者将 kinds-of、how-to、what-happens 作为可迁移技能的三种类型，并分别要求类别实例、程序示范、过程情境示范与对应应用。
+- 作者把逐步增加原则的“教学策略等级/尺度”明确作为假设，指出仍需更多研究；不得将其写成已被充分验证的测量规律。
+- 作者将同伴互动区分为激活阶段的经验分享、示范阶段的讨论/同伴示范、应用阶段的协作解决问题、整合阶段的同伴批评和问题扩展；该结构已用于修订 m59 同伴互动工作稿。
+
+该2009年章节的正式出版页码为pp.41–56；作者网站PDF使用另一套内部页码。工作稿统一引用正式出版页码，不把PDF内部页码伪装成出版页码。
+
+### 可复核入口
+
+- CiNii Books日本馆藏记录：<https://ci.nii.ac.jp/ncid/BB26893809>
+- OverDrive 2012年电子书发行记录：<https://www.overdrive.com/media/1093929/first-principles-of-instruction>
+- 清华大学教育部外国教材中心电子教材目录：<https://ftc.lib.tsinghua.edu.cn/EBooks/CategoryList.aspx?clcnumber=G4&mode=normal>
+- Merrill 2009年作者章节PDF：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
+
+**当前判断：**已找到日本纸本馆藏和机构电子馆藏线索，但尚未取得任何一处可读取的2012年全书正文。2012年目标书直接正文覆盖仍为第1章pp.5–18；m59保持进行中。
