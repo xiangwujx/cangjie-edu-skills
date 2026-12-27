@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines, s
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 变构学习的教学环境设计
@@ -50,3 +53,12 @@ Giordan以血液循环和植物营养教学为例，展示如何通过真实问�
 
 ## 验收
 Giordan作者官网论文第3.4节直接支持教学环境及其关键条件；内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 将教学环境理解为多因素关系网络，不压缩成固定活动模板。
+- [ ] 涵盖相关失衡、动机、真实对峙、可操作形式化工具、知识动员与认识反思。
+- [ ] 明确教师/中介者承担环境设计责任，不将变构模型误解为放任式教学。
+- [ ] 形式化工具和模型必须适合学习者理解并可操作。
+- [ ] 区分作者论文第3.4节的条件说明与本库七步环境设计流程。
+- [ ] 说明作者论文仅部分描述该模型，完整结构须参照其他原始文本。
