@@ -52,3 +52,11 @@
 ## 5. 暂定结论
 
 m75对应Paul Lengrand 1970年UNESCO著作。法文版作为原著优先核验对象，英文版为同年正式版本/译本对照。中文1985年版是旧Skill页码参照的可能来源，但具体翻译底本尚未确认。当前只进行书目与部分目录层审计；内部逻辑验收不能替代原著内容核验。
+
+## 7. 可追溯书目链接
+- 法文版，法国国家图书馆联合目录：https://newbibli.territoires-memoire.be/pmb/opac_css/index.php?id=127730&lvl=notice_display
+- 英文版，法国国家图书馆联合目录：https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct.jsp?record=bmr%3AUNIMARC%3A10518805
+- 英文版，日本国立国会图书馆：https://ndlsearch.ndl.go.jp/books/R100000002-I000006254834
+- 英文版，CiNii Books：https://ci.nii.ac.jp/ncid/BA39599895
+- 1985年中文译本书目：https://opac.sdx.sh.cn/ILASOPAC/NTRdrBookRetr.do?LeftClassifyKey=G&LeftClassifyType=classify&LeftSubjectKey=%E7%BB%88%E8%BA%AB%E6%95%99%E8%82%B2&LeftSubjectType=subject&PageNum=10&ResearchSearchType=null&SearchKey=%E4%B8%AD%E5%9B%BD&SearchType=text&leftPublishKey=%E4%B8%AD%E5%9B%BD%E5%AF%B9%E5%A4%96%E7%BF%BB%E8%AF%91%E5%87%BA%E7%89%88%E5%85%AC%E5%8F%B8&leftPublishType=publish&researchSearchKey=null&searchWay=searchWayPrv
+- 1988年中文译本书目：https://ci.nii.ac.jp/ncid/BA32402697
