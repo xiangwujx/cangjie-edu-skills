@@ -827,3 +827,18 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 - e3-course-critique-audit：允许将2018主题矩阵作为快速初筛，详细审查仍以2009年作者量规为主。
 
 以上修订均不增加2012年目标书的章节覆盖率；source_chapters不因2018文本而新增。第6章Doid/Doex仍须2012正文核验，15项Skill全部draft。
+
+
+## 评价对象边界与TALQ证据复核（2026-12-27）
+
+新增读取Frick et al. (2010)期刊正式论文全文。TALQ是学生对课程教学经历的问卷评价，覆盖First Principles、ALT、学习进步、满意度和总体质量；学生课程目标掌握程度则由教师在课程结束后依据表现、作业、项目、考试等另行独立评价。两者不能混为同一个量表或同一种评价。
+
+候选Skill验收必须分别处理四类任务：
+1. 学习者目标掌握与任务表现评价；
+2. 学生对课程教学质量的体验性评价（TALQ属于此类）；
+3. 功能原型设计阶段的形成性评价与迭代修订；
+4. 已有课程的E3教学诊断。
+
+第18章标题为Design Assessment and Evaluation，Google Books索引出现“Teaching and Learning Quality Scales”词项，但目标书正文未取得，暂时无法确认TALQ在第18章的具体位置、角色和程序。不得把TALQ自动并入第18章，也不得将它与第10章E3 Course Critique或第12/17章功能原型评价合并。第18章候选映射与职责边界暂列待核验，相关Skill保持draft。
+
+Frick et al. (2010)研究为观察性关联证据，不构成First Principles单独产生学习成效的因果证明。其研究样本和测量程序可用于证据质量审查，不应转化为Merrill的教学设计处方。
