@@ -26,7 +26,7 @@ book_extent: 528 pages (publisher listing); catalog records also describe xxii, 
 - Utah State University Digital Commons的作者著作记录确认作者、出版社、出版年及著作简介，但页面本身未提供可读取的全书正文。
 - Google Books提供书目和有限预览，不构成全书正文。
 
-因此，当前对2012年书本身的直接正文覆盖为：第1章完整公开摘录（印刷pp.5–18）；其余章节目前只有目录、索引/预览线索或受限教学资源，不能标记为已阅读。
+因此，当前对2012年书本身的正文覆盖为：第1章完整公开摘录（印刷pp.5–18）；第2章另有作者提供的iBook项目中p.39、p.50两个间断片段；第2章连续正文及第3–22章正文仍未取得，不能标记为已完成逐章阅读。
 
 ## 3. 目录结构（按出版社目录）
 
@@ -150,7 +150,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 
 ## 7. 当前状态
 
-**进行中，不得计入完成书数。** 已完成书目确认、2012年第一章原文核验、作者原始文本交叉搜集和候选方法单元梳理。尚缺2012年图书第2–22章正文的可核验文本，故当前Skills只能标为工作稿。
+**进行中，不得计入完成书数。** 已完成书目确认、2012年第一章完整公开摘录核验、第二章两个间断作者内容片段核验、作者其他年份原始文本交叉搜集和候选方法单元梳理。尚缺第二章连续正文及第3–22章正文的可核验文本，故当前Skills只能标为工作稿。
 
 ## 4B. 本轮新增的出版社配套资源与预览核验（2026-12-27）
 
@@ -163,7 +163,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Wiley第9章配套资源页（显示Password Protected Assets及登录入口）：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82893&itemId=0470900407>
 - Google Books 2012年版有限预览及Selected pages词项：<https://books.google.com/books?id=6PQBV4LUMF0C>
 
-**本轮判断不变：**新增入口提高了章节线索的可见度，但没有增加可核验的2012年图书连续正文页码。第2–22章仍未达到原著覆盖要求，m59保持进行中。
+**本轮判断不变：**新增入口提高了章节线索的可见度，但没有增加可核验的2012年图书连续正文页码。第2章仅有间断片段，第2章连续正文及第3–22章仍未达到原著覆盖要求，m59保持进行中。
 
 
 ## 4C. 2012版图书馆获取线索与作者2009年章节复核
@@ -180,7 +180,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 
 - 作者把“原理”界定为在适当条件下成立的关系，并明确说原理本身不是某一种教学模型或方法。
 - 五项原理包括任务中心、激活、示范、应用和整合；激活、示范、应用、整合构成四阶段循环。
-- 更深一层的结构循环是 structure–guidance–coaching–reflection；这可作为2012年目标书第2章的待核对线索，不得在未取得该章正文前声称2012年书中有完全相同的表述。
+- 更深一层的结构循环是 structure–guidance–coaching–reflection；这可作为2012年目标书第2章的待核对线索；目前只取得该章p.39与p.50间断片段，不能据此声称已核验该章完整表述。
 - 作者明确区分 task-centered strategy 与弱指导的 problem-based learning：任务中心策略仍包含直接教学、成分技能教学和示范，发生在真实任务情境中。
 - 作者将 kinds-of、how-to、what-happens 作为可迁移技能的三种类型，并分别要求类别实例、程序示范、过程情境示范与对应应用。
 - 作者把逐步增加原则的“教学策略等级/尺度”明确作为假设，指出仍需更多研究；不得将其写成已被充分验证的测量规律。
@@ -353,7 +353,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 点击资源后跳转至Wiley Instructor Verification登录页，明确要求教师登录。
 - 第2章页面本身标示“Password Protected Assets”，资源链接同样要求注册/登录。
 - 因此只能确认出版社为教师提供逐章教学大纲/启发式程序资源，不能读取这些资源内容；不能将其视为已获得的2012年图书正文或公开证据。
-- 这一访问限制不影响第一章公开摘录的有效性，也不改变第2–22章正文未取得的状态。
+- 这一访问限制不影响第一章公开摘录的有效性，也不改变第2章连续正文及第3–22章正文未取得的状态。
 
 可复核入口：
 - 22章资源目录：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
