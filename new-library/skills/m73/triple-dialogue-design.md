@@ -1,6 +1,7 @@
 ---
 id: sato2000-triple-dialogue-design
 name: 与对象、他人与自身的多向学习设计
+skill_type: design
 status: draft
 acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
@@ -33,3 +34,11 @@ source_coverage: bibliographic_and_partial_toc
 
 # B — Boundaries
 不把“静读→互讲→独写”当作唯一合法流程；不把45分钟时间配比或独写必须产生新观点设为原著硬规则。
+
+## 职责交接边界
+
+本Skill负责设计学习者与学习对象、他人及自身理解之间的多向联系；不负责课堂互动诊断或学校整体改革统筹。
+
+## 来源边界
+
+“与物、与人、与己”的具体原文表述及其理论地位待日文正文核验。本文件的设计步骤为本库操作化。
