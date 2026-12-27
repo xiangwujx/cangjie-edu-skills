@@ -20,6 +20,8 @@
 - tacit-embodied-learning-design.md：默会与具身学习条件设计
 - learning-dimensions-diagnostic.md：学习三维条件诊断
 
+交接契约：../../sources/m77-skill-handoff-contracts-2026-12-27.md
+
 ## 审计重点
 
 严格区分Illeris理论、Kolb经验学习圈、Polanyi默会知识和本库迁移模型；不将九步闭环归为作者原著；不使用未经证实的统计数字或固定量表。
