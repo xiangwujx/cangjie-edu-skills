@@ -517,3 +517,34 @@ Selected pages/Contents中出现下列具体标题或词项：
 目录来源：
 - Wiley官方产品页：<https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406>
 - 独立书商目录交叉核对：<https://www.kriso.ee/first-principles-instruction-db-9780470900406.html>
+
+
+## 4T. Google Books索引词项：用于定位章节方法的检索线索（非正文证据）
+
+本轮对Google Books同一书目记录的Selected pages、Contents及Common terms and phrases重新检索，发现以下与章节设计程序相关的词项：
+
+- “Identify Content Goal and Learner Population”
+- “Acquire a Sample of Problem Portrayals”
+- “Prescribed Instructional Events for Whole-Problem Application”
+- “Coached Problem Application Using Structural Framework”
+- “Content for WhatHappens Component SkillInterview”
+- “Component Skill Checklists”
+- “Teaching and Learning Quality Scales”
+- “Design Assessment and Evaluation”
+- “Finalize the Functional Prototype”
+
+这些词项可用于定位第3、4、5、6、12、15、16、17、18、19章的具体方法和工具，也提示“功能原型”“问题表征样本”“整题应用教学事件”“质量尺度”等可能是需要独立核验的设计单元。但Google Books目前只显示索引词项/目录和少量选页信息，未提供连续章节正文；词项不能单独证明某一Skill的步骤、适用条件或独立性。
+
+可复核入口：<https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C>
+
+## 4U. 第17章二手案例线索：只作检索导航
+
+本轮发现一篇大学学位论文的公开PDF，章节标题为“Finalize the Functional Prototype”，其正文说明作者如何完成教学原型、检查遗漏组件、完成学习者界面、统一导航与说明，并在后文列出Pebble-in-the-Pond六阶段总结表。该论文是研究者对Merrill模型的应用案例，不是Merrill 2012原著；其内容不能直接用来建立本项目Skill，也不能替代第17章正文。
+
+该二手案例仅提供以下检索线索，待原著核验：
+- 原型最终化是否包括导航、界面、补充材料等交付要素；
+- 设计与内容调整是否同步迭代；
+- 同伴互动等策略增强如何在最终原型中纳入或说明其缺省理由；
+- 评价数据如何反馈到原型修订。
+
+来源：Indiana University公开学位论文PDF（检索命中页标题“Finalize the Functional Prototype”及其后表8）。此来源只列为二手研究案例，不列入A类原著证据。
