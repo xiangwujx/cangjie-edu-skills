@@ -830,3 +830,25 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m113-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m113-current-status-2026-12-27.md
 - 阶段验收：sources/m113-final-acceptance-2026-12-27.md
+
+
+## m114 — Raths, Harmin & Simon, *Values and Teaching* (1978, 2nd ed.)
+
+**当前状态：来源受限；7项Skill依据1978年英语第二版书目、目录/索引及ERIC二手引述重建。** 目标版本为C. E. Merrill Publishing Company，1978年第二版，353页。未取得完整英语正文；七项标准、三组过程和八类value indicators有二手文献引用支持。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [values-versus-valuing-distinction.md](skills/m114/values-versus-valuing-distinction.md) | 价值与价值形成区分 |
+| 2 | [value-indicator-observation.md](skills/m114/value-indicator-observation.md) | 价值指示物观察 |
+| 3 | [value-indicator-vs-value.md](skills/m114/value-indicator-vs-value.md) | 价值指示物与价值辨析 |
+| 4 | [seven-criteria-valuing-audit.md](skills/m114/seven-criteria-valuing-audit.md) | 七项价值形成审查 |
+| 5 | [clarifying-response-dialogue.md](skills/m114/clarifying-response-dialogue.md) | 澄清式回应 |
+| 6 | [value-action-pattern-verification.md](skills/m114/value-action-pattern-verification.md) | 价值行动验证 |
+| 7 | [clarifier-role-boundary.md](skills/m114/clarifier-role-boundary.md) | 澄清者角色边界 |
+
+- 来源审计：sources/m114-values-and-teaching-1978-source-audit-2026-12-27.md
+- 旧候选审计：sources/m114-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m114-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m114-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m114-current-status-2026-12-27.md
+- 阶段验收：sources/m114-final-acceptance-2026-12-27.md
