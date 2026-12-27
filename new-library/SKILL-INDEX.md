@@ -1138,3 +1138,29 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m126-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m126-current-status-2026-12-27.md
 - 阶段验收：sources/m126-final-acceptance-2026-12-27.md
+
+
+## m127 — Vasyl Sukhomlynsky, *Сердце отдаю детям* (1969 Russian first edition)
+
+**当前状态：provisional_source_limited。** 未取得连续1969年俄语正文；2016年英文译本依据2012年俄文版，仅作为辅助文本。新库11项Skill均保留版本边界，不宣称1969年全文核验完成。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [study-the-child-as-individual.md](skills/m127/study-the-child-as-individual.md) | 研究具体的儿童 |
+| 2 | [child-context-before-intervention.md](skills/m127/child-context-before-intervention.md) | 纠正之前先理解儿童处境 |
+| 3 | [joyful-school-experience-design.md](skills/m127/joyful-school-experience-design.md) | 快乐学校体验设计 |
+| 4 | [book-of-nature-to-scientific-thinking.md](skills/m127/book-of-nature-to-scientific-thinking.md) | 从自然之书走向科学思考 |
+| 5 | [life-problem-mathematics-inquiry.md](skills/m127/life-problem-mathematics-inquiry.md) | 生活问题驱动的数学探究 |
+| 6 | [word-source-and-sensory-language.md](skills/m127/word-source-and-sensory-language.md) | 词语来源与感官语言 |
+| 7 | [reading-as-creative-experience.md](skills/m127/reading-as-creative-experience.md) | 阅读作为创造性经验 |
+| 8 | [family-school-child-support.md](skills/m127/family-school-child-support.md) | 家校协作理解儿童 |
+| 9 | [whole-child-development-check.md](skills/m127/whole-child-development-check.md) | 儿童整体发展复核 |
+| 10 | [work-and-social-responsibility.md](skills/m127/work-and-social-responsibility.md) | 劳动、创造与社会责任 |
+| 11 | [sukhomlinsky-education-coordinator.md](skills/m127/sukhomlinsky-education-coordinator.md) | 苏霍姆林斯基教育协调器 |
+
+- 来源审计：sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md
+- 旧候选审计：sources/m127-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m127-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m127-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m127-current-status-2026-12-27.md
+- 阶段验收：sources/m127-final-acceptance-2026-12-27.md
