@@ -2,7 +2,7 @@
 name: cangjie-m160-schema-governance
 description: |
   当你"学不动/吸收不了"新知识、想诊断是同化还是顺应不足、或想规划一轮深度学习要改造哪些旧观念时使用。语言信号：「学不进去」「听了就忘」「旧观念死活不改」「该更新认知了」。适用于学习规划、知识管理、认知更新、个人成长复盘；不适用于无需改造既有结构的纯增量记背。英文触发：schema / assimilation / accommodation / unlearn / cognitive restructuring.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座中关于生物适应、认知图式、同化与顺应的讨论；具体讲座映射与页码待原文复核。图式讣告和学习周期治理是本Skill建构。
 tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
