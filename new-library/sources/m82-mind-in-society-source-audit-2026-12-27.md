@@ -46,7 +46,7 @@ L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Proces
 
 ## 原始来源可得线索
 
-1. 1930年《Орудие и знак в развитии ребенка》俄文文本在线副本：https://alterozoom.com/en/documents/30148.html（需进一步核对其底本版本和是否完整）。
+1. 1930年《Tool and Symbol in Child Development》：编辑者称其为未出版的1930年稿；但文本史研究指出，相关稿件可能是Vygotsky与Luria合著，原始俄文稿未能确认存世。1978年英文文本据Luria提供的打字稿译编。1984年《全集》第6卷中的俄文《Орудие и знак в развитии ребенка》存在由英文回译、多人翻译和编辑介入的重大争议，不得直接当作1930年原始俄文稿。相关文本学研究：Anton Yasnitsky, 2017/2018, “Tool and Sign: The Most Famous Vygotsky's Work That He Never Wrote.” https://journals.rcsi.science/1813-8918/article/view/484993
 2. 《История развития высших психических функций》俄文文集第二卷PDF：https://www.marxists.org/russkij/vygotsky/cw/pdf/vol2.pdf。
 3. 1935年《Умственное развитие детей в процессе обучения》俄文初版：RSL记录确认1935年、133页并标明全文开放；MSUPE目录可读全文。https://search.rsl.ru/ru/record/01005273232
 4. 1933年游戏讲座：1966年《Вопросы психологии》12(6), pp.62–76；俄文文本见 https://alldef.ru/ru/articles/almanac-28/the-game-and-its-role-in-the-mental-development-of-the-child
@@ -61,5 +61,10 @@ L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Proces
 - “双重刺激法”有维果茨基原文依据，但旧Skill将其与主客体工具三角、符号阶梯等模型拼接时须拆开核验。
 - 第7章游戏讲座和第8章书写前史来源时间、首次发表时间不同，不可当作同一时期的系统专著章节。
 
-source_coverage：bibliographic_and_partial_text（1978编辑序/目录已读；原始俄文来源已定位，尚需逐篇读取）。
+source_coverage：bibliographic_and_partial_text（1978编辑序/目录、1935俄文集本、1933游戏讲座和《高等心理机能发展史》俄文文本已读取/定位；第1–4章所谓1930年稿的原始俄文底本存在重大文本学争议，1984俄文版不可直接视为原稿）。
 
+
+
+## 重大文本学风险（2026-12-27补记）
+
+Yasnitsky对“Tool and Sign”版本史的研究指出：1978年编辑者使用的材料可能是Vygotsky与Luria共同撰写的1930年打字稿；1984年俄文《Орудие и знак》并非已确认的原始俄文手稿，而可能由英文文本回译并经历多人翻译/编辑。此结论属于学术争议，应谨慎表述，但足以禁止将1984年俄文版直接当作1930年作者原文。第1–4章的作者归属和原始语言证据必须单独标注，不与第5–8章相同处理。
