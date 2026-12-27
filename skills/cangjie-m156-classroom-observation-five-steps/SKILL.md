@@ -2,7 +2,8 @@
 name: cangjie-m156-classroom-observation-five-steps
 description: |
   当你需要一套完整、可执行的"听一节课/观察一个场域"的操作程序，而不只是零散概念时使用。语言信号：「怎么听课」「课堂观察怎么做」「观察记录写什么」「五步程序」。适用于课堂观察、教研听评课、会议/组织场域观察、教育民族志入门；不适用于只需了解单一维度或纯量化分析的场景。英文触发：classroom observation / observation protocol / five-step observation / ethnographic listening / lesson study.
-source_book: 《课堂生活》 菲利普·W·杰克逊
+source_book: 《课堂生活》 Philip W. Jackson
+source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 5.问题与操作化「课堂观察程序五步」；8.应用①课堂观察；F1-F4框架；8.认知迁移体系
 tags: [classroom-observation, five-steps, ethnography, observation-protocol, lesson-study]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-waiting-audit, cangjie-m156-praise-economy]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 # 课堂观察五步程序：从描时间到审隐性课程
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「①描时间结构（课表与等待的审计）→②描人群结构（注意分配与拥挤度）→③描评价经济（表扬的分布与通货）→④描权力结构（指令-服从的互动模式）→⑤审隐性课程（学生从中学到了什么关于世界与自我的事）。」【转述·推断，5.】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
 ### 案例 1：五步观察程序听一节课（8.应用①）
 - **问题**：如何把三特征框架变成可执行的观察动作？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 - 纯量化统计或大规模问卷研究。
 - 无法进行实地观察的远程二手材料。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 描述多于解释——只记"是什么"不追问"为什么"。
 - 忽略学科内容差异——把不同学科课堂看成同样的人群-表扬-权力。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 基于小学课堂观察，年级与文化单一。
 - 数字时代远程课堂的观察未预见。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（5.课堂观察程序五步、8.应用①、F1-F4框架多处佐证）／V2 ✓（可外推到教研听评课、会议观察、民族志入门等书中明说场景）／V3 ✓（"先描述结构再判断"的描述优先姿态为反直觉于直接评价）
-- **来源文件**：菲利普·W·杰克逊《课堂生活》@.md
+- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
 - **蒸馏时间**：2026-12-18
