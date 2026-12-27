@@ -10,7 +10,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 # 公正团体：让制度成为德育课，让氛围比说教更有力
 
-## R — 原文 (Reading)
+## R — 来源与归属 (Provenance)
 
 公正团体学校的核心是以参与式治理和共同体生活促进道德发展。以下方法依据柯尔伯格及合作者的独立原始报告整理，不作为《道德教育的哲学》卷一逐字引文。
 
