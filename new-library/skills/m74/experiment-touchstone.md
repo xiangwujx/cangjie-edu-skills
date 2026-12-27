@@ -2,8 +2,8 @@
 id: hek2002-experiment-touchstone
 name: 实践试验与证据检验
 skill_type: evaluation
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
