@@ -81,7 +81,7 @@
 | 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill 2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
 | 11 | merrill-multimedia-instructional-fit | 多媒体与教学功能匹配审查 | Merrill 2002；2007a综合稿；2009；2012第1章 |
 | 12 | merrill-problem-centered-component-in-context-sequence | 问题/任务中心的整体任务—成分教学序列；含成分跨任务Tell/Show/Do时序 | Merrill 2007a综合稿；2007b Table 2/Figure 8/Table 3；2009章 |
-| 13 | merrill-tell-show-ask-do-instructional-interactions | Tell—Show—Ask—Do教学互动事件设计 | Merrill 2007a综合稿；2007b任务中心论文；2009 E3论文 |
+| 13 | merrill-tell-show-ask-do-instructional-interactions | Tell—Show—Ask—Do教学互动事件设计；含成分级规定教学事件包 | Merrill 2007a综合稿；2007b任务中心论文；2009 E3论文 |
 | 14 | merrill-complex-task-performance-scaling-assessment | 复杂任务整体表现分级评估设计 | Merrill 2006；2007b任务中心论文；2009 E3论文 |
 | 15 | merrill-structural-framework-design | 复杂任务的支持性结构与心智模型设计 | Merrill 2009年First Principles章节；2012年第8章标题线索（正文待核验） |
 
