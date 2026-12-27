@@ -86,3 +86,12 @@ source_coverage: author_preface_summary_plus_publisher_abstract_and_bibliographi
 ## 验收状态
 
 已确认本章具有独立的教育目标跨学科论证框架，且作者为Kohlberg与Rochelle Mayer合著。候选Skill完成内部设计审查；因缺少连续原文，尚未完成内容级验收。取得正文后需核验三种教育意识形态的精确定义、比较论证和作者提出的教育目标判准。
+
+
+## quality_checks
+
+- [ ] 明确区分心理发展事实、认识论主张与教育规范目标。
+- [ ] 检查三类论证之间是否存在未经说明的推论跳跃。
+- [ ] 准确标明Kohlberg与Rochelle Mayer共同署名。
+- [ ] 不把发展性目标解释为自然成熟或放任发展。
+- [ ] 承认1981年第3章连续正文未取得，操作步骤属于本库扩展。
