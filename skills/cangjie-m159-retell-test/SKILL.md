@@ -4,7 +4,7 @@ description: |
   当你怀疑"大家以为听懂了其实没听懂"——课堂讨论、会议对齐、亲子沟通后想验证理解是否真的发生时使用。语言信号：「听懂了吗」「都明白了吧」「讨论很充分」「 repeating一下你说的」。适用于教学反馈、会议确认、亲子复述、培训验收；不适用于纯记忆性背诵查验或只需签字确认的流程场合。英文触发：illusion of understanding / retell test / comprehension check / peer understanding.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
 source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
-source_chapter: 第二部分「言语的理解」；2.2理论革新「证明儿童间的理解被高估」；2.4应用；4.1分部分核心论点；4.2「理解的假象」；9.1「复述检验仪」
+source_chapter: 原著锚点：第5章「Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven」；第1章关于儿童言语理解与交流的观察。复述检验是本Skill对相关研究的操作化。
 tags: [comprehension, retell, illusion, verification, teaching]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-clinical-probe, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop]
 ---
