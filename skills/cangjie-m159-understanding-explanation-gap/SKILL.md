@@ -2,9 +2,9 @@
 name: cangjie-m159-understanding-explanation-gap
 description: |
   当你遇到"说不出≠不懂"的情形——孩子/学生答不上来你就以为他没学会，或你自己懂却讲不清时，用这条差意识校准判断与期待。语言信号：「说不出来就是不懂吧」「他明明懂却讲不清」「我懂但说不明白」「表达追不上理解」。适用于教学评价、亲子沟通、自我学习、沟通耐心校准；不适用于需要外显产出作为交付物的场合。英文触发：understanding precedes expression / comprehension vs production / receptive before expressive / wait for expression.
-source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
-source_chapter: 原著锚点：第5章「Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven」；第6章「The Questions of a Six-Year-Old Child」。理解—表达差意识是本Skill的教育评价迁移，不应扩展成普遍双曲线定律。
+source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
+source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
+source_chapter: 第V章「Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven」；第VI章「The Questions of a Six-Year-Old Child」。理解—解释差意识是本Skill的教育评价迁移，不应扩展成普遍双曲线定律。
 tags: [comprehension, expression, developmental, patience, assessment]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-monologue-respect, cangjie-m159-nine-step-listening-loop]
 ---
@@ -25,7 +25,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 本Skill强调“理解表现”与“解释/表达表现”需要区分：儿童可能在某些任务中表现出理解，却尚不能用语言完整解释；也可能因为记忆、语言或任务要求而无法表达。不能将这一观察扩展成所有能力领域中“理解曲线必然先于表达曲线”的普遍发展定律。
 
-“理解曲线先行、表达曲线追赶”是本Skill用来提醒评价者的示意模型，不是皮亚杰原著提出的普遍定量发展模型。它对抗的是把"说不出"直接判定为"没学会"的评价捷径——这种误判会让教师过早介入、过早定性，也会让学习者自己误以为无能。
+“理解曲线先行、表达曲线追赶”是本Skill用来提醒评价者的示意模型，不是皮亚杰原著提出的普遍定量发展模型。它提醒评价者不要把“说不出”直接等同于“没学会”。理解与口头解释可能不同步，但必须结合任务表现、语言表达、记忆、注意和其他证据判断，不能把“表达不出”自动解释为“内在已经理解”。
 
 教育者应给学习者适当表达时间，并结合操作表现、选择反应、解释和迁移任务综合判断；不能以“可能理解但说不出”为由无限期取消必要的外显学习证据。可迁移到教学评价（别用表达量当理解量）、亲子沟通（别逼孩子复述）、自我学习（你懂却讲不清时，可能只是表达尚未跟上）。
 
@@ -111,7 +111,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 ### 容易混淆的邻近方法论
 
-- 与"构建主义等待成熟"不同：皮亚杰后期承认社会认知冲突能加速去自我中心，僵化等待是对他的最懒惰读法。
+- 与单纯等待成熟的解释不同：皮亚杰后期著作还讨论社会互动与认知冲突在去中心化中的作用；这属于其后续理论发展，不应当作本书第V—VI章的直接论证。
 
 ---
 
@@ -124,7 +124,13 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
-- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
+- **验收状态**：V1 原著书目信息、版本沿革、六章结构及主要概念锚点核对通过；具体案例与统计数据仅部分核对。已核对让·皮亚杰基金会的正式书目：法文初版1923年，法文第三版1948年修订增补；并核对1959年英文第三版的译者、出版信息和目录。中文译本核对为傅统先译、文化教育出版社1980年版。基金会提供法文文本及六章入口；本轮未逐页审计全部正文，也未取得可逐页复核的Y.md。V2 未独立测试（尚无多场景访谈记录、编码一致性与复测）；V3 未系统检验（尚未完成跨年龄、语言、文化及维果茨基等后续理论反例测试）。
+- **法文原著**：Jean Piaget, *Le langage et la pensée chez l'enfant*. Neuchâtel/Paris: Delachaux et Niestlé, 1923, first edition, 318 pp., with a preface by Édouard Claparède and named collaborators. 3rd French edition, revised and enlarged, 1948, 213 pp.
+- **英文参照版**：*The Language and Thought of the Child*, 3rd ed., revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, translated by Marjorie and Ruth Gabain, xxiv + 288 pp. 1959年英文第三版对应法文1948年修订增补文本；英文版初版实际早于此（1926），第二版1932年。
+- **中文译本**：《儿童的语言与思维》，皮亚杰著，傅统先译，文化教育出版社，1980年，322页。图书馆目录将该中文版本记录为从英文版翻译；不能默认其直接依据法文原版。
+- **六章结构**：Chapter I, “The Functions of Language of Two Six-Year-Old Children”；Chapter II, “The Language and Thought of the Child”；Chapter III, “The Language and Logic of the Child”；Chapter IV, “The Two Types of Thought in the Child”；Chapter V, “Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven”；Chapter VI, “The Questions of a Six-Year-Old Child”。章节锚点按1959年英文第三版；中文译本页码不直接对应。
+- **理论归属规则**：自我中心言语、社会化言语、儿童言语理解、临床方法及去中心化等概念应按皮亚杰原著语境解释；“私人言语”的自我调节功能主要关联维果茨基及后续研究，不得倒置为皮亚杰本书结论。九步闭环、临床追问术、观点采择练习、复述检验仪、独白尊重律等均为蒸馏者建构。
+- **文本核验限制**：让·皮亚杰基金会提供法文原文书目、目录和章节文本入口；本轮核对了版本沿革、六章标题及部分概念，但没有完成全书逐页审计。具体样本量、观察时长、百分比和中文逐字引文，须在可定位原文页码后才能作为确证。
+- **书目核对来源**：Fondation Jean Piaget正式书目；日本国立国会图书馆与NLM对1959年英文第三版的书目记录；日本国立国会图书馆与CiNii对1980年中文译本的馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
