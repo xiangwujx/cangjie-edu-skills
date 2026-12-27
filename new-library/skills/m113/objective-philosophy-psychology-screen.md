@@ -4,7 +4,7 @@ description: |
   候选目标数量过多，或目标虽有来源依据却不清楚是否符合教育价值和学习条件时使用。
 source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (1949)
 source_chapter: Chapter 1
-source_pages: "原著相关论述约pp.62–63；当前样章未覆盖完整段落"
+source_pages: "Chapter 1 final screening section; exact page not confirmed"
 source_coverage: 1949_original_excerpt_pages_1_7_16_19_25_33_plus_catalog_and_secondary_summaries
 status: provisional_source_limited
 internal_review: passed
@@ -36,11 +36,11 @@ Tyler的课程原理要求候选目标经过教育哲学和学习心理学的筛
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 汇总候选目标及来源。
-2. 2. 用教育哲学检查目标的价值、方向和内部一致性。
-3. 3. 用学习心理学检查目标的可学性、发展适切性和所需时间。
-4. 4. 标记保留、调整、延后或删除的目标。
-5. 5. 记录筛选理由。
+1. 汇总候选目标及来源。
+2. 用教育哲学检查目标的价值、方向和内部一致性。
+3. 用学习心理学检查目标的可学性、发展适切性和所需时间。
+4. 标记保留、调整、延后或删除的目标。
+5. 记录筛选理由。
 
 **完成标准：** 能说明目标、经验、组织或评价决策的证据，并指出需要调整的具体位置。
 
