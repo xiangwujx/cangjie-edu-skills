@@ -2,8 +2,8 @@
 id: hek2002-structure-before-tool
 name: 结构先行决策闸门
 skill_type: diagnostic
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
