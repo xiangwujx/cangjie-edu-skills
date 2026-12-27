@@ -2,7 +2,8 @@
 name: cangjie-m152-love-as-infrastructure
 description: |
   当你想理解"为什么漫长的、高投入的童年可能被进化保留下来"，或在育儿/管理中思考"情感依恋是不是高效学习的对立面"时使用。语言信号：「爱与学习冲突吗」「为什么童年这么长」「安全感是学习的前提吗」「依恋是不是耽误事」。适用于育儿、教育制度设计、团队心理安全、对"爱与严格"关系的反思；不适用于可直接用机制解释的学习任务。英文触发：love as infrastructure / attachment / secure base / long childhood / care and learning.
-source_book: 《宝宝也是哲学家》 艾莉森・高普尼克
+source_book: 《宝宝也是哲学家》 Alison Gopnik
+source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: "爱／意义"乐章「爱作为学习基础设施模型」；2.2 立论第6条；3.1 爱模型；5.1 童年功能框架；6.1 论点第6条【转述·推断】
 tags: [attachment, love, infrastructure, secure-base, childhood]
 related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-lantern-spotlight-modes, cangjie-m152-theory-theory-lens]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-l
 
 # 爱作为学习基础设施：依恋是高投入探索的融资结构
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
 > 「漫长童年是进化对探索—利用权衡的解答；爱（依恋）使漫长而高投入的童年成为可能。爱不是学习的对立面，而是其融资结构。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-l
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著中的研究、作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。心理学实验、哲学解释和教育应用不可混写为同一层级证据；解析文本中的编号不是原著表号。
 
 ### 案例 1：爱使高投入童年可支付（2.2 立论第6条、3.1）
 - **问题**：进化为何容忍如此漫长、高成本的童年？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-l
 - 把"给爱"当成放弃边界与规则的借口。
 - 紧急绩效场景，需要先解决具体问题。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把爱当成学习的对立面或成本。
 - 把进化功能叙事当成已证定理（7.5、7.1）。
 - 以文学笔法模糊证据等级。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 进化叙事强于直接证据，属"合理的解释"（3.1）。
 - 对个体差异、特殊群体着墨少（7.4）。
@@ -117,6 +122,6 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-l
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2、3.1、5.1、6.1、9 多处锚定）／V2 ✓（可外推到组织心理安全、教育制度等书中未明说场景）／V3 ✓（"爱不是学习的对立面而是融资结构"为反直觉判断）
+- **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
 - **来源文件**：艾莉森・高普尼克《宝宝也是哲学家》.md（按解析文本；爱/意义乐章多为【转述·推断】）
 - **蒸馏时间**：2026-12-18
