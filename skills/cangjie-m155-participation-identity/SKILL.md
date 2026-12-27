@@ -2,7 +2,8 @@
 name: cangjie-m155-participation-identity
 description: |
   当你设计学习或入职方案时，只盯着"技能有没有教会"却忽略了"新人是否觉得自己属于这里"，或想解释为何有人学了技能仍觉得自己是局外人时使用。语言信号：「归属感」「觉得自己是外人」「怎么让他真正融入」「能力和身份一起长」。适用于职业身份养成、入职融入、专业成长、社群成员转化；不适用于无身份指向的通识或临时兴趣学习。英文触发：identity transformation / participation-identity / belonging / insider-outsider / professional identity.
-source_book: 《情境学习：合法的边缘性参与》 莱夫、温格
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第4章「合法的边缘性参与」；三（三）模型三：参与-身份转化模型；二（二）核心立论；六（一）核心论点；六（二）核心概念表
 tags: [identity-transformation, belonging, participation, professional-identity, insider]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-apprenticeship-five-steps, cangjie-m155-situated-learning-lens]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 # 参与-身份转化：把"学会技能"设计为"成为其中一员"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**原著底本为Lave与Wenger 1991年 *Situated Learning: Legitimate Peripheral Participation*。中文译本2004年题名《情景学习：合法的边缘性参与》。本书五章结构以剑桥大学出版社正式目录为准。引号中的中文表述多为转述或蒸馏者归纳，不得当作原著逐字引文。尤其须区分：1991年原著中的“实践共同体”讨论，与Wenger 1998年对实践共同体三维度（相互投入、共同事业、共享技艺库）的后续系统阐述；后者不能无标注地倒置为1991年原著的原始模型。
 
 > 「学习同时是身份形成的过程：能力的增长与共同体成员身份的认同同步发生。」【转述·推断，第4章】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
 ### 案例 1：医学生 hospital 实习成长（三（一）现实案例）
 - **问题**：医学生如何从"学生"变成"医生"？
@@ -91,13 +96,13 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 - 纯技能操作流程，无可内化的成员身份。
 - 共同体本身不稳定、无清晰身份边界的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 只教技能不给身份，新人永远是"局外人"。
 - 把身份转变当作能力增长的自然副产品而不设计。
 - 认为所有人都要转变身份，忽略场景差异。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 对个体差异、动机、认知负荷等内部因素关照不足。
 - 适用于有明确职业身份指向的场景，通识学习解释力弱。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章、三（三）模型三、二（二）核心立论、六（一）（二）多处佐证）／V2 ✓（可外推到专业身份养成、社群成员转化等书中未明说场景）／V3 ✓（"能力与身份同步发生""技能不等于身份"为反直觉判断）
-- **来源文件**：莱夫+温格《情境学习：合法的边缘性参与》.md
+- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
 - **蒸馏时间**：2026-12-18
