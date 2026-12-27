@@ -2,7 +2,8 @@
 name: cangjie-m158-three-educations-audit
 description: |
   当你发现一个人接收到的多方信号互相矛盾（家庭说一套、学校做一套、同伴信一套），导致人格扭曲或执行走样，想做一致性审计时使用。语言信号：「说的一套做的一套」「言行不一」「到底听谁的」「制度和文化打架」。适用于家庭教育、组织制度与文化诊断、教育方案协调性审查；不适用于单一信号源或信号本身无冲突的场景。英文触发：three educations / consistency audit / mixed signals / institutional alignment.
-source_book: 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau）
+source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
+source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
 source_chapter: 4.2核心概念「自然的教育/人为的教育/事物的教育」；4.3案例2；4.4应用启示「一致性审计」；9.2思维模型「三教育协调模型」
 tags: [consistency, three-educations, alignment, diagnosis, values-audit]
 related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-audit, cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 
 # 三教育协调审计：找出互相打架的价值信号
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
 > 「只有使三种教育协调一致的教育，才是好的教育。」【原文】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**卢梭在原著中的虚构教育实验、其个人生平史实、解析者重建与本Skill构造的现代应用必须分别标明。艾弥儿是哲学教育实验中的虚构人物，不是历史个案；现代管理、金融、组织和家庭场景均为迁移，不是原著证据。
 
 ### 案例 1：三教育冲突产出犬儒主义者（4.3 案例2）
 - **问题**：孩子在学校习得"诚实"，却发现作弊获利无后果、同伴奖励圆滑。
@@ -94,12 +99,12 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 - 冲突是暂时性的、会自然消解，无需专门审计。
 - 紧急决策场景，来不及做全面交叉审计。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 加码说教——只加强人为教育，无视另外两股力量的反向作用。
 - 三种教育不协调却期待好人格——等于让对象在撕扯中形成犬儒。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 卢梭以"事物教育"统合三者，预设了客观后果可被设计，在复杂系统（如校园霸凌）中后果未必可控。
 - 三渠道划分是理想化模型，现实中渠道远多于三股。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2、4.3、4.4、9.2、9.6 多锚佐证）／V2 ✓（可外推到组织制度与文化诊断、个人年度审计）／V3 ✓（"不协调必然致病""客观后果应做教师"为反直觉判断）
-- **来源文件**：让-雅克·卢梭《爱弥儿》Y.md
+- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
 - **蒸馏时间**：2026-12-18
