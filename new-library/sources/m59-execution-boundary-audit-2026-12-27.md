@@ -64,3 +64,5 @@ Corrected the handoff graph to:
 whole-task specification → task progression → component analysis → Tell/Show/Ask/Do applicability mapping → component-in-context scheduling → Show/Do implementation.
 
 The component-in-context contract now explicitly receives the event applicability map and outputs a task–component–event timing matrix plus support-needs record. It does not own event classification or coaching fade. GitHub update succeeded.
+
+The dependency correction exposed one matching contract omission in the candidate file itself: the component-in-context Skill used the event applicability map but did not list it as a formal A1 input. Added the Tell/Show/Ask/Do applicability matrix to A1 and made it an explicit E-step input. Update succeeded.
