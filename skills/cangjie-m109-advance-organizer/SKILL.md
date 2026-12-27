@@ -1,7 +1,7 @@
 ---
 name: cangjie-m109-advance-organizer
 description: |
-  当你要把一块新知识/新内容讲给别人，却担心对方"没有接收框架、听了也挂不住"时使用。语言信号：「怎么导入」「怎么让新内容接得上」「桥怎么搭」「学生没有锚点」。适用于备课开场、汇报引入、写作承接、产品新手引导；不适用于纯机械记背、对方对领域完全陌生到无任何旧知可挂的场合。英文触发：advance organizer / cognitive bridge / anchoring / scaffolding new material.
+  当你要把一块新知识/新内容讲给别人，却担心对方"没有接收框架、听了也挂不住"时使用。语言信号：「怎么导入」「怎么让新内容接得上」「桥怎么搭」「学生没有锚点」。适用于备课开场、汇报引入、写作承接、产品新手引导；不适用于纯机械记背；若学习者缺少本领域知识，可先用更一般的相关概念搭桥；若无任何相关概念基础，应先建立必要背景。英文触发：advance organizer / cognitive bridge / anchoring / scaffolding new material.
 source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
 source_chapter: Chapter 4 “Cognitive Structure and Transfer” (pp.127–174), especially “The Effect of Advance Organizers on Learning and Retention” (pp.136–138) and the three functions of organizers described around pp.137–139. The 1961 Buddhism/Christianity organizer study is discussed here; the 1963 Buddhism/Zen study is a separate discriminability study, not a direct organizer-treatment experiment.
 tags: [advance-organizer, anchoring, bridge, meaningful-learning, instructional-design]
@@ -39,7 +39,6 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-int
 - **方法论的使用**：1960年Ausubel研究以钢铁/冶金材料考察预先组织材料的作用；Ausubel与Fitzgerald（1961、1962）进一步报告比较型、说明型组织者与控制导言的研究。1968年原著在第4章“先行组织者对学习与保持的影响”部分引用这些研究。Ausubel与Youssef（1963）的平行学习研究考察基督教知识对佛教材料、佛教知识对禅宗材料的影响，重点是先备知识与可辨别性，不是第二项组织者处理实验。
 - **结论**：原著认为相关研究支持组织者在特定条件下提高有意义材料学习与保持的可能性；效果受学习者语言/分析能力、先备知识、材料难度与组织者质量影响。
 - **结果**：1963年研究可支持可辨别性/先备知识机制，不能误写成另一项先行组织者实验；未核原始论文前不补写样本量和统一效应量。
-
 ### 案例 2：初中物理"浮力"单元的组织者设计（解析稿构造示例，非原著实验）
 - **问题**：学生已有密度、质量、重力概念但相互隔离，新知无可挂靠的锚点。
 - **方法论的使用**：先回顾“物体在介质中受到周围介质作用，物体状态由各方向作用力的合力决定”等更一般的力学关系，并确认学生理解压力与受力平衡；再引入浮力和排开流体重量之间的具体关系。
@@ -122,6 +121,6 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-int
 
 ## 审计信息
 
-- **三重验证**：V1 部分核验（1968年初版书目与目录由Google Books/馆藏记录交叉核对，相关章节页在可访问扫描件中核查；中文译本实际底本/版权页与原始解析MD仍待核）（4.2先行组织者、6.2质量三检、第6章STEP3、7.2短句5多处佐证）／V2 ✓（可外推到写作承接、汇报开场、产品onboarding等书中未明说的场景）／V3 ✓（"组织者不是魔法棒而是桥""三者缺一桥即断裂"为反直觉的条件化判断）
+- **三重验证**：V1 部分核验（1968年初版书目与目录由Google Books/馆藏记录交叉核对，相关章节页在可访问扫描件中核查；中文译本实际底本/版权页与原始解析MD仍待核）（4.2先行组织者、6.2质量三检、第6章STEP3、7.2短句5多处佐证）／V2 ✓（可外推到写作承接、汇报开场、产品onboarding等书中未明说的场景）／V3 ✓（"组织者不是魔法棒而是桥"三项检查用于提醒组织者同时关注抽象层级、包摄关系与旧知联系；它们是蒸馏者的检查模板，不是原著硬阈值）
 - **来源文件**：戴维·保罗·奥苏贝尔《教育心理学：认知观点》.md
 - **蒸馏时间**：2026-12-18
