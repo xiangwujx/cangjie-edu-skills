@@ -4,7 +4,7 @@ description: |
   当你想直接告诉对方答案、代他做好、或纠结"讲明白"与"让他自己想出来"之间如何取舍时使用。语言信号：「我直接告诉你吧」「讲了他还是不会自己做」「要不要手把手教」「怎么让他真正理解」。适用于亲子陪伴、带团队、教学、知识产品设计；不适用于时间极紧必须直接交付答案、或对方已具备结构只需示范标准动作的场合。英文触发：reinvention / construct yourself / guided discovery / don't tell the answer / active learning.
 source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
 source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 4.2"活动教学法与再发明（Active Method & Reinvention）"；1.4终极命题；9.1"建构优先模型"与"再发明过滤器"；7.2核心短句
+source_chapter: 原著锚点：第二部分第1章「The Genesis of the New Methods」及第2章「Education Principles and Psychological Data」关于主动教学法与学习者活动的讨论。再发明原则是对原著立场的操作化，不等于拒绝一切直接教学。
 tags: [reinvention, active-learning, construction, guidance, autonomy]
 related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-action-symbol-ladder, cangjie-m161-image-vs-operation]
 ---
