@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 知识动员与操作性检验
@@ -49,3 +52,11 @@ Giordan强调，学习者形成的新知识需要在其他情境中mobilisé（�
 
 ## 验收
 Giordan作者官网论文第3.2、3.4节直接支持在其他情境中mobiliser新知识并检验其操作性和边界；内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 准确将mobilisation解释为在其他情境中调用知识并检验其操作性与边界。
+- [ ] 区分相关情境中的调用与无条件、无边界的普遍迁移。
+- [ ] 应用失败时先检查知识结构、任务差异和前置条件，不直接归因于学习者能力不足。
+- [ ] 不得把一次应用成功视为知识完全掌握或稳定迁移。
+- [ ] 执行步骤属于本库操作化，不冒充作者固定流程。
