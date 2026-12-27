@@ -842,3 +842,19 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 - 原著来源审计补充提交：a69c65af095cd312796fcd38fdcf04bbf46ab86f
 
 直接覆盖范围不变：第1章完整摘录；第2章p.39、p.50两个间断片段；第3–22章连续正文未取得。15项候选仍全部draft，m59不验收、不进入m60。
+
+
+## 2026-12-27续审：parts-of部件定位规则的跨年份差异
+
+对照Merrill 2002、2006、2009年作者原始文本，确认parts-of的示范/应用规定存在版本变化：2002年Application Corollary列出定位、命名或描述部件的练习；2006年Table 1列出Location portrayal与Find Location application；2009年作者章节将可迁移技能示范原则重点限定为kinds-of、how-to、what-happens；2009年E3 Table 7保留五类内容分类，但parts-of只列Tell/Ask，不列Show/Do。2012年目标书p.39截断在“Consistent application for kinds-of...”，第3章正文未取得，最终版本规则仍待原文。
+
+本轮修订5项候选，全部维持draft：demonstration-outcome-alignment、application-feedback-coaching-fade、tell-show-ask-do-instructional-interactions、component-knowledge-skill-analysis、e3-course-critique-audit。修订重点是把五类内容分类与三类可迁移技能分开，按年份标记parts-of定位/示范/应用规则，避免将不同版本混为一谈。
+
+相关GitHub提交：
+- demonstration-outcome-alignment：f5e1db273e471452b341cd86da507494ef8b8192
+- application-feedback-coaching-fade：6989608f1d98d23afb915cd8f55e204194a79684
+- tell-show-ask-do-instructional-interactions：82e90504bde01ff7962206ad40bd3c89b91f3e9c
+- component-knowledge-skill-analysis：e5f7d926dff8016d1f15580ba2fe6a8e277afada
+- e3-course-critique-audit：810acbe81996f2d3b9b3fa3e98621dc291addd23
+
+直接覆盖范围不变：第1章完整公开摘录；第2章p.39、p.50两个间断片段；第3–22章连续正文未取得。15项候选仍全部draft，m59尚未验收。
