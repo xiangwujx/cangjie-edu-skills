@@ -1524,3 +1524,33 @@ Gardner (2011)博士论文的USU机构记录和摘要确认：研究将学生随
 **证据边界：**以上仅是2012年目标书第2章的两个间断页面片段；没有新增连续章节正文。不得据此标记第2章完成，也不得推断完整guidance corollary。原文件说明教材内容由Merrill提供、版权归Wiley；本审计只记录可见的有限作者内容与页码，不复制未公开全文。
 
 来源：Utah State University, *First Principles of Instruction – iBook Textbook Creative Project*, printed pp.39, 50. https://cehhs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf
+
+
+## 4BR. 第2章iBook原文片段及Wiley配套站访问状态再核验（2026-12-27）
+
+本轮从PDF可检索文本中重新提取并核对印刷p.39、p.50；比先前记录更精确地区分“可见正文”“遮挡文字”和“图像/界面说明”。
+
+### 1. p.39：Guidance、Multimedia、Application
+- Guidance段落明确：信息呈现及其在具体情境中的应用示范，是教学策略的基本教学事件；学习者可能不清楚信息与具体应用之间的关系，因此需要指导，帮助学习者把信息及其应用联系到先前获得的技能或知识结构；适当指导增强示范带来的学习。
+- Guidance第一句中“指导帮助学习者注意示范的哪些方面”的关键短语被屏幕标注遮挡，不能复原。后文“guidance corollary states”之后的完整推论也未显示，不能补写。
+- Multimedia段落明确：多媒体的适当用途是实施规定的教学事件；若只是为了增加兴趣或让教学更吸引人，反而可能分散注意；可见推论框完整表达为“Learning is promoted when multimedia implements prescribed instructional events and functions”。
+- 紧接着作者指出：将level 0（仅信息）策略加入适当示范，可带来显著学习增益；示范原则在第5章和第9章展开。
+- Application / Level 2：Level 2是在“信息+示范”策略上增加应用。只做记忆刚讲过内容的选择题不构成真正应用；技能发展需要学习者把所学技能应用到多种具体问题，应用要求学习者使用技能完成具体问题。p.39文本在“Consistent application for kinds-of...”处截断，后续类型细节不可从该页片段推断。
+- 这表明p.39不仅支持多媒体与应用两项Skill，也为指导如何连接信息、示范与先备知识结构提供直接作者证据；但不支持恢复被遮挡的guidance corollary。
+
+### 2. p.50：First Aid开场情境的完整说明片段
+- 课程注册后以简短交互情境开场，Figure 2-2显示学习者行动与系统回应。
+- 作者提出核验问题：该情境是否帮助学习者回忆自己经历过、需要急救的紧急情况；是否说明学习者为什么需要这门课程；是否激励学习者获得课程技能。
+- 作者进一步要求检查激活循环：学习者可能有哪些相关先备经验；开场情境是否唤起这些经验；学习者可能已有何种心智模型；模拟是否帮助激活该心智模型。
+- Merrill的“My comments”说明，多数学习者可能目睹过需要急救的事故；开场用典型情境促使其回忆类似经历，且许多学习者对事故时如何处理已有最低限度的想法。
+- 这段不仅是“唤起经历”的例子，也明确把课程相关性、动机、先备经验和心智模型激活并列为开场情境的设计检查问题。它仍然只是单页案例，不能替代激活原则完整章节。
+
+### 3. Wiley官方配套站再次核验
+Wiley Instructor Companion Site确实列出第1—22章，并为每章列有“Syllabus and Outlines of Heuristic Procedures”入口；但第6章页面显示“Password Protected Assets”，其启发式程序文档链接转入Wiley instructor sign-in。故该资源确实存在，但当前公开访问受教师账户验证限制；不能声称已读到第6章启发式程序。
+
+来源：
+- USU, *First Principles of Instruction – iBook Textbook Creative Project*, printed pp.39, 50: https://cehhs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf
+- Wiley Instructor Companion Site, Chapter 6: https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82890&itemId=0470900407
+- Wiley instructor verification page: https://professor.wiley.com/CGI-BIN/JSMPROXY?DOCUMENTID=0470900407&DOCUMENTSUBID=1&PRFVALNAME=doc%2FSyllabusandOutlinesofHeuristicProcedures.doc&service=DOCUMENTDIRECTORDEV
+
+**状态结论：**第2章仍只有p.39和p.50两个间断片段，不能记为完整覆盖；第6章仍未取得正文或配套启发式程序。此轮增加的是片段解释精度和官方受限资源访问证据，不改变正文覆盖率。
