@@ -4,7 +4,7 @@ description: |
   当你遇到"说不出≠不懂"的情形——孩子/学生答不上来你就以为他没学会，或你自己懂却讲不清时，用这条差意识校准判断与期待。语言信号：「说不出来就是不懂吧」「他明明懂却讲不清」「我懂但说不明白」「表达追不上理解」。适用于教学评价、亲子沟通、自我学习、沟通耐心校准；不适用于需要外显产出作为交付物的场合。英文触发：understanding precedes expression / comprehension vs production / receptive before expressive / wait for expression.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
 source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
-source_chapter: 2.2理论革新「提出理解早于解释」；4.1分部分核心论点（论点五）；4.2「理解的假象」边界；7.1论点五；7.2核心短句；9.1「理解—解释差意识」
+source_chapter: 原著锚点：第5章「Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven」；第6章「The Questions of a Six-Year-Old Child」。理解—表达差意识是本Skill的教育评价迁移，不应扩展成普遍双曲线定律。
 tags: [comprehension, expression, developmental, patience, assessment]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-monologue-respect, cangjie-m159-nine-step-listening-loop]
 ---
