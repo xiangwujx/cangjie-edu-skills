@@ -1949,7 +1949,7 @@ Merrill 2009年 *Finding e3 Instruction* 在重新陈述五项第一原理之前
 
 ## 2026-12-27续审：任务递进中worked example要求的原文复核
 
-重新读取Merrill 2007b *A Task-Centered Instructional Strategy* 全文，核对 `task-progression-complexity-design.md` 中“任务递进中的每个单元应为完整任务的worked example，而非仅任务说明”的表述。该要求有直接原文支持：作者在Pebble第二个涟漪中明确指出，递进中的每项任务都应完整、不能只是更大任务中的一个步骤；每项任务应是同类任务集合中的worked example；任务应为具体portrayal而非单纯描述（期刊印刷pp.36–37）。作者还要求递进任务保持相同或相近成分，逐步增加复杂度，并尽可能呈现同类任务在真实世界中的差异。
+重新读取Merrill 2007b *A Task-Centered Instructional Strategy* 全文，核对 `task-progression-complexity-design.md` 中“任务递进中的每个单元应为完整任务的worked example，而非仅任务说明”的表述。该要求有直接原文支持：作者在Pebble第二个涟漪中明确指出，递进中的每项任务都应完整、不能只是更大任务中的一个步骤；每项任务应是同类任务集合中的worked example；任务应为具体portrayal而非单纯描述（期刊印刷pp.7–8；作者个人网页另列pp.33–50，按期刊PDF/ERIC页码）。作者还要求递进任务保持相同或相近成分，逐步增加复杂度，并尽可能呈现同类任务在真实世界中的差异。
 
 **复核结论：**该候选的worked example要求不是从一般教学术语推演而来，而是Merrill 2007b明确处方；当前写法准确，无需修改。该证据仍属于2007b独立作者论文，不计入2012目标书第2章及后续章节正文覆盖率。
 
