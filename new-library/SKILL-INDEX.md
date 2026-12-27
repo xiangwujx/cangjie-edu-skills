@@ -1039,3 +1039,26 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m122-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m122-current-status-2026-12-27.md
 - 阶段验收：sources/m122-final-acceptance-2026-12-27.md
+
+
+## m123 — Edward L. Deci with Richard Flaste, *Why We Do What We Do* (1995)
+
+**当前状态：来源受限；8项Skill依据1995年英语书目、13章目录和有限预览重建。** 外部SDT研究、Kasser/Ryan人生目标研究及1999年奖励元分析均与原书分开标注。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [intrinsic-extrinsic-motivation-distinction.md](skills/m123/intrinsic-extrinsic-motivation-distinction.md) | 内在与外在动机 |
+| 2 | [autonomy-supportive-context-design.md](skills/m123/autonomy-supportive-context-design.md) | 自主支持环境设计 |
+| 3 | [controlling-informational-context-diagnosis.md](skills/m123/controlling-informational-context-diagnosis.md) | 控制性与信息性情境诊断 |
+| 4 | [psychological-needs-support-audit.md](skills/m123/psychological-needs-support-audit.md) | 基本心理需要支持审查 |
+| 5 | [socialization-internalization-process.md](skills/m123/socialization-internalization-process.md) | 社会化与内化 |
+| 6 | [reward-and-intrinsic-motivation-evidence.md](skills/m123/reward-and-intrinsic-motivation-evidence.md) | 奖励与内在动机证据审查 |
+| 7 | [intrinsic-extrinsic-aspiration-audit.md](skills/m123/intrinsic-extrinsic-aspiration-audit.md) | 内在与外在人生愿望审查 |
+| 8 | [motivation-analysis-coordinator.md](skills/m123/motivation-analysis-coordinator.md) | 动机分析协调器 |
+
+- 来源审计：sources/m123-deci-why-we-do-what-we-do-source-audit-2026-12-27.md
+- 旧候选审计：sources/m123-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m123-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m123-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m123-current-status-2026-12-27.md
+- 阶段验收：sources/m123-final-acceptance-2026-12-27.md
