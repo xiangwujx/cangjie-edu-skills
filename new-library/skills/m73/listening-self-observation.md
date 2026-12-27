@@ -1,6 +1,7 @@
 ---
 id: sato2000-listening-self-observation
 name: 倾听行为自我观察日志
+skill_type: reflection
 status: draft
 acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
@@ -37,3 +38,7 @@ source_coverage: bibliographic_and_partial_toc
 ## 来源边界
 
 当前日文原著连续正文未读取。本文件是基于旧版候选进行的本库操作化工作稿；其中的记录字段、执行顺序和停止条件不作为佐藤学原文的直接引述或固定规程。
+
+## 职责交接边界
+
+本Skill仅处理参与者对自身倾听行为的自愿回顾；现场互动由倾听与回应承接协议处理，正式同伴观察由形成性同伴观察工具处理。
