@@ -2,8 +2,8 @@
 name: cangjie-m107-construct-five-steps
 description: |
   当你要把"讲清楚"改成一套可执行的教与带流程，或需要设计一节课、一次辅导、一次用户引导时使用。语言信号：「我该怎么教才有用」「不要直接给答案」「设计一个让他自己想出来的任务」「讲和练怎么排」。适用于课程设计、辅导带教、亲子引导、产品新手引导；不适用于标准程序型合规培训与紧急指令。英文触发：construct five steps / facilitate not transmit / inquiry teaching / let them construct / scaffold by questions.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第四节「五步可复用流程（本书专属思维解题闭环）」察、询、设、促、验；第九、十章；第四节枢纽问题「提出—分析—解决」三段式；第七节实操③情境设计
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第10章 “To Encourage Students’ Conceptual Constructing”（pp.176–192），尤其“Teaching Rather than Training”（p.178）、“The Need to Infer Students’ Thinking”（p.186）、“Help Rather than Instruction”（p.188）及“Fostering Reflection”（p.190）；第9章数概念模型（pp.160–175）为相关学科示例。察、询、设、促、验五步是蒸馏者归纳，非作者明列步骤。
 tags: [teaching-flow, facilitation, inquiry, five-steps, curriculum-design]
 related_skills: [cangjie-m107-error-archaeology, cangjie-m107-productive-disequilibrium, cangjie-m107-viability-over-truth, cangjie-m107-meaning-not-transferred]
 ---
@@ -40,11 +40,11 @@ related_skills: [cangjie-m107-error-archaeology, cangjie-m107-productive-disequi
 - **结论**：讲解未带来理解时，既要检查传递模式的局限，也要检查教学执行、先备知识、任务难度和反馈条件；不能把所有失败都归因于理论错误。
 - **结果**：这一"提出—分析—解决"循环贯穿第九、十章，成为本书方法论的教育学兑现。
 
-### 案例 2：数学概念教学的长期实验（第四节方法⑥／第九、十章）
+### 案例 2：数概念模型与长期教学实践（第9章；作者序言）
 - **问题**：如何验证激进建构主义不是空谈？
-- **方法论的使用**：让认识论主张接受课堂这一"最残酷的经验法庭"检验；数概念研究显示哪怕最简单的概念也是长期建构的结晶。
-- **结论**：传递模式在数学教育中溃败最明显，建构流程有经验支持。
-- **结果**：为第五步「验」提供了学科证据，也划出了"数学与物理证据扎实、人文外推力弱"的适用短板。
+- **方法论的使用**：作者与Leslie P. Steffe合作，建立关于儿童算术概念发展的操作分析；第9章提出单位、复数与数的假设模型。作者序言还报告，持续至少两年的相关教学实验结果超过预期。
+- **结论**：这些材料展示了建构主义认识论与数学教育研究之间的联系；它们不等于一项证明建构式教学普遍优于讲授的随机对照实验。
+- **结果**：可作为概念建构研究的案例来源；“五步教学流程”仍是蒸馏者从第10章提炼的应用模型，不能归为作者原著程序。
 
 ---
 
@@ -80,9 +80,9 @@ related_skills: [cangjie-m107-error-archaeology, cangjie-m107-productive-disequi
 2. **询**：用"你是怎么想的？"勘探对方正在运转的图式。
    - 完成标准：能复述对方的世界观，而非统计错几题。
    - 判停条件：若图式尚未读出，不要进入下一步，否则失衡会打偏。
-3. **设**：设计一个让旧图式必然失灵的微情境，难度卡在断裂处。
+3. **设**：设计一个可能暴露旧图式适用边界的任务或反例；先小规模试用，再按学习者反应调整。
    - 完成标准：情境可在几分钟内触发一次可见反常。
-4. **促**：只给材料与问题，不给答案；让新建构在对方那里长出来。
+4. **促**：先提供材料与问题，让学习者尝试建构；若出现停滞或误解，可按需要提供提示、示范、讲解与纠错。
    - 完成标准：新解释由对方说出，你只提供问题与材料。
 5. **验**：换一个新情境，看能否用新建构解决问题。
    - 完成标准：新情境中用对并说明理由，不以"记住标准答案"为准。
