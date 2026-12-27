@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_scope_and_claim_boundary
 claim_status: original_taxonomy_claims_plus_later_frameworks_and_analyst_operationalization
 tags: [bloom, krathwohl, taxonomy, educational-objectives, assessment]
-related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-taxonomy-scope-and-limits]
+related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-psychomotor-domain-attribution]
 ---
 
 # 分类学使用边界：把分类表当工具而非完整教育理论
@@ -36,11 +36,11 @@ related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-do
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 确认使用1956认知版还是1964情感版。
-2. 2. 核对作者和领域归属。
-3. 3. 检查是否把金字塔图或2001修订版误称原版。
-4. 4. 检查是否把分类学当作教学法或发展心理学理论。
-5. 5. 判断是否需要引入其他目标、任务或结果框架。
+1. 确认使用1956认知版还是1964情感版。
+2. 核对作者和领域归属。
+3. 检查是否把金字塔图或2001修订版误称原版。
+4. 检查是否把分类学当作教学法或发展心理学理论。
+5. 判断是否需要引入其他目标、任务或结果框架。
 
 **完成标准：** 能说明所用分类版本、目标领域、任务证据和适用边界。
 
