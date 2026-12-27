@@ -131,3 +131,24 @@
 ## m62 — Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*（《婴幼儿的人际世界》）
 
 **当前状态：启动中。** 以英语原著为目标，先确认版本、出版社书目、章节结构和旧版候选Skill来源映射。旧版7项Skill只作为内部逻辑检查对象，不直接作为原著证据；不因当前不可读正文反复追查无结果入口。
+
+
+## m62 — Daniel N. Stern, *The Interpersonal World of the Infant*（1985）
+
+原著语言：英语。Basic Books初版，1985，ISBN 9780465034031，x, 304页。2000年平装版新增作者导言，当前不将其视为已确认的全面修订第二版。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 现有7项候选已整理为7项标准化Skill，全部accepted；验收范围internal_coherence_only。原著连续正文未读取，原著覆盖限制明确保留。6项为原著主题候选，1项（关系回应的结构条件审计）为分析者扩展，不归为Stern原著方法。最终记录见sources/m62-final-acceptance-2026-12-27.md。
+
+| 序号 | Skill ID | 名称 | 来源状态 |
+|---:|---|---|---|
+| 1 | stern-attunement | 情感调谐与动态形式回应 | 目录候选；正文未读 |
+| 2 | stern-core-self-four-dimensions | 核心自我的四个体验维度 | 目录候选；正文未读 |
+| 3 | stern-four-senses-of-self | 四种自我感与关系经验地图 | 目录候选；正文未读 |
+| 4 | stern-language-experience-bridge | 语言自我与非语言经验的协调 | 目录候选；正文未读；已排除Winnicott概念误归属 |
+| 5 | stern-micro-analysis | 互动微观分析与观察编码 | 跨章节方法候选；正文未读 |
+| 6 | stern-recognition-conditions-audit | 关系回应的结构条件审计 | 分析者扩展，不是原著Skill |
+| 7 | stern-rig-interaction-format | RIGs与重复互动经验的概括表征 | 目录/概念候选；正文未读 |
+
+## m63 — George Siemens, “Connectivism: A Learning Theory for the Digital Age” (2005)
+
+原著语言：英语。目标文本为George Siemens于2005年发表的原始论文，而非后续书籍、课程材料或中文二手解析。**当前状态：启动中。** 先确认原始发表版本、正式文本、章节/段落结构及旧版候选Skill来源；按用户指令，以现有Skill逻辑自洽为验收标准，不因无结果入口反复追查。
