@@ -2,7 +2,8 @@
 name: cangjie-m161-disequilibrium-engine
 description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
+source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
+source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
 source_chapter: 六.第四步"创设冲突（Provoke）"与第五步"供给活动（Operate）"；4.2"图式—同化—顺应—平衡化"；9.1"失衡—重构引擎"；1.2立论一
 tags: [cognitive-conflict, equilibration, accommodation, schema, restructuring]
 related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-attribution, cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 # 失衡—重构引擎：没有失衡，就没有重构
 
-## R — 来源摘录（解析稿操作化，非逐字原文）
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「第四步·创设冲突（Provoke）：设计让既有图式『失效』的情境（认知冲突）——没有失衡，就没有重构。」【解析稿整理；原著页码待核】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
 ### 示例 1：认知冲突破解分数整数直觉（蒸馏者构造示例）
 - **问题**：学生以整数图式判断"1/3 比 1/2 大"，讲规则无效。
@@ -92,12 +97,12 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 - 纯记忆、纯操作约定任务，无可竞争的解释结构。
 - 对方情绪脆弱或高度防御时，冲突会转为回避而非重构。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 覆盖式纠错：只说"你错了"，旧解释未被撼动，考试后回归。
 - 把冲突等同于教学本身——冲突只是失衡一环，还须供给重构材料（4.2 平衡化）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 平衡化作为内部自我调节难以直接观测，操作化一直是后续研究难点（4.2）。
 - 阶段与领域特异性使"冲突时机"难以标准化，需依个体诊断调整。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.第四步/第五步、4.2四联体、9.1失衡—重构引擎、2.4守恒实验多处佐证）／V2 ✓（可外推到科普、观念更新、自我教学等书中未明说场景）／V3 ✓（"没有失衡就没有重构""讲清楚也会无效"为反直觉判断）
-- **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
+- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
+- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
 - **蒸馏时间**：2026-12-18
