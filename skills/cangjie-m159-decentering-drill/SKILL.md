@@ -2,9 +2,9 @@
 name: cangjie-m159-decentering-drill
 description: |
   当你想训练自己或孩子"站到别人立场上看"、化解自我中心、提升观点采择能力时使用。语言信号：「他只从自己角度看」「换位思考」「如果你是他会怎么想」「以自我为中心」。适用于亲子游戏、冲突调解、共情训练、写作视角转换、成人自我反思；不适用于需要坚持原则底线或对方立场有毒不宜采择的场合。英文触发：decentering / perspective taking / socio-centric shift / egocentrism / theory of mind.
-source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
-source_chapter: 原著锚点：第2章「The Language and Thought of the Child」；第3章「The Language and Logic of the Child」；第4章「The Two Types of Thought in the Child」。观点采择练习是本Skill的现代教学迁移。
+source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
+source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
+source_chapter: 第II章「The Language and Thought of the Child」；第III章「The Language and Logic of the Child」；第IV章「The Two Types of Thought in the Child」。观点采择练习是本Skill的现代教学迁移。
 tags: [decentering, perspective-taking, egocentrism, empathy, development]
 related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens, cangjie-m159-nine-step-listening-loop, cangjie-m159-understanding-explanation-gap]
 ---
@@ -41,13 +41,13 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 - **问题**：如何为尚不能自发采择观点的孩子提供练习场？
 - **方法论的使用**：用游戏性提问"如果你是小熊，你会看见什么？"，让孩子在想象中切换视角。
 - **结论**：观点采择需要温和、游戏化的练习，而非说教。
-- **结果**：为去中心化提供可重复的练习场，推动从自我中心走向定向思维。
+- **结果**：提供练习协调不同观点的机会；是否促进去中心化及其迁移，需要观察学习者在新任务中的表现。
 
 ### 案例 2：本Skill构造的植物角讨论观点对撞（非原著实录）
 - **问题**：孩子各说各话，没有真正的交锋。
 - **方法论的使用**：教师追问"你为什么觉得要浇水？他为什么觉得不要？"，并问"如果你是那颗没发芽的豆子，你需要什么？"
 - **结论**：把并行独白引为真正的观点交锋，是去中心化的课堂形态。
-- **结果**：出现孩子自发追问"你刚才为什么这么说"——观点采择开始在互动中自发发生。
+- **结果**：将儿童能否复述他人理由、提出澄清问题作为观察指标；该结果是预期目标，不是已发生的实证发现。
 
 ---
 
@@ -124,7 +124,13 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
-- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
+- **验收状态**：V1 原著书目信息、版本沿革、六章结构及主要概念锚点核对通过；具体案例与统计数据仅部分核对。已核对让·皮亚杰基金会的正式书目：法文初版1923年，法文第三版1948年修订增补；并核对1959年英文第三版的译者、出版信息和目录。中文译本核对为傅统先译、文化教育出版社1980年版。基金会提供法文文本及六章入口；本轮未逐页审计全部正文，也未取得可逐页复核的Y.md。V2 未独立测试（尚无多场景访谈记录、编码一致性与复测）；V3 未系统检验（尚未完成跨年龄、语言、文化及维果茨基等后续理论反例测试）。
+- **法文原著**：Jean Piaget, *Le langage et la pensée chez l'enfant*. Neuchâtel/Paris: Delachaux et Niestlé, 1923, first edition, 318 pp., with a preface by Édouard Claparède and named collaborators. 3rd French edition, revised and enlarged, 1948, 213 pp.
+- **英文参照版**：*The Language and Thought of the Child*, 3rd ed., revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, translated by Marjorie and Ruth Gabain, xxiv + 288 pp. 1959年英文第三版对应法文1948年修订增补文本；英文版初版实际早于此（1926），第二版1932年。
+- **中文译本**：《儿童的语言与思维》，皮亚杰著，傅统先译，文化教育出版社，1980年，322页。图书馆目录将该中文版本记录为从英文版翻译；不能默认其直接依据法文原版。
+- **六章结构**：Chapter I, “The Functions of Language of Two Six-Year-Old Children”；Chapter II, “The Language and Thought of the Child”；Chapter III, “The Language and Logic of the Child”；Chapter IV, “The Two Types of Thought in the Child”；Chapter V, “Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven”；Chapter VI, “The Questions of a Six-Year-Old Child”。章节锚点按1959年英文第三版；中文译本页码不直接对应。
+- **理论归属规则**：自我中心言语、社会化言语、儿童言语理解、临床方法及去中心化等概念应按皮亚杰原著语境解释；“私人言语”的自我调节功能主要关联维果茨基及后续研究，不得倒置为皮亚杰本书结论。九步闭环、临床追问术、观点采择练习、复述检验仪、独白尊重律等均为蒸馏者建构。
+- **文本核验限制**：让·皮亚杰基金会提供法文原文书目、目录和章节文本入口；本轮核对了版本沿革、六章标题及部分概念，但没有完成全书逐页审计。具体样本量、观察时长、百分比和中文逐字引文，须在可定位原文页码后才能作为确证。
+- **书目核对来源**：Fondation Jean Piaget正式书目；日本国立国会图书馆与NLM对1959年英文第三版的书目记录；日本国立国会图书馆与CiNii对1980年中文译本的馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
