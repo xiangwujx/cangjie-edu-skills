@@ -3,7 +3,7 @@ name: cangjie-m159-clinical-probe
 description: |
   当你想看见一个人（孩子、学生、受访者）"怎么想"，而不是只得到"正确答案"时，用半结构化追问让思维在语言中显形。语言信号：「问了也白问」「他只说答案不说理由」「怎么看出他怎么想的」「顺着问下去」。适用于访谈、诊断性提问、课堂教学、需求挖掘、用户研究；不适用于标准化测验或只需收集确定事实的场合。英文触发：clinical method / clinical interview / probing questions / follow-up why / think aloud.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
+source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 原著锚点：第1章「The Functions of Language of Two Six-Year-Old Children」；第5章「Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven」；第6章「The Questions of a Six-Year-Old Child」。临床追问术与九步流程为本Skill建构。
 tags: [clinical-method, probing, interview, diagnosis, thinking]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, cangjie-m159-decentering-drill, cangjie-m159-nine-step-listening-loop]
