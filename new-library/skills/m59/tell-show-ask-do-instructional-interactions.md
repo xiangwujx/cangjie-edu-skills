@@ -4,7 +4,10 @@ title: Tell—Show—Ask—Do教学互动事件设计
 domain: education
 source_book: m59
 source_chapters: []
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, JRTE 40(1), p.13 (Table 2)."
