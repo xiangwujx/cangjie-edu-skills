@@ -11,6 +11,7 @@
 - 可得辅助文本：2016年英文译本完整文本及其译者导言。
 - 内部结构：11项Skill均具备R、I、A1、A2、E、B六段结构和quality_checks。
 - 交叉职责：按个体理解、学校生活、学习内容和协调分工。
+- 静态检查：11项均具备R、I、A1、A2、E、B六段结构和quality_checks；related_skills无断链。
 - 原著状态：provisional_source_limited，不宣称1969年原著全文核验完成。
 
 ## 三、主要纠错
