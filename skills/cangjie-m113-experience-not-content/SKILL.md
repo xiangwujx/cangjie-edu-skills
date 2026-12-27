@@ -2,8 +2,8 @@
 name: cangjie-m113-experience-not-content
 description: |
   当你发现"教材发了、内容讲了，学生就是没长本事"，或设计教学时只想着"教什么"而没想到"学生经历什么"时使用。语言信号：「讲了但没学会」「教什么vs学什么」「设计什么活动」「怎么让学生真的经历」。适用于课程与活动设计、培训勘景、教学设计评审；不适用于纯知识传递的记背任务或只需分发材料的场合。英文触发：learning experience / learner-environment interaction / arrange experiences / experience vs content.
-source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
-source_chapter: 第二章「提供哪些教育经验」；核心立论④⑤；认知迁移体系·模型3经验而非内容
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; originally circulated as Syllabus for Education 360, 128 pp.). The 2013 University of Chicago Press reprint adds a foreword by Peter S. Hlebowitsh (ISBN 9780226086507 / 9780226086644). The 2014 Chinese bilingual edition《课程与教学的基本原理》（ISBN 9787501994564）contains the five-chapter structure and an English text section; its exact copyright-page base printing has not been independently inspected. Page numbers are omitted here because 1949, 2013, and bilingual reprint pagination differs.
+source_chapter: 1949 original, Chapter 2 “How Can Learning Experiences Be Selected Which Are Likely to Be Useful in Attaining These Objectives?”—especially “Meaning of the Term ‘Learning Experience’,” “General Principles in Selecting Learning Experiences,” and the illustrations of learning experiences. The learner–environment interaction definition is the central textual anchor.
 tags: [learning-experience, interaction, activity-design, curriculum, facilitation]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-organization-three-principles, cangjie-m113-evaluation-as-contrast]
 ---
