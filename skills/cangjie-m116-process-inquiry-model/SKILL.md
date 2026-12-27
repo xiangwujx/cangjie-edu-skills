@@ -1,5 +1,5 @@
 ---
-name: m116-process-inquiry-model
+name: cangjie-m116-process-inquiry-model
 description: 按过程模式的原理审查课程目标模式的局限，并设计重视知识过程与学习经验的课程探究。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
