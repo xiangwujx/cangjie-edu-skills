@@ -3,7 +3,7 @@ name: cangjie-m156-praise-economy
 description: |
   当你想理解一个环境里的表扬、批评、评分如何像"通货"一样流通，或想诊断表扬过多贬值、评价挤出内在动机的问题时使用。语言信号：「表扬怎么给」「评价太多」「奖励失灵」「自尊被分数牵着走」。适用于教师反馈设计、组织激励、育儿表扬、评价制度改革；不适用于无评价流通或纯技能操作步骤场景。英文触发：praise economy / classroom currency / extrinsic rewards / overjustification effect / evaluation economy.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：第1章「The Daily Grind」中的评价、表扬与课堂生活讨论；第2章学生学校体验及第4章教师视角。表扬经济学是解析者的概念化，不是原著章节标题。
 tags: [praise-economy, evaluation, extrinsic-rewards, self-esteem, feedback]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-lens, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-waiting-audit]
@@ -38,13 +38,13 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 ### 案例 1：评价输出的密度与分布（4.核心概念表·表扬章）
 - **问题**：教师的评价在课堂中如何流通？
 - **方法论的使用**：观察评价输出的密度与分布，把表扬/批评视为通货的发行与分配。
-- **结论**：表扬是课堂中最频繁的评价通货。
-- **结果**：确立"自尊经济"这一分析视角。
+- **结论**：Jackson讨论表扬与课堂评价的社会意义；“最频繁”须有特定课堂样本的统计支持，不能作为全体课堂的普遍结论。
+- **结果**：提供一个分析评价分布的比喻工具；“自尊经济”是蒸馏者概念化，不是原著正式理论名称。
 
 ### 案例 2：解析者构造的表扬“通胀/稀缺”分析模型（非原著正式模型）
 - **问题**：表扬是否会因过多而贬值？
 - **方法论的使用**：用"通胀与稀缺"框架分析表扬的发行量与稀缺性。
-- **结论**：表扬的效力取决于其稀缺与可信程度。
+- **结论**：表扬的意义取决于具体内容、关系、情境、接受者理解与评价制度；“稀缺决定效力”是未经验证的简化假设。
 - **结果**：把"通货发行的道德"纳入评价改革的讨论。
 
 ---
@@ -82,10 +82,10 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 3. **判断通胀或稀缺**：分析表扬是过多贬值还是稀缺引发竞争。
    - 完成标准：给出通货状态的判断。
    - 判停条件：若样本不足以判断分布，延长观察。
-4. **检查挤出效应**：评估外在评价是否削弱了内在动机。
-   - 完成标准：有内在动机变化的证据或合理推断。
-5. **设计发行策略**：调整表扬的频率、时机与标准。
-   - 完成标准：产出兼顾稀缺与真诚的反馈方案。
+4. **检查动机影响**：同时观察学生对任务的兴趣、自主感、胜任感及其对评价的理解；仅凭表扬频率不能推断内在动机被挤出。
+   - 完成标准：有前后比较或访谈等证据；否则标注为待验证假设。
+5. **提出反馈改进方案**：根据观察证据调整反馈的具体性、公平性、及时性与学生自主性；不要为了制造稀缺而刻意减少真实肯定。
+   - 完成标准：方案说明预期机制、潜在副作用与后续评估指标。
 
 ---
 
@@ -100,7 +100,7 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 ### 常见误用与失效模式（本Skill归纳）
 
 - 把表扬当"多多益善"的善意，忽略通胀贬值。
-- 忽略外在评价对内在动机的挤出（德西效应）。
+- 把任何外在评价都认定为必然挤出内在动机；动机效应取决于奖励类型、任务、情境与个体解释，须引用独立研究并具体判断。
 
 ### 理论局限与待核问题（评析者判断）
 
@@ -122,8 +122,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
