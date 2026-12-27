@@ -730,3 +730,10 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 本轮未新增原著正文，覆盖率不变；m59继续进行中，15项候选均draft。
 
 原著来源审计提交：9128bab78f9fc7b05e5920e9ff22699de1c70dd3。
+
+
+## 59. 第3章概念成分教学方法的辅助检索线索（2026-12-27）
+
+找到Thomas H. (2019)对Merrill概念/kinds-of component skill的二手专题说明，并定位Merrill 2015 Lesson 8“Matched Example Instructional Template”视频。该线索提示第3章核验概念类名、区分属性、正反例/matched examples、未见实例应用及难度递进等内容。2019文章是二手解释；2015视频是作者后续配套教学材料；二者均不能冒充2012第3章正文。与现有component analysis、demonstration alignment、application feedback候选相关，暂不新增Skill。未取得2012第3章正文或视频转录，覆盖率不变。详见原著来源审计4BY。
+
+原著来源审计提交：7764fb0e1efa540566704560037a9029ab6043c7。
