@@ -4,7 +4,7 @@ description: |
   当你要采纳一套教育/管理方法论、经典理论或宏大方案，想检查"它依赖的前提现实中是否真能满足"，并防止原则被误用时使用。语言信号：「这套方法能用吗」「前提成立吗」「别人用怎么失败了」「会不会被用歪」。适用于经典理论的批判性继承、方案可行性评估、识别误用通道；不适用于前提已验证、只需执行的场景。英文触发：premise audit / enabling conditions / misuse channel / critical inheritance / ideal type.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 6.2应用启示「前提可满足性审查」；8.1理论局限「导师悖论」；8.6案例2「误用通道」；8.7应用启示「批判性继承协议」
+source_chapter: 原著锚点：Livre I—V整体教育实验，尤其Livre I的导师与教育环境设定；卢梭个人将子女送育婴院的事实来自其自传材料，不是《爱弥儿》内部案例。导师悖论与前提可满足性审查为评析者建构。
 tags: [premise-audit, feasibility, misuse, critical-inheritance, ideal-type]
 related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit, cangjie-m158-capacity-desire-ratio, cangjie-m158-negative-education]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 使用五步闭环时，第一步永远附带"前提可满足性"审查——所需资源、所需角色、所需时间是否真实具备；不具备时缩小方案而非硬推。【原文】
+> 采纳理想教育方案前，应检查其依赖的导师、时间、资源和社会条件是否现实可得。【本Skill的批判性迁移，非卢梭原文】
 
 — 据解析文本「6.2 应用启示」与「8.1 理论局限·导师悖论」「8.6 案例2」【原文】，锚点：6.2、8.1、8.6案例2、8.7
 
