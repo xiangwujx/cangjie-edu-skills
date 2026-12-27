@@ -2,7 +2,8 @@
 name: cangjie-m158-pollution-source-diagnosis
 description: |
   当你面对一个问题（孩子的毛病、团队的低效、自己的坏习惯）想先弄清"它到底怎么来的"，而不是急着修补表面症状时使用。语言信号：「问题到底出在哪」「是天生还是环境害的」「先找原因别急着改」。适用于教育归因、组织诊断、自我反思、干预前的评估；不适用于原因已明确、需要立即处置的紧急情况。英文触发：root-cause diagnosis / nature vs nurture / pollution source / attribution before intervention.
-source_book: 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau）
+source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
+source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
 source_chapter: 一.7应用启示「归因先行原则」；六.STEP1诊断污染源（归因分析）；1.2核心立论
 tags: [diagnosis, attribution, root-cause, environment, intervention]
 related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit, cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 # 污染源诊断：先分内伤还是外感，再谈怎么修
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
 > 「任何问题，先区分'内在缺陷'与'环境致病'，路径完全不同。」【原文】
 
@@ -32,7 +35,9 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**卢梭在原著中的虚构教育实验、其个人生平史实、解析者重建与本Skill构造的现代应用必须分别标明。艾弥儿是哲学教育实验中的虚构人物，不是历史个案；现代管理、金融、组织和家庭场景均为迁移，不是原著证据。
 
 ### 案例 1：三种教育冲突的病理学案例（4.3 案例2）
 - **问题**：一个孩子在校习得诚实，却在学校发现作弊获利无后果、同伴奖励圆滑，最终变成犬儒主义者。
@@ -96,12 +101,12 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 - 纯技术性故障，归因空间狭窄。
 - 过度归因导致拖延——"先找原因"变成不行动的借口。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 归因错误：把环境致病当作内生缺陷，用说教和惩罚加重伤害。
 - 把"社会"整体浪漫化为污染源，不做具体证据分析。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - "人性本善"是可争议的规范性前提，而非已证事实（休谟、康德、进化心理学的挑战）。
 - 对发展差异儿童（多动症、自闭症），"环境致病"归因可能延误必要的结构化干预。
@@ -121,6 +126,7 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.STEP1、一.7、1.2、4.3、1.6 多锚佐证）／V2 ✓（可外推到组织诊断、个人习惯反思等场景）／V3 ✓（"先归因而非先修补""减法在不确定下最优"为反直觉判断）
-- **来源文件**：让-雅克·卢梭《爱弥儿》Y.md
+- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
 - **蒸馏时间**：2026-12-18
