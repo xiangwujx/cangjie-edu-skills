@@ -23,11 +23,11 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## I — 方法论骨架 (Interpretation)
 
-"学习课程"（learning curriculum）指实践活动中自然展开的学习机会结构——从边缘任务到中心任务的参与轨迹；与之相对的是学校人为设计的"教学课程"（teaching curriculum），即按抽象知识点切片安排的课表。Lave与Wenger强调学习机会嵌入实践参与轨迹。将这一观点用于课程设计时，可增加真实任务、观察机会与逐步扩展的参与责任；但教学课程与学习课程可以互相支持，不必二选一。
+“学习课程”（learning curriculum）指实践活动中向学习者开放的学习机会结构及其参与轨迹；与之相对的是学校人为设计的"教学课程"（teaching curriculum），即按抽象知识点切片安排的课表。Lave与Wenger强调学习机会嵌入实践参与轨迹。将这一观点用于课程设计时，可增加真实任务、观察机会与逐步扩展的参与责任；但教学课程与学习课程可以互相支持，不必二选一。
 
 它对抗的是"把整体实践拆成孤立知识点、学完再拼起来"的假设。作者判断：学习轨迹是从边缘到中心的参与深化，而非知识量的线性叠加——因此课程设计应同时检查实践参与轨迹与必要的概念教学顺序；原著强调学习机会嵌入实践，不足以推出所有课程都应以实践流程取代知识结构。
 
-可迁移要点：设计实训、项目制学习、入职培养时，先还原真实工作的完整流程，再让学习者沿"边缘→中心"的任务轨迹推进。边界：对基础概念必须系统先行讲授的场景（数学、物理基础理论），学习课程并不完全适用，需要与教学课程互补。
+可迁移要点：设计实训、项目制学习、入职培养时，先还原真实工作的主要实践环节，再分析学习者可以进入哪些任务、关系与责任位置，并设计逐步扩展或调整的参与机会。边界：对基础概念必须系统先行讲授的场景（数学、物理基础理论），学习课程并不完全适用，需要与教学课程互补。
 
 ---
 
@@ -116,7 +116,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 相关 skills
 
-- composes-with: `cangjie-m155-legitimate-peripheral-participation`（学习轨迹即边缘到中心的参与）
+- composes-with: `cangjie-m155-legitimate-peripheral-participation`（学习轨迹关注参与机会与责任变化，不预设单一中心化路径）
 - composes-with: `cangjie-m155-community-of-practice`（学习课程在共同体实践中展开）
 - composes-with: `cangjie-m155-situated-learning-lens`（共同的情境本位立场）
 - composes-with: `cangjie-m155-apprenticeship-five-steps`（五步法落实学习轨迹）
