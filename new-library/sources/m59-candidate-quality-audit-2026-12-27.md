@@ -757,3 +757,46 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 - README与当前状态包含最新章节缺口和证据纠偏。
 
 该轮仅为结构、文件数、ID和索引一致性检查，不代表方法内容最终验收。
+
+
+## 15项候选Skill内容初验（2026-12-27；非最终验收）
+
+### 一、文件与索引完整性
+
+重新读取new-library/skills/m59目录全部文件，并与new-library/SKILL-INDEX.md逐项核对：15个文件、15个唯一ID；全部包含R/I/A1/A2/E/B六段和“原著依据与证据边界”；全部状态仍为draft。该结果仅验证工作稿结构、唯一性和索引，不等于内容通过。旧版生产目录skills/中的m59仍是7项旧Skill；本轮15项候选属于new-library工作集，两套目录不得混算或互相替代。
+
+### 二、按可得作者原始文本进行的内容初验
+
+| 序号 | Skill ID | 可得原始文本支持 | 2012目标书映射 | 初验结论 |
+|---:|---|---|---|---|
+| 1 | merrill-problem-centered-whole-task-design | Merrill 2002、2007；2012第1章 | 第1章有直接文本 | 范围基本成立；任务规格字段有作者原文支持 |
+| 2 | merrill-task-progression-complexity-design | Merrill 2002、2007 | 尚无第14章正文 | 递进规则有早期作者原文支持；不得声称覆盖2012第14章 |
+| 3 | merrill-prior-experience-activation | Merrill 2002、2009、2007；2012第1章及第2章p.50片段 | 第1章完整、第2章间断片段 | 范围基本成立；第2章只可引用p.50片段 |
+| 4 | merrill-demonstration-outcome-alignment | Merrill 2002、2007、2009；2012第1章及第2章p.39片段 | 第1章完整、第2章间断片段 | 内容基本成立；须严格区分Table 6表征与Table 7事件配置 |
+| 5 | merrill-application-feedback-coaching-fade | Merrill 2002、2007、2009；2012第1章及第2章p.39片段 | 第1章完整、第2章间断片段 | 内容基本成立；Ask回忆与Do应用边界清楚 |
+| 6 | merrill-integration-transfer-public-performance | Merrill 2002、2007、Merrill & Gilbert 2008、2009 | 尚无2012第2章及整合章节连续正文 | 作者早期文本支持；2012映射待核验 |
+| 7 | merrill-pebble-in-pond-content-first-design | Merrill 2002、2005、2007 | 尚无第11–19章正文 | 早期设计层级有支持；功能原型、最终化、评价和e3 ID Checklist均未覆盖完整 |
+| 8 | merrill-component-knowledge-skill-analysis | Merrill 2007、2009 | 尚无第15章正文 | 成分分析基本成立；WhatHappens访谈和组件技能检查表缺口仍在 |
+| 9 | merrill-e3-course-critique-audit | Merrill 2009及2012第1章 | 第1章有直接文本；第10章正文未取得 | 既有课程审查职责清楚；探索性未验证评分公式必须保留警示 |
+| 10 | merrill-structured-peer-interaction | Merrill & Gilbert 2008、Merrill 2009及2012第1章 | 第1章有有限直接文本；第16章正文未取得 | 作为可选增强策略成立；不能写成任务中心教学的必需环节 |
+| 11 | merrill-multimedia-instructional-fit | Merrill 2002、2009及2012第1章、第2章p.39片段 | 第1章完整、第2章间断片段 | 内容基本成立；Clark/Mayer媒体规则须保留外部来源归属 |
+| 12 | merrill-problem-centered-component-in-context-sequence | Merrill 2007、2009 | 尚无2012第7章正文 | 教学循环有作者文本支持；不得冒充2012第7章完整程序 |
+| 13 | merrill-tell-show-ask-do-instructional-interactions | Merrill 2007、2009 | 尚无2012第4章正文 | 事件映射基本成立；须继续核验2012第4–6章的术语与顺序 |
+| 14 | merrill-complex-task-performance-scaling-assessment | Merrill 2006 | 尚无2012第18章正文 | 三种表现分级方案有作者原文支持；不是课程原型形成性评价 |
+| 15 | merrill-structural-framework-design | Merrill 2009及2012第2章p.39片段 | 第2章间断片段；第8章正文未取得 | 结构—指导—教练—反思链有支持；第8章专属方法仍待核验 |
+
+### 三、内容职责与重叠初验
+
+- 任务规格、任务复杂度递进、成分分析、整体任务—成分教学序列、Pebble宏观设计层级职责可区分；当前边界写法基本合理，但需用2012第12–17章正文复核。
+- Tell/Show/Ask/Do总映射与示范质量、应用反馈/教练渐退分别承担不同层次；存在交叉，但目前边界可保留。必须继续坚持information-about与parts-of没有独立Show/Do这一表格边界。
+- 结构框架与同伴互动是可选增强策略，不能写成每个任务中心课程都必须具备。
+- 复杂任务表现分级评估、既有课程E3审查、功能原型形成性评价是三个不同评价对象；现有Skill仅覆盖前两类，不能代替第18章设计阶段评价。
+- 整合中的公开展示/同伴批评与结构化同伴互动存在交叉；应分别保留“学习者整合活动”与“设计者组织的互动策略”两个对象，避免把同伴互动误写成整合原则的必要条件。
+
+### 四、尚未覆盖的高优先级原著方法
+
+15项候选尚不能证明覆盖：第6章Doid/Doex及整题问题解决事件处方；第12章功能原型形成；第13章问题原型构建；第15章WhatHappens组件访谈/组件技能检查表；第17章功能原型最终化；第18章教学产品形成性评价与设计修订；第19章e3 ID Checklist具体条目；附录PowerPoint评价能力工具。第14、16章虽有早期作者文本支持，仍缺2012目标书原章程序。第20–22章主要是理论支持、研究证据与未来议程，不预设必须蒸馏成Skill。
+
+### 五、阶段结论
+
+15项候选的可得作者原始文本内容初验大体可保留为工作稿，但全部仍为draft，不能通过最终验收。主要阻断项是2012目标书第6章和第12–19章连续正文缺失，以及若干设计方法单元未进入候选集。不得以本初验代替原著核验，不得把2012年章节标题、Google Books索引、2014书评或2019案例当作原文方法步骤。
