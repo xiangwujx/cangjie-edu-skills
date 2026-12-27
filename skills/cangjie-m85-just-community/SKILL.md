@@ -15,7 +15,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 公正团体学校的核心是以参与式治理和共同体生活促进道德发展。以下方法依据柯尔伯格及合作者的独立原始报告整理，不作为《道德教育的哲学》卷一逐字引文。
 
-— 主要来源：Kohlberg et al., The Just Community School: The Theory and the Cambridge Cluster School Experiment (1975, ERIC ED223511)。
+— 主要来源：Kohlberg, “Moral Education for a Society in Moral Transition” (1975, pp.46–54)；Kohlberg et al., *The Just Community School: The Theory and the Cambridge Cluster School Experiment* (1975, ERIC ED223511)。
 
 ---
 
@@ -31,7 +31,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 1975年原始实践材料
 
 ### 案例 1：剑桥集群学校公正团体实验（以1975年原始报告为依据）
 - **问题**：课堂两难讨论提升了判断，但学生行为未必改善，如何给判断一个行动出口？
@@ -90,7 +90,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 ### 不要在以下情况使用此 skill
 
-- 规模过大、参与必然稀释的场合。
+- 规模远超原始小型学校案例、无法保证成员真实参与的场合；这是基于案例规模提出的适用性警示，不是作者验证过的规模定律。
 - 权力结构不愿真实分享——会沦为"教师操控的假民主"。
 - 只需一次性裁决、不需要制度建设的短期场景。
 
@@ -99,10 +99,10 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 - 把公正团体简化为"多搞活动、多设学生干部"，变成活动主义；真正难点在氛围是否真公正（本 Skill 的实践风险提示，非原始报告引文）。
 - 把讨论/制度当终点，忽略判断与行为的分离。
 
-### 作者的盲点 / 时代局限
+### 证据局限与适用边界
 
 - 不把单一学校的初步实践当作普遍有效模型；原作者当时承认成功证据主要是轶事，复制前须重新评估制度条件与参与质量。
-- 规模限制难以推广；氛围建设是长期慢变量，短期效果难测。
+- 原始案例为小型学校，向大规模组织迁移需要重新验证；氛围建设是长期过程，短期变化不能直接当作稳定效果。
 
 ### 容易混淆的邻近方法论
 
