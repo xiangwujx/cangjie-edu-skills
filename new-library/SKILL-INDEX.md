@@ -542,3 +542,32 @@ Bloomsbury Academic，英语第三版，2022年；精装ISBN 9781350145542，平
 - 当前状态：`sources/m101-current-status-2026-12-27.md`
 - 最终验收：`sources/m101-final-acceptance-2026-12-27.md`
 
+
+## m102 — Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique* (revised ed., 2000)
+
+1996年初版，2000年修订版，*Class, Codes and Control*系列第5卷。建议中文题名《教育、象征控制与认同：理论、研究与批判》。本书11章，涵盖教学符码、教育装置、知识重构、官方教学身份、知识与知者、研究描述语言、社会语言学、横向/纵向话语和访谈。
+
+**当前状态：内部逻辑验收完成（部分来源已核、部分来源受限）。** 新库建立13项Skill，7项accepted、6项provisional_source_limited。2000年修订版出版社预览提供目录和导论连续文本；另以1975、1977、1981、1990、1999年作者原始文本核对相关概念。2000年全书章节连续正文未完整取得，不宣称全书全文核验。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | classification-audit.md | 类别边界与权力关系 | accepted |
+| 2 | framing-audit.md | 教学沟通控制权 | accepted |
+| 3 | code-positioning-analysis.md | 意义、实现形式、情境及语码定位 | accepted |
+| 4 | visible-invisible-pedagogy-analysis.md | 可见/不可见教学模态 | accepted |
+| 5 | pedagogic-device-analysis.md | 教育装置三组规则 | provisional_source_limited |
+| 6 | horizontal-vertical-discourse-analysis.md | 横向/纵向话语及知识结构 | accepted |
+| 7 | pedagogic-rights-assessment.md | 提升、包容、参与三项权利 | accepted |
+| 8 | pedagogic-recontextualization-analysis.md | 教学知识重构 | provisional_source_limited |
+| 9 | official-pedagogic-identity-analysis.md | 官方教学身份与地方身份 | provisional_source_limited |
+| 10 | knowledge-knower-dislocation-analysis.md | 知识与知者关系 | provisional_source_limited |
+| 11 | research-language-description.md | 理论概念与经验描述语言 | provisional_source_limited |
+| 12 | explicit-implicit-tacit-relations.md | 显性、隐性、默会教学关系 | provisional_source_limited |
+| 13 | school-mythological-discourse-audit.md | 学校共同身份叙事与等级遮蔽 | accepted |
+
+- 来源审计：`sources/m102-bernstein-pedagogy-symbolic-control-source-audit-2026-12-27.md`
+- 旧Skill审计：`sources/m102-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m102-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m102-current-status-2026-12-27.md`
+- 最终验收：`sources/m102-final-acceptance-2026-12-27.md`
+
