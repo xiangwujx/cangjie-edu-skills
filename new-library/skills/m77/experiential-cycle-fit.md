@@ -2,8 +2,8 @@
 id: illeris2007-experiential-cycle-fit
 name: 经验学习循环适配审查
 skill_type: learning-design
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
 ---
 # R — Role
