@@ -145,3 +145,11 @@ Cook (2019)论文Table 8将第六阶段概括为识别数据来源、开展形�
 
 
 本轮还确认2012年书的两种E3清单用途不同：e3 Course Critique Checklist用于评价既有教学产品；e3 ID Checklist与Pebble设计模型配套，用于指导新教学产品设计。前者暂由 `e3-course-critique-audit` 承担，后者的具体条目待第19章正文核验，不能默认二者相同或合并。
+
+
+
+## 11. 第19章检查表的阶段性归属判断
+
+本轮重新核对Utah State University Digital Commons、Wiley出版社和Google Books的正式书目说明，确认e3 ID Checklist与Pebble设计模型配套，用于指导新教学产品设计与开发；e3 Course Critique Checklist用于评价既有教学产品。两者不能合并。
+
+暂定将e3 ID Checklist作为 `pebble-in-pond-content-first-design` 内的设计质量控制/验收层，不新增独立Skill。该判断仅依据官方说明对工具用途的描述；第19章正文及检查表条目尚未取得，具体检查维度、顺序、评分和判定规则均未知。取得正文后再复核是否需要独立Skill。
