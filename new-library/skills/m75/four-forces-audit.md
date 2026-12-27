@@ -2,8 +2,8 @@
 id: lengrand1970-four-forces-audit
 name: 终身教育变革力量审查
 skill_type: systems-analysis
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
