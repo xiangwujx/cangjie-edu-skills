@@ -446,3 +446,28 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m97-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m97-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m97-final-acceptance-2026-12-27.md`
+
+
+## m98 — André Giordan, *Apprendre!* (1998)
+
+原著语言：法语。Belin 1998年首版，254页，ISBN 978-2-7011-2456-8。2016年第二版单独记录；2015年中文译本《学习的本质》不能替代法文原著核验。
+
+**当前状态：内部逻辑验收完成（来源受限）。** 共8项Skill，7项accepted、1项provisional_source_limited；8项均完成R/I/A1/A2/E/B、claim_status、source_book_role、internal_review、quality_checks、输入输出、停止条件和职责交接复核。作者官网一手理论论文支持前七项核心理论，但该论文明确只部分描述变构模型；模型研究尝试始于1987年、1988年后继续阐明，1998年《Apprendre!》不是模型创立文本。questioning-culture-development目前主要由书目、目录与出版者简介支持，故保留来源受限状态。1998年法文全书连续正文未取得，不宣称完成全书原文核验。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | allosteric-learning-model.md | 变构学习模型 | accepted |
+| 2 | conception-system-diagnosis.md | 学习者先有概念系统诊断 | accepted |
+| 3 | relevant-disequilibrium-and-confrontation-design.md | 相关认知失衡与真实对峙设计 | accepted |
+| 4 | meaning-making-through-questioning.md | 以问题驱动意义生成 | accepted |
+| 5 | knowledge-mobilization-and-operationalization.md | 知识动员与操作性检验 | accepted |
+| 6 | didactic-environment-design.md | 变构学习的教学环境设计 | accepted |
+| 7 | epistemic-reflection-and-metacognition.md | 认识活动反思与元认知 | accepted |
+| 8 | questioning-culture-development.md | 质疑文化建设 | provisional_source_limited |
+
+- 来源审计：`sources/m98-giordan-apprendre-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m98-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m98-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m98-current-status-2026-12-27.md`
+- 最终验收：`sources/m98-final-acceptance-2026-12-27.md`
+
