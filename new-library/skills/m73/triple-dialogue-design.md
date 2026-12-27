@@ -2,8 +2,8 @@
 id: sato2000-triple-dialogue-design
 name: 与对象、他人与自身的多向学习设计
 skill_type: design
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
