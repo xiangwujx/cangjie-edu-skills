@@ -2,7 +2,8 @@
 name: cangjie-m152-lantern-spotlight-modes
 description: |
   当你要决定此刻该"广泛探索、不设焦点"还是"聚焦目标、收敛执行"，或担心过早用目标/训练收窄了孩子或团队的探索时使用。语言信号：「先发散还是先聚焦」「孩子走神是不是坏事」「护灯笼还是聚光灯」「练得太早会不会扼杀创造力」。适用于育儿教育、创意工作、学习新领域、团队创新管理；不适用于需立即聚焦交付的紧急任务。英文触发：lantern consciousness / spotlight attention / divergent vs convergent / exploration mode / open attention.
-source_book: 《宝宝也是哲学家》 艾莉森・高普尼克
+source_book: 《宝宝也是哲学家》 Alison Gopnik
+source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: Who Am I? 章「灯笼意识／聚光灯意识」；2.2 立论第4条；3.1 双意识模型；6.3 金句3/4经书评逐字核验；3.3 刻意切换双模式；7.5 误读二
 tags: [attention, lantern, spotlight, exploration, creative-work]
 related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-possible-worlds-simulation, cangjie-m152-theory-theory-lens]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-p
 
 # 灯笼／聚光灯双模式：该发散时别急着收敛
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
 > 「从童年的灯笼意识……到成人普通注意的聚光灯意识。」「你鲜明地觉察着一切，却没有任何特定焦点。」【原文·金句3/4，经书评逐字核验】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-p
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著中的研究、作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。心理学实验、哲学解释和教育应用不可混写为同一层级证据；解析文本中的编号不是原著表号。
 
 ### 案例 1："婴儿如佛，小房间里的旅行者"（Who Am I? 章，金句2）
 - **问题**：如何形容婴儿那种无焦点的觉察状态？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-p
 - 需要长期稳定执行的流程性工作。
 - 把"灯笼"当成放任不管、无目标无反馈的借口。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 过早用目标与训练收窄注意，关掉探索算法开关。
 - 把"灯笼优于聚光灯"当成结论——实为误读（7.5 误读二）。
 - 把意象类比当机制证明（现象学类比多于机制证据）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 灯笼／聚光灯的现象学类比多于机制证明。
 - "婴儿更像迷幻态"是联想非测量；神经机制着墨少（7.1、7.4）。
@@ -119,6 +124,6 @@ related_skills: [cangjie-m152-exploration-exploitation-childhood, cangjie-m152-p
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Who Am I? 章、2.2、3.1、6.3金句3/4、3.3、7.5 多处锚定）／V2 ✓（可外推到创意工作、学习新领域、团队创新等书中明说的场景）／V3 ✓（"走神可能是灯笼在工作、双模式无高下"为反直觉判断）
+- **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
 - **来源文件**：艾莉森・高普尼克《宝宝也是哲学家》.md（按解析文本；金句3/4经书评逐字核验）
 - **蒸馏时间**：2026-12-18
