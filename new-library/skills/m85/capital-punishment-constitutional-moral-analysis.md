@@ -5,7 +5,9 @@ source_chapter: Chapter 7, Capital Punishment, Moral Development, and the Consti
 authors: Lawrence Kohlberg and Donald Elfenbein
 original_publication: "The Development of Moral Judgments Concerning Capital Punishment", American Journal of Orthopsychiatry 45(4) (1975), pp. 614–640
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_original_article_metadata_and_abstract
 ---
 
