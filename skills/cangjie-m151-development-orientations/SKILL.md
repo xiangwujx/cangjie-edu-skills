@@ -2,7 +2,8 @@
 name: cangjie-m151-development-orientations
 description: |
   当你要判断一个课程/培训/制度该"目标先行、程序可控"还是"理解优先、协商生成"，或纠结"该不该把标准定死、给执行者多大空间"时使用。语言信号：「目标先定还是边做边定」「要不要统一标准」「教师是执行者还是作者」「可控和有意义怎么兼顾」。适用于课程开发、教材编写、教研制度设计、项目管理；不适用于纯执行事务或紧急安全规程（后者须忠实）。英文触发：technical vs nontechnical orientation / target-first / negotiated curriculum / teacher as author.
-source_book: 《课程：基础、原理和问题》 艾伦·奥恩斯坦、弗朗西斯·亨金斯
+source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
+source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第七章「课程开发」技术—科学 vs 非技术—艺术两取向；第三节 M3 模型与操作化；表2-1 论8；表6-2 J7；表4-2 取向对照
 tags: [development, orientation, technical, nontechnical, decision]
 related_skills: [cangjie-m151-implementation-orientations, cangjie-m151-four-foundations-inquiry, cangjie-m151-assessment-alignment]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m151-implementation-orientations, cangjie-m151-four-fou
 
 # 开发两取向：在"可控"与"有意义"之间做自觉选择
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮原著核验以Pearson第七版 *Curriculum: Foundations, Principles, and Issues*（2016/2017）正式目录为章节参照；中文第五版《课程：基础、原理和问题》（江苏教育出版社，2013）为辅助版本，二者逐章对应关系尚未独立核对。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作作者逐字引文。解析文本中的“第X节”“表X”“M1—M4”“J1—J9”等内部编号不是原著章节或原著表号。
 
 > 「技术取向让课程可控，艺术取向让课程有意义。」「问'目标是谁定的、程序能否被修改、教师是执行者还是作者'；答案落在哪一端，就属哪种取向。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m151-implementation-orientations, cangjie-m151-four-fou
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著研究、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表号、模型编号和迁移案例不得冒充原著原表或原著实证案例。
 
 ### 案例 1：教材编写的取向分野（表3-2）
 - **问题**：教材编写该目标先行还是理解先行？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m151-implementation-orientations, cangjie-m151-four-fou
 - 纯事务性执行，无内容开发决策。
 - 已由上级锁定取向且不可协商时。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把两取向读成"对错"，绝对化任一方丢掉另一半。
 - 折中成拼盘——无立场拼接两取向。
 - 二元简化，忽略连续谱上的配比。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 作者明言教材"给菜单不给点菜法"；本 skill 的适用条件是分析者补足的【转述·推断】。
 - 第九节仍留"两取向能否并存"未答。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m151-implementation-orientations, cangjie-m151-four-fou
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第七章、M3、表4-2、表6-2 J7、表6-3 多处锚定）／V2 ✓（可外推到教研制度、项目管理等书中未明说场景）／V3 ✓（"取向无对错、是取舍"为反直觉判断）
-- **来源文件**：艾伦·奥恩斯坦《课程：基础、原理和问题》LY.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对Pearson第七版书目信息、作者及正式目录，确认当前章节锚点与目录主题基本对应；尚未取得可逐页复核的完整原著正文或LY.md，具体段落与页码待核）；V2 未独立测试（尚无真实课程设计输入、执行记录、实施反馈与复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Allan C. Ornstein & Francis P. Hunkins, *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017.
+- **中文版本**：《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译；中英文版次对应关系尚未逐章核验。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；表号、J编号、模型名称均按解析文本内部编号处理。
 - **蒸馏时间**：2026-12-18
