@@ -86,3 +86,14 @@ Relevant pages:
 - Chapter 19: https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82903&itemId=0470900407
 
 Decision: do not attempt to bypass Wiley access controls. If a legitimate instructor account or library subscription is available to the user, the companion materials may be requested through that route. Until obtained, keep all relevant chapters marked unverified.
+
+
+## Final disposition — 2026-12-27
+
+The chapter matrix above remains the historical record of direct 2012 target-book text coverage. Its chapter-gap findings are not erased.
+
+Under the user's revised completion criterion, m59 was closed after the 15 existing Skills were made internally coherent and their input/output contracts, responsibilities, handoffs, stopping conditions and index entries were checked. All 15 Skills are now marked accepted with:
+- acceptance_scope: internal_coherence_only
+- source_coverage: partial_2012_target_text
+
+This acceptance does not claim that Chapters 3–22 were read or validated. No further attempt will be made to pursue currently unavailable chapter text. The final acceptance record is m59-final-acceptance-2026-12-27.md. The next book is m60, the 2014 second edition of The Cambridge Handbook of the Learning Sciences.
