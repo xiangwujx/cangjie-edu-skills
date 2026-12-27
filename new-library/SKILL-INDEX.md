@@ -808,3 +808,25 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m112-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m112-current-status-2026-12-27.md
 - 阶段验收：sources/m112-final-acceptance-2026-12-27.md
+
+
+## m113 — Ralph W. Tyler, *Basic Principles of Curriculum and Instruction* (1949)
+
+**当前状态：来源受限；7项Skill依据原著节录、章节结构和学术资料重建。** 目标版本为1949年英语原著，128页。已取得原文节录pp.1–7、16–19、25–33；引言四问和第一章部分内容可直接核对，第二至第四章全文未取得。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [four-question-curriculum-rationale.md](skills/m113/four-question-curriculum-rationale.md) | 四问课程原理 |
+| 2 | [objective-source-analysis.md](skills/m113/objective-source-analysis.md) | 教育目标来源审查 |
+| 3 | [objective-philosophy-psychology-screen.md](skills/m113/objective-philosophy-psychology-screen.md) | 目标双重筛选 |
+| 4 | [behavior-content-objective-formulation.md](skills/m113/behavior-content-objective-formulation.md) | 行为与内容双维目标 |
+| 5 | [learning-experience-selection.md](skills/m113/learning-experience-selection.md) | 学习经验选择 |
+| 6 | [experience-organization-three-principles.md](skills/m113/experience-organization-three-principles.md) | 经验组织三原则 |
+| 7 | [curriculum-evaluation-and-revision.md](skills/m113/curriculum-evaluation-and-revision.md) | 课程评价与修订 |
+
+- 来源审计：sources/m113-tyler-1949-source-audit-2026-12-27.md
+- 旧候选审计：sources/m113-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m113-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m113-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m113-current-status-2026-12-27.md
+- 阶段验收：sources/m113-final-acceptance-2026-12-27.md
