@@ -4,7 +4,7 @@ description: |
   当同样的教学行为对不同学生效果迥异、课堂气氛影响学习，或你想诊断"是不是场域不对"时使用。语言信号：「同一招对不同人效果不同」「课堂气氛」「学生发展到哪个阶段」「文化差异」「氛围不对」。适用于差异化教学、课堂气氛经营、跨文化/多元辅导、判断教学行为的适配性；不适用于把结构性不公平简单归因为个体差异的场合（须警惕个体化）。英文触发：developmental level / classroom climate / social emotional climate / cultural position / differential teaching。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第六章（原理六）；第二节原理六分条；第六节具名对手（社会文化批评）；第七节模型对读与核心概念表；第五节论点
+source_chapter: 第六章（原理六；章首页153，原理讨论与策略部分153—187）；第二节原理六分条；第六节社会文化批评（解析者扩展，不是原著章节）；第五节论点与第七节模型对读（蒸馏材料）
 tags: [developmental-level, classroom-climate, social-emotional, cultural-position, differentiation]
 related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 > 「学生的发展水平与课程的社会、情感、智力气氛相互作用，共同影响学习：同一教学行为对不同发展水平、不同文化位置的学生意义不同。」【转述·推断】
 
-— 据解析文本「第二节 原理六」与「第六节 具名对手·社会文化批评」【转述·推断】，锚点：第六章、核心概念表、第六节社会文化批评、第七节迁移模型表
+— 原著定位：Introduction, p. 6（原理六总述）；Chapter 6, pp. 153–187。文化位置与社会文化批评属于本Skill的扩展分析，不是原理六原始变量。中文句为转述，不作原著逐字引文。
 
 ---
 
