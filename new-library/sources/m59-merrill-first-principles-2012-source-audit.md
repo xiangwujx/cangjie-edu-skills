@@ -871,3 +871,10 @@ Wiley Instructor Companion Site的目录确认：
 - Merrill (2002), *First Principles of Instruction*, ETR&D 50(3), pp.43–59，作者官网PDF：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplesbymerrill.pdf>
 - Wiley Instructor Companion Site，第20章：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82904&itemId=0470900407>
 - Wiley Instructor Companion Site，第21章：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82905&itemId=0470900407>
+
+
+
+
+## 4AK. 第22章未来展望：仅有目录信息
+
+第22章起始页437，目录标题为 *First Principles of Instruction and the Future*。目前没有取得正文或可验证的章节摘要。不能仅凭标题推断作者提出了何种未来研究议程、理论修订方向或具体操作程序。暂不新增Skill；待正文取得后，只有出现可迁移的研究设计、理论检验或设计原则修订程序时才评估是否蒸馏。若章节主要为展望性讨论，则作为理论背景记录，不强行转成Skill。
