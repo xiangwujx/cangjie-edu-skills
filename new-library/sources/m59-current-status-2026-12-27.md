@@ -997,3 +997,40 @@ Google Books目标书记录的“Selected pages / Common terms and phrases”返
 ## 2026-12-27续审：第4章事件映射与第5章策略组合职责拆分
 
 进一步复核发现，`tell-show-ask-do-instructional-interactions.md`原有“规定教学事件包”步骤已包含事件衔接、指导、反馈/教练及整体任务应用，越过事件映射层，部分侵入Chapter 5的教学策略组合职责。已修订为只负责五类成分与Tell/Show/Ask/Do事件适用性映射；Show和Do的实施细节分别交给示范与应用Skill；完整Instructional Strategy组合及Problem Solving Strategy整合不在该Skill内。Chapter 5/6缺口因此更加明确。提交：5fb0819e689b17c36b6a1e4c1227748f7ec52d70。
+
+
+## 2026-12-27续审：全书章节覆盖矩阵与Skill交接契约
+
+新增两份系统审计文件：
+- `m59-22-chapter-coverage-matrix-2026-12-27.md`：逐章列出2012年22章、现有15项候选映射、直接正文证据状态和缺口。
+- `m59-skill-handoff-contracts-2026-12-27.md`：明确15项Skill各自负责内容、输入、输出和禁止重复的范围。
+
+覆盖矩阵结论：当前15项候选只是部分Skill系统，不能视为全书蒸馏完成。除Chapter 5/6外，Chapter 12、13、17、18、19也存在潜在独立程序覆盖缺口；Chapter 20–22需先判断其属于研究证据/理论展望材料，未必应转化为可执行Skill。不得为了凑齐章节提前增加Skill。
+
+## 2026-12-27续审：进一步职责去重与上游/下游输入约束
+
+新增并复验以下修订：
+- problem-centered-component-in-context-sequence：改为接收已完成的整体任务规格、任务递进序列和成分分析结果，只负责跨任务安排成分教学时序，不再自行收集/排序任务或重新分析成分。提交：1c9adfc6b9ec38f171bedaa619636dd3e49165cc。
+- task-progression-complexity-design：改为接收整体任务设计Skill的任务规格，不再重复定义目标任务。提交：76bb3f8e23848684917e072d6c99c99750e72d90。
+- component-knowledge-skill-analysis：改为接收整体任务规格和任务序列；示范Skill负责具体示范脚本，本Skill只输出示范需求。提交：7c4d1342f61fedc5deccaa71606760c554944673、e878348936d00124dea77486ceda6da14371a2d0、3a0a30ac05f2324bb5ac6bfb1c3309ec3fd1e197。
+- demonstration-outcome-alignment：媒体实现与注意竞争审查交由多媒体Skill。提交：9d36b77da0f5c74a28030ce5f95946e6f13c1fe4。
+- structured-peer-interaction：改为接收已设计的任务序列；先备经验内容由激活Skill、示范质量由示范Skill、个人应用目标由整体任务/应用Skill、整合目标由知识整合Skill确定。提交：68e8f9103f8137a7a5848625d35db7c7401ba78f。
+- tell-show-ask-do-instructional-interactions：仅负责事件适用性映射，不负责完整教学策略组合。提交：5fb0819e689b17c36b6a1e4c1227748f7ec52d70。
+- e3-course-critique-audit：parts-of版本沿革集中维护在互动事件Skill和来源审计，课程审查Skill只记录本次采用的版本。提交：3bfbd234f86dc7230f1e11de3787a1c9c992f433。
+
+## 2026-12-27续审：原著获取路径复核
+
+CiNii Books目标书记录（NCID BB26893809，ISBN 9780470900406）目前列出两处日本大学馆藏：
+- Tokai University Library Central，索书号 375.1||M 02871975；
+- Ritsumeikan University Main Library，馆藏号 21000582693。
+CiNii页面提供各馆OPAC入口，但本轮OPAC目标链接无法通过当前网页读取路径打开，无法确认实时可借状态。东京公共图书馆是否另有馆藏未确认；可通过东京都立图书馆统合检索进一步查找。CiNii的页数记录为xxii, 494 p.，Wiley页面为528 pages；同一ISBN 9780470900406，暂不追查这一目录计页差异，除非后续发现章节内容或结构不一致。
+
+Google Books显示2012年书目有预览入口，但部分记录明确标注“No preview available”；当前无法读取Chapter 3–22正文。不得以索引词条、目录、二手书评替代正文。
+
+## 当前审计进度
+
+- 15项候选已完成职责去重和输入/输出边界收紧，但仍全部draft。
+- 全书22章覆盖矩阵和15项Skill交接契约已写入GitHub。
+- 15项文件的R/I/A1/A2/E/B、产出、停止条件、证据边界已通过结构复验。
+- 原著直接覆盖仍为：Chapter 1完整公开摘录；Chapter 2作者提供的p.39、p.50间断页及概念图；Chapter 3–22无连续正文。
+- m59未完成，不进入m60。
