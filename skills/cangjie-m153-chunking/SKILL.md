@@ -2,7 +2,8 @@
 name: cangjie-m153-chunking
 description: |
   当你面对大量零散知识点记不住、一做题就发懵，或想解释"高手为什么一眼就看出来"时使用。语言信号：「记不住」「一综合题就懵」「知识点太碎」「高手怎么一眼就会」「怎么把步骤练成自动化」。适用于备考、技能训练、专业知识体系搭建与教学；不适用于只有孤立事实、并无流程结构的纯记忆清单。英文触发：chunking / working memory / expert novice difference / automate steps / deliberate practice。
-source_book: 《学习之道》 芭芭拉·奥克利
+source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
+source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第4章「组块构建与避免能力错觉」；第7章「搭建组块对抗发懵」；1.2立论二（组块论）；4.2「组块」；七.1论点三
 tags: [chunking, working-memory, expertise, automation, practice]
 related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-switch, cangjie-m153-metaphor-hook, cangjie-m153-sleep-consolidation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-swi
 
 # 组块构建：把零散知识打包成"一槽调出一个系统"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
 > 「口默念而心得解——组块来自反复练习，不来自反复阅读。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-swi
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**作者的个人经历、原著举例、相关研究与本Skill构造的练习示例必须分别标明。方法归纳、流行学习技巧与原著的具体论证不能混写；若案例来自解析文本而非原著，须明确标出。
 
 ### 案例 1：一元二次方程求根的组块化（4.2组块）
 - **问题**：求根流程步骤繁多，初学者每步都要想，占用大量工作记忆。
@@ -93,13 +98,13 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-swi
 - 尚无正确示范的高风险技能——错误自动化代价高。
 - 需要灵活创新的开放式任务——过度固化组块会抑制变通。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 用反复阅读代替反复练习——组块永远建不起来。
 - 忽略"背景"触发器——换情境即发懵。
 - 自动化巩固错误——组块搭建必须以正确示范与及时校正为前提。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 应用偏向数理与程序化知识，对人文、艺术、社会性学习的迁移力声明大于论证。
 - "4槽"是约数，个体差异与任务差异书中未细化。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-swi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章、第7章、1.2立论二、4.2组块、七.1论点三、7.2短句多处佐证）／V2 ✓（可外推到乐器、编程、运动、演讲等书中未逐一展开的技能训练）／V3 ✓（"组块来自练习不来自阅读""发懵是触发器失灵非不会"为反直觉判据）
-- **来源文件**：芭芭拉·奥克利《学习之道》.md
+- **验收状态**：V1 部分核对（已核对2014年英文原著书目信息、2016年中文译本目录及可查原著节选；当前尚未取得可逐页复核的完整英文原著/LY.md，具体引文与页码仍待核）；V2 未独立测试（尚无真实学习任务输入、执行记录和延迟测验）；V3 未系统检验（尚未完成反例、个体差异与失效条件测试）。
+- **原著底本**：Barbara A. Oakley, *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*, Tarcher/Penguin, 2014.
+- **中文版本**：《学习之道》，机械工业出版社，2016，教育无边界字幕组译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；中文译本章节与原著英文版的逐页对应仍待核。
 - **蒸馏时间**：2026-12-18
