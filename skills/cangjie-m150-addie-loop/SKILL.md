@@ -2,7 +2,8 @@
 name: cangjie-m150-addie-loop
 description: |
   当你规划一门课、一个培训项目或一次教学系统开发，需要一条从需求到评价的完整流程时使用。语言信号：「培训项目怎么从零规划」「教学设计流程是什么」「ADDIE 怎么落地」「先分析还是先做课件」。适用于企业培训、课程开发、教学系统开发的端到端规划；不适用于单点一次性备课、无法做需求评估的即兴场合，也不把流程当成刚性模板。英文触发：ADDIE / instructional systems design / ISD process / training program design / needs analysis.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 导论篇（教学设计的系统性质）；全流程篇（教学系统开发流程）；第3节全书思维模型；第5节本书专属五步可复用流程；核心立论⑥
 tags: [ADDIE, ISD, systems-design, needs-analysis, workflow]
 related_skills: [cangjie-m150-prerequisite-tree, cangjie-m150-nine-events-engine, cangjie-m150-formative-iteration, cangjie-m150-performance-objective]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-prerequisite-tree, cangjie-m150-nine-events-engine
 
 # ADDIE 系统流程：从"需求评估"到"总结性评价"的教学工程
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「教学开发从需求分析开始，经教学分析、学习者与情境分析、按五种学习结果编写性能目标、以九大教学事件组织教学、选配媒体方法、以形成性评价迭代修订，直至总结性评价。」【转述·推断】
 
@@ -28,7 +31,9 @@ ADDIE 是本书定型的教学系统开发正典流程：分析（需求评估�
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：军方 IPISD 规程的学术化（第1节背景、第4节概念表）
 - **问题**：二战与冷战把军事训练变成巨型教育产业，需要"可复制的教学设计程序"。
@@ -93,12 +98,12 @@ ADDIE 是本书定型的教学系统开发正典流程：分析（需求评估�
 - 单点一次性备课、即兴授课——全套 ISD 成本过高。
 - 开放课堂、探究式学习等难以预先设定目标的场景（需敏捷或建构式改造）。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 流程刚性：把 ADDIE 做成线性刚性流程，被敏捷（SAM）与建构主义批判（第3节批判具名对手）。
 - 先做内容后补目标——倒序设计破坏了"先分析后设计"的纪律。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 源自军事训练的效率逻辑，外推到开放课堂的合法性存疑（第3节最脆弱一环）。
 - 开发成本（系统性的代价）、动机情感维度薄弱（ARCS 补位）、创造性学习对层级分析免疫。
@@ -118,6 +123,8 @@ ADDIE 是本书定型的教学系统开发正典流程：分析（需求评估�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（导论篇、全流程篇、核心立论⑥、第3节递进闭环、第5节流程多处佐证）／V2 ✓（可外推到企业大学、慕课开发等书中明说场景）／V3 ✓（"先分析后设计、先形成性后总结性""教学从艺术变工艺"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
