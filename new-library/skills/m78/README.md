@@ -10,18 +10,35 @@
 
 ## 当前状态
 
-启动审计。英语原著连续正文未读取，source_coverage为bibliographic_and_partial_toc。
+正在扩展审计。原著身份、正式书目和三编十四章目录已确认；英语原著连续正文、中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。仅依据目录和出版社简介新增候选，不把目录标题伪装成已验证的方法步骤。
 
-## 七项旧候选
+## 旧候选重分类
 
-- caring-relation：关怀关系审查
-- concept-rebuttal：概念区分、反例与外推审查
-- home-conditions-audit：家庭与照护条件审查
-- inversion-method：从家庭经验出发的政策论证
-- needs-distinction：表达需要与推断需要辨析
-- place-lens：处所、家与归属分析
-- relational-self：关系性自我分析
+- caring-relation：保留为书籍专属关系判断Skill，需避免机械四环节化。
+- needs-distinction：保留为书籍专属需要定义权判断Skill，纳入风险、能力、信息差和权利保障。
+- home-conditions-audit：保留为本库制度条件审查工具；四条件不冒充作者固定量表。
+- inversion-method：保留为本库论证起点转换工具，与制度审查分工。
+- place-lens：保留为处所、归属和住房物质条件的双层分析。
+- relational-self：保留为关系性主体观分析，明确论证限度。
+- concept-rebuttal：移出m78专属序列，降为全库共享的概念澄清/反例/外推工具。
 
-## 审计重点
+## 新增候选（待正文证据确认）
 
-区分原著论点、关怀伦理学传统、译者表达、解析者模型和本库迁移；不得将家庭关系直接泛化为政策设计结论。
+- harm-care-proportionality：纠正措施的伤害比较与比例审查（第2、13章）。
+- embodied-care-context：身体处境与照护脆弱性分析（第6章）。
+- acceptability-and-inclusion：社会接纳与排斥机制分析（第9章）。
+- learning-to-care-development：关怀能力的学习与发展（第10章）。
+- caring-policy-development：关怀伦理转为公共政策的推理（第11章；可能并入inversion-method）。
+- education-for-care-and-life：教育如何准备家庭、职业和公民生活（第14章）。
+- attentive-love-practice暂并入caring-relation；homelessness-response暂并入place-lens，若正文证明具有独立决策功能再拆分。
+
+## 当前文件
+
+- 来源与书目核验：`../../sources/m78-noddings-starting-at-home-source-audit-2026-12-27.md`
+- 旧候选审计：`../../sources/m78-legacy-candidate-audit-2026-12-27.md`
+- 新增候选地图：`../../sources/m78-method-candidate-expansion-2026-12-27.md`
+- Skill职责交接：`../../sources/m78-skill-handoff-contracts-2026-12-27.md`
+
+## 数量规则
+
+Skill数量由独立决策功能决定，不设七项上限。若候选具有独立输入、判断逻辑、产出和停止条件则单列；重复则合并；证据不足则保留为待核验候选或通用工具，不虚构作者方法。
