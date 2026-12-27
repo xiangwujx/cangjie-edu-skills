@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_scope_and_internal_logic_only
 claim_status: author_case_themes_plus_analyst_operationalization
 tags: [saito-takashi, learning-methods, study-skills, adult-learning]
-related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-learning-output-loop]
+related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-mismatch-attribution, cangjie-m115-learning-output-loop]
 ---
 
 # 试配式学习：用小规模实验寻找有效方法
@@ -36,12 +36,12 @@ related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-l
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 选定一个具体学习目标。
-2. 2. 选择两种可行方法。
-3. 3. 为每种方法安排相近的任务和时间。
-4. 4. 记录理解、记忆、应用和投入情况。
-5. 5. 比较结果而非只比较感受。
-6. 6. 选择当前更有效的方法并定期复测。
+1. 选定一个具体学习目标。
+2. 选择两种可行方法。
+3. 为每种方法安排相近的任务和时间。
+4. 记录理解、记忆、应用和投入情况。
+5. 比较结果而非只比较感受。
+6. 选择当前更有效的方法并定期复测。
 
 **完成标准：** 能明确学习目标、所选方法、实际产出和复核依据。
 
