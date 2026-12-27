@@ -4,7 +4,7 @@ description: |
   当你要设计一个供人自由探索的学习环境/沙盒/课件，想让学习者像科学家一样先操作后概念、无需教师先讲规则就能发现规律时使用。语言信号：「让他自己探索」「做个沙盒」「试错能重来」「别一上来就讲规则」。适用于教育软件、模拟沙盒、课程环境设计、产品原型；不适用于需要系统传授既定结论或规则不可探索的场景。英文触发：microworld / sandbox learning / rule-explorable / exploration before instruction.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 微世界章【转述·推断：章题】；第2节F5微世界；第5节五步流程第二步·微世界三条件；第8节认知迁移体系表
+source_chapter: 原著锚点：第5章「Microworlds: Incubators for Knowledge」；第6章「Powerful Ideas in Mid-Size Bites」。规则可探索、错误可回退、观念可触摸三条件为本Skill设计检查表，不是原著固定三条件。
 tags: [microworld, sandbox, exploration, environment-design, learning-by-doing]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
 ---
@@ -23,9 +23,9 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, 
 
 ## I — 方法论骨架 (Interpretation)
 
-微世界是"自包含的、规则可探索的观念世界"。儿童在其中像科学家一样做数学——先操作、观察结果、形成假设，再调整，无需教师先讲授规则。派珀特把教师角色从"讲授者"改写为"环境设计者与对话者"：设计微世界、布置建造任务、主持讨论分享，都是高专业性的教师工作。
+Papert的微世界是围绕某些重要观念构造、可供学习者探索的环境。学习者可以通过操作、观察和修改形成理解；这不意味着所有规则都必须在教师讲授前由学生自行发现。教师仍可提供示范、提示、讨论和适时支架。
 
-它的三个硬条件构成了可检验的设计清单：**规则可探索**（有明确且可操作的规则，行为能被预测和检验）、**错误可回退**（试错成本低，失败不致命、可撤销）、**观念可触摸**（抽象观念在环境里有可感知的具身表征）。三者缺一，探索就会沦为乱玩或卡死。
+本Skill为微世界设计提出三项检查条件：规则可探索、错误可回退、观念可触摸。它们是从Papert思想中抽取的设计清单，不是原著明列的固定三条件；缺少某一项会增加探索失效风险，但不必然使活动沦为乱玩。
 
 它对抗的是"操练软件"——把计算机变成按部就班的练习题。微世界与沙盒、模拟是近亲，但更强调"观念的容器"：它存在的目的是让强大观念可及，而非单纯有趣。
 
