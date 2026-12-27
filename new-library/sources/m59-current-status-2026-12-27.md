@@ -1106,3 +1106,14 @@ CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central�
 ## 2026-12-27续审：整体任务四层结构页码复核
 
 重新检查Merrill 2002年ETR&D原文PDF，确认“problem—task—operation—action”四层表现结构出现在印刷p.46，不是p.45。已修正候选质量审计记录。该四层结构仍归属于2002年独立论文，不能因此记作2012年目标书Chapter 1正文的直接覆盖。
+
+
+## 2026-12-27续审：Merrill 2007b任务递进页码再校正
+
+重新逐页核对2007b作者PDF，确认完整worked-example任务要求位于期刊印刷pp.7–8，任务递进四步操作程序位于p.9。此前审计中出现pp.36–37/pp.10–11，是将作者个人网页的另一套页码或误映射混入期刊页码。已统一采用期刊PDF/ERIC页码：
+- task-progression Skill source_refs改为pp.7–9；
+- candidate-quality-audit与原著来源审计的worked-example引用改为pp.7–8；
+- 原著来源审计的任务递进规则改为pp.7–9；
+- 书目审计新增分页差异说明。
+
+提交：d6a9dc2714625c66092bc306385b258c7f491ca6、309a4a2ce638a114306cd2029852304b6c4a2f3e、b406dd73f4afabbc1ccd76185eb02d4bb11adc47、4a6ae973ae38d2bab05844d772ca77b5d36cb58a、a8166bdac09e32254be4f46602fec99a9d972e5a。
