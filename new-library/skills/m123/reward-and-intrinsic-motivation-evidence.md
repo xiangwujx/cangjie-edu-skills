@@ -2,7 +2,7 @@
 name: cangjie-m123-reward-and-intrinsic-motivation-evidence
 description: |
   需要判断奖励是否影响内在动机，或评价制度是否造成短期表现与长期兴趣之间的权衡时使用。
-source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do (1995); later meta-analysis by Deci, Koestner and Ryan (1999)
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995); later meta-analysis by Deci, Koestner and Ryan (1999)
 source_chapter: Chapter 2 — I'm Only in It for the Money: Early Experiments on Rewards and Alienation
 source_pages: "Chapter-level anchor; 1999 meta-analysis is later external evidence"
 source_coverage: 1995_book_bibliographic_record_and_toc_plus_later_published_research
@@ -20,7 +20,7 @@ related_skills: [cangjie-m123-controlling-informational-context-diagnosis, cangj
 
 第二章回顾Deci关于奖励与内在动机的早期实验，包括Soma拼图实验及其后续讨论。1999年Deci、Koestner和Ryan的奖励元分析发表于本书之后，属于后续研究，不能写成本书原文证据。
 
-原著定位：Chapter 2 — I'm Only in It for the Money: Early Experiments on Rewards and Alienation。1999年元分析作为外部补充来源。
+原著定位：Chapter 2 — I'm Only in It for the Money: Early Experiments on Rewards and Alienation。1999年元分析作为外部补充来源：Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. *Psychological Bulletin, 125*(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627。该元分析汇总128项研究，发现部分任务依存的预期奖励削弱自由选择后的内在动机；积极反馈在其分析中则呈正向作用。
 
 ## I — 方法论原则
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-m123-controlling-informational-context-diagnosis, cangj
 
 ## B — 边界与误用风险
 
-不能概括为“所有奖励都会破坏内在动机”；研究结果依任务、奖励方式和测量指标而变。
+不能概括为“所有奖励都会破坏内在动机”；研究结果依任务、奖励方式和测量指标而变。1999年元分析同时报告部分预期有形奖励的负向效应与积极反馈的正向效应，必须保留条件差异。
 
 - 1999年元分析晚于1995年原书，不得倒置时间归属。
 - 本Skill是证据审查工具，不是作者提出的奖励政策公式。
