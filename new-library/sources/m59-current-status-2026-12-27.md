@@ -1206,3 +1206,18 @@ handoff contract同步更新。全量复验15项候选：唯一ID 15/15、draft 
 ## 2026-12-27续审：Merrill 2009 E3量规表号交叉核验
 
 重新逐段核对Merrill 2009年作者原始论文。表格实际编号为：Table 1课程评价表、Table 2教学事件摘要、Table 3示范质量量规、Table 4应用质量量规。作者在使用程序第4步写出“Tables 4 and 5”，但紧接着的句子明确把示范对应Table 3、应用对应Table 4，属于原文内部表号误植。现有e3-course-critique-audit已正确使用Table 3和Table 4，无需修改。详情见m59-2009-e3-table-number-crosscheck-2026-12-27.md。此项是2009年独立作者文本核验，不增加2012年Chapter 10正文覆盖率。
+
+
+## 最终结项（2026-12-27，优先级高于此前阶段状态）
+
+按用户最新指令，m59不再追查当前无法取得的原著章节；以现有15项Skill的内部逻辑自洽、职责边界、输入输出和执行交接完整性作为结项标准。
+
+已完成内部逻辑修订，15项Skill全部由draft更新为accepted，并明确标记：
+- acceptance_scope: internal_coherence_only
+- source_coverage: partial_2012_target_text
+
+最新复验：15文件、15唯一ID、15 accepted、六段结构15/15、产出15/15、停止条件15/15、证据边界15/15、SKILL-INDEX对应15/15，异常0。
+
+2012年目标书直接可读范围仍为第1章pp.5–18和第2章p.39、p.50间断片段；第3–22章连续正文未取得。此限制保留，不影响本次按用户调整后的范围结项。不得将本次验收表述为22章原文覆盖完成。
+
+最终记录：m59-final-acceptance-2026-12-27.md。m59已结束，下一本进入m60《剑桥学习科学手册》第二版（2014），R. Keith Sawyer主编。
