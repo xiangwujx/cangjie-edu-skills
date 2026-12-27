@@ -943,3 +943,29 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m118-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m118-current-status-2026-12-27.md
 - 阶段验收：sources/m118-final-acceptance-2026-12-27.md
+
+
+## m119 — Grant Wiggins & Jay McTighe, *Understanding by Design* (Expanded 2nd ed., 2005)
+
+**当前状态：原文核验完成，解释边界保留。** 已取得2005年第二版完整英语正文副本，关键主张逐项定位；ASCD官方书目核对版本信息。正文副本由第三方托管，已在来源审计中注明。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [backward-design-three-stages.md](skills/m119/backward-design-three-stages.md) | 逆向设计三阶段 |
+| 2 | [big-idea-content-prioritization.md](skills/m119/big-idea-content-prioritization.md) | 大概念与内容优先级 |
+| 3 | [essential-question-design.md](skills/m119/essential-question-design.md) | 基本问题设计 |
+| 4 | [six-facets-understanding-evidence.md](skills/m119/six-facets-understanding-evidence.md) | 理解六侧面 |
+| 5 | [misunderstanding-anticipation-design.md](skills/m119/misunderstanding-anticipation-design.md) | 可预见误解设计 |
+| 6 | [whereto-learning-plan.md](skills/m119/whereto-learning-plan.md) | WHERETO学习计划 |
+| 7 | [grasps-performance-task-design.md](skills/m119/grasps-performance-task-design.md) | GRASPS表现任务 |
+| 8 | [assessment-evidence-validity.md](skills/m119/assessment-evidence-validity.md) | 评价证据效度 |
+| 9 | [ubd-design-standards-audit.md](skills/m119/ubd-design-standards-audit.md) | UbD设计标准审查 |
+| 10 | [iterative-design-entry-points.md](skills/m119/iterative-design-entry-points.md) | 迭代式设计入口 |
+| 11 | [understanding-as-transfer.md](skills/m119/understanding-as-transfer.md) | 理解即迁移 |
+
+- 来源审计：sources/m119-understanding-by-design-2005-source-audit-2026-12-27.md
+- 旧候选审计：sources/m119-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m119-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m119-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m119-current-status-2026-12-27.md
+- 最终验收：sources/m119-final-acceptance-2026-12-27.md
