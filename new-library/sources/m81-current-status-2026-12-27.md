@@ -26,9 +26,10 @@
 
 source_coverage：bibliographic_and_partial_toc。原文在线入口已确认；旧Skill所涉章节尚需分段核验。
 
-## 下一步
+## 阶段验收结论
 
-1. 先核对旧Skill所涉第3、4、9、11、19章的俄文原文，判定原著支持与分析者重构。
-2. 扫描其余章节是否存在独立的教育方法单元，不按旧版七项数量设限。
-3. 对有原文支持的方法按统一R/I/A1/A2/E/B结构重建；纯共享工具移出本书专属序列。
-4. 完成内部交叉审计和最终验收，明确原文实际读取范围。
+m81已完成内部逻辑和来源边界审计。旧七项中4项降为全库共享工具，3项作者方法候选待1926年俄文正文核验。当前没有足够证据建立accepted作者方法Skill。source_coverage为bibliographic_and_partial_toc；原文全文在RSL Viewer开放，但本轮未成功读取足够连续章节正文。
+
+验收范围：internal_coherence_only。
+最终报告：m81-stage-acceptance-2026-12-27.md。
+交叉审计：m81-legacy-skill-cross-audit-2026-12-27.md。
