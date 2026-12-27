@@ -18,9 +18,9 @@
 ## 旧版候选
 
 - context-first-design
-- deep-learning-target
+- learning-target-alignment
 - design-based-iteration
-- evidence-weighting
+- evidence-appraisal
 - learning-design-loop
 - preconception-diagnosis
 - scaffolding-gradient
@@ -36,6 +36,17 @@
 
 本次结项不代表2014年第二版36章正文已完成阅读。章节映射仍标记为候选；Sawyer前言只能支持主编对全书定位、编辑过程和结构的说明，不能替代各章作者正文。
 
+
+## 统一结构审查补充（2026-12-27）
+
+七项Skill的ID保留既有`sawyer-`前缀以避免破坏既有引用；该前缀仅是历史命名空间，不表示七项方法均由Sawyer提出。具体观点和方法必须按章节作者归属。
+
+统一复审后作出三项澄清：
+1. 学习设计闭环先建立临时目标框架，再按需诊断前概念，之后定稿目标与评价，避免在没有目标参照时先行诊断。
+2. 学习目标与评价Skill负责设计学习表现测量；证据辨析Skill负责评估研究/实施证据与主张的适配性；设计研究Skill负责提出假设、组织实施和形成迭代记录。
+3. 支架与情境设计可并行；证据辨析是横向审查，不是固定教学阶段。
+
+名称澄清：`deep-learning-target.md`的显示名称调整为“学习目标层级与评价对齐”；`evidence-weighting.md`的显示名称调整为“学习科学证据辨析与适配”。文件路径和稳定ID暂时保留。
 
 ## 结项状态
 
