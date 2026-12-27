@@ -848,3 +848,26 @@ Wiley/USU对2012年目标书的正式介绍明确区分两种工具：
 - Utah State University Digital Commons书目说明：<https://digitalcommons.usu.edu/usufaculty_monographs/100/>
 - Wiley出版社产品页：<https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406>
 - Google Books书目与目录：<https://books.google.com/books?id=6PQBV4LUMF0C>
+
+
+
+## 4AJ. 第20–21章证据支持类型：初步区分与来源限制
+
+Wiley Instructor Companion Site的目录确认：
+- 第20章 *Indirect Support for First Principles of Instruction*，起始页395；
+- 第21章 *Direct Research Support for First Principles of Instruction*，起始页417。
+两章均有“Heuristic Procedures”资源入口，但页面显示“Password Protected Assets”，配套提纲不可读。
+
+作者2002年原始论文 *First Principles of Instruction*（ETR&D 50(3), pp.43–59）可用于建立两类支持的历史区别：
+- Merrill通过比较多种教学设计理论/模型，提炼五项共同原则。这属于跨理论的间接支持或理论趋同证据；
+- Merrill在该文中明确声明，当时并未在该文中评估五项原则的经验支持；作者仅假设多种理论的共同纳入可能源于经验或实证研究，并说明团队正在开展后续研究以识别支持或不支持这些原则的实证研究；
+- 作者指出，直接检验这些原则假设，需要具体教学产品的评价研究，或比较落实/未落实这些原则的研究。
+
+因此，不能将“多种理论均包含相似原则”写成“这些原则已被实验证实”；也不能把2002年理论综述当作第21章直接研究证据。第20章可能属于跨理论/模型的间接支持，第21章可能汇集直接研究证据，但具体论证结构、研究纳入范围、研究质量判断和结论强度，仍须以2012年两章正文核验。
+
+**Skill处理：**目前不新增“证据评价Skill”。理论比较和研究证据综述本身不必然构成可迁移的独立操作方法；若正文给出明确、可复用的研究筛选、质量评价或证据综合程序，再评估是否蒸馏。当前仅登记为理论/证据基础章节。
+
+来源：
+- Merrill (2002), *First Principles of Instruction*, ETR&D 50(3), pp.43–59，作者官网PDF：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplesbymerrill.pdf>
+- Wiley Instructor Companion Site，第20章：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82904&itemId=0470900407>
+- Wiley Instructor Companion Site，第21章：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82905&itemId=0470900407>
