@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: chapter_structure_and_selected_claims
 claim_status: author_chapter_themes_plus_analyst_operationalization
 tags: [bruner, culture-of-education, cultural-psychology, curriculum, narrative]
-related_skills: [cangjie-m118-culture-toolkit-and-mind, cangjie-m118-folk-pedagogy-model-diagnosis, cangjie-m118-present-past-possible-curriculum]
+related_skills: [cangjie-m118-sense-of-possibility-audit, cangjie-m118-narrative-paradigmatic-modes, cangjie-m118-culture-education-design-coordinator]
 ---
 
 # 现在、过去与可能：构建三时间维度的课程
@@ -36,11 +36,11 @@ Bruner第四章标题直接提出教学应处理present、past和possible三个�
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 写出主题与学生当下生活的关联。
-2. 2. 找出解释该主题所需的历史或文化脉络。
-3. 3. 提出一个有依据的可能未来或替代情境。
-4. 4. 设计任务让学生在三者之间建立解释关系。
-5. 5. 检查课程是否只停留在某一个时间维度。
+1. 写出主题与学生当下生活的关联。
+2. 找出解释该主题所需的历史或文化脉络。
+3. 提出一个有依据的可能未来或替代情境。
+4. 设计任务让学生在三者之间建立解释关系。
+5. 检查课程是否只停留在某一个时间维度。
 
 **完成标准：** 能说明课程设计调用了哪些Bruner主题、采用了何种学习证据，以及哪些步骤属于本库整合。
 
