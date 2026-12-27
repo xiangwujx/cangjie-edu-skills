@@ -55,3 +55,11 @@ m85当前新库Skill文件共4项，其中3项为既有内部验收项，1项为
 当前证据覆盖：author_preface_summary_plus_bibliographic_and_secondary_evidence。已建立候选Skill并完成内部设计审查；1981年章节和1977/1980年相关文本连续正文均未取得，故状态为provisional_source_limited，不标记accepted。三层分析结构和执行步骤属于本库操作化扩展。完整证据记录见m85-chapter6-political-ideology-skill-evidence-2026-12-27.md。
 
 m85当前新库Skill文件共5项，其中3项既有Skill通过内部逻辑验收，2项为第2、6章来源受限候选；全书创建与最终交叉验收仍在进行中。
+
+## 第8章Skill创建进展（2026-12-27继续）
+
+新增候选：public-school-justice-education-boundary-analysis.md。Kohlberg本人1984年卷首回顾第八章时明确说明，该章论证在公立学校教授正义不侵犯儿童自由，也不违反政教分离原则，并回应Schempp判决及公立学校道德教育的争议。1967年相关原始章节收入Theodore Sizer编Religion and Public Education，pp.164–183；另有1966年相关论文，但两文不视为同一文本。
+
+当前证据覆盖：author_preface_summary_plus_bibliographic_evidence。已建立候选Skill并完成内部设计审查；1981年章节和1967年章节连续正文均未取得，故状态为provisional_source_limited，不标记accepted。完整证据记录见m85-chapter8-public-school-justice-skill-evidence-2026-12-27.md。
+
+m85当前新库Skill文件共6项，其中3项既有Skill通过内部逻辑验收，3项为第2、6、8章来源受限候选；全书创建与最终交叉验收仍在进行中。
