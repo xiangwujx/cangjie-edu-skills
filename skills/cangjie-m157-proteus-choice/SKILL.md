@@ -101,7 +101,7 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 ### 常见误用与失效模式（本Skill归纳）
 
 - 设备决定论：以为买了计算机教育就自动改善。
-- 把 CAI 借尸还魂：打着建构旗号做操练（第8节应用⑤）。
+- 把建构活动变成换了界面的机械操练；同时也要避免把所有CAI都视为无效。
 
 ### 理论局限与待核问题（评析者判断）
 
