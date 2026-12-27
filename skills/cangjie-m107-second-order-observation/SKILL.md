@@ -2,8 +2,8 @@
 name: cangjie-m107-second-order-observation
 description: |
   当你在评估一个系统、团队或自己的判断，却发现"观察者本身也在系统里"，需要考虑自己如何参与了所见之事时使用。语言信号：「我看到的真的是这样吗」「是不是我的观察方式造成了这个结果」「旁观者视角靠不住」「我们都在系统里」。适用于复盘、组织诊断、研究设计、自我反思与 AI 输出评估；不适用于需要快速事实核定的简单场景。英文触发：second-order observation / observing the observer / black box method / reflexivity / observer effect.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第四节方法⑤控制论黑箱法；第三节（阿什比与冯·福斯特、二阶控制论「观察的观察」）；第七节模型6「二阶观察模型」；第五节论点六「他者也是建构」；第四节方法①自传民族志
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第8章 “The Cybernetic Connection”（pp.146–159）；第3章“The Observer and the Observed”（p.72）为认识论相关讨论。二阶控制论及“观察观察者”主要属于Heinz von Foerster等人的控制论传统，不应归为von Glasersfeld原创模型。
 tags: [second-order, reflexivity, cybernetics, black-box, self-observation]
 related_skills: [cangjie-m107-construct-audit, cangjie-m107-viability-over-truth, cangjie-m107-error-archaeology, cangjie-m107-construct-five-steps]
 ---
@@ -26,7 +26,7 @@ related_skills: [cangjie-m107-construct-audit, cangjie-m107-viability-over-truth
 
 它对抗的是"旁观者清"的幻觉——以为自己在系统外中立记录。第一章自传式思想回顾可作为作者如何反思自身知识形成的材料；将其解释为二阶观察的完整示范，是解析稿的理论关联：既然知识是建构的，最好的论证入口就是展示一个建构的完整考古层位，包括观察者自己如何被建构。【转述·推断】
 
-可迁移性：组织复盘（你的提问方式怎样改变了答案）、研究设计（测量工具如何改变被测对象）、自我反思与 AI 输出评估（你如何参与了那个"客观"结论）。边界：本书承认这一模型的裂缝——第六章"他人也是建构"难以解释新信息如何涌入（第三节论证审计）。
+可迁移性：组织复盘（你的提问方式怎样改变了答案）、研究设计（测量工具如何改变被测对象）、自我反思与 AI 输出评估（你如何参与了那个"客观"结论）。边界：蒸馏者提出的批评性问题是：若他者只能通过我的经验被建构，如何解释来自他者的意外扰动？这属于外部认识论质疑，不应写成作者承认的理论漏洞。
 
 ---
 
@@ -100,7 +100,7 @@ related_skills: [cangjie-m107-construct-audit, cangjie-m107-viability-over-truth
 ### 理论边界与风险提示（作者论述/解析稿归纳须区分）
 
 - 把"观察者也在系统里"当成相对主义借口，取消一切检验。
-- 忘记第六章裂缝：若他人只是我的建构，新信息如何涌入无法解释（第三节论证审计）。
+- 将主体间认识问题简化为“他人只是我的建构”；应结合第6章对他者、社会自我和相互印证的讨论，并把外部批评另行标注。
 - 把控制论黑箱法当成"不可知论"——它要求更严格的输出证据，不是放弃推断。
 
 ### 蒸馏者评注与认识论争议（非作者自述）
