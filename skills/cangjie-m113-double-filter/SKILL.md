@@ -2,8 +2,8 @@
 name: cangjie-m113-double-filter
 description: |
   当你手上一堆候选目标/需求，需要筛掉既不符合价值立场又不可行的那些，只留下站得住的目标时使用。语言信号：「这个目标该不该要」「目标太多了怎么筛」「合不合我们的理念」「做得到吗」。适用于课程目标筛选、方案评审、需求取舍、立项决策；不适用于目标来源本身有争议需先溯源，或只需罗列不需取舍的场合。英文触发：educational philosophy filter / psychological filter / screening objectives / feasibility check.
-source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
-source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·双过滤；认知迁移体系·模型2双过滤
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; originally circulated as Syllabus for Education 360, 128 pp.). The 2013 University of Chicago Press reprint adds a foreword by Peter S. Hlebowitsh (ISBN 9780226086507 / 9780226086644). The 2014 Chinese bilingual edition《课程与教学的基本原理》（ISBN 9787501994564）contains the five-chapter structure and an English text section; its exact copyright-page base printing has not been independently inspected. Page numbers are omitted here because 1949, 2013, and bilingual reprint pagination differs.
+source_chapter: 1949 original, Chapter 1 “What Educational Purposes Should the School Seek to Attain?”—especially the subsections “The Use of a Philosophy in Selecting Objectives” and “The Use of a Psychology of Learning in Selecting Objectives.” “Double filter” is the Skill’s shorthand for Tyler’s two screening considerations, not a formal chapter title or named Tyler procedure.
 tags: [screening, philosophy-filter, feasibility, objectives, decision]
 related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-two-dimension-objective, cangjie-m113-four-questions-loop]
 ---
