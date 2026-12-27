@@ -3,12 +3,13 @@ id: merrill-multimedia-instructional-fit
 title: 多媒体与教学功能匹配审查
 domain: education
 source_book: m59
-source_chapters: [1]
+source_chapters: [1, 2]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.47–48; Merrill 2009, Finding e3, pp.15–16; 2012 book, Chapter 1, printed pp.14–16."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial multimedia passage)."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
@@ -43,12 +44,12 @@ quality_checks:
 3. 检查文字、旁白、图像、动画是否互补，是否要求学习者同时处理竞争信息。
 4. 删除与目标内容无关的装饰性主题和重复媒体。
 5. 对模拟/游戏检查其是否包含真实任务、可解释反馈、技能进阶和目标相关挑战。
-6. 通过学习者实际表现验证媒体是否改善理解或应用。
+6. 通过学习者实际表现验证媒体是否改善理解或应用。2012年第二章p.39的片段明确指出，多媒体应实施规定的教学事件；若只用于吸引注意或装饰，可能分散学习者注意。
 产出：媒体—教学功能映射表、冗余与干扰清单、修订建议。
 
 # B — Boundaries
 
-原著明示：2012年第一章指出无关主题可能激活无关心智模型并增加认知负荷（印刷pp.13–14），文字、旁白和图像的组合也可能造成注意竞争并干扰学习（pp.14–16）；Merrill 2002和2009年文章强调媒体应服务于示范内容与学习目标。操作化扩展：媒体功能映射表。
+原著明示：2012年第一章指出无关主题可能激活无关心智模型并增加认知负荷（印刷pp.13–14），文字、旁白和图像的组合也可能造成注意竞争并干扰学习（pp.14–16）；Merrill 2002和2009年文章强调媒体应服务于示范内容与学习目标；2012年第二章p.39的作者提供片段也明确指出媒体应实施规定的教学事件。操作化扩展：媒体功能映射表。
 边界：第一章援引的多媒体研究结论有其研究背景，不应简单推广为任何情况下都不能同时使用文字、图像和音频；应以具体材料与学习任务检验。
 
 ## 原著依据与证据边界
