@@ -3,13 +3,13 @@ name: cangjie-m156-power-attention-lens
 description: |
   当你想分析"谁真正拥有权威、注意被分给谁、指令—许可—禁止如何运作"，或想理解课堂/组织中的权力如何体现在日常注意分配上时合用。语言信号：「谁说了算」「注意都给谁了」「权力怎么体现」「服从与许可」。适用于课堂权力分析、会议主导权诊断、组织微观政治观察；不适用于需宏观制度分析或纯内容教学的场景。英文触发：power in classrooms / attention allocation / authority / micro-politics / command-obedience.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：第1章「The Daily Grind」中的权力与课堂秩序讨论；第4章「Teachers' Views」及第5章相关反思。注意分配是本Skill提出的观察切面，不是原著将权力完整定义为注意分配。
 tags: [power, attention-allocation, authority, micro-politics, classroom-order]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-four-critical-lens]
 ---
 
-# 权力透镜：权力就藏在"注意分配"的日常里
+# 权力透镜：观察课堂权威与注意分配
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -23,9 +23,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 ## I — 方法论骨架 (Interpretation)
 
-本Skill把权力分析落实为可观察的课堂互动：教师拥有制度性权威，指令、许可与禁止构成课堂秩序的一部分。注意分配可作为观察权力关系的一个切面，但权力还涉及规则制定、资源控制、发言资格、评价与惩罚，不能被简化为“谁得到教师注意谁就有利”。
+本Skill把Jackson关于课堂权威的讨论转化为观察问题：教师拥有制度性权威，指令、许可与禁止构成课堂秩序的一部分。注意分配只是权力关系的一个可观察切面；权力还涉及规则制定、资源控制、发言资格、评价、惩罚及学生协商，不能被简化为“谁得到教师注意谁就有利”。
 
-它对抗的是"权力只在规章和职位里"的宏观视角，提示权力会在日常互动、点名、许可与规则执行中表现出来；这些互动是权力关系的可观察表现，不是权力的全部。这与后来梅汉的互动分析、阿普尔的政治化解读形成对话：秩序不是背景而是每分钟被协商的成就，注意的分配从来带着政治含义。
+它对抗的是"权力只在规章和职位里"的宏观视角，提示权力会在日常互动、点名、许可与规则执行中表现出来；这些互动是权力关系的可观察表现，不是权力的全部。这与后来梅汉的互动分析、阿普尔的政治化解读形成对话：课堂秩序也在具体互动中被维持、协商和改变，注意的分配从来带着政治含义。
 
 可迁移性：会议设计（谁被看见、谁做决定）、组织微观政治观察、课堂权力分析。边界：本透镜关注"权力如何运作"，不替你裁决权力是否正当；且杰克逊的抵抗面向缺席（威利斯补充），需配合批判视角。
 
@@ -41,9 +41,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 - **结论**：权力通过许可与禁止被日常化。
 - **结果**：把"微观政治"纳入课堂观察。
 
-### 案例 2：本Skill构造的会议三特征扫描（解析8.应用②，非原著实录）
+### 案例 2：本Skill构造的会议权力观察示例（非原著实录）
 - **问题**：如何诊断一个组织会议中的权力结构？
-- **方法论的使用**：用"谁被看见（人群）、谁被认可（表扬）、谁做决定（权力）"扫描会议。
+- **方法论的使用**：记录谁设定议程、谁获得发言机会、谁能批准或否决决定，以及注意分配如何影响讨论；该示例由本Skill构造。
 - **结论**：权力可在注意与决策的分配中被观察。
 - **结果**：把权力透镜迁移到组织会议场景。
 
@@ -77,12 +77,12 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 1. **识别权力来源**：明确权威的合法来源（职位、规则、传统）。
    - 完成标准：说清权力的合法性基础。
-2. **绘制注意流向**：记录注意（点名、回应、目光）分给了谁。
+2. **绘制注意流向**：记录点名、回应、目光与追问分配给谁，同时记录谁主动发言及谁被打断。
    - 完成标准：得到注意分配的记录。
    - 判停条件：无法观察时注意标注为粗略估计。
 3. **记录指令模式**：标注指令—许可—禁止的互动。
    - 完成标准：归纳出基本的互动语法。
-4. **判断服从与抵抗**：观察服从是否日常化，是否出现抵抗。
+4. **观察协商、服从与抵抗**：记录成员如何回应指令、协商规则、沉默或抵抗；不能只凭沉默推断服从。
    - 完成标准：给出服从/抵抗的证据。
 5. **政治化解读**：追问这种分配服务于谁、是否再生产不平等。
    - 完成标准：产出"描述 + 批判"两层结论。
@@ -123,8 +123,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
