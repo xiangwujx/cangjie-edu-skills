@@ -366,3 +366,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m88-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m88-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m88-final-acceptance-2026-12-27.md`
+
+
+## m90 — Émile Durkheim, *L'évolution pédagogique en France* (1904–1905 course; 1938 publication)
+
+1938年F. Alcan法语两卷本，Maurice Halbwachs作导言。5项Skill通过内部逻辑验收：historical-sociological-education-analysis、comparative-education-institution-analysis、pedagogical-culture-for-reform、human-nature-curriculum-integration、jesuit-discipline-system-analysis。明确区分Durkheim正文与Halbwachs导言。
+
+- 来源审计：`sources/m90-durkheim-evolution-pedagogique-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m90-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m90-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m90-final-acceptance-2026-12-27.md`
