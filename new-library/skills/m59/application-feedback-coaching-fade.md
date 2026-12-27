@@ -3,13 +3,14 @@ id: merrill-application-feedback-coaching-fade
 title: 应用练习、反馈与指导渐退
 domain: education
 source_book: m59
-source_chapters: [1]
+source_chapters: [1, 2]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.48–49; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.11–15."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial application passage)."
   - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
@@ -42,7 +43,7 @@ quality_checks:
 
 1. 让练习与五类目标表现一致：information-about要求回忆/识别信息；parts-of要求记忆名称并在整体中定位部件；kinds-of要求分类新例；how-to要求执行程序；what-happens要求预测结果或诊断异常条件。
 2. 练习任务必须不同于示范实例，避免只复现原答案。
-3. 设计能让学习者看到行动后果的内在反馈，并补充必要的纠正性反馈。
+3. 设计能让学习者看到行动后果的内在反馈，并补充必要的纠正性反馈。2012年第二章p.39的片段明确指出，应用应让学习者把技能用于多种具体问题，单纯记忆信息不构成应用。
 4. 早期提供示范、提示和教练支持。
 5. 随着任务推进逐步减少提示，把判断和控制权交还学习者。
 6. 安排多个有差异的任务，检查能否在新情境中独立完成。
@@ -50,7 +51,7 @@ quality_checks:
 
 # B — Boundaries
 
-原著明示：2012年第一章指出记忆题不能证明学习者能在具体情境中运用规则，并以办公室安全问题中的识别与纠正行动作为应用方向（印刷pp.11–13）；Merrill 2002区分记忆性练习与应用，强调可迁移知识/技能应在新例、新程序或新情境中使用，并要求反馈、教练逐步撤除和变式问题；对information-about和parts-of内容，作者另列相应的回忆/识别/描述表现。2009年章节进一步区分内在反馈与纠正性反馈。操作化扩展：渐退表和练习序列模板。
+原著明示：2012年第一章指出记忆题不能证明学习者能在具体情境中运用规则，并以办公室安全问题中的识别与纠正行动作为应用方向（印刷pp.11–13）；2012年第二章p.39的作者提供片段明确将应用界定为把技能用于多种具体问题；Merrill 2002区分记忆性练习与应用，强调可迁移知识/技能应在新例、新程序或新情境中使用，并要求反馈、教练逐步撤除和变式问题；对information-about和parts-of内容，作者另列相应的回忆/识别/描述表现。2009年章节进一步区分内在反馈与纠正性反馈。操作化扩展：渐退表和练习序列模板。
 边界：反馈不等于告知对错；指导撤除应依据学习表现，而不是按固定课时机械撤除。
 
 ## 原著依据与证据边界
