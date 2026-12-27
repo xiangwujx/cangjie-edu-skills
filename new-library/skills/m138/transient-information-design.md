@@ -1,6 +1,6 @@
 ---
 source_book: Sweller, Ayres, and Kalyuga, Cognitive Load Theory (Springer, 2011)
-source_edition: "First edition, English, 2011; complete text inspected."
+source_edition: "First edition, English, 2011; complete text accessible; targeted section review and chapter-aligned distillation completed, not page-by-page commentary."
 claim_status: accepted
 source_limitations:
   - "Animations may be useful for dynamic processes and motor learning; static presentation is not universally superior."
