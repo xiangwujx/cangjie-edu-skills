@@ -812,3 +812,18 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 4. **merrill-prior-experience-activation**：p.50的急救开场案例不仅要求唤起曾见过的事故经历，还提出检查课程相关性、学习动机、先备经验和已有心智模型是否被激活。作者评论多数学习者可能目睹过需要急救的事故，并对事故处理已有最低限度想法。该片段可加强“开场情境—经验唤起—心智模型激活”的例证，但仍不能代表第2章激活原则完整论述。
 
 **共同证据边界：**p.39和p.50是2012目标书第2章的两个间断页面片段，不等于完整章节。此补充只提升四项Skill的作者原文映射精度，不改变15项全部draft、尚未最终验收的结论。完整细节及Wiley受限配套资料访问状态见原著来源审计档案4BR。
+
+
+## 五十五、Merrill 2018作者章节对应用事件与问题中心序列的后续核验（2026-12-27）
+
+本轮读取Merrill本人2018年公开章节 *Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging*。它是作者后续综合文本，不属于2012年目标书正文。
+
+**新增实质性术语核验：**2018文中DOidentify用于识别新实例、正确执行步骤及其结果；DOexecute用于实际执行程序步骤。Cook (2019)对Merrill 2013版的Doid/Doex表述则把Doex定义框概括为预测后果，但其表格子项还包含步骤执行和整体任务执行。两者不能直接等同，尤其不能把Cook的Doex直接统一译成DOexecute。
+
+**新增方法交叉证据：**2018文中还给出问题中心教学序列的跨任务迭代，以及以主题为行、Tell/Ask/Show/Do为列的既有课程修订矩阵。相关内容已分别补入：
+- application-feedback-coaching-fade：区分DOidentify/DOexecute与Cook 2019 Doid/Doex；
+- problem-centered-component-in-context-sequence：增加2018作者序列的后续交叉参照；
+- tell-show-ask-do-instructional-interactions：增加2018作者互动事件矩阵交叉参照；
+- e3-course-critique-audit：允许将2018主题矩阵作为快速初筛，详细审查仍以2009年作者量规为主。
+
+以上修订均不增加2012年目标书的章节覆盖率；source_chapters不因2018文本而新增。第6章Doid/Doex仍须2012正文核验，15项Skill全部draft。
