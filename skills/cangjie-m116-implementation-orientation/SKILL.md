@@ -3,9 +3,12 @@ name: cangjie-m116-implementation-orientation
 description: |
   当一份课程/改革方案要落地，你想知道该忠实执行、适度调整还是让师生重新创造时使用。语言信号：「方案落地走样了」「要不要严格按计划执行」「老师其实在改造方案」「忠实还是创生」。适用于课改评估、培训落地诊断、方案执行的姿态选择；不适用于把三取向当固定标签，也不用于方案设计阶段。英文触发：implementation orientation / fidelity / mutual adaptation / curriculum enactment / Snyder.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
-source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
+source_edition: 1996年初版（章节页码锚点）；2020年第二版（目录交叉核验，正文页码未核）
 source_chapter_status: 正式目录映射已完成；实施取向及其理论来源仍待正文核验
 source_chapter: 第二编第六章“课程实施”（定义与取向、变革、教学、影响因素）
+source_page_anchor_1996: 第六章p.128；第一至四节p.128、134、138、145
+source_page_anchor_2020: 未核验；不得沿用1996版页码
+evidence_status: supplementary-theory-grounded; book-chapter-pending
 tags: [implementation, fidelity, adaptation, enactment, diagnosis]
 related_skills: [cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five-step, cangjie-m116-evaluation-mode]
 ---
@@ -34,17 +37,7 @@ related_skills: [cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：实施研究的 Snyder 分类（原理·实施章）
-- **问题**：同一课程方案在不同课堂落地效果差异大，如何描述？
-- **方法论的使用**：以忠实、相互调适、课程创生三取向分类实施姿态。
-- **结论**：不同取向对应不同的成败标准。
-- **结果**：三取向成为实施研究的通用分析语言。
-
-### 案例 2：课程文件与课堂生活的鸿沟（对读三·杰克逊）
-- **问题**：施良方书里的课程是编制程序，杰克逊书里的课堂是人群-表扬-权力的生活。
-- **方法论的使用**：以实施三取向作为跨越"课程文件与课堂落地鸿沟"的桥梁。
-- **结论**：中国的课程改革史就是在这道鸿沟上的架桥史。
-- **结果**：实施取向论为理解"方案为何走样"提供诊断工具。
+本 Skill 的三种实施视角有外部研究综述作为理论来源，但尚未逐段核验施良方第六章实际采用的分类、译名和评价。旧稿所列“课程文件与课堂生活鸿沟”案例属于本库跨书综合，不能标为施良方书中案例。
 
 ---
 
@@ -96,14 +89,14 @@ related_skills: [cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five
 - 需要把取向当固定标签给团队贴——取向是连续谱、多为混合。
 - 纯合规执行场景，忠实取向是唯一要求。
 
-### 作者在书中警告的失败模式
+### 本库工具的风险
 
-- 把"走样"一律判为失败——忽略调适与创生的正当性。
-- 把三取向当机械分类——需在中国课堂复杂现实中重新检验（7·崔允漷）。
+- 把忠实、相互调适、课程创生视为互斥标签，忽略同一实施过程可能混合多种机制。
+- 把“实施偏差”自动赋予正面或负面价值，而不检查政策目标、课堂证据和学习结果。
 
-### 作者的盲点 / 时代局限
+### 尚待核验的作者立场
 
-- 实施三取向经崔允漷引介通行，但教材的分类是规范性想象，需实证修正（7）。
+- 第六章是否采用上述三取向、其准确译名、理论来源和对中国课程实践的评价，须逐段核验正文。
 
 ### 容易混淆的邻近方法论
 
@@ -120,5 +113,5 @@ related_skills: [cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five
 ## 审计信息
 
 - **审计状态**：已完成结构与理论归属初审；章节锚点目前属于待原著版本逐项核验的定位信息，不等同于逐页原文验证。不得将概括性转述当作直接引文。
-- **来源文件**：施良方《课程理论：课程的基础、原理与问题》.md
+- **来源文件**：Snyder、Bolin、Zumwalt的外部理论综述为候选来源；施良方第六章待核
 - **蒸馏时间**：2026-12-18
