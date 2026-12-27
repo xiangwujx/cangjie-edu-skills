@@ -52,6 +52,8 @@
 - 英文卷一书目与完整十章目录：<https://library.ucc.ie/record=b1079144>
 - Google Books 英文卷一记录：<https://books.google.com/books?id=Deh-AAAAMAAJ>
 - Blatt & Kohlberg 1975 论文：<https://doi.org/10.1080/0305724750040207>
+- Kohlberg, “From Is to Ought” (1971), *Cognitive Development and Epistemology*, pp.151–235：<https://doi.org/10.1016/B978-0-12-498640-4.50011-1>
+- Kohlberg, “Justice as Reversibility” (1978)，后收入1981年卷一第5章，pp.190–226：<https://revistas.usantotomas.edu.co/index.php/diversitas/article/download/168/256?inline=1>
 - Kohlberg, “Moral Education for a Society in Moral Transition” (Educational Leadership, Oct. 1975, pp. 46–54)：<https://files.ascd.org/staticfiles/ascd/pdf/journals/ed_lead/el_197510_kohlberg.pdf>
 - 公正团体学校 1975 年原始报告（ERIC ED223511）：<https://eric.ed.gov/?id=ED223511>
 - Colby & Kohlberg 1987 测量体系：<https://books.google.com/books?id=l3c5AAAAIAAJ>
