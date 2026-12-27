@@ -2,7 +2,7 @@
 name: cangjie-m123-autonomy-supportive-context-design
 description: |
   教师、管理者或家长希望提高参与者自主性，同时保留必要结构和指导时使用。
-source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: Understanding Self-Motivation (1995)
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995; G. P. Putnam's Sons)
 source_chapter: Chapter 10 — How to Promote Autonomy
 source_pages: "Chapter-level anchor; exact pagination to be checked against full text"
 source_coverage: 1995_english_bibliographic_record_and_table_of_contents_plus_preview
