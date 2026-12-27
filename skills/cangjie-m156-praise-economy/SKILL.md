@@ -2,7 +2,8 @@
 name: cangjie-m156-praise-economy
 description: |
   当你想理解一个环境里的表扬、批评、评分如何像"通货"一样流通，或想诊断表扬过多贬值、评价挤出内在动机的问题时使用。语言信号：「表扬怎么给」「评价太多」「奖励失灵」「自尊被分数牵着走」。适用于教师反馈设计、组织激励、育儿表扬、评价制度改革；不适用于无评价流通或纯技能操作步骤场景。英文触发：praise economy / classroom currency / extrinsic rewards / overjustification effect / evaluation economy.
-source_book: 《课堂生活》 菲利普·W·杰克逊
+source_book: 《课堂生活》 Philip W. Jackson
+source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 表扬章；F2表扬框架；4.核心概念表·表扬；6.核心论点；8.认知迁移体系·模型3表扬经济学
 tags: [praise-economy, evaluation, extrinsic-rewards, self-esteem, feedback]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-lens, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-waiting-audit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 
 # 表扬经济学：把评价当作课堂的"通货"来分析
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「表扬是课堂的通货——教师的评价输出（表扬、批评、打分）构成学生的自尊经济。」【转述·推断，表扬章】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
 ### 案例 1：评价输出的密度与分布（4.核心概念表·表扬章）
 - **问题**：教师的评价在课堂中如何流通？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 - 纯技能操作步骤，无自尊或动机维度。
 - 只需一次性给出正确答案的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把表扬当"多多益善"的善意，忽略通胀贬值。
 - 忽略外在评价对内在动机的挤出（德西效应）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 基于小学课堂观察，文化单一；教师中心视角。
 - 未预见数字时代点赞等新型表扬通货。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（表扬章、F2、4.核心概念表、8.模型3多处佐证）／V2 ✓（可外推到组织激励、育儿表扬、评价改革等书中明说的迁移场景）／V3 ✓（"表扬是通货、多多益善会贬值"为反直觉判断）
-- **来源文件**：菲利普·W·杰克逊《课堂生活》@.md
+- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
 - **蒸馏时间**：2026-12-18
