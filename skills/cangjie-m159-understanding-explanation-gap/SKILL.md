@@ -2,7 +2,8 @@
 name: cangjie-m159-understanding-explanation-gap
 description: |
   当你遇到"说不出≠不懂"的情形——孩子/学生答不上来你就以为他没学会，或你自己懂却讲不清时，用这条差意识校准判断与期待。语言信号：「说不出来就是不懂吧」「他明明懂却讲不清」「我懂但说不明白」「表达追不上理解」。适用于教学评价、亲子沟通、自我学习、沟通耐心校准；不适用于需要外显产出作为交付物的场合。英文触发：understanding precedes expression / comprehension vs production / receptive before expressive / wait for expression.
-source_book: 《儿童的语言和思维》 让·皮亚杰
+source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
+source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 2.2理论革新「提出理解早于解释」；4.1分部分核心论点（论点五）；4.2「理解的假象」边界；7.1论点五；7.2核心短句；9.1「理解—解释差意识」
 tags: [comprehension, expression, developmental, patience, assessment]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-monologue-respect, cangjie-m159-nine-step-listening-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 # 理解—解释差意识：说不出，不等于不懂
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「理解的发展先于解释的能力——儿童能懂的东西远多于能讲清的东西。」【原文·短句】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验依据与案例化演示 (Past Application)
+
+> **案例归属规则：**皮亚杰在Maison des Petits等场域开展或记录的观察、原著中的访谈片段、后续维果茨基等人的理论回应，以及本Skill构造的教学/沟通工具必须分别标明。不能将后续理论解释倒置为皮亚杰原著结论。
 
 ### 案例 1：理解早于解释的发现（2.2 / 4.1论点五）
 - **问题**：儿童答不出、讲不清，是不是就没懂？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 - 用"他只是说不出"长期回避必要的表达训练。
 - 时间紧迫、必须以行为结果决策的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"复述失败"直接当理解缺失——忽略记忆与语言产出的限制（8.3）。
 - 把"理解先于教育"读成"永远等待"——等待有边界（Q5的园丁何时松土之问）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 差意识基于观察性推断，缺乏对"理解"的独立测量金标准。
 - 数字化表达的多样形式（画图、交互）未被原书覆盖，需自行扩展低表达通道。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2、4.1论点五、4.2边界、7.2短句、9.1多处佐证）／V2 ✓（可外推到自我学习、跨语言沟通等书中未明说场景）／V3 ✓（"懂的远多于能讲清的、说不出≠不懂"为反直觉判据）
-- **来源文件**：让·皮亚杰《儿童的语言和思维》Y.md
+- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
+- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
 - **蒸馏时间**：2026-12-18
