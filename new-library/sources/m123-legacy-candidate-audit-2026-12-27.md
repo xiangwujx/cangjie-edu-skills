@@ -4,7 +4,7 @@
 
 | 旧版Skill | 新库处置 | 纠错 |
 |---|---|---|
-| aspiration-compass | 保留并改名intrinsic-extrinsic-aspiration-audit | 六类人生愿望主要来自Kasser与Ryan 1993/1996研究，不归为Deci与Flaste 1995年原书原创。 |
+| aspiration-compass | 保留并改名intrinsic-extrinsic-aspiration-audit | 人生目标内容来自Kasser与Ryan 1993/1996研究，不归为Deci与Flaste 1995年原书原创。旧版六项清单遗漏Kasser与Ryan（1996）研究摘要中的“身体健康”这一内在目标维度；新库已修订为四类内在、三类外在目标内容。 |
 | autonomy-support-five | 保留并改名autonomy-supportive-context-design | 第10章讨论促进自主性；“五项操作”是本库整理，不是作者固定五步。 |
 | controlling-informational-reframe | 保留并改名controlling-informational-context-diagnosis | 保留控制性/信息性分析，避免把奖励形式直接等同固定效果。 |
 | internalization-ladder | 保留并改名socialization-internalization-process | 社会化与内化主题对应第7–8章；四类调节连续体的系统版本需参照后续SDT研究。 |
