@@ -535,3 +535,19 @@ Grant Wiggins、Jay McTighe，*Understanding by Design, Expanded Second Edition*
 - 交叉审计：sources/m119-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m119-current-status-2026-12-27.md
 - 最终验收：sources/m119-final-acceptance-2026-12-27.md
+
+
+## m121《儿童的一百种语言》
+
+Carolyn Edwards、Lella Gandini、George Forman编，*The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*（2012年第三版）。
+
+- 新库Skill：skills/m121/（8项）。
+- 来源状态：第三版书目、编者、出版社和部分目录已核；未取得全书连续英语正文。
+- 本书为多作者编著文集，不将全书观点归为Malaguzzi个人著作；旧版七项全部重写，新增家庭与社区伙伴关系。
+- 当前验收仅限可得材料范围，不宣称全文原文核验完成。
+- 来源审计：sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md
+- 旧候选审计：sources/m121-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m121-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m121-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m121-current-status-2026-12-27.md
+- 阶段验收：sources/m121-final-acceptance-2026-12-27.md
