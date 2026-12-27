@@ -5,7 +5,9 @@ source_chapter: Chapter 6, The Future of Liberalism as the Dominant Ideology of 
 original_publication: "The Future of Liberalism as the Dominant Ideology of the Western World", Proceedings of the Annenberg Conference on the Future of the West (1977)
 related_republication: "The Future of Liberalism as the Dominant Ideology of the West", in Moral Development and Politics (1980), pp. 55–68
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_bibliographic_and_secondary_evidence
 ---
 
