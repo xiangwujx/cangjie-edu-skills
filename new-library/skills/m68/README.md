@@ -15,3 +15,8 @@
 The target is the 2011 English first edition. The 2020 second edition is separate. This is a collection of essays and an interview; some chapters may have earlier publication histories.
 
 The seven existing m68 Skills are being checked for direct 2011-book coverage, cross-book Giroux concepts, and analyst operationalizations. Reuse canonical m66 Skills where appropriate rather than duplicating them.
+
+
+## 结项状态
+
+m68已结束。7项Skill全部accepted；3项跨书重复方法复用m66规范版，其他项目明确标记为2011年主题操作化、跨书延伸或分析者综合。2011年全书正文覆盖限制保留。详细记录见../../sources/m68-final-acceptance-2026-12-27.md。
