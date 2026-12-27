@@ -2,9 +2,9 @@
 name: cangjie-m157-inversion-principle
 description: |
   当你想让学习者真正理解而非被动接受、想把"讲给他听"改成"让他把规则写/讲出来"，或要判断一项活动里到底谁在主导思维时使用。语言信号：「让他自己讲清楚」「讲出来才算懂」「到底是孩子在学还是在被教」。适用于编程启蒙、费曼式输出、培养可迁移理解、审视人机/师生权力方向；不适用于纯记忆背诵或以最小成本传递固定信息的场景。英文触发：child teaches computer / inversion / externalize thinking / programming as thinking.
-source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 原著锚点：导论「Computers for Children」；第1章「Computers and Computer Cultures」；第4章「Languages for Computers and for People」。孩子教计算机的倒转命题为原著核心主张；其通用输出/诊断流程为本Skill操作化。
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 导论「Computers for Children」（1993年第二版p.3）；第1章「Computers and Computer Cultures」（p.19）；第4章「Languages for Computers and for People」（p.95）。“让孩子教计算机”是原著核心主张的转述；本Skill的输出/诊断流程为操作化。
 tags: [inversion, externalization, programming, agency, thinking]
 related_skills: [cangjie-m157-proteus-choice, cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-powerful-ideas-audit]
 ---
@@ -39,14 +39,14 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
 
 ### 案例 1：编程使思维对象化（第一章 / 第5节真问题一）
 - **问题**：编程真的能改变思维吗？
-- **方法论的使用**：写下程序即面对自己的思维规则，调试即对思维的最小单元做手术——强大观念经此通道进入儿童心智。
+- **方法论的使用**：通过编程把部分想法转化为可执行规则，再通过运行与调试检查规则是否清晰、是否符合预期；编程是思维外化的一种载体，不是唯一载体。
 - **结论**：Papert论证编程可能支持思维对象化；一般认知迁移是否发生，需要独立研究，不能仅凭程序作品推断。
 - **结果**：区分"思维对象化体验"与"可测量的迁移效应"，回避把愿景当事实。
 
 ### 案例 2：本Skill构造的家长编程课审查示例（非原著实录）
 - **问题**：孩子上的编程课究竟是微世界还是伪装的 CAI？
 - **方法论的使用**：检查"是孩子教机器还是机器教孩子"——前者是微世界，后者是 CAI 借尸还魂。
-- **结论**：判断编程课价值的核心不是语言或设备，而是权力方向。
+- **结论**：判断编程课时，应检查学习者是否拥有提出问题、设计规则、测试与修改作品的真实机会；“孩子教计算机/计算机教孩子”是分析方向，不是唯一评价标准。
 - **结果**：提供一个初步审查问题；还需结合课程任务、学生作品、教师支持和学习证据判断。
 
 ---
@@ -83,7 +83,7 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
    - 完成标准：学习者产出至少一份可执行的规则或讲解。
 3. **运行与暴露**：让对象真正运行（或让同伴按其讲解操作），暴露含糊与错误。
    - 完成标准：至少发现一处"讲不通/跑不动"的地方。
-   - 判停条件：若全程无错，检查任务是否过于简单或并非真正外化。
+   - 判停条件：若运行结果始终符合预期，不强行制造错误；可改用边界条件、不同输入或同伴复述检验规则是否真正清晰。
 4. **调试式修正**：让学习者自己定位并修正思维中的漏洞。
    - 完成标准：修改后对象可运行，且学习者能说明改了什么、为什么。
 5. **迁移复述**：换一个新情境，让学习者重新写下规则，检验是否形成稳定理解。
@@ -107,7 +107,7 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
 ### 理论局限与待核问题（评析者判断）
 
 - 迁移承诺的证据薄弱，元分析表明效果依赖教学法与环境。
-- 生成式 AI 使"孩子教计算机"被改写：如今孩子教的是会对话的机器，编程不再是思维的必要中介（第7节）。
+- 生成式AI改变了儿童与计算机交互的方式，但不能据此断言编程已失去教育价值或不再是思维外化的有效载体；应重新比较编程、提示设计、验证、修改和作品建构等不同活动的学习作用。
 
 ### 容易混淆的邻近方法论
 
@@ -124,8 +124,12 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
-- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
-- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
+- **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
+- **1993年第二版目录与页码**：前言“The Gears of My Childhood”（pp. xviii–xx）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
+- **理论归属规则**：body-syntonic、microworld、powerful ideas、Proteus of machines等为Papert原著概念；各Skill中的五步法、三条件、诊断流程、评审清单、制度化“错误病历”等为蒸馏者的应用建模，不得倒置为Papert原样提出的程序。
+- **文本核验限制**：MIT Media Lab公开的1993年第二版文本可作为英文原文核验入口；本轮没有逐页核完所有案例与每一处引文。未核实的具体历史项目、案例效果和译文逐字措辞不得标为原文事实。
+- **书目核对来源**：MIT Media Lab原著页面及目录；Basic Books/Hachette官方2020版书目；中文译本图书馆目录与书目记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
