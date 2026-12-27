@@ -3,13 +3,14 @@ id: merrill-problem-centered-whole-task-design
 title: 真实整体任务导向的教学设计
 domain: education
 source_book: m59
-source_chapters: []
+source_chapters: [1]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.43–59; Merrill 2007b, JRTE 40(1), pp.9–10."
   - "Merrill 2002, Performance Improvement 41(7), pp.39–44; Merrill 2007, JRTE 40(1), pp.5–22."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2012, Chapter 1, printed pp.17–18 (problem-centered course/module purpose)."
 
 quality_checks:
   - "方法目标与学习产出类型明确"
@@ -47,7 +48,7 @@ quality_checks:
 产出：整体任务规格书、表现层级图、任务表现量规、成分技能清单。
 # B — Boundaries
 
-原著明示：Merrill 2002提出真实问题/整体任务中心原则，并给出展示目标任务、在问题/任务层而非仅操作/动作层学习等推论；其文章把问题界定为完整任务，而非单独的任务成分。2007年论文进一步要求任务包含输入、目标和解决过程，并规定可接受表现标准。操作化扩展：上述规格书字段与审查步骤。
+原著明示：2012年第一章指出，课程或模块的主要目的应帮助学习者获得解决真实世界问题所需的技能（印刷pp.17–18）；Merrill 2002提出真实问题/整体任务中心原则，并给出展示目标任务、在问题/任务层而非仅操作/动作层学习等推论；其文章把问题界定为完整任务，而非单独的任务成分。2007年论文进一步要求任务包含输入、目标和解决过程，并规定可接受表现标准。操作化扩展：上述规格书字段与审查步骤。
 适用边界：真实任务可以是模拟或情境化任务，但必须代表学习者将来可能面对的任务；不能把所有课程都强行包装成大型项目。Merrill的task-centered strategy也不能简单等同于弱指导的problem-based learning：其任务情境中仍包含必要的直接教学、示范和指导。本Skill只负责目标整体任务的定义与规格；任务复杂度排序由任务递进Skill处理，成分教学与整体任务的编排由问题中心教学序列Skill处理。
 
 ## 原著依据与证据边界
