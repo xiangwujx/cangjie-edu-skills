@@ -95,3 +95,40 @@ André Giordan, *Apprendre!*（《学习的本质》）。
 - Giordan与de Vecchi《知识的起源》书目线索：https://education.persee.fr/authority/83500
 
 source_coverage：partial_text（1998年书目和目录已核；作者官网变构模型论文全文已读；1998年书本身未取得连续正文）。
+
+## 本轮复核补充：理论文本年代与证据层级
+
+### 变构模型的形成史
+
+作者公开理论论文明确写明：该模型的尝试由LDES于1987年开展（Giordan与de Vecchi 1987），自1988年起进一步阐明；论文参考文献另列Giordan 1989年“An allosteric learning model”和Giordan与Girault 1992年“Un environnement pédagogique pour apprendre, le modèle allostérique”。因此：
+
+- 不能将1998年《Apprendre!》称为变构模型的创立文本或首次提出年份。
+- 本书应定位为该理论的综合阐释/应用语境之一。
+- 作者官网公开论文是独立的一手理论文本，不能冒充1998年书本身。
+- 该论文在第3节开头明确说模型在该文中“只作部分描述”，并指向Giordan 1987、1989及Giordan/Girault 1992等其他文本。故本轮从该论文蒸馏的内容不能声称覆盖变构模型完整理论体系。
+
+### 论文可核验内容定位
+
+作者官网PDF可按章节直接定位，未在PDF可见文本中确认其首次发表刊物、年份和印刷页码，因此不虚构出版信息或印刷页码。本轮使用章节定位：
+
+- 引言及模型提出时间：论文开头，明确1987年尝试及1988年后发展。
+- 概念系统组成：第2.2节，列出questions、operations、cadres sémantiques et de références、signifiants。
+- 概念网络与意义生成：第3.1节。
+- 学习障碍及转变条件：第3.2节。
+- 学习者主动组织信息、提问和意义生成：第3.3节。
+- 教学环境、真实对峙与形式化工具：第3.4节。
+- 知识动员、模型适用边界与“savoir sur le savoir”：第3.4节后半。
+
+### 八项Skill的来源状态复核
+
+- 前七项Skill的核心理论主张可由作者官网一手理论论文对应章节支持；其执行流程属于本库操作化。它们可以通过内部逻辑验收，但不得表述为1998年书本连续正文已核验。
+- `questioning-culture-development`目前主要由1998年书目、目录和出版者简介支持，尚无本书连续正文或作者独立原始论文段落直接核验其完整论证。该Skill内部逻辑通过，但状态应为`provisional_source_limited`，不应与前七项同列原著内容级accepted。
+- 所有八项统一保留`source_coverage: partial_text`；每项增加`claim_status`、`source_book_role`、`internal_review`及质量检查清单。
+
+### 直接核验链接
+
+- 作者官网PDF全文：<https://www.andregiordan.com/apprendre/The-ories%20contemporaines.pdf>
+- 1998年首版目录及出版者简介（CAFOC Nantes目录）：<https://pmb-cafoc.ac-nantes.fr/opac_css/index.php?id=3150&lvl=notice_display>
+- 1998年书目（Mosta­ganem大学图书馆）：<https://catalogue.univ-mosta.dz/bc/index.php?id=310&lvl=publisher_see>
+
+本补充不改变1998年原书连续正文未取得的来源限制。
