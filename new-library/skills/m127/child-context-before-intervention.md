@@ -9,7 +9,7 @@ claim_status: local_synthesis_source_limited
 source_edition: "Target: 1969 Russian first edition. The full 1969 Russian text was not retrievable in this audit. Auxiliary text: 2016 English translation based on the 2012 Russian edition, itself based on a 1966 manuscript and explicitly different from the 1969 edition. Page references below are auxiliary-translation pages, not 1969 page numbers."
 related_skills:
   - cangjie-m127-study-the-child-as-individual
-  - cangjie-m127-child-dignity-and-feedback
+  - cangjie-m127-whole-child-development-check
   - cangjie-m127-family-school-child-support
 ---
 
