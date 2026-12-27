@@ -1,6 +1,6 @@
 ---
 source_book: Sweller, Ayres, and Kalyuga, Cognitive Load Theory (Springer, 2011)
-source_edition: "First edition, English, 2011; complete text inspected."
+source_edition: "First edition, English, 2011; complete text accessible; targeted section review and chapter-aligned distillation completed, not page-by-page commentary."
 claim_status: accepted
 source_limitations:
   - "Intrinsic load can be altered by changing task structure or learner expertise; do not reduce it by removing essential learning relations."
