@@ -2,7 +2,8 @@
 name: cangjie-m158-capacity-desire-ratio
 description: |
   当你想判断一个人/组织是否"自由"或是否会陷入困境，或要做年度审计、财务与职业规划、欲望管理决策时使用。语言信号：「为什么越有能力越焦虑」「欲望跑太快」「财务自由的标准」「该做加法还是减法」。适用于个人理财与职业、组织扩张决策、欲望消费管理；不适用于能力与欲望关系明确的简单场景。英文触发：capacity-desire ratio / freedom formula / desire management / FIRE / enough.
-source_book: 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau）
+source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
+source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
 source_chapter: 2.3认知贡献「节制需要是自由的真正条件」；7.1核心论点5；7.3核心论点5的跨层级验证；9.2思维模型「欲望-能力不等式」
 tags: [freedom, desire-management, ratio, audit, sufficiency]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-audit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 # 欲望—能力不等式：自由 = 能力 ≥ 欲望
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
 > 节制需要是自由的真正条件；自由 = 能力 ≥ 欲望。教育必须通过节制需要维持这个不等式——这是贯穿五卷的红线。【原文·要点】
 
@@ -32,7 +35,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**卢梭在原著中的虚构教育实验、其个人生平史实、解析者重建与本Skill构造的现代应用必须分别标明。艾弥儿是哲学教育实验中的虚构人物，不是历史个案；现代管理、金融、组织和家庭场景均为迁移，不是原著证据。
 
 ### 案例 1：核心论点5的跨层级验证（7.3）
 - **问题**：能力—欲望不等式是否只在教育领域成立？
@@ -96,12 +101,12 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 - 需要适度欲望作为驱动力的创新/创业早期（过度节制会压制动力）。
 - 把公式当精确科学——忽视其价值判断成分。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 欲望超前于能力即奴役——扩张跑赢管理半径。
 - 把"节制需要"误作禁欲——卢梭并不主张消灭欲望，而是保持领先。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - "欲望"的界定带有卢梭的时代道德色彩，需结合当代语境重写参数。
 - 公式是经验模型与价值判断的混合，非可证伪的科学定律。
@@ -121,6 +126,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.3、7.1、7.3、7.4、9.2、9.4 多锚佐证）／V2 ✓（可外推到个人理财、组织扩张、欲望消费决策）／V3 ✓（"自由是商而非绝对值""比值<1时做减法"为反直觉判断）
-- **来源文件**：让-雅克·卢梭《爱弥儿》Y.md
+- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
 - **蒸馏时间**：2026-12-18
