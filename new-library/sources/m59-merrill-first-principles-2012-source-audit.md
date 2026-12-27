@@ -240,7 +240,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 - *Design Structural Framework and Peer-interaction Strategy*
 - *Teaching and Learning Quality Scales*
 
-这些线索提示当前14项工作稿并非全书最终方法单元清单。后续取得原著正文后，必须逐章判断这些项目是独立方法、章节子程序、案例材料还是评价工具；在此之前只登记为待核验候选，不新增正式Skill、不推断具体步骤。
+这些线索提示当前15项工作稿并非全书最终方法单元清单。后续取得原著正文后，必须逐章判断这些项目是独立方法、章节子程序、案例材料还是评价工具；在此之前只登记为待核验候选，不新增正式Skill、不推断具体步骤。
 
 
 ### 章节层级的待核验方法家族
@@ -256,7 +256,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 评价设计与Pebble设计检查表（Chapters 18–19）；
 - 原理的间接支持、直接研究支持及未来发展（Chapters 20–22）。
 
-这些家族与现有14项工作稿存在交叉，但不能预先合并。必须读取对应章节，按作者实际给出的目标、输入、判断规则、步骤、产出和边界确定独立性。
+这些家族与现有15项工作稿存在交叉，但不能预先合并。必须读取对应章节，按作者实际给出的目标、输入、判断规则、步骤、产出和边界确定独立性。
 
 
 ## 4H. 2007年作者综合章节的直接文本复核
@@ -406,7 +406,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 
 这提示Chapter 2除五项原则外，还包含教学策略层级和复杂问题解决评价内容。现有复杂任务表现分级Skill仅依据Merrill 2006年独立论文建立，必须与2012年第2章2.5节正文核对；第2章2.4节也可能包含尚未独立建模的“教学策略层级/原则累积”判断规则。另，p.39可见GUIDANCE段落及“guidance corollary”标题，提示指导可能形成独立的推论或方法单元。
 
-**待核验候选，不计入当前14项：**
+**待核验候选，不计入当前15项：**
 1. 教学策略层级及其适用条件；
 2. 复杂问题解决表现的评价方法（与现有merrill-complex-task-performance-scaling-assessment核对是否重复或需重构）；
 3. 示范中的注意聚焦指导（attention-focusing guidance）及指导推论。
@@ -433,3 +433,8 @@ Selected pages/Contents中出现下列具体标题或词项：
 - Canvas课程注册入口：<https://mdavidmerrill.instructure.com/enroll/9P4APF>
 
 当前可公开直接阅读的目标书内容仍以Wiley Chapter 1和USU iBook项目中的Chapter 2 p.39、p.50间断片段为限。
+
+
+## 4P. 当前候选清单数量更新
+
+截至本轮，m59已有15项draft候选Skill。第15项为 `merrill-structural-framework-design`，依据Merrill 2009年“Supporting Structure and Structure-Guidance-Coaching-Reflection Cycle”原始章节建立，并以2012年第8章标题作为待核验线索。2012年第8章正文尚未取得，因此该项仍为跨文本候选，不能宣称已由2012年原著正文确认。
