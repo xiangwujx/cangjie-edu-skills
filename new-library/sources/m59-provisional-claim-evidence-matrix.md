@@ -53,7 +53,7 @@ iBook项目展示的目录截图显示Chapter 2包含“First Principles of Inst
 目前只有目录和两个间断页面片段，不能判断其独立性；暂不新增正式Skill。
 
 
-4. 教学策略质量等级/Teaching and Learning Quality Scales：Merrill 2009年作者原始章节含“A Scale for Rating Instructional Strategies”，2012年Google Books索引也出现“Teaching and Learning Quality Scales”；须与E3课程诊断及复杂任务表现评价比较评价对象和指标，尚不计入正式Skill。
+4. Merrill教学策略层级（Levels of Instructional Strategy）：作者2006年独立论文及2009年章节提出信息呈现→示范→应用→任务中心策略的层级假设，需取得2006论文全文并核对2012年第2、5、6章；这与Frick等人的TALQ外部课程评价问卷不同。TALQ由Frick等人开发，属于第20–21章可能涉及的外部研究工具，不计为Merrill Skill候选。
 
 
 ## 2012年22章覆盖状态（目录层，不代表正文审计）
