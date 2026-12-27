@@ -18,7 +18,7 @@ related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-ide
 
 ## R — 原著依据与职责
 
-2005年第二版将原有WHERE扩展为WHERETO：W Where and Why；H Hook and Hold；E Explore and Equip；R Rethink and Revise；E Evaluate/Exhibit；T Tailor；O Organize。作者说明新增T和O是为了纳入差异化和学习序列组织。
+2005年第二版将原有WHERE扩展为WHERETO：W Where and Why；H Hook and Hold；E Explore and Equip；R Rethink and Revise；E Exhibit and Evaluate；T Tailor；O Organize。作者说明新增T和O是为了纳入差异化和学习序列组织。
 
 原著定位：Chapter 9 — Planning for Learning，pp.195–226。本Skill依据2005年英语第二版原文建立；流程清单和检查表属于本库操作化，作者框架与本库工具分开标注。
 
@@ -36,13 +36,13 @@ WHERETO是规划考虑清单，不是七个必须按固定顺序执行的教学�
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. W：让学生知道学习方向、原因和成功标准。
-2. 2. H：设计能吸引并持续保持注意的入口。
-3. 3. E：提供探索、体验、知识和技能装备。
-4. 4. R：安排重思、反思、练习和修订。
-5. 5. E：让学生展示成果并评价进展。
-6. 6. T：根据学习者差异调整内容、过程和产品。
-7. 7. O：组织活动顺序以最大化参与和理解。
+1. W：让学生知道学习方向、原因和成功标准。
+2. H：设计能吸引并持续保持注意的入口。
+3. E：提供探索、体验、知识和技能装备。
+4. R：安排重思、反思、练习和修订。
+5. E：让学生展示成果并评价进展。
+6. T：根据学习者差异调整内容、过程和产品。
+7. O：组织活动顺序以最大化参与和理解。
 
 **完成标准：** 能指出目标、证据、学习计划或评价质量的依据，并说明设计如何支持理解和迁移。
 
