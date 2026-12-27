@@ -5,7 +5,9 @@ source_chapter: Chapter 9, Moral Development, Religious Thinking, and the Questi
 authors: Lawrence Kohlberg and Clark Power
 original_publication: "Moral Development, Religious Thinking, and the Question of a Seventh Stage", Zygon 16(3) (1981), pp. 203–259
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_publication_metadata_and_partial_secondary_evidence
 ---
 
