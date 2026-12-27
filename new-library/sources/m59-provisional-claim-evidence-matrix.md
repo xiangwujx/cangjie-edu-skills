@@ -154,3 +154,10 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 官方书目介绍区分e3 Course Critique Checklist（用于评价既有教学产品）与e3 ID Checklist（配套Pebble设计模型、指导设计与开发新教学产品）。前者由 `e3-course-critique-audit` 暂时承担；后者待第19章正文核验是否构成独立检查程序或Pebble设计Skill的验收子程序。当前没有清单正文，不补写条目、评分或验收规则。
 
 
+
+
+## 第19章e3 ID Checklist的证据映射（工具归属，具体内容待原文）
+
+| 章节主题 | 现有候选 | 可确认内容 | 未取得/不得推定 |
+|---|---|---|---|
+| 第19章 Pebble-in-the-Pond Instructional Design Checklist | `pebble-in-pond-content-first-design`（暂作内嵌质量控制层） | 官方书目说明确认e3 ID Checklist与Pebble设计模型配套，用于指导新教学产品设计与开发；与第10章用于评价既有产品的e3 Course Critique Checklist不同 | 检查维度、项目顺序、评分方式、通过阈值、与第12–18章的逐项映射均未取得；当前不新增独立Skill |
