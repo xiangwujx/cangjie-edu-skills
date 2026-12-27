@@ -153,3 +153,11 @@ Cook (2019)论文Table 8将第六阶段概括为识别数据来源、开展形�
 本轮重新核对Utah State University Digital Commons、Wiley出版社和Google Books的正式书目说明，确认e3 ID Checklist与Pebble设计模型配套，用于指导新教学产品设计与开发；e3 Course Critique Checklist用于评价既有教学产品。两者不能合并。
 
 暂定将e3 ID Checklist作为 `pebble-in-pond-content-first-design` 内的设计质量控制/验收层，不新增独立Skill。该判断仅依据官方说明对工具用途的描述；第19章正文及检查表条目尚未取得，具体检查维度、顺序、评分和判定规则均未知。取得正文后再复核是否需要独立Skill。
+
+
+
+## 12. 第20–21章的证据支持类型初步审计
+
+Wiley配套站确认第20章“Indirect Support”和第21章“Direct Research Support”，两章的Heuristic Procedures资源均为密码保护。Merrill 2002年作者原始论文表明，他先通过跨理论/模型比较提炼五项原则，同时明确承认该文没有评估原则的实证支持；直接检验需要教学产品评价或比较落实/未落实原则的研究。
+
+因此，理论共同性与直接经验验证必须分开。第20章暂按理论/模型间接支持方向记录，第21章暂按实证研究直接支持方向记录；这只是章节标题与作者早期方法说明形成的待核验判断，具体证据、研究质量和结论强度必须等2012年正文。当前不新增证据评价Skill，除非正文出现明确可复用的研究筛选、质量评价或证据综合程序。
