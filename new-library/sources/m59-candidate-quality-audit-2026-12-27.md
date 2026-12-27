@@ -864,3 +864,16 @@ Frick et al. (2010)研究为观察性关联证据，不构成First Principles单
 新增一项实质性版本边界问题：Merrill 2002年ETR&D论文的Application Corollary明确列出parts-of的locate/name/describe练习；2006年scaled-strategy论文Table 1将Location列为parts-of portrayal、Find Location列为application；2009年作者章节把一般化示范原则重点限定为kinds-of、how-to、what-happens；2009年E3论文仍保留五类内容分类，但Table 7对parts-of只列Tell/Ask，Show/Do留空。2012目标书第2章p.39相关应用段落截断在“Consistent application for kinds-of...”，第3章正文未取得，不能确认2012版最终规则。
 
 **复验结论：**五类内容分类与三类可迁移技能不可混为一谈；2006年定位表征/应用不能无标记移植到2009 Table 7，也不能把2009表格空栏说成作者所有年份的一贯规则。以下五项候选已补入年份标签和证据边界：demonstration-outcome-alignment、application-feedback-coaching-fade、tell-show-ask-do-instructional-interactions、component-knowledge-skill-analysis、e3-course-critique-audit。五项均保持draft；未新增第16项Skill，也未改变2012原著覆盖率。
+
+
+## 2026-12-27续审：parts-of版本边界修订后的结构复验
+
+完成五项候选内容修订后，重新读取 `new-library/skills/m59/` 全部15个Markdown文件并检查front matter与主体结构：
+- 文件数15，唯一Skill ID 15/15；
+- 状态draft 15/15；
+- R/I/A1/A2/E/B六段结构完整15/15；
+- “原著依据与证据边界”段落完整15/15；
+- source_chapters映射仍只指向有直接可见片段的第1章或第2章；没有把仅有目录标题/二手材料的章节写成2012原著覆盖；
+- 其余章节映射留空，符合正文未取得的证据状态。
+
+该检查仅确认结构与映射完整，不代表15项内容已通过最终验收。
