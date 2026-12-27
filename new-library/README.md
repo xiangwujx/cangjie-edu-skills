@@ -9,7 +9,15 @@
 - 已完成：m60 — R. Keith Sawyer（主编）, *The Cambridge Handbook of the Learning Sciences*, Second Edition（2014）。旧版7项候选已整理为7项标准化Skill，全部按内部逻辑自洽标准验收。直接读取原著为Sawyer前言pp. xix–xxiii；第1–36章正文未读取，限制已明确记录，不再追查无结果入口。最终记录：sources/m60-final-acceptance-2026-12-27.md。
 - 已完成：m61 — R. Keith Sawyer（主编）, *The Cambridge Handbook of the Learning Sciences*, Third Edition（2022）。旧版7项候选已整理为7项标准化Skill，全部按内部逻辑自洽标准验收。直接读取原著主要为Sawyer前言；第1–33章正文未读取，限制已明确记录，不再追查无结果入口。最终记录：sources/m61-final-acceptance-2026-12-27.md。
 - 已完成：m62 — Daniel N. Stern, *The Interpersonal World of the Infant*（1985）。7项旧候选已整理为7项标准化Skill，全部按内部逻辑自洽标准验收。原著连续正文未读取，限制已明确记录，不再追查无结果入口；其中1项明确标为分析者扩展。最终记录：sources/m62-final-acceptance-2026-12-27.md。
-- 当前进行中：m63 — George Siemens, “Connectivism: A Learning Theory for the Digital Age”（《连通主义学习理论》）。目标为2005年原始论文，先核对正式发表文本和现有旧Skill逻辑。
+- 已完成：m63 — George Siemens, “Connectivism: A Learning Theory for the Digital Age”（2005）。7项Skill按内部逻辑和来源层级验收；最终记录：sources/m63-final-acceptance-2026-12-27.md。
+- 已完成：m64 — 井上哲次郎『教育ト宗教ノ衝突』（1893年增补第二版）。7项批判性阅读Skill按内部逻辑验收；日文连续正文未读取，限制保留。最终记录：sources/m64-final-acceptance-2026-12-27.md。
+- 已完成：m65 — Aaron Stupple, *The Sovereign Child*（2025）。7项Skill按内部逻辑验收；全书正文未读取，限制保留。最终记录：sources/m65-final-acceptance-2026-12-27.md。
+- 已完成：m66 — Henry A. Giroux, *Teachers as Intellectuals*（1988）。7项Skill按内部逻辑验收；1988年初版正文未读取，2024年重发行版分开处理。最终记录：sources/m66-final-acceptance-2026-12-27.md。
+- 已完成：m67 — Henry M. Wellman, *Making Minds: How Theory of Mind Develops*（2014）。7项Skill按内部逻辑验收；五项量表另以Wellman与Liu 2004年原始论文为直接来源。最终记录：sources/m67-final-acceptance-2026-12-27.md。
+- 已完成：m68 — Henry A. Giroux, *On Critical Pedagogy*（2011）。7项Skill按内部逻辑验收；跨书重复方法复用m66规范版，2011年文集正文未读取，限制保留。最终记录：sources/m68-final-acceptance-2026-12-27.md。
+- 已完成：m69 — Ivan Illich, *Deschooling Society*（1971）。完整英文文本副本已读取；修正“radical monopoly”误归属，第三方托管文本的初版扫描身份限制保留。最终记录：sources/m69-final-acceptance-2026-12-27.md。
+- 已完成：m70 — Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*（2022）。7项Skill按内部逻辑验收；区分2000、2007、2022三个来源阶段，2022年全书正文未读取，限制保留。最终记录：sources/m70-final-acceptance-2026-12-27.md。
+- 当前进行中：m71 — 下一本以catalog.json中的正式书目和现有候选Skill为准。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
@@ -65,17 +73,17 @@
 - skills/m58/：从《教育过程》蒸馏的新 Skills（当前28条候选）
 - skills/m59/：梅里尔《首要教学原理》15项候选工作稿（全部draft）；已明确登记第6章问题解决事件、第12–19章原型设计与设计评价、第20–22章证据/未来展望等未决缺口；外部TALQ只作为研究证据，不计为Merrill Skill。
 
-## 单本完成标准
+## 单本完成标准（按用户最新指令）
 
-1. 核验作者、书名、原语言、版本与文本范围。
-2. 覆盖全书正文，不以目录或二手摘要代替原文。
-3. 每个 Skill 区分原著明确主张、文本结构性概括和蒸馏者操作化扩展。
-4. 每个 Skill 提供适用条件、输入、执行步骤、输出和失效边界。
-5. 来源可回溯到原著章节与印刷页码。
-6. Skills 数量由原著内容决定，不按旧 Skills 数量配额，也不为凑数拆分。
-7. 新库文件、索引、来源记录与 GitHub 提交均完成检查。
+1. 确认作者、书名、原语言和足以识别目标作品的正式版本；版本差异不影响内容时不反复追究。
+2. 如能取得原著正文，按原文核验；如正文入口没有结果，不无限追查，明确记录实际可得范围。
+3. 区分作者原文明确主张、作者引用的他人观点、跨书延伸和本库操作化，不伪称原著覆盖。
+4. 每项Skill具备R/I/A1/A2/E/B结构、适用条件、输入、执行步骤、产出、停止条件和证据边界。
+5. 完成现有Skills的内部逻辑自洽、概念边界、职责分工、输入输出和交接关系审查；重复项复用规范版，不复制维护。
+6. 不为凑数增加Skill；不把无法核实的二手线索补写成作者方法。
+7. 全量复验文件、唯一ID、结构、状态、索引和GitHub写回记录；完成后标记accepted，并进入下一本。
 
-未满足以上条件，不标记该书完成。
+原著正文未取得不自动阻止本书按内部逻辑验收结项，但必须保留来源覆盖限制，不得宣称完成了未读正文的原文核验。
 
 
 2026-12-27续审补充：Wiley Instructor Companion Site虽列出逐章启发式程序，但下载入口要求教师登录，Chapter 12资源明确受密码保护，未计入原著正文。另取得Cook (2019)博士论文开放全文，作为Pebble模型的二手应用案例，帮助区分功能原型形成、第17章原型最终化、第18章评价与修订三个待核验环节；该论文引用Merrill (2013)，不能替代2012年第一版正文，也不能将案例作者的情境化做法写成Merrill原著方法。m59仍为进行中，15项候选全部draft。
@@ -236,3 +244,24 @@ Cook (2019)基于Merrill 2013修订版的应用论文提供问题原型、问题
 2026-12-27最新结构复验
 
 补入第6章和第12–18章后续版本对照后，重新验证15个Skill文件：ID唯一、全部draft、六段结构及来源/质量/证据边界字段齐全；SKILL-INDEX为15行，与目录一致。该检查不等于内容最终验收。
+
+- sources/m67-wellman-making-minds-2014-source-audit.md：m67原著书目、目录及2000/2007补充来源层级
+- sources/m67-current-status-2026-12-27.md：m67当前进度与续接基准
+- sources/m67-legacy-candidate-audit-2026-12-27.md：m67旧候选来源与概念边界审计
+- sources/m67-skill-handoff-contracts-2026-12-27.md：m67七项Skill交接契约
+- sources/m67-final-acceptance-2026-12-27.md：m67最终验收记录
+- sources/m68-giroux-on-critical-pedagogy-2011-source-audit.md：m68原著书目与文本范围基准
+- sources/m68-current-status-2026-12-27.md：m68当前进度与续接基准
+- sources/m68-legacy-candidate-audit-2026-12-27.md：m68旧候选跨书来源与重复审计
+- sources/m68-skill-handoff-contracts-2026-12-27.md：m68七项Skill交接契约
+- sources/m68-final-acceptance-2026-12-27.md：m68最终验收记录
+- sources/m69-illich-deschooling-society-1971-source-audit.md：m69原著书目与全文范围基准
+- sources/m69-current-status-2026-12-27.md：m69当前进度与续接基准
+- sources/m69-legacy-candidate-audit-2026-12-27.md：m69旧候选原文与概念边界审计
+- sources/m69-skill-handoff-contracts-2026-12-27.md：m69七项Skill交接契约
+- sources/m69-final-acceptance-2026-12-27.md：m69最终验收记录
+- sources/m70-spelke-what-babies-know-2022-source-audit.md：m70原著书目与2000/2007补充来源基准
+- sources/m70-current-status-2026-12-27.md：m70当前进度与续接基准
+- sources/m70-legacy-candidate-audit-2026-12-27.md：m70旧候选来源与逻辑审计
+- sources/m70-skill-handoff-contracts-2026-12-27.md：m70七项Skill交接契约
+- sources/m70-final-acceptance-2026-12-27.md：m70最终验收记录
