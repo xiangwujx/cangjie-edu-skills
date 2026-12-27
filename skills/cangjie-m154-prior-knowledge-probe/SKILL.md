@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 > 「学生的已有知识会促进或阻碍学习：准确而激活的先备知识是学习的支点，错误的前概念则是静默的破坏者；教学必须先探明学生'已经在那里'的东西。」【转述·推断】
 
+> **Original principle (English, 2010 ed., Introduction, p. 4):** “Students’ prior knowledge can help or hinder learning.”
+
 — 原著定位：Introduction, p. 4（原理一总述）；Chapter 1, pp. 10–39。引号内为本Skill的综合转述，不是原著逐字引文；「先探后教」是蒸馏者操作模型。
 
 ---
