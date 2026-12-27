@@ -2,15 +2,18 @@
 name: cangjie-m149-learning-hierarchy
 description: |
   当学生"讲了不懂、练了不会"，你怀疑是前置基础缺失时；或要把一个复杂技能排成"先教什么、后教什么"的顺序时使用。语言信号：「学生总是学不会是不是基础没打好」「应该先教哪一步」「为什么下位规则没掌握就解不了大题」。适用于数学/语法/操作流程/诊断推理等结构良好领域的排序与前测补缺；不适用于创造性技能、价值判断等难分解的整体能力，也不把层级当心理发展顺序。英文触发：learning hierarchy / prerequisite skills / task analysis / cumulative learning.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 三.认知迁移建构模型二"学习层级"；二.总纲表3论点五；表4智力技能五级；四.解析本书方法论第二种"层级分析"；七.理性批判〔纠偏〕误读二
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著主题锚点：智力技能的学习层级与先决能力。解析材料锚点：第三节学习层级模型、表4及第四节层级分析；具体原著页码待逐页复核。
 tags: [hierarchy, prerequisite, sequencing, remediation, intellectual-skills]
 related_skills: [cangjie-m149-task-analysis, cangjie-m149-outcome-classifier, cangjie-m149-transfer-test]
 ---
 
 # 学习层级分析：把"教学顺序"从经验变成可检验的结构
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「从终点能力出发，问'要完成它，必须先会哪些更简单的？'逐层下推，画出箭头图；箭头表示'包含'，不表示'时间'。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-outcome-classifier, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：智力技能五级层级图（三.模型二、表4）
 - **问题**：智力技能之间是否有依赖关系？上位技能该不该先教下位？
@@ -93,12 +98,12 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-outcome-classifier, ca
 - 创造性技能、综合素养、价值判断等难以分解为先决链的能力。
 - 存在"整体先于部分"有效学习路径的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把层级当学生发展顺序（七.纠偏误读二）——层级只决定"先教什么"，不判定"几年级才能学"。
 - 层级画成教材目录，分解过细产生碎片化、"永远补基础"。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 层级是"任务逻辑依赖"而非"心理必然"，其经验支持不均，解析文本明言"对整体先学的反例着墨少"。
 - 内部/下位技能的诊断手段薄弱，前测按同一目标体系编写，易"以考定缺"形成循环。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-outcome-classifier, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.模型二、二.表3论点五、表4五级、四.层级分析、七.纠偏误读二多处佐证）／V2 ✓（可外推到进阶课程排序、技能认证体系等书中未明说场景）／V3 ✓（"箭头是包含不是时间""层级是假设不是心理事实"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
