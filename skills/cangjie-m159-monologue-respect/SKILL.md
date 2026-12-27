@@ -2,7 +2,8 @@
 name: cangjie-m159-monologue-respect
 description: |
   当你看到孩子或成人自言自语、大声思维、各说各话，本能想去制止、纠正"你怎么不跟别人说话"时，用这条尊重律判断该不该介入。语言信号：「不许自言自语」「别一个人嘟囔」「自言自语是不是有问题」「安静下来」。适用于幼儿教育、课堂纪律、自我学习出声思考、对"不许说话"纪律的反思；不适用于以规则秩序为硬约束或真正需要即时纠错的场合。英文触发：private speech / self-talk / monologue as thinking / don't stop self-talk / egocentric speech.
-source_book: 《儿童的语言和思维》 让·皮亚杰
+source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
+source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 1.4终极命题；2.4分析与应用；4.1论点一；4.2「自我中心言语」边界；六「第三步·不急于纠偏（Refrain）」；9.1「独白尊重律」；7.2核心短句
 tags: [egocentric-speech, monologue, respect, self-talk, non-intervention]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop, cangjie-m159-decentering-drill]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 
 # 独白尊重律：自言自语是思维的脚手架
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「自我中心是发展的必经花园，不是待铲除的杂草。」【原文·短句】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验依据与案例化演示 (Past Application)
+
+> **案例归属规则：**皮亚杰在Maison des Petits等场域开展或记录的观察、原著中的访谈片段、后续维果茨基等人的理论回应，以及本Skill构造的教学/沟通工具必须分别标明。不能将后续理论解释倒置为皮亚杰原著结论。
 
 ### 案例 1："我的火车去巴黎"（1.4 / 2.4 / 十一）
 - **问题**：孩子搭积木时自言自语"我搭了一列火车去巴黎"，旁人听不懂也不回应。
@@ -94,12 +99,12 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 - 需要建立基本课堂秩序、安全规则的场合——尊重不等于无规则。
 - 对方明确表示被打扰、希望停止的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把自我中心当病理或道德缺陷去铲除（1.2、4.2）。
 - 浪漫化自言自语、完全拒绝社会化引导——皮亚杰承认社会化规范最终要覆盖它。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 皮亚杰视自我中心言语为非社会性残余，维果茨基视为自我调节工具——当代共识是互补整合，非任一方全胜。
 - AI 作为"永不误解、无立场"的陪练，可能让去中心化失去对象（Q6）。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论二、1.4终极命题、2.4、4.2自我中心主义、Q2、六第三步、9.1、十一多处佐证）／V2 ✓（可外推到纪律设计、会议管理、AI陪伴反思等书中未逐一展开的场景）／V3 ✓（"自我中心是必经花园非杂草、禁言可能拆掉思维现场"为反直觉判据）
-- **来源文件**：让·皮亚杰《儿童的语言和思维》Y.md
+- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
+- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
 - **蒸馏时间**：2026-12-18
