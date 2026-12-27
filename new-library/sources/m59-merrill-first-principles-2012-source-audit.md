@@ -1554,3 +1554,36 @@ Wiley Instructor Companion Site确实列出第1—22章，并为每章列有“S
 - Wiley instructor verification page: https://professor.wiley.com/CGI-BIN/JSMPROXY?DOCUMENTID=0470900407&DOCUMENTSUBID=1&PRFVALNAME=doc%2FSyllabusandOutlinesofHeuristicProcedures.doc&service=DOCUMENTDIRECTORDEV
 
 **状态结论：**第2章仍只有p.39和p.50两个间断片段，不能记为完整覆盖；第6章仍未取得正文或配套启发式程序。此轮增加的是片段解释精度和官方受限资源访问证据，不改变正文覆盖率。
+
+
+## 4BS. Google Books索引词项再定位与日本馆藏路径复核（2026-12-27）
+
+本轮对Google Books目标书记录的“Selected pages / Contents / Common terms and phrases”再次定向检索，出现以下可定位词项：
+
+### 第6章问题解决策略线索
+- “Prescribed Instructional Events for Whole Problem Application”
+- “Coached Problem Application Using Structural Framework”
+- “Problem-solving event procedure”
+- “Doid”“Doex”“Conditions”“consequence”等词项
+
+这些词项进一步支持第6章可能涉及整题应用事件处方、结构框架支持下的教练式应用，以及问题解决事件程序。但Google Books当前只显示索引/内容定位词，不提供这些条目的连续正文、准确页码、定义、操作顺序或判定规则。它们只能作为后续取得原文时的核验清单，不能据此复原程序或更新2012正文覆盖率。
+
+### 第15章组件技能策略线索
+- “Content for WhatHappens Component SkillInterview”
+- “Component Skill Checklists”
+- “Checklist for Component Skills in Photograph Composition”
+
+这些词项显示第15章附近存在组件技能访谈内容、组件技能检查表，以及摄影构图这一领域案例检查表的线索。它们使第15章的待核验重点从一般“组件技能分析”细化为：访谈材料的输入/输出、检查表的构建规则、清单如何用于具体技能/领域案例。当前仍没有取得访谈问题、清单条目或作者说明正文，不能把这些索引词项写成Skill步骤。
+
+### 其他设计章节线索
+Google Books索引另列“Design a Problem Prototype”“Designing Functional Prototypes”“Finalize the Functional Prototype”“Design Assessment and Evaluation”“The Pebble-in-the-Pond Instructional Design Checklist”等标题/词项。它们与正式目录中的第12、13、17、18、19章主题相符，但不提供章节正文或清单内容。
+
+### 日本馆藏与电子借阅路径
+CiNii Books记录目标书ISBN 9780470900406，列出日本两处大学馆藏：东海大学中央图书馆和立命馆大学图书馆；CiNii页面显示的出版项为Pfeiffer, c2013、1st ed，文本语言为英语。该书目记录可用于确认日本馆藏位置，不改变出版社将目标作品标示为2012年出版的既定目标版本范围。OverDrive/Libby另有该ISBN的电子书记录，并提供按城市或图书馆查找数字馆藏的入口；页面没有显示可直接访问的全文，也没有证明东京某一具体图书馆持有该书。
+
+本轮未取得新增原著正文。后续可继续以这些精确词项追踪合法全文/馆际获取，但版本书目差异不再展开追究。正文覆盖状态不变：第1章有完整公开摘录；第2章仅有p.39、p.50两个间断作者内容片段；第3–22章仍未取得连续正文。
+
+来源：
+- Google Books, *First Principles of Instruction* (ISBN 9780470900406): https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C
+- CiNii Books, NCID BB26893809: https://ci.nii.ac.jp/ncid/BB26893809
+- OverDrive/Libby, ISBN 9780470900406: https://www.overdrive.com/media/1093929/first-principles-of-instruction
