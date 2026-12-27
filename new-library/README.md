@@ -685,3 +685,20 @@ Piero Ferrucci, *I bambini ci insegnano*（Milano: Mondadori，1997年，约155�
 - 交叉审计：sources/m128-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m128-current-status-2026-12-27.md
 - 阶段验收：sources/m128-final-acceptance-2026-12-27.md
+
+
+## m129《正面管教》
+
+Jane Nelsen, *Positive Discipline: Teaching Children Self-Discipline, Responsibility, Cooperation and Problem-Solving Skills*（1981年英文初版）。
+
+- 新库Skill：skills/m129/（11项）。
+- 来源状态：provisional_source_limited；1981年初版连续正文未取得。1985、1987和2011年后续版本及官方培训资料仅用于辅助和版本区分。
+- 1981年初版副标题直接支持自律、责任、合作和问题解决四项目标。
+- 错误目标、自然与逻辑后果、鼓励、班级会议和家庭会议可在1985/1987年后续版本目录中确认；“先连接再纠正”和“3Rs and H”标记为后续扩展。
+- 当前验收：现有材料范围内内部重建完成，不宣称1981年全文逐段核验。
+- 来源审计：sources/m129-nelsen-positive-discipline-source-audit-2026-12-27.md
+- 旧候选审计：sources/m129-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m129-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m129-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m129-current-status-2026-12-27.md
+- 阶段验收：sources/m129-final-acceptance-2026-12-27.md
