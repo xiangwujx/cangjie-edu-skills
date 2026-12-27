@@ -30,7 +30,7 @@ quality_checks:
 
 - 先将目标归入information-about、parts-of、kinds-of、how-to、what-happens五类成分知识，并另行识别是否属于行为表现。
 - information-about以事实、关联和限定信息的陈述与回忆为主；Merrill 2009年Table 6将其具体表征列为NA，因此本Skill不为该类成分预设Show/Do。
-- parts-of需要呈现部件名称、描述及其相对于特定整体的位置，并检查学习者能否回忆名称/位置。Merrill 2009年Table 7没有为parts-of列出独立Show事件；位置图示可作为辅助表征，但不能据此声称作者要求进行标准Show演示。
+- parts-of需要呈现部件名称、描述及其相对于特定整体的位置，并检查学习者能否回忆名称/位置。按Merrill 2009年E3论文Table 7，parts-of没有独立Show事件；但版本比较必须保留：Merrill 2006年scaled-strategy论文将parts-of的具体表征列为Location，2009年作者章节则把一般化示范原则主要限定于kinds-of、how-to、what-happens。故2009 Table 7的空栏只代表该表的事件配置，不能倒推所有年份都排除部件定位表征。位置图示若有必要，可作为辅助表征，并明确标注为设计者扩展或早期版本对照。
 - kinds-of需要定义、正例、反例和关键属性；how-to需要完整程序与操作示范；what-happens需要过程、条件、事件变化和结果的可视化表征。
 - 行为表现用可观察的行为示范或角色建模。
 - 指导学习者理解一般信息与具体情境应用之间的关系，并帮助其把信息及其应用联系到先前获得的技能或知识结构。2012年第二章p.39可见原文明确说明，适当指导会增强示范带来的学习效果；该页指导段首句的部分短语被屏幕标注遮挡，不据此补写指导的完整操作定义。
@@ -60,7 +60,7 @@ quality_checks:
 # B — Boundaries
 
 原著明示：Merrill 2009年E3论文Table 6区分五类成分的信息与具体表征，Table 7分别规定适用的Tell/Ask/Show/Do策略；其中information-about与parts-of没有独立Show/Do项目，示范质量量规Table 3聚焦kinds-of、how-to、what-happens和whole task。该文Table 7脚注明确说明其策略表改编自Merrill 1999、2001年材料。Merrill 2009年章节指出行为目标需要行为建模；Merrill 2006提出示范指导应聚焦一般信息与具体表征之间的对应关系，并强调媒体必须与示范内容相关。2012年第一章批评只有Tell、缺乏Show的教学（印刷pp.9–11）；第二章p.39的片段补充了指导如何建立一般信息、具体应用与既有知识结构之间的联系。操作化扩展：目标—示范匹配表。
-特别边界：Table 6将parts-of的位置列为具体表征内容，但Table 7没有为parts-of列出Show/Do事件。应保留“表征信息”与“规定的教学事件”两个层次，不据Table 6单项推导出Table 7未列出的事件。
+特别边界与版本差异：Merrill 2006年论文将parts-of的portrayal列为Location；Merrill 2009年E3论文Table 6仍保留部件位置表征，但Table 7没有为parts-of列出Show/Do；Merrill 2009年作者章节又将示范原则的可迁移技能重点列为kinds-of、how-to、what-happens。应分别保留各文本的年份、分类层级和表格用途，不能把2006的Location portrayal自动移植为2009 Table 7的规定Show事件，也不能将2009表格空栏追溯成作者一贯立场。2012目标书第2章p.39未显示相关段落的完整后续，第3章正文也未取得，故2012版最终处理仍待原文。
 边界：作者的类型分类是设计框架，不应被误写成穷尽一切学习目标的心理学分类。
 
 ## 原著依据与证据边界
