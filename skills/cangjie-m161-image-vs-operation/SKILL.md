@@ -2,7 +2,8 @@
 name: cangjie-m161-image-vs-operation
 description: |
   当你分不清对方是"看懂了直观演示"还是"真的能逻辑运算"、或想把教学从看图/听讲升级到真正理解时使用。语言信号：「看图他都懂，做题就不会」「演示看明白了」「是不是只会死记」「怎么判断真懂假懂」。适用于直观教学评估、图表/演示设计、数学与逻辑教学诊断；不适用于本就只需识别图像或记忆外观的任务。英文触发：image vs operation / figurative vs operative / intuitive image / reversible operation / visual understanding trap.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
+source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
+source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
 source_chapter: 4.1上篇③"认知的两个方面：图像与操作"；六.第四环"辨析"；7.1论点五；2.2"区分认知的图像与运算"
 tags: [image-operation, representation, intuition, reversibility, understanding-test]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle, cangjie-m161-maturity-training-match]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 
 # 图像—运算辨析：看懂演示不等于逻辑理解
 
-## R — 来源摘录（解析稿转述，非逐字原文）
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「直观只能提供图像，逻辑理解必须进入运算。」【解析稿转述；原著页码待核】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
 ### 示例 1：守恒任务中的知觉干扰（经典任务的简化说明，具体原著出处待核）
 - **问题**：同一杯水倒入高细杯，儿童断言"高杯更多"。
@@ -92,12 +97,12 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 - 需要快速感知而不是理解的场景（如导航指示、警示图标）。
 - 结构尚未形成、连图像都没有的空白起点。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 直观教学万能论：以为越形象越易懂，实则制造"我懂了"的错觉（论点五）。
 - 把符号/结论的复述当作运算理解。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 前数字时代写作，对屏幕动画、交互式可视化的认知效果无原生论述，需当代实证补充（8.2）。
 - 图像与运算的划分在领域特异性研究中需更细粒度处理。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.1上篇③、六.第四环、7.1论点五、2.2理论革新多处佐证）／V2 ✓（可外推到可视化设计、演示评估、图表教学等书中未明说场景）／V3 ✓（"看懂演示不等于理解"为反直觉判断）
-- **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
+- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
+- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
 - **蒸馏时间**：2026-12-18
