@@ -4,8 +4,8 @@ description: |
   当你在做课程/教育方案，却说不清自己是在"工程化开发"还是"诠释性理解"、或想引入批判视角审视方案时使用。语言信号：「我们是在做工程还是做诠释」「课程能不能被设计出来」「要不要引入批判视角」「这只是技术活吗」。适用于课程研究定位、方案哲学反思、引入再概念化视角；不适用于纯操作执行，也不把范式之争当非此即彼。英文触发：curriculum development vs understanding / reconceptualization / paradigm positioning / currere / Pinar.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
 source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
-source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
-source_chapter: 2.总纲·核心立论⑧⑨；8.认知迁移体系·模型5范式定位；问题篇（开发范式到理解范式、再概念化引介）；7.理性批判·张华/派纳再概念化
+source_chapter_status: 旧稿范式定位内容暂作跨章比较框架；具体对应章节与作者立场待正文核验，不得视为单一章节方法
+source_chapter: 暂不指定单一章节；涉及第三编第八至十章课程探究模式及第四编第十一章课程理论构建的比较性议题，待原文确认
 tags: [paradigm, reconceptualization, curriculum-understanding, critical-reflection, Pinar]
 related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analysis-five-step, cangjie-m116-definition-awareness]
 ---
