@@ -802,3 +802,12 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 ## 2026-12-27续审：Google Books内部标题线索再核验
 
 本轮再次检索Google Books目标书HTML文本记录，Selected pages/Contents区域还列出“WhatHappens Component Skill Interview”“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Acquire a Sample of Problem Portrayals”“Design Strategies for Component Skills”“WhatHappens Instructional Strategy Experiential”“Furniture Sales”“Identify Content Goal and Learner Population”“Finalize the Functional Prototype”等内部标题/内容词项。它们可辅助定位第6、13、15、17章的原文检索重点，但仍只是预览元数据，不是正文、完整表格或方法步骤。再次尝试打开Google Books HTML预览入口失败；Wiley官方页只确认目录、索引及第1章公开摘录。原著直接覆盖范围不变；第6、13、15、17章缺口继续登记。15项候选仍全部draft，不因目录/索引线索提前定稿。
+
+
+## 2026-12-27续审：Pebble-in-the-Pond前期作者原始论文与15项候选检查
+
+本轮重新通读Merrill 2002年“A Pebble-in-the-Pond Model for Instructional Design”（作者公开全文，Performance Improvement 41(7), 39–44）。论文明确Pebble模型是内容优先设计模型，五个涟漪为整体问题规格、问题递进、成分知识技能分析、教学策略、界面设计；其后进入制作。作者明确指出模型图不包括前端分析、实施和评价，这些仍是完整ISD的必要活动。整体问题需明确输入、输出/目标及完成步骤；递进中的每个问题都要完整说明输入、输出和步骤，并确保序列覆盖目标所需成分；成分分析包含information、parts、kinds、how-to、what-happens；教学策略把Tell/Ask/Show/Do与成分类型结合，并安排成分顺序、指导和教练；问题与成分教学交替编排，逐步撤除指导。以上属于Merrill 2002独立原始论文，不计作2012年目标书第11章正文覆盖。
+
+本轮通过GitHub目录API确认15项候选文件全部存在，并读取了每项文件的头部来源映射、边界和末尾状态。当前职责分工基本合理：整体任务规格、任务递进、成分分析、成分在整体问题中的教学序列、Pebble宏观流程应分层处理；Tell/Show/Ask/Do互动映射、示范匹配、应用反馈与教练渐退也应分层处理。最终验收必须检查这些候选之间是否重复规定同一流程。2002论文不能补足2012年第12、17、18、19章的功能原型、最终化、设计评价及e3 ID Checklist正文缺口。
+
+2012年目标书新正文未取得，直接覆盖率不变；15项候选继续draft。详细记录已写入m59来源审计档案。
