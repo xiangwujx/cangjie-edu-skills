@@ -1,9 +1,235 @@
-undefined
+# 教育学新 Skill 库索引
+
+## m58 — Jerome S. Bruner, *The Process of Education* (1960)
+
+原著语言：英语。正文六章。当前已建立 28 个新 Skill 候选文件。数量不是预设目标，后续若原著还存在可独立迁移的方法单元，可继续增加；若两个单元经核对并无独立决策功能，也可合并或调整。
+
+| 序号 | Skill ID | 名称 | 原著依据 |
+|---:|---|---|---|
+| 1 | bruner-structure-transfer | 学科结构识别与迁移设计 | 第2章，pp.17–32 |
+| 2 | bruner-spiral-sequencing | 螺旋课程与知识序列设计 | 第1–3章，重点第3章 pp.33–54 |
+| 3 | bruner-readiness-representation | 学习准备与知识表征匹配 | 第3章，pp.33–54 |
+| 4 | bruner-intuition-analysis | 直觉猜想与分析检验的双路径思维 | 第4章，pp.55–68 |
+| 5 | bruner-learning-interest | 学习兴趣与多元动机维护 | 第5章 pp.70、72–73、79–80 |
+| 6 | bruner-teacher-subject-mastery | 教师学科掌握与教学判断 | 第1、6章，pp.15–16、81–92 |
+| 7 | bruner-teaching-aids-fit | 教学媒介与教育目标匹配 | 第6章，pp.81–92 |
+| 8 | bruner-discovery-learning | 发现式学习任务设计 | 第2章 pp.19–21；第3章 pp.50–51 |
+| 9 | bruner-learning-episode-design | 学习事件结构与信息密度设计 | 第3章 pp.48–51 |
+| 10 | bruner-structure-assessment | 学科结构导向的评价与考试设计 | 第2章 pp.29–30 |
+| 11 | bruner-curriculum-worthwhile-content | 课程内容价值与连续性审查 | 第3章 pp.52–54 |
+| 12 | bruner-teacher-intellectual-model | 教师作为学科榜样与思维示范者 | 第4章 pp.67–68；第6章 pp.89–91 |
+| 13 | bruner-educational-aims-curriculum-balance | 教育目标与课程平衡设计 | 第1章 pp.1–16；第5章 pp.75–80 |
+| 14 | bruner-curriculum-co-design | 学科专家与教育实践者协同编制课程 | 第1章 pp.2–3；第2章 pp.17–18；第3章 pp.47–48 |
+| 15 | bruner-curriculum-trial-revision | 课程试行、研究与迭代修订 | 全书六章，重点第2–6章 |
+| 16 | bruner-learning-through-disciplinary-inquiry | 以学科探究活动组织真实学习 | 第1章 pp.13–14；第2章 pp.20–21 |
+| 17 | bruner-productive-question-design | 设计具有推进力的适度挑战问题 | 第3章 pp.39–40 |
+| 18 | bruner-selection-meritocracy-risk-review | 教育选拔与竞争激励的长期风险审查 | 第5章 pp.76–80 |
+| 19 | bruner-heuristic-strategy-algorithm-selection | 启发式策略与算法的选择及组合 | 第4章 pp.63–65 |
+| 20 | bruner-active-attention-engagement-design | 学习注意水平与主动参与环境设计 | 第5章 pp.71–72 |
+| 21 | bruner-institutional-support-teacher-professionalism | 教师专业成长与教学自主的制度支持 | 第6章 pp.88–90 |
+| 22 | bruner-early-probabilistic-reasoning | 概率直觉先行与形式计算后置 | 第3章 pp.44–45；依据 Inhelder 会议备忘录 |
+| 23 | bruner-foundational-logical-operations-pre-curriculum | 跨学科逻辑基础操作前课程设计 | 第3章 pp.45–47；依据 Inhelder 会议备忘录 |
+| 24 | bruner-cross-disciplinary-concepts-inquiry-attitudes | 跨学科通用概念与探究态度课程设计 | 第2章 pp.26–28 |
+| 25 | bruner-understanding-through-intelligent-practice | 以有意义的实践活动形成并检验理解 | 第2章 pp.29–30 |
+| 26 | bruner-feedback-intuitive-errors-conjectures | 对探索性猜想与直觉错误进行双重反馈 | 第4章 pp.64–68 |
+| 27 | bruner-long-short-term-educational-goals | 长期教育目标与短期学习步骤的双向校准 | 第5章 p.69 |
+| 28 | bruner-programmed-sequence-immediate-feedback | 程序化教学序列与即时反馈设计 | 第6章 pp.82–84 |
+
+## 蒸馏说明
+
+- 第2章的发现式教学与学科结构教学有关联，但核心决策问题不同：前者设计学习者如何生成并验证概括，后者决定课程应围绕何种基本结构组织，因此暂时分列。
+- 学习事件设计与动机设计有交叉，但前者聚焦单次学习事件的获得、转化、评价、密度和时长；后者聚焦内容兴趣、求知欲、掌握感与持续动机。课堂注意唤起和参与节奏由第20项处理，长期/短期目标校准由第27项处理。
+- 结构性评价独立处理考试如何检测基本原理与事实联系，并如何反向影响课程。
+- 教师学科掌握处理知识沟通和教学判断；教师榜样 Skill 处理教师如何通过自身的学科实践、探索态度与错误修正向学生示范；教师制度条件由第21项处理。
+- 教育目标平衡处理教育系统的多目标权衡和学科资源配置；课程内容价值审查处理具体内容的去留与纵向连续性；选拔与竞争造成的早期机会锁定由第18项处理。
+- 课程协同编制处理课程开发团队的专业构成与共同工作；课程试行修订处理课程假设如何经实践证据检验。
+- 第7项处理教学媒介的总体功能与系统整合；第28项专门处理程序化教学中的问题序列、即时反馈和难度递进。第22项处理概率概念从定性不确定性到形式计算的教学序列；第23项处理跨学科一般逻辑操作的前课程设想；第24项处理跨学科共同概念与探究态度，不替代单一学科结构设计。
+- 课程内容价值审查只处理具体内容价值、必要性和纵向连续性，不再承担横向学科资源平衡或选拔风险审查。
+- 具体步骤、表格和检查标准属于新库操作化扩展，不伪称为布鲁纳原文的固定流程。
+
+## 证据矩阵
+
+- 28 个 Skill 的逐项原著依据、印刷页码、文本概括、操作化扩展和误读风险见 sources/m58-claim-evidence-matrix.md。
+
+## 状态说明
+
+- 已创建：28 个新 Skill 文件。
+- 已创建：独立新库 README、FRAMEWORK、原著来源档案。
+- 当前状态：28/28 个 Skill 均已完成内容与结构复核；全书六章覆盖、来源归属、印刷页码、职责边界、交叉引用及文件一致性检查通过。
+- 本书已验收完成，可计入完成书数。
+- 最终验收记录见 sources/m58-final-acceptance.md。
+- 本索引只管理 new-library/，不引用或维护旧库 Skills。
+
+
+## m59 — M. David Merrill, *First Principles of Instruction* (2012)
+
+原著语言：英语。版本：Pfeiffer / John Wiley & Sons，2012，纸本ISBN 978-0-470-90040-6；电子版ISBN 9781118235027（EPUB）、9781118221198（PDF）、9781118259580（MOBI）。出版社目录列22章。2020年修订版（ISBN 9780997075557）不作为本次替代文本。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 现有15项Skill已完成职责边界、输入输出、执行顺序、停止条件与交接关系复核，全部标记accepted；验收范围明确为internal_coherence_only，原著覆盖状态明确为partial_2012_target_text。2012年目标书直接可读范围为第1章印刷pp.5–18完整公开摘录，以及第2章印刷p.39、p.50两个间断片段；第3–22章连续正文未取得。该证据限制保留，不再追查不可得章节，也不宣称完成22章原文覆盖。最终记录见 sources/m59-final-acceptance-2026-12-27.md。
+
+| 序号 | Skill ID | 名称 | 当前主要依据 |
+|---:|---|---|---|
+| 1 | merrill-problem-centered-whole-task-design | 真实整体任务导向的教学设计 | Merrill 2002；2007a综合稿；2007b任务中心论文 |
+| 2 | merrill-task-progression-complexity-design | 整体任务递进与复杂度控制 | Merrill 2002；2007a综合稿；2007b任务中心论文 |
+| 3 | merrill-prior-experience-activation | 先备经验激活与认知结构搭桥 | Merrill 2002；2007a综合稿；2012第1章 |
+| 4 | merrill-demonstration-outcome-alignment | 演示形式与学习结果类型匹配 | Merrill 2002；2007a综合稿；2009章；2012第1章 |
+| 5 | merrill-application-feedback-coaching-fade | 应用练习、反馈与指导渐退 | Merrill 2002；2007a综合稿；2009章；2012第1章 |
+| 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
+| 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002 Pebble原始论文；2005作者稿；2007b任务中心论文；2012年第12、17、18、19章主题（正文待核验） |
+| 8 | merrill-component-knowledge-skill-analysis | 整体任务的成分知识与技能分析 | Merrill 2007a综合稿；2007b任务中心论文；2009 |
+| 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2007a综合稿；2009；2012第1章 |
+| 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill 2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
+| 11 | merrill-multimedia-instructional-fit | 多媒体与教学功能匹配审查 | Merrill 2002；2007a综合稿；2009；2012第1章 |
+| 12 | merrill-problem-centered-component-in-context-sequence | 问题/任务中心的整体任务—成分教学序列；含成分跨任务Tell/Show/Do时序 | Merrill 2007a综合稿；2007b Table 2/Figure 8/Table 3；2009章 |
+| 13 | merrill-tell-show-ask-do-instructional-interactions | Tell—Show—Ask—Do教学互动事件设计；含成分级规定教学事件包 | Merrill 2007a综合稿；2007b任务中心论文；2009 E3论文 |
+| 14 | merrill-complex-task-performance-scaling-assessment | 复杂任务整体表现分级评估设计 | Merrill 2006；2007b任务中心论文；2009 E3论文 |
+| 15 | merrill-structural-framework-design | 复杂任务的支持性结构与心智模型设计 | Merrill 2009年First Principles章节；2012年第8章标题线索（正文待核验） |
+
+补充：Google Books有限预览/索引显示“问题原型设计”“问题表征样本获取”“整体问题应用教学事件”“结构框架指导下的教练式应用”“教学与学习质量量表”“功能原型最终化”“成分技能检查表”等词项；它们只是检索线索，不是章节正文证据。对照22章目录后，第12章功能原型设计、第17章功能原型最终化、第18章评价与评估，以及第3–6章内容结构、互动事件和策略选择等仍有明显核验缺口。另已排除SciSpace误标为2012年图书的17页PDF，确认其实际为Merrill 2002年ETR&D论文。当前15项不构成全书最终清单。必须取得对应2012年章节正文后，判断这些内容是否为独立方法单元。另已通读Merrill 2009年E3课程评价原始论文，补强E3诊断、成分分析、示范和应用候选；并将Merrill的Level 0–3策略递进与Frick等人2010年的TALQ学生自评问卷区分，TALQ只作外部研究证据，不计为Merrill Skill。
+
+第6章Doid/Doex问题解决事件、第12–19章原型开发与设计评价、第20–22章证据层级/未来展望等未决原著覆盖缺口继续保留在证据矩阵中，但不再阻碍本次内部逻辑验收。完整来源范围、章节覆盖矩阵、证据边界与限制见 `sources/m59-merrill-first-principles-2012-source-audit.md`、`sources/m59-provisional-claim-evidence-matrix.md`、`sources/m59-candidate-quality-audit-2026-12-27.md`及最终验收记录。
+
+
+## m60 — R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition (2014)
+
+原著语言：英语。版本：Cambridge University Press，第二版，2014。ISBN 978-1-107-03325-2（精装）、978-1-107-62657-7（平装）；DOI 10.1017/CBO9781139519526。第二版共36章，分为六个部分。第一版为2006年，第三版为2022年；本轮目标文本为2014年第二版，不与m61第三版混用。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 旧版7项候选已整理为new-library/m60的7项标准化Skill，全部完成输入输出、执行步骤、停止条件、职责边界与交接检查，状态均为accepted。验收范围为internal_coherence_only；原著覆盖状态为partial_2014_preface_only。直接读取的连续正文只有Sawyer前言pp. xix–xxiii；第1–36章正文未读取。此结项不宣称完成全书章节原文核验。章节作者、版本、章节映射及证据限制见sources/m60-sawyer-handbook-2014-source-audit.md与sources/m60-legacy-candidate-audit-2026-12-27.md；交接关系见sources/m60-skill-handoff-contracts-2026-12-27.md。
+
+
+| 序号 | Skill ID | 名称 | 候选章节/来源状态 |
+|---:|---|---|---|
+| 1 | sawyer-preconception-diagnosis | 前概念诊断与概念转变准备 | 候选第5章；正文未读 |
+| 2 | sawyer-scaffolding-gradient | 动态支架配置与渐退 | 候选第3章；正文未读 |
+| 3 | sawyer-deep-learning-target | 深度学习目标与评价对齐 | 候选第1、12、33、36章；正文未读；已纠正旧版第13章误标 |
+| 4 | sawyer-design-based-iteration | 设计研究式迭代 | 候选第8章；正文未读 |
+| 5 | sawyer-context-first-design | 情境化学习环境设计 | 候选第14–19章；跨主题综合假设，正文未读 |
+| 6 | sawyer-evidence-weighting | 学习科学证据辨析与加权 | 候选第8–13、21、22章；跨章节综合，正文未读 |
+| 7 | sawyer-learning-design-loop | 学习设计与研究迭代闭环 | 本库跨章节综合，不声称为原著单一五步流程 |
+
+
+
+## m61 — R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition (2022)
+
+原著语言：英语。出版社：Cambridge University Press。ISBN 978-1-108-84098-9（精装）、978-1-108-74466-9（平装）、978-1-108-88829-5（ePub）；DOI 10.1017/9781108888295。第三版共33章、六部分，与m60第二版36章结构不同。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 旧版7项候选已整理为new-library/m61的7项标准化Skill，全部accepted。验收范围为internal_coherence_only；原著覆盖为partial_2022_frontmatter_only。直接读取的连续文本主要为Sawyer主编前言；第1–33章正文未读取。此结项不宣称完成33章原文覆盖。章节作者、版本、章节映射和证据限制见sources/m61-sawyer-handbook-2022-source-audit.md与sources/m61-final-acceptance-2026-12-27.md。
+
+| 序号 | 旧版候选 | 新版文件 | 候选原著章节 |
+|---:|---|---|---|
+| 1 | cognitive-apprenticeship | cognitive-apprenticeship.md | 第8章 |
+| 2 | concept-change-loop | concept-change-loop.md | 第6章 |
+| 3 | design-research-loop | design-research-loop.md | 第9章 |
+| 4 | five-variables-lens | five-variables-lens.md | 跨章节综合，非单章模型 |
+| 5 | knowledge-building-version | knowledge-building-version.md | 第19、20章 |
+| 6 | metacognition-calibration | metacognition-calibration.md | 第5章 |
+| 7 | scaffolding-fading | scaffolding-fading.md | 第3章 |
+
+旧版Skills中的3.1、3.2、3.5、4.2、4.7等标签是中文解析文档内部编号，不是原著章节号。尤其design-research-loop所称“本书专属六步闭环”必须作为本库综合重新标记，不归为Sawyer或Barab原著提出。
+
+
+## m62 — Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*（《婴幼儿的人际世界》）
+
+**当前状态：启动中。** 以英语原著为目标，先确认版本、出版社书目、章节结构和旧版候选Skill来源映射。旧版7项Skill只作为内部逻辑检查对象，不直接作为原著证据；不因当前不可读正文反复追查无结果入口。
+
+
+## m62 — Daniel N. Stern, *The Interpersonal World of the Infant*（1985）
+
+原著语言：英语。Basic Books初版，1985，ISBN 9780465034031，x, 304页。2000年平装版新增作者导言，当前不将其视为已确认的全面修订第二版。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 现有7项候选已整理为7项标准化Skill，全部accepted；验收范围internal_coherence_only。原著连续正文未读取，原著覆盖限制明确保留。6项为原著主题候选，1项（关系回应的结构条件审计）为分析者扩展，不归为Stern原著方法。最终记录见sources/m62-final-acceptance-2026-12-27.md。
+
+| 序号 | Skill ID | 名称 | 来源状态 |
+|---:|---|---|---|
+| 1 | stern-attunement | 情感调谐与动态形式回应 | 目录候选；正文未读 |
+| 2 | stern-core-self-four-dimensions | 核心自我的四个体验维度 | 目录候选；正文未读 |
+| 3 | stern-four-senses-of-self | 四种自我感与关系经验地图 | 目录候选；正文未读 |
+| 4 | stern-language-experience-bridge | 语言自我与非语言经验的协调 | 目录候选；正文未读；已排除Winnicott概念误归属 |
+| 5 | stern-micro-analysis | 互动微观分析与观察编码 | 跨章节方法候选；正文未读 |
+| 6 | stern-recognition-conditions-audit | 关系回应的结构条件审计 | 分析者扩展，不是原著Skill |
+| 7 | stern-rig-interaction-format | RIGs与重复互动经验的概括表征 | 目录/概念候选；正文未读 |
+
+## m63 — George Siemens, “Connectivism: A Learning Theory for the Digital Age” (2005)
+
+原著语言：英语。目标文本为George Siemens于2005年发表的原始论文，而非后续书籍、课程材料或中文二手解析。**当前状态：已验收。** 2005年期刊论文全文已读取；现有7项候选已标准化并验收。6项为论文概念/原则的本库操作化，1项为外部批判性扩展。全部具备R/I/A1/A2/E/B结构、产出、停止条件和来源边界。最终记录见sources/m63-final-acceptance-2026-12-27.md。
+
+
+## m64 — 井上哲次郎《教育与宗教的冲突》
+
+原著语言：日语。旧版目录记录作者井上哲次郎，原著候选题名为《教育と宗教の衝突》。**当前状态：启动中。** 先确认日文原著版本、正式出版记录和旧版7项Skill的来源映射；按用户指令以现有Skill内部逻辑自洽为验收标准，不因无结果入口反复追查。
+
+
+## m64 — 井上哲次郎『教育ト宗教ノ衝突』（1893年增补第二版）
+
+原著语言：日语。NDL书目ID 000000459960，DOI 10.11501/814826，183页。**当前状态：已验收（内部逻辑自洽范围）。** 7项候选已标准化为批判性阅读工具，全部accepted；全部明确为分析者方法，不归为井上原著。日文连续正文未读取，覆盖限制保留。最终记录见sources/m64-final-acceptance-2026-12-27.md。
+
+## m65 — Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*（2025）
+
+出版社：Conjecture Institute。出版日期：2025-01-13。平装ISBN 9781544547978；eBook ISBN 9781544547985；210页。**当前状态：启动中。** 现有7项Skill正在按内部逻辑、概念边界、输入输出和交接关系复核。书中思想来源、作者观点与本库操作化必须区分；不把作者倡导的育儿立场直接当作已验证的普遍实证结论。
+
+
+## m65 — Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*（2025）
+
+出版社：Conjecture Institute。出版日期：2025-01-13。平装ISBN 9781544547978；eBook ISBN 9781544547985；210页。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 7项候选已标准化并全部accepted；验收范围internal_coherence_only，原著覆盖partial_2025_publisher_summary_only。执行流程均标记为旧候选的本库操作化，不冒充Stupple原文方法。最终记录见sources/m65-final-acceptance-2026-12-27.md。
+
+## m66 — Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy*（《教师作为知识分子：迈向批判教育学》）
+
+**当前状态：启动中。** 先确认原著版本、出版信息、现有旧Skill候选及其来源映射；按用户指令以内部逻辑自洽、职责边界、输入输出和交接关系作为验收标准，不因无结果入口反复追查。
+
+
+## m73 — 佐藤学《授業を変える・学校が変わる》（2000）
+
+原著语言：日语。小学馆2000年8月出版，ISBN 978-4-09-837335-2。中文《静悄悄的革命》为该作品的中文译本题名。佐藤学官方网站明确将2003年李季湄译本对应到此日文原著；CiNii与Kinokuniya书目确认四部分目录概要。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，均具备R/I/A1/A2/E/B、输入输出、停止条件、职责交接和来源边界。结构为六项专项技能加一项协调技能。跨Skill重复与冲突审查通过；未经原著正文核验的精确阈值、固定时间配比和“关系重建七步法”原著归属已删除或降级。
+
+**原著覆盖：bibliographic_and_partial_toc。** 日文连续正文未读取。本次验收不等于日文原著内容级蒸馏。最终记录见sources/m73-final-acceptance-2026-12-27.md。
+
+
+## m74 — 何克抗、李文光《教育技术学》（2002第一版）
+
+目标版本：北京师范大学出版社，2002年10月，ISBN 7-303-06328-5 / 9787303063284，428页，十章。2009年第二版与2026年第三版不与目标文本混用。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，具备统一R/I/A1/A2/E/B结构、输入、适用条件、执行步骤、产出、停止条件、职责交接和来源边界。结构为六项专项技能加一项协调器，跨Skill重复与冲突审查通过。
+
+AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后续发展或外部证据，不归入2002年原著。原著连续正文未取得，source_coverage仍为bibliographic_and_partial_toc。本次验收不等于基于原著正文完成内容级蒸馏。
+
+最终记录见sources/m74-final-acceptance-2026-12-27.md。
+
+
+## m75 — Paul Lengrand《Introduction à l'éducation permanente》（1970）
+
+原著优先文本：法文版，UNESCO，Paris，1970，约100页；同年英文版《An Introduction to Lifelong Education》99页，作为辅助对照。中文译本包括1985年周南照、陈树清译本及1988年滕星等译本，二者不混同。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，均具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。解析者自设术语、现代后设概念及跨场景迁移已与原著归属分开；跨Skill重复审查通过。
+
+**原著覆盖：bibliographic_and_partial_toc。** 1970年法文/英文连续正文及中文译本连续正文均未读取。本次验收不等于原著内容级蒸馏。最终记录见sources/m75-final-acceptance-2026-12-27.md。
+
+
+## m76 — Paulo Freire《Pedagogia do Oprimido》（1968原稿）
+
+原著语言：葡萄牙语。1968年葡萄牙语手稿；1970年Myra Bergman Ramos英译本《Pedagogy of the Oppressed》出版；葡萄牙语正式版随后出版。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。跨Skill重复审查通过；“意识阶梯”“五条件”“解放九步”等未作为作者原著固定模型。
+
+**原著覆盖：bibliographic_and_partial_toc。** 葡萄牙语手稿及各语言版本连续正文未读取。本次验收不等于葡萄牙语原著内容级蒸馏。最终记录见sources/m76-final-acceptance-2026-12-27.md。
+
+
+## m77 — Knud Illeris《Læring》（丹麦语原著，1999/2006）
+
+原著语言：丹麦语。第一版《Læring》1999年；第二修订版《Læring》2006年。英语译本 *How We Learn: Learning and Non-learning in School and Beyond* 由Margaret Malone翻译，Routledge，2007年；英语第二版2017年。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。Kolb经验学习圈与Polanyi默会知识已区分理论来源；九步闭环明确降为本库综合协调器；跨Skill职责审查通过。
+
+**原著覆盖：bibliographic_and_partial_text。** 2017年英语第二版预览取得前言、目录、第一章全文和第二章部分文本；丹麦语1999/2006版及英语2007年版连续正文未读取。本次验收不等于丹麦语原著内容级蒸馏。最终记录见sources/m77-final-acceptance-2026-12-27.md。
+
 
 ## m78 — Nel Noddings, *Starting at Home: Caring and Social Policy* (2002)
 
 原著语言：英语。University of California Press，2002。中文译本《始于家庭：关怀与社会政策》，侯晶晶译，教育科学出版社，2006年。
 
-**当前状态：审计进行中。** 原著身份、正式书目和三编十四章目录已确认；2002年英语原著连续正文、2006年中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。旧版七项候选已复核：六项保留为书籍专属核心候选（关怀关系、需要定义权、制度条件、论证起点、处所归属、关系性自我）；concept-rebuttal降为全库共享工具。根据目录和出版社简介新增六项待核验候选：伤害比例审查、身体处境、社会接纳、关怀能力学习、关怀政策发展、教育与生活准备。数量不设上限，最终按独立决策功能决定；新增候选不冒充已由原著正文验证的方法。
+**当前状态：审计进行中。** 原著身份、正式书目和三编十四章目录已确认；2002年英语原著连续正文、2006年中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。旧版七项候选复核后，六项标准化为书籍专属核心Skill：关怀关系、需要定义权、制度条件、论证起点、处所归属、关系性自我；concept-rebuttal降为全库共享工具。新增六项待正文核验候选：伤害比例审查、身体处境、社会接纳、关怀能力学习、关怀政策发展、教育与生活准备。当前已建立六项标准化核心Skill文件；候选数量不设上限，最终按独立决策功能决定。新增候选不冒充已由原著正文验证的方法。
 
 候选扩展见 `sources/m78-method-candidate-expansion-2026-12-27.md`；旧Skill审计见 `sources/m78-legacy-candidate-audit-2026-12-27.md`；交接合同见 `sources/m78-skill-handoff-contracts-2026-12-27.md`。
