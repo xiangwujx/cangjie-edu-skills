@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_original_text_claim_check
 claim_status: author_definition_plus_analyst_operationalization
 tags: [wang-guowei, development, harmony, education-balance]
-related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-integrated-education-design, cangjie-m124-five-step-purpose-design]
+related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-integrated-three-education-design, cangjie-m124-five-step-purpose-design]
 ---
 
 # 发达与调和：检查能力发展是否偏废
