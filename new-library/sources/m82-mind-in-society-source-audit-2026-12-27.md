@@ -47,7 +47,7 @@ L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Proces
 ## 原始来源可得线索
 
 1. 1930年《Tool and Symbol in Child Development》：编辑者称其为未出版的1930年稿；但文本史研究指出，相关稿件可能是Vygotsky与Luria合著，原始俄文稿未能确认存世。1978年英文文本据Luria提供的打字稿译编。1984年《全集》第6卷中的俄文《Орудие и знак в развитии ребенка》存在由英文回译、多人翻译和编辑介入的重大争议，不得直接当作1930年原始俄文稿。相关文本学研究：Anton Yasnitsky, 2017/2018, “Tool and Sign: The Most Famous Vygotsky's Work That He Never Wrote.” https://journals.rcsi.science/1813-8918/article/view/484993
-2. 《История развития высших психических функций》俄文文集第二卷PDF：https://www.marxists.org/russkij/vygotsky/cw/pdf/vol2.pdf。
+2. 《История развития высших психических функций》俄文文集第三卷（1983）PDF：https://www.marxists.org/russkij/vygotsky/cw/pdf/vol3.pdf。
 3. 1935年《Умственное развитие детей в процессе обучения》俄文初版：RSL记录确认1935年、133页并标明全文开放；MSUPE目录可读全文。https://search.rsl.ru/ru/record/01005273232
 4. 1933年游戏讲座：1966年《Вопросы психологии》12(6), pp.62–76；俄文文本见 https://alldef.ru/ru/articles/almanac-28/the-game-and-its-role-in-the-mental-development-of-the-child
 5. 1978年编辑序PDF可读：https://w.pauldowling.me/rtf/2021.1/readings/LSVygotsky_1978_MindinSocietyDevelopmentofHigherPsycholo.pdf
