@@ -322,7 +322,7 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 
 ## m85 — Lawrence Kohlberg, *The Philosophy of Moral Development* (1981)
 
-*Essays on Moral Development* Vol.1，Harper & Row，441页。当前有3项既有Skill通过内部逻辑验收：is-ought-normative-bridge-audit、justice-reversibility-principle-analysis、value-education-anti-indoctrination；另有3项来源受限候选：socratic-developmental-moral-dialogue（第2章）、political-ideology-moral-development-analysis（第6章）、public-school-justice-education-boundary-analysis（第8章），均为provisional_source_limited，尚缺对应章节连续原文。旧版访谈/阶段诊断迁移至m86；公正团体和+1规则按来源另行处理。全书source_coverage仍为bibliographic_and_partial_preview。
+*Essays on Moral Development* Vol.1，Harper & Row，441页。当前有3项既有Skill通过内部逻辑验收：is-ought-normative-bridge-audit、justice-reversibility-principle-analysis、value-education-anti-indoctrination；另有4项来源受限候选：socratic-developmental-moral-dialogue（第2章）、political-ideology-moral-development-analysis（第6章）、public-school-justice-education-boundary-analysis（第8章）、religious-thinking-beyond-justice-analysis（第9章，Kohlberg与Clark Power合著），均为provisional_source_limited，尚缺对应章节连续原文。旧版访谈/阶段诊断迁移至m86；公正团体和+1规则按来源另行处理。全书source_coverage仍为bibliographic_and_partial_preview。
 
 - 来源审计：`sources/m85-kohlberg-philosophy-moral-development-source-audit-2026-12-27.md`
 - 旧候选审计：`sources/m85-legacy-candidate-audit-2026-12-27.md`
@@ -331,6 +331,7 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 第2章候选证据：`sources/m85-chapter2-socratic-dialogue-skill-evidence-2026-12-27.md`
 - 第6章候选证据：`sources/m85-chapter6-political-ideology-skill-evidence-2026-12-27.md`
 - 第8章候选证据：`sources/m85-chapter8-public-school-justice-skill-evidence-2026-12-27.md`
+- 第9章候选证据：`sources/m85-chapter9-religious-thinking-skill-evidence-2026-12-27.md`
 - 最终验收：待完成后更新
 
 
