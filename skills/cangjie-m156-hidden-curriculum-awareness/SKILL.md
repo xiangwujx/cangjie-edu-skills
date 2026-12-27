@@ -4,7 +4,7 @@ description: |
   当你想知道一个环境（学校、公司、家庭）除了明面上的目标，还在暗中教会成员什么——等待、服从、竞争、自处——或想解释"学生学到的远不止课程表"时使用。语言信号：「学校到底教了什么」「课程之外的东西」「潜移默化」「隐性课程」。适用于教育评价、组织文化诊断、改革方案批判、家长反思；不适用于只关心显性课程内容传递的场景。英文触发：hidden curriculum / implicit learning / unintended learning / school culture / what schools really teach.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 隐性课程章；F4隐性课程框架；4.核心概念表·隐性课程；6.核心论点2；8.认知迁移体系·模型5隐性课程自觉
+source_chapter: 原著主题锚点：第1章「The Daily Grind」及第2章「Students' Feelings about School」；第5章「The Need for New Perspectives」涉及新的研究视角。隐性课程不是原著独立章节标题。
 tags: [hidden-curriculum, implicit-learning, school-culture, unintended-consequences, critical-awareness]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-lens, cangjie-m156-waiting-audit, cangjie-m156-classroom-observation-five-steps]
 ---
@@ -25,7 +25,7 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 隐性课程指正式课程之外的习得——等待、被打断、竞争注意、服从权威、在人群中自处。杰克逊的核心洞见是：学校最深的教育不在课程表里，而在这套日常结构所传递的"关于世界与自我的深层教训"中。它是对"课堂是按课程表传授知识的中立场所"这一假设的直接挑战。
 
-它对抗的是"只评估显性课程目标达成度"的评价盲区。作者的判断是：由人群—表扬—权力编织的日常本身构成一种教育，学生学会等待、竞争、在权力下自处——"学校教的一切课程都会遗忘，而生活教的一切终身有效"。
+它对抗的是"只评估显性课程目标达成度"的评价盲区。本Skill将杰克逊关于课堂日常的分析归纳为：人群、表扬和权力所构成的日常结构，也会影响学生如何等待、竞争注意、回应权威和理解自我。“学校教的一切课程都会遗忘，而生活教的一切终身有效”属于解析文本的修辞性概括，未作为原著逐字引文核验。
 
 可迁移性：任何环境都在教课程之外的东西——组织会议教"谁说话算数"，家庭教"如何等待与争取注意"。但使用它要保持"分析的空间"：杰克逊的中性描述被阿普尔政治化（表扬与权力的分配再生产阶级关系），被威利斯补充（学生也会抵抗而非只是适应）。既不要把隐性课程当阴谋论，也不要当中性无涉。
 
