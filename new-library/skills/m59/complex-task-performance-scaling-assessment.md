@@ -4,7 +4,10 @@ title: 复杂任务整体表现分级评估设计
 domain: education
 source_book: m59
 source_chapters: []
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2006a). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies. In J. Elen & R. E. Clark (Eds.), Handling Complexity in Learning Environments: Theory and Research, pp.265–281. Author-hosted full text: https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf (whole-task performance scaling: printed pp.3–7; separate instructional-strategy scaling hypotheses: pp.8–16)."
