@@ -4,7 +4,7 @@ description: |
   当你要带新人、设计学徒制或团队融入，想让学习者真正进入实践共同体、而不是只积累知识时使用。语言信号：「新人怎么带」「怎么让他真正融入团队」「什么时候让他上手」「学徒该怎么安排」。适用于师徒制、团队融入、组织学习、课程中的实践环节设计；不适用于共同体缺位且无法搭建的情境，也不用于只需要传递信息的纯讲授。英文触发：legitimate peripheral participation / LPP / community of practice / apprenticeship / onboarding.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第8节"参与图谱"；第5节"第二步·参与图谱"；第3节F6"学习即参与变化"；第6节金句②
+source_chapter: 原著锚点：第3章「Life after school」与第7章「Outdoors: a social anthropology of cognition in practice」关于活动参与与实践组织的讨论。合法边缘性参与（LPP）是Lave与Wenger 1991年后续理论，不是本书1988年的正式模型。
 tags: [LPP, community-of-practice, apprenticeship, onboarding, identity]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognition, cangjie-m162-dual-scenario-training, cangjie-m162-transfer-cooling]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「参与图谱：学习者的边缘—中心轨迹：谁提问、谁上手、谁被信任。」【转述·推断】
 
