@@ -819,3 +819,32 @@ Wiley/USU对2012年目标书的正式介绍明确区分两种工具：
 - 第19章的正式e3 ID Checklist尚无直接原文，待核验其检查项是否形成独立的设计质量控制程序，还是Pebble设计Skill的验收子程序。
 
 证据边界：官方产品介绍和目录只能证明两种工具的存在及用途方向，不能证明清单的具体项目、顺序、评分或验收规则。第10、19章正文未取得，当前不新增独立Skill，也不将第19章清单内容写入现有Skill。
+
+
+
+## 4AI. 第19章e3 ID Checklist：用途已确认，具体检查内容未取得
+
+本轮重新核对Utah State University Digital Commons的2012年图书记录、Wiley出版社产品页及Google Books书目说明。官方介绍明确区分：
+- e3 Course Critique Checklist：用于评价既有教学产品，并附有应用说明及课程案例；
+- e3 ID Checklist：与Pebble-in-the-Pond instructional design model配套，帮助设计者设计和开发更充分落实First Principles of Instruction的教学产品。
+
+2012年目录将第10章列为“Critiquing Instructional Strategies in Existing Instruction”，第19章列为“The Pebble-in-the-Pond Instructional Design Checklist”。这进一步支持两种清单的用途分离：第10章偏向对既有产品作诊断；第19章偏向在设计/开发过程中控制设计质量。
+
+**可确认的结论：**
+1. 第19章不是第10章课程批判清单的重复版本；
+2. 第19章清单服务于Pebble设计模型，属于设计过程中的质量控制/指导工具；
+3. 从目前可见的官方说明看，它本身并未被描述为一套与任务选择、任务递进、成分分析、教学策略等并列的独立教学设计理论。
+
+**尚不可确认的内容：**
+- 检查表具体维度和条目；
+- 条目是否按Pebble涟漪顺序排列；
+- 是否采用通过/未通过、等级评分或加权计分；
+- 是否包括设计过程检查、产品质量检查或二者兼有；
+- 它与第12–18章各设计阶段的具体映射。
+
+**候选Skill处理决定（阶段性）：**不新增独立Skill。暂将e3 ID Checklist视为 `pebble-in-pond-content-first-design` 的设计质量控制/验收层；仅记录这一工具定位，不虚构检查项和评分规则。待第19章正文取得后，再决定是否需要单独建立可执行的检查表Skill，或继续作为Pebble总流程的子程序。
+
+来源：
+- Utah State University Digital Commons书目说明：<https://digitalcommons.usu.edu/usufaculty_monographs/100/>
+- Wiley出版社产品页：<https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406>
+- Google Books书目与目录：<https://books.google.com/books?id=6PQBV4LUMF0C>
