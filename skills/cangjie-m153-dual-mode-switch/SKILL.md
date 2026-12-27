@@ -4,7 +4,7 @@ description: |
   当你死磕一个问题越想越僵、卡壳半天没有进展，或想让创意与顿悟自然浮现时使用。语言信号：「想不出来怎么办」「卡住了」「越想越死」「先放一放」「睡一觉再说」「散步时突然有灵感」。适用于解题、写作、设计、调试代码等需要创造性突破的场合；不适用于需要连续深耕的机械性执行任务，也不把发散当成摸鱼的借口。英文触发：focused vs diffuse mode / incubate / take a break / aha moment / default mode network。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第3章「学习即创造」；1.2立论一（双模式论）；4.2「专注模式与发散模式」；七.1论点二；2.4爱迪生钢珠案例
+source_chapter: 第2章「Easy Does It」（pp. 9–28，专注/发散模式）；第3章「Learning Is Creating」（pp. 29–50，创造性问题解决与孵化）；第3章爱迪生案例为重点案例。
 tags: [focused-mode, diffuse-mode, incubation, insight, creativity]
 related_skills: [cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangjie-m153-procrastination-four-buttons, cangjie-m153-illusion-of-competence]
 ---
