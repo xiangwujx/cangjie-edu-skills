@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_identity_and_claim_boundary_only
 claim_status: book_context_plus_analyst_operationalization
 tags: [ikeya-yuji, child-development, neuroscience, parenting, evidence-check]
-related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-individual-development-variation, cangjie-m120-neuroscience-claim-audit]
+related_skills: [cangjie-m120-individual-development-variation, cangjie-m120-month-by-month-development-observation, cangjie-m120-neuroscience-claim-audit]
 ---
 
 # 发展情境重释：先观察行为与年龄背景，再决定回应
@@ -36,12 +36,12 @@ related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-indi
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 用中性语言描述行为。
-2. 2. 记录行为发生的年龄和情境。
-3. 3. 列出可能的生理、认知、情绪和环境因素。
-4. 4. 查阅可靠发育资料或专业意见。
-5. 5. 选择低风险、可观察的回应。
-6. 6. 观察回应后的变化并修订解释。
+1. 用中性语言描述行为。
+2. 记录行为发生的年龄和情境。
+3. 列出可能的生理、认知、情绪和环境因素。
+4. 查阅可靠发育资料或专业意见。
+5. 选择低风险、可观察的回应。
+6. 观察回应后的变化并修订解释。
 
 **完成标准：** 能区分观察事实、发展假设、证据强度、风险边界和回应方案。
 
