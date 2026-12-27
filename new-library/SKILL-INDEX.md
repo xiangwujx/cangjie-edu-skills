@@ -230,7 +230,7 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 
 原著语言：英语。University of California Press，2002。中文译本《始于家庭：关怀与社会政策》，侯晶晶译，教育科学出版社，2006年。
 
-**当前状态：审计进行中。** 原著身份、正式书目和三编十四章目录已确认；2002年英语原著连续正文、2006年中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。旧版七项候选复核后，六项标准化为书籍专属核心Skill：关怀关系、需要定义权、制度条件、论证起点、处所归属、关系性自我；concept-rebuttal降为全库共享工具。新增六项待正文核验候选：伤害比例审查、身体处境、社会接纳、关怀能力学习、关怀政策发展、教育与生活准备。当前已建立六项标准化核心Skill文件；候选数量不设上限，最终按独立决策功能决定。新增候选不冒充已由原著正文验证的方法。
+**当前状态：已验收（内部逻辑自洽范围）。** 原著身份、正式书目和三编十四章目录已确认；2002年英语原著连续正文、2006年中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。旧版七项候选复核后，六项标准化为书籍专属核心Skill：关怀关系、需要定义权、制度条件、论证起点、处所归属、关系性自我；concept-rebuttal降为全库共享工具。新增六项待正文核验候选：伤害比例审查、身体处境、社会接纳、关怀能力学习、关怀政策发展、教育与生活准备。当前已建立六项标准化核心Skill文件；候选数量不设上限，最终按独立决策功能决定。新增候选不冒充已由原著正文验证的方法。验收范围为internal_coherence_only；source_coverage为bibliographic_and_partial_toc。原著连续正文未读取，本次不等于原著内容级蒸馏。
 
 候选扩展见 `sources/m78-method-candidate-expansion-2026-12-27.md`；旧Skill审计见 `sources/m78-legacy-candidate-audit-2026-12-27.md`；交接合同见 `sources/m78-skill-handoff-contracts-2026-12-27.md`。
 
@@ -245,3 +245,5 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 | noddings-relational-self-analysis | 关系性自我分析 | 目录主题候选；原著正文未读 |
 | noddings-harm-care-proportionality | 纠正措施的伤害比例审查 | 出版社简介支持核心原则；执行步骤为本库操作化 |
 | noddings-education-for-care-and-life | 面向关怀与生活的教育课程审查 | 出版社简介/目录支持主题；执行步骤为本库操作化 |
+
+最终验收报告见 `sources/m78-final-acceptance-2026-12-27.md`；核心交叉审计见 `sources/m78-core-skill-cross-audit-2026-12-27.md`。
