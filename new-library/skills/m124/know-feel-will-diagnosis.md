@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_original_text_claim_check
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wang-guowei, know-feel-will, education, true-good-beauty]
-related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-integrated-education-design]
+related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-integrated-three-education-design]
 ---
 
 # 知、情、意分析：检查教育是否兼顾求真、感情与意志
