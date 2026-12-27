@@ -242,3 +242,14 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 第6章 Instructional Strategies for Problem Solving（p.121） | 未取得连续正文 | 2012 iBook第2章概念图仅显示概念关系；Merrill 2007b是相关但不同的任务中心论文 | 15项候选有相关模块，但没有可据原文确认的第6章专属方法 | 可能缺漏，证据不足；不新增Skill、不宣称覆盖 |
 
 第6章概念图所示“教学策略→问题解决策略→问题中心策略”及Peer Interaction、Structural Frameworks、Media Implementation仅作为待核验线索，不能转写成第6章的具体程序。
+
+
+
+## 第6章“问题解决事件分析”待核验线索
+
+| 线索 | 来源 | 可确认内容 | 证据等级/限制 |
+|---|---|---|---|
+| Prescribed Instructional Events for Whole Problem Application；Coached Problem Application Using Structural Framework；Doid/Doex；Problem-Solving Event | Google Books 2012目标书内容索引 | 这些术语出现在目标书的内容索引词项中 | 索引线索，不是章节正文，不能据此复原方法 |
+| 结果—条件—步骤的问题解决事件分析；Doid/Doex事件 | Cook 2019博士论文，设计Motivational Interviewing教学实例 | 展示了Merrill理论在特定领域中的操作化应用 | 论文明确引用Merrill 2013修订版；不是2012目标书正文，研究者自制表格不等于原著模板 |
+
+**可能的缺漏：**现有成分分析Skill与一般应用反馈Skill之间，可能缺少“问题解决事件结构分析及整题应用事件编排”这一独立方法单元。待2012年第6章正文核验，不新增、不标记覆盖。
