@@ -39,7 +39,9 @@
 
 ## 五、结论
 
-六项核心Skill在内部逻辑上具有独立决策功能，当前未发现必须合并的重复项。concept-rebuttal已正确降为全库共享工具。新增六项候选仍需逐一判断独立功能；在没有正文证据时保持候选状态，不纳入本轮核心Skill验收。
+六项核心Skill及两项摘要级候选Skill在内部逻辑上具有独立决策功能，当前未发现必须合并的重复项。concept-rebuttal已正确降为全库共享工具。其余四项新增候选仍需逐一判断独立功能；在没有正文证据时保持候选状态，不纳入本轮核心Skill验收。
 
 **验收范围：internal_coherence_only。**
 **source_coverage：bibliographic_and_partial_toc。**
+
+新增的harm-care-proportionality与education-for-care-and-life分别基于出版社简介中可核实的规范主张进行本库操作化；二者未读取相应章节正文，故只通过内部逻辑验收，不通过原著内容级验收。
