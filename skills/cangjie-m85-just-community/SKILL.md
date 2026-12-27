@@ -2,9 +2,9 @@
 name: cangjie-m85-just-community
 description: |
   当你发现"道理都懂，行为不变"——课堂讲透了、制度却没变，或想用制度而非说教来塑造一个群体的道德氛围时使用。语言信号：「懂道理做不到」「氛围怎么建」「光说教没用」「制度即教育」。适用于班级自治、团队治理、组织文化建设、学校民主管理；不适用于规模过大、权力结构不愿真实分享的场合（会沦为假民主）。英文触发：just community / democratic governance / moral atmosphere / hidden curriculum / rules as curriculum.
-source_book: Lawrence Kohlberg et al., The Just Community School: The Theory and the Cambridge Cluster School Experiment (ERIC ED223511, 1975)；另参 Kohlberg 1975 年关于公正团体高中的同期论述
-source_chapter: 独立原始报告（1975），不适用 m85《道德教育的哲学》卷一章节编号。
-source_status: 1975年原始报告书目与摘要已核实；完整报告尚未逐页核验，迁移性组织审查属于蒸馏者操作化。
+source_book: Lawrence Kohlberg, “Moral Education for a Society in Moral Transition” (Educational Leadership, Oct. 1975, pp. 46–54); Kohlberg et al., The Just Community School: The Theory and the Cambridge Cluster School Experiment (ERIC ED223511, 1975)
+source_chapter: 主要实践依据为 1975 年独立文章与实验报告；1981 年卷一第8章 “Moral and Religious Education and the Public Schools: A Developmental View” 提供相关理论背景，但不能等同于完整实验报告。
+source_status: Kohlberg 1975 年同期文章全文已核；ERIC ED223511 报告书目与摘要已核。文章明确说明早期实践成效主要以轶事记录，不能当作严格因果验证。
 tags: [just-community, moral-atmosphere, democratic-governance, hidden-curriculum, institution]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
@@ -21,9 +21,9 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 ## I — 方法论骨架 (Interpretation)
 
-公正团体把德育的重心从"讲道理"移到"建制度"：通过参与式治理、共同规则、公平裁决和成员对共同体负责，让"原则"在日常治理中被体验和承担，判断才有行动出口。柯尔伯格及合作者的剑桥集群学校实验（1974—75）是该路径的实践案例。将学校治理结构理解为“隐性课程”，是本 Skill 的解释性概括。
+公正团体把道德讨论与学校治理环境结合起来。柯尔伯格 1975 年文章提出两条实践线：一是把道德讨论纳入课程；二是将学校的“未研究课程”改造为公正团体，通过社区会议处理真实的公平问题、共同制定规则并建立学生参与的纪律程序。作者明确指出，公正团体的成功当时主要只能由轶事记录说明，不能据此宣称模型已获得严格的因果验证。
 
-它的机制建立在"判断—行为分离"的洞察上：道德判断提高不等于行为变好，行为还受氛围、利益与勇气影响（这一点在相关研究将判断与行动之间的关系作为实践问题处理；不能把这一概括说成卷一原文的明确主线）。因此，光靠 +1 讨论推进判断不够，必须配套一个能支撑行动转化的制度环境。它对抗的是"只在课堂上讲道德、课外制度却与之相悖"的分裂。
+它的机制建立在“判断—行为不等同”的洞察上。柯尔伯格 1975 年文章明确指出，成熟道德判断是成熟道德行动的必要条件，但不是充分条件；行为还受意志、情境和制度氛围影响。因此，光靠 +1 讨论推进判断不够，必须配套一个能支撑行动转化的制度环境。它对抗的是"只在课堂上讲道德、课外制度却与之相悖"的分裂。
 
 关键边界：公正团体的效力依赖真实的权力分享——若权力结构不变，团体就沦为"教师操控的假民主"；规模过大则参与稀释；氛围是慢变量，建设需要长期。本 Skill 将“氛围是否真正公正”作为实践审查问题；这是对原始实验报告的操作化归纳，不作为作者逐字引文。
 
@@ -35,9 +35,9 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 ### 案例 1：剑桥集群学校公正团体实验（以1975年原始报告为依据）
 - **问题**：课堂两难讨论提升了判断，但学生行为未必改善，如何给判断一个行动出口？
-- **方法论的使用**：在剑桥集群学校建立参与式治理制度——共同制定规则、公平裁决、成员对共同体负责。
-- **结论**：民主治校即道德教育；制度作为隐性课程塑造道德氛围。
-- **结果**：形成"公正团体"实践遗产，把阶段理论推进到制度层面。
+- **方法论的使用**：剑桥集群学校尝试以社区会议处理真实公平问题，建立共同规则与轮值学生纪律委员会；学校初期约有 6 名教师、60 名学生。
+- **结论**：参与式民主治理被设计为道德教育环境，使学生在真实制度问题中练习角色承担、公共讨论与公平判断。
+- **结果**：形成公正团体的实践方案；作者当时承认成效证据主要是轶事，故不能写成已被严格验证的普遍有效模式。
 
 ### 案例 2：从学校治理结构提炼组织审查问题（蒸馏者操作化，非原始实验案例）
 - **问题**：组织领导以为讲话就能传递价值观，实际效果有限。
@@ -102,7 +102,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 ### 作者的盲点 / 时代局限
 
-- 理论化程度最低——更像"实验报告＋教育哲学"，而非可复制的模型（本 Skill 的适用性判断，非原始报告结论）。
+- 不把单一学校的初步实践当作普遍有效模型；原作者当时承认成功证据主要是轶事，复制前须重新评估制度条件与参与质量。
 - 规模限制难以推广；氛围建设是长期慢变量，短期效果难测。
 
 ### 容易混淆的邻近方法论
