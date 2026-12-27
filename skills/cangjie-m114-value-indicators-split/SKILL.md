@@ -2,8 +2,8 @@
 name: cangjie-m114-value-indicators-split
 description: |
   当你要解释"道理都懂就是不做""态度很好但不落地"这类顽症，或想区分别人说的是真实信念还是随口表态时使用。语言信号：「道理都懂就是不做」「态度好但不行动」「他说的到底算不算数」「value indicators」。适用于诊断言行不一、自我检查、德育/辅导、团队文化诊断；不适用于对方根本无价值可澄清的空白状态，或只需就事论事的场合。英文触发：value indicators / attitude vs value / knowing-doing gap / values clarification.
-source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
-source_chapter: 解析稿内部编号（§号不是原书章节编号）：§1.3 问题意识（价值指示物）；§3.1 三段综合；§4.1 模型二·指示物与价值之分；§7.5 概念漏译说明
+source_book: Louis E. Raths, Merrill Harmin, and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill Publishing Co., Columbus, 1978, 353 pp., ISBN 9780675085144). First edition: 1966 (275 pp.); the 1978 edition is an author-revised edition with additions and revisions. Chinese translation《价值与教学》（谭松贤译，浙江教育出版社，2003，ISBN 7-5338-4652-4）；the exact English base edition stated on the Chinese copyright page has not been independently inspected.
+source_chapter: 1978 second edition, Part Two “A Theory of Values,” especially “Distinguishing Values and Valuing” (p.25) and the discussion of value indicators. Value indicators are expressions or behaviors that approach values but do not yet meet all seven criteria; examples include purposes/aims, aspirations, beliefs, attitudes, activities, interests, feelings, and worries/problems/obstacles. Do not reduce the list to only attitudes, interests, beliefs, and goals.
 tags: [value-indicators, knowing-doing-gap, diagnosis, concept-distinction, self-check]
 related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-value-confusion-symptoms, cangjie-m114-concept-surgery]
 ---
