@@ -4,7 +4,7 @@ description: |
   当你面对一个问题（孩子的毛病、团队的低效、自己的坏习惯）想先弄清"它到底怎么来的"，而不是急着修补表面症状时使用。语言信号：「问题到底出在哪」「是天生还是环境害的」「先找原因别急着改」。适用于教育归因、组织诊断、自我反思、干预前的评估；不适用于原因已明确、需要立即处置的紧急情况。英文触发：root-cause diagnosis / nature vs nurture / pollution source / attribution before intervention.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 一.7应用启示「归因先行原则」；六.STEP1诊断污染源（归因分析）；1.2核心立论
+source_chapter: 原著锚点：Livre I开篇关于自然与社会的基本命题；Livre II—IV对社会关系、依赖与道德形成的展开。内生/外生二分及“污染源诊断”是本Skill的分析模型。
 tags: [diagnosis, attribution, root-cause, environment, intervention]
 related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit, cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 「任何问题，先区分'内在缺陷'与'环境致病'，路径完全不同。」【原文】
+> 诊断教育问题时，应考察自然发展、人的干预与社会环境如何共同塑造结果。【本Skill归纳；内生/外生二分不是卢梭原著中的通用诊断公式】
 
 — 据解析文本「六.STEP1 诊断污染源」与「一.7 应用启示·归因先行原则」【原文】，锚点：六.STEP1、一.7归因先行原则、1.2核心立论
 
