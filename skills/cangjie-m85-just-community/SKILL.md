@@ -3,7 +3,8 @@ name: cangjie-m85-just-community
 description: |
   当你发现"道理都懂，行为不变"——课堂讲透了、制度却没变，或想用制度而非说教来塑造一个群体的道德氛围时使用。语言信号：「懂道理做不到」「氛围怎么建」「光说教没用」「制度即教育」。适用于班级自治、团队治理、组织文化建设、学校民主管理；不适用于规模过大、权力结构不愿真实分享的场合（会沦为假民主）。英文触发：just community / democratic governance / moral atmosphere / hidden curriculum / rules as curriculum.
 source_book: Lawrence Kohlberg et al., The Just Community School: The Theory and the Cambridge Cluster School Experiment (ERIC ED223511, 1975)；另参 Kohlberg 1975 年关于公正团体高中的同期论述
-source_chapter: 独立原始报告（1975），不适用 m85《道德教育的哲学》卷一章节编号。\nsource_status: 1975年原始报告书目与摘要已核实；完整报告尚未逐页核验，迁移性组织审查属于蒸馏者操作化。
+source_chapter: 独立原始报告（1975），不适用 m85《道德教育的哲学》卷一章节编号。
+source_status: 1975年原始报告书目与摘要已核实；完整报告尚未逐页核验，迁移性组织审查属于蒸馏者操作化。
 tags: [just-community, moral-atmosphere, democratic-governance, hidden-curriculum, institution]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
@@ -114,7 +115,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 - composes-with: `cangjie-m85-plus-one-dialogue`（对话推进＋制度支撑）
 - composes-with: `cangjie-m85-stage-diagnosis-lens`（理解个体推理，配套群体制度设计）
-- audited-by: `cangjie-m85-moral-critical-four`（四路批判审计制度方案的盲点）
+- audited-by: `cangjie-m85-moral-critical-four`（四维外部视角审查制度方案的盲点）
 
 ## 审计信息
 
