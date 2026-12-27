@@ -5,6 +5,7 @@ source_chapter: Chapter 1, Indoctrination Versus Relativity in Value Education, 
 original_publication: "Indoctrination Versus Relativity in Value Education", Zygon, 6 (1971), pp. 285–310
 claim_status: text_summary_plus_operational_extension
 status: accepted
+internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: full_original_article_and_chapter_metadata
 ---
