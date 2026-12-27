@@ -253,3 +253,15 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 结果—条件—步骤的问题解决事件分析；Doid/Doex事件 | Cook 2019博士论文，设计Motivational Interviewing教学实例 | 展示了Merrill理论在特定领域中的操作化应用 | 论文明确引用Merrill 2013修订版；不是2012目标书正文，研究者自制表格不等于原著模板 |
 
 **可能的缺漏：**现有成分分析Skill与一般应用反馈Skill之间，可能缺少“问题解决事件结构分析及整题应用事件编排”这一独立方法单元。待2012年第6章正文核验，不新增、不标记覆盖。
+
+
+## 第6–7章补充审计：问题解决事件与任务中心循环
+
+| 章节 | 直接正文状态 | 新核验信息 | 候选处理 | 当前结论 |
+|---|---|---|---|---|
+| 第6章（p.121） | 未取得连续正文 | Google Books索引/选页列出Doid、Doex、Problem-Solving Event、Prescribed Instructional Events for Whole Problem Application、Coached Problem Application Using Structural Framework | 现有15项无法证明覆盖；暂不新增 | 可能存在独立问题解决事件分析与整题应用编排；定义、顺序和边界均未知 |
+| 第7章（p.149） | 未取得连续正文 | Merrill 2009作者章节官方pp.53–55给出任务中心循环，并区分结构化直接教学与弱指导PBL | 补强 `problem-centered-component-in-context-sequence`；`problem-centered-whole-task-design`保留边界 | 交叉文本支持现有职责，无证据要求新增；不等于2012第7章已覆盖 |
+
+**第6章证据限制：**Google Books词项和选页标题只证明索引存在，不足以定义Doid/Doex或复原事件流程。Cook (2019)基于Merrill 2013修订版的案例不得作为2012原文替代。
+
+**第7章交叉证据：**任务中心循环为“示范整体任务—直接教学成分—展示成分在整体任务中的应用—引入更复杂任务并应用已学成分—补充新成分—再次展示整体应用”，逐轮增加学习者承担、减少教练支持。来源为Merrill (2009), official pp.53–55。
