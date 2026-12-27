@@ -31,6 +31,10 @@
 - 学术写作时用framework-transplant-audit核对思想来源。
 - 最后用five-step-purpose-design整合成方案。
 
+## 交叉引用复核（2026-12-27）
+
+静态检查发现三项旧名称残留：complete-person-audit、development-harmony-balance、know-feel-will-diagnosis引用了不存在的`cangjie-m124-integrated-education-design`。现已统一改为`cangjie-m124-integrated-three-education-design`。回读八项Skill后，六段结构、quality_checks及全部related_skills引用均有效。
+
 ## 验收结论
 
 八项职责可区分。原文概念、思想史考证和本库操作化分层明确。
