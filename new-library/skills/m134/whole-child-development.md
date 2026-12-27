@@ -13,7 +13,6 @@ description: |
   当学校评价过度集中于学科成绩时，检查学生发展的其他维度及其教育条件。
 source_chapters:
   - "Chapter 3, Beyond Academics"
-claim_status: provisional_source_limited
 
 # 超越学业的学生发展评估
 
