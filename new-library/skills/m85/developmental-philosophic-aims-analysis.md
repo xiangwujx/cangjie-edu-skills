@@ -5,7 +5,9 @@ source_chapter: Chapter 3, Development as the Aim of Education: The Dewey View, 
 authors: Lawrence Kohlberg and Rochelle Mayer
 original_publication: "Development as the Aim of Education", Harvard Educational Review 42(4) (1972), pp. 449–496
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_publisher_abstract_and_bibliographic_evidence
 ---
 
