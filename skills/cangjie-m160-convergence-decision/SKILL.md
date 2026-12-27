@@ -2,7 +2,7 @@
 name: cangjie-m160-convergence-decision
 description: |
   当团队要做重大决策、想区分"真正的共识"与"先对齐后的回声"时使用。语言信号：「大家都同意」「先统一口径」「独立判断再汇总」「怎么防止从众」。适用于团队决策、评审、预测汇总、避免群体思维；不适用于时间紧迫需快速决断或需要明确领导的危机场合。英文触发：independent judgment / convergence / groupthink / red team / wisdom of crowds.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座及结论中关于知识形成、科学知识与认识论方法的讨论。独立判断后汇总的团队决策法是本Skill的现代迁移，不是原著论证或Piaget提出的决策规则。
 tags: [convergence, decision, groupthink, independent-judgment, objectivity]
 related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
