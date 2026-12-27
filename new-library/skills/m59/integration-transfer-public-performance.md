@@ -4,7 +4,10 @@ title: 知识整合、迁移与公开表现
 domain: education
 source_book: m59
 source_chapters: []
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.49–50; Merrill 2009, Chapter 3 in *Instructional-Design Theories and Models*, Vol. III, official publication pp.41–56; the author-posted PDF uses different internal pagination."
