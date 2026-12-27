@@ -341,3 +341,18 @@ Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*�
 - 交叉审计：sources/m107-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m107-current-status-2026-12-27.md
 - 最终验收：sources/m107-final-acceptance-2026-12-27.md
+
+
+## m108《礼记·学记》
+
+- 原文：古汉语17段全文已取得，并与Chinese Text Project数字底本对读。
+- 归属：今本《礼记》编纂传统归戴圣；《学记》篇章作者及成篇年代有争议，乐正克说不作定论。
+- 新库Skill目录：skills/m108/（13项）。
+- 验收：原文段落定位、内部逻辑、职责边界和交接审查通过；注疏训诂和现代教育效果仍需另行核验。
+- 旧Skill纠错：撤销“五步读经程序”作为《学记》来源Skill的归属；其余六项重写并按原文段落重新定位。
+- 来源审计：sources/m108-liji-xueji-source-audit-2026-12-27.md
+- 旧候选审计：sources/m108-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m108-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m108-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m108-current-status-2026-12-27.md
+- 最终验收：sources/m108-final-acceptance-2026-12-27.md
