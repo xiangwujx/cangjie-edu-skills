@@ -3,6 +3,8 @@ name: kohlberg-justice-reversibility-principle-analysis
 source_book: Lawrence Kohlberg, The Philosophy of Moral Development (1981)
 source_chapter: Chapter 5, Justice as Reversibility (related 1973 and 1979 publications)
 status: accepted
+internal_review: passed
+claim_status: author_argument_summary_plus_operational_extension
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
 ---
