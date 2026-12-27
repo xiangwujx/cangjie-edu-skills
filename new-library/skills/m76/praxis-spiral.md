@@ -2,8 +2,8 @@
 id: freire1968-praxis-reflection-action
 name: 实践反思迭代
 skill_type: iteration
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
