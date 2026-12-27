@@ -27,3 +27,14 @@ Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy of Learn
 - Freire、Gramsci等来源观点是否误归为Giroux个人原创。
 
 全书连续正文未读取的限制必须保留；不再追查无结果入口。
+
+
+## 最终结项（2026-12-27）
+
+现有7项m66 Skill已在new-library/skills/m66/完成标准化重写并标记accepted；验收范围internal_coherence_only，原著覆盖partial_1988_publisher_catalog_only。
+
+全量复验：7个文件、7个唯一ID、六段结构7/7、产出7/7、停止条件7/7、证据边界7/7，异常0。
+
+1988年初版全书连续正文未读取；2024年重发行版新增作者导言与初版严格分开。所有执行流程均标记为旧候选的本库操作化，不冒充Giroux原文固定方法。
+
+最终记录：m66-final-acceptance-2026-12-27.md。m66结束，下一项进入m67。
