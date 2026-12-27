@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 > 「（为了精熟水平）学生必须获得相关成分技能，通过练习整合这些技能，并且知道何时运用所学的技能。」【中文译文表达；英文原理句可定位于原著Introduction, p. 5；中文译本逐字措辞及页码待核】
 
+> **Original principle (English, 2010 ed., Introduction, p. 5):** “To develop mastery, students must acquire component skills, practice integrating them, and know when to apply what they have learned.”
+
 — 原著定位：Introduction, p. 5（原理四总述）；Chapter 4, pp. 91–120。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；英文原理句可据原著Introduction核查。
 
 ---
