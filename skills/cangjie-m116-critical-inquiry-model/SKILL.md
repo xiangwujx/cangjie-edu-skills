@@ -3,9 +3,11 @@ name: cangjie-m116-critical-inquiry-model
 description: 识别课程中的权力、意识形态与不平等机制，开展课程批判探究。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
-source_edition: 1996初版；2020第二版
+source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第三编第十章
 source_chapter_status: 目录核验；原文批判原理与程序待逐段核验
+source_page_anchor_1996: "第十章：p.209；第一至四节：p.209、221、228、232"
+source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: outline-grounded-provisional
 ---
 
