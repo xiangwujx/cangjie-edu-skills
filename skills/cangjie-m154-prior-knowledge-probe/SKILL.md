@@ -2,7 +2,8 @@
 name: cangjie-m154-prior-knowledge-probe
 description: |
   当你准备讲新课、做培训，却担心"讲了很多学生还是不会"，或想知道"学生到底带着什么旧观念来"时使用。语言信号：「我都讲过了还是不会」「学生已经有错误理解」「学生不是白纸」「先摸个底」「前概念」。适用于备课开场、教学诊断、培训前测、纠正错误前概念；不适用于创造性破冰或头脑风暴开场（过早探测会锚定思维）。英文触发：prior knowledge / prior conceptions / diagnostic pre-assessment / what students already know / misconceptions。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第一章（原理一）；第二节原理一分条；第四节五步流程①探；第五节论点一／核心概念表「先前知识／前概念」；第七节「先探后教」模型
 tags: [prior-knowledge, misconception, diagnostic-assessment, pre-assessment, teaching]
 related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-feedback, cangjie-m154-development-climate-fit, cangjie-m154-self-regulated-handover]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 # 先探后教：学生不是空瓶，是满载的旧仓库
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「学生的已有知识会促进或阻碍学习：准确而激活的先备知识是学习的支点，错误的前概念则是静默的破坏者；教学必须先探明学生'已经在那里'的东西。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1："听懂了为什么还不会"的三段式诊断（第四节枢纽问题）
 - **问题**：教师讲解清晰、例题充分，测验却大面积失败。
@@ -95,13 +100,13 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 - 纯社交、情感联结场合——此时先联结后诊断。
 - 时间极紧、只需一次性告知结果的传达场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把学生当空瓶、直接从教案开讲——忽略"学生已带着一个世界坐在那里"。
 - 把"讲过"当"教会"——只做信息供给，六问未答。
 - 只测正确答案、不暴露错误前概念——破坏者继续静默破坏。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 默认实验室结论可迁移到课堂，其学科、学段、文化边界书中未系统讨论。
 - 案例以美国研究型大学课堂为原型，向中小学转译需读者自行完成。
@@ -122,6 +127,8 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章、第二节原理一、第四节五步①探、第五节论点一、核心概念表、第七节先探后教多处佐证）／V2 ✓（可外推到培训、家长辅导、教练带训等书中未逐一展开的场景）／V3 ✓（"学生不是空瓶""讲过≠教会""错误前概念是静默破坏者"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
