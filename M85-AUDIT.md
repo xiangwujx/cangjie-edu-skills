@@ -22,8 +22,8 @@
 |---|---|---|
 | m85-ought-from-is | 1981 年卷一第4章 | 保留为原著问题的审计性操作化；删除“作者承认自己犯了自然主义谬误”的误读；区分经验描述、规范前提与规范结论。全文论证细节仍需逐项对照原著。 |
 | m85-reversibility-test | 1981 年卷一第5章 | 保留；明确可逆性与罗尔斯原初状态、无知之幕只是可比较的理论关联，不直接等同；吉利根批评属于外部批评。 |
-| m85-just-community | Kohlberg 等，*The Just Community School: The Theory and the Cambridge Cluster School Experiment*，ERIC ED223511（1975） | 保留为柯尔伯格团队的独立实践来源；不再伪称解析稿章节是卷一原著章节；“氛围审计”等属于蒸馏者操作化。 |
-| m85-plus-one-dialogue | Blatt & Kohlberg, “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment,” *Journal of Moral Education*, 4(2), 1975, pp.129–161 | 保留为原始研究支持的教学策略；删除“恰好一级必然最优”“跳过两级必然无效”等绝对化断言；亲子沟通属于迁移应用。 |
+| m85-just-community | Kohlberg, “Moral Education for a Society in Moral Transition” (1975)；另参 *The Just Community School*，ERIC ED223511 | 保留为柯尔伯格团队的独立实践来源；已核对1975年同期文章全文。文章明确说明早期公正团体实践的成效证据主要是轶事，不能写成严格因果验证；“氛围审计”等属于蒸馏者操作化。 |
+| m85-plus-one-dialogue | Blatt & Kohlberg, “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment” (1975)；Kohlberg, “Moral Education for a Society in Moral Transition” (1975) | 保留为原始研究支持的教学策略；柯尔伯格同期文章明确提出下一阶段推理、认知冲突、开放对话三项条件；删除“恰好一级必然最优”等绝对化断言；亲子沟通属于迁移应用。 |
 | m85-dilemma-interview | Colby & Kohlberg, *The Measurement of Moral Judgment*, Vol. I–II（1987） | 将标准化访谈与评分体系改锚到理论卷和评分手册；当前五步流程明确为教学化提要，不可替代标准访谈和受训评分。 |
 | m85-stage-diagnosis-lens | 1981 年卷一第4—5章的哲学背景；Colby & Kohlberg 1987 两卷本的理论与测量依据 | 保留为非正式理由结构诊断透镜；不得把简化分类当正式阶段分数或人格测验。 |
 | m85-moral-critical-four | 吉利根、哈贝马斯、雷斯特、利科纳等不同理论传统 | 明确降级为蒸馏者跨文献综合工具，不是柯尔伯格原著提出的“四路批判法”；四条来源须分别核验。 |
@@ -42,16 +42,17 @@
 
 - **目录与书目层面：通过。** 1981 年英文卷一及 2000 年中文译本的基本书目信息和十章目录已核对。
 - **原著章节归属层面：已整改。** 卷一第4、5章的直接锚点得到纠正；解析稿章节号不再作为原著依据。
-- **独立原始研究层面：部分通过。** 1975 年 +1 讨论研究、1975 年公正团体报告、1987 年标准访谈与评分手册已核实书目与摘要/目录信息。
+- **独立原始研究层面：部分通过。** Blatt & Kohlberg 1975 年课堂讨论研究已核对书目与摘要；Kohlberg 1975 年 “Moral Education for a Society in Moral Transition” 全文已核读，可直接支持下一阶段推理、认知冲突、开放对话及公正团体学校的基本设计。文章同时明确承认公正团体初期成效主要由轶事记录说明。1987 年标准访谈与评分手册已核实书目、卷目和用途。
 - **全文内容级验收：尚未全部完成。** 尚未取得并逐段核验所有相关原著全文，故不能把七项全部标为原著内容级验收通过。
 - **四路批判 Skill：保留为跨文献候选。** 不纳入柯尔伯格原著方法的通过数量。
 
 ## 五、核验来源
 
 - 中文版书目记录：<https://opac.sdx.sh.cn/ILASOPAC/NTRdrBookRetr.do?PageNum=10&SearchKey=G410&SearchType=text&nCurrentpage=7&searchWay=searchWayPrv>
-- 英文卷一书目与目录：<https://library.ucc.ie/record=b1079144>
+- 英文卷一书目与完整十章目录：<https://library.ucc.ie/record=b1079144>
 - Google Books 英文卷一记录：<https://books.google.com/books?id=Deh-AAAAMAAJ>
 - Blatt & Kohlberg 1975 论文：<https://doi.org/10.1080/0305724750040207>
+- Kohlberg, “Moral Education for a Society in Moral Transition” (Educational Leadership, Oct. 1975, pp. 46–54)：<https://files.ascd.org/staticfiles/ascd/pdf/journals/ed_lead/el_197510_kohlberg.pdf>
 - 公正团体学校 1975 年原始报告（ERIC ED223511）：<https://eric.ed.gov/?id=ED223511>
 - Colby & Kohlberg 1987 测量体系：<https://books.google.com/books?id=l3c5AAAAIAAJ>
 - 标准评分手册出版信息：<https://ci.nii.ac.jp/ncid/BA01366930>
