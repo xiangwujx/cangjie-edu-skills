@@ -2,7 +2,8 @@
 name: cangjie-m155-community-of-practice
 description: |
   当你要在一个团队/组织里建立"能自然传承经验、让新人成长"的学习场域，或想解释为什么知识在对话与共同做事中传递、而培训课件传递不了时使用。语言信号：「怎么让经验传下来」「团队没有学习氛围」「知识都在人脑子里」「怎么建社群」。适用于组织学习、知识管理、师徒制、专业社群建设；不适用于一次性、无共同事业的临时协作。英文触发：community of practice / CoP / shared repertoire / knowledge management / learning community.
-source_book: 《情境学习：合法的边缘性参与》 莱夫、温格
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第4章「合法的边缘性参与」；三（二）模型二：实践共同体模型；二（二）核心立论；五（一）框架2
 tags: [community-of-practice, shared-repertoire, knowledge-management, organizational-learning, identity]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-participation-identity, cangjie-m155-learning-curriculum, cangjie-m155-ethnographic-case-abstraction]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 # 实践共同体：把学习安置在"共享事业"的栖息地里
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**原著底本为Lave与Wenger 1991年 *Situated Learning: Legitimate Peripheral Participation*。中文译本2004年题名《情景学习：合法的边缘性参与》。本书五章结构以剑桥大学出版社正式目录为准。引号中的中文表述多为转述或蒸馏者归纳，不得当作原著逐字引文。尤其须区分：1991年原著中的“实践共同体”讨论，与Wenger 1998年对实践共同体三维度（相互投入、共同事业、共享技艺库）的后续系统阐述；后者不能无标注地倒置为1991年原著的原始模型。
 
 > 「实践共同体是由共享事业、相互投入与共享技艺库（shared repertoire）联结的人群，是知识、身份与文化的栖息地。」【转述·推断，第4章】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
 ### 案例 1：美国海军引航员共同体（三（二）书中案例）
 - **问题**：引航这类复杂技能如何在航海新手与老手之间传承？
@@ -91,13 +96,13 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 - 高度抽象、纯理论的系统讲授场景。
 - 无法形成真实共同体大规模班级，模型效果会打折。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"把人聚在一起"等同于形成共同体——缺共享事业与真实任务则不成立。
 - 把知识当作可脱离情境的抽象物传递。
 - 认为"放进共同体自然学会"，忽略合法通道与可持续文化。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 强调群体情境，对个体差异、天赋、认知负荷关照不足。
 - 成书于1991年，未预见在线实践共同体的形态。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章、三（二）模型二、二（二）核心立论、六（二）概念表多处佐证）／V2 ✓（可外推到组织学习、知识管理、专业社群等书中未明说场景）／V3 ✓（"知识栖息于共同体结构而非个体头脑"为反直觉判断）
-- **来源文件**：莱夫+温格《情境学习：合法的边缘性参与》.md
+- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
 - **蒸馏时间**：2026-12-18
