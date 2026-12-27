@@ -2,8 +2,8 @@
 id: lengrand1970-multi-channel-supply
 name: 多场域学习机会设计
 skill_type: provision-design
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
