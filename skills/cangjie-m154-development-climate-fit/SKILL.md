@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 > 「学生的发展水平与课程的社会、情感、智力气氛相互作用，共同影响学习：同一教学行为对不同发展水平、不同文化位置的学生意义不同。」【转述·推断】
 
+> **Original principle (English, 2010 ed., Introduction, p. 6):** “Students’ current level of development interacts with the social, emotional, and intellectual climate of the course to impact learning.”
+
 — 原著定位：Introduction, p. 6（原理六总述）；Chapter 6, pp. 153–187。文化位置与社会文化批评属于本Skill的扩展分析，不是原理六原始变量。中文句为转述，不作原著逐字引文。
 
 ---
