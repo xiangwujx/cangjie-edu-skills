@@ -31,3 +31,14 @@ R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third 
 ## 重要限制
 
 目前直接读取的第三版原著连续文本主要为Sawyer主编前言；第1–33章正文尚未读取。前言和目录只能支持版本、章节结构、作者归属和主编编辑说明，不能代替各章正文。Skill验收不宣称完成33章原文覆盖。
+
+
+## 最终结项（2026-12-27）
+
+按用户指令，以现有7项Skill的内部逻辑自洽、职责边界、输入输出和交接关系作为结项标准。7项均已在new-library/skills/m61/完成标准化重写，状态accepted；验收范围internal_coherence_only，原著覆盖partial_2022_frontmatter_only。
+
+全量复验：7个文件、7个唯一ID、六段结构7/7、产出7/7、停止条件7/7、证据边界7/7，异常0。
+
+直接读取的连续原著文本主要为Sawyer主编前言；第1–33章正文未读取。此限制明确保留，不再追查无结果入口，也不宣称完成33章原文覆盖。
+
+最终记录：m61-final-acceptance-2026-12-27.md。m61结束，下一本进入m62。
