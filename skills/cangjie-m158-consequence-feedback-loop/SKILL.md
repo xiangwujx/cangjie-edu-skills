@@ -2,9 +2,9 @@
 name: cangjie-m158-consequence-feedback-loop
 description: |
   当你想改变某个人的行为/习惯，却不想靠说教、训斥或直接纠正，而是想设计环境与因果链让客观后果自己"教"他时使用。语言信号：「别说他让他自己体会」「自然后果」「让他承担结果」「别急着纠正」。适用于育儿、团队管理、习惯养成、产品规则设计；不适用于后果不可控或涉及安全与伤害的场景。英文触发：natural consequences / feedback loop / design environment / let consequences teach.
-source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
-source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 原著锚点：Livre II（自然后果、儿童经验与成人干预）；Livre III涉及能力与实用知识发展。五要素流程、两项技术条件与组织复盘模型为本Skill建构。
+source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译本：《爱弥儿：论教育》（李平沤译）
+source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
+source_chapter: Livre II关于自然后果、儿童经验、破窗与种豆情节；Livre III关于能力与实用知识发展的相关讨论。五要素流程、时间邻近/因果清晰两项检查及组织复盘模型为本Skill建构。
 tags: [natural-consequences, feedback-loop, environment-design, self-discovery, management]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit]
 ---
@@ -29,9 +29,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 本Skill提出两项设计检查：后果与行为在时间上是否足够接近、因果关系是否容易理解。两项有助于学习者理解后果，但不是卢梭原著列出的固定技术条件，也不能保证系统“自行教会”学习者。
 
-它对抗的是"权威式纠正"：当场训斥、直接给答案、用奖惩操控——这类做法让行为者只对权威负责，不对后果负责。卢梭的方案让行为者直接面对自己行为的后果，从而长出真正的判断力。
+它提醒教育者减少任意命令与惩罚，让学习者在安全、可理解的条件下观察行为与事物后果。自然后果可能提供判断经验，但不能保证自动形成判断力；成人仍须解释、保护并在必要时介入。
 
-可迁移性强：丰田"安灯机制"（工人拉绳自主停线，使问题后果即时可见）被原解析列为后果反馈环的现代工业形态。边界是复杂系统（校园霸凌、网络行为）中后果不可控，后果施教可能退化为冷漠或推卸责任。
+可作有限类比：丰田安灯机制让一线员工报告异常并触发停线/响应流程；它与“让问题及时显现并得到处理”的思想有相似处，但不是卢梭理论的历史延伸，也不等同于自然后果教育。边界是复杂系统（校园霸凌、网络行为）中后果不可控，后果施教可能退化为冷漠或推卸责任。
 
 ---
 
@@ -43,13 +43,13 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 - **问题**：如何让儿童真正理解机械原理？
 - **方法论的使用**：原著通过破窗与种豆情节展示导师如何安排可感知的后果，让爱弥儿从经验中理解行为与事物关系；“好奇心—操作—挫折—克服—沉淀”五要素是本Skill对情节的结构化归纳。
 - **结论**：好奇心触发→亲手操作→自然挫折→自主克服→经验沉淀，是"做中学"的最小完整单元。
-- **结果**：250 年前已设计出的完整学习机制。
+- **结果**：该情节可支持对经验学习与自然后果的讨论；“完整学习机制”是本Skill的结构化概括，不是原著明列的流程。
 
 ### 案例 2：丰田生产方式"安灯机制"（6.1 案例2）
 - **问题**：如何暴露生产中的问题而不靠训斥工人？
 - **方法论的使用**：设计拉绳让工人自主停线，使问题后果即时可见、因果清晰，由系统自行暴露教训。
-- **结论**：卢梭式解题逻辑可跨域复用到组织行为设计。
-- **结果**：成为后果反馈环的现代工业形态【转述·推断：原解析判定】。
+- **结论**：安灯机制与后果反馈思路存在有限的功能类比；不能据此声称其源自卢梭或可直接复制。
+- **结果**：作为现代组织设计的比较案例；其机制、成效与局限应由丰田生产系统资料独立核验。
 
 ---
 
@@ -88,7 +88,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
    - 判停条件：任一条件不满足则退回窗口期等待，不可硬推（6.2）。
 4. **控制剂量**：确保后果代价可控、可解释，挫折强度不致命。
    - 完成标准：后果在可承受范围，且对象能理解为何发生。
-5. **让它说话**：克制住直接纠正与说教，让后果自然发生。
+5. **观察后果并适时解释**：在安全且后果可控时，给学习者观察与调整空间；若涉及伤害、权利或不可逆风险，立即介入，不以“让后果说话”为由放任。
    - 完成标准：行为者亲历后果而非被告知后果。
 6. **沉淀经验**：事后引导对象复盘因果，把经验提炼为判断力。
    - 完成标准：对象能用自己的话说明行为—后果链。
@@ -128,7 +128,13 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
-- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
+- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/ GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
+- **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
+- **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
+- **五卷结构**：Livre I，婴儿与早期教育；Livre II，儿童期（约2—12岁）；Livre III，力量与实用理性发展（约12—15岁）；Livre IV，理性与情感发展（约15—20岁）；Livre V，苏菲、婚姻与进入社会（约20—25岁）。年龄标示是卢梭文本中的教育分期，不是现代发展诊断标准。
+- **理论归属规则**：消极教育、自然/人/事物三种教育、自然后果与发展阶段来自原著；能力—欲望公式、五步流程、内外归因模型、窗口期闸门、三教育一致性审计、双书签法及现代组织/财务迁移均为蒸馏者建模，不得倒置为卢梭原样提出的技术程序。
+- **文本核验限制**：法文原文与目录有公开数字化入口；本轮完成书目和主要卷次锚点核验，但没有逐页检查所有段落。引用中文译文时须区分译文转述与法文原文直引。
+- **书目核对来源**：法国国家图书馆（BnF）1762年初版记录；UQAM《Émile ou De l'éducation》法文目录与电子版；Flammarion 2009版书目；中文译本图书馆目录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
