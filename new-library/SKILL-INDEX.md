@@ -75,7 +75,7 @@
 | 4 | merrill-demonstration-outcome-alignment | 演示形式与学习结果类型匹配 | Merrill 2002；2007a综合稿；2009章；2012第1章 |
 | 5 | merrill-application-feedback-coaching-fade | 应用练习、反馈与指导渐退 | Merrill 2002；2007a综合稿；2009章；2012第1章 |
 | 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
-| 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002；2007a综合稿；2007b任务中心论文 |
+| 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002 Pebble原始论文；2005作者稿；2007b任务中心论文；2012年第12、17、18、19章主题（正文待核验） |
 | 8 | merrill-component-knowledge-skill-analysis | 整体任务的成分知识与技能分析 | Merrill 2007a综合稿；2007b任务中心论文；2009 |
 | 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2007a综合稿；2009；2012第1章 |
 | 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill 2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
