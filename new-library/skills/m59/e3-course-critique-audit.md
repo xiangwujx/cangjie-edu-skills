@@ -12,6 +12,7 @@ source_refs:
   - "Merrill 2007b, JRTE 40(1), pp.18–20 (course-trial and evidence limitations)."
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
   - "Merrill, M. D. (2006b). Levels of Instructional Strategy, Educational Technology, 46(4), pp.5–10; cross-checked against Merrill 2009 First Principles chapter, pp.41–56."
+  - "Frick, T. W., Chadha, R., Watson, C., & Zlatkovska, E. (2010). Improving course evaluations to improve instruction and complex learning in higher education. Educational Technology Research and Development, 58, 115–136. DOI: 10.1007/s11423-009-9131-z (external TALQ research instrument; not Merrill’s E3 Course Critique Rubric)."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
@@ -60,7 +61,7 @@ quality_checks:
 # B — Boundaries
 
 原著明示：2012年第一章把教学专业人员的任务界定为识别E3教学并修订/设计E3教学（印刷pp.17–18）；该章还给出常见教学失误的诊断类别，包括信息代替教学、缺少示范、记忆测验代替应用、无关主题、过度指导、多媒体干扰、缺乏指导的学习者互动和无效游戏设计（pp.8–17）。作者2009年论文另提供课程评价表、事件摘要表、演示/应用量规和评分建议；Table 7明确区分不同成分类型的事件配置，information-about与parts-of没有独立Show/Do；2009年First Principles章节还将信息呈现、示范、应用、任务中心策略区分为Level 0–3的策略递进假设，激活和整合用于增强学习。操作化扩展：审查工作流与优先级规则。
-边界：本Skill对应e3 Course Critique方向，用于审查既有课程/教学产品；它不是学习者能力测验，也不等同于设计阶段的功能原型形成性评价。2012年书另列与Pebble模型配套的e3 ID Checklist（第19章），其用途是指导设计新教学产品，不能与本Skill的Course Critique清单混为一谈。学习者表现、课程实施和研究结果可以作为审查证据，但不能把课程质量评分当作学习者能力分数或因果效果。作者对2009年公式明确说明尚未检验。
+边界：本Skill对应e3 Course Critique方向，用于审查既有课程/教学产品；它不是学习者能力测验，也不等同于设计阶段的功能原型形成性评价。2012年书另列与Pebble模型配套的e3 ID Checklist（第19章），其用途是指导设计新教学产品，不能与本Skill的Course Critique清单混为一谈。学习者表现、课程实施和研究结果可以作为审查证据，但不能把课程质量评分当作学习者能力分数或因果效果。作者对2009年公式明确说明尚未检验。 Frick等人开发的Teaching and Learning Quality (TALQ)是独立的学生课程评价问卷，属于外部研究工具；它不等同于Merrill的E3 Course Critique Rubric，也不等同于e3 ID Checklist或学习者复杂任务表现测量。TALQ可作为外部课程评价证据，但不得将其题项、量表分数或相关性结果并入Merrill原著程序。
 
 ## 原著依据与证据边界
 
