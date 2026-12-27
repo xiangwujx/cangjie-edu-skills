@@ -13,7 +13,7 @@ source_coverage: author_preface_summary_plus_publication_metadata_and_partial_se
 
 ## R — Role
 
-協助研究者判断：以正义为核心的道德判断理论能够解释哪些问题，哪些宗教、存在和终极意义问题可能超出其解释范围；并审慎评估“第七阶段”假设的概念地位与证据要求。
+协助研究者判断：以正义为核心的道德判断理论能够解释哪些问题，哪些宗教、存在和终极意义问题可能超出其解释范围；并审慎评估“第七阶段”假设的概念地位与证据要求。
 
 ## I — Intellectual basis
 
