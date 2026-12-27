@@ -17,7 +17,9 @@
 - 已完成：m68 — Henry A. Giroux, *On Critical Pedagogy*（2011）。7项Skill按内部逻辑验收；跨书重复方法复用m66规范版，2011年文集正文未读取，限制保留。最终记录：sources/m68-final-acceptance-2026-12-27.md。
 - 已完成：m69 — Ivan Illich, *Deschooling Society*（1971）。完整英文文本副本已读取；修正“radical monopoly”误归属，第三方托管文本的初版扫描身份限制保留。最终记录：sources/m69-final-acceptance-2026-12-27.md。
 - 已完成：m70 — Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*（2022）。7项Skill按内部逻辑验收；区分2000、2007、2022三个来源阶段，2022年全书正文未读取，限制保留。最终记录：sources/m70-final-acceptance-2026-12-27.md。
-- 当前进行中：m71 — 下一本以catalog.json中的正式书目和现有候选Skill为准。
+- 已完成：m71 — 佐藤学『教室と学校の未来へ―学びのイノベーション』（2023日文原著）。7项Skill按内部逻辑验收；2025年中文译本辅助对照，日文正文未读取，限制保留。最终记录：sources/m71-final-acceptance-2026-12-27.md。
+- 已完成：m72 — 佐藤学『教師花伝書―専門家として成長するために』（2009日文原著）。7项Skill按内部逻辑验收；2016年中文译本辅助对照，日文正文未读取，限制保留。最终记录：sources/m72-final-acceptance-2026-12-27.md。
+- 当前进行中：m73 — 下一本以catalog.json中的正式书目和现有候选Skill为准。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
@@ -265,3 +267,14 @@ Cook (2019)基于Merrill 2013修订版的应用论文提供问题原型、问题
 - sources/m70-legacy-candidate-audit-2026-12-27.md：m70旧候选来源与逻辑审计
 - sources/m70-skill-handoff-contracts-2026-12-27.md：m70七项Skill交接契约
 - sources/m70-final-acceptance-2026-12-27.md：m70最终验收记录
+
+- sources/m71-sato-classroom-school-future-2023-source-audit.md：m71日文原著书目和章节结构
+- sources/m71-current-status-2026-12-27.md：m71当前进度与续接基准
+- sources/m71-legacy-candidate-audit-2026-12-27.md：m71旧候选来源和逻辑审计
+- sources/m71-skill-handoff-contracts-2026-12-27.md：m71七项Skill交接契约
+- sources/m71-final-acceptance-2026-12-27.md：m71最终验收记录
+- sources/m72-sato-kyoshi-kadensho-2009-source-audit.md：m72日文原著书目和24篇连载结构
+- sources/m72-current-status-2026-12-27.md：m72当前进度与续接基准
+- sources/m72-legacy-candidate-audit-2026-12-27.md：m72旧候选来源和逻辑审计
+- sources/m72-skill-handoff-contracts-2026-12-27.md：m72七项Skill交接契约
+- sources/m72-final-acceptance-2026-12-27.md：m72最终验收记录
