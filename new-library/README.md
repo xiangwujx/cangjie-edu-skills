@@ -590,11 +590,11 @@ Erik H. Erikson, *Childhood and Society*（1963年修订增补第二版）。
 
 - 1995年英文初版题名：*Why We Do What We Do: The Dynamics of Personal Autonomy*；1996年Penguin平装版副标题为*Understanding Self-Motivation*。
 
-Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Motivation*（1995）。
+Edward L. Deci with Richard Flaste, *Why We Do What We Do: The Dynamics of Personal Autonomy*（G. P. Putnam's Sons，1995）。1996年Penguin平装版副标题为*Understanding Self-Motivation*。
 
 - 新库Skill：skills/m123/（8项）。
 - 来源状态：英文书目和13章目录已核；有限预览可读；未取得完整英语正文。
-- 旧版七项全部重写；六类人生愿望归属Kasser/Ryan后续研究，1999年奖励元分析与1995年原书分开。
+- 旧版七项全部重写；人生目标内容归属Kasser/Ryan后续研究（四类内在、三类外在目标维度），1999年奖励元分析与1995年原书分开。
 - 当前验收仅限可得材料范围，不宣称全文原文核验完成。
 - 来源审计：sources/m123-deci-why-we-do-what-we-do-source-audit-2026-12-27.md
 - 旧候选审计：sources/m123-legacy-candidate-audit-2026-12-27.md
