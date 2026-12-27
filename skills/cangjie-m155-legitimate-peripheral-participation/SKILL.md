@@ -2,7 +2,8 @@
 name: cangjie-m155-legitimate-peripheral-participation
 description: |
   当你要让一个新手进入陌生领域/组织/共同体，却不知该从哪个位置切入，或想设计"学徒式"入门路径时使用。语言信号：「新手从哪入手」「让他先干什么」「怎么让人慢慢上手」「怎么融入团队」。适用于职业教育、新员工入职、实习带教、社群新人融入；不适用于无共同体的纯个人记忆任务或一步到位的标准化操作。英文触发：legitimate peripheral participation / LPP / newcomer onboarding / apprenticeship / from periphery to center.
-source_book: 《情境学习：合法的边缘性参与》 莱夫、温格
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第4章「合法的边缘性参与」；三（一）模型一：合法的边缘性参与模型；四（四）五步可复用流程；六（三）原文金句
 tags: [legitimate-peripheral-participation, newcomer, apprenticeship, learning-trajectory, community-entry]
 related_skills: [cangjie-m155-community-of-practice, cangjie-m155-participation-identity, cangjie-m155-apprenticeship-five-steps, cangjie-m155-situated-learning-lens]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-participation-
 
 # 合法的边缘性参与：为新手设计"从边缘走向中心"的入场通道
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**原著底本为Lave与Wenger 1991年 *Situated Learning: Legitimate Peripheral Participation*。中文译本2004年题名《情景学习：合法的边缘性参与》。本书五章结构以剑桥大学出版社正式目录为准。引号中的中文表述多为转述或蒸馏者归纳，不得当作原著逐字引文。尤其须区分：1991年原著中的“实践共同体”讨论，与Wenger 1998年对实践共同体三维度（相互投入、共同事业、共享技艺库）的后续系统阐述；后者不能无标注地倒置为1991年原著的原始模型。
 
 > 「新手被合法地置于共同体的边缘，才有机会观察、参与并最终成为其成员。」【转述·推断，第4章】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-participation-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
 ### 案例 1：利比里亚裁缝学徒（三（一）书中案例）
 - **问题**：裁缝技能如何在没有正式课堂的条件下习得？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-participation-
 - 无明确共同体的纯个人记忆任务。
 - 制度化"合法性"缺失、无法给出真实参与位置的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"边缘性参与"当成让新手永远做边缘杂活——边缘是起点非终点。
 - 把人放进共同体就以为自然学会——缺少合法通道与真实任务则不成立。
 - 要求新手一步到位，剥夺其边缘试错空间。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 成书于1991年，未涉及数字化学习、在线实践共同体。
 - 概念操作化定义模糊，"合法性""边缘性"边界难以严格界定。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-participation-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章、三（一）模型一、四（四）五步流程、六（三）金句多处佐证）／V2 ✓（可外推到新员工入职、实习带教、社群融入等书中未明说场景）／V3 ✓（"边缘是起点非终点""能力内嵌于身份"为反直觉判断）
-- **来源文件**：莱夫+温格《情境学习：合法的边缘性参与》.md
+- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
 - **蒸馏时间**：2026-12-18
