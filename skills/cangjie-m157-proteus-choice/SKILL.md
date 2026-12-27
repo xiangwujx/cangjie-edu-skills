@@ -4,7 +4,7 @@ description: |
   当你面对一项通用技术/工具（尤其是计算机、AI、编程环境），要决定把它塑造成"灌输/操练的载体"还是"让使用者主动建构的材料"时使用。语言信号：「这个工具到底该用来做什么」「是让孩子被动用还是主动做」「别又变成电子课本」。适用于教育科技选型、课程与产品设计、引入新工具的路线抉择；不适用于工具能力单一、无塑造空间的场合。英文触发：Proteus of machines / tool shaping choice / construction vs drill / who teaches whom.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 第一章「计算机文化」；第2节F1普罗透斯命题；第6节金句①；第4节核心概念表「普罗透斯命题」
+source_chapter: 原著锚点：导论「Computers for Children」；第1章「Computers and Computer Cultures」；第8章「Images of the Learning Society」。普罗透斯隐喻为原著概念；技术选型审计流程为本Skill迁移。
 tags: [proteus, technology-choice, constructionism, cai-critique, design-decision]
 related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit, cangjie-m157-microworld-design, cangjie-m157-debugging-culture]
 ---
@@ -25,9 +25,9 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 派珀特开篇用一个神话意象重定工具的定位：普罗透斯是能随意变形的海神，计算机亦是可塑为任何形式的"机器中的普罗透斯"。因此"工具能做什么"从来不是问题的关键，"我们把它塑造成什么"才是——这是一个社会性的教育抉择，而非技术宿命。
 
-它对抗的是"设备决定论"：以为买了机器、装了软件，教育就自动改善。派珀特指出两条分岔路——CAI 把机器驯化成"更高效的教科书"（机器教孩子），建构环境把机器交给孩子作思维材料（孩子教机器）。同一硬件，两种方向，教育后果相反。
+它对抗的是"设备决定论"：以为买了机器、装了软件，教育就自动改善。Papert对比了两种计算机教育取向：把计算机用作传递与操练既定内容的教学机器，或把它作为学习者建构、探索和表达思想的材料。此对比用于批判技术决定论，不意味着所有CAI都无效，也不意味着所有编程活动都具有建构性；实际效果取决于任务、教学设计和使用方式。
 
-机制是"先定塑造方向，再谈功能清单"：任何通用技术进入场景前，先问它将被用来传递既定内容，还是被用来让使用者外化并调试自己的想法。派珀特的判断是——后者才是强大观念的通道，前者只是把旧灌输换了个外壳。
+机制是"先定塑造方向，再谈功能清单"：任何通用技术进入场景前，先问它将被用来传递既定内容，还是被用来让使用者外化并调试自己的想法。Papert更重视让学习者主动建构的计算机使用方式；本Skill据此提出选型审计，但不将其扩张为“传递型工具一概无价值”的绝对结论。
 
 迁移性很强：AI、编程工具、学习平台、乃至任何通用平台落地时，都可先用这枚透镜审问"塑成什么"。它自身也有边界：塑造方向由社会与制度决定，这正是塞尔温"谁的计算机、谁付费、机房归谁"之问的入口。
 
