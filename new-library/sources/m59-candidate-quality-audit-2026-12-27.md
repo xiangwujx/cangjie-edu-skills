@@ -887,3 +887,8 @@ Frick et al. (2010)研究为观察性关联证据，不构成First Principles单
 ## 2026-12-27续审：任务递进worked example处方复核通过
 
 复读Merrill 2007b *A Task-Centered Instructional Strategy* 后，确认 `task-progression-complexity-design.md` 要求递进中的每个单元均为完整任务worked example、不得只是大任务中的一个步骤、应为具体portrayal而非单纯文字描述，均有作者直接原文支持（印刷pp.36–37）。该候选在此点无需修订。此项仅确认2007b来源准确，不代表2012目标书相应章节已覆盖。
+
+
+## 2026-12-27续审：整体任务四层表现结构复核通过
+
+复核Merrill 2002年ETR&D论文p.45，确认作者明确把完整任务学习区分为四个表现层级：problem、task、operation、action，并要求教学覆盖这四个层级。因此 `problem-centered-whole-task-design.md` 中“问题层—任务层—操作层—动作层”的分解不是候选Skill自行发明的四层模型，来源映射准确，无需修订。该四层结构属于2002年作者论文，不能自动归入2012目标书第1章，除非目标书正文直接确认。
