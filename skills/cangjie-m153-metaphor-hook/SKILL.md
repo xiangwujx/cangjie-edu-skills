@@ -4,7 +4,7 @@ description: |
   当你要解释一个抽象难懂的概念、想让它被真正理解而非死记，或想检验自己是否真懂时使用。语言信号：「太抽象了听不懂」「怎么讲得通俗点」「打个比方」「费曼技巧」「讲给外行听」。适用于概念教学、科普、写作、技术分享、父子讲解；不适用于比喻会失真致误解的精确定义场合（如交流电处"电流=水流"失效）。英文触发：metaphor / analogy / Feynman technique / explain like I'm five / deep structure mapping。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第11章「记忆技巧多多益善」；第14章「方程的诗歌」；1.2立论／七.1论点六；4.2「比喻与类比」；第6节比喻挂钩法
+source_chapter: 第11章「More Memory Tips」（pp. 168–182，比喻、类比等记忆策略为主要出处）；第14章「Developing the Mind’s Eye through Equation Poems」（pp. 201–212，作为数学表象与方程诗的辅助材料，不作为比喻方法的主要出处）。
 tags: [metaphor, analogy, feynman-technique, understanding, explanation]
 related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-chunking, cangjie-m153-dual-mode-switch, cangjie-m153-memory-palace]
 ---
@@ -15,9 +15,9 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-chunking, can
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
-> 「比喻和类比，是给抽象概念装上的把手。」【解析文本所载短句，原著逐字核验未完成】
+> 比喻与类比可以为抽象概念提供熟悉的认知支架；使用时必须检查映射关系及其失效边界。【本Skill概括，不是原著逐字引文】
 
-— 据解析文本「7.2 核心短句」与「4.2 全书核心概念精释◆比喻与类比」【原文·短句】，锚点：第11章、第14章、七.1论点六、4.2比喻与类比边界界定、第六节比喻挂钩
+— 原著定位：Chapter 11, pp. 168–182（主要出处）；Chapter 14, pp. 201–212（方程诗与心智表象的辅助材料）。原短句未能逐字定位，已改为本Skill概括，不作为直接引文。
 
 ---
 
