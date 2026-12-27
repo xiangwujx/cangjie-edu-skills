@@ -471,3 +471,19 @@ Louis E. Raths, Merrill Harmin, Sidney B. Simon, *Values and Teaching: Working w
 - 交叉审计：sources/m115-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m115-current-status-2026-12-27.md
 - 阶段验收：sources/m115-final-acceptance-2026-12-27.md
+
+
+## m116《课程理论：课程的基础、原理与问题》
+
+施良方，教育科学出版社1996年第一版，中文原著。
+
+- 新库Skill：skills/m116/（7项）。
+- 来源状态：1996年版书目已核；2020年第二版官方简介确认三大基础和全书核心结构；未取得1996年版完整正文。
+- 旧版七项全部重写；Biggs、Snyder及评价模式外部理论归属已区分；五步分析、链条一致性和范式二分标记为本库综合。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m116-shi-liangfang-curriculum-theory-source-audit-2026-12-27.md
+- 旧候选审计：sources/m116-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m116-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m116-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m116-current-status-2026-12-27.md
+- 阶段验收：sources/m116-final-acceptance-2026-12-27.md
