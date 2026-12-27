@@ -2,9 +2,12 @@
 name: giordan-questioning-culture-development
 source_book: André Giordan, Apprendre! (1998)
 source_sections: Introduction; Part I ch.5; Part II chs.7-8; Conclusion
-status: accepted
+status: provisional_source_limited
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: publisher_summary_and_catalogue_support_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 质疑文化建设
@@ -48,3 +51,11 @@ Giordan把学习者的问题、动机、意义生成和学校文化联系起来�
 
 ## 验收
 1998年*Apprendre!*的出版社简介与目录/结论主题直接支持质疑文化主张；作者官网论文支持学习者问题和意义生成的机制；内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 将culture du questionnement定位为学校与文化机构支持持续提问的文化方向。
+- [ ] 明确当前直接依据主要是1998年书目、目录和出版者简介，未取得本书连续正文。
+- [ ] 不得把质疑文化解释为否定知识、答案、学科标准或教师指导。
+- [ ] 问题应与学科知识、证据和真实探究相连，不把所有问题都视为有价值。
+- [ ] 将学校制度建议和六步建设流程标记为本库操作化，不冒充作者原文程序。
