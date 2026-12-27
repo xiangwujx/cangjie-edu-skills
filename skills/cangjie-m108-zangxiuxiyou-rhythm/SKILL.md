@@ -2,7 +2,7 @@
 name: cangjie-m108-zangxiuxiyou-rhythm
 description: |
   当学习或团队成长出现"只有紧绷的正业、没有消化与涵泳"，或一离开老师、管理者就打回原形时使用。语言信号：「学得很满却留不住」「一没人盯就不学了」「怎么把课外时间用起来」「劳逸怎么安排」。适用于学习计划设计、自学习惯养成、培训后的巩固设计、团队能力沉淀；不适用于需要高强度集中突破的短训。英文触发：study and leisure rhythm / learning beyond class / internalize not depend / zang xiu xi you / spaced consolidation.
-source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
+source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，成篇时间大致战国中期至西汉初期，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
 source_chapter: “大学之教也时，教必有正业，退息必有居”至“藏焉，脩焉，息焉，遊焉”及“虽离师辅而不反”段；郑玄注解释藏、脩、息、游，孔颖达疏解释居学、四态与离师辅的语义。
 tags: [learning-rhythm, consolidation, autonomy, leisure, retention]
 related_skills: [cangjie-m108-yushi-sunmo, cangjie-m108-teaching-learning-growth, cangjie-m108-shanyu-three-rules, cangjie-m108-five-step-reading-audit]
