@@ -938,3 +938,28 @@ Wiley Instructor Companion Site的目录确认：
 
 作者原始PDF：https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf
 作者出版物目录：https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/
+
+
+
+## 4AN. 第3–6章的可用作者原始文本与待核验边界
+
+2012年目标书官方目录确认：
+- 第3章 *Instructional Content*，起始页47；
+- 第4章 *Instructional Interaction*，起始页69；
+- 第5章 *Instructional Strategies*，起始页87；
+- 第6章 *Instructional Strategies for Problem Solving*，起始页121。
+目前没有取得这四章连续正文。以下仅列作者其他年份原始文本中可用于交叉核验的对应内容，不把它们当成2012年章节正文。
+
+**第3章：Instructional Content**
+Merrill 2009年作者原始E3论文，印刷pp.9–10（PDF页9–10），明确区分一般信息与具体表征，并描述五类成分技能：information-about、parts-of、kinds-of、how-to、what-happens；Table 6列出五类成分的信息/表征形式。该材料可用于交叉检查 `component-knowledge-skill-analysis`，但2012年第3章是否另有分类、分析程序或边界说明仍未知。
+
+**第4章：Instructional Interaction**
+Merrill 2009年E3论文，印刷pp.4–5，Table 2及配套程序要求逐项记录单个Tell、Ask、Show、Do事件，并记录多媒体、反馈、指导、教练、结构、同伴互动和内容类型。Merrill 2007b任务中心论文亦说明这些事件如何嵌入整体任务和成分技能序列。可用于交叉检查 `tell-show-ask-do-instructional-interactions`，但2012年第4章的互动分类与组织程序仍待原文。
+
+**第5章：Instructional Strategies**
+Merrill 2009年E3论文，印刷pp.5–8，Table 3、Table 4分别提供示范和应用质量量规；印刷pp.8–11解释激活、示范、应用、整合与任务中心原则，并在pp.11–16展开五类成分技能对应策略。可用于交叉检查示范、应用、媒体和互动类候选，但2012年第5章正文未取得。
+
+**第6章：Instructional Strategies for Problem Solving**
+目前只有2012年目录标题与起始页121。现有2007b任务中心论文及2006年复杂任务研究涉及整体任务、任务递进和复杂表现，但不能据此推断2012年第6章的完整问题解决策略分类、选择条件或步骤。该章不映射为已覆盖。
+
+**统一证据规则：**候选Skill的 `source_chapters` 只在取得2012年对应章节的直接正文并核对后填写。作者其他年份论文只能作为独立来源和交叉核验，不得据主题相似就标成2012年章节覆盖。
