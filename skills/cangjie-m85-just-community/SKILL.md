@@ -12,9 +12,9 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens
 
 ## R — 原文 (Reading)
 
-> 「民主治校即道德教育——公正团体与道德氛围。」「群体规范比说教更有力——学校作为道德环境。」【原文】
+公正团体学校的核心是以参与式治理和共同体生活促进道德发展。以下方法依据柯尔伯格及合作者的独立原始报告整理，不作为《道德教育的哲学》卷一逐字引文。
 
-— 据解析文本「第4章 公正团体篇」「第3章 F6 氛围框架」与「第8章 模型3/模型4」【原文】，锚点：第4章公正团体篇（1974—75）、第3章F6、第6章核心论点4、第8章模型3/4
+— 主要来源：Kohlberg et al., The Just Community School: The Theory and the Cambridge Cluster School Experiment (1975, ERIC ED223511)。
 
 ---
 
