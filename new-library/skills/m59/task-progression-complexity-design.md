@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill, M. D. (2002). A pebble-in-the-pond model for instructional design. Performance Improvement, 41(7), pp.41–46. DOI: 10.1002/pfi.4140410709; Merrill 2007b, JRTE 40(1), pp.10–11."
+  - "Merrill, M. D. (2002). A pebble-in-the-pond model for instructional design. Performance Improvement, 41(7), pp.41–46. DOI: 10.1002/pfi.4140410709; Merrill 2007b, JRTE 40(1), pp.7–9."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
