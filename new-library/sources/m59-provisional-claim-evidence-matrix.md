@@ -265,3 +265,12 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 **第6章证据限制：**Google Books词项和选页标题只证明索引存在，不足以定义Doid/Doex或复原事件流程。Cook (2019)基于Merrill 2013修订版的案例不得作为2012原文替代。
 
 **第7章交叉证据：**任务中心循环为“示范整体任务—直接教学成分—展示成分在整体任务中的应用—引入更复杂任务并应用已学成分—补充新成分—再次展示整体应用”，逐轮增加学习者承担、减少教练支持。来源为Merrill (2009), official pp.53–55。
+
+
+## 第8章交叉证据补充：结构框架与同伴互动
+
+| 2012目标书章节 | 直接正文状态 | 作者原始交叉文本 | 现有候选处理 | 审计判断 |
+|---|---|---|---|---|
+| 第8章 Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction（p.171） | 未取得连续正文 | Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*, pp.199–207；Merrill 2009 First Principles章节的structure–guidance–coaching–reflection讨论 | `structural-framework-design`、`structured-peer-interaction` | 交叉文本支持现有职责；不新增候选；不能标记2012第8章已覆盖 |
+
+2008年同伴互动论文明确四阶段互动形式：peer-sharing、peer-discussion/peer-demonstration、peer-collaboration、peer-critique；并强调真实问题提供互动目标与结构，纯peer-telling不应替代任务导向的讨论和协作。四阶段互动可自然衔接、重叠。以上为作者独立论文证据，不是2012年第8章正文。
