@@ -1,0 +1,34 @@
+# m86当前审计状态（2026-12-27）
+
+## 目标作品
+
+Lawrence Kohlberg, *The Psychology of Moral Development: The Nature and Validity of Moral Stages*, Harper & Row, 1984，729页，*Essays on Moral Development* Vol.2。
+
+## 已完成
+
+1. 确认1984年第一版、Harper & Row、729页、ISBN和卷集归属。
+2. 核对9章和3个附录的完整目录。
+3. 识别多篇合作章节：Levine/Hewer、Higgins、Candee、Nisan、Snarey/Reimer等。
+4. 读取旧版七项m86 Skill全文，发现它们大量引用旧解析文档内部章节、表格和流程编号，不是1984年原书结构。
+
+## 当前来源覆盖
+
+source_coverage：bibliographic_and_partial_preview。Google Books提供目录与部分snippet；全书连续正文未读取。
+
+## 旧七项初步处理
+
+- conflict-restoration-five-step：旧解析者自创的五步冲突处理流程，不是作者原著方法；降为共享教学/协商工具。
+- judgment-action-gap：第7章主题有直接依据；旧“四环”模型需回到Kohlberg/Candee原文重建。
+- reason-structure-extraction：第5章及附录A/B/C有测量和访谈基础；旧“四类理由”编码需核对原评分规则。
+- six-fallacy-audit：分析者为批判Kohlberg理论建立的六项清单，降为共享论证审计工具。
+- stage-not-label：作为使用边界保留，但不得写成作者反对阶段测量；并入测量/诊断Skill。
+- three-line-reading：全库理论阅读工具，不属于Kohlberg原著方法。
+- withdrawal-condition：全库认识论审查工具，不属于Kohlberg原著方法。
+
+## 下一步
+
+1. 以第5章和附录A/B/C重建道德判断访谈与评分方法。
+2. 以第7章重建判断与行为关系分析，区分Kohlberg与Candee贡献。
+3. 以第1–4章核验阶段结构、发展序列和对批评者的回应。
+4. 以第8–9章审查跨文化/纵向研究的证据结构。
+5. 完成内部交叉审计，Skill数量不设上限。
