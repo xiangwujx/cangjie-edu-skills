@@ -42,3 +42,16 @@ GitHub update succeeded; the file was fetched again and delegation wording verif
 ## Status
 
 These two residual overlaps have been corrected in the actual candidate files. All 15 candidates remain draft. The 2012 Chapters 3–22 are still not available as continuous body text; these corrections improve internal execution boundaries but do not establish full target-book coverage.
+
+### 3. task-progression-complexity-design.md
+
+A residual output-level overlap remained: the output line named a “guidance fading and assessment arrangement,” even though this Skill now delegates operational fading to the application-support Skill and complex-task performance assessment to the measurement Skill.
+
+Corrected output to:
+- task progression diagram;
+- complete task portrayal set;
+- new components added at each stage;
+- independence requirements at each stage;
+- assessment-task interface.
+
+This keeps the progression Skill responsible for instructional sequence architecture while exposing the data needed by the separate assessment Skill. GitHub update succeeded.
