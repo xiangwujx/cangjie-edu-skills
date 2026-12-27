@@ -3,7 +3,7 @@ name: cangjie-m148-falsifiability-audit
 description: |
   当面对一个"听起来很有道理却无法被判错"的理论、定义或产品主张，或要检验"重新定义X"是否只是换名词时使用。语言信号：「怎么说都对」「无法反驳」「循环论证」「三面合一到底怎么合」「是不是换个说法而已」。适用于评审定义型理论、识别循环定义、审计测验/产品承诺；不适用于已经可明确证伪的具体命题，也不为否定而否定。英文触发：falsifiability / circular definition / unfalsifiable / definitional audit / ad hoc explanation.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第七节「理性批判：先把斯腾伯格放到最强位置／六路反驳／逐条评断」；第五节「框架与论证审计：三个隐藏前提」；第12—13章整合
+source_chapter: 原著锚点：第1—4章理论基础；第11—13章测验含义、整合与结论。解析材料锚点：第五节框架审计、第七节批判性评析；其中循环定义、文化标准和可证伪性批评属于评析者论证，不应归为斯腾伯格自述。
 tags: [falsifiability, circularity, critical-audit, definition, theory-evaluation]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m148-tacit-knowledge-demo]
 ---
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：定义循环的识别（第七节 三）
 - **问题**：本书把智力扩大为"情境中的适应"，但定义可能自我循环。
@@ -97,13 +99,13 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 - 只为否定而否定，不做最强版本的公平重建。
 - 把"有争议"直接等同"不可证伪"。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 定义含评价词，却又用该评价词的结果来证明定义——温和循环。
 - 三面并列无整合机制，用重申代替整合。
 - 承诺文化公平却仍以主流标准判"适应"，标准制定权未披露。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 解析者未逐页通读原书，具名反方评语多标【待核实】，批判依赖可靠二手研究。
 - 可证伪性批评本身也可能被绝对化：行为层的理论未必都需神经机制才算科学。
