@@ -35,3 +35,8 @@
 - source_coverage为partial_2014_preface_only。
 
 本次结项不代表2014年第二版36章正文已完成阅读。章节映射仍标记为候选；Sawyer前言只能支持主编对全书定位、编辑过程和结构的说明，不能替代各章作者正文。
+
+
+## 结项状态
+
+m60已结束。7项Skill均为accepted，验收范围internal_coherence_only，原著覆盖partial_2014_preface_only。详细记录见../../sources/m60-final-acceptance-2026-12-27.md。
