@@ -3,7 +3,8 @@ name: cangjie-m85-moral-critical-four
 description: |
   当你评估道德教育方案、德育课程或价值主张时，想从四种不同理论传统补充审查时使用：关怀伦理、交往伦理、新科尔伯格式道德发展研究、品格教育。四者并非柯尔伯格本人提出的统一批判体系，也不都是直接反对柯尔伯格。适用于德育方案评估、课程体系审查、伦理项目评审与理论比较；不适用于只需快速执行的成熟流程。英文触发：care ethics / discourse ethics / neo-Kohlbergian approach / character education.
 source_book: 跨文献综合工具（非柯尔伯格原著方法）；柯尔伯格理论仅为被审查对象之一
-source_chapter: 跨文献来源，无单一原著章节锚点。\nsource_status: 蒸馏者跨文献综合。四项来源分别为 Gilligan (1982), Habermas (1983), Rest et al. (1999), Lickona (1991)。这些著作的理论目标不同，不能合并归为柯尔伯格原著提出的“四路批判法”；目前已核对书目和出版信息，全文内容级核验尚未完成。
+source_chapter: 跨文献来源，无单一原著章节锚点。
+source_status: 蒸馏者跨文献综合。四项来源分别为 Gilligan (1982), Habermas (1983), Rest et al. (1999), Lickona (1991)。这些著作的理论目标不同，不能合并归为柯尔伯格原著提出的“统一批判法”；目前已核对书目和出版信息，全文内容级核验尚未完成。
 tags: [critical-audit, care-ethics, discourse-ethics, neo-kohlbergian, character-education, evaluation]
 related_skills: [cangjie-m85-ought-from-is, cangjie-m85-reversibility-test, cangjie-m85-just-community]
 ---
