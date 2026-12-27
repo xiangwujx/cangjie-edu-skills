@@ -66,3 +66,13 @@ whole-task specification → task progression → component analysis → Tell/Sh
 The component-in-context contract now explicitly receives the event applicability map and outputs a task–component–event timing matrix plus support-needs record. It does not own event classification or coaching fade. GitHub update succeeded.
 
 The dependency correction exposed one matching contract omission in the candidate file itself: the component-in-context Skill used the event applicability map but did not list it as a formal A1 input. Added the Tell/Show/Ask/Do applicability matrix to A1 and made it an explicit E-step input. Update succeeded.
+
+### 5. Formal A1 input contract audit
+
+A1 inputs were checked against actual E-step dependencies and the cross-Skill handoff contract. Four missing explicit inputs were corrected:
+- task-progression-complexity-design now explicitly receives the whole-task specification and observable performance criteria from the whole-task Skill;
+- demonstration-outcome-alignment now explicitly receives the Tell/Show/Ask/Do applicability map;
+- application-feedback-coaching-fade now explicitly receives the same event applicability map;
+- multimedia-instructional-fit now explicitly receives the event applicability map and established demonstration/application requirements.
+
+The component-in-context Skill's event-map input was corrected in the preceding step. All updates succeeded. This closes several hidden interface assumptions: downstream Skills must list in A1 the upstream outputs they actually consume.
