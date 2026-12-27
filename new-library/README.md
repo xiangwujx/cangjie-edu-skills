@@ -43,6 +43,11 @@
 - sources/m62-skill-handoff-contracts-2026-12-27.md：m62七项Skill交接契约
 - sources/m62-final-acceptance-2026-12-27.md：m62最终验收记录
 - sources/m63-siemens-connectivism-2005-source-audit.md：m63原始论文来源基准
+- sources/m63-current-status-2026-12-27.md：m63当前进度与续接基准
+- sources/m63-legacy-candidate-audit-2026-12-27.md：m63旧候选来源层级审计
+- sources/m63-skill-handoff-contracts-2026-12-27.md：m63七项Skill交接契约
+- sources/m63-final-acceptance-2026-12-27.md：m63最终验收记录
+- sources/m64-inoue-education-religion-conflict-source-audit.md：m64原著书目与文本范围基准
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
