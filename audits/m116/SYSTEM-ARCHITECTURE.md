@@ -11,7 +11,7 @@
 
 R 段不再使用带引号的“拟原文”或把概括性转述标成原文。未取得可逐字核对的原文时，统一标为“概括性转述”或“综合转译”。
 
-## 2. 七项 Skill 的职责分工
+## 2. 十八项 Skill 的职责分工
 
 | Skill | 核心问题 | 职责边界 | 在体系中的位置 |
 |---|---|---|---|
@@ -73,3 +73,30 @@ R 段不再使用带引号的“拟原文”或把概括性转述标成原文。
 - 回读所有文件，并核对 catalog.json 与 SKILL-INDEX.md。
 
 不得仅凭目录、二手解析或本库旧稿宣称已经完成原著逐页核验。
+
+
+## 8. 第二轮扩展：十八项职责体系
+
+### 课程目标与内容
+- `curriculum-goal-orientation`：识别目标取向及其价值预设。
+- `curriculum-goal-determination`：分析目标层级、依据及确定程序。
+- `curriculum-content-orientations`：识别课程内容取向。
+- `content-selection-criteria`：审查内容选择准则。
+- `content-organization-principles`：审查内容组织原则、课程类型与结构。
+
+五项不能合并为一个“课程设计”技能：目标取向、目标确定、内容取向、内容选择和内容组织分别回答不同问题。
+
+### 三种课程探究形式
+- `process-inquiry-model`：过程模式。
+- `practical-inquiry-model`：实践模式与集体审议。
+- `critical-inquiry-model`：批判模式与批判探究。
+
+第八、九、十章各自成章，且各有原理、例证/过程和批评反思。三者必须分别蒸馏；不得以 paradigm-positioning 代替。
+
+### 课程理论与研究
+- `curriculum-theory-construction`：课程理论的历史、构建方式及其与教学理论的关系。
+- `curriculum-issues-analysis`：课程基本问题的概念比较与价值分析。
+- `curriculum-futures-inquiry`：未来挑战、课程研究议题及不确定性分析。
+
+### 状态控制
+新增十一项当前均为目录锚定的初始版本。它们已经建立独立任务、输入、操作骨架、输出、边界和原文核验任务，但具体分类、步骤、原著引证和页码仍须根据指定版本正文核验。不得将骨架中的通用分析提示当作作者原文方法。
