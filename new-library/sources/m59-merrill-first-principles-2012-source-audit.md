@@ -1429,3 +1429,12 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 **审计结论：**2007论文可作为整体任务、任务递进、成分分析及互动策略的作者原始交叉证据；第6章的事件级整合、Doid/Doex、整题应用和结构框架教练仍须2012原文核验。不得把2007论文中一般Tell/Show/Ask/Do策略误当成第6章完整问题解决事件程序。
 
 来源：Merrill, M. D. (2007). A Task-Centered Instructional Strategy. *Journal of Research on Technology in Education*, 40(1), 5–22. https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf。
+
+
+## 4BM. OverDrive/Libby电子馆藏检索路径补充（2026-12-27）
+
+本轮确认OverDrive存在目标书电子书书目记录：*First Principles of Instruction*, M. David Merrill，Wiley，2012-10-06，ISBN 9780470900406。页面提供“Find this title in Libby”及“Search for a digital library with this title”入口，说明该电子书可通过参与OverDrive的图书馆目录检索；当前公开页面没有显示具体可借馆藏，也未提供无需图书馆授权的正文预览。
+
+该入口是合法电子馆藏获取路径，但不等于已取得全文。若某个可访问图书馆持有该电子书，仍需按该馆借阅资格、并发许可和DRM规则登录借阅；不能把OverDrive书目页计为原著正文。可复核入口：https://www.overdrive.com/media/1093929/first-principles-of-instruction。
+
+**审计结论：**纸本馆际借阅（CiNii所列日本大学馆藏）与OverDrive/Libby数字馆藏检索，构成两条合法获取路径。当前两者均未实际取得可读正文；第6章及第12–22章、附录的2012原文覆盖状态不变。
