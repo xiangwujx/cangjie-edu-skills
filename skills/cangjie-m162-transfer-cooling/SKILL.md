@@ -2,7 +2,8 @@
 name: cangjie-m162-transfer-cooling
 description: |
   当你或他人默认"培训考过了就等于会用了""学会就能迁移到岗位"，想检验这种声称是否成立时使用。语言信号：「考过了应该没问题吧」「学完就能用」「怎么一到实际就傻眼」「这个证书有用吗」。适用于培训效果评估、证书价值审计、教学设计的目标重述、绩效归因；不适用于已明确需要跨场景迁移且已设计过对应训练的情形，也不否定一切迁移。英文触发：transfer myth / training transfer / far transfer / learned but not used / assessment validity.
-source_book: 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
+source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
 source_chapter: 第8节"迁移降温"；第3节F5"迁移批判"；第5节"真问题一：迁移真的罕见吗"；第6节金句⑤
 tags: [transfer, assessment-audit, training, evidence, boundary-conditions]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-participation-map]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 # 迁移降温：把"考过=会用"的等号拆掉
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「迁移降温：'考过＝会用'不成立——跨场景使用须单独训练与测试。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：学校格式的"失败"与超市的"成功"（第1节/第2节）
 - **问题**：同一批成人购物者，在试卷格式上失败、在超市里成功。
@@ -92,12 +97,12 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 - 迁移本就是显式训练目标且已按边界条件设计（高度相似结构＋意图抽象化）。
 - 只需一次性告知结论、没有评估任务的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"迁移作为普遍证据"与"迁移存在"混为一谈（第7节桑代克反驳）。
 - 反迁移过冲——"迁移罕见"需补上"有条件"的限定（第3节钟摆过冲）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 反迁移论曾过冲，Barnett & Ceci 元分析部分翻案，须保留边界条件（第5节）。
 - 1988年未见数字学习环境，线上场景的迁移数据需重估（第7节）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第8节迁移降温、第3节F5、第5节真问题一、第6节金句⑤多处佐证）／V2 ✓（可外推到证书审计、绩效归因、培训评估等书中未明说场景）／V3 ✓（"考过不等于会用、迁移有条件"为反直觉判断）
-- **来源文件**：让·莱夫《实践中的认知》Y.md
+- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
+- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
 - **蒸馏时间**：2026-12-18
