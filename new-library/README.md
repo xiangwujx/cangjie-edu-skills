@@ -31,7 +31,7 @@
 - 已完成：m82 — 列夫·维果茨基《社会中的心理》（*Mind in Society*, 1978编辑集本）。追溯俄文来源后建立6项Skill并通过内部逻辑验收；第1–4章1930年稿文本学争议已记录。最终记录：sources/m82-final-acceptance-2026-12-27.md。
 - 已完成：m83 — Gareth B. Matthews《幼童与哲学》（1980年英语原著）。2项新建Skill通过内部逻辑验收；原著全文未读取，来源限制保留。最终记录：sources/m83-final-acceptance-2026-12-27.md。
 - 已完成：m84 — Gareth B. Matthews《童年哲学》（1994年英语原著）。3项新建Skill通过内部逻辑验收；原著全文未读取，来源限制保留。最终记录：sources/m84-final-acceptance-2026-12-27.md。
-- 已完成：m85 — Lawrence Kohlberg《道德发展的哲学：道德阶段与正义观念》（1981年英语原著）。2项新建Skill通过内部逻辑验收；本书为含其他作者章节的论文汇编，原文限制保留。最终记录：sources/m85-final-acceptance-2026-12-27.md。
+- 已完成：m85 — Lawrence Kohlberg《道德发展的哲学：道德阶段与正义观念》（1981年英语原著）。共10项Skill，3项accepted、7项provisional_source_limited；10项均已通过内部逻辑、输入输出、执行步骤、职责边界和全书交叉审计。1981年卷集连续正文未取得，7项来源受限候选不冒充原著内容级验收；按用户最新规则，在不再追查无结果入口的前提下完成内部逻辑结项。最终记录：sources/m85-final-acceptance-2026-12-27.md。
 - 已完成：m86 — Lawrence Kohlberg《道德发展心理学：道德阶段的本质与有效性》（1984年英语原著，*Essays on Moral Development* Vol.2）。5项Skill通过内部逻辑验收；1976年原始章节全文已读取，1984年全书连续正文未读取。最终记录：sources/m86-final-acceptance-2026-12-27.md。
 - 已完成：m87 — Karl Jaspers《什么是教育？读本》（1977年德文选编本，Hermann Horn编选）。3项Skill依据Jaspers《大学理念》（1923）原文通过内部逻辑验收；其余选文来源待进一步追溯。最终记录：sources/m87-final-acceptance-2026-12-27.md。
 - 已完成：m88 — Donald O. Hebb《行为的组织》（1949年英语原著）。8项Skill通过已读原文范围内的内部逻辑验收；扫描文本可读至约p.174，第8章后半及第9–11章未读。最终记录：sources/m88-final-acceptance-2026-12-27.md。
