@@ -281,3 +281,15 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 交叉审计：`sources/m80-core-skill-cross-audit-2026-12-27.md`
 
 - 最终验收：`sources/m80-final-acceptance-2026-12-27.md`
+
+
+## m81 — Л. С. Выготский, *Педагогическая психология: Краткий курс* (1926)
+
+原著语言：俄语。Москва：Работник просвещения，1926年，348页。目标文本为俄语初版；英文1992/1997译本及1991/1996俄文再版仅辅助对照。RSL记录确认原文全文可在Viewer开放阅读，MSUPE提供在线全文入口；当前已核对书目与19章目录，尚未读取足够连续正文。source_coverage为bibliographic_and_partial_toc。
+
+旧版7项候选中，4项元方法降为全库共享工具，3项作者方法候选待原文核验。按19章目录扫描新增候选，不设七项上限。
+
+- 来源审计：`sources/m81-vygotsky-pedagogical-psychology-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m81-legacy-candidate-audit-2026-12-27.md`
+- 候选扩展：`sources/m81-method-candidate-expansion-2026-12-27.md`
+- 职责交接：`sources/m81-skill-handoff-contracts-2026-12-27.md`
