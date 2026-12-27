@@ -1,5 +1,5 @@
 ---
-name: cangjie-m11### 作者的盲点 / 时代局限,### 框架的局限与蒸馏者风险-understanding-performance
+name: cangjie-m110-understanding-performance
 description: |
   当你想判断学生是否真的理解、或要设计一个能"考出理解"的任务，而不是只会复述时使用。语言信号：「怎么算学会了」「怎么考出理解」「只会复述怎么办」「怎么设计表现性任务」。适用于教学目标设定、表现性评价设计、理解性课堂；不适用于纯记忆性内容与标准化事实测验。英文触发：performance of understanding / teaching for understanding / authentic assessment / demonstrate understanding.
 source_book: Primary frameworks: Tina Blythe, The Teaching for Understanding Guide (Jossey-Bass, 1998, ISBN 9780787909932), which explains the four components including “performances of understanding”; Grant Wiggins and Jay McTighe, Understanding by Design (ASCD, 1998 first edition, ISBN 9780871203138), Chapter 4 “The Six Facets of Understanding.” Future Wise 2014 is contextual only, not the source of these named frameworks.
@@ -119,6 +119,6 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 
 ## 审计信息
 
-- **三重验证**：V1 部分核验（Blythe 1998与Wiggins/McTighe 1998书目及TfU/六侧面框架归属已核；未取得两部原著完整文本与原始解析MD）／V2 ✓（可外推到表现性评价设计、教学目标设定等书中9.1/9.2所列场景）／V3 ✓（“理解需通过多种表现检验，不能只看复述”作为反直觉判断；六侧面归属Wiggins与McTighe）
+- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（1.2立论四、4.2理解性表现、六第三步、9.1检核器多处佐证）／V2 ✓（可外推到表现性评价设计、教学目标设定等书中9.1/9.2所列场景）／V3 ✓（“理解需通过多种表现检验，不能只看复述”作为反直觉判断；六侧面归属Wiggins与McTighe）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
