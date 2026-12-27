@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, JRTE 40(1), pp.14–15 (Table 2)."
+  - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, JRTE 40(1), p.15 (Table 2)."
   - "Merrill, M. D. (2007a). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill, M. D. (2009). Finding e3 Instruction, Educational Technology 49(3), pp.15–26."
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
