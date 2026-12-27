@@ -1,0 +1,17 @@
+# m70 — What Babies Know: Core Knowledge and Composition, Volume 1 (2022)
+
+- Author: Elizabeth S. Spelke
+- Publisher: Oxford University Press
+- Online publication: 2022-08-18
+- Print publication: 2022-11-10
+- Print ISBN: 9780190618247
+- Online ISBN: 9780190618254
+- DOI: 10.1093/oso/9780190618247.001.0001
+- Structure: Introduction + 10 chapters
+- Source baseline: ../../sources/m70-spelke-what-babies-know-2022-source-audit.md
+
+## Current status
+
+Official Oxford Academic book metadata, full chapter list and selected chapter abstracts have been checked. Full continuous book text has not been read; per the user's instruction, no further access chase will be made.
+
+The seven existing m70 Skills are being checked for conceptual boundaries, evidence types, and handoffs. Keep separate early-emerging core systems, later learning, cross-species comparison, system composition, and the library's discovery workflow.
