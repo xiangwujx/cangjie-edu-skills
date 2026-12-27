@@ -436,3 +436,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m96-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m96-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m96-final-acceptance-2026-12-27.md`
+
+
+## m97 — Anders Ericsson & Robert Pool, *Peak* (2016)
+
+7项Skill通过底层原始研究范围内的内部逻辑验收：deliberate-practice-design、mental-representation-development、routine-practice-diagnosis、plateau-diagnosis-and-retraining、challenge-boundary-calibration、innate-talent-claim-evidence-audit、practice-load-and-recovery。3F自我训练待英语原文核验。
+
+- 来源审计：`sources/m97-ericsson-pool-peak-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m97-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m97-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m97-final-acceptance-2026-12-27.md`
