@@ -34,7 +34,7 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 
 ## 来源限制
 
-本书是论文汇编，部分章节由其他作者撰写。已核对目录和章节作者，定位1971、1973年原始论文；1981年全书连续正文未读取。source_coverage为bibliographic_and_partial_preview。
+本书是论文汇编，部分章节由其他作者合著。已读取第1章1971年原始论文连续文本；取得第3章1972年原始论文正式摘要/元数据、第7章1975年原始合著论文摘要/元数据、第9章Zygon正式出版元数据；第2、6、8、10章连续正文尚未取得。1981年卷集连续正文未读取。source_coverage为bibliographic_and_partial_preview_with_selected_original_articles。
 
 ## 报告
 
