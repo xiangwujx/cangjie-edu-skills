@@ -916,3 +916,25 @@ Wiley Instructor Companion Site的目录确认：
 4. 本PDF其他页主要展示iBook界面和教学材料制作，不得误当成目标书正文。
 
 来源：Utah State University *First Principles of Instruction - iBook Textbook Creative Project*，PDF印刷页码pp.39、50及目录截图/页面；文件说明作者提供教材内容和图表材料，页脚©2012 Wiley、Content Dr. David M. Merrill。
+
+
+
+## 4AM. Merrill 2006复杂任务评价原始论文的重新核验
+
+本轮从Merrill作者官网的First Principles publications页直接打开作者托管PDF，取得2006年原始章节全文：*Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*，收录于Elen & Clark编 *Handling Complexity in Learning Environments: Theory and Research*，正式页码265–281。
+
+**与复杂任务表现评价Skill直接相关的原文：**
+- 印刷pp.3–4：复杂任务评价必须以整体任务表现为依据；仅测孤立知识、单个步骤或回忆题不能代表整体任务能力。
+- 印刷pp.4–5：区分复杂任务与重复步骤几乎不变的简单任务；复杂任务通常要求多类知识技能整合、存在不同操作/决策路径。
+- 印刷pp.5–7：作者提出三种可能的表现分级程序：①由简单到复杂的整体任务序列，按能够合格完成的最高整体任务等级计分；②任务保持复杂，通过逐级增加教练提示，按所需帮助量反向计分；③单一嵌套复杂任务，按能够完成的最高阶段计分。作者明确指出任务序列需要大量经验试测，确保等级真正反映表现水平。
+
+**必须严格区分的两个“Scaling”：**
+- Performance scaling：对学习者完成复杂整体任务的表现进行分级；
+- Instructional strategy scaling：作者另行提出教学策略Level 0–3及其与表现水平关系的假设（印刷pp.8–16）。
+后者属于待验证的教学策略增量假设，不是学习者表现量表，也不是四级能力等级。作者在摘要和正文中明确承认，尚缺少整合研究来验证这些原则之间的相互关系。
+
+**与2012年目标书第2章的关系：**
+2012年目标书第2章§2.5目录标题为“Evaluating Complex Problem Solving”，主题与该论文相关；但该章正文尚未取得，不能断言2012年§2.5逐字复用了2006年的三种程序。现有候选 `complex-task-performance-scaling-assessment` 继续保持 `source_chapters: []`，直至取得2012年§2.5正文并完成对应关系核验。
+
+作者原始PDF：https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf
+作者出版物目录：https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/
