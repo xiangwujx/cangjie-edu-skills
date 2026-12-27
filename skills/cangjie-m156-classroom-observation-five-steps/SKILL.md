@@ -4,7 +4,7 @@ description: |
   当你需要一套完整、可执行的"听一节课/观察一个场域"的操作程序，而不只是零散概念时使用。语言信号：「怎么听课」「课堂观察怎么做」「观察记录写什么」「五步程序」。适用于课堂观察、教研听评课、会议/组织场域观察、教育民族志入门；不适用于只需了解单一维度或纯量化分析的场景。英文触发：classroom observation / observation protocol / five-step observation / ethnographic listening / lesson study.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 5.问题与操作化「课堂观察程序五步」；8.应用①课堂观察；F1-F4框架；8.认知迁移体系
+source_chapter: 原著主题锚点：第1章「The Daily Grind」（课堂日常、时间与等待、人群、表扬、权力）；第2章「Students' Feelings about School」；第3章「Involvement and Withdrawal in the Classroom」；第4章「Teachers' Views」；第5章「The Need for New Perspectives」。五步观察程序是解析者基于全书主题构造的工具，不是原著章节结构。
 tags: [classroom-observation, five-steps, ethnography, observation-protocol, lesson-study]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-waiting-audit, cangjie-m156-praise-economy]
 ---
@@ -23,9 +23,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ## I — 方法论骨架 (Interpretation)
 
-这套五步程序是本书概念框架的操作化落地：把 F1（人群）、F2（表扬）、F3（权力）、F4（隐性课程）转化为观察顺序——先描时间结构（等待审计），再描人群结构（注意与拥挤），再描评价经济（表扬分布），再描权力结构（指令—服从），最后审隐性课程（学生学到了什么）。
+本Skill把杰克逊关于人群、表扬、权力与隐性课程的观察主题，整合成五步课堂观察程序；五步顺序与F1—F4编号均为解析者构造，不是作者提出的正式观察规程。——先描时间结构（等待审计），再描人群结构（注意与拥挤），再描评价经济（表扬分布），再描权力结构（指令—服从），最后审隐性课程（学生学到了什么）。
 
-它对抗的是"听课只看老师讲得好不好、内容对不对"的习俗，把观察者的注意力转向课堂的社会结构。作者的姿态是"描述先于理论"——先白描再解释。
+它对抗的是"听课只看老师讲得好不好、内容对不对"的习俗，把观察者的注意力转向课堂的社会结构。杰克逊的研究示范了细致描述课堂日常的价值；“描述先于理论”是本Skill对其研究姿态的概括，不应当作作者提出的固定研究步骤。
 
 可迁移性：可用于教研听评课、会议观察、组织场域研究。边界：这套程序基于小学课堂，且描述多于解释（what 而非 why）；它忽略学科内容差异，也不直接给出价值判断，需配合批判视角（四批判）使用。
 
