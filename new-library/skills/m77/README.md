@@ -1,14 +1,16 @@
-# m77 — Knud Illeris《How We Learn》（2007）
+# m77 — Knud Illeris《Læring》（丹麦语原著）
 
 - 作者：Knud Illeris
-- 原著语言：英语
-- 第一版：Routledge，2007
-- 第二版：Routledge，2017
+- 原著语言：丹麦语
+- 丹麦语第一版：《Læring》，Roskilde Universitetsforlag，1999
+- 丹麦语第二修订版：《Læring》，Roskilde Universitetsforlag，2006，297页
+- 英语译本：*How We Learn: Learning and Non-learning in School and Beyond*，Margaret Malone译，Routledge，2007
+- 英语第二版：Routledge，2017
 - 书目和文本基准：../../sources/m77-illeris-how-we-learn-source-audit-2026-12-27.md
 
 ## 当前状态
 
-审计进行中。第一版连续正文未读取；第二版仅取得局部预览。source_coverage为bibliographic_and_partial_text。
+审计进行中。丹麦语1999年第一版、2006年第二修订版及英语2007年第一版连续正文未读取；2017年英语第二版取得局部预览，包含第一章全文和第二章部分文本。source_coverage为bibliographic_and_partial_text。
 
 ## 七项新库工作稿
 
@@ -19,8 +21,6 @@
 - learning-outcome-evidence-audit.md：学习结果与非学习证据审查
 - tacit-embodied-learning-design.md：默会与具身学习条件设计
 - learning-dimensions-diagnostic.md：学习三维条件诊断
-
-交接契约：../../sources/m77-skill-handoff-contracts-2026-12-27.md
 
 ## 审计重点
 
