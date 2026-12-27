@@ -738,3 +738,21 @@ Joseph S. Renzulli, *The Enrichment Triad Model: A Guide for Developing Defensib
 - 交叉审计：sources/m131-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m131-current-status-2026-12-27.md
 - 阶段验收：sources/m131-final-acceptance-2026-12-27.md
+
+
+## m132《认知发展》
+
+John H. Flavell, Patricia H. Miller, and Scott A. Miller, *Cognitive Development*, 4th ed.（Prentice Hall，2002年）。中文译本为邓赐平、刘明译，华东师范大学出版社，2002年，书目标注第四版。
+
+- 新库Skill：skills/m132/（15项）。
+- 来源状态：provisional_source_limited；已取得第四版序言、目录和有限预览，未取得完整连续英文正文。
+- 版本边界：1977年第一版、1985年第二版为Flavell单著；1993年第三版和2002年第四版为三位作者共同著录。
+- 旧版七项全部审查；校正理论取向范围、删除无证据年龄常数、拆分元认知与元记忆、将九步诊断闭环标记为本库方法。
+- 15项Skill全部通过六段结构、quality_checks和related_skills静态检查。
+- 当前验收：现有材料范围内内部重建完成，不宣称2002年全文逐段核验。
+- 来源审计：sources/m132-flavell-miller-cognitive-development-source-audit-2026-12-27.md
+- 旧候选审计：sources/m132-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m132-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m132-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m132-current-status-2026-12-27.md
+- 阶段验收：sources/m132-final-acceptance-2026-12-27.md
