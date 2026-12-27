@@ -2,8 +2,8 @@
 name: cangjie-m109-anchor-diagnosis
 description: |
   当你要教、要讲、要培训之前，想先探明对方"已经知道了什么"并据此施教时使用。语言信号：「学生基础怎么样」「他们已经懂什么」「为什么讲了没用」「怎么做学情诊断」。适用于备课学情分析、培训需求分析、用户研究、面试评估；不适用于完全零基础的全新领域或只需单向告知的场合。英文触发：prior knowledge / learner diagnosis / readiness / cognitive structure audit.
-source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
-source_chapter: 1.2「核心立论」；第6章「STEP 1 锚定诊断」；4.2「认知结构三变量」；9.4「个人三性年度审计」
+source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
+source_chapter: Dedication page (unpaginated) for the “what the learner already knows” maxim; Chapter 4 “Cognitive Structure and Transfer” (pp.127–174), especially “Principal Cognitive Structure Variables” (p.130), “Availability of Relevant Anchoring Ideas” (p.133), “The Role of Discriminability” (p.142), and “Stability and Clarity of Anchoring Ideas” (p.145). The three variables are Ausubel’s original framework; the diagnostic worksheet and scoring rules are distiller operationalizations.
 tags: [diagnosis, prior-knowledge, schema, readiness, three-properties]
 related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop]
 ---
