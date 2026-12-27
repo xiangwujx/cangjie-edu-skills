@@ -4,7 +4,10 @@ title: 复杂任务的支持性结构与心智模型设计
 domain: education
 source_book: m59
 source_chapters: [2]
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2009). First Principles of Instruction. In C. M. Reigeluth & A. Carr (Eds.), *Instructional Design Theories and Models: Building a Common Knowledge Base* (Vol. III), section 'Supporting Structure and Structure-Guidance-Coaching-Reflection Cycle'."
