@@ -25,8 +25,10 @@ source_coverage：bibliographic_and_partial_preview。原著完整连续正文�
 - no-standard-age：反对单一年龄刻度的边界原则，并入childhood-model-audit，不单列。
 - rights-subject：对应第7章儿童权利，保留为独立Skill候选。
 
-## 下一步
+## 验收结论
 
-1. 从原著明确主张中提炼儿童发展模型审查、儿童权利主体和童年记忆/身份分析。
-2. 判断儿童文学与儿童艺术是否具有不同输入、分析方法和产出，必要时拆分。
-3. 完成旧七项职责交叉审计和内部逻辑验收，保留预览限制。
+m84已完成内部逻辑验收：3项新建Skill accepted。旧版amnesia-return、gauge-domain-audit、rights-subject重建；literature-art-lens拆为两个待核候选；mutual-liberation、name-first、no-standard-age并入核心Skill或边界原则。
+
+source_coverage：bibliographic_and_partial_preview。
+验收范围：internal_coherence_only。
+最终报告：m84-final-acceptance-2026-12-27.md。
