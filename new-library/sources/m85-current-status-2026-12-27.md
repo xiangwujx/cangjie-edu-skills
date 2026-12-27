@@ -71,3 +71,11 @@ m85当前新库Skill文件共6项，其中3项既有Skill通过内部逻辑验�
 当前证据覆盖：author_preface_summary_plus_publication_metadata_and_partial_secondary_evidence。已建立候选Skill并完成内部设计审查；1981年卷集章节和期刊全文连续正文尚未取得，故状态为provisional_source_limited，不标记accepted。作者归属保留Kohlberg与Clark Power共同署名。完整证据记录见m85-chapter9-religious-thinking-skill-evidence-2026-12-27.md。
 
 m85当前新库Skill文件共7项，其中3项既有Skill通过内部逻辑验收，4项为第2、6、8、9章来源受限候选；全书创建与最终交叉验收仍在进行中。
+
+## 第10章Skill创建进展（2026-12-27继续）
+
+新增候选：tragedy-justice-limits-analysis.md。Kohlberg本人1984年卷首将该章写作年份标为1973，并概括其方法方向：运用正义发展阶段阐明悲剧的形式与经验，将悲剧视为涉及第六阶段理性人类道德限度的“后传统”经验。作者将悲剧与宗教并置，指出现实生活并不总是正义的，悲剧经验会提出正义理论无法单独解决的问题。
+
+当前证据覆盖：author_preface_summary_plus_bibliographic_and_secondary_evidence。已建立候选Skill并完成内部设计审查；1981年章节连续正文未取得，1973年是否另有正式独立出版版本亦未确认，故状态为provisional_source_limited，不标记accepted。完整证据记录见m85-chapter10-tragedy-skill-evidence-2026-12-27.md。
+
+m85当前新库Skill文件共8项，其中3项既有Skill通过内部逻辑验收，5项为第2、6、8、9、10章来源受限候选；全书创建与最终交叉验收仍在进行中。
