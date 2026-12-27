@@ -7,14 +7,14 @@ Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Id
 ## 已完成
 
 1. 确认1981年第一版、出版社、ISBN、页数和卷集归属。
-2. 核对完整10章目录及章节作者；第3章为Rochelle Mayer，第7章为Donald Elfenbein，第9章与Clark Power共同署名。
+2. 核对完整10章目录及章节作者；第3章由Kohlberg与Rochelle Mayer共同署名，第7章由Kohlberg与Donald Elfenbein共同署名，第9章由Kohlberg与Clark Power共同署名。
 3. 确认第4章“From Is to Ought”原始出版于1971年 *Cognitive Development and Epistemology*。
 4. 确认第5章与Kohlberg 1973年《The Claim to Moral Adequacy of a Highest Stage of Moral Judgment》及1979年“Justice as Reversibility”文本相关，须分别核对。
 5. 读取旧版七项m85 Skill全文，发现不少内容引用解析文本内部章节/模型编号，非1981年原书结构。
 
 ## 当前来源覆盖
 
-source_coverage：bibliographic_and_partial_preview。1981年原书全文未读取；1971、1973年相关原始论文已定位。
+source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。1981年原书连续正文未读取；第1章1971年原始论文已读取；第3、7章1972/1975年原始论文的正式出版者摘要和元数据已取得；第9章Zygon正式出版者元数据已取得。
 
 ## 旧七项初步判断
 
@@ -30,7 +30,7 @@ source_coverage：bibliographic_and_partial_preview。1981年原书全文未读�
 
 新增第1章Skill：`value-education-anti-indoctrination.md`，依据1971年原始论文《Indoctrination Versus Relativity in Value Education》连续文本及1981年卷集目录页码pp.6–28。核心区分为描述性价值差异与规范性价值相对主义；审查社会化、模糊价值口号、美德清单、价值澄清的边界。执行流程标记为本库操作化扩展。
 
-当前新库m85共3项Skill：`is-ought-normative-bridge-audit`、`justice-reversibility-principle-analysis`、`value-education-anti-indoctrination`。创建工作继续进行中，尚未完成全书方法单元扫描与最终交叉验收。
+当前新库m85共10项Skill文件：3项既有内部逻辑验收项，7项来源受限候选（第2、3、6、7、8、9、10章）。已完成10项职责边界交叉审查；全书连续正文尚未取得，7项候选未通过原著内容级验收。
 
 ## 原有两项Skill状态
 
@@ -93,3 +93,9 @@ m85当前新库Skill文件共8项，其中3项既有Skill通过内部逻辑验�
 当前证据覆盖：author_preface_summary_plus_original_article_metadata_and_abstract。已建立候选Skill并完成内部设计审查；1975年论文及1981年章节连续正文尚未取得，故状态为provisional_source_limited。作者归属保留Kohlberg与Donald Elfenbein共同署名。完整证据记录见m85-chapter7-capital-punishment-skill-evidence-2026-12-27.md。
 
 m85当前新库Skill文件共10项，其中3项既有Skill通过内部逻辑验收，7项为第2、3、6、7、8、9、10章来源受限候选；全书创建与最终交叉验收仍在进行中。
+
+## 全书10项Skill结构交叉审计（2026-12-27）
+
+当前10项Skill文件包括3项既有内部逻辑验收项和7项来源受限候选。交叉审计未发现必须立即合并的完全重复项；第7章与第4、5章的应用重叠较强，须取得连续正文后判断是否降为案例文件；第8章与第1章主题相邻，须确认其法律/制度论证是否独立。第3、7、9章均明确保留合著作者归属。详细矩阵和边界分析见m85-core-skill-cross-audit-2026-12-27.md。
+
+当前source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。当前验收范围：internal_coherence_and_role_boundary_review。7项来源受限候选均未标记accepted。
