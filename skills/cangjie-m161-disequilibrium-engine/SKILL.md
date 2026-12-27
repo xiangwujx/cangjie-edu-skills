@@ -4,7 +4,7 @@ description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
 source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
 source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 六.第四步"创设冲突（Provoke）"与第五步"供给活动（Operate）"；4.2"图式—同化—顺应—平衡化"；9.1"失衡—重构引擎"；1.2立论一
+source_chapter: 原著锚点：第二部分第1章「The Genesis of the New Methods」及第2章「Education Principles and Psychological Data」中关于主动方法、认知结构与学习的讨论。解析文本六.第四步、4.2、9.1为内部锚点。
 tags: [cognitive-conflict, equilibration, accommodation, schema, restructuring]
 related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-attribution, cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder]
 ---
