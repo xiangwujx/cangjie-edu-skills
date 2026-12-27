@@ -33,9 +33,10 @@ source_coverage：partial_text（官方全文可得；旧Skill相关章节关键
 - technology-supported-learning-design（第9章）
 - research-practice-reciprocal-bridge（第11章）
 
-## 下一步
+## 验收结论
 
-1. 重建旧七项，纠正来源归属和流程硬化。
-2. 根据第7–9、11章新增独立Skill。
-3. 建立跨章节综合协调器，但标明是本库综合，不是委员会原模型。
-4. 完成交叉审计和内部逻辑验收。
+m95已完成内部逻辑验收：11项Skill accepted。旧七项全部重建或升级，新增四项；综合协调器明确标注为本库跨章节综合，不是委员会原模型。
+
+source_coverage：partial_text（官方全文可得，相关章节已核）。
+验收范围：internal_coherence_only。
+最终报告：m95-final-acceptance-2026-12-27.md。
