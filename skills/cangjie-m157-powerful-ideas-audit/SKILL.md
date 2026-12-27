@@ -2,9 +2,9 @@
 name: cangjie-m157-powerful-ideas-audit
 description: |
   当你要评估一款教育产品/一门课程/一个工具值不值得用，想知道它到底传递了什么观念、这些观念是否可被学习者触及，而不只是看功能清单时使用。语言信号：「它到底教了什么」「只是练技能吧」「值不值得引进」「有没有思维含量」。适用于教育科技选型、课程审计、内容设计评审；不适用于纯功能验收或性能评估。英文触发：powerful ideas / ideas audit / intellectual value / transferable concepts.
-source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 原著锚点：第5章「Microworlds: Incubators for Knowledge」；第6章「Powerful Ideas in Mid-Size Bites」。强大观念为Papert原著概念；产品/课程审计链为本Skill构建。
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 第5章「Microworlds: Incubators for Knowledge」（1993年第二版p.120）；第6章「Powerful Ideas in Mid-Size Bites」（p.135）为核心。强大观念为Papert原著概念；产品/课程审计链为本Skill构建。
 tags: [powerful-ideas, audit, curriculum-review, transfer, tool-evaluation]
 related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
 ---
@@ -46,7 +46,7 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 ### 案例 2：用强大观念审计教育产品（第8节应用③·选型）
 - **问题**：面对一款教育软件，如何判断值不值得引进？
 - **方法论的使用**：问"这个工具携带了什么强大观念？它可及吗？"——它是在卖操练还是在让观念可触摸。
-- **结论**：功能清单不是评估核心，观念含量与可及性才是。
+- **结论**：对以概念理解为目标的教育产品，观念内容与可及性是重要评估维度；功能、易用性、练习质量和学习结果仍需共同考察。
 - **结果**：形成一条可直接用于选型评审的判据。
 
 ---
@@ -81,7 +81,7 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
    - 完成标准：至少列出 3 条具体观念。
 2. **判定强大性**：逐条问"掌握它能否重组学习者的思维方式"——能迁移者为强大观念，仅为操作步骤者不是。
    - 完成标准：区分出"强大观念"与"操作流程"两栏。
-   - 判停条件：若强大观念为零，判为纯操练，直接出局。
+   - 判停条件：若产品未承载目标所需的强大观念，不应把它宣传为概念建构工具；但它仍可能适用于技能熟练或基础操练，须按原定学习目标评价。
 3. **检验可及性**：对每条强大观念，检查学习环境是否让它可触摸、可操作、可被学习者说出。
    - 完成标准：每条强大观念都有具体可及设计对应物。
 4. **索取效果证据**：追问"这些观念的可及是否被验证"，警惕把愿景当事实。
@@ -111,7 +111,7 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 ### 容易混淆的邻近方法论
 
-- 与"核心素养/ big ideas 审计"相近，但强大观念审计更强调观念的"可触摸性"与"对象化"，且必须通过微世界/具身载体实现。
+- 与"核心素养/big ideas审计"相近；Papert的强大观念强调可生成、可连接的解释性思想，但不要求每个观念都必须通过微世界或具身载体实现。
 
 ---
 
@@ -124,8 +124,12 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
-- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
-- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
+- **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
+- **1993年第二版目录与页码**：前言“The Gears of My Childhood”（pp. xviii–xx）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
+- **理论归属规则**：body-syntonic、microworld、powerful ideas、Proteus of machines等为Papert原著概念；各Skill中的五步法、三条件、诊断流程、评审清单、制度化“错误病历”等为蒸馏者的应用建模，不得倒置为Papert原样提出的程序。
+- **文本核验限制**：MIT Media Lab公开的1993年第二版文本可作为英文原文核验入口；本轮没有逐页核完所有案例与每一处引文。未核实的具体历史项目、案例效果和译文逐字措辞不得标为原文事实。
+- **书目核对来源**：MIT Media Lab原著页面及目录；Basic Books/Hachette官方2020版书目；中文译本图书馆目录与书目记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
