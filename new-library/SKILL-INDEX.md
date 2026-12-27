@@ -322,7 +322,7 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 
 ## m85 — Lawrence Kohlberg, *The Philosophy of Moral Development* (1981)
 
-*Essays on Moral Development* Vol.1，Harper & Row，441页。2项新建Skill通过内部逻辑验收：is-ought-normative-bridge-audit、justice-reversibility-principle-analysis。旧版访谈/阶段诊断迁移至m86；公正团体和+1规则按来源另行处理。source_coverage为bibliographic_and_partial_preview。
+*Essays on Moral Development* Vol.1，Harper & Row，441页。当前有3项既有Skill通过内部逻辑验收：is-ought-normative-bridge-audit、justice-reversibility-principle-analysis、value-education-anti-indoctrination；另新增1项第2章候选socratic-developmental-moral-dialogue，状态provisional_source_limited，尚缺第二章连续原文。旧版访谈/阶段诊断迁移至m86；公正团体和+1规则按来源另行处理。全书source_coverage仍为bibliographic_and_partial_preview。
 
 - 来源审计：`sources/m85-kohlberg-philosophy-moral-development-source-audit-2026-12-27.md`
 - 旧候选审计：`sources/m85-legacy-candidate-audit-2026-12-27.md`
