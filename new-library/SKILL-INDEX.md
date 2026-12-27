@@ -181,21 +181,8 @@
 
 ## m73 — 佐藤学《授業を変える・学校が変わる》（2000）
 
-原著语言：日语。小学馆2000年8月初版，ISBN 978-4-09-837335-2。中文《静悄悄的革命》是该作品的译本题名。佐藤学官方网站明确列出2003年李季湄译本与日文原著的对应关系。
+原著语言：日语。小学馆2000年8月出版，ISBN 978-4-09-837335-2。中文《静悄悄的革命》为该作品的中文译本题名。佐藤学官方网站明确将2003年李季湄译本对应到此日文原著；CiNii与Kinokuniya书目确认四部分目录概要。
 
-**当前状态：启动中。** 已建立7项标准化工作稿，全部draft；内部职责初步拆分，尚未完成最终逻辑验收。原著覆盖为bibliographic_and_partial_toc，日文连续正文未读取。不得把中文解析内部章节标签、外部研究数据或本库综合流程归为日文原著内容。
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，均具备R/I/A1/A2/E/B、输入输出、停止条件、职责交接和来源边界。结构为六项专项技能加一项协调技能。跨Skill重复与冲突审查通过；未经原著正文核验的精确阈值、固定时间配比和“关系重建七步法”原著归属已删除或降级。
 
-| 序号 | Skill ID | 名称 | 状态 |
-|---:|---|---|---|
-| 1 | sato2000-indicator-validity-audit | 学习活动指标效度审查 | draft |
-| 2 | sato2000-listening-interaction-protocol | 倾听与回应承接协议 | draft |
-| 3 | sato2000-listening-self-observation | 倾听行为自我观察日志 | draft |
-| 4 | sato2000-classroom-relationship-observation | 课堂关系与互动状态观察 | draft |
-| 5 | sato2000-non-evaluative-peer-observation | 形成性同伴观察与事实议课 | draft |
-| 6 | sato2000-triple-dialogue-design | 与对象、他人与自身的多向学习设计 | draft |
-| 7 | sato2000-relationship-change-synthesis | 课堂与学校关系改进综合框架（本库综合） | draft |
-
-来源范围、旧候选审计和交接契约见：
-- sources/m73-sato-jugyo-kaeru-school-change-source-audit-2026-12-27.md
-- sources/m73-legacy-candidate-audit-2026-12-27.md
-- sources/m73-skill-handoff-contracts-2026-12-27.md
+**原著覆盖：bibliographic_and_partial_toc。** 日文连续正文未读取。本次验收不等于日文原著内容级蒸馏。最终记录见sources/m73-final-acceptance-2026-12-27.md。
