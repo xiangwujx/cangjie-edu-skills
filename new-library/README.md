@@ -422,3 +422,19 @@ Thomas Gordon, *Parent Effectiveness Training: The Proven Program for Raising Re
 - 交叉审计：sources/m112-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m112-current-status-2026-12-27.md
 - 阶段验收：sources/m112-final-acceptance-2026-12-27.md
+
+
+## m113《课程与教学的基本原理》
+
+Ralph W. Tyler, *Basic Principles of Curriculum and Instruction*（1949英语原著）。
+
+- 新库Skill：skills/m113/（7项）。
+- 来源状态：原著节录pp.1–7、16–19、25–33可读；第二至第四章全文未取得。
+- 旧版七项全部重写，纠正三类目标来源与双重筛选、四问性质、学习经验、三原则组织和评价的误读。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m113-tyler-1949-source-audit-2026-12-27.md
+- 旧候选审计：sources/m113-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m113-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m113-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m113-current-status-2026-12-27.md
+- 阶段验收：sources/m113-final-acceptance-2026-12-27.md
