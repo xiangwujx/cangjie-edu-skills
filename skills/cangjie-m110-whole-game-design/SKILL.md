@@ -1,5 +1,5 @@
 ---
-name: cangjie-m110-whole-game-design
+name: cangjie-m### 作者在书中警告的失败模式,### 原著原则的应用风险1- 零基础且必须要素先行打底的阶段——完全无要素储备时全局游戏可能挫败。,- 学习者缺少必要先备知识时，不要直接给高复杂度完整任务；应先设计初级版全局任务并提供必要脚手架。-whole-game-design
 description: |
   当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；学习者缺少必要要素时，可设计初级版完整任务并提供脚手架，不必把“全局游戏”推迟到所有要素学完之后。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
 source_book: Primary source: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009 first edition, ISBN 9780470384527, 252 pp.; 2010 paperback ISBN 9780470633717 is a later format, not a different conceptual source). This Skill is a cross-book companion within the m110 set; the “whole game” principle belongs to Making Learning Whole 2009, not Future Wise 2014.
