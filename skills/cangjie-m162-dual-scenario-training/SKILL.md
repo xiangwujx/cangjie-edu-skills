@@ -2,7 +2,8 @@
 name: cangjie-m162-dual-scenario-training
 description: |
   当你在纠结"教实用技能还是教抽象规则""学校格式和真实实践二选一"、想让学习者既能解题又能实战时使用。语言信号：「学这个有用吗」「考试和实操哪个重要」「要不要教正规做法」「两种教法选哪个」。适用于数学教育、技能培训、课程设计中的格式与实践平衡；不适用于两种格式已明确互补且都已覆盖的场景。英文触发：dual-scenario training / street math vs school math / complementary practices / situated + abstract / authentic task design.
-source_book: 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
+source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
 source_chapter: 第8节"双场景训练"；第5节"第四步·双场景练习"；第7节"纠偏·努内斯互补修正"；第5节"真问题二"
 tags: [dual-scenario, street-math, complementary, curriculum, practice]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-transfer-cooling, cangjie-m162-participation-map]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 # 双场景训练：学校格式与实践格式交替，互补而非对立
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「双场景训练：学校格式与实践格式交替——互补而非对立。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：慧俪轻体厨房的分数换算（第4节 单元表）
 - **问题**：减肥厨房中的配料计算，与试卷上的分数题，是同一回事吗？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 - 目标本就是单一格式（如纯应试冲刺、纯岗位实操）。
 - 共同体缺位、无法提供真实实践场景时（需先搭建）。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把对立叙事推到极端，以为日常实践足够而排斥抽象训练（第7节纠偏）。
 - 混淆"批判以学校格式度量一切"与"学校算术无用"——后者是误读（第7节误读一）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 努内斯互补论渐成主流，本书对立叙事偏强，需以互补修正（第7节）。
 - 双场景训练的"等价性"前提仍受方法论质疑，需配合等价性检查。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第8节双场景训练、第5节第四步、第7节努内斯互补、第5节真问题二多处佐证）／V2 ✓（可外推到技能培训、课程设计、数学教育等书中未明说场景）／V3 ✓（"对立应改为互补、排斥抽象会让学徒失去工具"为反直觉判断）
-- **来源文件**：让·莱夫《实践中的认知》Y.md
+- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
+- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
 - **蒸馏时间**：2026-12-18
