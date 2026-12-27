@@ -1688,3 +1688,40 @@ YES24韩国电子书页面确认ISBN 9781118235027、EPUB DRM、出版日期2012
 - Merrill本人视频频道：https://www.youtube.com/@mdavidMerrill
 
 **状态：**仅增加第3章内容类型方法的检索线索，没有取得2012第3章正文或2015视频转录；章节覆盖率不变。
+
+
+
+## 4BZ. Merrill 2018作者章节：DOidentify/DOexecute与问题中心教学序列的后续表述（2026-12-27）
+
+本轮取得Merrill本人2018年章节 *Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging* 的公开全文（EdTech Books / Pressbooks，章节21）。该文是作者独立的后续综合文本，明确回顾并扩展First Principles；不能替代2012年目标书第3–7章正文。
+
+### 1. 应用事件术语
+Merrill 2018在“Application Principle”中区分两类应用：
+- **DOidentify / DOid**：识别未遇到过的新实例；学习程序或过程时，先识别正确执行的步骤及该步骤产生的结果。
+- **DOexecute**：在学习者已能识别正确步骤及结果后，实际执行程序步骤。
+
+该文在“Learning Events”再次将DOidentify用于识别新实例/步骤/结果，将DOexecute用于执行程序或观察过程步骤。
+
+### 2. 与Cook (2019) Doid/Doex后续版本对照的术语风险
+Cook (2019)论文以Merrill 2013修订版为依据，将Doid概括为identify an instance，将Doex定义框概括为predict the consequences；但其Table 7又在不同层级把Doex用于步骤执行、预测整体问题后果、诊断异常条件/步骤和执行整体问题。
+
+因此，不能把Merrill 2018的DOidentify/DOexecute与Cook 2019的Doid/Doex视为同一套稳定、同义的术语：
+- 名称相似，但DOexecute在2018文中明确指执行程序步骤；
+- Cook的Doex定义框虽概括为预测后果，具体子项却同时包含执行步骤和整题；
+- 其差异可能涉及内容类型、事件层级、版本变化或二手表格标记问题。未取得2012年第6章前，不对术语做统一翻译或归一化。
+
+### 3. 2018作者文本中的问题中心序列
+Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首个整体问题及其解法；说明完成该问题所需成分并示范其作用；展示第二个问题实例并让学习者应用已学成分；对新出现的成分补充信息和示范；在后续问题中持续应用已学成分并引入新成分；重复这一过程，直到学习者能在无额外指导或少量指导下完成新问题。该文本与2007/2009年作者论文的任务中心循环相互印证，但仍是2018年的后续表述。
+
+### 4. 2018作者文本中的课程修订矩阵
+作者还给出修订既有课程的简化程序：列出课程主题；建立Tell、Ask、Show、Do矩阵；逐主题检查信息是否充分；检查概念、原理、程序、过程是否有适当示范；检查是否有DOidentify或DOexecute应用事件；最后将新增示范和应用事件整合进模块。此流程可用于交叉检查现有E3审查Skill，但不能归为2012年书第10章或第18章原文。
+
+### 5. 对m59候选Skill的处理
+- application-feedback-coaching-fade：补入DOidentify与DOexecute的后续术语对照，同时明确不等同于Cook 2019的Doid/Doex层级表。
+- problem-centered-component-in-context-sequence：补入2018作者问题中心序列作为独立后续文本的交叉参照；不填入2012年source_chapters。
+- tell-show-ask-do-instructional-interactions：补入2018作者主题×Tell/Ask/Show/Do审查矩阵作为后续辅助来源。
+- e3-course-critique-audit：可用2018年主题矩阵作快速初筛，但保留2009年四张量规为更详细的评价依据。
+
+**证据边界：**2018年章节直接由Merrill署名，属于作者原始文本，但出版年份晚于目标书；它能说明作者后续解释和术语发展，不能证明2012年目标书采用完全相同表述。第6章Doid/Doex问题仍未解决；15项候选继续draft。
+
+来源：https://pressbooks.pub/lidtfoundations/chapter/using-the-first-principles-of-instruction-to-make-instruction-effective-efficient-and-engaging/ （M. David Merrill, 2018, chapter 21）。
