@@ -2,7 +2,8 @@
 name: cangjie-m163-assessment-loop
 description: |
   当你要完整地设计一次评价/命题、想按可靠顺序走完"定目标到回馈"的全过程、或想审计现有评价流程缺了哪一环时使用。语言信号：「怎么完整地设计一次考核」「命题流程是什么」「评价怎么做才系统」「我们缺了哪一步」。适用于命题、课程评价设计、考核方案全流程、评价流程审计；不适用于只需单一步骤的临时小测。英文触发：assessment cycle / test construction steps / evaluation loop / backward design of assessment.
-source_book: 《教育测量与评价》 诺曼·爱德华·格朗兰德
+source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
+source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
 source_chapter: 第三节 全书思维框架（递进式闭环逻辑链条）；第五节 五步可复用流程（命题—评价闭环）；第八节 实操方法论
 tags: [assessment-loop, workflow, backward-design, feedback, five-steps]
 related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-objective, cangjie-m163-blueprint-table, cangjie-m163-quality-triad]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 # 五步命题—评价闭环：从定目标到判断回馈
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与术语规则：**本轮以Gronlund 1985年第五版 *Measurement and Evaluation in Teaching* 为主要参照。1981年第四版与1990年第六版（后者与Robert L. Linn合著）不可混为同一版本。Gronlund 1970年关于课堂教学行为目标的文章、1973年标准参照测验著作是独立出版物，只有在明确标注时才作为补充来源，不自动视为本书章节。解析文本中的F1—F9、五步闭环、质量三件套等可能是蒸馏者归纳，不等同原著目录或原表。
 
 > 「一切课堂评价从目标出发，经测量或非测量取得证据，以价值判断收束并回馈教学……终点（报告与回馈）又绕回起点（教学改进）。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Gronlund第五版中的测量评价论述、作者其他年份的独立著作/论文、后续测量学发展，以及本Skill构造的跨场景应用必须分别标明。不得将后续效度理论或外部文章倒置为1985年教材原文。
 
 ### 案例 1：贴在命题工作台的五步（第五节 / 第八节）
 - **问题**：教师如何把零散的命题动作组织成可靠流程？
@@ -96,13 +101,13 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 - 探索性任务需边做边改，无法事先走完整闭环。
 - 目标尚未正当化时强行流程化——流程不担保目标正确。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 只做其中一两步就以为完成评价（如直接出题、只报分数）。
 - 最薄弱一环在"收判断"——只输送证据不做判断。
 - 评价结论当作终极裁决，不可回访。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 价值判断环节无工具箱，闭环在终点塌陷。
 - 偏重总结性测量，形成性一翼由斯克里文补足。
@@ -122,6 +127,8 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节递进式闭环、F1–F9九框架、第五节五步表、第八节实操多处佐证）／V2 ✓（可外推到项目验收、产品评估、流程审计等书中未明说场景）／V3 ✓（"最薄弱一环在收判断""终点绕回起点"为反直觉判断）
-- **来源文件**：诺曼·爱德华·格朗兰德《教育测量与评价》.md
+- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
+- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
 - **蒸馏时间**：2026-12-18
