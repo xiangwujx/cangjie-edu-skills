@@ -625,3 +625,26 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 处理：将附录列为独立的工具/技术方法待核验项。若取得正文，应审查其目标、运行环境、所需输入、执行步骤、输出、版本兼容性和安全限制，再决定是否形成独立技术Skill或作为评价Skill的工具附件。当前不新增Skill。
 
 该附录尚未取得正文，不计为现有15项候选覆盖。
+
+
+## 四十八、第12–13章问题原型设计的职责缺口
+
+本轮Google Books 2012目标书索引进一步出现以下词项：
+- “Identify Content Goal and Learner Population”；
+- “Acquire a Sample of Problem Portrayals”；
+- “Furniture Sales”；
+- “Design a Problem Prototype”；
+- “Designing Functional Prototypes”。
+
+这些线索提示第12–13章可能包括确定内容目标/学习者群体、收集问题表征样本、利用案例（如Furniture Sales）构建问题原型等步骤。现有 problem-centered-whole-task-design 只负责整体任务规格，pebble-in-pond-content-first-design 负责宏观设计层级；两者均未取得2012第12–13章正文，不能据此声称覆盖问题原型构建流程。
+
+缺口进一步细化为：
+1. 如何确定内容目标与目标学习者群体；
+2. 如何定义目标问题类别并收集有代表性的真实问题表征样本；
+3. 如何比较样本、识别共同结构和关键变式；
+4. 如何从样本构建功能性问题原型；
+5. 例子/样本数量、覆盖度、典型性和停止条件如何判定。
+
+上述均为索引导出的核验问题，不是原著步骤。未取得正文前不新增Skill，不把2012年第12、13章映射到现有候选。
+
+现有15项候选均未被确认覆盖上述原型方法。取得正文后再决定补强Pebble/whole-task Skill，还是新增问题原型Skill。
