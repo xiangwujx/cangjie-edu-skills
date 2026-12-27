@@ -24,7 +24,14 @@ Martha C. Nussbaum, *Cultivating Humanity: A Classical Defense of Reform in Libe
 6. 将论证审计中的三联引擎、四组对手和最脆弱一环标记为本库分析，不再归给作者。
 7. 将跨文化、身份研究和宗教大学案例限定在本书的美国高等教育语境。
 
-## 四、证据限制
+## 四、内部结构验收
+
+- 11项Skill均具备R、I、A1、A2、E、B六段结构。
+- 11项均含quality_checks。
+- related_skills引用全部有效，无断链。
+- 交叉职责区分已记录，协调器不替代专项Skill。
+
+## 五、证据限制
 
 - 1997年英文原著完整正文未取得。
 - JSTOR当前访问只提供章节开头预览，页面提示没有全文访问权限。
@@ -32,6 +39,6 @@ Martha C. Nussbaum, *Cultivating Humanity: A Classical Defense of Reform in Libe
 - 旧解析文件“玛莎·努斯鲍姆《培养人性》Y.md”缺失。
 - 因此，本轮仅完成可得材料范围内的重建和内部质量验收。
 
-## 五、最终判定
+## 六、最终判定
 
 **provisional_source_limited：现有材料范围内内部验收完成，原著全文核验未完成。** 不继续追索无结果的全文入口；若以后取得1997年原文，再对具体章节进行补充核验。
