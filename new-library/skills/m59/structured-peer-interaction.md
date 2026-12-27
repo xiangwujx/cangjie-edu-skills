@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, Finding e3, pp.13–14."
+  - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
