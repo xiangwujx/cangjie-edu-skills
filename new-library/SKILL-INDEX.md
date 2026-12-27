@@ -1041,7 +1041,7 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 阶段验收：sources/m122-final-acceptance-2026-12-27.md
 
 
-## m123 — Edward L. Deci with Richard Flaste, *Why We Do What We Do* (1995)
+## m123 — Edward L. Deci with Richard Flaste, *Why We Do What We Do: The Dynamics of Personal Autonomy* (1995)
 
 **当前状态：来源受限；8项Skill依据1995年英语书目、13章目录和有限预览重建。** 外部SDT研究、Kasser/Ryan人生目标研究及1999年奖励元分析均与原书分开标注。
 
