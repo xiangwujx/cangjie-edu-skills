@@ -53,9 +53,18 @@ R 段不再使用带引号的“拟原文”或把概括性转述标成原文。
 - **交叉一致**：相关 Skill 的名称、术语、调用关系和判断标准相互一致。
 - **回读验收**：GitHub 写入后重新读取文件，核对内容与索引。
 
-## 6. 当前审校状态
+## 6. 外部理论核验入口
+
+- Biggs, John. “Enhancing Teaching Through Constructive Alignment.” *Higher Education* 32 (1996): 347–364. DOI: https://doi.org/10.1007/BF00138871 。该文明确提出 constructive alignment，支持将其与 m116 的课程编制链条审查区分处理。
+- Snyder, Jon, Frances Bolin, and Karen Zumwalt. “Curriculum Implementation.” In Philip W. Jackson (ed.), *Handbook of Research on Curriculum*, 402–435. New York: Macmillan, 1992. 相关书目记录将其概括为分析 fidelity、mutual adaptation 与 enactment 三种实施研究取向。
+- Stufflebeam 的 CIPP 框架：CIPP 的四个维度为 context、input、process、product；其提出与发展史应单独追溯，不与 Stake 的评价工作合并。可参照 Stufflebeam 的 2003 年综述章节及 2017 年与 Zhang 合著的专著。
+- Stake 的 countenance 框架：Stake, Robert E. “The Countenance of Educational Evaluation.” *Teachers College Record* 68 (1967): 523–540。后续评价文献常称其为 countenance model，但 SAGE《评价百科全书》指出 Stake 本人并不认为自己创立了一个评价模型；故术语应谨慎。
+
+## 7. 当前审校状态
 
 本轮已对七项现有 Skill 作结构性修订，重点是纠正理论归属、区分原著观点与外部理论、将综合工作流标明为方法转译。当前阶段属于**结构重构与理论边界校正**。
+
+现有 `source_chapter` 字段中出现的“总纲”“认知迁移体系”“实操方法论”等名称，可能属于旧蒸馏稿的内部章节标签，不可直接当作教材正式目录。必须对照用户整理的正式目录与版本档案，逐条映射后再保留为教材章节锚点。
 
 尚需完成的验收：
 - 对照用户整理的教材溯源档案，逐项核实章节与页码锚点；
