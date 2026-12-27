@@ -94,4 +94,16 @@
 
 原著语言：英语。版本：Cambridge University Press，第二版，2014。ISBN 978-1-107-03325-2（精装）、978-1-107-62657-7（平装）；DOI 10.1017/CBO9781139519526。第二版共36章，分为六个部分。第一版为2006年，第三版为2022年；本轮目标文本为2014年第二版，不与m61第三版混用。
 
-**当前状态：启动中。** 先以Cambridge University Press官方版权页、目录和章节页面建立章节清单及作者归属；本书为多人编著，逐章区分章节作者，不能把全书观点统一归为Sawyer个人主张。仓库旧版m60已有7项Skills，仅作为候选对照，不作为原著证据，也不直接沿用其章节映射。尤其需要核对旧Skill对第12/13章评估主题、章节编号及“深度学习目标”的归属，避免把二手中文解析结构误当成2014年原书目录。
+**当前状态：已验收（内部逻辑自洽范围）。** 旧版7项候选已整理为new-library/m60的7项标准化Skill，全部完成输入输出、执行步骤、停止条件、职责边界与交接检查，状态均为accepted。验收范围为internal_coherence_only；原著覆盖状态为partial_2014_preface_only。直接读取的连续正文只有Sawyer前言pp. xix–xxiii；第1–36章正文未读取。此结项不宣称完成全书章节原文核验。章节作者、版本、章节映射及证据限制见sources/m60-sawyer-handbook-2014-source-audit.md与sources/m60-legacy-candidate-audit-2026-12-27.md；交接关系见sources/m60-skill-handoff-contracts-2026-12-27.md。
+
+
+| 序号 | Skill ID | 名称 | 候选章节/来源状态 |
+|---:|---|---|---|
+| 1 | sawyer-preconception-diagnosis | 前概念诊断与概念转变准备 | 候选第5章；正文未读 |
+| 2 | sawyer-scaffolding-gradient | 动态支架配置与渐退 | 候选第3章；正文未读 |
+| 3 | sawyer-deep-learning-target | 深度学习目标与评价对齐 | 候选第1、12、33、36章；正文未读；已纠正旧版第13章误标 |
+| 4 | sawyer-design-based-iteration | 设计研究式迭代 | 候选第8章；正文未读 |
+| 5 | sawyer-context-first-design | 情境化学习环境设计 | 候选第14–19章；跨主题综合假设，正文未读 |
+| 6 | sawyer-evidence-weighting | 学习科学证据辨析与加权 | 候选第8–13、21、22章；跨章节综合，正文未读 |
+| 7 | sawyer-learning-design-loop | 学习设计与研究迭代闭环 | 本库跨章节综合，不声称为原著单一五步流程 |
+
