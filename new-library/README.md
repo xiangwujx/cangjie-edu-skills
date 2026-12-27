@@ -503,3 +503,19 @@ Louis E. Raths, Merrill Harmin, Sidney B. Simon, *Values and Teaching: Working w
 - 交叉审计：sources/m117-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m117-current-status-2026-12-27.md
 - 阶段验收：sources/m117-final-acceptance-2026-12-27.md
+
+
+## m118《教育的文化》
+
+Jerome S. Bruner, *The Culture of Education*（1996英语原著）。
+
+- 新库Skill：skills/m118/（9项）。
+- 来源状态：九章目录和页码已核；官方章节信息与部分预览可读；未取得全书连续英语正文。
+- 旧版七项全部重写，新增教育四视角和理解他人心智；九步闭环明确归为本库综合。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md
+- 旧候选审计：sources/m118-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m118-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m118-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m118-current-status-2026-12-27.md
+- 阶段验收：sources/m118-final-acceptance-2026-12-27.md
