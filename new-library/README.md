@@ -5,7 +5,7 @@
 ## 当前重建进度
 
 - 已完成：m58 — Jerome S. Bruner, *The Process of Education*（1960）
-- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）；已取得第1章印刷pp.5–18公开正文，建立11项工作稿并完成格式修复、专属指令重写和部分原始论文交叉校核；第2–22章正文仍未取得，尚未验收。
+- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）；已取得第1章印刷pp.5–18公开正文，建立11项候选工作稿并完成格式修复、专属指令重写及2002、2007、2008、2009年作者原始文本交叉校核；第2–22章正文仍未取得，候选清单也未穷尽，尚未验收。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
