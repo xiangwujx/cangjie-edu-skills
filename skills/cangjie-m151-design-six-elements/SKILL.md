@@ -2,7 +2,8 @@
 name: cangjie-m151-design-six-elements
 description: |
   当你要设计或审查一个单元/课程/学习路径，想确保它没有"要素缺失"、可被人逐项审查时使用。语言信号：「这个单元怎么组织」「范围顺序说清了吗」「整合在哪里发生」「是不是只是拼盘」。适用于单元设计、课程审读、培训大纲设计、教学竞赛准备；不适用于只需罗列清单或执行既定步骤的场合，也别把六要素当填表。英文触发：scope and sequence / continuity integration balance articulation / curriculum design checklist / unit design.
-source_book: 《课程：基础、原理和问题》 艾伦·奥恩斯坦、弗朗西斯·亨金斯
+source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
+source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第六章「课程设计」三条主线与六个技术问题；第三节 M2「设计六要素」模型与操作化；表6-1 十二个关键概念；表6-2 J6；表3-2 单元设计
 tags: [design, scope-sequence, integration, articulation, review]
 related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-seven-step-development, cangjie-m151-assessment-alignment]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-seven-step-
 
 # 设计六要素：把"怎么组织"变成可审查的语言
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮原著核验以Pearson第七版 *Curriculum: Foundations, Principles, and Issues*（2016/2017）正式目录为章节参照；中文第五版《课程：基础、原理和问题》（江苏教育出版社，2013）为辅助版本，二者逐章对应关系尚未独立核对。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作作者逐字引文。解析文本中的“第X节”“表X”“M1—M4”“J1—J9”等内部编号不是原著章节或原著表号。
 
 > 「设计须交代范围、顺序、连续、整合、平衡、衔接。」「范围决定谁被包含，顺序决定谁先被看见。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-seven-step-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著研究、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表号、模型编号和迁移案例不得冒充原著原表或原著实证案例。
 
 ### 案例 1：单元设计中的要素缺失（表3-2）
 - **问题**：单元设计常出问题，却说不清问题在哪。
@@ -92,13 +97,13 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-seven-step-
 - 目标、内容已完全由外部标准锁定，只剩执行。
 - 探索性、生成性课程——目标在过程中才浮现（第五节隐藏前提）。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把六要素读成"填表"，填得整齐却无人回答为什么。
 - 把"整合"当"拼盘"——多学科凑一课而无共同问题。
 - 把"范围"当"数量"，内容越多越好。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 六要素之外是否还有"情感—身体—关系"维度，本书只给位置不给答案（第九节）。
 - 六要素预设可控性，后现代课程论批其非线性不足（第七节）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-seven-step-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第六章、M2、表6-1、表6-2 J6、表3-2 多处锚定）／V2 ✓（可外推到训练营/大纲/说课，书中以课程为例）／V3 ✓（"填表式六要素等于没设计"为反直觉判据）
-- **来源文件**：艾伦·奥恩斯坦《课程：基础、原理和问题》LY.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对Pearson第七版书目信息、作者及正式目录，确认当前章节锚点与目录主题基本对应；尚未取得可逐页复核的完整原著正文或LY.md，具体段落与页码待核）；V2 未独立测试（尚无真实课程设计输入、执行记录、实施反馈与复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Allan C. Ornstein & Francis P. Hunkins, *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017.
+- **中文版本**：《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译；中英文版次对应关系尚未逐章核验。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；表号、J编号、模型名称均按解析文本内部编号处理。
 - **蒸馏时间**：2026-12-18
