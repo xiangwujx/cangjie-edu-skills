@@ -4,7 +4,7 @@ description: |
   当你要教一个抽象概念（几何、物理、数学、系统原理），学生能背定义却无法真正理解，你想设计一个"用身体/直觉就能上手"的类比物时使用。语言信号：「太抽象听不懂」「能不能做个能动手的」「用身体来理解」「讲不明白这个概念」。适用于概念教学、教具与交互设计、把抽象规则变成可操作的具身界面；不适用于纯事实记忆或语言符号本身的学习。英文触发：body-syntonic / turtle geometry / embodied learning / make math tangible.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 海龟几何章；第2节F4身体同构；第5节五步流程第一步·海龟设计；第6节金句③
+source_chapter: 原著锚点：第3章「Turtle Geometry: A Mathematics Made for Learning」；第5章「Microworlds: Incubators for Knowledge」。身体同构（body-syntonic）为原著概念；本Skill的具身类比设计问句为应用迁移。
 tags: [body-syntonic, turtle-geometry, embodied-learning, analogy, abstract-concepts]
 related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit]
 ---
@@ -23,13 +23,13 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 ## I — 方法论骨架 (Interpretation)
 
-派珀特的核心教学发现是：抽象数学之所以难，是因为它被包在语言符号里，离身体太远。海龟几何做的是反过来——让儿童指挥屏幕上的海龟"前进、转向"，在画正方形、多边形和螺旋的过程中亲手"做"出欧氏几何。海龟的动作是"身体同构的"（body-syntonic）：儿童用自己的身体经验（转身、迈步）去理解海龟的运动，抽象命题第一次有了身体。
+派珀特批评某些数学教学过度依赖形式符号，使学习者难以把数学对象与熟悉经验联系起来；这不是对抽象数学困难的唯一解释。海龟几何做的是反过来——让儿童指挥屏幕上的海龟"前进、转向"，在画正方形、多边形和螺旋的过程中亲手"做"出欧氏几何。海龟的动作是"身体同构的"（body-syntonic）：儿童用自己的身体经验（转身、迈步）去理解海龟的运动，抽象命题第一次有了身体。
 
-它包含两条通道：其一是身体同构——以身体经验为理解模型；其二是自我同构——程序成为自我思维的镜子。二者共同破解"抽象之墙"，为后来的具身认知研究提供了原初案例。
+原著以body-syntonic描述学习者将海龟运动与自身身体经验联系起来的理解方式，并讨论学习者如何把计算机对象纳入个人经验。将后者概括为“自我同构”是本Skill的解释性整理，不应与body-syntonic混成一个原著正式双通道模型。
 
 机制是"为抽象概念设计一个具身类比物，让学生用身体而非语言去理解它"。它对抗的是"用语言包裹抽象"的符号表征教学——那种教学把理解推迟到学生已经具备相应的抽象能力之后，形成先有鸡还是先有蛋的死结。
 
-派珀特把它提炼成一条可迁移的问句：凡抽象概念教学，先问"能否设计一个身体同构的具身类比物"。可用领域远超数学，凡有空间、运动、结构、过程可身体化的概念皆可。
+本Skill将这一概念转成可迁移的设计问句：抽象概念教学能否设计与学习者经验相连的操作对象？这是一种设计启发，不适用于所有抽象知识，也不能以具身类比替代符号推理。可用领域远超数学，凡有空间、运动、结构、过程可身体化的概念皆可。
 
 ---
 
