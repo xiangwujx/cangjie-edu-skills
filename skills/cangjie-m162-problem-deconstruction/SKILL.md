@@ -4,7 +4,7 @@ description: |
   当你要把真实困境改写成"题目/需求/指标"、或怀疑考核题目本身制造了它想测的问题时使用。语言信号：「这不就是一道题吗」「把需求写清楚」「为什么实际遇到的和题目不一样」「指标达标却没解决问题」。适用于教学设计、需求定义、考核命题、产品指标设定与教育评价批判；不适用于本就需要抽象题目训练的场合。英文触发：problem framing / constructed task / school epistemology / school knowledge critique / measurement critique.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第3节F4"题目的建构性"与F8"学校认识论批判"；第6节论点3、7与金句④⑦；第5节"真问题二"
+source_chapter: 原著锚点：第2章「Missionaries and cannibals (indoors)」讨论实验室问题任务的历史与文化；第3章「Life after school」讨论学校与日常活动的断裂；第5—6章对比日常算术实践。
 tags: [problem-framing, school-epistemology, measurement-critique, task-design, constructed-difficulty]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-distributed-cognition]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「生活中没有题目，只有活动中遇到的困难。」【转述·推断】
 
