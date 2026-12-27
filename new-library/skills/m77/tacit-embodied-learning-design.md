@@ -39,4 +39,5 @@ source_coverage: bibliographic_and_partial_text
 本Skill设计非完全言语化的学习支持；经验学习循环负责适配反思与实验环节；三维诊断检查互动与激励条件。
 
 ## 来源边界
+本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 Illeris对默会知识的讨论与Polanyi理论来源须区分。本Skill步骤属于本库应用，不是Illeris命名的固定方法。
