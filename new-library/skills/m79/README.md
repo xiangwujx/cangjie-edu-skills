@@ -12,7 +12,7 @@
 
 ## 当前状态
 
-启动审计。2005年第二版正式书目、版权页CIP和完整12章目录已确认；官方前置材料可读。第1、2章官方页面当前提示无权访问正文，第2–12章连续正文未读取。source_coverage为bibliographic_and_partial_frontmatter。
+审计进行中。2005年第二版正式书目、版权页CIP和完整12章目录已确认；已取得第5章（pp.63–73）和第12章（pp.173–180）连续正文。其余章节连续正文未取得。source_coverage为bibliographic_and_partial_text。
 
 ## 旧版七项候选
 
@@ -31,6 +31,15 @@
 - completion / engrossment / motivational displacement / relation-first：与m78关怀理论重叠，优先共享复用，不复制Skill；只保留m79独有的学校教育应用。
 - ethical-care-recall：核对2005版是否确有对应论证，不从Noddings其他著作无标记倒灌。
 - 按12章扫描新增候选，不设七项上限。
+
+## 已建立的原文支持Skill（4项）
+
+1. `care-continuity-audit.md` — 四种学校连续性审查（第5章）。
+2. `care-centered-curriculum-design.md` — 关怀主题课程设计（第5、12章）。
+3. `caring-school-implementation.md` — 关怀型学校实施（第12章）。
+4. `care-program-evaluation.md` — 关怀课程与项目评价（第12章）。
+
+四项均以已读取原著章节为依据，执行表格和流程为本库操作化；状态为accepted，验收范围仅internal_coherence_only。
 
 ## 当前文件
 
