@@ -977,3 +977,18 @@ Google Books目标书记录的“Selected pages / Common terms and phrases”返
 - 每项均有明确产出15/15；
 - “原著依据与证据边界”段落完整15/15；
 - 显式停止条件仍有4项未完成补齐，分别为complex-task scaling、problem-centered component sequence、structural framework、Tell/Show/Ask/Do；上述4项已在本轮补齐，待下一次全量复验确认。
+
+
+## 2026-12-27续审：15项候选全量结构复验通过
+
+在第三轮职责边界与停止条件修订后，重新逐文件读取15项候选，检查结果：
+- 文件数：15；
+- 唯一Skill ID：15；
+- draft状态：15/15；
+- R/I/A1/A2/E/B六段结构：15/15；
+- 产出定义：15/15；
+- 显式停止条件：15/15；
+- 原著依据与证据边界：15/15；
+- 异常项：0。
+
+此项只验证文件结构和基本工作流完整性，不代表原著覆盖、方法有效性和跨Skill冲突已全部通过。Chapter 5/6正文缺口及2012年第3–22章未取得连续正文仍然存在。
