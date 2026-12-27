@@ -2,7 +2,8 @@
 name: cangjie-m150-performance-objective
 description: |
   当你写教学目标/培训目标，想把"了解、掌握"改成可观察可测量的性能目标，并据此配评估工具时使用。语言信号：「教学目标怎么写」「了解掌握算不算目标」「怎么判断学会了没有」「考核标准怎么定」。适用于编写性能目标、设计评估工具、目标导向教学；不适用于审美品格等不可测目标，也不把不可测学习目标强行量化。英文触发：performance objectives / measurable objectives / behavioral objectives / Mager / objectives-first.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 目标篇（五种学习结果与目标编写）；核心立论⑤；第4节概念表"性能目标"；第6节核心论点5；第8节模型1"目标先行"
 tags: [performance-objective, measurable, objectives-first, assessment, goal-writing]
 related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, cangjie-m150-addie-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, c
 
 # 性能目标编写：可观察可测量的目标陈述
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「性能目标：可观察可测量的目标陈述……目标先行：任何教学/演讲/培训先写可观察目标——五种结果分类定位。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：智慧技能的层级目标编写（目标篇，〔书中案例〕）
 - **问题**：智慧技能横跨辨别—概念—规则—问题解决，如何写成可测目标？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, c
 - 审美、品格、态度养成等难以可测的学习目标。
 - 探索性、开放性目标尚未明确的早期构思阶段。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把不可测目标排除在目标体系外，造成目标主义的暗角（第8节模型1）。
 - 目标写成"了解/掌握"，导致无法配练习与评估。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 分类边界模糊，核心素养等复合目标难以归到五类中的一类。
 - 行为主义底层以可观察表现为纲，对内部状态与情感着墨有限（第7节前提审计）。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（目标篇、核心立论⑤、第4节性能目标、第8节模型1多处佐证）／V2 ✓（可外推到考核标准编写、演讲目标设计等场景）／V3 ✓（"不可测目标被排除是目标主义暗角"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
