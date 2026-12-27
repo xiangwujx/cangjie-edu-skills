@@ -325,3 +325,19 @@ Peter C. Brown、Henry L. Roediger III、Mark A. McDaniel，*Make It Stick: The 
 - 交叉审计：sources/m106-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m106-current-status-2026-12-27.md
 - 最终验收：sources/m106-final-acceptance-2026-12-27.md
+
+
+## m107《激进建构主义》
+
+Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*（Falmer Press，1995）。
+
+- 新库Skill目录：skills/m107/（12项）。
+- 来源覆盖：出版社书目、完整目录、作者序言及第1章开头部分；第1章其余部分和第2–10章连续正文未取得。
+- 验收：12项通过内部逻辑、职责边界和交接审查；全部保持provisional_source_limited，不宣称全书原文核验。
+- 旧Skill纠错：撤销“察、询、设、促、验”作者五步模型和作者二阶观察模型；重构同化—顺应、学习者思维推断、意义建构沟通及生存力评估。
+- 来源审计：sources/m107-radical-constructivism-source-audit-2026-12-27.md
+- 旧候选审计：sources/m107-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m107-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m107-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m107-current-status-2026-12-27.md
+- 最终验收：sources/m107-final-acceptance-2026-12-27.md
