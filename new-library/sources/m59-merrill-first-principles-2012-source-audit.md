@@ -125,7 +125,9 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Pebble-in-the-Pond内容优先设计；
 - 课程E3评价与教学诊断；
 - 结构化同伴协作与同伴批评；
-- 多媒体与教学目标/注意资源匹配；\n- structure–guidance–coaching–reflection教学结构循环（待2012年相关章节正文确认）；\n- 问题原型、问题表征采样、整体问题应用事件、功能原型定稿与教学评价程序（仅见预览标题，须取得正文后判断是否独立成Skill）。
+- 多媒体与教学目标/注意资源匹配；
+- structure–guidance–coaching–reflection教学结构循环（待2012年相关章节正文确认）；
+- 问题原型、问题表征采样、整体问题应用事件、功能原型定稿与教学评价程序（仅见预览标题，须取得正文后判断是否独立成Skill）。
 
 候选项可能合并、拆分或删除，须以2012年全书实际正文为最终依据。
 
