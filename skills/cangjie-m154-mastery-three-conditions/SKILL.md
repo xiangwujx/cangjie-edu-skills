@@ -2,7 +2,8 @@
 name: cangjie-m154-mastery-three-conditions
 description: |
   当学生"会做题却不会用"、技能教学停留在零散步骤，或你想设计一门"学了就能用"的课程时使用。语言信号：「会做题不会用」「惰性知识」「只教零件」「什么时候用」「学了用不上」。适用于技能教学、课程设计、 transferring 到真实场景、避免碎片化教学；不适用于纯理论理解类内容（无适用条件可练）。英文触发：mastery learning / component skills / integration practice / conditional knowledge / inert knowledge。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第四章（原理四）；第二节原理四分条；第五节论点四／核心概念表「成分技能与条件性知识」／金句表第四章（A级）；第四节五步流程②织
 tags: [mastery, component-skills, integration, conditional-knowledge, inert-knowledge]
 related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-self-regulated-handover]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 # 精熟三条件：零件＋组装＋说明书
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「（为了精熟水平）学生必须获得相关成分技能，通过练习整合这些技能，并且知道何时运用所学的技能。」【原文】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1："惰性知识"诊断（第五节论点四／核心概念表）
 - **问题**：学生会做题却不会在真实情境中运用。
@@ -93,13 +98,13 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 - 高度开放的创造性任务——无标准成分可拆。
 - 成分之间强耦合、无法分离的技能。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 只教成分不教整合——碎尸万段式教学。
 - 教了整合不教适用条件——制造惰性知识。
 - 以为练熟就会迁移——忽略条件性知识的显性教学。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 七原理被处理为并列清单，未给各原理的杠杆率排序算法。
 - 案例以大学技能型课堂为主，向其他学段转译需读者自行完成。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四章原理句A级双源核验、第五节论点四与金句表、核心概念表、第四节五步②织多处佐证）／V2 ✓（可外推到职业培训、运动技能、软件操作教学等书中未逐一展开的场景）／V3 ✓（"精熟=零件+组装+说明书""会做题不会用是缺说明书"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
