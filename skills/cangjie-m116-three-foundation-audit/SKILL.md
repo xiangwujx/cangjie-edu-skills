@@ -3,6 +3,8 @@ name: cangjie-m116-three-foundation-audit
 description: |
   当你拿到一份政策、方案或课程设计，想审查它站在什么预设之上、是否偏颇时使用。语言信号：「这个方案依据是什么」「有没有考虑社会需求和学生心理」「价值立场站哪边」「方案的地基牢不牢」。适用于课程文件审查、政策分析、组织方案评估；不适用于纯执行性任务，也警惕把三基础当固定地形而非地图。英文触发：three foundations / social-philosophical-psychological / policy audit / foundational assumptions / curriculum bases.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
+source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
+source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
 source_chapter: 2.总纲·三大基础；4.关键核心概念·三大基础；5.问题与操作化真问题一；8.认知迁移体系·模型1三基础审计
 tags: [audit, foundations, policy-analysis, assumptions, curriculum]
 related_skills: [cangjie-m116-definition-awareness, cangjie-m116-course-analysis-five-step, cangjie-m116-paradigm-positioning]
