@@ -2,7 +2,7 @@
 name: cangjie-m108-five-step-reading-audit
 description: |
   当你要引用一部经典、一份权威文本或任何古老方法论，怕读到的是自己的时代投射时使用。语言信号：「这句话到底原意是什么」「我引用它会不会断章取义」「古人的话能直接用到今天吗」「怎么防止过度诠释」。适用于读经、文献综述、政策引用、方法论转译、写作前的来源审计；不适用于只需快速查一句原文的场景。英文触发：five-step reading audit / avoid presentism / read the sources / textual genealogy / interpretive audit.
-source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
+source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，成篇时间大致战国中期至西汉初期，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
 source_chapter: 全篇。白文、郑玄注、孔颖达疏、制度背景与现代转译是读经审计所需的不同文本层次；本卡“五步读经程序”来自现代解析稿/蒸馏者设计，不是《学记》经文或郑孔注疏中的固定程序。重点原文锚点：开篇“君子如欲化民成俗”；“虽有嘉肴”段；四兴六废段；善喻段；四失段；善问/撞钟段；藏修息游段。
 tags: [textual-audit, hermeneutics, projection, genealogy, citation]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-question-bell-rhythm]
@@ -16,7 +16,7 @@ related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remed
 
 > 「白文诵读→郑孔注疏对读→制度还原→义理提炼→现代审计（防止投射——以时代条件检验每一条的现代适用）。」【现代解析文本提出的五步程序，非《学记》原文】
 
-— 据解析文本「第5节 问题与操作化」专属五步流程【原文·解析文本】，锚点：第5节五步程序、第7节实操①⑤、第3节论证结构审计、第7节四家诠释立场
+— 据解析文本「第5节 问题与操作化」专属五步流程【现代解析稿原文，非《学记》经文】，锚点：第5节五步程序、第7节实操①⑤、第3节论证结构审计、第7节四家诠释立场
 
 ---
 
