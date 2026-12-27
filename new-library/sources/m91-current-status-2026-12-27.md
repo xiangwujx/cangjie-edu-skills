@@ -26,8 +26,10 @@ source_coverage：partial_text。1657年拉丁原版全文可得；已核验与�
 - pansophic-minimal-set：“最小完备集”不是作者概念；降为本库课程设计工具，另提炼泛智/普遍课程架构。
 - teach-less-learn-more：题名页前言明确提出“教师少教、学生多学”；删除“内容砍半、练习加倍”的定量化。
 
-## 下一步
+## 验收结论
 
-1. 重建普遍教育、泛智课程架构、自然顺序、感官直观、少教多学、四级学制、班级年级组织、学校纪律等独立Skill。
-2. 逐项校验原文拉丁术语和译文，不把后世教育学概念当作Comenius原词。
-3. 完成交叉审计和内部逻辑验收。
+m91已完成内部逻辑验收：8项Skill accepted。旧pansophic-minimal-set撤销作者术语归属；福柯批判保留为外部共享视角；其余六项按1657年原文重建。
+
+source_coverage：partial_text（1657年拉丁原版全文可得，相关章节已核）。
+验收范围：internal_coherence_only。
+最终报告：m91-final-acceptance-2026-12-27.md。
