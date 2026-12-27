@@ -3,15 +3,15 @@ name: cangjie-m109-meaningful-learning-classification
 description: |
   学习方式争论混淆接受/发现形式与有意义/机械性质时，先拆开两个维度再判断。
 source_book: David P. Ausubel, Educational Psychology: A Cognitive View (1968)
-source_chapter: 第2章
-source_pages: "pp.37–82"
+source_chapter: 第1–2章
+source_pages: "pp.20–26, 37–82"
 source_coverage: full_text_scan_ocr_third_party_copy_selected_chapters_reviewed
 status: source_text_verified_interpretation_limited
 internal_review: passed
 acceptance_scope: source_text_and_internal_coherence_with_ocr_limitations
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [ausubel, educational-psychology, cognitive-structure, learning]
-related_skills: [cangjie-m109-meaningful-learning-classification, cangjie-m109-prior-knowledge-diagnosis]
+related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-assimilation-pattern-diagnosis]
 ---
 
 # 有意义学习判别：区分学习形式与学习性质
