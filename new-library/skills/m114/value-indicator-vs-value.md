@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_snippets_and_secondary_evidence_only
 claim_status: original_framework_as_reported_plus_analyst_operationalization
 tags: [raths, harmin, simon, values-clarification, value-education]
-related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-value-indicator-vs-value, cangjie-m114-seven-criteria-valuing-audit]
+related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-seven-criteria-valuing-audit, cangjie-m114-value-indicator-observation]
 ---
 
 # 价值指示物辨析：判断线索是否已形成稳定价值
@@ -36,12 +36,12 @@ Raths等人区分value indicators与values：目标、抱负、态度、兴趣�
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 识别可能的价值指示物。
-2. 2. 检查是否有自由选择和真实替代选项。
-3. 3. 检查是否考虑选择后果。
-4. 4. 检查是否珍视并愿意表达。
-5. 5. 检查是否落实行动并形成重复模式。
-6. 6. 将结论表述为“线索充分/形成中/证据不足”，不作人格判决。
+1. 识别可能的价值指示物。
+2. 检查是否有自由选择和真实替代选项。
+3. 检查是否考虑选择后果。
+4. 检查是否珍视并愿意表达。
+5. 检查是否落实行动并形成重复模式。
+6. 将结论表述为“线索充分/形成中/证据不足”，不作人格判决。
 
 **完成标准：** 能指出价值议题、证据缺口、澄清方式和公共责任边界。
 
