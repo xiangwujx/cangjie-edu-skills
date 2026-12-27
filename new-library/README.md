@@ -19,6 +19,7 @@
 
 - sources/m58-final-acceptance.md：m58《教育过程》最终验收记录
 - sources/m59-merrill-first-principles-2012-source-audit.md：m59原著来源范围与覆盖审计
+- sources/m59-current-status-2026-12-27.md：m59当前权威状态与跨对话续接基准
 - sources/m59-provisional-claim-evidence-matrix.md：m59阶段性主张—证据矩阵（非最终版）
 - sources/m59-candidate-quality-audit-2026-12-27.md：m59候选Skill质量与职责边界审计
 
