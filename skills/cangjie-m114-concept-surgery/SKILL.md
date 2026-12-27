@@ -2,8 +2,8 @@
 name: cangjie-m114-concept-surgery
 description: |
   当一场争论卡在一个含混词上、大家各说各话无法判断，或想把一个抽象原则变成可操作标准时使用。语言信号：「这词到底什么意思」「各说各话争不清」「怎么把原则落地」「定义之争」。适用于概念澄清、争论梳理、制度/标准制定、把理念翻译成判据；不适用于争论焦点在事实数据而非概念定义，或只需执行既定标准的场合。英文触发：conceptual analysis / conceptual surgery / procedural definition / operational definition / definition dispute.
-source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
-source_chapter: 解析稿内部编号（§号不是原书章节编号）：§5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明
+source_book: Louis E. Raths, Merrill Harmin, and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill Publishing Co., Columbus, 1978, 353 pp., ISBN 9780675085144). First edition: 1966 (275 pp.); the 1978 edition is an author-revised edition with additions and revisions. Chinese translation《价值与教学》（谭松贤译，浙江教育出版社，2003，ISBN 7-5338-4652-4）；the exact English base edition stated on the Chinese copyright page has not been independently inspected.
+source_chapter: 1978 second edition, Part Two “A Theory of Values” (begins p.13), especially “The Difficulty of Developing Values” (p.15), “Distinguishing Values and Valuing” (p.25), and the discussion of value indicators. “Concept surgery” and “procedural definition” are the Skill’s analytic labels, not the authors’ formal names for methods.
 tags: [conceptual-analysis, procedural-definition, concept-surgery, operationalization, clarification]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-boundary, cangjie-m114-seven-criteria-test]
 ---
