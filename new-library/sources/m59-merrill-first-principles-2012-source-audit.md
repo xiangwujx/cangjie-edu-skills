@@ -65,7 +65,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 | 2012年章节 | 公开原著正文覆盖 | 作者其他原始文本可交叉核验 | 当前处理 |
 |---|---|---|---|
 | 1. What Are the Problems with Instruction? | 完整，印刷pp.5–18 | 2009 E3评价论文 | 已纳入工作稿的边界依据 |
-| 2. First Principles of Instruction | 未取得本章正文 | 2002论文；2007a综合稿；2009理论章节 | 原理层交叉核验，不等同本章已读 |
+| 2. First Principles of Instruction | 仅取得间断片段：印刷p.39（指导与多媒体原则片段）、p.50（激活情境片段），非连续章节正文 | 2002论文；2007a综合稿；2009理论章节 | 可核验指导、媒体和激活的部分表述；不能视为第2章完整覆盖 |
 | 3. Instructional Content | 未取得本章正文 | 2007a综合稿；2007b任务中心论文；2009 E3论文 | 内容类型与知识对象有独立文本支撑 |
 | 4. Instructional Interaction | 未取得本章正文 | 2007a综合稿Implementation检查；2007b任务中心论文；2008同伴互动论文；2009 E3论文 | Tell/Show/Ask/Do与同伴互动有独立文本支撑 |
 | 5. Instructional Strategies | 未取得本章正文 | 2002论文；2007a综合稿；2007b任务中心论文；2009理论章节 | 策略原则可交叉核验，章节应用未覆盖 |
@@ -361,3 +361,37 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 第2章配套资源的教师登录入口：<https://professor.wiley.com/CGI-BIN/JSMPROXY?DOCUMENTID=0470900407&DOCUMENTSUBID=1&PRFVALNAME=doc%2FSyllabusandOutlinesofHeuristicProcedures.doc&service=DOCUMENTDIRECTORDEV>
 
 本次点击核验的结果是权限受限，不得尝试绕过登录或将受限资源推断为可公开获取。
+
+
+## 4N. 2012年第二章的作者内容片段（USU iBook项目）
+
+本轮发现Utah State University公开的 *First Principles of Instruction - iBook Textbook Creative Project* PDF。该项目说明教材内容与图表由作者M. David Merrill提供，PDF展示了2012年教材内容在iBook中的成品页面；版权声明指出内容和图例受Wiley及作者版权保护。该资料不是Wiley正式章节摘录，也不是全书扫描，但其中若干页面明确显示原书印刷页码和教材正文，可作为**作者提供内容的间断性原文片段**，不能冒充连续章节全文。
+
+### 可核验片段
+
+1. **Chapter 2, 印刷p.39**（项目PDF第9页）：
+   - 页面可读到GUIDANCE部分：指导帮助学习者理解一般信息与具体应用之间的关系；指导还可以帮助学习者把信息及其应用联系到先前获得的技能或知识结构。
+   - 可读到MULTIMEDIA部分：多媒体应实施规定的教学事件；若只为增加兴趣或装饰吸引力，可能分散注意而非促进学习。
+   - 可读到APPLICATION (LEVEL 2)部分：在信息加示范的策略上增加应用；应用要求学习者把技能用于多种具体问题，单纯记忆信息不构成应用。
+   - 部分正文被屏幕标注遮挡，且页面文字在句中截断；不得补写遮挡或截断部分。
+
+2. **Chapter 2, 印刷p.50**（项目PDF第11页）：
+   - 展示First Aid课程的Opening Simulation情境。
+   - 页面文字明确把该情境与激活相关先前经验、回忆曾见过的急救情境、激活学习者已有心智模型联系起来。
+   - 该页包含作者对该示例的说明，但只呈现一个具体页面片段，不足以重建第2章的完整激活程序。
+
+### 对候选Skill的直接影响
+
+- `prior-experience-activation`：增加2012 Chapter 2 p.50的直接片段证据，说明可通过与目标任务相关的开场情境唤起既有经验和心智模型。
+- `demonstration-outcome-alignment`：增加2012 Chapter 2 p.39的指导片段，说明指导可以帮助学习者把一般信息、具体应用和已有知识结构联系起来；完整指导程序仍待取得。
+- `application-feedback-coaching-fade`：增加2012 Chapter 2 p.39的应用片段，支持应用应在信息与示范基础上让学习者处理多种具体问题，而不是只记忆信息。
+- `multimedia-instructional-fit`：增加2012 Chapter 2 p.39的多媒体原则片段，明确媒体应实施教学事件，纯装饰性媒体可能分散注意。
+
+### 来源等级与限制
+
+- 该PDF首页明确声明教材内容和图表由Merrill提供，页脚注明©2012 Wiley及作者；可视为作者提供的教材内容片段。
+- 由于资料本身是iBook项目展示PDF，而非正式出版社章节PDF，且只呈现零散页面，本审计把它列为“目标书内容的间断性作者提供片段”，证据强度低于Wiley正式Chapter 1公开摘录。
+- 这次发现将Chapter 2的状态从“完全无正文片段”修正为“有p.39与p.50两个不连续片段”；第2章仍未达到章节覆盖要求，第3–22章也仍缺少连续正文。
+- 不得依据这两页推断指导原则、多媒体原则、应用原则或激活原则在2012年全书中的完整定义、全部推论或具体流程。
+
+可复核入口：<https://cehhs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf>
