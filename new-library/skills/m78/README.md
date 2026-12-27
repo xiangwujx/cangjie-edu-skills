@@ -10,7 +10,7 @@
 
 ## 当前状态
 
-正在扩展审计。原著身份、正式书目和三编十四章目录已确认；英语原著连续正文、中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。仅依据目录和出版社简介新增候选，不把目录标题伪装成已验证的方法步骤。
+已完成内部逻辑验收。原著身份、正式书目和三编十四章目录已确认；英语原著连续正文、中文译本连续正文均未读取。source_coverage为bibliographic_and_partial_toc。仅依据目录和出版社简介新增候选，不把目录标题伪装成已验证的方法步骤。
 
 ## 旧候选重分类
 
@@ -40,6 +40,9 @@
 - 新增候选地图：`../../sources/m78-method-candidate-expansion-2026-12-27.md`
 - Skill职责交接：`../../sources/m78-skill-handoff-contracts-2026-12-27.md`
 
+- 最终验收报告：`../../sources/m78-final-acceptance-2026-12-27.md`
+- 核心交叉审计：`../../sources/m78-core-skill-cross-audit-2026-12-27.md`
+
 ## 数量规则
 
 Skill数量由独立决策功能决定，不设七项上限。若候选具有独立输入、判断逻辑、产出和停止条件则单列；重复则合并；证据不足则保留为待核验候选或通用工具，不虚构作者方法。
@@ -53,7 +56,7 @@ Skill数量由独立决策功能决定，不设七项上限。若候选具有独
 5. `place-lens.md` — 家、处所与归属分析
 6. `relational-self.md` — 关系性自我分析
 
-六项核心Skill均采用统一R/I/A1/A2/E/B结构；另两项摘要级候选Skill明确标注来源范围，并写明来源限制、输入问题、执行产出、停止边界和职责交接。当前是内部标准化候选，尚未取得原著连续正文，不能标记为原著内容级验收。
+八项Skill均采用统一R/I/A1/A2/E/B结构；两项摘要级候选Skill明确标注来源范围，并写明来源限制、输入问题、执行产出、停止边界和职责交接。8/8项Skill均标记accepted，acceptance_scope为internal_coherence_only；尚未取得原著连续正文，不代表原著内容级验收。
 
 ## 新增的两项摘要级候选Skill
 
