@@ -86,3 +86,14 @@
 ## 八、阶段性证据矩阵
 
 已新增 `sources/m59-provisional-claim-evidence-matrix.md`，对14项候选Skill分别列出2012年目标书可核验直接证据、作者其他年份的独立原始文本、蒸馏者操作化扩展及未覆盖章节。该文件明确标为阶段性矩阵，不能替代全书22章的最终Claim–Evidence Matrix。
+
+
+## 九、Chapter 2间断片段带来的新增待核验单元
+
+USU iBook项目展示的Chapter 2目录显示2.4“First Principles of Instruction and Levels of Instructional Strategy”、2.5“Evaluating Complex Problem Solving”、2.6“Demonstration Course – First Aid”；印刷p.39另可见GUIDANCE及“guidance corollary”标题。由此新增三个待核验方向，但暂不增加正式Skill数量：
+
+1. 教学策略层级及其适用条件；
+2. 复杂问题解决表现评价（与现有第14项复杂任务表现分级Skill核对）；
+3. 示范中的注意聚焦指导及指导推论。
+
+原因：目前只有目录截图、p.39和p.50两个间断片段，尚无足够正文判断它们是独立方法、原则推论、章节案例还是既有候选Skill的组成部分。当前候选Skill仍为14项，以上三个方向只列为待核验，不计数。
