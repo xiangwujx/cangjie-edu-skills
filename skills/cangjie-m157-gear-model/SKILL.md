@@ -2,7 +2,8 @@
 name: cangjie-m157-gear-model
 description: |
   当一个孩子/学习者对某学科（尤其数学）恐惧、学不进去，你想找到他特有的"理解引擎"和恐惧来源，而非泛泛鼓励或使用统一教法时使用。语言信号：「他就是怕数学」「怎么教都不开窍」「找到他的兴趣点」「恐惧是怎么来的」。适用于一对一辅导、亲子教育、学习困难诊断；不适用于群体标准化教学或知识本身无个人联结必要的场景。英文触发：gear model / personal model / math anxiety / find their gear.
-source_book: 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert）
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
 source_chapter: 齿轮篇与数学恐惧章；第2节F6数学恐惧/F7齿轮模型；第5节五步流程第五步·数学恐惧诊断；第6节金句②⑥
 tags: [gear-model, math-anxiety, personalization, diagnosis, interest]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-proteus-choice, cangjie-m157-inversion-principle]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 # 齿轮模型：为每个学习者找到他的"齿轮"，诊断恐惧的来源
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 「我童年时代的齿轮。」【转述·推断】——真正的理解源于个人化的具体模型；数学恐惧是教学的产物，不是儿童的天性。【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
 ### 案例 1：差速齿轮与微积分的童年联结（第4节配套案例）
 - **问题**：抽象的数学关系如何变成可理解的东西？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 - 学习困难源于发展障碍或神经差异，需要专业结构化干预。
 - 目标概念与任何具体模型都无联结可能的纯形式内容。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把恐惧当儿童天性或能力决定论，放弃寻找教学病因。
 - 以为可以给别人复制自己的齿轮——忽略齿轮的私人性。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 齿轮模型依赖传记，可移植性存疑；处方依赖"无课程压力环境"的可得性。
 - 一对一的高成本使其在普及教育中难以规模化。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（齿轮篇、数学恐惧章、第5节第五步、F6/F7、第6节金句②⑥多锚佐证）／V2 ✓（可外推到一对一辅导、亲子教育等场景）／V3 ✓（"恐惧是教学产物非天性""理解源于私人齿轮"为反直觉判断）
-- **来源文件**：西蒙·派珀特《头脑风暴》Y.md
+- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
+- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
 - **蒸馏时间**：2026-12-18
