@@ -110,3 +110,8 @@
 2026-12-27第8章续审
 
 第8章正文未取得。Merrill & Gilbert 2008作者原始稿交叉核验了四阶段同伴互动、任务锚定、反peer-telling边界、建设性批评和阶段衔接；已补强`structured-peer-interaction`。结构框架Skill仍以Merrill 2009作者章节为主要依据，不能误归2012第8章。无新增候选，m59继续进行中。
+
+
+2026-12-27第9章续审
+
+第9章正文未取得。Merrill 2009年E3论文列出多媒体实施检查规则，但脚注明确归源于Clark & Mayer (2003)及Mayer (2001)，不能误写为Merrill原创。已补强`multimedia-instructional-fit`并明确来源归属；未将其映射到2012第9章，无新增Skill。m59继续进行中。
