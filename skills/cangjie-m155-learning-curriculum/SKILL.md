@@ -2,9 +2,9 @@
 name: cangjie-m155-learning-curriculum
 description: |
   当你要设计课程或培养路径，纠结"按抽象知识点切片讲"还是"围绕真实实践流程让学习者自然进阶"时使用。语言信号：「课程怎么排」「按知识点还是按项目」「学完就不会用」「教学课程和学习课程」。适用于课程设计、实训体系、入职培养、项目制学习；不适用于基础知识必须系统先行讲授的数学/物理基础理论场景。英文触发：learning curriculum / teaching curriculum / learning trajectory / project-based / authentic practice.
-source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名为《情景学习：合法的边缘性参与》）
 source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
-source_chapter: 第4章「合法的边缘性参与」；三（四）模型四：学习课程/学习轨迹模型；二（二）核心立论；五（一）框架4；六（二）核心概念表
+source_chapter: 第4章（pp.89–118），重点参见「The place of knowledge: Participation, learning curricula, communities of practice」（pp.94–100）；解析材料内部编号仅作辅助定位。
 tags: [learning-curriculum, learning-trajectory, curriculum-design, authentic-practice, project-based]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-situated-learning-lens, cangjie-m155-apprenticeship-five-steps]
 ---
@@ -25,7 +25,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 "学习课程"（learning curriculum）指实践活动中自然展开的学习机会结构——从边缘任务到中心任务的参与轨迹；与之相对的是学校人为设计的"教学课程"（teaching curriculum），即按抽象知识点切片安排的课表。Lave与Wenger强调学习机会嵌入实践参与轨迹。将这一观点用于课程设计时，可增加真实任务、观察机会与逐步扩展的参与责任；但教学课程与学习课程可以互相支持，不必二选一。
 
-它对抗的是"把整体实践拆成孤立知识点、学完再拼起来"的假设。作者判断：学习轨迹是从边缘到中心的参与深化，而非知识量的线性叠加——因此课程的组织逻辑应是"实践的完整性"，而非"知识点的顺序性"。
+它对抗的是"把整体实践拆成孤立知识点、学完再拼起来"的假设。作者判断：学习轨迹是从边缘到中心的参与深化，而非知识量的线性叠加——因此课程设计应同时检查实践参与轨迹与必要的概念教学顺序；原著强调学习机会嵌入实践，不足以推出所有课程都应以实践流程取代知识结构。
 
 可迁移要点：设计实训、项目制学习、入职培养时，先还原真实工作的完整流程，再让学习者沿"边缘→中心"的任务轨迹推进。边界：对基础概念必须系统先行讲授的场景（数学、物理基础理论），学习课程并不完全适用，需要与教学课程互补。
 
@@ -35,13 +35,13 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 > **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
-### 案例 1：裁缝学徒的完整实践轨迹（三（一）书中案例）
+### 案例 1：Vai与Gola裁缝学徒案例（原著第3章）
 - **问题**：裁缝课程该按知识点拆讲还是按实践展开？
 - **方法论的使用**：让学徒从帮工、裁剪到独立制衣，沿真实制衣流程的完整轨迹进阶。
-- **结论**：课程应围绕真实实践的完整流程，而非抽象知识点切片。
-- **结果**：学习者在完整实践中自然掌握技艺。
+- **结论**：该案例展示实践参与机会如何组织学习；它不能单独证明所有课程都应放弃知识点序列。
+- **结果**：原著以该案例分析学徒参与；本条不把“自然掌握”视为已验证的普遍效果。
 
-### 案例 2：超市肉铺学徒共同体（三（二）书中案例）
+### 案例 2：肉铺学徒案例（原著第3章）
 - **问题**：肉铺技能如何在无正式课表的情况下习得？
 - **方法论的使用**：学徒在真实肉铺的日常运作中，沿参与任务逐步承担更核心工作。
 - **结论**：学习者在真实实践中获得的学习机会，与教学者组织的教学安排是两种不同视角；设计时应考虑二者如何衔接。
@@ -77,7 +77,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 1. **还原真实实践流程**：列出该领域真实工作的完整任务链。
    - 完成标准：任务链覆盖从边缘到核心的主要环节。
-2. **映射为学习轨迹**：把任务链转化为从边缘任务到中心任务的进阶序列。
+2. **映射为参与轨迹**：识别新手可参与的任务、观察机会、关系与责任变化；不预设所有学习者都沿同一条线性路径进入中心。
    - 完成标准：每一步都是真实任务，且难度递进。
 3. **划定教学课程的补位**：识别哪些基础概念必须系统先行讲授。
    - 完成标准：形成"学习课程主线 + 教学课程补位"两栏。
@@ -123,8 +123,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
-- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
-- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
+- **验收状态**：V1 部分核对。已核对剑桥大学出版社1991年原著书目信息、正式目录、各章标题与页码，并据此修正章节归属；可访问的出版社章节摘要可辅助核对核心概念。尚未取得可逐页复核的完整原著正文/LY.md，因此不把未逐页核验的具体论断、案例细节或中文译文措辞标为原文直引。V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系、排斥机制与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991. Hardback ISBN 9780521413084；paperback ISBN 9780521423748；DOI 10.1017/CBO9780511815355。
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译，ISBN 9787561736197。中文译本章节编排/页码与英文原版不直接等同；本Skill引用页码均指英文原著版。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；“模型一至四”“五步法”等为解析者或蒸馏者整理，不得当作原著章节结构或作者原样提出的模型。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
