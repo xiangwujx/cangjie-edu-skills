@@ -587,3 +587,8 @@ m59仍未验收。
 已重新阅读全文Merrill (2007), *A Task-Centered Instructional Strategy*, *Journal of Research on Technology in Education*, 40(1), pp.5–22。该作者原始论文可支持完整任务规格、任务递进、成分分析、五类知识/技能及Tell/Show/Ask/Do任务策略；全文检索未发现Doid/Doex术语。因此它不能替代2012年第6章，也不能据此复原问题解决事件处方。相关证据边界已追加至m59-merrill-first-principles-2012-source-audit.md的4BL节。
 
 第6章正文获取状态仍未改变。现有15项候选可由2007论文交叉支持若干设计模块，但整体问题解决事件的组合规则仍缺原著依据。
+
+
+## 45. OverDrive/Libby电子馆藏获取路径
+
+已确认OverDrive存在2012年目标书电子书记录（ISBN 9780470900406），页面提供Libby及数字图书馆检索入口，但未显示具体可借馆藏，也未开放无需授权的正文预览。它是合法的图书馆电子借阅路径，不代表已取得原文。相关信息已写入原著来源审计档案4BM节。当前第6章及第12–22章、附录正文仍未取得。
