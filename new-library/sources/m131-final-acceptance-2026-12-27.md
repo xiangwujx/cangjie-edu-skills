@@ -12,6 +12,7 @@ Joseph S. Renzulli, *The Enrichment Triad Model: A Guide for Developing Defensib
 - ERIC对1977年原始论文的摘要直接支持Type I、II、III基本结构。
 - 后续UConn官方说明用于补充理解，但明确标记为后续解释。
 - 1977年原书完整正文未取得，状态为provisional_source_limited。
+- 静态检查：11项均具备R、I、A1、A2、E、B六段结构和quality_checks；related_skills无断链。
 
 ## 三、主要纠错
 
