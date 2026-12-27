@@ -22,6 +22,20 @@
 - definition-waypoint：定义演化与前提审查
 - tech-intervention-loop：教育技术介入协调闭环（本库协调器）
 
+## 新库七项工作稿
+
+- structure-before-tool.md：结构先行决策闸门
+- balanced-design.md：学教并重系统设计
+- dual-subject-configuration.md：双主动态配置
+- five-category-skeleton.md：教育技术五范畴分析框架
+- experiment-touchstone.md：实践试验与证据检验
+- definition-waypoint.md：定义演化与学科前提审查
+- tech-intervention-loop.md：教育技术介入协调闭环
+
+当前状态：7项均为draft，尚未accepted。
+
+交接契约：../../sources/m74-skill-handoff-contracts-2026-12-27.md
+
 ## 审计重点
 
 1. 将2002原著与2005/2007/2017年后续定义及外部研究分开。
