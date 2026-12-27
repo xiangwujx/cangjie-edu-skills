@@ -648,3 +648,23 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 上述均为索引导出的核验问题，不是原著步骤。未取得正文前不新增Skill，不把2012年第12、13章映射到现有候选。
 
 现有15项候选均未被确认覆盖上述原型方法。取得正文后再决定补强Pebble/whole-task Skill，还是新增问题原型Skill。
+
+
+## 四十九、第3–5章内容—互动—策略处方的候选覆盖
+
+2012年目标书第3–5章正文仍未取得。本轮找到Necip Serdar Sever在 *Contemporary Educational Technology* 2014, 5(4), pp.341–344发表的目标书书评。书评对第3–5章提供章节级二手概述：
+- 第3章 *Instructional Content*：五类组件技能（information-about、parts-of、kinds-of、how-to、what-happens），并与相应E3原则联系；
+- 第4章 *Instructional Interaction*：Tell、Show、Ask、Do四种互动形式，并涉及指导、多媒体、教练和反馈；
+- 第5章 *Instructional Strategy/Strategies*：把教学内容和互动组合为规定的教学事件集合。
+
+书评是二手来源，不能代替章节正文；其章名简写与2012年正式目录略有差异。当前作者原始文本Merrill 2009章节和E3论文已提供五类内容、Tell/Show/Ask/Do映射及具体事件质量要求；Merrill 2007b论文提供这些事件嵌入整体任务递进的示例。
+
+现有候选覆盖情况：
+- component-knowledge-skill-analysis：负责整体任务成分拆解和五类知识/技能分类；
+- tell-show-ask-do-instructional-interactions：负责按成分类型选择互动事件；本轮新增“成分级规定教学事件包”，要求将一般信息、具体表征、适用互动、指导、反馈/教练和整体任务衔接组合成可执行处方，同时明确不采用固定四步顺序；
+- demonstration-outcome-alignment、application-feedback-coaching-fade、multimedia-instructional-fit：分别负责示范、应用和媒体/指导的专项质量要求；
+- problem-centered-component-in-context-sequence：负责跨任务序列中的事件时序与整体任务—成分循环。
+
+阶段判断：第3–5章主要方法单元已有候选Skill承接，暂未发现必须新增的独立Skill；但“规定教学事件包”的内部结构和具体处方顺序仍须2012年原文核验。不得因书评概述而将第3–5章标记为正文已覆盖。
+
+书评不能代替2012年原文。
