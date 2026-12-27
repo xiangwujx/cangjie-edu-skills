@@ -73,3 +73,9 @@
 ## 7. 暂定结论
 
 m74对应2002年第一版《教育技术学》。当前可完成旧Skill内部逻辑、职责和时间边界审计；原著正文覆盖保持有限。不得将后续版本、外部研究或分析者综合模型冒充2002年原著。
+
+## 8. 可追溯书目链接
+- 辽宁工业大学图书馆OPAC（2002年、作者、ISBN、428页、十章概要）：https://libopac.lnut.edu.cn/bookInfo_0100054926.html
+- 山东省图书馆OPAC（2002年、ISBN、428页）：https://opac.sdx.sh.cn/ILASOPAC/NTRdrBookRetr.do?PageNum=10&ResearchSearchType=null&SearchKey=%E6%95%99%E8%82%B2%E6%8A%80%E6%9C%AF%E5%AD%A6&SearchType=text&leftPublishKey=%E5%8C%97%E4%BA%AC%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE&leftPublishType=publish&researchSearchKey=null&searchWay=searchWayPrv
+- 新华书店网上商城（首版时间、ISBN、篇幅）：https://item.xhsd.com/items/1010000100956841
+- 2009年第二版教材书目与目录：https://aijiaocai.com/textbook/details?textbook_id=449424
