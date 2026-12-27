@@ -8,6 +8,7 @@ status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2009, *Educational Technology*, 49(3), pp.15–26; 2012 book, Chapter 1, printed pp.5–18."
+  - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
