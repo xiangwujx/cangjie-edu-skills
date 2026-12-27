@@ -186,3 +186,17 @@
 **当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，均具备R/I/A1/A2/E/B、输入输出、停止条件、职责交接和来源边界。结构为六项专项技能加一项协调技能。跨Skill重复与冲突审查通过；未经原著正文核验的精确阈值、固定时间配比和“关系重建七步法”原著归属已删除或降级。
 
 **原著覆盖：bibliographic_and_partial_toc。** 日文连续正文未读取。本次验收不等于日文原著内容级蒸馏。最终记录见sources/m73-final-acceptance-2026-12-27.md。
+
+
+## m74 — 何克抗、李文光《教育技术学》（2002第一版）
+
+目标版本：北京师范大学出版社，2002年10月，ISBN 7-303-06328-5 / 9787303063284，428页，十章。2009年第二版与2026年第三版均不与目标文本混用。
+
+**当前状态：启动中。** 已完成书目与版本基准核验，读取旧版七项Skill，识别时间倒置、二次解析章节标签冒充原书章节、外部研究混入原著论据等风险。已建立七项标准化工作稿和交接契约，当前均为draft，尚未最终验收。
+
+原著连续正文未取得，source_coverage为bibliographic_and_partial_toc。AECT2005/2017定义、何克抗2007定义及哈蒂后续研究必须标注为后续发展或外部证据，不得归入2002年第一版。
+
+来源与进度：
+- sources/m74-hekang-liwenguang-educational-technology-source-audit-2026-12-27.md
+- sources/m74-legacy-candidate-audit-2026-12-27.md
+- sources/m74-skill-handoff-contracts-2026-12-27.md
