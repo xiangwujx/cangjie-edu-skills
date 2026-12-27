@@ -4,7 +4,7 @@ description: |
   当你面对"理解先于教育"的完整场景——亲子沟通、幼儿教学、任何要先听懂再回应对象的场合，需要一套从分类到反思的端到端流程时使用。语言信号：「怎么听懂孩子」「先听懂再教」「完整沟通流程」「每次都急着纠正」。适用于亲子对话、课堂教学设计、倾听式管理、沟通复盘；不适用于只需单次快速应答或纯事务性通知的场合。英文触发：listen before teach / nine-step listening loop / understand first / child-centered listening.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
 source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
-source_chapter: 六「解决问题逻辑：听懂儿童的九步闭环」（第一步功能定类至第九步反思误读）；2.4应用；9.2从书本到方法论的迁移路径
+source_chapter: 原著锚点：全书第1—6章涉及言语功能、儿童思维、逻辑、两种思维、言语理解与儿童提问。九步倾听闭环是蒸馏者对全书方法的整合，不是原著目录或程序。
 tags: [listening, workflow, understanding-first, parenting, teaching-loop]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-decentering-drill]
 ---
