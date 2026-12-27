@@ -113,7 +113,7 @@
 
 原著语言：英语。出版社：Cambridge University Press。ISBN 978-1-108-84098-9（精装）、978-1-108-74466-9（平装）、978-1-108-88829-5（ePub）；DOI 10.1017/9781108888295。第三版共33章、六部分，与m60第二版36章结构不同。
 
-**当前状态：进行中。** 已确认官方版权页、前言和完整目录；旧版7项m61 Skills正在按内部逻辑自洽标准重写。原著覆盖限制为partial_2022_frontmatter_only，不宣称完成33章正文覆盖。Sawyer为主编，各章观点归属于各章作者。
+**当前状态：已验收（内部逻辑自洽范围）。** 旧版7项候选已整理为new-library/m61的7项标准化Skill，全部accepted。验收范围为internal_coherence_only；原著覆盖为partial_2022_frontmatter_only。直接读取的连续文本主要为Sawyer主编前言；第1–33章正文未读取。此结项不宣称完成33章原文覆盖。章节作者、版本、章节映射和证据限制见sources/m61-sawyer-handbook-2022-source-audit.md与sources/m61-final-acceptance-2026-12-27.md。
 
 | 序号 | 旧版候选 | 新版文件 | 候选原著章节 |
 |---:|---|---|---|
@@ -126,3 +126,8 @@
 | 7 | scaffolding-fading | scaffolding-fading.md | 第3章 |
 
 旧版Skills中的3.1、3.2、3.5、4.2、4.7等标签是中文解析文档内部编号，不是原著章节号。尤其design-research-loop所称“本书专属六步闭环”必须作为本库综合重新标记，不归为Sawyer或Barab原著提出。
+
+
+## m62 — Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*（《婴幼儿的人际世界》）
+
+**当前状态：启动中。** 以英语原著为目标，先确认版本、出版社书目、章节结构和旧版候选Skill来源映射。旧版7项Skill只作为内部逻辑检查对象，不直接作为原著证据；不因当前不可读正文反复追查无结果入口。
