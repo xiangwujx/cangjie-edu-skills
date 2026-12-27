@@ -194,3 +194,8 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Merrill 2002, “A Pebble-in-the-Pond Model for Instructional Design” 的作者PDF首页标注 *Performance Improvement*, Vol. 41, No. 7, August 2002, pp.39–44。作者当前网站的 publications 页面将该条目列作2006年、pp.41–46，与原始PDF首页不一致。本轮以期刊PDF首页的正式卷期、日期和页码为准；来源档案与Skill引用统一保留2002、pp.39–44，并记录网站元数据冲突。
 - Pebble论文第2页明确说明模型主要是设计模型，未展示前端分析、实施和评价等其他必要阶段；这与现有Pebble工作稿的边界说明一致。
 - 上述原始PDF均为作者公开的独立论文，不属于2012年目标书。它们只用于核验作者理论脉络和方法细节，不增加2012年图书的正文覆盖页数。
+
+
+## 4E. 2009年E3论文页码校核
+
+Merrill 2009, “Finding e3 (effective, efficient and engaging) Instruction” 的作者PDF首页明确给出正式出版信息：*Educational Technology*, 49(3), pp.15–26。PDF内部页码从2开始，与正式期刊页码不同。本轮发现工作稿中曾把PDF内部页码误写成正式页码（例如pp.2–8、pp.12–14），现已统一修正为正式出版页码pp.15–26；今后不把作者PDF内部页码写作期刊页码。该文摘要明确指出其评分程序是作者“建议的”程序，正文也明确称该程序尚未检验，故E3评分公式只能标记为探索性建议。
