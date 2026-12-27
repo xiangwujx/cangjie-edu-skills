@@ -32,3 +32,14 @@ Henry M. Wellman, *Making Minds: How Theory of Mind Develops*, Oxford University
 - 发展窗口与不可逆关键期的区分。
 
 补齐标准R/I/A1/A2/E/B结构、产出、停止条件和证据边界。
+
+
+## 最终结项（2026-12-27）
+
+现有7项m67 Skill已在new-library/skills/m67/完成标准化重写并标记accepted。2014年书籍验收范围为内部逻辑与官方摘要来源对齐；五项量表另以Wellman与Liu 2004原始论文全文作为直接来源。
+
+全量复验：7个文件、7个唯一ID、六段结构7/7、产出7/7、停止条件7/7、证据边界7/7，异常0。
+
+关键修订：五项量表第五项从“隐藏情绪”改为“真实—表面情绪”；区分七项任务电池和五项Guttman量表；删除全球标准和跨文化普适性无依据主张；false-belief任务不再作为ToM全部或关键期判据；发展层次改为四个广义层次。
+
+最终记录：m67-final-acceptance-2026-12-27.md。m67结束，下一项进入m68。
