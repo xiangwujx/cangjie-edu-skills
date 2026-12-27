@@ -102,3 +102,17 @@ Full re-read of all 15 candidate files after the updates:
 - exceptions: 0.
 
 This is a structure and workflow recheck only. It does not establish full 2012 target-book chapter coverage or method validation.
+
+### 6. Component-sequence circularity and event-timing correction
+
+A deeper dependency check found that the component-in-context Skill listed demonstration materials, application exercises and feedback/coaching rules as A1 inputs, even though those are downstream products of the Show/Do implementation Skills. This created an avoidable circular handoff.
+
+Corrected:
+- A1 now receives only the whole-task specification, fixed task sequence, component map, event applicability matrix, learner readiness/prior-experience information and task performance criteria.
+- It outputs the timing of Tell/Show/Ask/Do events and the requirements for additional demonstration/application.
+- It does not receive or author the demonstration materials, Do exercises, feedback or coaching plan.
+- The demonstration Skill, application-support Skill and multimedia Skill now explicitly receive the task–component–event timing matrix as an implementation input.
+- The sequence Skill's E steps now schedule the presentation of the whole task and component events, while the detailed demonstration is delegated to the demonstration Skill and Do practice/coaching fade to the application-support Skill.
+- The residual sentence claiming this Skill itself reduces coaching support was removed; coaching fade remains owned by application-feedback-coaching-fade.
+
+The handoff contract was updated to reflect the same input/output order. GitHub writes succeeded.
