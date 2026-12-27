@@ -46,7 +46,7 @@
 ## Chapter 2片段引出的待核验方法方向（不计入15项）
 
 iBook项目展示的目录截图显示Chapter 2包含“First Principles of Instruction and Levels of Instructional Strategy”“Evaluating Complex Problem Solving”和“Demonstration Course – First Aid”；印刷p.39还出现GUIDANCE及“guidance corollary”。因此需在取得连续正文后核验：
-1. Merrill教学策略Level 0–3及其适用条件：2009年章节已有层级假设，需取得2006年 *Levels of Instructional Strategy* 全文，并核对2012年第2、5、6章；与E3课程审查、复杂任务表现评估分开判断。
+1. Merrill教学策略Level 0–3及其适用条件：2009年章节已提供层级结构；后续只核对2012年第2、5、6章是否有补充或调整，不单独追索2006年同名论文全文；与E3课程审查、复杂任务表现评估分开判断。
 2. 复杂问题解决表现评价：与现有复杂任务表现分级评估Skill核对评价对象、任务分级和证据要求。
 3. 示范中的注意聚焦指导及指导推论：核对指导的独立性、适用条件及其与结构框架Skill的关系。
 
