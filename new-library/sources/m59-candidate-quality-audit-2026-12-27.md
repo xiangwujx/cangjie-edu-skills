@@ -603,3 +603,14 @@ Merrill 2002原文明确表示当时未在该论文中识别原则的实证支�
 已修订 e3-course-critique-audit：明确Frick等人开发的Teaching and Learning Quality (TALQ)是独立的学生课程评价问卷，不是Merrill的E3 Course Critique Rubric，也不是第19章e3 ID Checklist或学习者复杂任务表现测量。
 
 TALQ可作为外部研究证据，支持对课程中五项原则实施情况与学习者/教师评价之间关系的研究；但不能把其题项、量表分数或观察性相关结果并入Merrill原著课程审查流程。已将Frick et al. (2010)列为外部来源并保留来源归属。
+
+
+## 四十六、组件技能分析Skill的访谈与检查表缺口
+
+Google Books 2012目标书内容索引新增“Content for WhatHappens Component Skill Interview”“Component Skill Checklists”“Checklist for Component Skills in Photograph Composition”等词项。
+
+现有 component-knowledge-skill-analysis 能处理整体任务分解、产物、属性、步骤和五类成分分类，但尚未证明覆盖领域专家访谈、WhatHappens成分信息采集、组件技能检查表制作与应用。
+
+处理：将访谈/信息采集和组件技能检查表登记为第15章可能的方法单元；不依据索引词项推断具体问题、表格字段、步骤或评分规则；不新增Skill。取得2012年第15章正文及其表格/附录后，再决定将它们并入现有成分分析Skill还是拆为独立工具/方法Skill。
+
+当前 Skill 已在边界段明确标记此缺口，source_chapters继续为空。
