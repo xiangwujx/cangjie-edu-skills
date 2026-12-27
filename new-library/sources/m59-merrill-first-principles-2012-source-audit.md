@@ -802,3 +802,20 @@ Cook (2019)博士论文的Table 8将Pebble模型第六阶段概括为“Design A
 因此，必须纠正旧Skill中“功能原型是本库项目化扩展”及“评价属于模型未展开活动”的笼统表述。2012年目标书确实将这些列为独立设计主题；只是具体定义、执行步骤、评价数据和检查表条目尚未取得正文。旧模型的界面设计/课程制作不能直接等同于2012年功能原型设计与最终化；旧模型未展开评价也不能作为排除2012年第18章的理由。
 
 已更新 `pebble-in-pond-content-first-design.md`：保留早期模型可由作者原始文本支持的设计层级；将2012年第12、17、18、19章设为必须核验的后续环节；未取得正文前不补写其步骤、不声称覆盖完成。
+
+
+
+## 4AH. 第19章检查表与第10章课程审查的区别
+
+Wiley/USU对2012年目标书的正式介绍明确区分两种工具：
+- **e3 Course Critique Checklist**：用于评价已经存在的教学产品，并配有如何应用该清单及不同课程案例的说明；
+- **e3 ID Checklist**：与Pebble-in-the-Pond设计模型配套，用于指导设计者设计和开发更符合首要教学原理的教学产品。
+
+目录同时将第10章列为“Critiquing Instructional Strategies in Existing Instruction”，将第19章列为“The Pebble-in-the-Pond Instructional Design Checklist”。因此不能把两者当成同一份清单，也不能将第19章仅视为第10章E3课程审查的重复版本。
+
+当前候选映射：
+- `e3-course-critique-audit` 暂时承担既有课程/教学产品审查；
+- `pebble-in-pond-content-first-design` 承担Pebble内容优先设计框架；
+- 第19章的正式e3 ID Checklist尚无直接原文，待核验其检查项是否形成独立的设计质量控制程序，还是Pebble设计Skill的验收子程序。
+
+证据边界：官方产品介绍和目录只能证明两种工具的存在及用途方向，不能证明清单的具体项目、顺序、评分或验收规则。第10、19章正文未取得，当前不新增独立Skill，也不将第19章清单内容写入现有Skill。
