@@ -49,6 +49,7 @@
 - 已完成：m100 — Neil Selwyn《教育与技术：关键议题与争论》（*Education and Technology: Key Issues and Debates*，第三版，2022）。7项Skill全部完成内部逻辑验收；2项基于出版社授权预览中的第1章原文，在限定范围内accepted；5项保持provisional_source_limited。纠正旧“四层技术定义”为三方面框架，补充学习产品/过程区分，明确六层情境模型，并将作者2004、2009年独立论文与目标书分开记录。第三版全书连续正文未取得，不宣称全文核验。最终记录：sources/m100-final-acceptance-2026-12-27.md。
 - 已完成：m101 — Renée Baillargeon、Susan Carey《核心认知及其超越：物理知识与数量知识的获得》（2012）。纠正书目身份：这是Sabina M. Pauen主编论文集 *Early Childhood Development and Later Outcome* 第3章（pp.33–65），不是独立专著。完整英文原文已核验，7项Skill全部accepted；修正PR/OT/OR系统、核心原则、解释性学习、事件类别时差、数量双系统和Quinian bootstrapping。最终记录：sources/m101-final-acceptance-2026-12-27.md。
 - 已完成：m102 — Basil Bernstein《教育、象征控制与认同：理论、研究与批判》（*Pedagogy, Symbolic Control and Identity*，2000年修订版）。13项Skill完成内部逻辑复核，7项accepted、6项provisional_source_limited。纠正旧标题和跨作品混源；拆分分类/框限、语码定位、可见/不可见教学与显性/隐性/默会教学关系；补充教育装置、知识重构、教学身份、教学权利及学校神话性话语。2000年全书章节正文未完整取得，来源限制保留。最终记录：sources/m102-final-acceptance-2026-12-27.md。
+- 已完成：m103 — Bärbel Inhelder、Hermine Sinclair、Magali Bovet《学习与认知结构》（*Apprentissage et structures de la connaissance*，1974年法文原著）。纠正原著语言与英文译本身份；取得Piaget法文序言全文，核验发展水平、扰动/补偿、逻辑中介、守恒论证和获得稳定性。8项Skill全部完成内部逻辑复核，6项在序言范围内accepted，2项来源受限。三位作者法文正文未取得，不宣称全书核验。最终记录：sources/m103-final-acceptance-2026-12-27.md。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
