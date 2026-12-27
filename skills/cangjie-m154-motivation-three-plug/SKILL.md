@@ -4,7 +4,7 @@ description: |
   当学生或下属"不买账、不投入、没动力"，或你想诊断"动机为什么断电"时使用。语言信号：「学生不学」「没兴趣」「 Motivation 不足」「怎么调动积极性」「他根本不在乎」。适用于课堂激励、培训动员、团队管理、家长激发孩子；不适用于动机质量（自主vs受控）的深度诊断（本 skill 只管"量"的三要素）。英文触发：motivation / value relevance / expected success / supportive environment / expectancy value。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第三章（原理三）；第二节原理三分条；第五节论点三／金句表第三章／核心概念表「动机三要素」；第四节五步流程③燃；第六节具名对手（SDT之辩）
+source_chapter: 第三章（原理三；章首页66，正文66—90）；第二节原理三分条；第五节论点三／核心概念表「动机三要素」；第四节五步流程③燃；第六节SDT对读（蒸馏材料）
 tags: [motivation, expectancy-value, value-relevance, supportive-environment, engagement]
 related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 > 「学生的动机决定、指引和维持他们的学习活动。」【原文】
 
-— 据解析文本「第五节 原文金句·第三章」与「第二节 原理三」【原文】，锚点：第三章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点三、核心概念表「动机三要素」、第四节五步③燃
+— 原著定位：Introduction, p. 5（原理三总述）；Chapter 3, pp. 66–90，尤其 Figures 3.1–3.2（pp. 70、80）。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；「三相插头」是蒸馏者模型。
 
 ---
 
