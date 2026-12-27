@@ -2,8 +2,8 @@
 name: cangjie-m110-driver-culture-handover
 description: |
   当学生总是被动听讲、缺乏自主性，或你想把学习的责任从教师移交给学生、教其"学会学习"时使用。语言信号：「怎么让学生主动学」「总是被动听讲」「怎么学会学习」「一放手就学不好」。适用于自主学习设计、翻转课堂、自我学习管理、家庭教育；不适用于零基础阶段（需乘客式脚手架）。英文触发：driver vs passenger culture / self-regulated learning / learn how to learn / autonomy.
-source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
-source_chapter: 4.2「驾驶员文化（Driver Culture）」；六「第八步·驾驶员移交」；9.1「驾驶员移交律」；7.1论点七
+source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014 first edition, ISBN 9781118844083). Chinese translation 《为未知而教，为未来而学》（浙江人民出版社，2015；译本底本与版权页尚未独立核验）. Cross-book source: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009 first edition, ISBN 9780470384527, 252 pp.; 2010 paperback ISBN 9780470633717 is a later format, not a different conceptual source). The “driver/passenger culture” pair is a distiller-created operational metaphor, not a verified Perkins term.
+source_chapter: Future Wise Chapter 9 “Big Know-How” (pp.203–222) for learning how to learn and learner agency; Making Learning Whole Chapter 7 “Learn the Game of Learning” (pp.193–212) for self-managed learning. The driver/passenger contrast and handover checklist are distiller operationalizations, not a named author model.
 tags: [driver-culture, autonomy, self-regulated-learning, learn-to-learn, handover]
 related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-steps, cangjie-m110-understanding-performance]
 ---
