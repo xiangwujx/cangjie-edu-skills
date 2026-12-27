@@ -5,7 +5,8 @@
 ## 当前重建进度
 
 - 已完成：m58 — Jerome S. Bruner, *The Process of Education*（1960）
-- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）。直接可读范围为第1章印刷pp.5–18完整公开摘录，以及第2章p.39、p.50两个间断片段；第2章连续正文和第3–22章正文尚未取得。已核查22章目录、Wiley教师配套站和Google Books索引/有限预览；第12–19章功能原型、问题原型、策略集成、原型最终化、设计阶段评价和e3 ID Checklist具体程序仍属缺漏，第20–22章的证据清单和未来议程也待原文核验。15项候选已按作者2002、2006、2007、2008、2009年原始文本交叉修订，已完成基本结构检查；仍需逐章核对原著、复核方法缺漏与候选职责边界、完成文件和索引验收。所有候选保持draft，m59尚未验收。
+- 已完成：m59 — M. David Merrill, *First Principles of Instruction*（2012）。按用户调整后的标准，以现有15项Skill内部逻辑自洽、职责边界、输入输出与执行交接为结项依据；15项均已accepted。2012年目标书直接可读范围仍为第1章印刷pp.5–18和第2章p.39、p.50两个间断片段；第3–22章连续正文未取得。此限制已写入每项Skill及最终验收记录。本次结项不宣称完成22章原文覆盖，且不再追查不可得章节。最终记录：sources/m59-final-acceptance-2026-12-27.md。
+- 当前进行中：m60 — R. Keith Sawyer（主编）, *The Cambridge Handbook of the Learning Sciences*, Second Edition（2014）。以英语第二版为目标文本；原著书目、36章结构及现有旧Skill对照正在建立。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
@@ -22,6 +23,8 @@
 - sources/m59-current-status-2026-12-27.md：m59当前权威状态与跨对话续接基准
 - sources/m59-provisional-claim-evidence-matrix.md：m59阶段性主张—证据矩阵（非最终版）
 - sources/m59-candidate-quality-audit-2026-12-27.md：m59候选Skill质量与职责边界审计
+- sources/m59-final-acceptance-2026-12-27.md：m59最终验收记录（内部逻辑自洽范围，原著覆盖限制明确保留）
+- sources/m60-sawyer-handbook-2014-source-audit.md：m60第二版原著书目与文本范围基准
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
