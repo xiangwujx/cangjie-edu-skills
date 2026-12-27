@@ -4,7 +4,7 @@ description: |
   当你面对一个尚未成熟的学习者/新成员/新习惯，想克制住"赶紧教、赶紧灌输、赶紧纠正"的冲动，改用"先不做什么"来保护其内在成长时使用。语言信号：「先别教太多」「别拔苗助长」「要不要晚一点」「少即是多」「不做什么」。适用于育儿、早教反思、自我教育、写作与投资的减法决策；不适用于需要即时技能传递或存在发展障碍需结构化干预的场景。英文触发：negative education / unschooling / do nothing first / wait for readiness / subtraction principle.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 2.2理论革新「消极教育」；4.2核心概念「消极教育」边界；六.STEP2建立公理与否定清单；7.1核心论点2
+source_chapter: 原著锚点：Livre I（教育原则与导师角色）；Livre II（儿童早期发展与消极教育实践）。否定清单和STEP2程序为解析者操作化。
 tags: [negative-education, subtraction, readiness, non-intervention, developmental-order]
 related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-loop, cangjie-m158-pollution-source-diagnosis, cangjie-m158-capacity-desire-ratio]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-l
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 教育的第一性原理是"不做什么"而非"做什么"——在理性成熟之前不灌输道德与知识，仅管控环境。【原文·要点】
+> 消极教育强调避免过早灌输抽象道德说教与书本知识，通过环境安排保护儿童能力的发展。【原著观点概括；“不做什么”为本Skill归纳】
 
 — 据解析文本「2.2 理论革新·消极教育」「4.2 消极教育概念边界」与「六.STEP2」【原文·要点】，锚点：2.2消极教育、4.2边界界定、六.STEP2、7.1论点2
 
