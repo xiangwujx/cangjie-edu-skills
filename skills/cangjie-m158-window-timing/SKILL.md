@@ -2,7 +2,8 @@
 name: cangjie-m158-window-timing
 description: |
   当你要决定"现在该不该做这件事"——判断学习者/团队/自己是否已到可接受的成熟窗口，担心提前施教或错过时机时使用。语言信号：「现在是不是太早」「时机到了吗」「还没准备好」「拔苗助长」「敏感期」。适用于育儿与教学分期、人才培养梯队、谈判与个人学习路径设计；不适用于时机成本极低、可随时重试的场景。英文触发：window of opportunity / readiness / sensitive period / developmental timing / stage gate.
-source_book: 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau）
+source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
+source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
 source_chapter: 4.2核心概念「敏感期与发展的内在秩序」；六.STEP3找到对象的内在秩序（时机分析）；3.2应用启示「阶段不可逆检查表」；9.2思维模型「窗口期决策」
 tags: [timing, readiness, sensitive-period, staging, patience]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop, cangjie-m158-capacity-desire-ratio, cangjie-m158-pollution-source-diagnosis]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 # 窗口期决策：在正确的时间解决正确的问题
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
 > 心智能力有其不可提前的自然成熟期，提前施教等于对未成熟的器官施加重负。【原文·要点】
 
@@ -32,7 +35,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**卢梭在原著中的虚构教育实验、其个人生平史实、解析者重建与本Skill构造的现代应用必须分别标明。艾弥儿是哲学教育实验中的虚构人物，不是历史个案；现代管理、金融、组织和家庭场景均为迁移，不是原著证据。
 
 ### 案例 1：五卷闭环的成熟度阶梯（三 / 3.1 案例1）
 - **问题**：什么阶段该教什么？
@@ -96,12 +101,12 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 - 存在明确窗口且错过不可逆的紧急机会（此时应抢时机而非等待）。
 - 用"时机未到"作为拖延和逃避的借口。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 提前施教——"误用光阴比虚掷光阴损失更大，教育错了的儿童比未受教育的儿童离智慧更远"。
 - 拔苗助长——对未成熟器官施加重负。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 具体年龄数字是经验性主张而非精确科学，皮亚杰之后已修正（4.2）。
 - 印刷时代"12 岁前不读书"在信息即生存技能的今天不可行——原则永恒，参数重写。
@@ -121,6 +126,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2、六.STEP3、3.2、3.1、2.6、9.2 多锚佐证）／V2 ✓（可外推到人才梯队、谈判、个人学习路径）／V3 ✓（"不按任务表而按成熟节律""挫折可解释性比强度重要"为反直觉判断）
-- **来源文件**：让-雅克·卢梭《爱弥儿》Y.md
+- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
 - **蒸馏时间**：2026-12-18
