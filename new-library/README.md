@@ -814,3 +814,14 @@ John Dewey, *Democracy and Education: An Introduction to the Philosophy of Educa
 - 旧库7项Skill已读取并作为跨章节操作工具参考；其中五问过滤、七步经验改造属于仓库操作化，不冒称杜威原著逐条程序。High Tech High等属于后续案例，不归为原著案例。
 - 26项Skill均采用六段结构，含quality_checks和related_skills。
 - 结项记录：sources/m140-final-acceptance-2026-12-28.md
+
+
+## m141《经验与教育》
+
+John Dewey, *Experience and Education*（Macmillan / Kappa Delta Pi，1938年，116页，八章）。
+
+- 新库Skill：skills/m141/（8项，对应原著八章）。
+- 原著来源：完整8章文本的数字化复制件可读；Google Books核实1938年Macmillan书目和116页篇幅。复制件为后期数字化/重印，不是初版逐页影印件。
+- 旧库7项Skill已实际读取。自由阶梯、参与生秩序、经验—知识循环等是仓库操作化；内容/权力双标准是批判性补充。旧库章节锚点有错配：自由是第5章，社会控制第4章，教材组织第7章；新库已修正。
+- 8项Skill均通过六段结构、quality_checks、related_skills检查。
+- 结项记录：sources/m141-final-acceptance-2026-12-28.md
