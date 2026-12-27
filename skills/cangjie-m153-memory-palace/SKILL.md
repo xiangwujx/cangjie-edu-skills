@@ -15,6 +15,8 @@ related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
+> **原著可核验材料：**作者官网提供的2014年原著节选包含版权页、目录及第1—2章正文，可核对出版信息、全书章节标题与起始页；该节选不覆盖本卡涉及的全部后续章节，因此不能据此声称已逐页核验后续章节或逐字引文。 [作者官网原著节选](https://barbaraoakley.com/wp-content/uploads/2016/12/A_Mind_for_Numbers_Oakley_Chs_1-2-1.pdf)
+
 > 「利用熟悉空间中的位置线索组织待记信息，回忆时沿路线逐项提取。」【本Skill概括；不主张绕开工作记忆】
 
 — 据解析文本「4.2 全书核心概念精释◆记忆宫殿」与「第10章 大脑虽小，空间无限」【转述·推断】，锚点：4.2记忆宫殿本源／释义／边界界定、第10章、第六节记忆宫殿
