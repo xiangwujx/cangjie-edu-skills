@@ -5,7 +5,7 @@
 - 版本题名：1996年Penguin平装版副标题为“Understanding Self-Motivation”，不与1995年初版题名混用。
 - 原文范围：英文书目和目录已核；Google Books/Open Library有限预览可读；未取得完整英语正文。
 - 当前状态：provisional_source_limited；8项Skill在可得材料范围内重建。
-- 重要纠错：六类人生愿望来自Kasser/Ryan后续研究；完整调节连续体和三需要模型需参照更广SDT文献；1999年元分析晚于原书。
+- 重要纠错：人生目标内容来自Kasser/Ryan后续研究（1996年研究摘要含四类内在、三类外在目标）；完整调节连续体和三需要模型需参照更广SDT文献；1999年元分析晚于原书。
 
 ## 当前Skill
 
