@@ -2,8 +2,8 @@
 name: cangjie-m107-construct-audit
 description: |
   当你面对一个"知识"、教材、专家意见或团队共识，想知道它是谁、用什么图式、在什么经验中建构出来的时使用。语言信号：「这个结论怎么来的」「凭什么说这是客观事实」「谁在什么情况下总结出来的」「别把建构当真理」。适用于文献审阅、政策与教材审计、专家意见评估、自我信念盘点；不适用于对方拒绝对话的单方面"分析"，也不替代专业标准裁决。英文触发：construct audit / who constructed this / under what experience / genealogy of knowledge / taken-for-granted.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第二节「认知贡献与现实启发」两个元问题；第四节「解析本书方法论」自传民族志与谱系学方法；第七节跨场景模型「建构审计」；第五节消化二问；第六节前提审计
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第1章 “Growing up Constructivist: Languages and Thoughtful People”（pp.1–23）；第2章 “Unpopular Philosophical Ideas: A History in Quotations”（pp.24–52）。建构审计两问与跨场景审计表为蒸馏者工具，不是作者原书列出的程序。
 tags: [audit, genealogy, prior-conditions, belief, epistemology]
 related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-error-archaeology, cangjie-m107-second-order-observation, cangjie-m107-meaning-not-transferred]
 ---
@@ -26,7 +26,7 @@ related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-error-archaeolo
 
 机制是"还原条件—暴露边界"：先定位谁在建构、依据什么经验；再看换一组经验它是否仍站得住。作者自己的书就是示范——第一章用自传民族志展示一个建构如何发生，第二章用谱系学为"不受欢迎的哲学思想"平反，把被压制的建构路径重新挖出来。【转述·推断】
 
-可迁移性：文献审阅、教材审计、团队共识盘点、自我信念体检。边界是第七节模型表明言的"审计他人建构需对话许可——单方面精神分析是暴力"。
+可迁移性：文献审阅、教材审计、团队共识盘点、自我信念体检。边界：解析稿第七节模型表提出“审计他人建构需对话许可”的伦理提醒；这是蒸馏者操作规范，不是作者原著中的固定程序。
 
 ---
 
