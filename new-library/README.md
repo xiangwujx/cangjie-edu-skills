@@ -19,7 +19,13 @@
 - 已完成：m70 — Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*（2022）。7项Skill按内部逻辑验收；区分2000、2007、2022三个来源阶段，2022年全书正文未读取，限制保留。最终记录：sources/m70-final-acceptance-2026-12-27.md。
 - 已完成：m71 — 佐藤学『教室と学校の未来へ―学びのイノベーション』（2023日文原著）。7项Skill按内部逻辑验收；2025年中文译本辅助对照，日文正文未读取，限制保留。最终记录：sources/m71-final-acceptance-2026-12-27.md。
 - 已完成：m72 — 佐藤学『教師花伝書―専門家として成長するために』（2009日文原著）。7项Skill按内部逻辑验收；2016年中文译本辅助对照，日文正文未读取，限制保留。最终记录：sources/m72-final-acceptance-2026-12-27.md。
-- 当前进行中：m73 — 下一本以catalog.json中的正式书目和现有候选Skill为准。
+- 已完成：m73 — 佐藤学《授業を変える・学校が変わる》（2000日文原著）。内部逻辑验收完成，原著连续正文未读取，限制保留。最终记录：sources/m73-final-acceptance-2026-12-27.md。
+- 已完成：m74 — 何克抗、李文光《教育技术学》（2002第一版）。内部逻辑验收完成，原著连续正文未取得，限制保留。最终记录：sources/m74-final-acceptance-2026-12-27.md。
+- 已完成：m75 — Paul Lengrand, *Introduction à l'éducation permanente*（1970法文原著）。内部逻辑验收完成，法文/英文连续正文未取得，限制保留。最终记录：sources/m75-final-acceptance-2026-12-27.md。
+- 已完成：m76 — Paulo Freire, *Pedagogia do Oprimido*（1968葡萄牙语原稿）。内部逻辑验收完成，原稿及各语言版本连续正文未读取，限制保留。最终记录：sources/m76-final-acceptance-2026-12-27.md。
+- 已完成：m77 — Knud Illeris, *Læring*（1999/2006丹麦语原著）。7项Skill内部逻辑验收完成；2017年英语第二版预览部分可读，丹麦语正文未读取。最终记录：sources/m77-final-acceptance-2026-12-27.md。
+- 已完成：m78 — Nel Noddings, *Starting at Home: Caring and Social Policy*（2002）。8项Skill内部逻辑验收完成；source_coverage为bibliographic_and_partial_toc，原著连续正文未读取。最终记录：sources/m78-final-acceptance-2026-12-27.md。
+- 当前进行中：m79 — Nel Noddings, *The Challenge to Care in Schools: An Alternative Approach to Education*（2005第二版）。已确认版本、完整目录和旧版七项候选，正在按12章目录重新审查。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
