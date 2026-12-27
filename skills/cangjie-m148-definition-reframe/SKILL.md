@@ -2,7 +2,7 @@
 name: cangjie-m148-definition-reframe
 description: |
   当你面对一个被分数、标签或单一指标定义的概念（智力、能力、绩效），想把它从"排序"改成"诊断"、或读到"重新定义X"的主张想抓住其枢纽时使用。语言信号：「这人到底强在哪」「分数说明不了什么」「换个角度定义」「三元是不是三种」。适用于人才评估、教育评价、读定义型理论；不适用于只需沿用现成标准打分、且无诊断需求的场合，也不把"换定义"当成否定原有测量。英文触发：redefine intelligence / definition-first / beyond IQ / from score to profile / diagnostic reframing.
-source_book: 《超越智商》 罗伯特·J.斯腾伯格（中译《超越IQ：人类智力的三元理论》）
+source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 第1章智力概念史；第2节「总纲与学术坐标」；第10节「四问读懂任何'重新定义X'的主张」
 tags: [definition-reframe, diagnosis, intelligence, concept-audit, beyond-iq]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit, cangjie-m148-competing-models, cangjie-m148-three-strategies]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 # 定义转向：把"是多少分"改成"哪一步不会"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
 > 「智力不是在真空中解题，而是在生活中选择要解哪道题。」【转述·推断】
 
@@ -121,6 +123,8 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第1章概念史、第2节四句枢轴、表2-1层级、第五节框架审计、第六节金句转述多处佐证）／V2 ✓（可外推到人才评估、教育评价、读定义型理论等书中未明说场景）／V3 ✓（"换定义而非换分数""三元是三面不是三种智力"为反直觉判断）
-- **来源文件**：罗伯特·J.斯腾伯格《超越智商》LY.md
+- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
+- **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
