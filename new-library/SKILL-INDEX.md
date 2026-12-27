@@ -327,7 +327,8 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 来源审计：`sources/m85-kohlberg-philosophy-moral-development-source-audit-2026-12-27.md`
 - 旧候选审计：`sources/m85-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m85-core-skill-cross-audit-2026-12-27.md`
-- 最终验收：`sources/m85-final-acceptance-2026-12-27.md`
+- 当前状态：`sources/m85-current-status-2026-12-27.md`
+- 最终验收：待完成后更新
 
 
 ## m86 — Lawrence Kohlberg, *The Psychology of Moral Development* (1984)
