@@ -197,3 +197,12 @@
 AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后续发展或外部证据，不归入2002年原著。原著连续正文未取得，source_coverage仍为bibliographic_and_partial_toc。本次验收不等于基于原著正文完成内容级蒸馏。
 
 最终记录见sources/m74-final-acceptance-2026-12-27.md。
+
+
+## m75 — Paul Lengrand《Introduction à l'éducation permanente》（1970）
+
+原著优先文本：法文版，UNESCO，Paris，1970，约100页；同年英文版《An Introduction to Lifelong Education》99页，作为辅助对照。中文译本包括1985年周南照、陈树清译本及1988年滕星等译本，二者不混同。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，均具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。解析者自设术语、现代后设概念及跨场景迁移已与原著归属分开；跨Skill重复审查通过。
+
+**原著覆盖：bibliographic_and_partial_toc。** 1970年法文/英文连续正文及中文译本连续正文均未读取。本次验收不等于原著内容级蒸馏。最终记录见sources/m75-final-acceptance-2026-12-27.md。
