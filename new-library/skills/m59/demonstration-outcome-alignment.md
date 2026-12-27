@@ -10,7 +10,7 @@ source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.9–11."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
-  - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26, especially Table 3 Demonstration e3 Quality Rubric."
+  - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26; Table 3 Demonstration e3 Quality Rubric (journal p.20), Table 6 (journal p.24), Table 7 (journal p.25)."
   - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial guidance passage)."
   - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
 
