@@ -9,6 +9,7 @@ claim_status: mixed
 source_refs:
   - "Merrill 2007, JRTE 40(1), pp.5–22; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), 15–26; Table 6 journal p.24, Table 7 journal p.25, Figure 1 journal pp.26 (author PDF pagination pp.10–12)."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
