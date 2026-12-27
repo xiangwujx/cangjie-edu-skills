@@ -83,3 +83,12 @@ source_coverage: author_preface_summary_plus_original_article_metadata_and_abstr
 ## 验收状态
 
 已确认本章存在将道德判断发展研究、正义哲学和宪法论证结合起来分析具体刑罚争议的独立应用方向，且为Kohlberg与Donald Elfenbein合著。候选Skill完成内部设计审查；由于缺少连续原文，尚未完成内容级验收。取得正文后需核验经验数据、正义阶段与宪法主张之间的完整推理链。
+
+
+## quality_checks
+
+- [ ] 分别呈现经验研究、规范论证和宪法主张，不互相替代。
+- [ ] 准确标明Kohlberg与Donald Elfenbein共同署名。
+- [ ] 明确1975年期刊论文为压缩文本，不能替代1981年整章。
+- [ ] 不把样本数据直接当作宪法结论的充分证明。
+- [ ] 保留样本、时代、法律制度和因果推断边界。
