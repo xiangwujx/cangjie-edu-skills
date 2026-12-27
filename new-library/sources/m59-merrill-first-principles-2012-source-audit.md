@@ -1930,3 +1930,13 @@ Merrill, M. D. (2009). “Finding e3 (effective, efficient and engaging) Instruc
 - `e3-course-critique-audit.md`：加入按来源年份选择部件定位审查标准的约束，避免混用评分依据。
 
 上述修订只纠正作者文本版本差异和候选Skill边界，不构成2012目标书第2、3章正文覆盖。原著直接覆盖率不变。
+
+
+## 2026-12-27续审：合法数字馆藏与原著访问路径
+
+新增核对：
+- OverDrive为目标书建立了独立电子书条目，标题、作者、Wiley出版社和ISBN 9781118221198均与2012年目标书对应；该ISBN为电子书格式标识，不据此另立新版本。条目提供按城市/邮编/图书馆查询馆藏的入口，但当前公开搜索未确认具体哪家用户可用图书馆实际持有该电子书。
+- CiNii Books记录显示，ISBN 9780470900406纸本在日本两所大学图书馆有馆藏：Tokai University Library Central、Ritsumeikan University Main Library。该记录证明存在合法纸本访问路径，但不等于用户已具备馆际借阅资格。
+- Wiley出版社页面仍只公开目录、索引和第1章PDF；未发现公开的第2章及后续章节连续正文。USU Faculty Monographs页面是书目记录，不提供全文文件。
+
+**结论：**合法访问路径已经定位到OverDrive电子书馆藏检索和日本大学纸本馆藏；但当前未取得可读取的完整授权文本。不得以付费书店的商品页、目录、Google Books书目页或其他年份作者论文替代2012年正文。
