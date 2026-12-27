@@ -8,7 +8,7 @@
 | five-education-lens | 改写为whole-child-development-check | 可得2016译本p.117列出道德、智力、情感、身体、审美五个发展维度，不是德智体美劳。该五维检查表是本库操作化。 |
 | joy-calibration | 改写为joyful-school-experience-design | “快乐学校”是辅助译本明确章节主题；“兴致最高时结束”活动的引文未定位，不再当作作者定律。 |
 | living-knowledge | 拆分为book-of-nature-to-scientific-thinking与life-problem-mathematics-inquiry | “自然之书”和“生活数学问题”在辅助译本中有章节支持；“知识只在被需要时学习”过度概括，系统知识仍是目标。 |
-| self-esteem-guard | 保留为暂定边界，融入child-dignity-and-feedback相关检查 | “不公正的2分”和“自尊第一金科玉律”未在可得2016译本中定位，1969版未核验；不保留为已核实原文引文。 |
+| self-esteem-guard | 不作为独立Skill保留；将尊重儿童、避免羞辱和反馈边界纳入child-context-before-intervention与whole-child-development-check | “不公正的2分”和“自尊第一金科玉律”未在可得2016译本中定位，1969版未核验；不保留为已核实原文引文。 |
 | study-the-child | 保留并重写为study-the-child-as-individual | 2016译本有“The First Year—Studying the Children”章节，支持持续了解具体儿童；个体档案和观察表属于本库工具。 |
 | word-source-journey | 保留并重写为word-source-and-sensory-language | 2016译本有读写和母语章节，描述词音、图像、绘画与词语记忆的联系；译本明确说这不是全新的识字方法。 |
 
