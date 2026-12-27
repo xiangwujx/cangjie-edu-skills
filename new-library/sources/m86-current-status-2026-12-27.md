@@ -25,10 +25,10 @@ source_coverage：bibliographic_and_partial_preview。Google Books提供目录�
 - three-line-reading：全库理论阅读工具，不属于Kohlberg原著方法。
 - withdrawal-condition：全库认识论审查工具，不属于Kohlberg原著方法。
 
-## 下一步
+## 验收结论
 
-1. 以第5章和附录A/B/C重建道德判断访谈与评分方法。
-2. 以第7章重建判断与行为关系分析，区分Kohlberg与Candee贡献。
-3. 以第1–4章核验阶段结构、发展序列和对批评者的回应。
-4. 以第8–9章审查跨文化/纵向研究的证据结构。
-5. 完成内部交叉审计，Skill数量不设上限。
+m86已完成内部逻辑验收：5项Skill accepted。旧judgment-action-gap重建；reason-structure-extraction拆为阶段评分和四种取向；stage-not-label并入测量边界；其余4项降为共享工具。
+
+source_coverage：bibliographic_and_partial_text。
+验收范围：internal_coherence_only。
+最终报告：m86-final-acceptance-2026-12-27.md。
