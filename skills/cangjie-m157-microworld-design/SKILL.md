@@ -1,7 +1,7 @@
 ---
 name: cangjie-m157-microworld-design
 description: |
-  当你要设计一个供人自由探索的学习环境/沙盒/课件，想让学习者像科学家一样先操作后概念、无需教师先讲规则就能发现规律时使用。语言信号：「让他自己探索」「做个沙盒」「试错能重来」「别一上来就讲规则」。适用于教育软件、模拟沙盒、课程环境设计、产品原型；不适用于需要系统传授既定结论或规则不可探索的场景。英文触发：microworld / sandbox learning / rule-explorable / exploration before instruction.
+  当你要设计一个供人自由探索的学习环境/沙盒/课件，想让学习者通过操作、观察和反馈探索规则，并由教师提供适当支架时使用。语言信号：「让他自己探索」「做个沙盒」「试错能重来」「别一上来就讲规则」。适用于教育软件、模拟沙盒、课程环境设计、产品原型；不适用于需要系统传授既定结论或规则不可探索的场景。英文触发：microworld / sandbox learning / rule-explorable / exploration before instruction.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 第5章「Microworlds: Incubators for Knowledge」（1993年第二版p.120）；第6章「Powerful Ideas in Mid-Size Bites」（p.135）。微世界为原著概念；“规则可探索、错误可回退、观念可触摸”三条件为本Skill设计清单，不是原著固定模型。
