@@ -1138,3 +1138,37 @@ CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central�
 ## 2026-12-27续审：书目更正后最终结构复验
 
 完成书目与页码修订后，再次读取m59全部15项候选。结果：15个文件、15个唯一ID、15项全部draft；R/I/A1/A2/E/B结构、产出定义、显式停止条件、原著依据与证据边界均完整；异常0。此次复验确认书目更正未破坏Skill结构。
+
+
+## 2026-12-27续审：策略层级与执行边界继续核验
+
+### 新增原著获取路径结果
+- Wiley官方Instructor Companion Site列出第1–22章，并为各章提供“Syllabus and Outlines of Heuristic Procedures”资源入口。
+- 第6、12、18、19章页面均显示“Password Protected Assets”；点击heuristic-procedure资源会跳转Wiley Instructor Verification，要求教师账户登录。本轮未取得文件，不绕过权限。
+- Google Books目标书索引词项出现“Prescribed Instructional Events for WholeProblem Application”“Coached Problem Application Using Structural Framework”“Content for WhatHappens Component SkillInterview”“Component Skill Checklists”等。它们仅是索引/定位线索，不是正文证据。
+- OverDrive确认同ISBN电子书记录，但公开页面未显示可读取正文，也未确认用户所属图书馆的借阅可用性。
+
+### Chapter 5/6方法层级确认
+根据2012年作者提供的Chapter 2概念图，明确区分：
+1. Content + Interaction → Instructional Strategies（Chapter 5）；
+2. Instructional Strategies → Problem Solving Strategies（Chapter 6）；
+3. Problem Solving Strategies → Problem-Centered Strategy（Chapter 7）。
+
+Merrill 2007b与2009年作者论文可交叉确认前两层的部分理论，但不能替代2012年Chapter 5/6正文。两章仍为独立覆盖缺口，未据目录和索引新增Skill。
+
+### 新发现的执行边界重叠与实际修订
+1. problem-centered-component-in-context-sequence.md：删除本Skill直接渐退教练支持的执行要求，改为记录学习者表现及支持需求，由application-feedback-coaching-fade决定是否渐退。
+   - Commit: e9527dcaa89161c9ca83c01e13b331217b8da2c4
+2. structural-framework-design.md：删除其自行设计反馈、教练和渐退的要求，只规定学习者如何调用支持性结构；应用支持规则交给application-feedback-coaching-fade。
+   - Commit: 62872f58bc9a88681db86740aa8b349d9111e008
+3. task-progression-complexity-design.md：将输出中的“指导渐退与评估安排”改为“各阶段独立性要求、测评任务接口”，避免与应用支持及复杂任务评价重复。
+   - Commit: 94622837551ac43e4e06d42b3f903ae2fb770ca3
+
+### 新增审计文件
+- m59-layer-architecture-and-candidate-validation-2026-12-27.md
+- m59-ch5-ch6-independent-author-text-comparison-2026-12-27.md
+- m59-execution-boundary-audit-2026-12-27.md
+- m59-ch5-ch6-index-leads-and-wiley-companion-access-2026-12-27.md
+
+### 当前状态不变
+15项候选仍全部draft；尚未取得2012年Chapter 3–22连续正文。新增工作修正了内部执行边界并明确了访问限制，不提高目标书章节正文覆盖率。m59未完成，不进入m60。
