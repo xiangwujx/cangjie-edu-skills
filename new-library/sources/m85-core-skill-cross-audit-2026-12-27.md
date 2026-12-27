@@ -98,3 +98,8 @@
 - 当前验收范围：internal_coherence_and_role_boundary_review。
 - source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。
 
+
+
+## 本轮来源状态补充
+
+第10章的1973年先行文本现已由Kohlberg本人1984年著作目录（pp.712–713）及1975年 *Current Bibliography* 两项书目记录确认： “Moral Psychology and the Study of Tragedy”，收入Weintraub与Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*。这增强了第10章候选的来源基础，但尚未取得该书章正文、页码或与1981年章节的文本校勘，故不改变其provisional_source_limited状态。第6章1977年Annenberg会议论文集来源已由 *World Politics* 脚注确认，但连续正文仍缺；第8章1967年书章与1981年卷集章节连续正文仍未取得。
