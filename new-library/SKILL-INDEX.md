@@ -1085,3 +1085,30 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m124-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m124-current-status-2026-12-27.md
 - 最终验收：sources/m124-final-acceptance-2026-12-27.md
+
+
+## m125 — Maria Montessori, *Il metodo della pedagogia scientifica* (1909 Italian first edition)
+
+**当前状态：1909年原著文本级验收完成。** 以2000年校勘版完整E1文本为依据；后续版本变体单独处理。旧版七项全部复核，最终形成12项Skill。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [scientific-observation-protocol.md](skills/m125/scientific-observation-protocol.md) | 科学观察程序 |
+| 2 | [child-scaled-environment-design.md](skills/m125/child-scaled-environment-design.md) | 儿童尺度环境设计 |
+| 3 | [freedom-based-discipline.md](skills/m125/freedom-based-discipline.md) | 以自由为基础的纪律 |
+| 4 | [independence-through-practical-life.md](skills/m125/independence-through-practical-life.md) | 通过实际生活活动发展独立性 |
+| 5 | [teacher-presentation-withdrawal.md](skills/m125/teacher-presentation-withdrawal.md) | 教师示范与适时退开 |
+| 6 | [material-feedback-self-correction.md](skills/m125/material-feedback-self-correction.md) | 材料反馈与自我修正 |
+| 7 | [sensory-material-design.md](skills/m125/sensory-material-design.md) | 感官材料选择与组织 |
+| 8 | [sensory-to-intellectual-bridge.md](skills/m125/sensory-to-intellectual-bridge.md) | 从感官辨别到概念理解 |
+| 9 | [movement-and-nature-education.md](skills/m125/movement-and-nature-education.md) | 动作、自然与实际工作的整合 |
+| 10 | [writing-reading-development-sequence.md](skills/m125/writing-reading-development-sequence.md) | 读写发展的分解与衔接 |
+| 11 | [external-reward-punishment-audit.md](skills/m125/external-reward-punishment-audit.md) | 外部奖惩依赖审查 |
+| 12 | [montessori-method-coordinator.md](skills/m125/montessori-method-coordinator.md) | 蒙台梭利方法协调器 |
+
+- 来源审计：sources/m125-montessori-1909-source-audit-2026-12-27.md
+- 旧候选审计：sources/m125-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m125-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m125-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m125-current-status-2026-12-27.md
+- 最终验收：sources/m125-final-acceptance-2026-12-27.md
