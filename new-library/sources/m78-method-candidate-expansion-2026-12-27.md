@@ -22,20 +22,20 @@ Skill数量不设上限。只有当一个方法单元具有独立的问题入口
 
 | 候选 | 章节锚点 | 独立决策功能 | 与现有Skill的关系 | 当前状态 |
 |---|---|---|---|---|
-| harm-care-proportionality | 第2章 Harm and Care；第13章 Deviance | 比较纠正措施造成的伤害与其试图纠正的行为；判断措施是否适得其反 | 与关怀关系不同，偏向干预正当性和伤害比较 | 候选；出版社简介明确提及“纠正实践若造成更大伤害应放弃”，正文步骤待核 |
+| harm-care-proportionality | 第2章 Harm and Care；第13章 Deviance | 比较纠正措施造成的伤害与其试图纠正的行为；判断措施是否适得其反 | 与关怀关系不同，偏向干预正当性和伤害比较 | 已建立摘要级候选Skill；原则由出版社简介支持，执行程序为本库操作化 |
 | embodied-care-context | 第6章 Bodies | 将身体处境、脆弱性和照护需求纳入判断 | 与needs-distinction不同：前者审视身体条件，后者审视需要定义权 | 候选；待正文确认是否形成独立方法 |
 | attentive-love-practice | 第8章 Attentive Love | 判断注意、爱与回应在关系中的伦理作用 | 与caring-relation高度相邻 | 暂不单列；若正文出现独立机制再拆分 |
 | acceptability-and-inclusion | 第9章 Achieving Acceptability | 分析个体如何获得社会接纳，以及规范性“可接受”如何形成排斥 | 与place-lens不同，重点是社会评价/接纳而非处所归属 | 候选；待正文确认 |
 | learning-to-care-development | 第10章 Learning to Care | 分析关怀能力如何形成、学习和维持 | 与caring-relation不同：一个解释能力发展，一个判断关系互动 | 候选；待正文确认作者的学习机制 |
 | caring-policy-development | 第11章 Developing Social Policy | 将关怀伦理转为公共政策论证和政策选择 | 与inversion-method相邻；若只是同一论证路径则合并 | 候选；待正文确认 |
 | homelessness-response | 第12章 Homes and Homelessness | 评估无家可归问题中的住房、关系、归属和政策回应 | 当前由place-lens覆盖；除非出现独立政策诊断程序，否则不另立 | 暂不单列 |
-| education-for-care-and-life | 第14章 The Centrality of Education | 审视教育如何准备家庭生活、职业生活和公民生活，并培育关怀能力 | 与learning-to-care相邻；前者可能是教育制度/课程层，后者可能是学习机制层 | 候选；出版社简介确认作者主张课程应认真准备家庭、职业和公民生活，具体方法待正文核 |
+| education-for-care-and-life | 第14章 The Centrality of Education | 审视教育如何准备家庭生活、职业生活和公民生活，并培育关怀能力 | 与learning-to-care相邻；前者是课程/制度层，后者可能是学习机制层 | 已建立摘要级候选Skill；主题由出版社简介与目录支持，执行程序为本库操作化 |
 
 ## 三、目前建议的结构
 
 1. **书籍专属核心Skill（暂定6项）**：caring-relation、needs-distinction、home-conditions-audit、inversion-method、place-lens、relational-self。此处为6项；六者分别处理关系成立、需要定义权、制度条件、论证起点、处所归属、主体生成，不互相替代。
 2. **全库共享方法工具（1项）**：concept-rebuttal，不计入m78书籍专属Skill数量。
-3. **新增候选（至少5项继续核验）**：harm-care-proportionality、embodied-care-context、acceptability-and-inclusion、learning-to-care-development、caring-policy-development、education-for-care-and-life。最终数量依独立决策功能和可得正文确定。
+3. **新增候选**：harm-care-proportionality与education-for-care-and-life已建立摘要级Skill；embodied-care-context、acceptability-and-inclusion、learning-to-care-development、caring-policy-development继续待正文核验。最终数量依独立决策功能和可得正文确定。
 4. **暂不拆分**：attentive-love-practice并入caring-relation候选；homelessness-response并入place-lens候选。若原著正文证明其具有独立输入、判断机制和产出，再拆分。
 
 ## 四、证据纪律
