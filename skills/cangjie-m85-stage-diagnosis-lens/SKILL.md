@@ -2,8 +2,8 @@
 name: cangjie-m85-stage-diagnosis-lens
 description: |
   当你面对一场道德分歧、一次犯错或一封"讲道理"的沟通，想先弄清对方"到底站在哪一层"再开口，而不是急着评判对错或贴标签时使用。语言信号：「他怎么这么想」「讲了道理他不听」「这人到底在哪个层次」「先别急着下结论」。适用于亲子沟通、团队冲突、德育诊断、伦理培训前的对象分析；不适用于需要即时裁决的紧急事件，也不把诊断结果外传给人定级。英文触发：stage diagnosis / moral reasoning level / diagnose before you preach / reason structure.
-source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 本书卷一第4—5章讨论道德阶段与正义的规范地位，但不等于提供完整诊断手册；具体阶段访谈与评分须另据 Kohlberg 及其研究团队的原始研究和评分手册核验。
+source_book: 理论背景参见 Lawrence Kohlberg, The Philosophy of Moral Development (1981)；正式测量依据 Anne Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I–II (1987)
+source_chapter: 1981年卷一第4—5章提供阶段与正义的哲学论证；1987年《The Measurement of Moral Judgment》卷一提供理论基础与研究验证，卷二提供标准访谈评分手册。
 tags: [stage-diagnosis, moral-reasoning, communication, non-labeling, judgment]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, cangjie-m85-reversibility-test]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, c
 
 ## R — 来源摘要与归属 (Provenance)
 
-柯尔伯格的阶段理论为分析道德判断理由结构提供理论框架；本 Skill 将其转化为“先收集理由、再作暂定分析、最后设计沟通”的诊断透镜。该操作流程不是卷一原著中的标准化诊断工具。正式阶段评分需要受训编码者、标准化访谈材料与评分规则，不能凭一两句话给人定级。
+柯尔伯格的阶段理论为分析道德判断理由结构提供理论框架。正式测量体系见 Colby 与 Kohlberg 1987 年《The Measurement of Moral Judgment》两卷本：卷一讨论理论基础与研究验证，卷二提供标准化访谈评分手册。本 Skill 的“先收集理由、再作暂定分析、最后设计沟通”是非正式诊断透镜，不能替代标准化访谈与评分。
 
 ---
 
@@ -72,8 +72,8 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, c
    - 完成标准：冲突陈述里没有"自私""没良心"这类标签。
 2. **收集理由**：让对方说"为什么"，追问"这个理由对所有人成立吗"。
    - 完成标准：拿到至少一条可复述的原话式理由。
-3. **给结构定位**：判断理由属于怕罚/交换/关系/秩序/契约/原则哪一类。
-   - 完成标准：给出内部结构判断，而非人品评价。
+3. **作暂定结构分析**：可用六阶段理论作为理解理由的启发框架，记录理由特征与反例，不急于给出阶段分数。
+   - 完成标准：给出可复核的理由描述，而非人格评价或正式测量结论。
    - 判停条件：若发现自己想给人"定级贴签"，立即停止——回到"理解"目的。
 4. **转成介入方案**：把诊断结果只用于决定下一步怎么问、讲哪一层。
    - 完成标准：产出一句"下一步我将用……层次论证"。
@@ -117,5 +117,5 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, c
 - **来源验收**：理论基础部分通过；本 Skill 的诊断流程不作为卷一原著直接提出的标准方法。
 - **方法归属**：“先理解理由再回应”是基于阶段理论的实践化应用；不得将暂定判断包装成正式阶段评分。
 - **边界**：单一回答、单次情境或口头表达能力不足以支持稳定人格或发展阶段结论。
-- **待核项目**：如需正式评分，必须回到原始访谈研究与标准评分手册。
+- **来源核验**：Colby & Kohlberg 1987 两卷本的理论卷与评分手册书目信息已核实；正式评分须按手册全文及评分者训练要求执行。
 - **蒸馏时间**：2026-12-18；本次来源整改：2026-12-27
