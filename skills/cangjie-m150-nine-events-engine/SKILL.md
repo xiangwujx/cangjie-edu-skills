@@ -2,7 +2,8 @@
 name: cangjie-m150-nine-events-engine
 description: |
   当你设计一节课的教学策略、想把外部教学环节对应到内部学习过程时使用。语言信号：「九个教学事件是什么」「环节怎么对应认知过程」「教案要不要走满九步」「梅瑞尔说事件是空的怎么回」。适用于策略设计、课堂环节规划、教案自检；不适用于探究/项目式学习直接照搬，也不把事件序列当填空模板。英文触发：nine events of instruction / instructional events / internal learning processes / conditions of learning Gagné.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 策略篇（九大教学事件）；核心立论②、④；第4节概念表"九大教学事件"；第6节核心论点2；第7节具名对手梅瑞尔批判
 tags: [nine-events, instructional-strategy, internal-processes, lesson-design, mapping]
 related_skills: [cangjie-m150-five-outcomes, cangjie-m150-media-fit, cangjie-m150-addie-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-media-fit, cangjie-m15
 
 # 九大教学事件引擎：外部事件对应内部学习过程
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「九大教学事件：注意、期望、提取到工作记忆、选择性知觉、语义编码、反应、强化、线索提取、泛化——外部事件对应内部学习过程。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-media-fit, cangjie-m15
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：事件—内部过程对应表（第4节概念表、策略篇）
 - **问题**：一节课应有哪些环节，为什么是这些环节？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-media-fit, cangjie-m15
 - 探究式、项目式学习直接照搬九步事件序列。
 - 只需一次性告知结论的极短场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 模板化：把事件序列做成填空模板，脱离内部过程与条件灵活性（第3节最脆弱一环）。
 - 空事件：脱离真实任务的先行呈现，事件再齐全也只是科目包装（梅瑞尔批判）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 九事件对动机与情感维度着墨薄，ARCS 模型补位（第7节适用短板）。
 - 真实任务先行的修正来自后继者（梅瑞尔），本书自身未吸收。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-media-fit, cangjie-m15
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（策略篇、核心立论②④、第4节概念表、第6节论点2、第7节梅瑞尔批判多处佐证）／V2 ✓（可外推到教案自检、策略设计等场景）／V3 ✓（"外部事件对应内部过程""空事件批判"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
