@@ -4,7 +4,7 @@ description: |
   当你想改变某个人的行为/习惯，却不想靠说教、训斥或直接纠正，而是想设计环境与因果链让客观后果自己"教"他时使用。语言信号：「别说他让他自己体会」「自然后果」「让他承担结果」「别急着纠正」。适用于育儿、团队管理、习惯养成、产品规则设计；不适用于后果不可控或涉及安全与伤害的场景。英文触发：natural consequences / feedback loop / design environment / let consequences teach.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 六.STEP4以后果代替权威（机制设计）；3.1案例2「拆表案例的机制解剖」；6.1案例2「丰田安灯机制」；9.2思维模型「后果反馈环」
+source_chapter: 原著锚点：Livre II（自然后果、儿童经验与成人干预）；Livre III涉及能力与实用知识发展。五要素流程、两项技术条件与组织复盘模型为本Skill建构。
 tags: [natural-consequences, feedback-loop, environment-design, self-discovery, management]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 不直接纠正行为，而是设计环境与因果链，让客观后果自己说话（拆表、说谎受挫、种豆）。【原文·要点】
+> 在适当的教育情境中，学习者可以通过事物的自然后果获得经验，成人应避免任意命令与惩罚。【原著观点概括；五步流程为本Skill建构】
 
 — 据解析文本「六.STEP4 以后果代替权威」与「3.1 拆表案例的机制解剖」【原文·要点】，锚点：六.STEP4、3.1、6.1案例2、9.2后果反馈环
 
