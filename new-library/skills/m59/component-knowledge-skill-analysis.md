@@ -56,7 +56,7 @@ quality_checks:
 # B — Boundaries
 
 原著明示：Merrill 2009年E3论文分别说明两种分析工作：①整体任务成分分析（印刷pp.11–12）：识别任务序列中的共同步骤、每一步的具体产物、产物定义属性与排序属性、生成产物的子步骤、示范情境及信息资源；②成分学习结果分类（Table 6）：将成分归为information-about、parts-of、kinds-of、how-to、what-happens，并区分一般信息与具体表征。Table 7再按成分类型配置Tell/Show/Ask/Do事件，其中information-about和parts-of没有独立Show/Do。两种分析轴相关但不可混同。操作化扩展：成分图谱和追溯检查。
-边界：分析粒度需足以支持教学设计和整体任务表现，不应无限拆分成无法在真实任务中使用的微技能。整体任务分析所识别的“成分”不必一律是独立可训练的Do技能；部分成分可能只是必要信息或部件知识。 当前不包含经2012年目标书正文核验的领域专家访谈提纲、WhatHappens成分技能信息采集程序或组件技能检查表生成规则。Google Books索引出现“Content for WhatHappens Component Skill Interview”“Component Skill Checklists”和摄影构图检查表示例等词项，只能作为待核验线索；不得自行补写访谈问题、检查表字段或评分规则。取得第15章正文后，再判断这些内容是否属于本Skill的输入采集/输出工具，或构成独立方法单元。
+边界：分析粒度需足以支持教学设计和整体任务表现，不应无限拆分成无法在真实任务中使用的微技能。整体任务分析所识别的“成分”不必一律是独立可训练的Do技能；部分成分可能只是必要信息或部件知识。 当前不包含经2012年目标书正文核验的领域专家访谈提纲、WhatHappens成分技能信息采集程序或组件技能检查表生成规则。Google Books索引出现“Content for WhatHappens Component Skill Interview”“Component Skill Checklists”和摄影构图检查表示例等词项，只能作为待核验线索；不得自行补写访谈问题、检查表字段或评分规则。取得第15章正文后，再判断这些内容是否属于本Skill的输入采集/输出工具，或构成独立方法单元。 本Skill也不等同于“结果—条件—步骤”的问题解决事件分析，不覆盖Doid/Doex整题事件编排；后者目前只在Merrill 2013修订版的Cook (2019)应用中有操作化线索，2012年第6章仍待核验。
 
 ## 原著依据与证据边界
 
