@@ -503,3 +503,12 @@ Google Books索引与选页标题出现Doid、Doex、Problem-Solving Event、整
 Merrill 2009作者章节官方pp.53–55提供了任务中心教学循环和与弱指导PBL的明确区分。该循环与现有 `problem-centered-component-in-context-sequence` 的职责一致，已将循环检查步骤补入该Skill；`problem-centered-whole-task-design`负责整体任务规格及策略边界。现阶段没有证据要求新增第7章专属Skill。由于2012第7章正文未取得，仍不得把该章标记为原著覆盖完成。
 
 **边界结论：**第6章潜在缺漏仍悬而未决；第7章现有Skill结构经作者其他年份原始文本补强，但目标书正文覆盖状态不变。
+
+
+## 三十七、第8章结构框架与学习者互动边界复核
+
+Merrill & Gilbert 2008作者原始稿支持现有 `structured-peer-interaction` 的四阶段安排：激活阶段分享经验、示范阶段讨论/同伴示范、应用阶段协作解决新问题、整合阶段同伴批评和问题扩展。新增质量边界：避免把轮流汇报/复述信息的peer-telling当作核心互动；同伴批评须提供改进建议；四阶段活动可自然衔接和重叠。
+
+`structural-framework-design` 的结构—指导—教练—反思循环来自Merrill 2009作者章节；不能因2012第8章标题含Structural Frameworks，就将其误标为该章正文证据。
+
+职责判断：结构框架设计与同伴互动设计是不同增强机制，可以互相配合，不构成重复。当前无证据要求新增或合并候选。2012第8章正文未取得，仍待核验其具体方法和章节内部关系。
