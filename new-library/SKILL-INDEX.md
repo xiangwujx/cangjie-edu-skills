@@ -571,3 +571,27 @@ Bloomsbury Academic，英语第三版，2022年；精装ISBN 9781350145542，平
 - 当前状态：`sources/m102-current-status-2026-12-27.md`
 - 最终验收：`sources/m102-final-acceptance-2026-12-27.md`
 
+
+## m103 — Bärbel Inhelder, Hermine Sinclair & Magali Bovet, *Apprentissage et structures de la connaissance* (1974)
+
+**原著语言：法语。** Paris: Presses Universitaires de France, 1974, 356页。英文正式译本为*Learning and the Development of Cognition*，Susan Wedgwood译，Routledge and Kegan Paul, 1974。英文译本只作辅助对照。
+
+**当前状态：内部逻辑验收完成（原文部分可核、全书正文来源受限）。** 已取得Piaget法文序言全文（原版pp.5–11）；未取得三位作者法文正文。新库8项Skill，6项在Piaget序言范围内accepted，2项provisional_source_limited。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | conservation-substructure-diagnosis.md | 守恒判断的论证结构 | accepted（Piaget序言） |
+| 2 | developmental-level-sensitive-intervention.md | 发展水平敏感的干预 | accepted（Piaget序言） |
+| 3 | perturbation-compensation-analysis.md | 扰动与补偿分析 | accepted（Piaget序言） |
+| 4 | logical-mediator-transfer.md | 类包含量化作为逻辑中介 | accepted（Piaget序言） |
+| 5 | verbal-training-effect-analysis.md | 言语训练效果分析 | provisional_source_limited |
+| 6 | acquisition-stability-audit.md | 稳定性、发展偏离与后续生成性 | accepted（Piaget序言） |
+| 7 | discrete-continuous-subsystem-comparison.md | 离散与连续子系统比较 | accepted（Piaget序言） |
+| 8 | developmental-learning-cycle.md | 发展性学习综合闭环 | provisional_source_limited（本库综合） |
+
+- 来源审计：`sources/m103-inhelder-sinclair-bovet-apprentissage-source-audit-2026-12-27.md`
+- 旧Skill审计：`sources/m103-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m103-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m103-current-status-2026-12-27.md`
+- 最终验收：`sources/m103-final-acceptance-2026-12-27.md`
+
