@@ -13,7 +13,6 @@ description: |
   当改革目标宏大但实施路径不清时，基于学校现有条件设计可执行的渐进改进。
 source_chapters:
   - "Chapter 9, Improving the Schools We Have"
-claim_status: provisional_source_limited
 
 # 现有学校的分阶段改进
 
