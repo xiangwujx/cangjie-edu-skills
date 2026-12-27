@@ -29,7 +29,7 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-body-syntonic, cangji
 
 它对抗的是"覆盖式传递"：教师讲、学生听，理解始终停留在不可验证的内心。倒转命题要求把理解变成一个能被别人（和机器）执行的明确对象，含糊不得。
 
-Papert的建构主义（constructionism）受到Piaget建构主义（constructivism）的启发，但二者并非同义：Papert强调学习者通过制作可分享、可反思的公共作品来建构知识。编程可为思维外化提供材料，但是否产生一般认知迁移并无自动保证；Pea与Kurland（1984）的研究对编程迁移的强主张提出了限制。
+Papert的建造主义（constructionism）受到Piaget建构主义（constructivism）的启发，但二者并非同义：Papert强调学习者通过制作可分享、可反思的作品来建构知识。编程可为思维外化提供材料，但是否产生一般认知迁移并无自动保证；Pea与Kurland（1984）的研究对编程迁移的强主张提出了限制。
 
 ---
 
@@ -45,7 +45,7 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
 
 ### 案例 2：本Skill构造的家长编程课审查示例（非原著实录）
 - **问题**：孩子上的编程课究竟是微世界还是伪装的 CAI？
-- **方法论的使用**：检查"是孩子教机器还是机器教孩子"——前者是微世界，后者是 CAI 借尸还魂。
+- **方法论的使用**：检查学习者是否真正提出问题、编写或修改规则、运行测试并解释作品；单纯使用编程语言不自动构成微世界，使用CAI也不自动意味着没有主动思考。
 - **结论**：判断编程课时，应检查学习者是否拥有提出问题、设计规则、测试与修改作品的真实机会；“孩子教计算机/计算机教孩子”是分析方向，不是唯一评价标准。
 - **结果**：提供一个初步审查问题；还需结合课程任务、学生作品、教师支持和学习证据判断。
 
@@ -106,7 +106,7 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
 
 ### 理论局限与待核问题（评析者判断）
 
-- 迁移承诺的证据薄弱，元分析表明效果依赖教学法与环境。
+- 编程学习是否产生一般认知迁移，不能由编程成绩或作品本身推出；Pea与Kurland（1984）的批判性综述指出，迁移主张须结合学习者发展、教学情境和任务背景检验。
 - 生成式AI改变了儿童与计算机交互的方式，但不能据此断言编程已失去教育价值或不再是思维外化的有效载体；应重新比较编程、提示设计、验证、修改和作品建构等不同活动的学习作用。
 
 ### 容易混淆的邻近方法论
@@ -121,6 +121,12 @@ Papert的建构主义（constructionism）受到Piaget建构主义（constructiv
 - composes-with: `cangjie-m157-debugging-culture`（外化后的错误诊断）
 - composes-with: `cangjie-m157-body-syntonic`（为抽象概念造可外化的具身对象）
 - audited-by: `cangjie-m157-powerful-ideas-audit`（审计外化活动携带的观念）
+
+## 外部研究参照
+
+- Pea, R. D., & Kurland, D. M. (1984). On the cognitive effects of learning computer programming. *New Ideas in Psychology, 2*(2), 137–168. https://doi.org/10.1016/0732-118X(84)90018-7
+
+该文是对“学习编程会自动促进一般高阶思维”这一强主张的批判性综述，不应表述为证明编程学习绝无迁移。
 
 ## 审计信息
 
