@@ -650,3 +650,30 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m106-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m106-current-status-2026-12-27.md
 - 最终验收：sources/m106-final-acceptance-2026-12-27.md
+
+
+## m107 — Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning* (1995)
+
+**当前状态：内部逻辑验收完成（来源受限）。** 新库建立12项Skill，全部通过结构、内部逻辑、职责边界和交接审查；全部保持provisional_source_limited。已核出版社书目、完整目录、作者序言及第1章开头部分；第1章其余部分和第2–10章连续正文未取得，不宣称全书原文蒸馏完成。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | knowledge-genealogy-audit.md | 知识谱系审查 | provisional_source_limited |
+| 2 | viability-assessment.md | 生存力评估 | provisional_source_limited |
+| 3 | assimilation-accommodation-analysis.md | 同化—顺应分析 | provisional_source_limited |
+| 4 | learner-thinking-inference.md | 学习者思维推断 | provisional_source_limited |
+| 5 | meaning-construction-communication.md | 意义建构与沟通核验 | provisional_source_limited |
+| 6 | operational-concept-analysis.md | 操作性概念分析 | provisional_source_limited |
+| 7 | reflective-abstraction-analysis.md | 反思性抽象分析 | provisional_source_limited |
+| 8 | feedback-learning-loop.md | 反馈学习循环 | provisional_source_limited |
+| 9 | unit-plurality-number-construction.md | 单位—复数—数概念建构 | provisional_source_limited |
+| 10 | conceptual-construction-teaching-design.md | 概念建构教学设计 | provisional_source_limited |
+| 11 | orienting-material-design.md | 定向材料设计 | provisional_source_limited |
+| 12 | reflection-facilitation.md | 反思促进 | provisional_source_limited |
+
+- 来源审计：sources/m107-radical-constructivism-source-audit-2026-12-27.md
+- 旧候选审计：sources/m107-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m107-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m107-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m107-current-status-2026-12-27.md
+- 最终验收：sources/m107-final-acceptance-2026-12-27.md
