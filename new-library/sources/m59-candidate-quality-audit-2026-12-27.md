@@ -367,3 +367,14 @@ Merrill 2002年作者原文已明确区分理论共同性与实证支持：该�
 ## 二十八、第22章不依据标题臆造研究方法
 
 目录仅确认第22章标题“First Principles of Instruction and the Future”。正文未取得。不得仅凭章节标题生成“未来研究Skill”“理论演进Skill”或研究议程检查表。只有正文显示存在可迁移、可执行的研究设计/理论检验程序时才考虑新增；若只是展望、讨论和研究建议，则保留为理论背景，不强行蒸馏。
+
+
+## 二十九、第2章新片段对候选职责的交叉检查
+
+本轮取得作者提供内容的2012年iBook片段（非连续全章），印刷p.39和p.50可读。
+
+- p.39支持：指导将一般信息与具体应用/先前知识结构连接；多媒体应落实教学事件；Level 2在信息+示范上增加具体问题应用。对照 `demonstration-outcome-alignment`、`multimedia-instructional-fit`、`application-feedback-coaching-fade` 时，只作交叉证据，不据一页替代其原始论文来源。
+- p.50支持：急救开场情境意在唤起相关经验与心智模型。与 `prior-experience-activation` 一致，但案例不构成普遍的开场模拟要求。
+- §2.5目录标题“Evaluating Complex Problem Solving”与 `complex-task-performance-scaling-assessment` 主题相关；但第2章正文未取得，尚不能判定现有Skill覆盖作者在本章的完整评价框架。
+
+本PDF首页明确说明内容/图表由Merrill提供，页脚标注©2012 Wiley；但文档本身是学生项目的iBook展示材料，故证据范围严格限于明确可读的摘录页和目录截图，不得称为2012年目标书完整章节。
