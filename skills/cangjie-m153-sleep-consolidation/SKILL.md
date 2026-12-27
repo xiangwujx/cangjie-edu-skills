@@ -4,7 +4,7 @@ description: |
   当你靠熬夜突击学习却第二天全忘、纠结"再学一小时还是睡觉"，或想让白天所学真正沉淀为长期记忆时使用。语言信号：「熬夜突击」「学了就忘」「睡一觉是不是就忘了」「要不要通宵」「睡前回顾」。适用于备考作息安排、技能巩固、知识归档、反驳"熬夜=努力"；不适用于以熬夜换取临时一次性应试的短时策略（本 skill 反对该做法）。英文触发：sleep consolidation / memory consolidation / hippocampus / sleep on it / don't cram。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第2章（睡眠与专注/发散模式相关论述，索引页码32、34、39、44—46）；第3章「Learning Is Creating」p. 45「The Importance of Sleep in Learning」为主要出处；第10—11章为记忆策略背景。
+source_chapter: 第3章「Learning Is Creating」（pp. 29–50；睡眠相关论述见索引页码32、34、39、44—46，其中p. 45小节为「The Importance of Sleep in Learning」）；第10—11章为记忆策略背景。
 tags: [sleep, memory-consolidation, hippocampus, sleep-on-it, retention]
 related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m153-procrastination-four-buttons, cangjie-m153-illusion-of-competence]
 ---
@@ -19,7 +19,7 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 > 睡眠与学习后的记忆加工有关；本Skill将睡眠安排纳入学习计划，但不把前言作者的论述冒充为Oakley正文的直接引文。【本Skill概括】
 
-— 原著定位：Chapter 3, p. 45「The Importance of Sleep in Learning」；Chapter 2相关段落涉及专注/发散模式与睡眠，具体页码索引为pp. 32、34、39、44–46。Sejnowski前言pp. xv–xvi另有睡后洞见说明，但须与Oakley正文区分。当前依据可检索英文文本镜像定位，仍应在正式原著印本/授权电子版上复核页码；本句为概括，不作逐字引文。
+— 原著定位：Chapter 3, pp. 29–50，睡眠相关段落的索引页码为pp. 32、34、39、44–46，其中p. 45为「The Importance of Sleep in Learning」。Sejnowski前言pp. xv–xvi另有睡后洞见说明，但须与Oakley正文区分。当前依据可检索英文文本镜像定位，仍应在正式原著印本/授权电子版上复核页码；本句为概括，不作逐字引文。
 
 ---
 
