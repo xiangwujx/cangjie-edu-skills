@@ -3,6 +3,7 @@ name: kohlberg-tragedy-justice-limits-analysis
 source_book: Lawrence Kohlberg, The Philosophy of Moral Development: Moral Stages and the Idea of Justice (1981)
 source_chapter: Chapter 10, Moral Development and the Theory of Tragedy, pp. 373–399
 chapter_date_in_author_preface: 1973
+related_1973_publication: "Moral Psychology and the Study of Tragedy", in Directions in Literary Criticism: Contemporary Approaches to Literature (1973)
 status: provisional_source_limited
 acceptance_scope: internal_design_review_only
 source_coverage: author_preface_summary_plus_bibliographic_and_secondary_evidence
@@ -66,7 +67,7 @@ Kohlberg在1984年对第一卷第十章的回顾中说明，该章运用正义�
 3. **不把人物阶段化**：文学人物不是道德阶段测量对象；除非有独立研究设计，不给人物或读者贴阶段标签。
 4. **不把宗教解释混入文学结论**：关于终极意义、信仰和超越性回应的分析，与第9章宗教思考候选Skill区分。
 5. **不把审美感受等同于道德判断**：同情、震撼和悲伤可构成阅读经验，但不自动构成正义论证。
-6. **文本限制**：当前依据包括Kohlberg本人1984年对第十章的回顾、1981年目录页码及部分二手书目引用；1981年章节连续正文尚未取得，1973年相关文本的独立出版形态亦未确认。因此本文件保持provisional_source_limited，不标记accepted。
+6. **文本限制**：当前依据包括Kohlberg本人1984年对第十章的回顾、1981年目录页码，以及作者书目所列1973年书章“Moral Psychology and the Study of Tragedy”（收入*Directions in Literary Criticism: Contemporary Approaches to Literature*）。该1973年文本与1981年第10章题名不同，尚未取得连续正文或逐页校勘，不能断言两者为同一文本或确定修订关系。因此本文件保持provisional_source_limited，不标记accepted。
 
 ## 职责交接
 
