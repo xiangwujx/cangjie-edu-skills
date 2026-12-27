@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 相关认知失衡与真实对峙设计
@@ -49,3 +52,12 @@ Giordan指出，概念转变需要相关的认知失衡，以及多个相互印�
 
 ## 验收
 Giordan作者官网论文第3.2–3.4节直接支持相关失衡、多源证据和三类真实对峙；内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 区分相关概念失衡与泛化的认知冲突；冲突强度不作为学习效果指标。
+- [ ] 准确区分学习者—现实、学习者—同伴、学习者—信息三类真实对峙。
+- [ ] 多源证据需与学习者参照框架相关，避免单一反例和强迫接受。
+- [ ] 纳入可操作的符号、图示或模型支持概念关系重组。
+- [ ] 明确防止羞辱、焦虑升级和缺少必要知识导致的无效对峙。
+- [ ] 执行步骤属于本库操作化，不归为作者固定流程。
