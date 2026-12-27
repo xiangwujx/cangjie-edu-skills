@@ -2,8 +2,8 @@
 name: cangjie-m85-plus-one-dialogue
 description: |
   当你想说服别人、推动对方道德认知升级，却发现"讲太深听不懂、讲太浅没触动"时，用"只高一级"的论证去撬动对方，而非灌输最高道理。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
-source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 本书卷一目录未列出“+1讨论规则”专章；主要原始依据应为 Blatt & Kohlberg (1975), “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment”，以及柯尔伯格后续德育论述。
+source_book: Moshe M. Blatt & Lawrence Kohlberg, “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment” (Journal of Moral Education, 4(2), 1975, pp. 129–161)
+source_chapter: 期刊论文原始研究；m85《道德教育的哲学》卷一目录未列出“+1讨论规则”专章。
 tags: [plus-one, dialogue, scaffolding, moral-education, persuasion]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview, cangjie-m85-just-community]
 ---
@@ -36,9 +36,9 @@ Blatt 与 Kohlberg 1975 年的课堂道德讨论研究是本 Skill 的主要原�
 - **结论**：讨论高一阶段的论证即可激发跃迁——讨论是发展的助产士。
 - **结果**：形成"讨论式德育"的操作核心，成为 +1 规则的实验支持。
 
-### 案例 2：亲子沟通中的分层论证（蒸馏者迁移应用）
+### 案例 2：亲子沟通中的分层论证（蒸馏者迁移应用，非原始实验案例）
 - **问题**：孩子犯错时，家长讲大道理无效。
-- **方法论的使用**：先判断孩子阶段，再用高一级的论证对话，跳过两阶的说教不用。
+- **方法论的使用**：先判断孩子阶段，再用高一级的论证对话，避免跨度过大的说教；具体跨度应根据对方理解和讨论反馈调整。
 - **结论**：最优说服跨度是"对方上一阶段"。
 - **结果**：家长与教师可用的一套"沟通阶梯"，把抽象的阶段论落成日常对话。
 
