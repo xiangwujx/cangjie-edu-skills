@@ -1438,3 +1438,16 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 该入口是合法电子馆藏获取路径，但不等于已取得全文。若某个可访问图书馆持有该电子书，仍需按该馆借阅资格、并发许可和DRM规则登录借阅；不能把OverDrive书目页计为原著正文。可复核入口：https://www.overdrive.com/media/1093929/first-principles-of-instruction。
 
 **审计结论：**纸本馆际借阅（CiNii所列日本大学馆藏）与OverDrive/Libby数字馆藏检索，构成两条合法获取路径。当前两者均未实际取得可读正文；第6章及第12–22章、附录的2012原文覆盖状态不变。
+
+
+## 4BN. 第20–22章证据层级与附录边界再核验（2026-12-27）
+
+本轮直接重读Merrill (2007) *First Principles of Instruction: A Synthesis* 作者原文（Reiser & Dempsey编，正式页码pp.62–71）。其摘要说明：作者汇集其他研究者提出的处方性原则，并指出被纳入的各项原则，其来源文本中描述了经验研究支持；正文也明确鼓励读者回到每项原则的原始来源研究。由此可将其作为第20章“间接支持”方向的作者原始交叉证据，但不能将它等同于对五项原则整体的直接因果检验。
+
+本轮同时重读Frick et al. (2010)同行评审论文 *Improving course evaluations to improve instruction and complex learning in higher education*（*Educational Technology Research and Development*, 58, 115–136, DOI: 10.1007/s11423-009-9131-z）。该研究以TALQ测量学生对课程中五项原则及学术学习时间的体验，并将其与教师独立评定的课程目标掌握程度关联；样本为12门课程、464名学生。研究属于观察性关联证据，不能据此断言五项原则整体具有因果效应；TALQ也应归属Frick等人的测量工具，而非Merrill原创量表。
+
+Gardner (2011)博士论文的USU机构记录和摘要确认：研究将学生随机分配至采用First Principles的网络模块或传统网络模块，属于探索性随机分配研究；摘要报告组内前后测变化和部分显著性结果。该论文不是同行评审期刊论文，且摘要中的组内变化不能替代组间因果效应检验。既有详细审计已记录其样本和组间比较限制；在2012年第21章正文取得前，以上研究仅作外部证据线索，不能当作该章完整研究清单。
+
+第22章正文仍未取得；不从“Future”标题推断未来议程或新增Skill。附录 *Adding Assessment Capabilities to PowerPoint* 仍只有目录标题与索引词项，不能推断其具体技术实现。第20–22章和附录的目标书正文覆盖状态均不变。
+
+来源：Merrill (2007), *First Principles of Instruction: A Synthesis*, pp.62–71；Frick et al. (2010), DOI: 10.1007/s11423-009-9131-z；Gardner, J. L. (2011), *Testing the Efficacy of Merrill’s First Principles of Instruction in Improving Student Performance in Introductory Biology Courses*, Utah State University dissertation, https://digitalcommons.usu.edu/etd/885/。
