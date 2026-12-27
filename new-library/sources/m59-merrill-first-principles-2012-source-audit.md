@@ -279,7 +279,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 
 对Merrill 2007b *A Task-Centered Instructional Strategy* 逐页复核后，关键方法内容可定位如下（均为期刊正式页码，而非PDF页序）：
 - pp.9–10：完整真实任务规格，包含输入、目标产物/活动、解决过程、真实情境和可接受表现标准。
-- pp.10–11：任务递进规则；每个任务是完整worked example/portrayal，任务同类但尽可能呈现现实差异；全序列覆盖最终任务所需成分；复杂任务可采用两阶段递进。
+- pp.7–9：任务递进规则；每个任务是完整worked example/portrayal，任务同类但尽可能呈现现实差异；全序列覆盖最终任务所需成分；复杂任务可采用两阶段递进，并列出任务序列设计步骤。
 - pp.12–14：信息与具体表征区分、五类学习结果、整体任务知识对象、子任务产物、定义属性、排序属性、步骤和执行表征。
 - p.15：四种教学策略形式（presentation/tell、demonstration/show、recall/ask、application/do）及其与五类成分知识的映射表。
 - pp.16–18：整体任务中心教学序列；先展示最简单但完整的整体任务，再呈现/示范成分，在后续整体任务中逐步应用，并按需补充新成分的Tell/Show。
