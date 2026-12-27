@@ -4,7 +4,7 @@ description: |
   当学生练了很多却没进步、你给了大量反馈却只是分数和"不错/不行"，或想让练习与反馈真正提升学习质量时使用。语言信号：「题海战术没用」「批改了还是错」「练习要对靶」「反馈要给信息」「怎么给有效反馈」。适用于作业批改、练习设计、考核反馈、教练指导、绩效点评；不适用于高风险考核中需先稳情绪的场合。英文触发：targeted practice / effective feedback / feedback intervention / deliberate practice / gap information。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第五章（原理五）；第二节原理五分条；第五节论点五／核心概念表「目标导向练习」「针对性反馈」；第四节五步流程④练馈；第六节具名对手（Roediger检索练习）；第七节「对靶练馈」模型
+source_chapter: 第五章（原理五；章首页121，正文121—152）；第二节原理五分条；第五节论点五／核心概念表「目标导向练习」「针对性反馈」；第四节五步流程④练馈；第六节Roediger对读；第七节「对靶练馈」模型（蒸馏材料）
 tags: [practice, feedback, retrieval-practice, gap-feedback, deliberate-practice]
 related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-mapping, cangjie-m154-self-regulated-handover, cangjie-m154-motivation-three-plug]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 > 「目标导向的练习加上针对性反馈才能提升学习质量——练习不是重复而是朝向明确目标的演练，反馈不是分数而是缩小当前水平与目标水平差距的信息。」【转述·推断】
 
-— 据解析文本「第二节 原理五」与「第五节 论点五」【转述·推断】，锚点：第五章、核心概念表「目标导向练习／针对性反馈」、第四节五步④练馈、第六节Roediger具名对手、第七节对靶练馈
+— 原著定位：Introduction, p. 5（原理五总述）；Chapter 5, pp. 121–152。引号内为本Skill的综合转述，不是原著逐字引文；检索练习等外部研究须与原著论述分开标注。
 
 ---
 
