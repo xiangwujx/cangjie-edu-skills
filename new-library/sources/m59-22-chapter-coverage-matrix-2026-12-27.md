@@ -59,3 +59,14 @@ Current direct target-book coverage:
 - No 2012 Chapters 3–22 continuous body text has been obtained.
 - Chapters 5, 6, 12, 13, 17, 18 and 19 are explicit coverage gaps; Chapters 3, 4, 7–11, 14–16, 20–22 remain unverified against their 2012 chapter bodies.
 - m59 is not complete and must not be followed by m60 until source coverage and candidate acceptance are complete.
+
+
+## Bibliographic and access records used
+
+- Wiley official product record, ISBN 9780470900406, 2012, 528 pages; exposes Table of Contents, Index and Chapter 1 excerpt: https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406
+- Google Books 2012 record, ISBN 9780470900406; current accessible record indicates no ebook/preview pages for the volume: https://books.google.com/books?id=6PQBV4LUMF0C
+- Merrill-provided iBook project PDF, containing Chapter 2 concept diagram and discontinuous printed pages 39 and 50: https://cehs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf
+- CiNii Books record, NCID BB26893809, lists Tokai University Central Library and Ritsumeikan University Main Library: https://ci.nii.ac.jp/ncid/BB26893809
+- Secondary chapter-level review (used only to locate chapter responsibilities, not as a substitute for 2012 body text): Necip Serdar Sever, 2014, *Contemporary Educational Technology*, 5(4), pp.341–344.
+
+The page-count difference between Wiley's 528 pages and CiNii's xxii, 494 p. is not pursued further at this stage: both records point to the same ISBN, and no evidence currently shows a difference in chapter content or structure.
