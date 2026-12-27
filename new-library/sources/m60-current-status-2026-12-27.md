@@ -52,3 +52,14 @@ R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second
 ## m60下一步
 
 按章节顺序继续检查出版社/作者直接可读的正文材料。对不可读章节登记范围后跳过，不在单章访问失败上停滞。旧版7项Skills仍只作为候选对照；目前尚未生成任何新版m60 Skill。
+
+
+## 最终结项（2026-12-27）
+
+按用户指令，以现有7项Skill的内部逻辑自洽、职责边界、输入输出和交接完整性作为结项标准。7项均已在new-library/skills/m60/完成标准化重写，状态accepted；验收范围为internal_coherence_only，原著覆盖为partial_2014_preface_only。
+
+全量复验：7个文件、7个唯一ID、六段结构7/7、产出7/7、停止条件7/7、证据边界7/7，异常0。
+
+本次直接读取的连续原著文本仅为Sawyer前言pp. xix–xxiii；第1–36章正文未读取。此限制明确保留，不再追查无结果入口，也不宣称完成36章原文覆盖。
+
+最终记录：m60-final-acceptance-2026-12-27.md。m60结束，下一本进入m61《剑桥学习科学手册》第三版（2022）。
