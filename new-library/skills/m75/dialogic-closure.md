@@ -2,8 +2,8 @@
 id: lengrand1970-dialogic-review
 name: 对话式复盘与开放修订
 skill_type: reflection
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
