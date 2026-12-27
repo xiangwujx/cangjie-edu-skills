@@ -401,3 +401,24 @@ Merrill 2002年作者原文已明确区分理论共同性与实证支持：该�
 作者2009年E3原始论文可以交叉核验五类成分知识、Tell/Show/Ask/Do事件、示范与应用量规及原则说明；Merrill 2007b任务中心论文和2006年复杂任务研究可以交叉核验整体任务及复杂任务相关方法。但这些是不同年份独立文本，不得因主题对应就把候选Skill标记为已覆盖2012年章节。
 
 因此，`component-knowledge-skill-analysis`与`tell-show-ask-do-instructional-interactions`继续保持 `source_chapters: []`；第5章关联候选也不因2009年论文证据而提前填写2012章号；第6章具体方法边界待正文取得后判断。
+
+
+
+## 三十二、五类成分知识与四种互动事件的实质性纠错
+
+本轮按Merrill作者2009年原始论文Table 6、Table 7和Figure 1逐项复核。发现原有候选在两个位置存在过度映射：
+1. 将parts-of的部件位置表征直接扩展为标准Show/Do事件；
+2. 将information-about的具体实例识别自行加入标准Show/Do策略。
+
+现已修订：
+- `demonstration-outcome-alignment`：information-about不再预设实例Show；parts-of按Tell/Ask处理，位置图示仅可作为辅助表征并标为操作化扩展。
+- `application-feedback-coaching-fade`：information-about与parts-of不再强制配置独立Do；Do集中对应kinds-of、how-to、what-happens和整体任务。
+- `tell-show-ask-do-instructional-interactions`：映射表按Table 7重写，不要求每类成分填满四种事件；强调课程层面可能同时出现四类事件，但单项成分应按类型选用。
+- `component-knowledge-skill-analysis`：明确区分整体任务成分分析与五类学习结果分类两条分析轴。
+
+**边界澄清：**Table 6将parts-of的“部件相对整体的位置”列为具体表征，但Table 7没有为parts-of列出独立Show/Do。保留这两项原文，不擅自消除其表面张力；按“内容表征”与“教学事件”两个层次解释。Table 7脚注称其策略表改编自Merrill 1999、2001年材料，不归为2009年首次原创。
+
+**方法论交叉审计：**调用并实际应用m58《教育过程》的两个相关Skill：
+- “学科结构导向的评价与考试设计”：要求评价分类和策略选择与目标内容结构一致，避免只因工具形式而误判质量；
+- “课程试行、研究与迭代修订”：把候选方法视为可检验假设，依据原始证据修订，并保留不确定性。
+它们作为审计方法使用，不替代Merrill原著证据。
