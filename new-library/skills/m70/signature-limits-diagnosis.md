@@ -3,7 +3,7 @@ id: spelke-signature-limits-analysis
 name: 核心知识系统标志性限制分析
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
-source_coverage: full_2007_article_plus_2022_abstracts
+source_coverage: partial_2007_article_plus_2022_abstracts
 method_provenance: concept_operationalization
 reviewed_on: 2026-12-27
 ---
