@@ -2,7 +2,8 @@
 name: cangjie-m153-sleep-consolidation
 description: |
   当你靠熬夜突击学习却第二天全忘、纠结"再学一小时还是睡觉"，或想让白天所学真正沉淀为长期记忆时使用。语言信号：「熬夜突击」「学了就忘」「睡一觉是不是就忘了」「要不要通宵」「睡前回顾」。适用于备考作息安排、技能巩固、知识归档、反驳"熬夜=努力"；不适用于以熬夜换取临时一次性应试的短时策略（本 skill 反对该做法）。英文触发：sleep consolidation / memory consolidation / hippocampus / sleep on it / don't cram。
-source_book: 《学习之道》 芭芭拉·奥克利
+source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
+source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第10—11章「记忆力」；2.2理论革新「为睡觉正名」；九.1「睡眠记账制」；七.1论点七；8.2时代边界
 tags: [sleep, memory-consolidation, hippocampus, sleep-on-it, retention]
 related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m153-procrastination-four-buttons, cangjie-m153-illusion-of-competence]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 # 睡眠巩固：熬夜不是加练，是赖账
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
 > 「睡觉是大脑免费的学习软件。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**作者的个人经历、原著举例、相关研究与本Skill构造的练习示例必须分别标明。方法归纳、流行学习技巧与原著的具体论证不能混写；若案例来自解析文本而非原著，须明确标出。
 
 ### 案例 1：为睡觉正名——海马体夜间归档（2.2理论革新）
 - **问题**：学习者把睡眠视为学习的对立面，靠熬夜挤时间。
@@ -92,13 +97,13 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 - 慢性失眠或睡眠障碍者——须先解决睡眠本身问题。
 - 把"多睡"当作逃避学习的借口时——睡眠是归档，不是替代学习。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 熬夜突击——违背海马体夜间归档机制，得不偿失。
 - 把睡眠当浪费——勤奋错觉让人用时间消耗战取代顺应节律。
 - 卡壳休息时刷短视频——看似放松，实则劫持默认模式网络的整合资源（8.2补充）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - "免费学习软件"弱化了睡眠质量差异与个体差异，不是对学习时间的全额抵扣（8.3）。
 - 成书于2014年，未预见算法流成为睡眠与发散的最大劫持者。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第10—11章、2.2睡眠正名、九.1睡眠记账制、七.1论点七、7.2短句、8.2时代边界多处佐证）／V2 ✓（可外推到备考作息、技能巩固、知识归档等书中未逐一展开的场景）／V3 ✓（"熬夜是赖账非加练""睡眠是免费学习软件"为反直觉判据）
-- **来源文件**：芭芭拉·奥克利《学习之道》.md
+- **验收状态**：V1 部分核对（已核对2014年英文原著书目信息、2016年中文译本目录及可查原著节选；当前尚未取得可逐页复核的完整英文原著/LY.md，具体引文与页码仍待核）；V2 未独立测试（尚无真实学习任务输入、执行记录和延迟测验）；V3 未系统检验（尚未完成反例、个体差异与失效条件测试）。
+- **原著底本**：Barbara A. Oakley, *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*, Tarcher/Penguin, 2014.
+- **中文版本**：《学习之道》，机械工业出版社，2016，教育无边界字幕组译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；中文译本章节与原著英文版的逐页对应仍待核。
 - **蒸馏时间**：2026-12-18
