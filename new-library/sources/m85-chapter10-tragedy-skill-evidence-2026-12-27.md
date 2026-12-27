@@ -4,7 +4,7 @@
 
 Lawrence Kohlberg, “Moral Development and the Theory of Tragedy,” *The Philosophy of Moral Development: Moral Stages and the Idea of Justice* (1981), Chapter 10, pp. 373–399。
 
-Kohlberg在1984年卷首将该章的写作年份标为1973。当前尚未确认该文1973年是否另有正式独立出版版本，不据此臆造期刊或会议出版信息。
+Kohlberg在1984年卷首将该章的写作年份标为1973。更重要的是，Kohlberg本人1984年卷末著作目录明确列出1973年正式书章“Moral Psychology and the Study of Tragedy”，收入S. Weintraub与P. Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*（University Park: Pennsylvania State University Press, 1973）。1975年《Current Bibliography》亦独立收录该书章条目。由此可确认1973年正式出版文本存在；但尚未取得该章连续正文、页码，也未与1981年第10章逐页比对。
 
 ## 已核验的直接作者证据
 
@@ -22,7 +22,7 @@ Kohlberg在1984年对第一卷第十章的回顾中明确说明：
 1. 1981年卷集目录确认第十章正式题名。
 2. 目录PDF确认第十章起始页373；书目和后续文献普遍记录页码373–399。
 3. Kohlberg 1984年卷首将该章标为1973年写作。
-4. 当前没有确认1973年另行出版的独立期刊版本或会议论文集版本。
+4. 已确认1973年正式出版书章“Moral Psychology and the Study of Tragedy”；其具体页码与正文尚未取得。1981年第10章与1973年书章题名不同，文本关系未核定。
 
 ## 方法单元判定
 
@@ -38,7 +38,7 @@ Kohlberg在1984年对第一卷第十章的回顾中明确说明：
 - 不把文学人物当作真实个体进行道德阶段诊断。
 - 不把审美震撼等同于道德认识提升。
 - 不将第9章宗教思考或第七阶段假设混入本Skill。
-- 1973年独立出版版本尚未确认。
+- 1973年正式书章已确认；但页码、连续正文及其与1981年章节的文本关系尚未核定。
 
 ## 当前来源覆盖与结论
 
@@ -65,3 +65,12 @@ source_coverage：author_preface_summary_plus_bibliographic_and_secondary_eviden
 来源入口：
 - Kohlberg 1984年卷二作者书目：https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html
 - 1973年文集书目记录：https://research.hrc.utexas.edu/JamesJoyceChecklist/browse_results.cfm?author=127643 （仅为同一文集出版信息的旁证，非Kohlberg篇目本身）
+
+
+## 1973年出版文本核验（本轮补充）
+
+Kohlberg 1984年卷末本人著作目录（pp.712–713）明确列出“Moral Psychology and the Study of Tragedy”，收入S. Weintraub与P. Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*，Pennsylvania State University Press，1973。1975年 *Current Bibliography* 的当年书目也收录该条目，并进一步标明该文集为向W. Sams致敬的Festschrift。两项书目证据相互独立，足以确认1973年书章正式出版。当前未取得书章连续正文及页码，故不能据此认定它与1981年“Moral Development and the Theory of Tragedy”完全同文或存在何种修订关系。
+
+来源：
+- Kohlberg, *The Psychology of Moral Development* (1984), “Bibliography of Writings by Lawrence Kohlberg,” pp.712–713：https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html
+- *Current Bibliography*, 1975, p. approx. 7 of PDF / bibliography entry：https://dostoevsky.org/wp-content/uploads/2020/09/Bulletin-1975-No.5.pdf
