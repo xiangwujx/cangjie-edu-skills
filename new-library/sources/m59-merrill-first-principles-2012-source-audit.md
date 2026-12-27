@@ -663,3 +663,23 @@ Selected pages/Contents中出现下列具体标题或词项：
 来源：
 - Frick et al. (2010), DOI: <https://doi.org/10.1007/978-1-4419-1516-0_5>
 - 可读文本：<https://www.academia.edu/48301926/Theory_Based_Evaluation_of_Instruction_Implications_for_Improving_Student_Learning_Achievement_in_Postsecondary_Education>
+
+
+## 4AA. Merrill本人2009年章节中的教学策略Level 0–3：与编辑前言及TALQ区分
+
+逐页复核2009年作者原始章节 *First Principles of Instruction* 后，确认作者本人第21页起的“Instructional Strategy Scaling”提出以下四级策略递进：
+
+- **Level 0**：信息呈现（information-only），可附带或不附带回忆问题。
+- **Level 1**：在信息呈现基础上加入与内容类型一致的示范（consistent demonstration）。
+- **Level 2**：在Level 1基础上加入与内容类型一致的应用、纠正性反馈，以及逐步撤除的教练支持。
+- **Level 3**：采用任务中心策略，把示范和应用嵌入由简单到复杂的整体任务递进。
+
+作者将“每增加一项策略，复杂真实任务表现逐步提高”明确写作hypothesis；2009年章节没有把该层级包装成已验证的标准化测量量表。激活与整合仍是五项首要教学原则中的独立原则，可增强教学，但不属于上述Level 0–3的数字递进层级。
+
+### 三种易混淆对象的区分
+
+1. **Merrill Levels of Instructional Strategy**：作者提出的0–3教学策略递进模型；2006年另有同名论文 *Levels of Instructional Strategy*，全文仍待取得。
+2. **Merrill 2009 E3 Course Evaluation Rubric**：作者的课程诊断工具，按组件技能逐项审查Tell/Show/Ask/Do、示范、应用、反馈、指导、教练、结构、同伴互动和整体任务；另有作者声明未检验的0–10加权计分建议。
+3. **Frick et al. (2010) TALQ**：由Frick等人开发的学生课程评价问卷，测量ALT、学习进步、真实任务、激活、示范、应用、整合、满意度等学生自评构念；它不是Merrill的量表，也不是Merrill原创Skill。
+
+本轮已将Level 0–3作为E3课程审查中的**描述性诊断启发式**加入候选Skill，未将其单独新增为正式Skill。最终是否独立成项，需取得2012年第2、5、6章正文后决定。
