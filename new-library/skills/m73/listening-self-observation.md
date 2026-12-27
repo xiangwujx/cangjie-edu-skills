@@ -2,8 +2,8 @@
 id: sato2000-listening-self-observation
 name: 倾听行为自我观察日志
 skill_type: reflection
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
