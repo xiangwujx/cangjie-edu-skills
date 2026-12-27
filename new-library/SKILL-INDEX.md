@@ -761,3 +761,25 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m110-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m110-current-status-2026-12-27.md
 - 阶段验收：sources/m110-final-acceptance-2026-12-27.md
+
+
+## m111 — David Bessis, *Mathematica : une aventure au cœur de nous-mêmes* (2022)
+
+**当前状态：来源受限；7项Skill覆盖法语原著目录及专业书评可核内容。** 法语原著版本和20章目录已确认；APMEP书评提供第9、11、12、13章的引述/转述；未取得完整法语正文，不宣称全文核验完成。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [perceptual-approach-diagnosis.md](skills/m111/perceptual-approach-diagnosis.md) | 数学学习双路径诊断 |
+| 2 | [mental-image-construction.md](skills/m111/mental-image-construction.md) | 心理图像建构 |
+| 3 | [embodied-practice-design.md](skills/m111/embodied-practice-design.md) | 身心实践式学习 |
+| 4 | [childlike-inquiry-posture.md](skills/m111/childlike-inquiry-posture.md) | 孩童式探问 |
+| 5 | [fear-and-social-inhibition-diagnosis.md](skills/m111/fear-and-social-inhibition-diagnosis.md) | 数学恐惧诊断 |
+| 6 | [intuition-logic-system3-bridge.md](skills/m111/intuition-logic-system3-bridge.md) | 系统3：直觉与逻辑连接 |
+| 7 | [mathematical-language-trap-diagnosis.md](skills/m111/mathematical-language-trap-diagnosis.md) | 数学语言陷阱诊断 |
+
+- 来源审计：sources/m111-mathematica-french-source-audit-2026-12-27.md
+- 旧候选审计：sources/m111-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m111-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m111-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m111-current-status-2026-12-27.md
+- 阶段验收：sources/m111-final-acceptance-2026-12-27.md
