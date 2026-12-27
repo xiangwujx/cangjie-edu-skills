@@ -3,9 +3,11 @@ name: cangjie-m116-process-inquiry-model
 description: 按过程模式的原理审查课程目标模式的局限，并设计重视知识过程与学习经验的课程探究。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
-source_edition: 1996初版；2020第二版
+source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第三编第八章
 source_chapter_status: 目录核验；原文原理、例证与评论待逐段核验
+source_page_anchor_1996: "第八章：p.172；第一至四节：p.173、177、180、186"
+source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: outline-grounded-provisional
 ---
 
