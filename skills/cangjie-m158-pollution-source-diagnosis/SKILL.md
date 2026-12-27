@@ -2,14 +2,14 @@
 name: cangjie-m158-pollution-source-diagnosis
 description: |
   当你面对一个问题（孩子的毛病、团队的低效、自己的坏习惯）想先弄清"它到底怎么来的"，而不是急着修补表面症状时使用。语言信号：「问题到底出在哪」「是天生还是环境害的」「先找原因别急着改」。适用于教育归因、组织诊断、自我反思、干预前的评估；不适用于原因已明确、需要立即处置的紧急情况。英文触发：root-cause diagnosis / nature vs nurture / pollution source / attribution before intervention.
-source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
-source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 原著锚点：Livre I开篇关于自然与社会的基本命题；Livre II—IV对社会关系、依赖与道德形成的展开。内生/外生二分及“污染源诊断”是本Skill的分析模型。
+source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译本：《爱弥儿：论教育》（李平沤译）
+source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
+source_chapter: Livre I开篇关于自然、人的干预与社会条件的基本命题；Livre II—IV对依赖、社会比较与道德形成的展开。内生/外生二分及“污染源诊断”是本Skill的分析模型。
 tags: [diagnosis, attribution, root-cause, environment, intervention]
 related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit, cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop]
 ---
 
-# 污染源诊断：先分内伤还是外感，再谈怎么修
+# 教育问题成因诊断：区分发展条件、他人干预与社会环境
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -31,7 +31,7 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 配套的是"保守干预原则"：在原因不明时，减少不必要且可能有害的干预可以是一项谨慎原则；但若存在安全风险、虐待、疾病或发展障碍，不能以“最小干预”为由延误必要支持。二者合起来构成任何教育/管理干预前的闸门：先归因，再决定动不动、动哪里。
 
-这套诊断可跨场景迁移：育儿、团队管理、个人习惯，乃至社会制度分析。其边界在于——卢梭把"社会"几乎整体视为污染源，这个浪漫主义的预设需要被具体证据检验，不可直接照搬。
+这套诊断可作为育儿、团队管理和个人习惯分析的启发工具。边界在于：卢梭常以自然发展对照社会依赖、比较与虚荣，但不能把他的批判简化为“社会整体都是污染源”；《爱弥儿》第五卷也讨论了进入社会生活的问题。
 
 ---
 
@@ -84,9 +84,9 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 2. **内/外归因**：列出支持"内生（未成熟）"与"外生（环境侵蚀）"的证据各一组。
    - 完成标准：两栏都有具体证据。
    - 判停条件：若证据不足以判断，转"保守干预"，不硬下结论。
-3. **定位污染源**：若判定外生，具体指出是哪个环境信号（评价、奖惩、同伴、媒介）在致病。
+3. **定位可改变条件**：识别哪些环境信号、评价规则、同伴关系或资源安排可能参与形成问题；把“可能因素”与已证实原因分开。
    - 完成标准：指认到一个可干预的具体源头。
-4. **决定动哪里**：内生则安排等待与铺垫；外生则优先移除污染而非加压。
+4. **选择支持方式**：根据证据同时考虑能力支持、教学调整、关系修复与环境改变；不把发展因素等同于“只需等待”，也不把环境因素等同于“只需隔离”。
    - 完成标准：给出"移除/等待"的明确路径，而非笼统"加强教育"。
 5. **归因复核**：实施后再看症状是否随源头改变而改变。
    - 完成标准：能用症状变化验证或修正归因。
@@ -113,7 +113,7 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 ### 容易混淆的邻近方法论
 
-- 与一般"根因分析（RCA）"不同：本 skill 特指"内生/外生"的教育学二分，并默认"减法优先"的处置倾向。
+- 与一般根因分析（RCA）不同：本Skill聚焦教育情境中的发展条件、他人干预与社会环境；这些因素可能交互作用，不构成封闭的内生/外生二分。
 
 ---
 
@@ -126,7 +126,13 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
-- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
+- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/ GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
+- **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
+- **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
+- **五卷结构**：Livre I，婴儿与早期教育；Livre II，儿童期（约2—12岁）；Livre III，力量与实用理性发展（约12—15岁）；Livre IV，理性与情感发展（约15—20岁）；Livre V，苏菲、婚姻与进入社会（约20—25岁）。年龄标示是卢梭文本中的教育分期，不是现代发展诊断标准。
+- **理论归属规则**：消极教育、自然/人/事物三种教育、自然后果与发展阶段来自原著；能力—欲望公式、五步流程、内外归因模型、窗口期闸门、三教育一致性审计、双书签法及现代组织/财务迁移均为蒸馏者建模，不得倒置为卢梭原样提出的技术程序。
+- **文本核验限制**：法文原文与目录有公开数字化入口；本轮完成书目和主要卷次锚点核验，但没有逐页检查所有段落。引用中文译文时须区分译文转述与法文原文直引。
+- **书目核对来源**：法国国家图书馆（BnF）1762年初版记录；UQAM《Émile ou De l'éducation》法文目录与电子版；Flammarion 2009版书目；中文译本图书馆目录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
