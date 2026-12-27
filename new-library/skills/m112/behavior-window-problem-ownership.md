@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_and_model_scope_with_edition_limits
 claim_status: original_book_claims_plus_later_gti_model_material_and_operational_extension
 tags: [gordon, parent-effectiveness-training, communication, family-education]
-related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-active-listening, cangjie-m112-no-lose-conflict-resolution]
+related_skills: [cangjie-m112-active-listening, cangjie-m112-confrontive-i-message, cangjie-m112-no-lose-conflict-resolution]
 ---
 
 # 行为窗口与问题归属：先判断谁受到困扰
@@ -36,12 +36,12 @@ Gordon Training International对模型起源的说明指出，行为窗口用于
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 描述行为，不使用人格标签。
-2. 2. 判断该行为对父母是否造成实际困扰。
-3. 3. 判断孩子是否正在经历自己的困扰。
-4. 4. 判断是否双方都受到影响。
-5. 5. 据问题归属选择倾听、我信息或共同解决。
-6. 6. 对话过程中重新判断窗口是否变化。
+1. 描述行为，不使用人格标签。
+2. 判断该行为对父母是否造成实际困扰。
+3. 判断孩子是否正在经历自己的困扰。
+4. 判断是否双方都受到影响。
+5. 据问题归属选择倾听、我信息或共同解决。
+6. 对话过程中重新判断窗口是否变化。
 
 **完成标准：** 能说明问题归属、沟通策略选择、具体行动和后续检验依据。
 
