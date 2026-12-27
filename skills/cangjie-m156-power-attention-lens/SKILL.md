@@ -2,7 +2,8 @@
 name: cangjie-m156-power-attention-lens
 description: |
   当你想分析"谁真正拥有权威、注意被分给谁、指令—许可—禁止如何运作"，或想理解课堂/组织中的权力如何体现在日常注意分配上时合用。语言信号：「谁说了算」「注意都给谁了」「权力怎么体现」「服从与许可」。适用于课堂权力分析、会议主导权诊断、组织微观政治观察；不适用于需宏观制度分析或纯内容教学的场景。英文触发：power in classrooms / attention allocation / authority / micro-politics / command-obedience.
-source_book: 《课堂生活》 菲利普·W·杰克逊
+source_book: 《课堂生活》 Philip W. Jackson
+source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 权力章；F3权力框架；4.核心概念表·权力；8.认知迁移体系·模型4权力的时间观；8.应用②会议设计
 tags: [power, attention-allocation, authority, micro-politics, classroom-order]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-four-critical-lens]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 # 权力透镜：权力就藏在"注意分配"的日常里
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「权力在课堂的体现是注意分配——谁获得教师的注意？」【转述·推断，8.模型4】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
 ### 案例 1：许可与禁止的微观政治（4.核心概念表·权力章）
 - **问题**：课堂权威如何在微观层面运作？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 - 纯内容教学场景，无权力互动可观察。
 - 无稳定权威结构的临时聚会。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把权力只当职位与规章，忽略日常的注意分配。
 - 把秩序当背景，忽略其被每分钟重新协商。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 权力的抵抗面向缺席（威利斯补充）。
 - 教师中心视角，结构描述多于学生意义建构（梅汉深化）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（权力章、F3、4.核心概念表、8.模型4与应用②多处佐证）／V2 ✓（可外推到会议设计、组织观察等书中明说的迁移场景）／V3 ✓（"权力体现在注意分配而非职位规章"为反直觉判断）
-- **来源文件**：菲利普·W·杰克逊《课堂生活》@.md
+- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
 - **蒸馏时间**：2026-12-18
