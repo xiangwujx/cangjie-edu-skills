@@ -27,8 +27,8 @@ quality_checks:
 
 - Tell（presentation）呈现一般信息；Show（demonstration）呈现具体实例或操作表征；Ask（recall）检查学习者能否回忆信息；Do（application）要求学习者把信息用于具体表征或任务。
 - 先按五类成分知识匹配互动形式：
-  - information-about：Tell描述/关联；Show通常不必单独设置；Ask回忆描述；Do根据描述识别具体实例。
-  - parts-of：Tell部件名称和描述；Show在整体中标出部件位置；Ask回忆名称和描述；Do在给定整体中定位部件。
+  - information-about：Tell呈现事实、关联和限定信息；Ask回忆这些信息；Table 7未列出独立Show或Do事件。
+  - parts-of：Tell呈现部件名称、描述及相对于特定整体的位置；Ask回忆名称和位置；Table 7未列出独立Show或Do事件。Table 6虽将“部件相对整体的位置”列为portrayal内容，但不能据此推导出Table 7没有列出的Show/Do事件。
   - kinds-of：Tell类别定义；Show正例和反例；Ask回忆定义；Do分类新例。
   - how-to：Tell步骤和顺序；Show实际执行程序；Ask回忆步骤；Do独立完成程序。
   - what-happens：Tell过程条件与结果；Show具体过程；Ask回忆条件和结果；Do根据条件预测结果，或根据异常结果找出缺失/错误条件。
@@ -47,22 +47,22 @@ quality_checks:
 
 1. 明确学习者最终需要完成的整体任务及可观察表现。
 2. 将课程内容拆分为必要成分，并归入information-about、parts-of、kinds-of、how-to或what-happens。
-3. 为每个成分建立Tell/Show/Ask/Do映射表，逐项写明一般信息、具体表征、回忆要求和应用要求。
+3. 为每个成分建立策略映射表，按作者Table 7选择适用事件；不要求每类成分都填满四列。
 4. 设计Tell：提供相应定义、名称、位置、步骤、过程条件或结果信息。
-5. 设计Show：按成分类型提供部件定位、类别正反例、程序操作示范或过程表征；information-about只有在需要具体识别实例时才补充Show。
+5. 设计Show：对kinds-of提供正例和反例；对how-to示范程序；对what-happens示范过程。information-about与parts-of不在Table 7中配置独立Show事件；必要图示可作为辅助表征，但需标注为设计者的操作化选择。
 6. 设计Ask：要求学习者回忆对应信息，如定义、部件名称、步骤、条件或结果；记录错误并提供纠正反馈。
-7. 设计Do：要求学习者识别实例、定位部件、分类新例、执行程序或预测/诊断过程结果。
+7. 设计Do：对kinds-of要求分类新例；对how-to要求执行程序；对what-happens要求预测后果或找出缺失/错误条件。整体任务另设置Do，要求学习者整合必要成分完成新任务。
 8. 将组件层Tell/Show/Ask/Do事件嵌入整体任务序列，检查是否在后续任务中要求学习者真正应用。
 9. 对照学习目标检查Ask与Do：若目标是执行任务或解决问题，必须有Do表现证据，不能只用问答测验代替。
 产出：目标—成分—互动事件矩阵、Tell材料、Show示范、Ask回忆检查、Do应用任务、反馈与评价规则。
 
 # B — Boundaries
 
-原著明示：Merrill 2007b任务中心论文将Tell、Show、Ask、Do作为教学策略中的基本互动事件，并将其放在整体任务和成分技能教学之中；2009年E3文章用教学事件摘要与质量量规审查这些事件。2007a综合稿进一步强调，示范和应用必须与五类成分知识的性质相匹配；Merrill 2006的Table 1也明确列出五类知识对应的Tell/Show/Ask/Do形式。
+原著明示：Merrill 2009年E3论文Table 7按五类成分知识分别配置Tell/Show/Ask/Do：information-about与parts-of仅列Tell/Ask；kinds-of列Tell/Ask/Show/Do；how-to列步骤与程序示范/执行；what-happens列条件—结果信息、过程示范、预测后果或诊断条件。该表脚注明确说明策略表改编自Merrill 1999、2001年材料。Merrill 2007b任务中心论文将这些互动事件嵌入整体任务和成分技能教学；2009年E3文章另提供互动事件摘要和质量量规。
 
 操作化扩展：本Skill将作者分散在任务中心策略、E3课程审查和知识成分分类中的互动事件整合成一张设计矩阵。
 
-边界：四类事件不等于固定、机械的线性教学顺序。其具体组合应由目标表现、成分类型、任务复杂度和学习者经验决定。本Skill聚焦互动事件的选择与编排；Show的内容匹配细节由示范Skill处理，Do的练习、反馈和指导渐退由应用Skill处理。2012年目标书第4章Instructional Interaction正文尚未取得，本Skill不能替代该章，也不能声称已复现2012年书中的完整互动分类。
+边界：四类事件不等于固定、机械的线性教学顺序，也不意味着每项成分都必须具备四种事件。作者Table 7明确对information-about与parts-of留空Show/Do；课程整体层面可同时包含四类事件，但必须按各成分目标选择。其具体组合应由目标表现、成分类型、任务复杂度和学习者经验决定。本Skill聚焦互动事件的选择与编排；Show的内容匹配细节由示范Skill处理，Do的练习、反馈和指导渐退由应用Skill处理。2012年目标书第4章Instructional Interaction正文尚未取得，本Skill不能替代该章，也不能声称已复现2012年书中的完整互动分类。
 
 ## 原著依据与证据边界
 
