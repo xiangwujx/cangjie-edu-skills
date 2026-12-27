@@ -668,3 +668,20 @@ Martha C. Nussbaum, *Cultivating Humanity: A Classical Defense of Reform in Libe
 - 交叉审计：sources/m127-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m127-current-status-2026-12-27.md
 - 阶段验收：sources/m127-final-acceptance-2026-12-27.md
+
+
+## m128《孩子是个哲学家》
+
+Piero Ferrucci, *I bambini ci insegnano*（Milano: Mondadori，1997年，约155页）。
+
+- 新库Skill：skills/m128/（10项）。
+- 原著题名直译为“孩子教给我们”；中文书单题名与意大利语原题不同。全书中心视角是成人在亲子关系中学习和改变。
+- 来源状态：provisional_source_limited；作者官方网站提供短篇节选，1999年西班牙语书评报告Truth、Trust、Patience、Will、Love等主题；未取得完整意大利语正文。
+- 旧版七项全部审查；教育者质量法则降为成人自我观察，家庭对话圈和共同学习档案标记为本库工具，缺乏证据的space-guard不再作为作者Skill。
+- 当前验收：现有材料范围内内部重建完成，不宣称全书逐段原文核验。
+- 来源审计：sources/m128-ferrucci-i-bambini-ci-insegnano-source-audit-2026-12-27.md
+- 旧候选审计：sources/m128-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m128-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m128-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m128-current-status-2026-12-27.md
+- 阶段验收：sources/m128-final-acceptance-2026-12-27.md
