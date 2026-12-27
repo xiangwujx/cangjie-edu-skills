@@ -8,7 +8,7 @@ source_chapters:
 claim_status: provisional_source_limited
 source_edition: "Target: 1997 Italian first edition. Only the author's official short excerpt, bibliographic records, and a 1999 review are available; the continuous Italian book text was not obtained. The reported thematic lesson headings are secondary-source information."
 related_skills:
-  - cangjie-m128-study-the-child-as-individual
+  - cangjie-m128-adult-self-observation
   - cangjie-m128-trust-building-in-relationship
   - cangjie-m128-adult-self-observation
 ---
