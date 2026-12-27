@@ -1,7 +1,7 @@
 ---
 name: cangjie-m110-driver-culture-handover
 description: |
-  当学生总是被动听讲、缺乏自主性，或你想把学习的责任从教师移交给学生、教其"学会学习"时使用。语言信号：「怎么让学生主动学」「总是被动听讲」「怎么学会学习」「一放手就学不好」。适用于自主学习设计、翻转课堂、自我学习管理、家庭教育；不适用于零基础阶段（需乘客式脚手架）。英文触发：driver vs passenger culture / self-regulated learning / learn how to learn / autonomy.
+  当学生总是被动听讲、缺乏自主性，或你想把学习的责任从教师移交给学生、教其"学会学习"时使用。语言信号：「怎么让学生主动学」「总是被动听讲」「怎么学会学习」「一放手就学不好」。适用于自主学习设计、翻转课堂、自我学习管理、家庭教育；初学者须保留脚手架并逐步移交责任，不应一次性放手。英文触发：driver vs passenger culture / self-regulated learning / learn how to learn / autonomy.
 source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014 first edition, ISBN 9781118844083). Chinese translation 《为未知而教，为未来而学》（浙江人民出版社，2015；译本底本与版权页尚未独立核验）. Cross-book source: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009 first edition, ISBN 9780470384527, 252 pp.; 2010 paperback ISBN 9780470633717 is a later format, not a different conceptual source). The “driver/passenger culture” pair is a distiller-created operational metaphor, not a verified Perkins term.
 source_chapter: Future Wise Chapter 9 “Big Know-How” (pp.203–222) for learning how to learn and learner agency; Making Learning Whole Chapter 7 “Learn the Game of Learning” (pp.193–212) for self-managed learning. The driver/passenger contrast and handover checklist are distiller operationalizations, not a named author model.
 tags: [driver-culture, autonomy, self-regulated-learning, learn-to-learn, handover]
@@ -20,7 +20,7 @@ related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-st
 
 ## I — 方法论骨架 (Interpretation)
 
-珀金斯用驾驶隐喻区分两种学习文化：乘客文化中被运送、被安排、到站即忘；驾驶员文化中握着方向盘、自选路线、为行程负责。学会学习就是把学生从乘客座位移到驾驶座：目标自定、策略自选、进度自评、责任自担。教师则从司机转为驾驶教练——坐在副驾驶，指而不代。
+本Skill把学习责任逐步移交给学习者的过程，比喻为从“乘客”转向“驾驶者”。“乘客文化/驾驶员文化”这一对概念是蒸馏者的操作化隐喻，不是已核实的珀金斯原著术语。其理论参照是《Making Learning Whole》第七原则“学会学习”，以及《Future Wise》第九章关于Big Know-How与学习者能动性的讨论。教师逐步从直接安排者转为教练，提供支架并减少代替。
 
 机制是责任的结构性移交，而非口头鼓励"主动一点"。它对抗的是被动学习：学生习惯被安排，一旦放手就无所适从。
 
@@ -93,7 +93,7 @@ related_skills: [cangjie-m110-future-wise-lens, cangjie-m110-future-wise-nine-st
 - 高度标准化、必须严格按流程操作的训练场景。
 - 时间极紧、不允许试错的考试冲刺。
 
-### 作者在书中警告的失败模式
+### 蒸馏者归纳的应用风险
 
 - 过早放手：学生尚未看清全局游戏就移交方向盘，导致挫败（Q5相关）。
 - 永不放手：教师始终当司机，学生永远是乘客，到站即忘。
