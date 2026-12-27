@@ -121,6 +121,15 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 - contrasts-with: `cangjie-m156-three-feature-scan`（描述结构 vs 评判价值）
 - audited-by: `cangjie-m156-classroom-observation-five-steps`（批判需观察证据支撑）
 
+## 外部理论参照（非Jackson原著内容）
+
+- Apple, M. W. (1979). *Ideology and Curriculum*. London: Routledge & Kegan Paul.（课程、学校知识、意识形态与权力分析。）
+- Willis, P. E. (1977). *Learning to Labour: How Working Class Kids Get Working Class Jobs*. Farnborough: Saxon House.（英国工人阶级青少年反学校文化民族志。）
+- Mehan, H. (1979). *Learning Lessons: Social Organization in the Classroom*. Cambridge, MA: Harvard University Press.（课堂互动与课堂秩序的社会组织研究。）
+- Stigler, J. W., & Hiebert, J. (1999). *The Teaching Gap: Best Ideas from the World's Teachers for Improving Education in the Classroom*. New York: Free Press.（以美、日、德数学课堂比较研究教学实践的文化差异。）
+
+以上著作是四个分析切面的外部参考，不构成对Jackson的直接回应关系证明；使用时应分别核对其原著论证与研究场域。
+
 ## 审计信息
 
 - **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
