@@ -2,9 +2,9 @@
 name: cangjie-m155-situated-learning-lens
 description: |
   当你要诊断"学了一堆却不会用""培训考高分但工作做不来"，或想判断一个学习方案是否只是灌输抽象知识时使用。语言信号：「学了不会用」「考试会做工作不会」「知识太抽象」「怎么让学习能迁移」。适用于培训效果诊断、课程设计评审、解释学校与工作的落差；不适用于纯事实记忆或本就需要抽象符号训练的场景。英文触发：situated learning / transfer of learning / situated cognition / knowing-in-practice / abstract knowledge critique.
-source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名为《情景学习：合法的边缘性参与》）
 source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
-source_chapter: 第2章「实践、人与社会世界」；二（一）哲学级定调；六（一）核心论点；七（一）理论局限；七（五）常见误读
+source_chapter: 第2章「Practice, Person, Social World」（pp.45–58）；第1章（pp.27–44）作为LPP理论框架背景。
 tags: [situated-learning, transfer, context, abstract-knowledge, diagnosis]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-learning-curriculum, cangjie-m155-ethnographic-case-abstraction]
 ---
@@ -27,7 +27,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 它对抗的是"离身认知"（disembodied cognition）假设：认为知识可作为抽象物在头脑间传递、可脱离情境普遍迁移。Lave与Wenger批评把知识视为可脱离实践而完整传递的抽象实体。情境脱离可能造成理解与运用困难，但不能将所有“学了不会用”都归因于情境断裂；先备知识、教学设计、任务差异和个体因素也可能参与。实践情境是重要学习条件，不是所有知识学习的唯一形式。
 
-可迁移要点：面对任何"培训/学习效果差"的问题，先用这面透镜追问——学习是否发生在真实情境？知识是否与实践相连？是否有可参与的共同体？这能把问题从"人"转向"学习环境的设计"。但要注意边界：不能滑向"正式教学无用"的极端，作者反对的是脱离情境的灌输，而非一切教学。
+可迁移要点：面对任何"培训/学习效果差"的问题，先用这面透镜追问——学习是否发生在真实情境？知识是否与实践相连？是否有可参与的共同体？这能把问题从"人"转向"学习环境的设计"。但要注意边界：不能滑向"正式教学无用"的极端，作者批评的是把学习完全抽离于社会实践和情境的解释方式；这不能简化为对一切课堂教学或认知研究的否定。
 
 ---
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ### 案例 2：对"离身认知"范式的纠偏（一（七）；七（三））
 - **问题**：主流认知科学把学习理解为头脑内部的表征与存储，忽视社会情境。
-- **方法论的使用**：以民族志证据确立"学习是社会参与过程"的新认识，与认知科学派形成张力对话。
+- **方法论的使用**：以社会实践与民族志案例论证学习的参与维度；不宜把它表述为已经凭单一研究“确立”了新范式，或把认知科学整体视为单一对立阵营。
 - **结论**：理解学习不能只看个体头脑，要看情境与实践参与。
 - **结果**：确立情境学习作为学习科学的新研究纲领。
 
@@ -110,7 +110,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ### 容易混淆的邻近方法论
 
-- 与"情境认知（situated cognition）"不同：本透镜更强调社会参与与共同体，而非仅认知层面的情境依赖。
+- 与Brown、Collins与Duguid 1989年提出的 situated cognition 研究脉络相关但不等同；本书的独特重点是合法的边缘性参与及其社会文化分析。
 
 ---
 
@@ -123,8 +123,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
-- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
-- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
+- **验收状态**：V1 部分核对。已核对剑桥大学出版社1991年原著书目信息、正式目录、各章标题与页码，并据此修正章节归属；可访问的出版社章节摘要可辅助核对核心概念。尚未取得可逐页复核的完整原著正文/LY.md，因此不把未逐页核验的具体论断、案例细节或中文译文措辞标为原文直引。V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系、排斥机制与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991. Hardback ISBN 9780521413084；paperback ISBN 9780521423748；DOI 10.1017/CBO9780511815355。
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译，ISBN 9787561736197。中文译本章节编排/页码与英文原版不直接等同；本Skill引用页码均指英文原著版。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；“模型一至四”“五步法”等为解析者或蒸馏者整理，不得当作原著章节结构或作者原样提出的模型。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
