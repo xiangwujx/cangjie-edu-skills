@@ -8,7 +8,7 @@
 
 ## 当前状态
 
-启动审计。原著连续正文尚未读取，source_coverage为bibliographic_and_partial_toc。中文1985版页码与旧Skill锚点相近，但翻译底本尚未确认。
+**当前状态：七项Skill已完成内部逻辑验收。** 原著连续正文尚未读取，source_coverage为bibliographic_and_partial_toc。中文1985版页码与旧Skill锚点相近，但翻译底本尚未确认。
 
 ## 七项候选
 
@@ -30,9 +30,15 @@
 - multi-channel-supply.md：多场域学习机会设计
 - dialogic-closure.md：对话式复盘与开放修订
 
-当前状态：7项均为draft，尚未accepted。
+当前状态：7项均为accepted，验收范围为internal_coherence_only。
 
 交接契约：../../sources/m75-skill-handoff-contracts-2026-12-27.md
+
+## 最终验收
+
+七项均具备统一R/I/A1/A2/E/B结构、输入、适用条件、执行步骤、产出、停止条件、职责交接和来源边界。原著术语、解析者命名与本库迁移已分层；七项职责重叠复审通过。
+
+最终记录：../../sources/m75-final-acceptance-2026-12-27.md
 
 ## 审计重点
 
