@@ -1,6 +1,7 @@
 ---
 id: sato2000-listening-interaction-protocol
 name: 倾听与回应承接协议
+skill_type: interaction
 status: draft
 acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
@@ -33,3 +34,11 @@ source_coverage: bibliographic_and_partial_toc
 
 # B — Boundaries
 不设“必须等待3秒”或“每次回应必须复述”的普遍硬阈值；不将外部等待时间研究归为佐藤学原创。
+
+## 职责交接边界
+
+本Skill处理现场对话中的观点接收与回应；自我观察日志负责事后回顾个人行为，形成性同伴观察负责多人专业观察制度。三者按需组合，不重复记录同一目标。
+
+## 来源边界
+
+本文件的协议步骤是本库操作化。日文原著连续正文尚未读取；等待时间、复述和追问等动作不得据此归为佐藤学固定规程。
