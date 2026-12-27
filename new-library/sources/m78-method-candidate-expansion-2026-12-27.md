@@ -33,7 +33,7 @@ Skill数量不设上限。只有当一个方法单元具有独立的问题入口
 
 ## 三、目前建议的结构
 
-1. **书籍专属核心Skill（暂定5项）**：caring-relation、needs-distinction、home-conditions-audit、inversion-method、place-lens、relational-self。此处为6项；六者分别处理关系成立、需要定义权、制度条件、论证起点、处所归属、主体生成，不互相替代。
+1. **书籍专属核心Skill（暂定6项）**：caring-relation、needs-distinction、home-conditions-audit、inversion-method、place-lens、relational-self。此处为6项；六者分别处理关系成立、需要定义权、制度条件、论证起点、处所归属、主体生成，不互相替代。
 2. **全库共享方法工具（1项）**：concept-rebuttal，不计入m78书籍专属Skill数量。
 3. **新增候选（至少5项继续核验）**：harm-care-proportionality、embodied-care-context、acceptability-and-inclusion、learning-to-care-development、caring-policy-development、education-for-care-and-life。最终数量依独立决策功能和可得正文确定。
 4. **暂不拆分**：attentive-love-practice并入caring-relation候选；homelessness-response并入place-lens候选。若原著正文证明其具有独立输入、判断机制和产出，再拆分。
