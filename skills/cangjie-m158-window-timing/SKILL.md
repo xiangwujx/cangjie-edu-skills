@@ -2,9 +2,9 @@
 name: cangjie-m158-window-timing
 description: |
   当你要决定"现在该不该做这件事"——判断学习者/团队/自己是否已到可接受的成熟窗口，担心提前施教或错过时机时使用。语言信号：「现在是不是太早」「时机到了吗」「还没准备好」「拔苗助长」「敏感期」。适用于育儿与教学分期、人才培养梯队、谈判与个人学习路径设计；不适用于时机成本极低、可随时重试的场景。英文触发：window of opportunity / readiness / sensitive period / developmental timing / stage gate.
-source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
-source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 原著锚点：Livre I—V关于儿童发展阶段与教育安排的整体论述，尤其Livre I—III。现代“敏感期/窗口期/阶段闸门”术语为分析者迁移，不是卢梭原著的神经发展术语。
+source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译本：《爱弥儿：论教育》（李平沤译）
+source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
+source_chapter: Livre I—V关于儿童发展阶段与教育安排的整体论述，尤其Livre I—III。现代“敏感期/窗口期/阶段闸门”术语为分析者迁移，不是卢梭原著的神经发展术语。
 tags: [timing, readiness, sensitive-period, staging, patience]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop, cangjie-m158-capacity-desire-ratio, cangjie-m158-pollution-source-diagnosis]
 ---
@@ -27,11 +27,11 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 本Skill提出“阶段闸门”作为长期培养方案的检查工具：在进入下一阶段前，确认关键能力是否具备。该工具是现代项目管理式迁移，不是卢梭原著提出的刚性门槛；阶段发展也不意味着所有能力都不可逆或必须严格线性推进。
 
-它对抗的是"赶进度"：按外部时间表推进，把成人的焦虑转成对学习者的催逼。卢梭的辩证结构是"否定之否定"——先否定社会教育、在真空中培育自然能力、再肯定性引入知识、最后主动进入社会——每一阶段各有其任务，不可越级。
+它对抗的是按成人外部时间表催逼学习者。卢梭在五卷中安排了由身体与感官经验、实用能力、理性与情感发展到社会关系的教育进程。本Skill将其概括为阶段性安排；“否定之否定”是分析者借用的哲学术语，不是卢梭自称的程序，也不能说前期是在完全真空中培育自然能力。
 
 时机判断也要配套“挫折剂量设计”：破窗与种豆情节展示的是导师安排经验并控制情境；现代应用必须把后果限制在安全、适度且可恢复的范围内。
 
-边界：卢梭的具体年龄数字（如 12 岁前不学书本知识）是经验性主张而非精确科学，皮亚杰之后已有修正；但"不可拔苗助长"的原则获现代发展科学支持。
+边界：卢梭的年龄分期属于18世纪教育哲学方案，不是现代儿童发展诊断标准。现代发展研究对具体年龄、个体差异和学习内容的判断须另行引用，不能用“发展科学已经证明”一语概括。
 
 ---
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 ### 案例 1：五卷闭环的成熟度阶梯（三 / 3.1 案例1）
 - **问题**：什么阶段该教什么？
-- **方法论的使用**：15 岁前爱弥儿不接触道德说教（否定社会教育）→ 15 岁后通过观剧、游历、受骗情境让道德情感自然萌发（第一次肯定）→ 20 岁后主动进入社会与婚姻（扬弃）。
+- **方法论的使用**：按原著的教育分期，导师延后抽象道德训诫，随后通过社会经验、情感与判断逐步引入道德问题，最终讨论婚姻与社会生活；“否定—肯定—扬弃”是分析者的结构化解读。
 - **结论**：卢梭主张将道德教育安排在儿童具备相应经验与判断准备之后；不应将其解释为只有一个不可错过的唯一窗口。
 - **结果**：展示卢梭按发展阶段安排教育内容的思想；与黑格尔辩证法作类比需要独立论证，不能仅凭年代先后宣称理论同构或预言。
 
@@ -49,7 +49,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 - **问题**：卢梭的思辨分期是否有依据？
 - **方法论的使用**：皮亚杰四阶段与卢梭五卷分期在"感知先于符号、具体先于抽象、去中心化先于道德成熟"两轴上惊人对应。
 - **结论**：卢梭的阶段论与皮亚杰发展理论存在可比较之处，但两者的概念、证据方法和阶段结构不同，不能说皮亚杰简单“证明”了卢梭。
-- **结果**：成为"思辨预言—实证确认"的理论史案例。
+- **结果**：形成比较教育发展思想的研究问题；不能称为“思辨预言被实证确认”。
 
 ---
 
@@ -83,12 +83,12 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
    - 完成标准：每阶段有明确的核心任务。
 2. **设定成熟度指标**：为每阶段写出可观察的"可以进入下一阶段"的信号。
    - 完成标准：指标可观察、可判断，非主观感觉。
-3. **设阶段闸门**：规定上一阶段指标未达成则下一阶段内容不启动。
-   - 完成标准：形成明确的闸门规则。
+3. **设置阶段复核点**：检查学习者是否具备进入下一类任务所需的经验与支持；允许能力重叠发展，不把阶段划分变成僵硬门槛。
+   - 完成标准：形成可调整的阶段判断依据与支持方案。
    - 判停条件：若为了赶进度想绕过闸门，先评估返工风险再决定。
 4. **控制挫折剂量**：若用试错推进，确保失败代价可控、因果可解释。
    - 完成标准：挫折满足"时间邻近 + 因果可追溯"两条件。
-5. **窗口复核**：到了窗口期再引入内容，错过则等待下一窗口而非硬灌。
+5. **适时引入内容**：结合学习者当前经验、兴趣、能力与具体学习目标，逐步调整任务难度；不假设存在唯一、不可逆的窗口。
    - 完成标准：内容引入时对象已显示成熟信号。
 
 ---
@@ -108,7 +108,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 ### 理论局限与待核问题（评析者判断）
 
-- 具体年龄数字是经验性主张而非精确科学，皮亚杰之后已修正（4.2）。
+- 具体年龄数字是卢梭的历史性教育主张；不能仅以皮亚杰理论概括其后全部发展研究，也不能把两套阶段模型说成已被证明同构。
 - 印刷时代"12 岁前不读书"在信息即生存技能的今天不可行——原则永恒，参数重写。
 
 ### 容易混淆的邻近方法论
@@ -126,7 +126,13 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
-- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
+- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
+- **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
+- **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
+- **五卷结构**：Livre I，婴儿与早期教育；Livre II，儿童期（约2—12岁）；Livre III，力量与实用理性发展（约12—15岁）；Livre IV，理性与情感发展（约15—20岁）；Livre V，苏菲、婚姻与进入社会（约20—25岁）。年龄标示是卢梭文本中的教育分期，不是现代发展诊断标准。
+- **理论归属规则**：消极教育、自然/人/事物三种教育、自然后果与发展阶段来自原著；能力—欲望公式、五步流程、内外归因模型、窗口期闸门、三教育一致性审计、双书签法及现代组织/财务迁移均为蒸馏者建模，不得倒置为卢梭原样提出的技术程序。
+- **文本核验限制**：法文原文与目录有公开数字化入口；本轮完成书目和主要卷次锚点核验，但没有逐页检查所有段落。引用中文译文时须区分译文转述与法文原文直引。
+- **书目核对来源**：法国国家图书馆（BnF）1762年初版记录；UQAM《Émile ou De l'éducation》法文目录与电子版；Flammarion 2009版书目；中文译本图书馆目录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
