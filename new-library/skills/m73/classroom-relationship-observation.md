@@ -1,6 +1,7 @@
 ---
 id: sato2000-classroom-relationship-observation
 name: 课堂关系与互动状态观察
+skill_type: observation
 status: draft
 acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
@@ -33,3 +34,11 @@ source_coverage: bibliographic_and_partial_toc
 
 # B — Boundaries
 不使用未经核验的“10分钟观察”“教师话语占比85%”等固定指标；不把沉默自动判为积极或消极。
+
+## 职责交接边界
+
+本Skill形成课堂互动与关系状态的情境化观察；指标效度审查关注测量指标是否代表目标构念；同伴观察工具关注多人观察与议课程序。
+
+## 来源边界
+
+“润泽的教室”等概念须待日文正文核验。本文件的观察步骤为本库操作化，不代表已经核验的原著量表或分类法。
