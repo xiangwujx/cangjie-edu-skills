@@ -267,3 +267,15 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 | noddings-care-centered-curriculum-design | 关怀主题课程设计 | accepted |
 | noddings-caring-school-implementation | 关怀型学校实施 | accepted |
 | noddings-caring-program-evaluation | 关怀课程与项目评价 | accepted |
+
+
+## m80 — Л. С. Выготский, *Мышление и речь: Психологические исследования* (1934)
+
+原著语言：俄语。ОГИЗ—СОЦЭКГИЗ，Москва—Ленинград，1934。由V. Kolbanovsky编辑并撰写编者序。已建立7项核心Skill并通过内部逻辑交叉审计：单位分析、概念实验、概念发展诊断、自我中心言语功能、词义发展、思维—词语过程、情感—智力动态。旧scaffold-fade-rhythm降为全库共享后续教学工具；科学/日常概念与ZPD保留为第6章待核候选。
+
+source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章、第7章；第6章未完整核验）。验收范围：internal_coherence_only。
+
+- 来源审计：`sources/m80-vygotsky-thinking-and-speech-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m80-legacy-candidate-audit-2026-12-27.md`
+- 候选扩展：`sources/m80-method-candidate-expansion-2026-12-27.md`
+- 交叉审计：`sources/m80-core-skill-cross-audit-2026-12-27.md`
