@@ -1101,3 +1101,16 @@ Cook论文书目信息：Mary Jane Cook, *Designing Motivational Interviewing In
 审计判断：第8章标题与2008作者论文共同支持结构框架和学习者互动是相互关联的增强模块，但没有2012第8章正文，不能确认其具体组织方式、结构模板、执行顺序和评价要求。当前不新增Skill，不标记第8章覆盖完成。
 
 来源：Merrill, M. D., & Gilbert, C. G. (2008). *Effective Peer Interaction in a Problem-centered Instructional Strategy*. Distance Education, 29(2), 199–207. 作者原始稿：https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf。
+
+
+## 4AU. 第9章多媒体实施：外部来源归属与候选复核
+
+2012年目录确认第9章 *Multimedia Implementation of Instructional Strategies* 起始于印刷p.191；本轮未取得该章连续正文。
+
+Merrill 2009年作者原始论文 *Finding e3 Instruction* 的“Principles for e3 Multimedia”部分（期刊pp.25–26附近，作者PDF pp.14–15）列出五组媒体实施规则：文字与图形配合；相关文字与图形邻近；用旁白解释屏幕图形/动画；避免屏幕文字与旁白重复；避免无关声音、非必要图像和视频。该文脚注明确说明这些原则引自Clark & Mayer (2003)及Mayer (2001)。因此应区分：Merrill把这些多媒体原则纳入其示范质量审查；具体多媒体原则的理论来源属于Clark/Mayer，不应误写成Merrill原创。
+
+2012年第一章pp.14–16已直接讨论文字、旁白、图像组合可能造成注意竞争；2012年第二章p.39作者提供片段指出多媒体应实施规定的教学事件。以上能支持目标书对媒体与教学策略适配的关注，但不能替代第9章正文，也不能证明2012第9章只包含上述五组规则。
+
+候选 `multimedia-instructional-fit` 已补入五组检查项，并明确外部理论来源归属；仍保持 `source_chapters: [1, 2]`，不映射到第9章。第9章正文取得后再核对是否有媒体选择、实施、交互、导航、同步或其他设计程序需要补充。
+
+来源：Merrill (2009), *Finding e3 Instruction*, author-hosted PDF, pp.14–15; Clark & Mayer (2003), *E-Learning and the Science of Instruction*; Mayer (2001), *Multimedia Learning*.
