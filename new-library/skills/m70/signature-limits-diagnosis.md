@@ -53,6 +53,6 @@ Spelke与Kinzler 2007年论文明确提出signature limits：每个核心系统�
 - 不将标志性限制用于给单个儿童贴能力标签。
 - 不把本Skill的诊断矩阵归为Spelke与Kinzler原文固定步骤。
 
-## 原始来源与证据边界
+## 原著依据与证据边界
 
 Spelke与Kinzler (2007), “Core Knowledge,” *Developmental Science*, 10(1), 89–96，明确提出signature limits作为跨任务、年龄、物种和文化识别核心系统的特征。本Skill是对该概念的研究操作化；2022年书籍正文未读取。
