@@ -13,7 +13,6 @@ description: |
   当学校被简单排名或套用统一模式时，比较学校间相似性、差异及其情境来源。
 source_chapters:
   - "Chapter 8, The Same But Different"
-claim_status: provisional_source_limited
 
 # 学校差异比较与情境解释
 
