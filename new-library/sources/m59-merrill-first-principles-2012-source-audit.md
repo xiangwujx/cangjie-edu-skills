@@ -1451,3 +1451,33 @@ Gardner (2011)博士论文的USU机构记录和摘要确认：研究将学生随
 第22章正文仍未取得；不从“Future”标题推断未来议程或新增Skill。附录 *Adding Assessment Capabilities to PowerPoint* 仍只有目录标题与索引词项，不能推断其具体技术实现。第20–22章和附录的目标书正文覆盖状态均不变。
 
 来源：Merrill (2007), *First Principles of Instruction: A Synthesis*, pp.62–71；Frick et al. (2010), DOI: 10.1007/s11423-009-9131-z；Gardner, J. L. (2011), *Testing the Efficacy of Merrill’s First Principles of Instruction in Improving Student Performance in Introductory Biology Courses*, Utah State University dissertation, https://digitalcommons.usu.edu/etd/885/。
+
+
+## 4BO. 日本馆藏实际利用路径复核（2026-12-27）
+
+本轮继续核验CiNii所列两处日本馆藏的校外利用规则，得到以下可执行结论：
+
+1. **东海大学中央图书馆**：CiNii馆藏记录列出本书，资料ID 02871975，索书号375.1||M。东海大学图书馆服务说明明确：学外个人不能直接申请阅览，必须通过所属大学图书馆或公共图书馆事先查询/联系；阅览需事先确认馆藏位置和日期，且不提供馆外借出。因此，个人直接写信要求借书不是有效路径；应由当地公共图书馆或所属机构图书馆代为联系。
+2. **立命馆大学图书馆**：其校外利用规则要求由所属大学或公共图书馆联系馆方并办理介绍状；其馆际借阅（ILL）规则允许图书馆向馆藏馆申请现物借阅，供本馆内阅览，或申请版权允许范围内的部分复制。规则说明通常需1–2周，邮费、复制费等由申请人承担；图书复制受日本著作权法限制，不能预设可以复制整本或全部待审章节。
+3. **东京地区公共图书馆中介路径**：东京都立图书馆说明，个人不能直接借出馆藏；可由都内区市町村立图书馆提出协力借阅请求，但都立图书馆不与学校及大学图书馆直接办理相互借阅。故不能把“东京都立图书馆”误作直接向东海大学或立命馆申请的通道。应向本人实际使用的区/市町村立公共图书馆咨询其是否能作为中介，向东海大学发出馆藏查询/阅览申请；是否接受及具体手续以该公共图书馆和东海大学答复为准。
+4. 立命馆的ILL服务主要面向其本校合资格使用者；不能将其馆内服务直接视为东京居民个人可用的远程申请服务。
+
+### 当前最可靠的合法获取方案
+
+优先路线：请本人可使用的公共图书馆按下列书目信息查询并联系东海大学中央图书馆，询问能否安排学外阅览或由图书馆代办复制请求：
+
+- M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*
+- ISBN 9780470900406
+- NCID BB26893809
+- 东海大学资料ID 02871975，索书号375.1||M
+
+次选路线：若有资格使用立命馆大学图书馆，向该馆申请馆际借阅/复制；否则由公共图书馆询问能否通过其合作渠道联系立命馆。不可预设馆际服务一定开放给个人或一定获准。
+
+可复核来源：
+- CiNii馆藏记录：https://ci.nii.ac.jp/ncid/BB26893809
+- 东海大学馆藏与学外利用说明：https://ge.nii.ac.jp/library/FA005802?l=ja
+- 立命馆大学ILL规则：https://www.ritsumei.ac.jp/lib/b08/010/
+- 立命馆大学校外利用规则：https://www.ritsumei.ac.jp/lib/a08/010/
+- 东京都立图书馆服务说明：https://www.tokyoapp.metro.tokyo.lg.jp/faq?id=2014
+
+**证据边界：**本节确认的是合法馆藏及申请路径，不代表已借到图书或取得任何章节正文。2012年目标书第6章、第12–19章、第20–22章及附录正文覆盖状态不变；m59继续保持进行中、未验收。
