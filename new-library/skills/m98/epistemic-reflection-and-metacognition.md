@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 认识活动反思与元认知
@@ -48,3 +51,11 @@ Giordan指出，学习者不仅要掌握知识，还需要“savoir sur le savoi
 
 ## 验收
 Giordan作者官网论文第3.2–3.4节直接支持元认知、“savoir sur le savoir”与知识可操作性的关系；内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 将savoir sur le savoir解释为对知识生产、方法逻辑和认识过程的反思。
+- [ ] 区分认识活动反思与一般学习感受日记。
+- [ ] 要求学习者检查方法、证据、模型和结论之间的关系。
+- [ ] 不得用元认知反思替代学科知识、探究技能或实际证据。
+- [ ] 执行步骤属于本库操作化，不冒充作者原文固定程序。
