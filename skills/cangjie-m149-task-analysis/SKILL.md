@@ -2,15 +2,18 @@
 name: cangjie-m149-task-analysis
 description: |
   当你想把模糊的"掌握/理解/学会"改写成可观察、可教、可测的表现标准，并从终点倒推可练成分时使用。语言信号：「目标怎么写才可测量」「什么叫掌握」「这个能力怎么拆成能练的步骤」「考核标准怎么定」。适用于写教学目标、设计考核与认证、拆解操作/概念/规则/态度任务；不适用于审美品格等不可观察目标，也不把可测边角当整体能力。英文触发：task analysis / performance objective / observable behavior / criterion standard.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 四.解析本书方法论第三种"任务分析"；三.认知迁移建构模型五"任务分析—表现标准"；表10五步流程第1步；七.理性批判〔纠偏〕误读三
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著主题锚点：学习结果、智力技能层级、任务分析与教学目标。解析材料锚点：第三节任务分析—表现标准模型、表10及第四节任务分析法；“条件—行为—标准”是操作化表达，不能冒充加涅逐字原文。
 tags: [task-analysis, performance-objective, measurable, criterion, backward-design]
 related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix, cangjie-m149-transfer-test]
 ---
 
 # 任务分析与表现标准：把"掌握"改写成"条件—行为—标准"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「把终点表现写成'在什么条件下、做什么、做到什么标准'，再拆成可观察的行为成分；对操作技能用'步骤分解'，对智力技能用'层级＋规则'，对态度用'情境—选择—强化'。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：驻村培训的三条终点表现（三.（三）场景一，解析文本迁移演示）
 - **问题**："会做群众工作"太模糊，无法教、无法考。
@@ -91,12 +96,12 @@ related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix,
 - 审美、品格、价值判断等不可观察或不宜量化的目标。
 - 任务高度结构不良、无法可靠拆成下位成分的创造性工作。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 目标写成"理解/掌握/了解"——不可观察，无法配练习与反馈（表10检查点）。
 - 把可测的"边角表现"当"整体能力"，造成应试化窄化（七.纠偏误读三）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 分解过细会破坏整体性，尤其当各单元由不同教师、不同学期分教时，整合成本被低估。
 - "组合近似整体"这一隐含前提未充分辩护，对复杂能力（临床判断、教学设计）不成立。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.模型五、四.任务分析法、表10第1步、七.纠偏误读三多处佐证）／V2 ✓（可外推到职业认证、岗位胜任力拆解等书中未明说场景）／V3 ✓（"可测≠重要""删去理解掌握"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
