@@ -340,3 +340,12 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | Merrill 2012第21章 | 正文未取得 | 仅有章节标题与目录信息 | 无法核验作者具体研究清单和结论 | 不得用外部研究拼接成第21章内容 |
 
 **证据结论：**领域内存在同行评审的First Principles相关研究，但主要为观察性关联研究；随机分组探索研究样本较小，主要组间效果未显著。应避免“完全没有同行评审研究”和“原则已被因果验证”这两种相反的过度结论。
+
+
+## 第15章组件技能访谈与检查表索引线索
+
+Google Books 2012目标书内容索引新增“Content for WhatHappens Component Skill Interview”“Component Skill Checklists”“Checklist for Component Skills in Photograph Composition”等词项。
+
+现有 component-knowledge-skill-analysis 能处理整体任务分解、产物、属性、步骤和五类成分分类，但尚未证明覆盖领域专家访谈、WhatHappens成分信息采集、组件技能检查表制作与应用。
+
+处理：将访谈/信息采集和组件技能检查表登记为第15章可能的方法单元；不依据索引词项推断具体问题、表格字段、步骤或评分规则；不新增Skill。取得2012年第15章正文及其表格/附录后，再决定将它们并入现有成分分析Skill还是拆为独立工具/方法Skill。
