@@ -604,3 +604,42 @@ Selected pages/Contents中出现下列具体标题或词项：
 ## 4X. 用户资料库原著文件检索
 
 本轮另以书名 *First Principles of Instruction*、作者M. David Merrill及纸本/电子版ISBN（9780470900406、9781118235027）检索用户资料库，未发现标题匹配的2012年原著电子文件。该结果仅表示当前可检索资料库中未命中，不代表用户没有其他本地副本或外部授权访问权限。
+
+
+## 4Y. Merrill 2009年E3课程评价原始论文全文复核
+
+本轮从Merrill作者个人网站取得并通读其2009年论文 *Finding e3 (effective, efficient and engaging) Instruction*，正式出处为 *Educational Technology*, 49(3), pp.15–26。该文是作者原始文本，属于B类交叉证据，不是2012年目标书第10、18或19章正文。
+
+### 论文提供的可执行审查工具
+
+- **Table 1 — First Principles Course Evaluation Rubric**：按课程组件技能逐项记录类型、示范/应用质量和评论；整体问题另设一行。
+- **Table 2 — Instructional Event Summary**：逐事件记录Tell、Ask、Show、Do、多媒体、反馈、指导、教练、结构、同伴互动、内容类型和评论。
+- **Table 3 — Demonstration e3 Quality Rubric**：按kinds、how-to、what-happens、whole task四类行，审查Tell、Show、多媒体、指导、至少三个例子/递进情境和结构支持。
+- **Table 4 — Application e3 Quality Rubric**：按内容类型审查Ask、Do、反馈、教练渐退、多样/递进任务及同伴互动。
+- **Table 5–7**：归纳五项首要教学原则、五类成分技能的信息/表征，以及五类技能对应的Tell/Ask/Show/Do策略。
+- **整体任务策略**：先呈现整体任务，再教该任务需要的成分并示范；呈现下一个整体任务，让学习者应用已学成分，再补充新成分并示范；按任务序列重复，直至学习者能独立完成新任务。
+- **同伴互动**：先个人提交方案，再由3–5人小组整合成组方案，随后使用量规评价其他小组的方案并修订。
+- **多媒体**：图文相关、对应信息邻近、用音频解释图形/动画、避免文字和音频重复造成冗余，避免装饰性声音和与目标无关的媒体。
+
+### 计分公式的严格边界
+
+作者提出组件技能和整体问题的0–10评分，并给出：
+
+`Score = .75ΣC/N + .25P`
+
+其中ΣC为各组件技能分数之和，N为组件技能数，P为整体问题分数。作者明确把这称为**尚未检验的建议性计分程序**，仅建议有兴趣者尝试与学生表现或独立指标相关联。不能把公式写成已验证的标准化量表或客观教学质量指标。
+
+### 对现有候选Skill的影响
+
+- `e3-course-critique-audit`：已补入Table 1–4的审查顺序、逐事件记录、整体任务独立审查和公式边界。
+- `component-knowledge-skill-analysis`：已补入共同步骤、产物、定义/排序属性、产物生成子步骤、实例示范和资源定位的成分分析程序。
+- `demonstration-outcome-alignment`：补入按内容类型审查示范、指导、结构和多实例/递进情境的质量标准。
+- `application-feedback-coaching-fade`：补入Ask/Do、反馈、教练渐退、多样任务和同伴互动的应用质量审查。
+- `tell-show-ask-do-instructional-interactions`：2009年E3论文再次支持四类互动事件及其与五类成分技能的匹配，但不改变2012年第4章正文未取得的状态。
+
+### 页码和来源
+
+作者PDF的内部页码为1–17，对应论文正式页码pp.15–26。可复核入口：
+<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
+
+该论文中的量规可用于完善当前工作稿，但不能替代2012年目标书第10章、18章和19章正文，也不能据此声称已完成这些章节审计。
