@@ -1400,3 +1400,17 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 论文摘要说明采用四轮design-redesign，数据来自设计日志、交互观察、真实用户反应和知识测验。此为Cook研究者采用的形成性设计研究方法，不可归为Merrill 2012第18章固定要求。
 
 审计用途：这些步骤为第12–18章提供后续版本的比较框架，可帮助列出需要从2012原文核验的具体方法单元；但每个步骤都必须保留“2013修订版应用案例”标签，不能提升为2012原文证据。
+
+
+## 4BK. 第6章书评线索的可靠性复核（2026-12-27）
+
+本轮重新读取Sever (2014)书评全文（*Contemporary Educational Technology*, 5(4), pp.341–344, DOI: 10.30935/cedtech/6135）。书评第343页对第6章的概述为：将各单项技能的教学策略整合成整体问题解决策略，涉及个体与组织层级，并以prescription methodology说明一组用于解决问题的教学事件。
+
+**证据价值与限制：**
+- 该书评可作为第6章主题结构的二手佐证，与Google Books目标书索引中的“Instructional Strategies for Problem Solving”“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Doid”“Doex”等词项相互呼应。
+- 书评没有提供Doid/Doex定义、问题解决事件的构成、事件先后顺序、输入输出、应用条件或判定标准。因此，这些具体方法仍不能从书评复原。
+- 书评第343页称“book consists of ten chapters organized under three different sections”，并只逐章概述第1–10章；但Wiley 2012年正式目录明确列出22章，分为三部分，第11–22章另有完整章节标题与起始页。故该书评对全书结构的描述不完整，不能用于证明第11–22章的内容，也不宜作为全书目录依据。
+
+**审计结论：**第6章可将“单项技能策略整合为整体问题解决策略、个体与组织层级、prescription methodology及有序教学事件”列为有二手依据的主题判断；Doid/Doex与整题应用事件的定义、结构和顺序仍列为未验证缺口。2012年目标书第6章连续正文仍未取得，原文覆盖状态不变。
+
+来源：Sever, N. S. (2014). Book Review: *First Principles of Instruction—Identifying and Designing Effective, Efficient, and Engaging Instruction*. *Contemporary Educational Technology*, 5(4), 341–344. https://doi.org/10.30935/cedtech/6135；Wiley 2012正式目录：https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406。
