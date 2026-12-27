@@ -600,3 +600,19 @@ Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Mo
 - 交叉审计：sources/m123-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m123-current-status-2026-12-27.md
 - 阶段验收：sources/m123-final-acceptance-2026-12-27.md
+
+
+## m124《论教育之宗旨》
+
+王国维，原载《教育世界》第56期，1903年。
+
+- 新库Skill：skills/m124/（8项）。
+- 来源状态：清华大学档案/校史馆全文可读，关键命题已核。
+- 旧版七项全部重写，新增三育并行设计；撤销虚构的八节结构和未经原文支持的阶段配比。
+- 思想来源考证与原文命题分层；五步流程、日常审美实践属于本库操作化。
+- 来源审计：sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md
+- 旧候选审计：sources/m124-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m124-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m124-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m124-current-status-2026-12-27.md
+- 最终验收：sources/m124-final-acceptance-2026-12-27.md
