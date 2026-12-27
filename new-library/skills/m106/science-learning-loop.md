@@ -10,7 +10,8 @@ internal_review: passed
 acceptance_scope: internal_coherence_only
 claim_status: analyst_synthesis_not_author_named_method
 source_book_role: cross_chapter_operational_synthesis
-tags: [learning-workflow, retrieval, spacing, interleaving, calibration]
+tags: [learning-workflow, retrieval, spacing, interleaving, reflection, calibration]
+related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice, cangjie-m106-interleaving-practice, cangjie-m106-varied-practice, cangjie-m106-elaboration, cangjie-m106-generation-before-instruction, cangjie-m106-reflection-practice, cangjie-m106-mnemonic-cue-design, cangjie-m106-fluency-calibration]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice, cangjie-m106-interleaving-practice, cangjie-m106-varied-practice, cangjie-m106-elaboration, cangjie-m106-generation-before-instruction, cangjie-m106-fluency-calibration]
 ---
 
@@ -45,9 +46,10 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice,
 4. 将练习分布在时间上。
 5. 在需要辨别不同类别时穿插练习；在需要迁移时安排变式练习。
 6. 使用细化和生成增加意义加工与先行尝试。
-7. 提供反馈，纠正错误。
-8. 比较预测与实际表现，校准掌握判断。
-9. 用延迟测验和新情境应用决定下一轮学习内容。
+7. 提供反馈，纠正错误；必要时用助记线索支持任意信息的提取。
+8. 对一次学习事件进行反思，提取关键内容、建立联系并形成下一步调整。
+9. 比较预测与实际表现，校准掌握判断。
+10. 用延迟测验和新情境应用决定下一轮学习内容。
 
 完成标准：每一轮都有目标、练习安排、提取记录、反馈、校准和延迟复核。
 
@@ -62,7 +64,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice,
 ## quality_checks
 
 - [ ] 明确标记为本库综合。
-- [ ] 区分检索、间隔、穿插、变式、细化和生成。
+- [ ] 区分检索、间隔、穿插、变式、细化、生成、反思和助记。
 - [ ] 练习策略与目标任务匹配。
-- [ ] 有反馈和元认知校准。
+- [ ] 有反馈、反思和元认知校准。
 - [ ] 有延迟保持和迁移检验。
