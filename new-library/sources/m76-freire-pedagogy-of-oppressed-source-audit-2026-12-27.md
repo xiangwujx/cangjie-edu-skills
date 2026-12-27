@@ -50,3 +50,10 @@
 ## 6. 暂定结论
 
 m76目标作品确认为Freire《Pedagogia do Oprimido》。葡萄牙语为原著语言，英文1970年版为早期正式译本。当前只完成书目与部分结构核验，不能宣称已读完葡萄牙语正文。
+
+## 7. 可追溯书目链接
+- CiNii Books：英文50周年版明确注明1968年葡萄牙语原稿、1970年英文版：https://ci.nii.ac.jp/ncid/BD05909406
+- 1970年英文版馆藏记录，版权页注明译自1968年葡萄牙语原稿：https://www.waast.org/lib/opac_css/index.php?id=22538&lvl=author_see
+- Instituto Paulo Freire档案：葡萄牙语版出版史及1968年原稿说明：https://acervo.paulofreire.org/items/c936ce1b-46b5-4241-8f0e-94f36faa2474/full
+- Paulo Freire Zentrum书目：https://www.pfz.at/paulo-freire/bibliografie/
+- 葡萄牙语/西班牙语/英语出版时间的学术史讨论：https://www.scielo.br/j/heduc/a/hMnnrH6XJz5kQpCW5bxMXLh/?lang=pt
