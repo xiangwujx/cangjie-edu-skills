@@ -2,7 +2,8 @@
 name: cangjie-m163-quality-triad
 description: |
   当你要检验一份问卷、面试题、考核表或测验"靠不靠谱"——测得稳不稳、测得对不对、题目好不好——时使用。语言信号：「这个测评靠谱吗」「信度效度怎么算」「题目太难/太简单怎么办」「怎么诊断坏题」。适用于问卷设计、题库体检、考核表评审、任何测量工具自检；不适用于关系/因果研究设计或质性访谈的效度论证。英文触发：reliability and validity / item analysis / difficulty and discrimination / test quality check.
-source_book: 《教育测量与评价》 诺曼·爱德华·格朗兰德
+source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
+source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
 source_chapter: 第三节 全书思维框架（F5质量框架）；第四节 关键核心概念（信度、效度与项目分析单元）；第五节 真问题三；第六节 金句5
 tags: [reliability, validity, item-analysis, difficulty, discrimination]
 related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, cangjie-m163-evaluation-formula]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 
 # 三件套自检：测得稳不稳、对不对、能不能区分
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与术语规则：**本轮以Gronlund 1985年第五版 *Measurement and Evaluation in Teaching* 为主要参照。1981年第四版与1990年第六版（后者与Robert L. Linn合著）不可混为同一版本。Gronlund 1970年关于课堂教学行为目标的文章、1973年标准参照测验著作是独立出版物，只有在明确标注时才作为补充来源，不自动视为本书章节。解析文本中的F1—F9、五步闭环、质量三件套等可能是蒸馏者归纳，不等同原著目录或原表。
 
 > 「信度＝测量的一致性（稳不稳）；效度＝证据对解释用途的支持程度（对不对）；项目分析以难度与区分度诊断题目。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Gronlund第五版中的测量评价论述、作者其他年份的独立著作/论文、后续测量学发展，以及本Skill构造的跨场景应用必须分别标明。不得将后续效度理论或外部文章倒置为1985年教材原文。
 
 ### 案例 1：再测信度、分半信度的课堂算法（质量单元 / 第四节）
 - **问题**：教师自编测验，如何估计它测得稳不稳？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 - 质性访谈、扎根研究（其信效度标准不同）。
 - 只需一次性粗略反馈、不据以决策的随手小测。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - "信度效度越高评价越好"——误；信效度是测量属性，评价优劣另取决于判断标准正当性。
 - 误差随机均匀的假设——经典理论局限，误差来源可能结构化。
 - 使用前不自检、使用后不回检。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 经典理论视效度为测验属性，当代效度论证观视之为论证过程。
 - 未见 IRT、计算机自适应测验、概化理论等精密替代。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（F5质量框架、第四节质量单元、第五节真问题三、第六节金句5多处佐证）／V2 ✓（可外推到问卷、面试量表、考核表评审等书中未明说场景）／V3 ✓（"信效度高不等于评价好""三件套非终审法庭"为反直觉判断）
-- **来源文件**：诺曼·爱德华·格朗兰德《教育测量与评价》.md
+- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
+- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
 - **蒸馏时间**：2026-12-18
