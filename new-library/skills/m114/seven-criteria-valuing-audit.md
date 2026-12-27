@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_snippets_and_secondary_evidence_only
 claim_status: original_framework_as_reported_plus_analyst_operationalization
 tags: [raths, harmin, simon, values-clarification, value-education]
-related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-value-indicator-vs-value, cangjie-m114-seven-criteria-valuing-audit]
+related_skills: [cangjie-m114-value-indicator-vs-value, cangjie-m114-clarifying-response-dialogue, cangjie-m114-value-action-pattern-verification]
 ---
 
 # 七项价值形成审查：按选择、珍视、行动三过程核验
@@ -36,14 +36,14 @@ related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-va
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 检查是否自由选择。
-2. 2. 检查是否存在并考虑替代选项。
-3. 3. 检查是否思考各选项后果。
-4. 4. 检查是否珍视并满意该选择。
-5. 5. 检查是否愿意在适当情境中公开肯定。
-6. 6. 检查是否付诸行动。
-7. 7. 检查是否形成重复的生活模式。
-8. 8. 标记证据充分、形成中或无法判断的环节。
+1. 检查是否自由选择。
+2. 检查是否存在并考虑替代选项。
+3. 检查是否思考各选项后果。
+4. 检查是否珍视并满意该选择。
+5. 检查是否愿意在适当情境中公开肯定。
+6. 检查是否付诸行动。
+7. 检查是否形成重复的生活模式。
+8. 标记证据充分、形成中或无法判断的环节。
 
 **完成标准：** 能指出价值议题、证据缺口、澄清方式和公共责任边界。
 
