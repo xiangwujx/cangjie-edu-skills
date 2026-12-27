@@ -30,6 +30,10 @@
 5. Gilligan、Kohlberg、Tronto等理论来源须分别归属；作者对其批评不等于作者提出“四路批判审计法”。
 6. 与m78《Starting at Home》有理论交集，但两书不同；m79重点是学校、课程、学科和关怀对象领域，不能把m78政策条件审查照搬为m79 Skill。
 
-## 暂定处理
+## 更新处理（加入第5、12章原文后）
 
-七项均保留为候选，不预设最终数量。care-critique-audit列为高风险，可能降为全库共享的批判审计工具；care-completion-check与m78 caring-relation需要做跨书差异审查。其他候选须根据2005年原著章节映射重建。
+- care-critique-audit：降为全库共享的关怀理论批判工具，不计为Noddings作者方法。
+- care-education-four：暂列待核；第12章全文可得部分未出现modeling四要素的完整框架，不能把旧Skill中的四步法标为第12章作者方法。待第2章或其他来源文本核验。
+- care-completion-check、engrossment-listening、motivational-displacement、relation-first-lens：与m78关怀关系框架高度重叠；优先跨书复用，m79仅保留学校语境的专属适配。
+- ethical-care-recall：继续待核，防止将Noddings其他著作内容无标记迁入。
+- 新增care-continuity-audit、care-centered-curriculum-design、caring-school-implementation、care-program-evaluation候选：第5、12章正文提供直接依据，具备不同的判断对象和产出，进入标准化。
