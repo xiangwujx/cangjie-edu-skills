@@ -2,8 +2,8 @@
 name: cangjie-m113-objective-three-sources
 description: |
   当你要确定一门课程/培训"到底该达成什么目标"，却只有上级要求或学科清单、说不清目标从哪来时使用。语言信号：「这门课的目标怎么定」「目标从哪来」「为什么要教这个」「目标是不是拍脑袋定的」。适用于课程目标设计、培训需求梳理、项目立项定方向；不适用于目标已明确、只需执行或拆解任务的场合。英文触发：sources of objectives / needs assessment / learner needs / subject-matter specialists.
-source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
-source_chapter: 第一章「学校应力求达到何种教育目标」；核心观点与金句（目标三来源）；认知迁移体系·模型1目标三源
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; originally circulated as Syllabus for Education 360, 128 pp.). The 2013 University of Chicago Press reprint adds a foreword by Peter S. Hlebowitsh (ISBN 9780226086507 / 9780226086644). The 2014 Chinese bilingual edition《课程与教学的基本原理》（ISBN 9787501994564）contains the five-chapter structure and an English text section; its exact copyright-page base printing has not been independently inspected. Page numbers are omitted here because 1949, 2013, and bilingual reprint pagination differs.
+source_chapter: 1949 original, Chapter 1 “What Educational Purposes Should the School Seek to Attain?”—subsections “Studies of Learners Themselves,” “Studies of Contemporary Life Outside the School,” and “Suggestions from Subject Specialists.” The three-source synthesis is Tyler’s explicit account; the Skill’s audit table is an operational tool.
 tags: [objectives, needs-analysis, curriculum-design, three-sources, goal-setting]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-double-filter, cangjie-m113-two-dimension-objective]
 ---
