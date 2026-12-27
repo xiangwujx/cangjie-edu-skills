@@ -121,3 +121,19 @@ Wiley Instructor Companion Site确认各章配有“Syllabus and Outlines of Heu
 - 第17章：原型最终化（导航、界面、补充材料等可能涉及）；
 - 第18章：评价设计、形成性数据收集和修订。
 三者之间存在设计顺序关系，但独立Skill边界尚未定，必须待目标书正文核验。当前15项候选中没有一项可以声称完整覆盖这三个程序。
+
+
+
+
+## 10. 本轮新增：第18章评价对象拆分
+
+Wiley Companion Site的第18章页面显示“Password Protected Assets”，配套“Heuristic Procedures”链接跳转至教师登录页面，未取得第18章正文或程序提纲。
+
+本轮将评价职责区分为：
+1. 学习者整体任务表现评价：现有 `complex-task-performance-scaling-assessment`；
+2. 既有课程/教学产品E3质量审查：现有 `e3-course-critique-audit`；
+3. 设计阶段功能原型/教学产品形成性评价与修订：现有15项候选尚无完整覆盖。
+
+`application-feedback-coaching-fade`是学习者练习中的反馈和教练渐退；`integration-transfer-public-performance`中的公开展示是学习者整合活动。二者均不能代替设计者收集评价数据、检验原型并修订产品。
+
+Cook (2019)论文Table 8将第六阶段概括为识别数据来源、开展形成性评价、修订原型，但论文引用Merrill (2013)，仅为二手应用线索，不计入2012目标书原著证据。当前不新增正式Skill；待第18章正文核验后再决定是否需要独立方法单元。
