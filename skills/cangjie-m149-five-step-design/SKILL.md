@@ -2,15 +2,18 @@
 name: cangjie-m149-five-step-design
 description: |
   当你拿到一个教学/培训任务，要从零把它完整设计出来，或想审计一份已有设计是否闭环时使用。语言信号：「从零设计一节课/一门课」「教学设计怎么做」「这份教案/方案能不能落地」「目标—分析—事件—评价怎么串起来」。适用于备课、课程开发、企业内训、干部培训的端到端设计；不适用于结构不良领域直接套用（需改用整体任务法），也不把它当成填表仪式。英文触发：instructional design process / backward design / task analysis workflow / end-to-end lesson design.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 三.（三）（四）本书专属五步流程与表10；二.总纲（一）；三.（一）结果—层级—条件三环链（框架一）；八.延伸路线图读法建议
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著主题锚点：学习结果、任务分析、学习条件、教学事件与迁移。解析材料锚点：第三节五步流程与表10；五步流程是解析者整合建构，不是加涅原著自述的固定程序。
 tags: [instructional-design, workflow, backward-design, end-to-end, audit]
 related_skills: [cangjie-m149-task-analysis, cangjie-m149-condition-matrix, cangjie-m149-nine-events-checklist, cangjie-m149-transfer-test]
 ---
 
 # 五步教学设计流程：从终点能力到迁移验收的端到端主链
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「写终点表现→做任务分析→归结果类型→配条件与排事件→验迁移与复盘。这是分析者据其方法整理的教学模型，不是作者自述的固定流程。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-condition-matrix, cang
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：驻村培训的完整五步设计（三.（三）场景一，解析文本迁移演示）
 - **问题**：如何把"会做群众工作"从零设计成一次可教可评的培训？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-condition-matrix, cang
 - 结构不良领域（复杂问题解决、价值判断、创造性任务）直接套用——第一步分解就会断链。
 - 只需一次性告知的极短场合，走完整五步成本过高。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 目标写成"理解"、层级画成教材目录、九事件变成九段式教案、变式变成题海（三.五步流程失败方式）。
 - 形式合规、学习空转——表格齐全但任务分析不真实。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 这是分析者整理的教学模型，非加涅自述固定流程，引用时须如实标注。
 - 主要风险：碎片化、窄化、仪式化；对态度与复杂学习缺工具。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-condition-matrix, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.五步流程、表10、三.框架一三环链、八.读法建议多处佐证）／V2 ✓（可外推到课程开发、企业内训等书中明说场景）／V3 ✓（"任务分析是否真实才是难点""形式合规学习空转"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
