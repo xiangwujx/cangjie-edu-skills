@@ -1,8 +1,16 @@
-# m116 课程技能体系缺口审查
+# m116 课程技能体系缺口审查（第二轮）
 
 ## 审查对象
 
-当前目录登记 7 项 Skill：
+当前目录已登记 18 项 Skill。新增十一项，按正式目录补足课程目标与内容、三种课程探究模式、课程理论构建、课程基本问题及课程未来。新增项均标记为 outline-grounded-provisional，尚未完成原著正文逐段核验。
+
+课程目标与内容新增：curriculum-goal-orientation、curriculum-goal-determination、curriculum-content-orientations、content-selection-criteria、content-organization-principles。
+
+课程探究形式新增：process-inquiry-model、practical-inquiry-model、critical-inquiry-model。第八、九、十章分别成章，三者不能合并成一个选择器。
+
+课程理论与研究新增：curriculum-theory-construction、curriculum-issues-analysis、curriculum-futures-inquiry。
+
+当前目录登记的原有七项 Skill：
 - definition-awareness
 - three-foundation-audit
 - alignment-chain
@@ -13,7 +21,7 @@
 
 ## 结论
 
-现有七项主要构成“概念界定—基础审查—编制链条—实施—评价—范式反思”的课程分析框架。它们适合审查课程方案，但对教材的课程编制原理与课程研究方式覆盖不足。现阶段不应仅凭七项 Skill 已经互相链接，就认定其覆盖了全书。
+原有七项主要构成“概念界定—基础审查—编制链条—实施—评价—范式反思”的课程分析框架。它们适合审查课程方案，但对教材的课程编制原理与课程研究方式覆盖不足。现阶段不应仅凭十八项 Skill 已经登记，就认定其覆盖了全书。
 
 ## 发现的结构性缺口
 
@@ -66,4 +74,4 @@ course-analysis-five-step 是本库的统筹工作流。它将其他 Skill 串�
 
 ## 验收限制
 
-教材正式目录和用户整理的溯源档案必须用于确定 G1、G2 的具体章节、方法单元和原文锚点。在取得可核对的原文之前，只登记为“结构缺口/新增候选”，不虚构原著步骤，不生成伪引文，不把目录标题直接扩写成方法。
+正式目录已经用于确定四编十三章的章节锚点。新增技能仍须与指定版本正文及用户整理的溯源档案逐项对照，确定具体方法单元和页码锚点。在取得可核对的原文之前，只登记为“结构缺口/新增候选”，不虚构原著步骤，不生成伪引文，不把目录标题直接扩写成方法。
