@@ -584,3 +584,19 @@ Erik H. Erikson, *Childhood and Society*（1963年修订增补第二版）。
 - 交叉审计：sources/m122-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m122-current-status-2026-12-27.md
 - 阶段验收：sources/m122-final-acceptance-2026-12-27.md
+
+
+## m123《内在动机：自主掌控人生的力量》
+
+Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Motivation*（1995）。
+
+- 新库Skill：skills/m123/（8项）。
+- 来源状态：英文书目和13章目录已核；有限预览可读；未取得完整英语正文。
+- 旧版七项全部重写；六类人生愿望归属Kasser/Ryan后续研究，1999年奖励元分析与1995年原书分开。
+- 当前验收仅限可得材料范围，不宣称全文原文核验完成。
+- 来源审计：sources/m123-deci-why-we-do-what-we-do-source-audit-2026-12-27.md
+- 旧候选审计：sources/m123-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m123-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m123-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m123-current-status-2026-12-27.md
+- 阶段验收：sources/m123-final-acceptance-2026-12-27.md
