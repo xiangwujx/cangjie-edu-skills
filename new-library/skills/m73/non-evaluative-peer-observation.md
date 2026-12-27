@@ -2,8 +2,8 @@
 id: sato2000-non-evaluative-peer-observation
 name: 形成性同伴观察与事实议课
 skill_type: facilitation
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
