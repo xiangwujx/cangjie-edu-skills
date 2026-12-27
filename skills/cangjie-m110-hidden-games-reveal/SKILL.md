@@ -2,8 +2,8 @@
 name: cangjie-m110-hidden-games-reveal
 description: |
   当学生学了学科表层内容却无法迁移到新情境，你想找出那门学科真正支配应用的深层结构时使用。语言信号：「怎么迁移」「学过不会用」「这科背后的逻辑是什么」「深层结构是什么」。适用于跨学科教学设计、迁移能力培养、教师专业研修；不适用于只需表层事实记忆的场景。英文触发：hidden games / deep structure / transferable structure / disciplinary thinking.
-source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
-source_chapter: 4.2「隐藏游戏（Hidden Games）」；六「第五步·隐藏游戏显化」；9.1「隐藏游戏显化术」；《Making Learning Whole》（2009）第五原则
+source_book: Primary source: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009 first edition, ISBN 9780470384527, 252 pp.; 2010 paperback ISBN 9780470633717 is a later format, not a different conceptual source). This Skill is a cross-book companion within the m110 set; “hidden game” is not attributed to Future Wise 2014.
+source_chapter: Making Learning Whole Chapter 5 “Uncover the Hidden Game” (pp.133–168). The four categories strategy, causal, inquiry, and power games are a distiller taxonomy for applying the principle, not a four-part taxonomy explicitly established by Perkins.
 tags: [hidden-games, deep-structure, transfer, disciplinary-thinking, strategy]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
 ---
