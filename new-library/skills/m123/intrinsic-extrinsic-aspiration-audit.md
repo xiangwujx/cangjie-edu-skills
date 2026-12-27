@@ -2,7 +2,7 @@
 name: cangjie-m123-intrinsic-extrinsic-aspiration-audit
 description: |
   个人或组织把财富、名望和外貌作为核心人生目标，需要审查目标结构与幸福感关系时使用。
-source_book: Kasser and Ryan (1993, 1996); external to Deci and Flaste, Why We Do What We Do (1995)
+source_book: Kasser and Ryan (1993, 1996); external to Deci and Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995)
 source_chapter: Later empirical research on intrinsic and extrinsic life goals
 source_pages: "External journal articles; not a chapter in the 1995 book"
 source_coverage: published_article_metadata_and_secondary_summaries
@@ -18,7 +18,7 @@ related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangji
 
 ## R — 理论来源与职责
 
-六类人生愿望框架来自Kasser与Ryan关于内在/外在人生目标的研究，不是Deci与Flaste 1995年著作独创的六项清单。常见区分为：
+内在/外在人生目标内容框架来自Kasser与Ryan关于人生目标的研究，不是Deci与Flaste 1995年著作提出的固定清单。Kasser与Ryan（1996）研究摘要报告的目标内容为：
 - 内在目标：自我接纳、亲密关系/归属、社区感/贡献、身体健康；
 - 外在目标：财务成功、社会认可/名望、外貌形象。
 
@@ -36,7 +36,7 @@ related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangji
 
 ## A2 — 适用条件
 
-适用于人生目标反思、组织文化和教育目标分析；不能用六类清单诊断人格或预测个体命运。
+适用于人生目标反思、组织文化和教育目标分析；不能用目标清单诊断人格或预测个体命运。
 
 ## E — 执行步骤（本库操作化）
 
@@ -58,7 +58,7 @@ related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangji
 
 ## quality_checks
 
-- [ ] 六类目标来源归属正确。
+- [ ] 七个目标内容维度的来源归属正确。
 - [ ] 内在/外在目标不被道德化。
 - [ ] 目标优先级与现实约束均被考虑。
 - [ ] 不作个体心理诊断。
