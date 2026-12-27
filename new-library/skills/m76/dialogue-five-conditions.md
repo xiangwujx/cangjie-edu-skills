@@ -2,8 +2,8 @@
 id: freire1968-dialogue-conditions-review
 name: 对话关系条件审查
 skill_type: facilitation
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
