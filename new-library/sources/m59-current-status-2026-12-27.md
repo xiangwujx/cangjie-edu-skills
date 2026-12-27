@@ -865,3 +865,10 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 对parts-of版本边界修订后的15项候选重新逐文件检查：15个文件、15个唯一ID、15项全部draft；R/I/A1/A2/E/B六段与“原著依据与证据边界”均完整。source_chapters仅映射到2012目标书已取得直接片段的第1章或第2章；第3–22章未取得连续正文的候选继续留空，没有用目录、书评或其他年份作者论文虚增2012章节覆盖率。
 
 本次为结构和来源映射复验，不等于方法内容最终验收。
+
+
+## 2026-12-27续审：完整原著的合法访问路径
+
+已确认目标书存在OverDrive电子书馆藏条目（电子书ISBN 9781118221198）；条目支持按城市/邮编/图书馆查询，但尚未确认具体可借馆藏。CiNii记录显示纸本ISBN 9780470900406在Tokai University Library Central和Ritsumeikan University Main Library有馆藏。Wiley官方页面目前公开目录、索引和第1章PDF；未找到第2章及后续章节连续正文。USU Faculty Monographs只提供书目记录，不提供全文。
+
+因此完整原著的合法获取渠道已进一步明确，但本轮仍未获得完整文本。该访问状态不改变原著覆盖率与Skill验收结论。
