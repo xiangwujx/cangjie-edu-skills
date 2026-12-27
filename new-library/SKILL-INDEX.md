@@ -386,3 +386,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m91-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m91-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m91-final-acceptance-2026-12-27.md`
+
+
+## m92 — William Stixrud & Ned Johnson, *The Self-Driven Child* (2018)
+
+2项Skill通过已读官方样章范围内的内部逻辑验收：nuts-stressor-assessment、stress-control-analysis。NUTS归于Sonia Lupien；其他候选待相关章节正文。
+
+- 来源审计：`sources/m92-stixrud-johnson-self-driven-child-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m92-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m92-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m92-final-acceptance-2026-12-27.md`
