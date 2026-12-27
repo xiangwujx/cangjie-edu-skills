@@ -105,3 +105,8 @@
 2026-12-27第6–7章续审
 
 第6章Google Books索引/选页出现Doid、Doex、Problem-Solving Event及整题应用事件等线索，但没有正文，暂不新增Skill，继续登记为可能缺漏。第7章用Merrill 2009作者章节官方pp.53–55核验任务中心教学循环和与弱指导PBL的区别，已补强现有整体任务—成分教学序列Skill；这不构成2012第7章正文覆盖。m59继续保持进行中，15项候选全部draft。
+
+
+2026-12-27第8章续审
+
+第8章正文未取得。Merrill & Gilbert 2008作者原始稿交叉核验了四阶段同伴互动、任务锚定、反peer-telling边界、建设性批评和阶段衔接；已补强`structured-peer-interaction`。结构框架Skill仍以Merrill 2009作者章节为主要依据，不能误归2012第8章。无新增候选，m59继续进行中。
