@@ -14,7 +14,7 @@ Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Id
 
 ## 当前来源覆盖
 
-source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。1981年原书连续正文未读取；第1章1971年原始论文已读取；第3、7章1972/1975年原始论文的正式出版者摘要和元数据已取得；第9章Zygon正式出版者元数据已取得。
+source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。1981年原书连续正文未读取；第1章1971年原始论文已读取；第3、7章1972/1975年原始论文的正式出版者摘要和元数据已取得；第9章Zygon正式出版者元数据已取得；第2、6、8、10章仍主要依赖作者1984年回顾、目录和版本书目，相关早期文本尚未取得连续正文。
 
 ## 旧七项初步判断
 
@@ -99,3 +99,13 @@ m85当前新库Skill文件共10项，其中3项既有Skill通过内部逻辑验�
 当前10项Skill文件包括3项既有内部逻辑验收项和7项来源受限候选。交叉审计未发现必须立即合并的完全重复项；第7章与第4、5章的应用重叠较强，须取得连续正文后判断是否降为案例文件；第8章与第1章主题相邻，须确认其法律/制度论证是否独立。第3、7、9章均明确保留合著作者归属。详细矩阵和边界分析见m85-core-skill-cross-audit-2026-12-27.md。
 
 当前source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。当前验收范围：internal_coherence_and_role_boundary_review。7项来源受限候选均未标记accepted。
+
+## 本轮继续核验补充（2026-12-27）
+
+1. 第2章：确认1970年早期版本正式题名为“Education for Justice: A Modern Statement of the Platonic View”，收入*Moral Education: Five Lectures*，pp.56–83；1981年卷集改题为“Socratic View”。目前没有逐页校勘，禁止写成逐字重印或完全同文。可用来源包括Harvard University Press电子书章节书目DOI 10.4159/harvard.9780674424944.c3及正式书目记录。
+2. 第8章：确认1967年相关书章收入Theodore Sizer编*Religion and Public Education*，pp.164–183；另有1966年*The School Review*论文，二者不得混同。1981年卷集第八章页码校正为pp.294–310（第九章自p.311起）。本轮仍未取得1967或1981年连续正文。
+3. 第6章：确认1981年章节与1977年Annenberg Conference论文集版本相关，后收入1980年*Moral Development and Politics*；未取得连续正文。
+4. 第10章：1984年Kohlberg本人回顾确认写作年份为1973，并明确说明以正义阶段阐明悲剧形式与经验及第六阶段理性道德的限度；未发现可核验的1973年独立正式出版全文。
+5. 以上来源限制不改变候选状态；不得用作者回顾或二手摘要冒充章节原文。
+
+最新状态：10项Skill文件（3项内部逻辑验收项、7项来源受限候选）；7项候选均未通过原著内容级验收。数量不设上限，以可独立迁移的方法单元为准。
