@@ -2,7 +2,7 @@
 name: cangjie-m148-three-strategies
 description: |
   当你在困境中反复"再努力一点"却无进展，或需要判断该改变自己、改变环境还是换掉环境时使用。语言信号：「该不该换赛道」「已经很努力了还是不行」「适应还是改变规则」「要不要退出」。适用于基层项目推进、职业与团队困境诊断、个人重大选择；不适用于把"换环境"当逃避合理化的场合，也不把三策略当成性格类型。英文触发：adapt shape select / contextual intelligence / should I leave / situational diagnosis / practical intelligence.
-source_book: 《超越智商》 罗伯特·J.斯腾伯格（中译《超越IQ：人类智力的三元理论》）
+source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 第2章情境（适应／塑造／选择）；第9章社会与实用智力；第三节「模型二：三策略」与迁移二
 tags: [contextual, adaptation, shaping, selection, decision]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-demo, cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 # 情境三策略：适应、塑造，还是换掉环境
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
 > 「面对环境只有三条路：适应它、改造它、换掉它。」「现在是该适应、该改造，还是该换环境？——三选一，比'努力一点'有用。」【转述·推断】
 
@@ -121,6 +123,8 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2章情境、第9章实用智力、第三节模型二与迁移二、表6-2 J6、第七节三多处佐证）／V2 ✓（可外推到项目推进、职业选择、团队培养等书中未明说场景）／V3 ✓（"换环境需三项证据""适应优于塑造优于选择但无规格"为反直觉判断）
-- **来源文件**：罗伯特·J.斯腾伯格《超越智商》LY.md
+- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
+- **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
