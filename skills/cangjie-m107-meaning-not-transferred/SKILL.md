@@ -1,7 +1,7 @@
 ---
 name: cangjie-m107-meaning-not-transferred
 description: |
-  当你反复"讲清楚了"对方却没懂，或以为发完文档、邮件、需求就完成了沟通时使用。语言信号：「我明明讲清楚了」「你听懂了吗」「发了文档怎么还是做错了」「为什么我说的是这个他听成那个」。适用于团队沟通、教学讲解、需求传达、科普写作；不适用于合同、操作手册等必须追求精确形式传递的场景。英文触发：meaning cannot be transferred / communication as coordination / listener reconstructs / tell me in your own words.
+  当你反复"讲清楚了"对方却没懂，或以为发完文档、邮件、需求就完成了沟通时使用。语言信号：「我明明讲清楚了」「你听懂了吗」「发了文档怎么还是做错了」「为什么我说的是这个他听成那个」。适用于团队沟通、教学讲解、需求传达、科普写作；不替代合同、操作手册和技术规范中的明确定义、版本控制、测试与签收核验。英文触发：meaning cannot be transferred / communication as coordination / listener reconstructs / tell me in your own words.
 source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
 source_chapter: 第7章 “On Language, Meaning, and Communication”（pp.129–145），重点为“The Construction of Meaning”（p.134）、“Theory of Communication”（p.138）及“To Understand Understanding”（p.141）；第6章 “Constructing Agents: The Self and Others”（pp.113–128）为主体间理解的相关背景。输出检验清单为蒸馏者应用。
 tags: [communication, meaning, transfer, reconstruction, coordination]
