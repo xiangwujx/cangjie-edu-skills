@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 变构学习模型
@@ -50,3 +53,12 @@ Giordan以血液循环、植物营养和光合作用等科学概念为例，说�
 
 ## 验收
 Giordan作者官网变构模型论文全文支持概念网络互动、冲突、整合和重组；1998年书目/目录确认本书相关章节。内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 将变构模型的形成时间追溯到LDES 1987年的尝试及1988年后的发展，不写成1998年《Apprendre!》首次创立。
+- [ ] 区分作者论文中的理论说明与本Skill七步执行流程；执行流程明确标为本库操作化。
+- [ ] 解释概念网络关系重组，不将变构类比说成蛋白质或神经系统的同一生化机制。
+- [ ] 同时保留旧概念的起点作用与其可能成为新知识整合障碍的双重关系。
+- [ ] 不得把该模型宣称为适用于所有学习活动的唯一普遍模型。
+- [ ] 明确作者理论论文只部分描述模型，并指向1987、1989及1992年的其他原始文本。
