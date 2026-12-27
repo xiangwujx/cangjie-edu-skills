@@ -677,3 +677,31 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m107-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m107-current-status-2026-12-27.md
 - 最终验收：sources/m107-final-acceptance-2026-12-27.md
+
+
+## m108 — 《礼记·学记》
+
+**当前状态：原文文本核验完成，解释层仍有边界。** 新库建立13项Skill，全部通过原文段落定位、内部逻辑、职责边界和交接审查。已取得17段古汉语原文并与CTP底本对读；郑玄、孔颖达注疏尚未逐项核完，篇章作者与成篇年代有争议。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | teaching-learning-growth.md | 教学相长 | source_text_verified_interpretation_limited |
+| 2 | learning-stage-progression.md | 学习阶段递进 | source_text_verified_interpretation_limited |
+| 3 | zangxiuxiyou-rhythm.md | 藏修息游 | source_text_verified_interpretation_limited |
+| 4 | teaching-failure-diagnosis.md | 教学失败诊断 | source_text_verified_interpretation_limited |
+| 5 | yushi-sunmo.md | 豫时孙摩 | source_text_verified_interpretation_limited |
+| 6 | shanyu-three-rules.md | 善喻三则 | source_text_verified_interpretation_limited |
+| 7 | four-faults-remedy.md | 四失诊断 | source_text_verified_interpretation_limited |
+| 8 | teacher-adaptation.md | 博喻与教师适应 | source_text_verified_interpretation_limited |
+| 9 | question-bell-rhythm.md | 善问善答 | source_text_verified_interpretation_limited |
+| 10 | teacher-response-calibration.md | 教师回应校准 | source_text_verified_interpretation_limited |
+| 11 | apprenticeship-analogy.md | 类比式入门 | source_text_verified_interpretation_limited |
+| 12 | analogical-classification.md | 比物丑类 | source_text_verified_interpretation_limited |
+| 13 | teacher-qualification-audit.md | 教师资格审查 | source_text_verified_interpretation_limited |
+
+- 来源审计：sources/m108-liji-xueji-source-audit-2026-12-27.md
+- 旧候选审计：sources/m108-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m108-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m108-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m108-current-status-2026-12-27.md
+- 最终验收：sources/m108-final-acceptance-2026-12-27.md
