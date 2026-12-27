@@ -5,6 +5,7 @@
 
 - 方法论框架：见 `FRAMEWORK.md`（能力分层与工作线）
 - m116《课程理论》体系重构：见 `audits/m116/SYSTEM-ARCHITECTURE.md`（七项 Skill 的职责边界、调用顺序与理论归属控制）
+- m116《课程理论》缺口审查：见 `audits/m116/GAP-ANALYSIS.md`（课程编制原理、课程研究方式的候选补充模块）
 - 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
 
 ## 规模
