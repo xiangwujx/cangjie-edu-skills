@@ -4,7 +4,7 @@ description: |
   当你面对大量零散知识点记不住、一做题就发懵，或想解释"高手为什么一眼就看出来"时使用。语言信号：「记不住」「一综合题就懵」「知识点太碎」「高手怎么一眼就会」「怎么把步骤练成自动化」。适用于备考、技能训练、专业知识体系搭建与教学；不适用于只有孤立事实、并无流程结构的纯记忆清单。英文触发：chunking / working memory / expert novice difference / automate steps / deliberate practice。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第4章「组块构建与避免能力错觉」；第7章「搭建组块对抗发懵」；1.2立论二（组块论）；4.2「组块」；七.1论点三
+source_chapter: 第4章「Chunking and Avoiding Illusions of Competence」（pp. 51–82）；第7章「Chunking versus Choking」（pp. 112–125）；第4章为主要出处，第7章为专家化与自动化的补充讨论。
 tags: [chunking, working-memory, expertise, automation, practice]
 related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-switch, cangjie-m153-metaphor-hook, cangjie-m153-sleep-consolidation]
 ---
@@ -15,9 +15,9 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-dual-mode-swi
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
-> 「口默念而心得解——组块来自反复练习，不来自反复阅读。」【解析文本所载短句，原著逐字核验未完成】
+> 组块是把相关信息组织成可整体调用的知识单元；熟练练习有助于提高提取与运用效率。【本Skill概括，不是原著逐字引文】
 
-— 据解析文本「7.2 核心短句」与「4.2 全书核心概念精释◆组块」【原文·短句】，锚点：第4章、第7章、1.2立论二、七.1论点三、4.2组块边界界定
+— 原著定位：Chapter 4, pp. 51–82；Chapter 7, pp. 112–125。当前可确认章节标题与页码；引号内原短句未能在原著中逐字定位，已改为本Skill概括，不作为直接引文。
 
 ---
 
