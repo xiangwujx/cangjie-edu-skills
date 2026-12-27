@@ -7,7 +7,7 @@
 
 ## 一、文件完整性
 
-逐项回读 m59 目录，确认当前有 13 个候选 Skill 文件，全部可读取：
+逐项回读 m59 目录，确认当前有 14 个候选 Skill 文件，全部可读取：
 
 1. `application-feedback-coaching-fade.md`
 2. `component-knowledge-skill-analysis.md`
@@ -22,8 +22,9 @@
 11. `structured-peer-interaction.md`
 12. `task-progression-complexity-design.md`
 13. `tell-show-ask-do-instructional-interactions.md`
+14. `complex-task-performance-scaling-assessment.md`
 
-13/13 文件均具备 R、I、A1、A2、E、B 六个区段，均有来源引用、质量检查项，并明确标记为 draft 或待2012年原著全文核验；未发现把候选稿伪装成定稿的情况。
+14/14 文件均具备 R、I、A1、A2、E、B 六个区段，均有来源引用、质量检查项，并明确标记为 draft 或待2012年原著全文核验；未发现把候选稿伪装成定稿的情况。
 
 ## 二、来源归属检查
 
@@ -35,7 +36,7 @@
 ## 三、尚不能验收的原因
 
 1. 2012年原著第2–22章尚无可核验的连续正文。
-2. 当前13项只是候选清单，不能证明已穷尽全书方法单元。
+2. 当前14项只是候选清单，不能证明已穷尽全书方法单元。
 3. 尚未建立 m59 全书级 claim-evidence matrix；需在章节正文可读后，逐项记录原著主张、正式印刷页码、文本概括、操作化扩展和误读风险。
 4. 因此不得合并、拆分或定稿全部候选项，也不得将 m59 计入完成书数。
 
