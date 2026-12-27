@@ -3,7 +3,7 @@ id: merrill-pebble-in-pond-content-first-design
 title: Pebble-in-the-Pond内容优先教学设计
 domain: education
 source_book: m59
-source_chapters: [11]
+source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
