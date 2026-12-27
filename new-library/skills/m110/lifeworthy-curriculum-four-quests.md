@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: available_source_scope_only
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [perkins, future-wise, curriculum, lifeworthy-learning]
-related_skills: [cangjie-m110-lifeworthy-learning-audit, cangjie-m110-lifeworthy-curriculum-four-quests]
+related_skills: [cangjie-m110-lifeworthy-learning-audit, cangjie-m110-curriculum-scope-six-beyonds]
 ---
 
 # 生活价值课程建构：以四项任务组织课程改进
@@ -36,11 +36,11 @@ related_skills: [cangjie-m110-lifeworthy-learning-audit, cangjie-m110-lifeworthy
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 识别现有课程中具有长期生活价值的学习内容。
-2. 2. 从候选内容中确定优先级。
-3. 3. 检查教学方式能否让知识在适当情境中被调用。
-4. 4. 将内容选择和教学安排整合为跨年级课程结构。
-5. 5. 通过学习者应用证据定期复核课程价值。
+1. 识别现有课程中具有长期生活价值的学习内容。
+2. 从候选内容中确定优先级。
+3. 检查教学方式能否让知识在适当情境中被调用。
+4. 将内容选择和教学安排整合为跨年级课程结构。
+5. 通过学习者应用证据定期复核课程价值。
 
 **完成标准：** 能说明内容选择或课程决策的依据、优先级和适用边界。
 
