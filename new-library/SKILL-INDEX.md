@@ -80,7 +80,9 @@
 | 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2007a综合稿；2009；2012第1章 |
 | 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill 2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
 | 11 | merrill-multimedia-instructional-fit | 多媒体与教学功能匹配审查 | Merrill 2002；2007a综合稿；2009；2012第1章 |
+| 12 | merrill-problem-centered-component-in-context-sequence | 问题中心的整体任务—成分教学序列 | Merrill 2007a综合稿；2007b任务中心论文；2009章 |
+| 13 | merrill-tell-show-ask-do-instructional-interactions | Tell—Show—Ask—Do教学互动事件设计 | Merrill 2007a综合稿；2007b任务中心论文；2009 E3论文 |
 
-补充：Google Books有限预览还显示“问题原型设计”“问题表征样本获取”“整体问题应用教学事件”“结构框架指导下的教练式应用”“教学与学习质量量表”等候选标题；Merrill 2007a综合稿汇集导航、学习者控制、协作和个性化等Implementation审查项。当前11项不构成全书最终清单。必须取得对应2012年章节正文后，判断这些内容是否为独立方法单元。
+补充：Google Books有限预览还显示“问题原型设计”“问题表征样本获取”“整体问题应用教学事件”“结构框架指导下的教练式应用”“教学与学习质量量表”等候选标题；Merrill 2007a综合稿汇集导航、学习者控制、协作和个性化等Implementation审查项。当前13项不构成全书最终清单。必须取得对应2012年章节正文后，判断这些内容是否为独立方法单元。
 
 完整来源范围、章节目录、版本差异与限制见 `sources/m59-merrill-first-principles-2012-source-audit.md`。只有取得并审查2012年原著第2–22章、完成逐项证据定位和工作稿复核后，才能合并/拆分候选Skill并进行最终验收。
