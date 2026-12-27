@@ -7,13 +7,14 @@
 - ISBN：0-06-064761-2
 - 本书为论文/研究汇编，多个章节由合作者共同署名。
 
-## 已建立的五项Skill
+## 新版六项核心Skill
 
 1. `moral-stage-scoring.md` — 道德判断阶段访谈与结构评分。
 2. `moral-orientation-analysis.md` — 道德判断四种取向分析。
 3. `judgment-action-process-analysis.md` — 道德判断—行动过程分析。
 4. `cross-cultural-stage-validation.md` — 道德阶段跨文化纵向验证。
 5. `moral-stage-sequence-validity.md` — 道德发展阶段序列与构念效度审查。
+6. `developmental-transition-reconstruction.md` — 道德发展转变与阶段重构分析。
 
 ## 旧版七项处理
 
@@ -24,11 +25,12 @@
 
 ## 来源限制
 
-已读取1976年原始章节全文，确认其为1984年卷集第2章来源；1984年全书连续正文未读取。跨文化研究原始论文已定位。source_coverage为bibliographic_and_partial_text。
+已核对1984年第一版书目、9章目录、3个附录及章节作者；取得第2章部分页段、第5章测量/附录线索和第6—9章章节摘要。1984年全书连续正文与原始数据未完整取得。source_coverage为bibliographic_and_partial_preview。验收范围为internal_coherence_only。
 
 ## 报告
 
 - 来源审计：`../../sources/m86-kohlberg-psychology-moral-development-source-audit-2026-12-27.md`
 - 旧候选审计：`../../sources/m86-legacy-candidate-audit-2026-12-27.md`
+- 补充证据：`../../sources/m86-source-evidence-addendum-2026-12-27.md`
 - 交叉审计：`../../sources/m86-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`../../sources/m86-final-acceptance-2026-12-27.md`
