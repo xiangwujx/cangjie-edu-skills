@@ -2,8 +2,8 @@
 id: sato2000-listening-interaction-protocol
 name: 倾听与回应承接协议
 skill_type: interaction
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
