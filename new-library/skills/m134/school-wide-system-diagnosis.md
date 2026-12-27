@@ -13,7 +13,6 @@ description: |
   当学校改进陷入单点修补时，检查目标、课程、教学、组织、社区关系与资源配置之间的联动。
 source_chapters:
   - "Chapter 1, Can We Have Effective Schools?"
-claim_status: provisional_source_limited
 
 # 学校整体诊断与系统性改进
 
