@@ -2,7 +2,8 @@
 name: cangjie-m161-structure-diagnosis
 description: |
   当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：structure diagnosis / cognitive water level / conservation probe / reversibility test / stage check.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
+source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
+source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
 source_chapter: 六.第一步"结构诊断（Diagnose）"；2.3"阶段诊断镜"；9.1"阶段水位诊断器"；4.2"认知发展四阶段"
 tags: [diagnosis, conservation, reversibility, stage, prerequisite]
 related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-training-match, cangjie-m161-image-vs-operation, cangjie-m161-action-symbol-ladder]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 # 结构诊断镜：先测认知水位，再决定教什么
 
-## R — 来源摘录（解析稿操作化，非逐字原文）
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「第一步·结构诊断（Diagnose）：先判断对象处于何种认知水位——能用言语复述，还是能进行可逆运算？以『守恒—可逆—观点采择』三探针快速定位。」【解析稿整理；原著页码待核】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
 ### 示例 1：液体守恒任务（经典Piaget任务的简化说明，具体原著出处待核）
 - **问题**：给前运算阶段（约4—7岁）儿童看两杯等量的水，把其中一杯倒入高细杯，儿童断言"高杯的水更多"。
@@ -92,12 +97,12 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 - 只需快速走流程、不需要个体化判断的场合。
 - 对方处于强烈防御或评价焦虑中，诊断任务会被当作刁难。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把言语复述当理解——"没有亲自操作过的知识只是言语的幻影"。
 - 用成人数理逻辑题作唯一标准，把儿童另一种合理思维方式判为"错误"（8.1 方法论偏见）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 阶段呈领域特异性：儿童可能数学超前、另一领域滞后，年龄是统计常态而非硬刻度（4.2、8.1）。
 - 四阶段是理想类型而非发展实况，已被新皮亚杰主义修正为更细粒度模型。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.第一步、2.3、9.1、六.实操分数案例四处佐证）／V2 ✓（可外推到带教、培训、自学、面试等书中未逐一明说的场景）／V3 ✓（"会说是图像、会做才是运算"为反直觉判据）
-- **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
+- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
+- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
 - **蒸馏时间**：2026-12-18
