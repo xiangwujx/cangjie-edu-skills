@@ -2,8 +2,8 @@
 name: cangjie-m109-assimilation-typing
 description: |
   当你设计一个新概念/新单元的教学，不确定该用演绎讲解、归纳概括还是并列比较，或想判断学生把新知挂进旧知的方式时使用。语言信号：「该归纳还是演绎」「新旧知识什么关系」「这是类属还是总括」「怎么教这个概念」。适用于概念教学、单元设计、课件结构编排；不适用于范式跃迁式学习（需摧毁旧框架）或纯技能程序训练。英文触发：subordinate learning / superordinate learning / assimilation / concept hierarchy.
-source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
-source_chapter: 三「推论二·同化」；4.2「同化（Assimilation）与三类学习」；第6章「STEP 2 同化类型判定」；4.3案例1「派生类属与相关类属的分野」
+source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
+source_chapter: Chapter 3 “Meaningful Reception Learning and Retention” (pp.83–126), especially “The Assimilation Process in the Acquisition, Retention, and Organization of Knowledge” (from p.95 onward); Chapter 4 (pp.127–174) for the transfer implications of derivative, correlative, superordinate, and combinatorial learning.
 tags: [assimilation, subordinate, superordinate, concept-learning, instructional-path]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-meaning-form-matrix, cangjie-m109-five-step-lesson-loop]
 ---
