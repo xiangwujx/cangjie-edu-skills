@@ -1653,3 +1653,21 @@ YES24韩国电子书页面确认ISBN 9781118235027、EPUB DRM、出版日期2012
 频道元数据还显示第15a–15d课涉及学生注册、应用幻灯片设计、PowerPoint构造性作答和问卷；第12–14课涉及音视频书签、滚动文本框、交互模板宏与学习者数据保存。这为附录第451页“Adding Assessment Capabilities to PowerPoint”提供了新的作者配套实施材料追踪路径。当前只核验到频道及视频标题/简介，尚未逐视频读取或取得转录，因此没有新增原著正文覆盖。
 
 来源：M. David Merrill本人YouTube频道搜索结果与频道说明：https://www.youtube.com/@mdavidMerrill
+
+
+## 4BX. Merrill本人在线课程与视频工作坊权限核查（2026-12-27）
+
+继续核查Merrill个人网站的Presentations页面及其链接：
+
+1. **First Principles of Instruction Course**：作者网站说明该studio course以做中学为主，目标是让学习者设计一节以问题为中心的课程/模块/短课程；课程包含8个教学模块、6项Instructional Design Assignments和额外资源。作者说明教材描述并示范课程内容及作业指导，作者会审阅作业、评论并允许学习者修订。点击报名链接后，页面要求输入Email和Password；本轮没有课程账号，因此不能读取模块和作业材料。
+2. **Designing Interactive Instructional Templates workshop**：作者网站说明共有19个短视频课程，约2小时，并另有配套作业/导师指导形式。点击YouTube播放列表可确认播放列表存在，但网页读取器未取得各视频转录；作者YouTube频道公开列出Lesson 1–15标题。该材料可能直接补充第4、5、9章互动事件模板及附录PowerPoint实现，但在未逐视频核验前不提取具体步骤。
+3. **作者演讲与讲座**：网站列出First Principles理论介绍、Pebble模型讲座、E3有效/高效/投入教学演讲，以及书籍介绍视频。它们是作者本人解释材料，不等同于2012年图书正文。
+
+证据归属规则：这些材料可作为“作者本人配套教学/实施解释”单列；若其中内容明确映射书中章节或页码，可用于解释该章节方法，但不能倒推为原书文字。课程报名页面需账户认证，工作坊视频可公开访问但目前未取得转录。不得把访问受限的课程内容记为已读取。
+
+来源：
+- Merrill个人网站Presentations：https://mdavidmerrill.wordpress.com/presentations-2/
+- First Principles Course报名页：https://mdavidmerrill.instructure.com/enroll/9P4APF
+- Designing Interactive Instructional Templates YouTube播放列表：https://www.youtube.com/playlist?list=PLU3pSABcfKnrjl-4FVU9ndLTn0HvPoUkL
+
+**状态：**增加作者本人辅助材料的可用性边界与后续核验路径；未取得新正文或课程作业材料，2012原著正文覆盖率不变。
