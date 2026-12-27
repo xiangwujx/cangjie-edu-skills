@@ -28,7 +28,8 @@
 - 已完成：m79 — Nel Noddings, *The Challenge to Care in Schools: An Alternative Approach to Education*（2005第二版）。4项新建Skill通过内部逻辑验收；直接正文覆盖第5章、第12章，其他章节限制保留。最终记录：sources/m79-final-acceptance-2026-12-27.md。
 - 已完成：m80 — 列夫·维果茨基《思维与语言》（1934年俄语原著）。7项核心Skill通过内部逻辑验收；第1–5章、第7章直接文本已读，第6章限制保留。最终记录：sources/m80-final-acceptance-2026-12-27.md。
 - 已完成：m81 — 列夫·维果茨基《教育心理学：简明教程》（1926年俄语原著）。旧版七项中4项降为共享工具，3项保留待原文核验；当前没有足够正文证据建立作者专属Skill。最终记录：sources/m81-stage-acceptance-2026-12-27.md。
-- 当前进行中：m82 — 列夫·维果茨基《社会中的心理》，需先确认原著文本来源、编辑版本和各篇文章的原始出处。
+- 已完成：m82 — 列夫·维果茨基《社会中的心理》（*Mind in Society*, 1978编辑集本）。追溯俄文来源后建立6项Skill并通过内部逻辑验收；第1–4章1930年稿文本学争议已记录。最终记录：sources/m82-final-acceptance-2026-12-27.md。
+- 当前下一本：m83 — 以catalog.json中的正式书目为准。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
