@@ -31,10 +31,18 @@ source_coverage：partial_text（1998年书目和目录已核；作者官网变�
 - didactic-environment-design（作者官网论文第3.4节）
 - epistemic-reflection-and-metacognition（“savoir sur le savoir”）
 
-## 验收结论
+## 本轮复核与最终结论（2026-12-27）
 
-m98已完成内部逻辑验收：8项Skill accepted。社会对峙并入真实对峙设计；教学环境设计和认识活动反思作为新增独立功能。
+m98共8项Skill，全部完成内部逻辑、输入输出、执行步骤、停止条件、职责边界和跨项交接复核；全部补齐claim_status、source_book_role、internal_review和quality_checks。
 
-source_coverage：partial_text（1998年书目/目录已核；作者官网变构模型论文全文已读；1998年书本身未取得连续正文）。
+- **7项accepted**：核心主张由作者官网独立一手理论论文对应章节支持；执行流程属于本库操作化。不得表述为1998年《Apprendre!》连续正文已核验。
+- **1项provisional_source_limited**：questioning-culture-development。当前直接依据主要为1998年书目、目录和出版者简介；内部逻辑通过，但缺少作者连续原文支持。
+- 变构模型形成史已纠正：作者说明研究尝试始于1987年、1988年后继续阐明；1998年《Apprendre!》不是模型首次创立文本。
+- 作者官网论文第3节开头说明该文只部分描述模型，并指向1987、1989及1992年其他文本；不得把该论文当作模型完整理论体系。
+- 社会对峙并入真实对峙设计；教学环境设计和认识活动反思保留为独立功能。
+- 不再重复追查无结果的1998年全书入口。
+
+source_coverage：partial_text（1998年书目/目录已核；作者官网一手理论论文全文已读；1998年书本身未取得连续正文）。
 验收范围：internal_coherence_only。
+最终状态：内部逻辑验收完成（来源受限）。
 最终报告：m98-final-acceptance-2026-12-27.md。
