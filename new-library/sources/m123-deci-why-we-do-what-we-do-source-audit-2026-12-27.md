@@ -2,7 +2,7 @@
 
 ## 1. 目标版本
 
-- 作者：Edward L. Deci；Richard Flaste参与写作/叙述整理。
+- 署名作者/合作者：Edward L. Deci、Richard Flaste（书目记录将Flaste列为共同贡献者；不进一步推定其具体写作分工）。
 - 原书名：*Why We Do What We Do: The Dynamics of Personal Autonomy*。
 - 出版社：G. P. Putnam's Sons，1995。
 - 原著语言：英语。
@@ -78,6 +78,13 @@
 5. 1999年奖励元分析晚于1995年原书，必须区分时间和证据来源。
 6. “自主、胜任、关系”三需要框架来自更广泛SDT理论；原书重点章节为自主和胜任，关系需要的完整论证应补充外部来源。
 
-## 6. 结论
+## 6. 外部理论与后续研究书目
+
+- Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist, 55*(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68。用于三种基本心理需要及更广SDT框架。
+- Kasser, T., & Ryan, R. M. (1993). A dark side of the American dream: Correlates of financial success as a central life aspiration. *Journal of Personality and Social Psychology, 65*(2), 410–422. https://doi.org/10.1037/0022-3514.65.2.410。
+- Kasser, T., & Ryan, R. M. (1996). Further examining the American dream: Differential correlates of intrinsic and extrinsic goals. *Personality and Social Psychology Bulletin, 22*(3), 280–287. https://doi.org/10.1177/0146167296223006。研究摘要包含四类内在、三类外在目标内容。
+- Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. *Psychological Bulletin, 125*(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627。属于1995年原书之后的元分析。
+
+## 7. 结论
 
 m123目标版本锁定为1995年英语原著，共13章。书目和目录已核，完整正文未取得。新库建立八项Skill，分别标明原著主题、后续SDT研究和分析者操作化，撤销旧解析中把外部理论、后续研究和九步流程归为原作者的做法。
