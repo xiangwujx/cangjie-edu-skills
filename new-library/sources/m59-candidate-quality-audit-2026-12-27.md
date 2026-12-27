@@ -422,3 +422,38 @@ Merrill 2002年作者原文已明确区分理论共同性与实证支持：该�
 - “学科结构导向的评价与考试设计”：要求评价分类和策略选择与目标内容结构一致，避免只因工具形式而误判质量；
 - “课程试行、研究与迭代修订”：把候选方法视为可检验假设，依据原始证据修订，并保留不确定性。
 它们作为审计方法使用，不替代Merrill原著证据。
+
+
+
+## 三十三、15项候选职责边界复核（本轮已读取全部候选R/I/B）
+
+本轮逐项复核15个候选Skill的Role、Instructions和Boundaries，并依据m58审计Skill检查方法职责是否与目标对象一致。
+
+| 候选Skill | 唯一主要对象 | 与相邻Skill的边界 |
+|---|---|---|
+| problem-centered-whole-task-design | 定义和规格化整体真实任务 | 不负责排序任务难度或安排成分教学 |
+| task-progression-complexity-design | 设计完整任务的复杂度/变式序列 | 不负责定义整体任务规格 |
+| component-knowledge-skill-analysis | 从任务序列识别共同步骤、产物、属性、子步骤和资源，并分类成分学习结果 | 任务拆解与五类学习结果分类是两条分析轴 |
+| problem-centered-component-in-context-sequence | 将成分教学嵌入整体任务递进 | 不替代整体任务规格和复杂度排序 |
+| tell-show-ask-do-instructional-interactions | 为具体成分选择互动事件 | 不负责示范质量或应用反馈的完整设计 |
+| demonstration-outcome-alignment | 检查示范是否与成分类型/目标表现匹配 | 不负责设计完整Tell/Ask/Do序列 |
+| application-feedback-coaching-fade | 设计应用、反馈和教练渐退 | 不负责学习者整体任务分级测量 |
+| prior-experience-activation | 激活或补足相关先备经验和心智模型 | 不等同于一般前测或课程动机设计 |
+| structural-framework-design | 为多成分任务建立组织结构和心智模型支持 | 不代替内容成分分析和具体示范/练习 |
+| integration-transfer-public-performance | 反思、个人化创造、公开展示和迁移整合 | 同伴互评只是可选支持方式 |
+| structured-peer-interaction | 组织个人解答、小组整合、同伴批评和修订 | 不等同于整合原则整体，也不是任务中心策略必需条件 |
+| multimedia-instructional-fit | 审查媒体的教学功能与注意干扰 | 不等同于示范/应用本身 |
+| e3-course-critique-audit | 审查既有课程/教学产品的E3实施质量 | 不测学习者能力，也不做设计原型形成性评价 |
+| complex-task-performance-scaling-assessment | 评价学习者完成复杂整体任务的表现等级 | 不评价课程产品质量或教学策略层级 |
+| pebble-in-pond-content-first-design | 组织宏观教学产品设计层级及依赖关系 | 不代替任何专项任务、成分、互动或评价Skill |
+
+**职责交叉判断：**
+- 目前未发现需要合并的完全重复Skill；若合并，反而会把任务规格、任务排序、成分拆解、成分教学序列等不同决策层混在一起。
+- `component-knowledge-skill-analysis`与`tell-show-ask-do-instructional-interactions`有输入输出关系，不是重复：前者识别和分类成分，后者据成分类型选择事件。
+- `tell-show-ask-do-instructional-interactions`与示范/应用两个Skill是编排层与专项质量层关系，不是重复。
+- `integration-transfer-public-performance`与`structured-peer-interaction`有部分活动交集；前者覆盖反思、创造和公开展示等更广的整合目标，后者只处理一种具体的同伴协作/批评程序。
+- `e3-course-critique-audit`与Pebble设计质量控制、原型形成性评价保持边界：审查既有产品、指导设计产品和评价开发中原型是不同对象。
+- `complex-task-performance-scaling-assessment`与E3课程审查保持边界：学习者表现等级不能替代产品质量评价。
+- `pebble-in-pond-content-first-design`与整体任务规格/任务递进/成分分析保持宏观流程与专项执行的分层关系。
+
+**本轮不新增、不合并Skill。** 15项候选仍需在2012年目标书正文覆盖不足的问题解决后，再进行最终方法单元验收。
