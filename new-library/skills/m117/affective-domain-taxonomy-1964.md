@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_scope_and_claim_boundary
 claim_status: original_taxonomy_claims_plus_later_frameworks_and_analyst_operationalization
 tags: [bloom, krathwohl, taxonomy, educational-objectives, assessment]
-related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-taxonomy-scope-and-limits]
+related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-psychomotor-domain-attribution, cangjie-m117-taxonomy-scope-and-limits]
 ---
 
 # 情感领域五级：从接受到价值体系内化
@@ -36,12 +36,12 @@ Handbook II于1964年出版，作者为David R. Krathwohl、Benjamin S. Bloom和
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确情感目标指向。
-2. 2. 判断学习者是否注意并愿意接受。
-3. 3. 观察其参与和回应。
-4. 4. 分析是否表现出价值偏好或承诺。
-5. 5. 检查是否形成价值组织和相对稳定的行为倾向。
-6. 6. 对证据保持间接性说明。
+1. 明确情感目标指向。
+2. 判断学习者是否注意并愿意接受。
+3. 观察其参与和回应。
+4. 分析是否表现出价值偏好或承诺。
+5. 检查是否形成价值组织和相对稳定的行为倾向。
+6. 对证据保持间接性说明。
 
 **完成标准：** 能说明所用分类版本、目标领域、任务证据和适用边界。
 
