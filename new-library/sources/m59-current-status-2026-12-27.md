@@ -763,3 +763,20 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 本轮结论：第6章原文仍未取得；其潜在缺漏仍为整题问题解决事件分析、整题应用事件编排及结构框架支持下的教练式应用。Merrill 2018与Cook 2019材料继续作为后续作者文本/第三方操作化研究分别对照，不替代2012正文。15项候选维持draft，不新增、不定稿。
 
 本轮检查依据：Wiley Instructor Companion Site目录及第6章页面、教师验证页；Google Books目标书书目与预览入口。详见公开网页来源记录。
+
+
+## 62. Google Books 2012目标书内部标题线索再核验（2026-12-27）
+
+本轮再次检索Google Books目标书记录，发现Selected pages/Contents中出现更具体的内部标题和术语：
+- 第6章相关：Prescribed Instructional Events for Whole Problem Application；Coached Problem Application Using Structural Framework；Problem-solving event procedure。
+- 第13章相关：Acquire a Sample of Problem Portrayals。
+- 第15章相关：Component Skill Checklists；Checklist for Component Skills in Photograph Composition。
+- 第18章相关：Conditions；Teaching and Learning Quality Scales。
+
+证据边界：这些内容来自2012年目标书的Google Books索引/预览元数据，属于内部标题与检索词，不是连续正文。它们可用于定位待核验的章节内容，但不能据此复原流程、检查表条目、评价量规或判定规则。
+
+另重新读取Merrill本人2009年章节全文（Reigeluth & Carr-Chellman编，*Instructional-Design Theories and Models*, Vol. III, Chapter 3）。该文可直接交叉核验三类可迁移技能（kinds-of/how-to/what-happens）、Tell/Ask/Show/Do匹配、任务中心递进、成分技能教学、结构—指导—教练—反思深层循环及整合原则。但它是2009年独立章节，不属于2012年书正文，不能替代目标书逐章核验。
+
+对候选Skill的审计提示：第6章的整题应用事件处方仍缺2012正文；第13章需核验问题表征样本的采集与选择；第15章需核验组件技能访谈/检查表；第18章需核验评价条件与量表。当前不据索引新建Skill，不把2009章节内容标注为2012 source_chapters。15项候选继续draft。
+
+来源：Google Books 2012目标书Selected pages/Contents与Common terms；Merrill 2009作者章节全文。详见对应网页来源及原著来源审计记录。
