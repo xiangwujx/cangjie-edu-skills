@@ -2,7 +2,8 @@
 name: cangjie-m159-decentering-drill
 description: |
   当你想训练自己或孩子"站到别人立场上看"、化解自我中心、提升观点采择能力时使用。语言信号：「他只从自己角度看」「换位思考」「如果你是他会怎么想」「以自我为中心」。适用于亲子游戏、冲突调解、共情训练、写作视角转换、成人自我反思；不适用于需要坚持原则底线或对方立场有毒不宜采择的场合。英文触发：decentering / perspective taking / socio-centric shift / egocentrism / theory of mind.
-source_book: 《儿童的语言和思维》 让·皮亚杰
+source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
+source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 1.2核心立论「去中心化论」；4.1分部分核心论点（论点六）；4.2「去中心化」「自我中心主义」；六「第六步·观点采择练习（Perspectivize）」；9.1「去中心化终身观」
 tags: [decentering, perspective-taking, egocentrism, empathy, development]
 related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens, cangjie-m159-nine-step-listening-loop, cangjie-m159-understanding-explanation-gap]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 
 # 去中心化练习：观点采择是终身的温和训练
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「发展的方向是不断"去中心化"——从以己为世界中心，到逐步采择他人观点；社会化言语的成熟是去中心化的声学证据。」【原文·短句】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验依据与案例化演示 (Past Application)
+
+> **案例归属规则：**皮亚杰在Maison des Petits等场域开展或记录的观察、原著中的访谈片段、后续维果茨基等人的理论回应，以及本Skill构造的教学/沟通工具必须分别标明。不能将后续理论解释倒置为皮亚杰原著结论。
 
 ### 案例 1："如果你是小熊"的游戏提问（六章 第六步）
 - **问题**：如何为尚不能自发采择观点的孩子提供练习场？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 - 对方立场有毒、操纵性强，采择只会被利用的场合。
 - 信息严重不足，切换视角只会变成臆测。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把自我中心当道德"自私"来谴责——它是认知未分化状态，是发展必经环节（4.2）。
 - 把去中心化当"一次完成"——成人亦有自我中心余绪，是终身练习（9.1）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 观点采择在前运算期的成熟年龄（7—8岁）来自特定样本，跨文化差异大。
 - 数字时代 AI 作为"永远迎合、无立场可采择"的对话对象，使去中心化路径被改写（Q6）。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论四、4.1论点六、4.2去中心化/自我中心主义、六第六步、9.1多处佐证）／V2 ✓（可外推到冲突调解、写作视角、管理决策等书中未明说场景）／V3 ✓（"去中心化永无完成时、自我中心非自私"为反直觉判据）
-- **来源文件**：让·皮亚杰《儿童的语言和思维》Y.md
+- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
+- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
 - **蒸馏时间**：2026-12-18
