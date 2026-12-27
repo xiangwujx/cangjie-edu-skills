@@ -128,6 +128,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - 课程E3评价与教学诊断；
 - 结构化同伴协作与同伴批评；
 - 多媒体与教学目标/注意资源匹配；
+- 教学实施支持：导航、学习者控制、协作和个性化（见Merrill 2007a综合稿Implementation部分；待核验2012年相关章节是否形成独立方法单元）；
 - structure–guidance–coaching–reflection教学结构循环（待2012年相关章节正文确认）；
 - 问题原型、问题表征采样、整体问题应用事件、功能原型定稿与教学评价程序（仅见预览标题，须取得正文后判断是否独立成Skill）。
 
