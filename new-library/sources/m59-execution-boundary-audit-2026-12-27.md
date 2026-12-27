@@ -76,3 +76,29 @@ A1 inputs were checked against actual E-step dependencies and the cross-Skill ha
 - multimedia-instructional-fit now explicitly receives the event applicability map and established demonstration/application requirements.
 
 The component-in-context Skill's event-map input was corrected in the preceding step. All updates succeeded. This closes several hidden interface assumptions: downstream Skills must list in A1 the upstream outputs they actually consume.
+
+## Stop-condition recheck and corrections — 2026-12-27
+
+A fresh full-file check contradicted an earlier 15/15 stop-condition claim: only 5 candidates had an explicit “停止条件” section. The remaining 10 were corrected with role-specific stopping criteria:
+
+- application-feedback-coaching-fade: independent performance across varied new situations; restore support if performance remains unstable.
+- component-knowledge-skill-analysis: stop decomposing when all required task components are traceable and sufficient for instructional design; avoid over-decomposition.
+- demonstration-outcome-alignment: stop when applicable Show events accurately portray the target; do not force Show where the event map does not prescribe it.
+- e3-course-critique-audit: stop when all applicable evidence is reviewed, uncertainty is recorded, and repair priorities are documented; do not score unobserved items.
+- integration-transfer-public-performance: stop the current cycle after reflection, personal use and public performance evidence are recorded; keep transfer pending until actual use is observed.
+- multimedia-instructional-fit: stop when each retained medium has an instructional function, irrelevant/competing elements are removed, and learner testing shows no interference; mark unverified effects as pending.
+- pebble-in-pond-content-first-design: stop macro orchestration when stage inputs/outputs are traceable; do not claim unverified 2012 prototype/finalization/evaluation/checklist procedures are complete.
+- prior-experience-activation: stop when relevant experience is activated or supplied and connected to the new task; do not force recall of absent or irrelevant experience.
+- problem-centered-whole-task-design: stop when inputs, outputs, process, criteria and representative portrayal are specified and components are traceable.
+- structured-peer-interaction: stop when peer interaction serves a phase objective and produces usable evidence; omit activities that only repeat information or add no value.
+
+Full re-read of all 15 candidate files after the updates:
+- 15 files; 15 unique IDs;
+- 15/15 draft;
+- R/I/A1/A2/E/B complete 15/15;
+- output definition 15/15;
+- explicit stopping condition 15/15;
+- original-text evidence-boundary section 15/15;
+- exceptions: 0.
+
+This is a structure and workflow recheck only. It does not establish full 2012 target-book chapter coverage or method validation.
