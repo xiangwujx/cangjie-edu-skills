@@ -34,7 +34,7 @@ quality_checks:
   - how-to：Tell步骤和顺序；Show实际执行程序；Ask回忆步骤；Do独立完成程序。
   - what-happens：Tell过程条件与结果；Show具体过程；Ask回忆条件和结果；Do根据条件预测结果，或根据异常结果找出缺失/错误条件。
 - Ask是记忆/回忆检查，Do是应用表现；不能把大量Ask题目当成Do能力的证据。
-- 每类互动必须服务于整体任务目标；需要时把组件层互动嵌入整体任务递进。
+- 每类互动必须服务于整体任务目标；本Skill负责判定各成分适用哪些互动事件及其功能，不负责把多个事件组合成完整教学策略，也不负责把各成分策略整合为问题解决策略。
 
 # A1 — Inputs
 
@@ -49,22 +49,22 @@ quality_checks:
 1. 明确学习者最终需要完成的整体任务及可观察表现。
 2. 将课程内容拆分为必要成分，并归入information-about、parts-of、kinds-of、how-to或what-happens。
 3. 为每个成分建立策略映射表，按作者Table 7选择适用事件；不要求每类成分都填满四列。
-4. 为每个成分形成一份“规定教学事件包”：明确该成分的一般信息与具体表征，选择适用的Tell/Show/Ask/Do事件，说明事件之间的衔接、学习者指导、反馈/教练，以及如何回到整体任务应用。事件包的顺序由成分类型和任务需要决定，不设适用于所有内容的固定四步顺序。
+4. 为每个成分建立事件映射记录：明确一般信息与具体表征，并列出适用的Tell/Show/Ask/Do事件及其功能。只记录事件层的选择，不在本Skill编排完整教学策略包、指导/反馈/教练组合或问题解决策略；这些属于更高层策略组合，须由独立方法处理。
 5. 设计Tell：提供相应定义、名称、位置、步骤、过程条件或结果信息。
 6. 设计Show：对kinds-of提供正例和反例；对how-to示范程序；对what-happens示范过程。information-about与parts-of不在Table 7中配置独立Show事件；必要图示可作为辅助表征，但需标注为设计者的操作化选择。
 7. 设计Ask：要求学习者回忆对应信息，如定义、部件名称、步骤、条件或结果；记录错误并提供纠正反馈。
 8. 设计Do：对kinds-of要求分类新例；对how-to要求执行程序；对what-happens要求预测后果或找出缺失/错误条件。整体任务另设置Do，要求学习者整合必要成分完成新任务。
 9. 将组件层Tell/Show/Ask/Do事件嵌入整体任务序列，检查是否在后续任务中要求学习者真正应用。
 10. 对照学习目标检查Ask与Do：若目标是执行任务或解决问题，必须有Do表现证据，不能只用问答测验代替。可参考Merrill 2018作者后续章节对DOidentify（识别新实例/步骤/结果）与DOexecute（执行程序）的区分，但需先确认目标内容类型；该后续术语不作为2012年原文用语的直接证据。
-产出：目标—成分—互动事件矩阵、每项成分的规定教学事件包、Tell材料、Show示范、Ask回忆检查、Do应用任务、反馈与评价规则。
+产出：目标—成分—互动事件矩阵、事件适用性说明、Tell/Show/Ask/Do事件定义与功能记录。Show内容设计由示范Skill负责，Do练习及支持由应用Skill负责。
 
 # B — Boundaries
 
 原著明示：Merrill 2009年E3论文Table 7按五类成分知识分别配置Tell/Show/Ask/Do：information-about与parts-of仅列Tell/Ask；kinds-of列Tell/Ask/Show/Do；how-to列步骤与程序示范/执行；what-happens列条件—结果信息、过程示范、预测后果或诊断条件。版本边界：Merrill 2002年Application Corollary及2006年scaled-strategy Table 1对parts-of另列部件定位练习/应用，2006年还将Location列为portrayal；2009年E3 Table 7的Show/Do空栏是后续表格的特定配置，不能消除早期文本中的差异。2012年目标书p.39应用段落被截断，故2012年最终规则尚未确认。该表脚注明确说明策略表改编自Merrill 1999、2001年材料。Merrill 2007b任务中心论文将这些互动事件嵌入整体任务和成分技能教学；2009年E3文章另提供互动事件摘要和质量量规。Merrill 2018作者章节另提供以主题为行、Tell/Ask/Show/Do为列的课程修订矩阵，并区分DOidentify与DOexecute；该材料是后续作者综合文本，不能冒充2012年第4章原文。
 
-操作化扩展：本Skill将作者分散在任务中心策略、E3课程审查和知识成分分类中的互动事件整合成设计矩阵和成分级规定教学事件包。
+操作化扩展：本Skill将作者分散在任务中心策略、E3课程审查和知识成分分类中的互动事件整理成事件适用性矩阵。完整教学策略的事件组合与编排不属于本Skill范围。
 
-边界：四类事件不等于固定、机械的线性教学顺序，也不意味着每项成分都必须具备四种事件。作者Table 7明确对information-about与parts-of留空Show/Do；课程整体层面可同时包含四类事件，但必须按各成分目标选择。其具体组合应由目标表现、成分类型、任务复杂度和学习者经验决定。本Skill聚焦互动事件的选择与编排；Show的内容匹配细节由示范Skill处理，Do的练习、反馈和指导渐退由应用Skill处理。2012年目标书第4章Instructional Interaction正文尚未取得，本Skill不能替代该章，也不能声称已复现2012年书中的完整互动分类。
+边界：四类事件不等于固定、机械的线性教学顺序，也不意味着每项成分都必须具备四种事件。作者Table 7明确对information-about与parts-of留空Show/Do；课程整体层面可同时包含四类事件，但必须按各成分目标选择。其具体组合应由目标表现、成分类型、任务复杂度和学习者经验决定。本Skill聚焦互动事件的分类、适用性判断和映射；Show的内容匹配细节由示范Skill处理，Do的练习、反馈和指导渐退由应用Skill处理。把Content与Interaction组合成完整Instructional Strategy的上层程序，以及把Instructional Strategies整合成Problem Solving Strategy的更高层程序，分别是2012年目标书第5、6章的待核验职责；当前不在本Skill内代替这两章。2012年目标书第4章Instructional Interaction正文尚未取得，本Skill不能替代该章，也不能声称已复现2012年书中的完整互动分类。
 
 停止条件：当每项目标成分均已配置与其类型相适配的事件，且需要真实执行/问题解决的目标已有Do表现证据时，完成事件设计；不得为填满四列而给information-about或parts-of强行添加Table 7未规定的Show/Do。
 
