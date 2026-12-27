@@ -29,7 +29,7 @@ quality_checks:
 - Tell（presentation）呈现一般信息；Show（demonstration）呈现具体实例或操作表征；Ask（recall）检查学习者能否回忆信息；Do（application）要求学习者把信息用于具体表征或任务。
 - 先按五类成分知识匹配互动形式：
   - information-about：Tell呈现事实、关联和限定信息；Ask回忆这些信息；Table 7未列出独立Show或Do事件。
-  - parts-of：Tell呈现部件名称、描述及相对于特定整体的位置；Ask回忆名称和位置；Table 7未列出独立Show或Do事件。Table 6虽将“部件相对整体的位置”列为portrayal内容，但不能据此推导出Table 7没有列出的Show/Do事件。
+  - parts-of：按Merrill 2009年E3论文Table 7，Tell呈现部件名称、描述及相对于特定整体的位置；Ask回忆名称和位置；该表未列出独立Show或Do事件。版本比较需另行保留：Merrill 2006年scaled-strategy论文Table 1将Location列为parts-of的portrayal、Find Location列为application；Merrill 2002年论文也把locate/name/describe each part列为练习。因此2009 Table 7的空栏不能被解释为作者在所有年份都否定部件定位演示/应用。
   - kinds-of：Tell类别定义；Show正例和反例；Ask回忆定义；Do分类新例。
   - how-to：Tell步骤和顺序；Show实际执行程序；Ask回忆步骤；Do独立完成程序。
   - what-happens：Tell过程条件与结果；Show具体过程；Ask回忆条件和结果；Do根据条件预测结果，或根据异常结果找出缺失/错误条件。
@@ -60,7 +60,7 @@ quality_checks:
 
 # B — Boundaries
 
-原著明示：Merrill 2009年E3论文Table 7按五类成分知识分别配置Tell/Show/Ask/Do：information-about与parts-of仅列Tell/Ask；kinds-of列Tell/Ask/Show/Do；how-to列步骤与程序示范/执行；what-happens列条件—结果信息、过程示范、预测后果或诊断条件。该表脚注明确说明策略表改编自Merrill 1999、2001年材料。Merrill 2007b任务中心论文将这些互动事件嵌入整体任务和成分技能教学；2009年E3文章另提供互动事件摘要和质量量规。Merrill 2018作者章节另提供以主题为行、Tell/Ask/Show/Do为列的课程修订矩阵，并区分DOidentify与DOexecute；该材料是后续作者综合文本，不能冒充2012年第4章原文。
+原著明示：Merrill 2009年E3论文Table 7按五类成分知识分别配置Tell/Show/Ask/Do：information-about与parts-of仅列Tell/Ask；kinds-of列Tell/Ask/Show/Do；how-to列步骤与程序示范/执行；what-happens列条件—结果信息、过程示范、预测后果或诊断条件。版本边界：Merrill 2002年Application Corollary及2006年scaled-strategy Table 1对parts-of另列部件定位练习/应用，2006年还将Location列为portrayal；2009年E3 Table 7的Show/Do空栏是后续表格的特定配置，不能消除早期文本中的差异。2012年目标书p.39应用段落被截断，故2012年最终规则尚未确认。该表脚注明确说明策略表改编自Merrill 1999、2001年材料。Merrill 2007b任务中心论文将这些互动事件嵌入整体任务和成分技能教学；2009年E3文章另提供互动事件摘要和质量量规。Merrill 2018作者章节另提供以主题为行、Tell/Ask/Show/Do为列的课程修订矩阵，并区分DOidentify与DOexecute；该材料是后续作者综合文本，不能冒充2012年第4章原文。
 
 操作化扩展：本Skill将作者分散在任务中心策略、E3课程审查和知识成分分类中的互动事件整合成设计矩阵和成分级规定教学事件包。
 
