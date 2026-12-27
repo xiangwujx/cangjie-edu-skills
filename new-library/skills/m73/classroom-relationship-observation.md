@@ -2,8 +2,8 @@
 id: sato2000-classroom-relationship-observation
 name: 课堂关系与互动状态观察
 skill_type: observation
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
