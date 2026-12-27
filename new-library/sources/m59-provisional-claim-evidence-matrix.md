@@ -184,3 +184,16 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | Instructional strategy scaling | 教学策略落实首要原则的层级及其假设性增益 | Merrill 2006a，印刷pp.8–16 | Level 0–3不是学习者能力等级，也不是已验证的标准化量表 |
 
 2012年目标书第2章§2.5标题为“Evaluating Complex Problem Solving”，仅能确认主题相关；在取得该节正文前，现有复杂任务表现Skill不得映射为已覆盖第2章§2.5。
+
+
+
+## 第3–6章原著正文缺口与作者其他年份交叉证据
+
+| 2012目标书章节 | 起始页 | 作者其他年份可交叉核验的原始材料 | 相关候选 | 当前状态 |
+|---|---:|---|---|---|
+| 第3章 Instructional Content | 47 | Merrill 2009 E3论文印刷pp.9–10，Table 6及五类成分内容说明 | `component-knowledge-skill-analysis` | 2012正文未取得；不标记章节覆盖 |
+| 第4章 Instructional Interaction | 69 | Merrill 2009 E3论文印刷pp.4–5，Table 2及事件记录程序；Merrill 2007b任务中心论文 | `tell-show-ask-do-instructional-interactions` | 2012正文未取得；不标记章节覆盖 |
+| 第5章 Instructional Strategies | 87 | Merrill 2009 E3论文印刷pp.5–16，Table 3/4及原则、成分策略说明 | 示范、应用、激活、多媒体等候选 | 2012正文未取得；不标记章节覆盖 |
+| 第6章 Instructional Strategies for Problem Solving | 121 | Merrill 2007b任务中心论文；Merrill 2006复杂任务研究 | 整体任务、任务递进、复杂任务候选 | 只有目录标题；不得推定2012章完整方法 |
+
+说明：上述对应关系只是检索和交叉核验路线，不构成2012年目标书章节内容的直接证据。
