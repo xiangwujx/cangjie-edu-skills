@@ -2,8 +2,8 @@
 id: sato2000-relationship-change-synthesis
 name: 课堂与学校关系改进综合框架
 skill_type: orchestration
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
