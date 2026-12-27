@@ -48,3 +48,8 @@
 - 候选扩展图：`../../sources/m79-method-candidate-expansion-2026-12-27.md`
 
 Skill数量按独立决策功能决定；相邻章节若没有独立判断逻辑、产出和停止条件，不强行拆分。
+
+
+## 最终验收
+
+m79已按内部逻辑自洽标准完成，4/4项新建Skill accepted。最终报告：`../../sources/m79-final-acceptance-2026-12-27.md`；交叉审计：`../../sources/m79-core-skill-cross-audit-2026-12-27.md`。source_coverage为bibliographic_and_partial_text，仅第5章和第12章连续正文已读；其余章节未读取，不宣称全书原文核验。
