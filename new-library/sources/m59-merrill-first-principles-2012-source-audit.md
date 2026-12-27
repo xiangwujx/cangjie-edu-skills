@@ -412,3 +412,24 @@ Selected pages/Contents中出现下列具体标题或词项：
 3. 示范中的注意聚焦指导（attention-focusing guidance）及指导推论。
 
 在取得更多2012年原文片段前，不新增正式Skill、不推断具体步骤，也不把目录标题或术语词项当作完整方法证据。
+
+
+## 4O. 作者本人公开课程与视频资源核验
+
+作者个人网站的Presentations页面确认：
+- 有一段约24分钟的 *Introduction to First Principles of Instruction book* 视频；
+- 有作者本人约26分钟的 *First Principles of Instruction Theory* 视频；
+- 有作者本人约32分钟的 *Pebble-in-the-Pond Instructional Design* 视频；
+- 作者另提供一门以该书为内容依据的studio course，页面说明课程有8个教学模块、6项教学设计作业，作业内容和指导在教材中说明；课程注册跳转至Canvas登录/注册页面。
+- 作者YouTube频道自述其视频用于回顾、扩展和补充其 *First Principles of Instruction* 一书内容，并建议读者取得图书以获得更完整说明。
+
+这些材料是作者本人提供的补充教学资源，适合后续核对作者对原则、设计模型和教学实践的公开讲解；但视频/课程并非2012年图书正文，不能替代第2–22章逐章阅读。当前网页检索只确认视频存在及其标题、时长，未取得完整可核验字幕/讲稿；Canvas课程内容需要登录，未尝试绕过权限。
+
+可复核入口：
+- 作者演讲与课程目录：<https://mdavidmerrill.wordpress.com/presentations-2/>
+- 作者YouTube频道：<https://www.youtube.com/@mdavidMerrill>
+- First Principles理论视频：<https://www.youtube.com/watch?v=Xr5YNctHi7k>
+- Pebble模型视频：<https://www.youtube.com/watch?v=SUg2u_v56l0>
+- Canvas课程注册入口：<https://mdavidmerrill.instructure.com/enroll/9P4APF>
+
+当前可公开直接阅读的目标书内容仍以Wiley Chapter 1和USU iBook项目中的Chapter 2 p.39、p.50间断片段为限。
