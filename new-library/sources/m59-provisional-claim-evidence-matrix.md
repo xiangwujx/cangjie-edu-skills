@@ -125,3 +125,12 @@ Merrill 2009年作者章节明确提出四级策略递进：Level 0信息呈现�
 ### TALQ外部研究工具（不计入Merrill Skill）
 
 Google Books索引中的Teaching and Learning Quality Scales指Frick等人2010年开发的学生课程评价问卷，不是Merrill原创量表。它测量ALT、学习进步、真实任务、激活、示范、应用、整合和满意度等自评构念；用于第20–21章研究证据核验，不新增Skill。
+
+
+## 二手应用案例的证据隔离：Cook (2019)
+
+Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*. Indiana University doctoral dissertation.
+
+该论文提供功能原型形成、增强、最终化和形成性评价/修订的应用案例，论文pp.75–83及Table 8可用于提出第12、17、18章的核验问题。论文引用Merrill (2013)，且案例包含研究者自己的界面和教学决策。
+
+**矩阵处理规则：**该论文不列入2012目标书直接证据(A)，也不列入Merrill作者独立原始文本(B)；仅作为二手应用案例和检索线索。其具体步骤不得写成Merrill原著明示。目标书第12、17、18章仍保持“正文未取得”。
