@@ -2,7 +2,8 @@
 name: cangjie-m152-theory-theory-lens
 description: |
   当你面对一个学习者（孩子、新手、学生）看似"错误"或"幼稚"的回答，想知道他脑中那套"能解释他的世界"的隐性理论是什么时使用。语言信号：「他为什么会这么想」「这不是错答案，是他自己的一套道理」「怎么真正理解孩子的逻辑」「他在做假设检验吗」。适用于育儿、教学诊断、用户心智建模、科普；不适用于纯技能动作纠正或无需理解机制的机械任务。英文触发：theory theory / children as scientists / naive theory / theory revision / cognitive development.
-source_book: 《宝宝也是哲学家》 艾莉森・高普尼克
+source_book: 《宝宝也是哲学家》 Alison Gopnik
+source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: 全书主线「儿童是天生的理论家」；3.1 理论论模型；2.2 核心立论第1条；5.1 理论论框架；6.1 核心论点第1条
 tags: [theory-theory, naive-theory, learning, mental-model, child-development]
 related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-gopnik-loop, cangjie-m152-possible-worlds-simulation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-
 
 # 理论论透镜：把"错答案"读作一套待修订的隐性理论
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
 > 「儿童是天生的理论家：他们对世界持有可检验、可修正的理论，学习即理论修订。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著中的研究、作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。心理学实验、哲学解释和教育应用不可混写为同一层级证据；解析文本中的编号不是原著表号。
 
 ### 案例 1："两个积木才亮"任务中四岁儿胜过成人（1.3 书中案例）
 - **问题**：为何幼儿比成人更快发现"两个积木同时放才亮"的合取规则？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-
 - 只需机械记忆、无需理解机制的任务。
 - 时间极紧、只需一次性给出正确答案的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"儿童是科学家"当成已证定理——它只是类比与模型（7.5 误读三则）。
 - 过度理性化：假定所有儿童知识都有成人理论的系统性。
 - 把理论论当成白板论——作者明确承认大量先天约束（7.5 误读一）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 理论论与先天核心派（斯佩尔克）、概念转变派（凯里）的对峙未裁决。
 - 结构同构（儿童≈科学家）被默认蕴含机制同一，此前提未审查（7.2）。
@@ -119,6 +124,6 @@ related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2、3.1、5.1、6.1、1.3 案例多处锚定）／V2 ✓（可外推到用户心智建模、培训诊断等书中未明说场景）／V3 ✓（"错答案是一套隐性理论"为反直觉判断）
+- **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
 - **来源文件**：艾莉森・高普尼克《宝宝也是哲学家》.md（按解析文本；章节级思想节点多为【转述·推断】）
 - **蒸馏时间**：2026-12-18
