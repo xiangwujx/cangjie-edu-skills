@@ -1972,3 +1972,18 @@ Merrill 2009年 *Finding e3 Instruction* 在重新陈述五项第一原理之前
 最可行的外部路径仍是：由用户所在区市町村公共图书馆的参考咨询/馆际互借部门，向Tokai中央图书馆发起正式事前照会，明确询问该书能否现场阅览，以及能否按日本著作权法允许范围复制相关章节。不得由个人直接向Tokai提出申请，也不能预设中央图书馆馆藏一定可远程借出或复制。
 
 来源：Tokai University Library “学外利用者の方へ”及CiNii馆际利用记录；Ritsumeikan University Library “他大学資料の借用・複写（ILL）”。
+
+
+## 2026-12-27续审：iBook第2章概念图及Google Books预览入口复核
+
+再次读取Utah State University公布的iBook项目PDF。该项目说明教材内容和图示由M. David Merrill提供（PDF第1页），因此其中清晰可辨的教材截图可作为作者提供的目标书数字化页面证据，但必须标明其为截图/间断页，不得误称完整电子书。
+
+本轮确认：
+- PDF第6页展示目标书第2章概念图。图中明确呈现层级关系：Content与Interaction共同指向Instructional Strategies；Instructional Strategies指向Problem Solving Strategies；Problem Solving Strategies再指向Problem Centered Strategy。Peer Interaction、Structural Frameworks、Media Implementation作为增强项连接在问题解决策略层；Course Critique Checklist单独位于图下方。
+- 该图为第2章的结构总览，直接支持“教学策略组合”和“问题解决策略整合”是两个不同层级的工作；它不提供第5章和第6章的完整操作程序，不能据此声称两章正文已覆盖。
+- PDF第9页呈现目标书第2章印刷p.39片段：Level 0信息呈现；加入示范提高学习；Level 2在信息+示范基础上增加应用；应用须让学习者使用技能解决多种具体问题。页面末句截断于“Consistent application for kinds-of”。
+- PDF第11页呈现目标书第2章印刷p.50的急救课程激活情境及作者评论，支持激活相关经验和心智模型的案例分析。
+- Google Books目标书书目/预览页（Google Books volume IDs 6PQBV4LUMF0C及xxzHLboxahoC）可确认书目、目录和存在预览入口；当前访问路径无法打开可读的预览正文，不能据其目录或书目摘要推断正文内容。
+- Wiley官方页面仍只提供目录、索引和第1章公开摘录。没有取得2012年第3–22章连续正文。
+
+**对Skill体系的影响：**第2章概念图强化了两项待补足职责的区分：Chapter 5应处理“Content + Interaction → Instructional Strategies”的组合；Chapter 6应处理“Instructional Strategies → Problem Solving Strategies”的整合；Chapter 7才进一步进入Problem-Centered Strategy。现有15项候选未能证明已完整覆盖Chapter 5和Chapter 6。继续登记为待原文核验的覆盖缺口，不凭概念图新建或扩写成完整Skill。
