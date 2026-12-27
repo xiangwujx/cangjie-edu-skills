@@ -1245,3 +1245,25 @@ Thomas H. (2019)曾对2012年第21章所呈现的研究证据作出批判性摘�
 - Gardner 2011论文：https://digitalcommons.usu.edu/etd/885/
 - Mendenhall 2012，ERIC ED552254：https://eric.ed.gov/?id=ED552254
 - Thomas H. 2019外部评论：https://mybrainisopen.net/research-evidence-and-use
+
+
+## 4BB. 第13、15章组件技能访谈与检查表线索
+
+本轮重新核对Google Books目标书索引，除此前记录的第13章问题表征样本外，新增出现以下词项：
+- “Content for WhatHappens Component Skill Interview”；
+- “Component Skill Checklists”；
+- “Checklist for Component Skills in Photograph Composition”；
+- “WhatHappens Instructional Strategy Experiential”。
+
+这些词项显示目标书可能不仅介绍五类成分知识/技能分类，还包括至少一个WhatHappens组件技能访谈材料，以及组件技能检查表的实际示例。它们与第15章“Design Strategies for Component Skills”高度相关，也可能连接第13章的问题原型和第14章问题递进设计。
+
+现有 component-knowledge-skill-analysis 已覆盖整体任务分解、产物、定义/排序属性、子步骤、示范情境及五类成分分类；但它没有经原文验证的专家访谈提纲、WhatHappens事件经验采集程序、组件技能检查表生成规则，也没有第15章检查表示例的内容。
+
+审计处理：
+1. 将“领域专家访谈/WhatHappens成分技能信息采集”登记为可能独立方法单元；
+2. 将“组件技能检查表构建与应用”登记为可能的工具型方法单元；
+3. 不把Google Books词项当作实际访谈问题或检查表条目，不自行补写流程；
+4. 不新增Skill，直到取得2012年第15章正文、表格/附录及相关样例；
+5. 取得正文后判断访谈和检查表是一个完整Skill、两个独立Skill，还是现有成分分析Skill的两个执行模块。
+
+来源边界：Google Books 2012目标书内容索引/Selected pages，仅为索引线索，不是第13或第15章正文。
