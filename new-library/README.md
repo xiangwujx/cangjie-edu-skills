@@ -5,7 +5,7 @@
 ## 当前重建进度
 
 - 已完成：m58 — Jerome S. Bruner, *The Process of Education*（1960）
-- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）；已取得并逐段复核第1章印刷pp.5–18公开正文，另发现作者提供的iBook项目中含第2章印刷p.39与p.50两个间断内容片段；当前15项候选工作稿完成结构复核，并按第1章及第2章间断片段修订E3诊断、媒体匹配、先备经验激活、应用与指导渐退、同伴互动及整体问题导向等条目；新增“复杂任务的支持性结构与心智模型设计”候选稿；同时交叉核校2002、2006、2007、2008、2009年作者原始文本；复核Wiley官方22章目录并建立逐章覆盖矩阵；通读Merrill 2002年Pebble模型论文、2009年E3课程评价论文和2009年First Principles章节；排除SciSpace误标为2012图书的2002年论文PDF；区分Merrill Level 0–3策略递进、E3课程审查与Frick等人TALQ外部问卷；新增第12、17、18章等方法缺口及Google Books索引检索线索。第2章仅有间断片段，第3–22章连续正文仍未取得，候选清单也未穷尽，尚未验收。
+- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）。直接可读范围为第1章印刷pp.5–18完整公开摘录，以及第2章p.39、p.50两个间断片段；第2章连续正文和第3–22章正文尚未取得。已核查22章目录、Wiley教师配套站和Google Books索引/有限预览；第12–19章功能原型、问题原型、策略集成、原型最终化、设计阶段评价和e3 ID Checklist具体程序仍属缺漏，第20–22章的证据清单和未来议程也待原文核验。15项候选已按作者2002、2006、2007、2008、2009年原始文本交叉修订，已完成基本结构检查；仍需逐章核对原著、复核方法缺漏与候选职责边界、完成文件和索引验收。所有候选保持draft，m59尚未验收。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
