@@ -13,6 +13,7 @@ source_refs:
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
   - "Merrill, M. D. (2002). First Principles of Instruction, ETR&D 50(3), pp.43–59."
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
+  - "Merrill, M. D. (2018). Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging, chapter 21 in Foundations of Learning and Instructional Design Technology (author’s later synthesis; not the 2012 book text). https://pressbooks.pub/lidtfoundations/chapter/using-the-first-principles-of-instruction-to-make-instruction-effective-efficient-and-engaging/"
 quality_checks:
   - "以整体任务表现作为教学序列的组织中心"
   - "成分教学与整体任务之间存在可追溯关系"
@@ -61,7 +62,7 @@ quality_checks:
 
 # B — Boundaries
 
-原著明示：Merrill 2007a综合稿将问题中心原则描述为在真实问题递进中教学成分，并示范成分如何用于解决整体问题；2007b论文提出task-centered instructional strategy（任务中心教学策略），将问题解决与成分的直接教学结合，明确区别于弱指导的问题本位学习。2007b Figure 8（期刊p.16）给出整体任务—成分教学循环；Table 3（期刊p.17）给出成分跨任务的不同Tell/Show/Do时序，并明确某些复杂成分可能需要在任务序列之外补充示范或应用（期刊pp.17–18）。两种术语相关，但不能在未核对2012年第7章前自动视为同一术语或完全相同的程序。2009年章节（官方印刷pp.53–55）进一步明确循环：示范首个整体任务→直接教学其成分→展示成分如何用于整体任务→引入更复杂任务并应用已学成分→补充新成分教学→再次展示整体应用；该循环随任务递进重复，学习者承担的任务增加，教练支持减少。该章节还明确区分任务中心的结构化直接教学与弱指导的问题本位学习。Merrill 2006另行讨论复杂任务表现分级，不能与该教学循环混同。
+原著明示：Merrill 2007a综合稿将问题中心原则描述为在真实问题递进中教学成分，并示范成分如何用于解决整体问题；2007b论文提出task-centered instructional strategy（任务中心教学策略），将问题解决与成分的直接教学结合，明确区别于弱指导的问题本位学习。2007b Figure 8（期刊p.16）给出整体任务—成分教学循环；Table 3（期刊p.17）给出成分跨任务的不同Tell/Show/Do时序，并明确某些复杂成分可能需要在任务序列之外补充示范或应用（期刊pp.17–18）。两种术语相关，但不能在未核对2012年第7章前自动视为同一术语或完全相同的程序。Merrill 2018作者章节（独立后续文本）另以八个连续动作描述问题中心序列：先示范第一个整体问题及其解法；说明并示范其成分技能；展示第二个问题实例；要求学习者将已学成分用于第二个问题；对新成分补充信息与示范；在后续问题实例中继续应用已学成分并加入新成分；重复任务递进；最终要求学习者在少量指导或无额外指导下独立解决新问题。该八步表述可作为后续作者文本的交叉核验，不映射为2012年正文。\n\n2009年章节（官方印刷pp.53–55）进一步明确循环：示范首个整体任务→直接教学其成分→展示成分如何用于整体任务→引入更复杂任务并应用已学成分→补充新成分教学→再次展示整体应用；该循环随任务递进重复，学习者承担的任务增加，教练支持减少。该章节还明确区分任务中心的结构化直接教学与弱指导的问题本位学习。Merrill 2006另行讨论复杂任务表现分级，不能与该教学循环混同。
 
 操作化扩展：本Skill把作者在不同原始文本中分散呈现的序列关系整理成可执行的八步流程。
 
@@ -69,7 +70,7 @@ quality_checks:
 
 ## 原著依据与证据边界
 
-- 所有直接来源均为Merrill独立发表的英文原始文本，不是2012年目标书章节。
+- 所有直接来源均为Merrill独立发表的英文原始文本，不是2012年目标书章节。2018年章节属于作者后续综合说明；其中八步教学序列仅作为跨年份对照，不可写成2012年第6/7章已证实步骤。
 - 本Skill暂不映射到2012年任何具体章节，source_chapters留空。
 - 待取得2012年书第6、7章正文后，需核对其策略是否增加不同的任务结构、教学事件或边界，并决定保留、拆分或合并。
 - 本文件为工作稿，不得标记为定稿。
