@@ -3,12 +3,13 @@ id: merrill-structural-framework-design
 title: 复杂任务的支持性结构与心智模型设计
 domain: education
 source_book: m59
-source_chapters: []
+source_chapters: [2]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2009). First Principles of Instruction. In C. M. Reigeluth & A. Carr (Eds.), *Instructional Design Theories and Models: Building a Common Knowledge Base* (Vol. III), section 'Supporting Structure and Structure-Guidance-Coaching-Reflection Cycle'."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; guidance links information/application to previously acquired skill or knowledge structure)."
   - "Merrill 2012, Chapter 8 title: 'Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction' (table-of-contents evidence only; chapter body not yet available)."
 quality_checks:
   - "支持性结构必须表达任务成分之间的真实关系，而非装饰性图表"
@@ -55,12 +56,12 @@ quality_checks:
 
 # B — Boundaries
 
-原著明示：Merrill 2009年章节指出，学习者往往难以自行构建组织新技能的框架；提供能把所需技能相互关联的结构，有助于更有效地习得技能并形成适当心智模型。作者进一步把结构置于“structure–guidance–coaching–reflection”深层循环中：结构为示范中的指导、应用中的教练和整合中的反思提供基础；作者同时指出这一更深层循环仍值得进一步研究。2012年目标书目录第8章标题明确包含“Structural Frameworks”，但该章正文尚未取得，故不能把本Skill现有步骤归称为2012年版完整方法。操作化扩展：将作者论述转化为结构选择、设计、教学嵌入和迁移验证步骤；结构图类型清单与检查表属于本项目扩展。
+原著明示：Merrill 2009年章节指出，学习者往往难以自行构建组织新技能的框架；提供能把所需技能相互关联的结构，有助于更有效地习得技能并形成适当心智模型。作者进一步把结构置于“structure–guidance–coaching–reflection”深层循环中：结构为示范中的指导、应用中的教练和整合中的反思提供基础；作者同时指出这一更深层循环仍值得进一步研究。2012年第二章p.39的作者提供片段直接说明指导可将信息及其应用联系到先前获得的技能或知识结构；目标书目录第8章标题也明确包含“Structural Frameworks”，但第8章正文尚未取得，故不能把本Skill现有步骤归称为2012年版完整方法。操作化扩展：将作者论述转化为结构选择、设计、教学嵌入和迁移验证步骤；结构图类型清单与检查表属于本项目扩展。
 
 边界：支持性结构不能替代内容示范、真实应用和反馈；结构本身也可能错误或过度简化。只有当结构能帮助学习者理解、执行或迁移任务时才保留；若结构增加负担，应删减或重构。
 
 ## 原著依据与证据边界
 
 - 本Skill的详细方法依据为Merrill 2009年独立章节，不是2012年目标书正文。
-- 2012年目标书第8章目前只有目录标题线索，尚无可核验正文页码；不得将该章标记为已读。
+- 2012年目标书第2章p.39仅有指导段落的间断作者提供片段；第8章目前只有目录标题线索，尚无可核验正文页码；不得将任一章节标记为已完整阅读。
 - 本文件为候选工作稿，待2012年目标书第8章及相关章节正文取得后，核验其是否独立成项、是否与现有候选合并或改写。
