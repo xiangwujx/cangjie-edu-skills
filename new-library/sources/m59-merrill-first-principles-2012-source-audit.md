@@ -1842,3 +1842,45 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 该书评能增强第3—6章的章节职责定位，但未提供足以复原章节中处方步骤、事件顺序、决策规则或案例细节的连续原文。因此第3—6章仍标记为“目标书正文未取得”；书评不改变2012原著直接覆盖率，也不授权新增或final任何候选Skill。
 
 来源：Sever, N. S. (2014). “Book Review: First Principles of Instruction—Identifying and Designing Effective, Efficient, and Engaging Instruction.” *Contemporary Educational Technology*, 5(4), 341–344. DOI/期刊页信息见期刊正式文章；本轮读取全文网页文本。
+
+
+## 2026-12-27续审：Merrill 2009《Finding e3 Instruction》作者原文逐表复核
+
+本轮重新打开并逐段核对Merrill本人论文“Finding e3 (effective, efficient and engaging) Instruction,” *Educational Technology*, 49(3), 15–26 (2009)。全文当前可读，网页文本对应作者论文，包含Course Evaluation Rubric及其四张表。该文属于作者2009年独立原始论文，不能标为2012目标书正文；但它为第3—6章方法结构提供了比2014书评更具体的作者原始交叉证据。
+
+### 1. 五类成分的内容与表征映射（作者Table 6）
+- information-about：一般信息为事实、关联、限定；无独立portrayal栏。
+- parts-of：一般信息为名称、描述；具体表征为部件相对于特定整体的位置。
+- kinds-of：一般信息为定义及区分属性；具体表征为实例。
+- how-to：一般信息为步骤与顺序；具体表征为某一程序实例的执行。
+- what-happens：一般信息为条件与结果；具体表征为某一过程实例的演示或模拟。
+作者还说明，parts-of可作为kinds-of的前置阶段：先学习某个具体对象的部件，再推广到同类其他实例。此处应保留作者Table 6的“information/portrayal”层级，不得把portrayal误写成另一个独立学习目标类别。
+
+### 2. Tell/Ask/Show/Do匹配（作者Table 7及正文）
+- Tell用于呈现一般信息；Show用于呈现具体表征；Ask用于回忆一般信息；Do要求学习者在具体情境中使用知识或展示技能。
+- information-about：Tell信息、Ask回忆信息；Table 7未列独立Show/Do。
+- parts-of：Tell名称/位置、Ask回忆名称/位置；Table 7未列独立Show/Do。注意Table 6仍列出部件相对于整体的位置作为portrayal内容，但Table 7没有为parts-of配置独立Show/Do。两张表回答不同问题，不能相互覆盖或自行补齐。
+- kinds-of：Tell定义，Show实例，Ask回忆定义，Do对新例分类。
+- how-to：Tell步骤/顺序，Show示范程序，Ask回忆步骤，Do执行程序。
+- what-happens：Tell条件/结果，Show演示过程，Ask回忆条件/结果，Do预测后果或诊断缺失、错误、不充分条件。
+作者指出，四种互动事件在完整教学中通常都会出现，但这不等于每一种成分都必须配置四种事件。
+
+### 3. 整体任务的成分分析（作者Figure 1）
+作者给出的整体任务分析包含六个要素：①通向目标结果的一系列任务；②每项任务形成的具体文档/活动产物；③每类产物的定义属性；④产物的排序属性；⑤生成或选择每类产物的程序；⑥执行该程序的示范情境。相应分析程序要求识别问题递进中的共同步骤（how-to），为每一步指定产物（kind-of），识别产物类别的定义属性和排序属性，说明制作产物的子步骤，并示范执行程序；还要定位学习者从何处获得产物属性信息。
+
+这与候选component-knowledge-skill-analysis当前的任务—产物—属性—子步骤—示范框架相符。该Skill还将整体任务拆解轴与五类成分知识分类轴明确分开，避免混为一个层级；本轮复核未发现需要因这篇2009论文而新增独立Skill的证据。
+
+### 4. 问题中心策略（作者Figure 2）
+作者将问题/任务中心教学描述为：在整体任务情境中结合直接教学（Tell）、展示问题解决过程（Show）并让学习者参与解决过程（Do）；成分技能按任务需要引入，学习者从教学序列早期即开始处理真实任务。与主题中心结构相比，问题中心结构较早让学习者应用技能解决整体问题，并在整体问题背景下示范单项成分技能，随后以递进问题提供多次应用机会。
+
+### 5. 与2014书评交叉验证及未解决缺口
+2009作者论文支持2014书评对第3—6章的高层职责概述：内容成分分类、互动事件映射、策略组合、整题任务中心教学。它进一步补充了Table 6/7和Figure 1/2的可操作细节。但它仍不能证明2012目标书第3—6章逐字沿用2009版本，也不能填补2012第6章“Prescribed Instructional Events for Whole Problem Application”及“Coached Problem Application Using Structural Framework”的专属处方步骤。第6章整题事件层级与顺序继续待2012正文核验。
+
+### 6. 对候选Skill的本轮质量检查
+- component-knowledge-skill-analysis：现有流程与Figure 1一致；应继续把“整体任务拆解轴”与“五类学习结果分类轴”分开。WhatHappens访谈、组件技能检查表仍不得补写。
+- tell-show-ask-do-instructional-interactions：现有Table 7匹配正确；特别保留parts-of的Table 6/7差异，不能因有部件位置表征就推导出独立Show/Do事件。
+- e3-course-critique-audit：现有2009年课程评价表、事件摘要表、示范量规、应用量规的职责映射与作者论文一致；作者的加权公式仍是未检验建议，不能标准化使用。
+- problem-centered-component-in-context-sequence：现有整体任务早期介入、按需教授成分、回到整体问题应用的方向与Figure 2相符；但2012第7章的专属处方仍待核验。
+
+### 证据来源
+Merrill, M. D. (2009). “Finding e3 (effective, efficient and engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 本轮逐表复核的作者论文网页文本：含摘要/评价流程、Tables 1–4、Table 6/7、Figure 1/2及相关解释段落。该来源是2009作者原文，不计入2012目标书直接章节覆盖率。
