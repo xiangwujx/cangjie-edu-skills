@@ -396,3 +396,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m92-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m92-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m92-final-acceptance-2026-12-27.md`
+
+
+## m93 — William F. Pinar, *Autobiography, Politics, and Sexuality* (1994)
+
+15篇1972–1992年论文合集。2项Skill通过内部逻辑验收：currere-four-stage-inquiry、reconceptualization-field-analysis。1975年currere原文全文已读；1978年重概念化论文部分文本可得。
+
+- 来源审计：`sources/m93-pinar-autobiography-politics-sexuality-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m93-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m93-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m93-final-acceptance-2026-12-27.md`
