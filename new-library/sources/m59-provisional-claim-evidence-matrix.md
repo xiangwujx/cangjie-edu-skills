@@ -119,3 +119,12 @@ Google Books的Selected pages/Common terms中出现以下词项：
 6. 功能原型最终化与评价修订是否构成独立闭环。
 
 Google Books仅提供索引词项/有限预览元数据，不提供这些方法的完整步骤和上下文；上述项目均为待核验，不计入正式Skill。
+
+
+### Merrill教学策略Level 0–3（待2012年章节核验）
+
+Merrill 2009年作者章节明确提出四级策略递进：Level 0信息呈现；Level 1增加一致示范；Level 2增加一致应用、纠正性反馈和逐步撤除的教练；Level 3采用任务中心的整体任务递进。作者将复杂任务表现随层级递增写作假设。激活与整合是可增强教学的原则，不是Level 4和Level 5。该层级与E3课程评价Rubric、复杂任务表现分级评估是不同对象，最终应决定将其纳入E3审查Skill还是独立建模。
+
+### TALQ外部研究工具（不计入Merrill Skill）
+
+Google Books索引中的Teaching and Learning Quality Scales指Frick等人2010年开发的学生课程评价问卷，不是Merrill原创量表。它测量ALT、学习进步、真实任务、激活、示范、应用、整合和满意度等自评构念；用于第20–21章研究证据核验，不新增Skill。
