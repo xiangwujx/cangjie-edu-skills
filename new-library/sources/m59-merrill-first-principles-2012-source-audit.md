@@ -96,7 +96,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 3. Merrill, M. D. (2007). “A Task-Centered Instructional Strategy.” *Journal of Research on Technology in Education*, 40(1), 5–22. Published-version pagination verified against the journal PDF. 已取得公开期刊PDF（正式刊页码5–22）。覆盖真实任务规格、任务序列、成分分析、知识对象、信息与实例表征、tell/show/ask/do策略。
 4. Merrill, M. D., & Gilbert, C. G. (2008). “Effective Peer Interaction in a Problem-centered Instructional Strategy.” *Distance Education*, 29(2), 199–207. 作者网站公开11页PDF。覆盖以任务序列组织同伴协作、结构化同伴互动与评价。
 5. Merrill, M. D. (2009). “Finding e3 (Effective, Efficient and Engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 作者网站公开17页PDF。覆盖课程评价表、教学事件摘要、演示/应用质量量规、组件技能分析、同伴互动及多媒体原则。
-6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
+6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。\n7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。
 
 这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
 
@@ -110,7 +110,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Merrill 2007, *A Task-Centered Instructional Strategy*正式期刊PDF（pp.5–22）：<https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf>
 - Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf>
 - Merrill 2009, *Finding e3 Instruction*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
-- Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
+- Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>\n- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>
 - Wiley章节教学资源入口（登录保护）：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
 
 ## 5. 初步方法单元（候选，不是最终清单）
@@ -249,3 +249,19 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 原理的间接支持、直接研究支持及未来发展（Chapters 20–22）。
 
 这些家族与现有11项工作稿存在交叉，但不能预先合并。必须读取对应章节，按作者实际给出的目标、输入、判断规则、步骤、产出和边界确定独立性。
+
+
+## 4H. 2007年作者综合章节的直接文本复核
+
+已取得并直接复核Merrill 2007年 *First Principles of Instruction: A Synthesis* 作者PDF，正式出版信息为Reiser & Dempsey编，*Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71。该文是作者独立原始文本，不是2012年图书章节。
+
+重要增量：
+- 作者明确说明相较2002年文章，2007年综合稿对部分原则表述作了修改，并增加Implementation部分；因此不能把2002、2007、2009、2012版本视为逐字不变。
+- 四阶段循环仍为activation、demonstration、application、integration，且需围绕多个整体任务重复；作者强调问题中心策略把整体问题、成分直接教学和成分在整体任务中的运用连在一起。
+- 五类成分知识及对应Tell/Show表征、应用要求得到更完整的表格化说明：information-about、parts-of、kinds-of、how-to、what-happens。当前component、demonstration、application工作稿据此补充了五类映射。
+- 激活除调用已有经验外，还涉及学习者对目标相关性的理解、学习信心，以及经验不足时提供相关经验。
+- Implementation部分列出导航、学习者控制、协作和个性化等审查问题。这些可能与2012年书第4、8、9章及在线教学实现有关，暂列待核验方法家族，不据此直接新增Skill。
+- 深层structure–guidance–coaching–reflection循环的功能关系得到更完整解释：激活时回忆/提供组织结构；示范时用指导帮助学习者将新内容与结构关联；应用时用教练帮助调用结构；整合时通过反思重新建立新旧知识关系。但作者明确指出该循环仍“deserves more study and research”，故不得把它表述为已确证的普遍规律。
+- 2007综合稿声称所引用的各项具体处方来自有实证研究支持的来源；这是作者对其引用材料的综合，不等于该综合稿本身提供了新的实验数据。应区分“原始实证研究”“作者综述/综合”和“2012年图书中的研究证据”。
+
+正式出版页码为pp.62–71；作者PDF内部页码不同。引用时统一使用正式出版页码。
