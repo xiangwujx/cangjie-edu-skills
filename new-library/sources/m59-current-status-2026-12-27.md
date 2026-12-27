@@ -1117,3 +1117,19 @@ CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central�
 - 书目审计新增分页差异说明。
 
 提交：d6a9dc2714625c66092bc306385b258c7f491ca6、309a4a2ce638a114306cd2029852304b6c4a2f3e、b406dd73f4afabbc1ccd76185eb02d4bb11adc47、4a6ae973ae38d2bab05844d772ca77b5d36cb58a、a8166bdac09e32254be4f46602fec99a9d972e5a。
+
+
+## 2026-12-27续审：2009年E3与2007b页码交叉复核
+
+重新逐页检查Merrill 2009年Finding e3作者PDF，确认期刊页码映射：Table 2 p.19、Table 3 p.20、Table 4 p.21、Table 6 p.24、Table 7 p.25。书目审计已修正Table 2页码说明；其余候选引用与期刊分页一致。
+
+再次核对Merrill 2007b作者PDF：
+- task progression worked-example规则：期刊pp.7–8；
+- task progression设计步骤：期刊p.9；
+- component analysis主要内容：后续pp.10–12；
+- Tell/Show/Ask/Do Table 2：p.13；
+- task-centered strategy Figure 8：p.16；
+- Table 3：p.17。
+候选与审计记录已按期刊PDF/ERIC分页修正；作者个人出版物页的pp.33–50仅作为分页元数据差异记录。
+
+本轮没有取得2012目标书新章节正文，原著覆盖范围不变。
