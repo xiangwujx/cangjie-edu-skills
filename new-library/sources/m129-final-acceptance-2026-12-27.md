@@ -12,6 +12,7 @@ Jane Nelsen, *Positive Discipline: Teaching Children Self-Discipline, Responsibi
 - 1985、1987年后续版本目录已用于区分后续章节和方法。
 - 2011年修订版及官方培训资料用于识别后期扩展。
 - 原著全文状态：provisional_source_limited，不宣称完成1981年全文逐段核验。
+- 静态检查：11项均具备R、I、A1、A2、E、B六段结构和quality_checks；related_skills无断链。
 
 ## 三、主要纠错
 
