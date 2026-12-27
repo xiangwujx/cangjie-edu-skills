@@ -32,6 +32,7 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2、6、8、9
 ## 报告
 
 - 来源审计：`../../sources/m85-kohlberg-philosophy-moral-development-source-audit-2026-12-27.md`
+- 第1章Skill证据：`../../sources/m85-chapter1-value-education-skill-evidence-2026-12-27.md`
 - 旧候选审计：`../../sources/m85-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`../../sources/m85-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`../../sources/m85-final-acceptance-2026-12-27.md`
