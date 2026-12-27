@@ -2,7 +2,8 @@
 name: cangjie-m151-implementation-orientations
 description: |
   当"好方案"落地就变形、你纠结该怪执行者不配合还是该改方案，或要决定改革要求"照做"还是"允许调整"时使用。语言信号：「好方案为什么落地就走样」「要不要照方案执行」「下面的人改了方案算不算走样」「改革推不动怪谁」。适用于改革落地、培训推行、政策执行、项目复盘；不适用于方案本身未经审视或纯粹执行安全规程。英文触发：fidelity vs mutual adaptation vs enactment / implementation as reinterpretation / change failure.
-source_book: 《课程：基础、原理和问题》 艾伦·奥恩斯坦、弗朗西斯·亨金斯
+source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
+source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第八章「课程实施」忠实／相互适应／生成三取向；第三节 M4「实施三取向」模型与操作化；表2-1 论9；表6-2 J8；表5-3 反例压力测试
 tags: [implementation, fidelity, mutual-adaptation, enactment, change-management]
 related_skills: [cangjie-m151-development-orientations, cangjie-m151-seven-step-development, cangjie-m151-assessment-alignment]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m151-development-orientations, cangjie-m151-seven-step-
 
 # 实施三取向：把"改革走样"从道德问题变成匹配问题
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮原著核验以Pearson第七版 *Curriculum: Foundations, Principles, and Issues*（2016/2017）正式目录为章节参照；中文第五版《课程：基础、原理和问题》（江苏教育出版社，2013）为辅助版本，二者逐章对应关系尚未独立核对。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作作者逐字引文。解析文本中的“第X节”“表X”“M1—M4”“J1—J9”等内部编号不是原著章节或原著表号。
 
 > 「方案没有失败，是实施把它改成了另一个方案。」「实施不是执行，而是再解释。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m151-development-orientations, cangjie-m151-seven-step-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著研究、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表号、模型编号和迁移案例不得冒充原著原表或原著实证案例。
 
 ### 案例 1：改革落地的取向判定（第三节 M4 操作化）
 - **问题**：改革推行失败，原因难定位。
@@ -92,13 +97,13 @@ related_skills: [cangjie-m151-development-orientations, cangjie-m151-seven-step-
 - 安全规程、法律合规——必须忠实，不讨论生成。
 - 只需技术性故障排除的执行环节。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"相互适应"当"抵抗"，压制合理调整。
 - 把"生成"当放任，放弃必要约束。
 - 低估制度约束，把设计空间想得过大（表5-3）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - M4 为分析者整理模型，非教材原有。
 - 低估结构不平等，城乡同纲不同命等"资源极不均"情形回应弱（表5-3）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m151-development-orientations, cangjie-m151-seven-step-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第八章、M4、表2-1 论9、表6-2 J8、表5-3 多处锚定）／V2 ✓（可外推到政策落地、产品推广等书中未明说场景）／V3 ✓（"实施是再解释、走样是取向错配"为反直觉判断）
-- **来源文件**：艾伦·奥恩斯坦《课程：基础、原理和问题》LY.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对Pearson第七版书目信息、作者及正式目录，确认当前章节锚点与目录主题基本对应；尚未取得可逐页复核的完整原著正文或LY.md，具体段落与页码待核）；V2 未独立测试（尚无真实课程设计输入、执行记录、实施反馈与复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Allan C. Ornstein & Francis P. Hunkins, *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017.
+- **中文版本**：《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译；中英文版次对应关系尚未逐章核验。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；表号、J编号、模型名称均按解析文本内部编号处理。
 - **蒸馏时间**：2026-12-18
