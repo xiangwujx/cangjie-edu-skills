@@ -1617,3 +1617,20 @@ CiNii Books记录目标书ISBN 9780470900406，列出日本两处大学馆藏：
 - Wiley Instructor Companion目录：https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407
 - Wiley第6章页面（Password Protected Assets）：https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82890&itemId=0470900407
 - Wiley教师验证页（登录要求）：https://professor.wiley.com/CGI-BIN/JSMPROXY?DOCUMENTID=0470900407&DOCUMENTSUBID=1&PRFVALNAME=doc%2FSyllabusandOutlinesofHeuristicProcedures.doc&service=DOCUMENTDIRECTORDEV
+
+
+## 4BV. 2012电子版ISBN与合法电子馆藏线索核验（2026-12-27）
+
+本轮按电子版ISBN继续追踪：9781118235027（EPUB）、9781118221198（PDF）、9781118259580（MOBI）。大学图书馆目录（Maasai Mara University）将这些电子ISBN列入同一作品的电子资源书目记录，出版项标示Pfeiffer 2013；目录同时显示该馆有纸本馆藏，但公开页面没有提供可直接访问的全文链接、登录入口或可供外部用户使用的授权说明。因此，它只证明存在电子版书目记录和某馆馆藏线索，不证明本轮可读取。
+
+YES24韩国电子书页面确认ISBN 9781118235027、EPUB DRM、出版日期2012-10-06；页面当前显示“절판”（绝版/停售），无法通过该页面购买或读取。此处作为电子版本和可得性核验，不构成推荐购买路径。
+
+本轮结论：尚未取得任何电子版正文，也没有可合法公开访问的章节文件。电子ISBN与纸本ISBN属于同一作品的不同载体标识，不能据此把2013年馆藏编目年份误作另一个修订版；目标仍为2012年首次出版的同一作品文本。后续若取得合法账号/馆际授权，可直接使用电子版，但必须核对正文确为2012年首版文本，并记录访问范围。
+
+来源：
+- Maasai Mara University Library电子资源书目：https://library.mmarau.ac.ke/cgi-bin/koha/opac-detail.pl?biblionumber=31984
+- YES24电子书页面（ISBN 9781118235027，当前显示停售）：https://www.yes24.com/product/goods/44053004
+- Google Books电子版ISBN 9781118235027记录：https://books.google.com/books?id=6PQBV4LUMF0C
+- Google Books电子版ISBN 9781118221198记录：https://books.google.com/books?id=xxzHLboxahoC
+
+**状态：**只增加电子版书目与可得性证据，没有取得原著正文；章节覆盖率不变。
