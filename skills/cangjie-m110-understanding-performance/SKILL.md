@@ -1,5 +1,5 @@
 ---
-name: cangjie-m110-understanding-performance
+name: cangjie-m11### 作者的盲点 / 时代局限,### 框架的局限与蒸馏者风险-understanding-performance
 description: |
   当你想判断学生是否真的理解、或要设计一个能"考出理解"的任务，而不是只会复述时使用。语言信号：「怎么算学会了」「怎么考出理解」「只会复述怎么办」「怎么设计表现性任务」。适用于教学目标设定、表现性评价设计、理解性课堂；不适用于纯记忆性内容与标准化事实测验。英文触发：performance of understanding / teaching for understanding / authentic assessment / demonstrate understanding.
 source_book: Primary frameworks: Tina Blythe, The Teaching for Understanding Guide (Jossey-Bass, 1998, ISBN 9780787909932), which explains the four components including “performances of understanding”; Grant Wiggins and Jay McTighe, Understanding by Design (ASCD, 1998 first edition, ISBN 9780871203138), Chapter 4 “The Six Facets of Understanding.” Future Wise 2014 is contextual only, not the source of these named frameworks.
