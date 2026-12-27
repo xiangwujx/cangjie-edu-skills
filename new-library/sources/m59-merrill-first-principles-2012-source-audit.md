@@ -1315,3 +1315,21 @@ CiNii图书馆服务页说明可来馆阅览，需电话或邮件事先确认资
 如果要取得第12–22章或附录的合法文本，优先请所在公共图书馆/大学图书馆按ISBN 9780470900406查询CiNii Books，并向东海大学中央馆或立命馆大学总馆发起馆际借阅或版权允许范围内的章节复制咨询。应明确询问能否复制特定章节、可复制页数、费用和交付方式；不能预设整本扫描或整本复制一定获准。若可安排馆内阅览，可针对待审计章节做笔记或申请允许范围内的复制。
 
 书目记录：https://ci.nii.ac.jp/ncid/BB26893809；东海大学馆藏：https://ci.nii.ac.jp/library/FA005802?l=ja；立命馆馆藏：https://ci.nii.ac.jp/library/FA007739；立命馆校外利用规则：https://www.ritsumei.ac.jp/lib/a08/010/；立命馆馆际借阅说明：https://www.ritsumei.ac.jp/lib/b08/010/。
+
+
+## 4BF. 第3–5章内容、互动与教学策略：书评交叉核验
+
+2012年目标书第3–5章正文仍未取得。本轮找到Necip Serdar Sever在 *Contemporary Educational Technology* 2014, 5(4), pp.341–344发表的目标书书评。书评对第3–5章提供章节级二手概述：
+- 第3章 *Instructional Content*：五类组件技能（information-about、parts-of、kinds-of、how-to、what-happens），并与相应E3原则联系；
+- 第4章 *Instructional Interaction*：Tell、Show、Ask、Do四种互动形式，并涉及指导、多媒体、教练和反馈；
+- 第5章 *Instructional Strategy/Strategies*：把教学内容和互动组合为规定的教学事件集合。
+
+书评是二手来源，不能代替章节正文；其章名简写与2012年正式目录略有差异。当前作者原始文本Merrill 2009章节和E3论文已提供五类内容、Tell/Show/Ask/Do映射及具体事件质量要求；Merrill 2007b论文提供这些事件嵌入整体任务递进的示例。
+
+现有候选覆盖情况：
+- component-knowledge-skill-analysis：负责整体任务成分拆解和五类知识/技能分类；
+- tell-show-ask-do-instructional-interactions：负责按成分类型选择互动事件；本轮新增“成分级规定教学事件包”，要求将一般信息、具体表征、适用互动、指导、反馈/教练和整体任务衔接组合成可执行处方，同时明确不采用固定四步顺序；
+- demonstration-outcome-alignment、application-feedback-coaching-fade、multimedia-instructional-fit：分别负责示范、应用和媒体/指导的专项质量要求；
+- problem-centered-component-in-context-sequence：负责跨任务序列中的事件时序与整体任务—成分循环。
+
+阶段判断：第3–5章主要方法单元已有候选Skill承接，暂未发现必须新增的独立Skill；但“规定教学事件包”的内部结构和具体处方顺序仍须2012年原文核验。不得因书评概述而将第3–5章标记为正文已覆盖。
