@@ -283,3 +283,12 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 第9章 Multimedia Implementation of Instructional Strategies（p.191） | 未取得连续正文 | Merrill 2009 *Finding e3 Instruction*, “Principles for e3 Multimedia”, author PDF pp.14–15；Clark & Mayer (2003)；Mayer (2001) | 补强 `multimedia-instructional-fit`，不映射2012第9章 | Merrill将外部多媒体规则纳入示范质量审查；规则来源须归于Clark/Mayer，不得称为Merrill原创；第9章具体方法仍未知 |
 
 交叉文本列出的规则包括文字与图形配合、图文邻近、旁白解释图形/动画、避免文字与旁白重复、避免无关声音和非必要媒体。Merrill 2009论文脚注明确将这些规则归于Clark & Mayer (2003)及Mayer (2001)。
+
+
+## 第10章课程批判与E3审查候选核对
+
+| 2012目标书章节 | 直接正文状态 | 可核验作者原始文本 | 候选覆盖 | 当前判断 |
+|---|---|---|---|---|
+| 第10章 Critiquing Instructional Strategies in Existing Instruction（p.219） | 未取得连续正文 | Merrill 2009 *Finding e3 Instruction*, Tables 1–4及相应操作说明 | `e3-course-critique-audit` | 现有候选覆盖2009年可核验的课程评价表、事件摘要表、示范/应用量规和未验证计分限制；未发现需新增的独立方法，但2012第10章仍未验收 |
+
+注意：2009年作者原文的计分公式明确是未检验的建议程序。整体问题表现应单独评价；课程产品质量、学习者能力和设计阶段原型评价不得混为一谈。
