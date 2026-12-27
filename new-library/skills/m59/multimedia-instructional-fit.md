@@ -7,7 +7,8 @@ source_chapters: [1]
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, ETR&D 50(3), pp.47–48; Merrill 2009, Finding e3, pp.15–16; 2012 book, Chapter 1, printed pp.14–16."
+  - "Merrill 2002, ETR&D 50(3), pp.47–48; Merrill 2009, Finding e3, pp.15–16; 2012 book, Chapter 1, printed pp.14–16."- "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
