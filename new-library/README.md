@@ -356,3 +356,20 @@ Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*�
 - 交叉审计：sources/m108-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m108-current-status-2026-12-27.md
 - 最终验收：sources/m108-final-acceptance-2026-12-27.md
+
+
+## m109《教育心理学：认知观点》
+
+David P. Ausubel, *Educational Psychology: A Cognitive View*（1968英语原著）。
+
+- 新库Skill目录：skills/m109/（21项）。
+- 原文：第三方英语扫描/OCR副本可全文检索；已核对题名页、版权页、前言、完整目录并抽读核心章节；OCR与第三方来源限制保留。
+- 版本：1968年单一作者版；与1978年Ausubel、Novak、Hanesian版本区分。
+- 验收：21项完成结构、职责边界、输入输出和交接审查；协调器明确为本库跨章节综合。
+- 旧Skill纠错：六项主题重写；旧“五步课堂闭环”取消作者专属归属；伪原文引语、错误章节号、无来源效应量和过度外推已删除或降级。
+- 来源审计：sources/m109-ausubel-1968-source-audit-2026-12-27.md
+- 旧候选审计：sources/m109-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m109-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m109-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m109-current-status-2026-12-27.md
+- 最终验收：sources/m109-final-acceptance-2026-12-27.md
