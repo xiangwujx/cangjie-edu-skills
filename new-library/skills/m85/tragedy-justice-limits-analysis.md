@@ -5,7 +5,9 @@ source_chapter: Chapter 10, Moral Development and the Theory of Tragedy, pp. 373
 chapter_date_in_author_preface: 1973
 related_1973_publication: "Moral Psychology and the Study of Tragedy", in Directions in Literary Criticism: Contemporary Approaches to Literature (1973)
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_bibliographic_and_secondary_evidence
 ---
 
