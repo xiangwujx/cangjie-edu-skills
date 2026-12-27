@@ -3,7 +3,7 @@ name: cangjie-m106-interleaving-variation
 description: |
   当你"按题型分章刷、遇到变式就不会"、想把知识迁移到新情境，或设计训练想把不同类型混合起来时使用。语言信号：「一看就会一做就错」「换个题型就不会」「分章刷还是混合刷」「只会做见过的题」「怎么才能举一反三」。适用于备考刷题安排、技能培训、运动训练、教学设计；不适用于初学者刚接触全新概念的起步阶段。英文触发：interleaving / variation practice / mixed practice / transfer / desirable difficulty.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）
-source_chapter: 2.3「认知贡献·棒球击球实验」；4.2「穿插与多样化练习（Interleaving & Variation）」；第3章「后刻意练习时代的到来」；六「科学学习九步闭环」第五步·穿插混合
+source_chapter: 第3章 “Mix Up Your Practice”（pp.46–66）。棒球击球研究为Hall、Domingues与Cavazos（1994）独立论文，属于本书引用的外部研究。解析稿内部定位：2.3棒球实验、4.2穿插/多样化、六·九步闭环第五步等。
 tags: [interleaving, variation, transfer, mixed-practice, discrimination]
 related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-desirable-difficulties, cangjie-m106-science-learning-loop, cangjie-m106-retrieval-practice]
 ---
@@ -44,7 +44,7 @@ related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-desirable-difficult
 - **问题**：备考数学是否该按题型分章刷？
 - **方法论的使用**：不按题型分章刷（本章全是二次函数），而是混合历年真题打乱刷。
 - **结论**：混合练习可能增加当下辨别负担；是否改善考试迁移，须通过延迟测验和真实表现检验。
-- **结果**：模拟考场的辨识负担，提升迁移到未知题型的能力（2.3应用）。
+- **结果**：这是教学设计假设，不是已验证结果；是否提升陌生题型迁移，须用延迟测验和真实表现检验。
 
 ---
 
@@ -80,7 +80,7 @@ related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-desirable-difficult
    - 完成标准：相邻两题不属于同一类型，需重新辨认。
 3. **变化条件**：改变情境、表述、条件，逼迫萃取深层规则。
    - 完成标准：同一规则至少在3种不同外壳下出现。
-4. **延迟检验**：一周后测陌生组合，而非测刚练过的原题。
+4. **延迟检验**：按学习目标设定延迟测验，测试未练过但结构相关的组合，而非只测刚练过的原题。
    - 完成标准：能迁移到未见过的组合。
    - 判停条件：若迁移失败，说明只是记住了题型，回到第2步加大变化。
 5. **动态调比例**：随水平提高增加穿插比例。
