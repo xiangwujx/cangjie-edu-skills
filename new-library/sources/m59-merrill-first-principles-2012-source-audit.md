@@ -186,3 +186,11 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Merrill 2009年作者章节PDF：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
 
 **当前判断：**已找到日本纸本馆藏和机构电子馆藏线索，但尚未取得任何一处可读取的2012年全书正文。2012年目标书直接正文覆盖仍为第1章pp.5–18；m59保持进行中。
+
+
+## 4D. 作者原始论文的出版信息与证据强度校核
+
+- Merrill 2002, “First Principles of Instruction” 的期刊PDF首页明确标注 *Educational Technology Research and Development*, Vol. 50, No. 3, 2002, pp.43–59；作者在该文中明确说明，该论文没有试图识别这些原则的实证支持，并承认当时关于实证研究的系统回顾仍在进行。因此不能将该文中的原则综述直接说成“已由该文实证证明”。
+- Merrill 2002, “A Pebble-in-the-Pond Model for Instructional Design” 的作者PDF首页标注 *Performance Improvement*, Vol. 41, No. 7, August 2002, pp.39–44。作者当前网站的 publications 页面将该条目列作2006年、pp.41–46，与原始PDF首页不一致。本轮以期刊PDF首页的正式卷期、日期和页码为准；来源档案与Skill引用统一保留2002、pp.39–44，并记录网站元数据冲突。
+- Pebble论文第2页明确说明模型主要是设计模型，未展示前端分析、实施和评价等其他必要阶段；这与现有Pebble工作稿的边界说明一致。
+- 上述原始PDF均为作者公开的独立论文，不属于2012年目标书。它们只用于核验作者理论脉络和方法细节，不增加2012年图书的正文覆盖页数。
