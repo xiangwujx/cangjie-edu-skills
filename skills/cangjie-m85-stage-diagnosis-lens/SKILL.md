@@ -3,7 +3,7 @@ name: cangjie-m85-stage-diagnosis-lens
 description: |
   当你面对一场道德分歧、一次犯错或一封"讲道理"的沟通，想先弄清对方"到底站在哪一层"再开口，而不是急着评判对错或贴标签时使用。语言信号：「他怎么这么想」「讲了道理他不听」「这人到底在哪个层次」「先别急着下结论」。适用于亲子沟通、团队冲突、德育诊断、伦理培训前的对象分析；不适用于需要即时裁决的紧急事件，也不把诊断结果外传给人定级。英文触发：stage diagnosis / moral reasoning level / diagnose before you preach / reason structure.
 source_book: 理论背景参见 Lawrence Kohlberg, The Philosophy of Moral Development (1981)；正式测量依据 Anne Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I–II (1987)
-source_chapter: 1981年卷一第4—5章提供阶段与正义的哲学论证；1987年《The Measurement of Moral Judgment》卷一提供理论基础与研究验证，卷二提供标准访谈评分手册。
+source_chapter: 1981年卷一第4—5章提供阶段与正义的哲学论证；1987年《The Measurement of Moral Judgment》卷一提供理论基础与研究验证，卷二提供标准访谈评分手册。\nsource_status: 两卷本书目、卷目与测量用途已核实；当前诊断透镜仅作非正式理解工具，不构成标准化测量。
 tags: [stage-diagnosis, moral-reasoning, communication, non-labeling, judgment]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, cangjie-m85-reversibility-test]
 ---
