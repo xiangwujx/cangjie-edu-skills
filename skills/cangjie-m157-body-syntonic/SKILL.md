@@ -2,7 +2,8 @@
 name: cangjie-m157-body-syntonic
 description: |
   当你要教一个抽象概念（几何、物理、数学、系统原理），学生能背定义却无法真正理解，你想设计一个"用身体/直觉就能上手"的类比物时使用。语言信号：「太抽象听不懂」「能不能做个能动手的」「用身体来理解」「讲不明白这个概念」。适用于概念教学、教具与交互设计、把抽象规则变成可操作的具身界面；不适用于纯事实记忆或语言符号本身的学习。英文触发：body-syntonic / turtle geometry / embodied learning / make math tangible.
-source_book: 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert）
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
 source_chapter: 海龟几何章；第2节F4身体同构；第5节五步流程第一步·海龟设计；第6节金句③
 tags: [body-syntonic, turtle-geometry, embodied-learning, analogy, abstract-concepts]
 related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 # 身体同构：为抽象概念造一个"用身体就能懂"的类比物
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 「海龟几何：为学习而造的数学。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
 ### 案例 1：海龟画正方形、多边形与螺旋（海龟几何章）
 - **问题**：欧氏几何对儿童过于抽象，符号定义难以内化。
@@ -94,12 +99,12 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 - 语言符号本身的学习（阅读、写作），身体类比反而绕远。
 - 高度抽象且无空间/运动/过程映射的概念（如纯逻辑公理），强行具身会失真。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 用语言包裹抽象——把定义讲得更漂亮，却仍离身体很远。
 - 把类比物当成玩具，缺少"先操作后概念"的收敛环节。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 海龟几何主要在数学与物理上验证，向更广泛学科的迁移证据不足。
 - 图形界面一度遮蔽"海龟"，具身界面需重新设计（第7节时代边界）。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（海龟几何章、F4、第5节第一步、第6节金句③多锚佐证）／V2 ✓（可外推到物理、统计、交互设计等书中未明说场景）／V3 ✓（"用身体理解抽象""先操作后概念"为反直觉判断）
-- **来源文件**：西蒙·派珀特《头脑风暴》Y.md
+- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
+- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
 - **蒸馏时间**：2026-12-18
