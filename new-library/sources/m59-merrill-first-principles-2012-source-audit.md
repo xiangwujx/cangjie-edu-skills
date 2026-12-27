@@ -452,11 +452,11 @@ Selected pages/Contents中出现下列具体标题或词项：
   - 激活原则：激活相关经验、分享经验，并调用/建立组织新知识的结构。
   - 整合原则：反思、讨论/辩护、同伴批评、创造个人用法和公开展示。
   - 支持性结构：结构帮助学习者组织相互关联的技能并形成适当心智模型；结构—指导—教练—反思构成更深层循环，作者指出该循环仍值得进一步研究。
-- 该章第2页还列出“Scale for Rating Instructional Strategies”，提出随着增加示范、应用、任务中心、激活、整合原则，教学质量会提高。这与2012年Google Books索引中“Teaching and Learning Quality Scales”形成待核验关联。
+- 该章第2页的Editors’ Foreword列出“A Scale for Rating Instructional Strategies”，并在署名“CMR & ACC”下提出逐项增加示范、应用、任务中心、激活、整合原则可提高教学质量；这段是编辑前言，不应误归为Merrill本人的量表。Merrill本人在第21页另设“Instructional Strategy Scaling”一节，将Level 0信息呈现、加入示范、加入应用、任务中心策略的递进效果明确标为待检验假设。2012年Google Books索引中的“Teaching and Learning Quality Scales”则是另一项工具线索，初步核验为Frick等人开发的TALQ学生课程评价量表，不能与Merrill的教学策略层级混为一谈。
 
 ### 新增待核验方向
 
-**教学策略质量等级/Teaching and Learning Quality Scales**：现有E3课程诊断Skill含课程质量审查，但尚不能确认其是否完整覆盖2012年书中的质量等级工具。必须取得2012年相关章节，比较“按原则数量评级”的尺度、e3课程审查清单和复杂任务表现分级评价三者的评价对象、指标、计算方式及证据基础，再决定合并或单列。当前不新增正式Skill。
+**Merrill教学策略层级（Levels of Instructional Strategy）**：作者2006年独立论文及2009年章节提出从信息呈现到示范、应用、任务中心策略的递进层级；作者明确把层级与复杂任务表现的关系作为假设，仍需取得2006论文全文并与2012年第2、5、6章正文核对。不得把它与E3课程评价Rubric或复杂任务表现分级评估混为一谈。当前不新增正式Skill。
 
 可复核作者入口：
 - 作者出版物目录：<https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/>
@@ -643,3 +643,23 @@ Selected pages/Contents中出现下列具体标题或词项：
 <https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
 
 该论文中的量规可用于完善当前工作稿，但不能替代2012年目标书第10章、18章和19章正文，也不能据此声称已完成这些章节审计。
+
+
+## 4Z. TALQ量表来源纠正：Frick等人的外部课程评价研究工具
+
+本轮进一步取得Frick、Chadha、Watson与Wang发表于2010年 *Educational Media and Technology Yearbook*, Vol.35, pp.57–78的原始研究章节 *Theory-Based Evaluation of Instruction: Implications for Improving Student Learning Achievement in Postsecondary Education*。确认Google Books索引中的“Teaching and Learning Quality Scales (TALQ)”指向这项由Frick等人开发的学生课程评价问卷，而非Merrill本人提出的“教学策略层级量表”。
+
+原始研究说明：
+- TALQ初始问卷包括九组量表：学业学习时间（ALT）、学习进步、全局课程/教师评价、真实问题/任务、激活、示范、应用、整合、学习者满意度。
+- 多数构念最初各含5个条目，经项目分析和信度分析后调整；研究样本为193名学生，来自111门不同课程。
+- 文中报告了量表内部一致性及各量表间相关，但作者提醒学生自评的学习进步不等于实际学习成就，且相关/时间模式不能直接推出因果关系。
+- TALQ的目标是从学生视角评估课程经历及教学质量，和Merrill 2009年的E3 Course Evaluation Rubric（按组件技能逐项审查Tell/Show/Ask/Do、示范、应用、反馈、指导等）属于不同测量工具。
+
+**审计纠正：**
+1. Google Books的“TALQ Scales”只能作为2012年书中引用/讨论相关研究的线索，不得视为Merrill原创方法。
+2. TALQ不新增为m59正式Skill；如2012年第20或21章引用该研究，只将其作为外部研究证据和测量工具分析。
+3. 原待核验的“Merrill教学策略质量等级”应单独指向其2006年 *Levels of Instructional Strategy* 论文及2009年章节中的“Instructional Strategy Scaling”假设，不得再与TALQ混称。
+
+来源：
+- Frick et al. (2010), DOI: <https://doi.org/10.1007/978-1-4419-1516-0_5>
+- 可读文本：<https://www.academia.edu/48301926/Theory_Based_Evaluation_of_Instruction_Implications_for_Improving_Student_Learning_Achievement_in_Postsecondary_Education>
