@@ -2,7 +2,8 @@
 name: cangjie-m159-nine-step-listening-loop
 description: |
   当你面对"理解先于教育"的完整场景——亲子沟通、幼儿教学、任何要先听懂再回应对象的场合，需要一套从分类到反思的端到端流程时使用。语言信号：「怎么听懂孩子」「先听懂再教」「完整沟通流程」「每次都急着纠正」。适用于亲子对话、课堂教学设计、倾听式管理、沟通复盘；不适用于只需单次快速应答或纯事务性通知的场合。英文触发：listen before teach / nine-step listening loop / understand first / child-centered listening.
-source_book: 《儿童的语言和思维》 让·皮亚杰
+source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
+source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 六「解决问题逻辑：听懂儿童的九步闭环」（第一步功能定类至第九步反思误读）；2.4应用；9.2从书本到方法论的迁移路径
 tags: [listening, workflow, understanding-first, parenting, teaching-loop]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-decentering-drill]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 
 # 听懂九步闭环：理解先于教育的端到端流程
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「语言是思维的镜子——了解儿童如何思维，必先倾听儿童如何说话。」【原文·短句】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验依据与案例化演示 (Past Application)
+
+> **案例归属规则：**皮亚杰在Maison des Petits等场域开展或记录的观察、原著中的访谈片段、后续维果茨基等人的理论回应，以及本Skill构造的教学/沟通工具必须分别标明。不能将后续理论解释倒置为皮亚杰原著结论。
 
 ### 案例 1：植物角讨论的九步改造（六章 实操案例）
 - **问题**：大班讨论"种子发芽"气氛热烈，教师误判为"充分交流"。
@@ -94,12 +99,12 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 - 紧急决策、需要先行动后理解的场景。
 - 对方明确拒绝被"倾听/分析"的情境——流程需要对方配合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"理解先于教育"读成永远不干预——等待有边界（Q5）。
 - 把热闹讨论当充分理解，跳过复述检验直接宣告成功（六章案例）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 九步闭环是解析者从原书方法提炼的转译工具，非皮亚杰原书原文步骤【转述·推断】。
 - 不提供特殊需要儿童（语言迟缓、自闭谱系）的适配版本（8.5）。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六九步全链条、2.4应用、9.2迁移路径、7.1论点七多处佐证）／V2 ✓（可外推到倾听式管理、沟通复盘等书中未明说场景）／V3 ✓（"听懂是一切教育的前提、等待列入教育计划"为反直觉判据）
-- **来源文件**：让·皮亚杰《儿童的语言和思维》Y.md
+- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
+- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
 - **蒸馏时间**：2026-12-18
