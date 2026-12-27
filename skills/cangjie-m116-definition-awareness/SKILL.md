@@ -4,8 +4,8 @@ description: |
   当你面对"课程""培训""学习项目"这类概念却说不清它到底是什么、不同人对着同一方案各说各话时使用。语言信号：「我们说的课程到底指什么」「方案讨论总在鸡同鸭讲」「先定义再动手」「目标和内容混在一起」。适用于课程方案评审、项目立项澄清、教研讨论开场；不适用于定义已是共识、只需执行的场合，也警惕陷入纯语词之争。英文触发：definition awareness / what is curriculum / define before design / concept clarification / curriculum as plan.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
 source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
-source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
-source_chapter: 2.总纲核心立论①课程界定；4.关键核心概念·课程定义；5.操作化五步程序①；8.认知迁移体系·模型4定义自觉
+source_chapter_status: 正式目录映射已完成；课程定义见绪论第一节，概念分类与作者立场仍待正文核验
+source_chapter: 绪论第一节“课程的定义”；并参照绪论第二节“课程理论概述”
 tags: [definition, concept-clarification, curriculum, scoping, analysis]
 related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analysis-five-step, cangjie-m116-alignment-chain]
 ---
