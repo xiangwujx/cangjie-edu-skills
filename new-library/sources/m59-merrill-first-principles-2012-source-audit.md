@@ -963,3 +963,35 @@ Merrill 2009年E3论文，印刷pp.5–8，Table 3、Table 4分别提供示范�
 目前只有2012年目录标题与起始页121。现有2007b任务中心论文及2006年复杂任务研究涉及整体任务、任务递进和复杂表现，但不能据此推断2012年第6章的完整问题解决策略分类、选择条件或步骤。该章不映射为已覆盖。
 
 **统一证据规则：**候选Skill的 `source_chapters` 只在取得2012年对应章节的直接正文并核对后填写。作者其他年份论文只能作为独立来源和交叉核验，不得据主题相似就标成2012年章节覆盖。
+
+
+
+## 4AO. 五类成分知识与Tell—Show—Ask—Do事件映射复核
+
+本轮直接复核Merrill作者官网2009年原始论文 *Finding e3 (effective, efficient and engaging) Instruction*，重点检查Table 6、Table 7、Figure 1及正文说明。该文正式刊载于 *Educational Technology*, 49(3), pp.15–26；作者PDF内部页码与期刊印刷页码不同，索引时以期刊页码为主。
+
+**Table 6（期刊p.24）区分信息与具体表征：**
+- information-about：事实、关联、限定；具体表征为NA。
+- parts-of：名称、描述；具体表征为部件相对于特定整体的位置。
+- kinds-of：定义/定义属性；具体表征为正例与反例。
+- how-to：步骤与顺序；具体表征为某一程序实例的执行。
+- what-happens：条件与结果；具体表征为过程实例的演示或模拟。
+
+**Table 7（期刊p.25）按类型规定教学事件：**
+- information-about：Tell事实/信息；Ask回忆；Show/Do留空。
+- parts-of：Tell名称/位置；Ask回忆名称/位置；Show/Do留空。
+- kinds-of：Tell定义；Ask回忆定义；Show正例/反例；Do分类实例。
+- how-to：Tell步骤/顺序；Ask回忆步骤/顺序；Show演示任务；Do执行任务。
+- what-happens：Tell条件—结果；Ask回忆条件—结果；Show演示过程；Do预测后果或找出条件。
+
+**重要的表面张力及解释边界：**
+Table 6把parts-of的“部件相对于特定整体的位置”列为portrayal；但Table 7没有为parts-of列出独立Show/Do。两表回答的问题不同：Table 6描述内容可以有哪些信息/表征，Table 7描述作者为该类学习结果列出的教学事件。不能仅凭Table 6的portrayal字段，推导出Table 7没有列出的标准Show/Do程序。位置图、模型或标注可以作为设计者辅助表征，但必须标注为操作化扩展。
+information-about的portrayal在Table 6明确为NA，因此候选Skill不应自行添加“识别具体实例”作为作者标准Show/Do策略。
+
+**Figure 1（期刊pp.26）整体任务成分分析：**
+作者另行提出一条整体任务分析线：任务序列→共同步骤（how-to）→各步骤的具体产物/活动（artifact）→产物定义属性与排序属性→生成产物的子步骤→执行示范情境→信息资源。该分析线与Table 6的五类学习结果分类并非同一层级。前者回答“整体任务由哪些成分构成、如何产生结果”；后者回答“每个教学成分属于哪类学习结果、适合什么表征和教学事件”。候选Skill应保留两轴并行，不将两者混成一个分类表。
+
+**来源脚注边界：**
+Table 7脚注明确说明该策略表改编自Merrill 1999、2001年材料。因此，不能将该表说成2009年首次提出，也不能未经核验将其直接归入2012年目标书正文。2009年作者论文是直接可查证的公开呈现来源。
+
+作者原始论文：https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf
