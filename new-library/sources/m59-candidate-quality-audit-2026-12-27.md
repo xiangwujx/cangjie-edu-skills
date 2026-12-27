@@ -391,3 +391,13 @@ Merrill 2002年作者原文已明确区分理论共同性与实证支持：该�
 - 教学策略Level 0–3是作者提出的假设关系，不能当作标准化学习者能力量表；
 - Merrill 2006作者原文指出复杂任务等级设计需要大量经验试测，候选Skill应保留试测/校准要求；
 - 2012年第2章§2.5仅有目录标题，候选仍不映射到该章，待正文取得后复核。
+
+
+
+## 三十一、第3–6章候选覆盖关系暂不定案
+
+官方目录确认第3–6章分别讨论Instructional Content、Instructional Interaction、Instructional Strategies、Instructional Strategies for Problem Solving；连续正文均未取得。
+
+作者2009年E3原始论文可以交叉核验五类成分知识、Tell/Show/Ask/Do事件、示范与应用量规及原则说明；Merrill 2007b任务中心论文和2006年复杂任务研究可以交叉核验整体任务及复杂任务相关方法。但这些是不同年份独立文本，不得因主题对应就把候选Skill标记为已覆盖2012年章节。
+
+因此，`component-knowledge-skill-analysis`与`tell-show-ask-do-instructional-interactions`继续保持 `source_chapters: []`；第5章关联候选也不因2009年论文证据而提前填写2012章号；第6章具体方法边界待正文取得后判断。
