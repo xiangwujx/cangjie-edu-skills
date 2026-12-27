@@ -10,6 +10,7 @@ source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.48–49; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.11–15."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26, especially Table 4 Application e3 Quality Rubric."
   - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial application passage)."
   - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
 
@@ -47,11 +48,12 @@ quality_checks:
 4. 早期提供示范、提示和教练支持。
 5. 随着任务推进逐步减少提示，把判断和控制权交还学习者。
 6. 安排多个有差异的任务，检查能否在新情境中独立完成。
+7. 可用Merrill 2009年应用质量量规审查：按kinds/how-to/what-happens/whole task检查Ask与Do是否区分、反馈是否匹配、教练是否逐步撤除、是否包含多样/递进任务及同伴互动。作者建议至少3个例子/任务作为质量检查项，应结合目标和任务类型解释，不能当成未经条件化的普遍定律。
 产出：练习序列、反馈规则、指导渐退表、独立表现证据。
 
 # B — Boundaries
 
-原著明示：2012年第一章指出记忆题不能证明学习者能在具体情境中运用规则，并以办公室安全问题中的识别与纠正行动作为应用方向（印刷pp.11–13）；2012年第二章p.39的作者提供片段明确将应用界定为把技能用于多种具体问题；Merrill 2002区分记忆性练习与应用，强调可迁移知识/技能应在新例、新程序或新情境中使用，并要求反馈、教练逐步撤除和变式问题；对information-about和parts-of内容，作者另列相应的回忆/识别/描述表现。2009年章节进一步区分内在反馈与纠正性反馈。操作化扩展：渐退表和练习序列模板。
+原著明示：2012年第一章指出记忆题不能证明学习者能在具体情境中运用规则，并以办公室安全问题中的识别与纠正行动作为应用方向（印刷pp.11–13）；2012年第二章p.39的作者提供片段明确将应用界定为把技能用于多种具体问题；Merrill 2002区分记忆性练习与应用，强调可迁移知识/技能应在新例、新程序或新情境中使用，并要求反馈、教练逐步撤除和变式问题；对information-about和parts-of内容，作者另列相应的回忆/识别/描述表现。2009年章节进一步区分内在反馈与纠正性反馈；2009年E3论文Table 4给出按五类内容检查应用、反馈、教练渐退、任务变式和同伴互动的质量量规。操作化扩展：渐退表和练习序列模板。
 边界：反馈不等于告知对错；指导撤除应依据学习表现，而不是按固定课时机械撤除。
 
 ## 原著依据与证据边界
