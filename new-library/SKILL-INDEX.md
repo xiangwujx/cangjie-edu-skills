@@ -59,3 +59,26 @@
 - 本书已验收完成，可计入完成书数。
 - 最终验收记录见 sources/m58-final-acceptance.md。
 - 本索引只管理 new-library/，不引用或维护旧库 Skills。
+
+
+## m59 — M. David Merrill, *First Principles of Instruction* (2012)
+
+原著语言：英语。版本：Pfeiffer / John Wiley & Sons，2012，ISBN 978-0-470-90040-6。出版社目录列22章。
+
+**当前状态：工作稿，未验收。** 2012年原著直接可读范围目前为第1章印刷pp.5–18；第2–22章尚未取得可核验正文。下列候选Skill结合作者公开的2002、2006、2007、2008、2009年原始论文/章节建立，均明确标为draft，不得视为已完成整本书蒸馏。
+
+| 序号 | Skill ID | 名称 | 当前主要依据 |
+|---:|---|---|---|
+| 1 | merrill-problem-centered-whole-task-design | 真实整体任务导向的教学设计 | Merrill 2002；2007 |
+| 2 | merrill-task-progression-complexity-design | 整体任务递进与复杂度控制 | Merrill 2002；2007 |
+| 3 | merrill-prior-experience-activation | 先备经验激活与认知结构搭桥 | Merrill 2002；2012第1章 |
+| 4 | merrill-demonstration-outcome-alignment | 演示形式与学习结果类型匹配 | Merrill 2002；2009章；2012第1章 |
+| 5 | merrill-application-feedback-coaching-fade | 应用练习、反馈与指导渐退 | Merrill 2002；2009章；2012第1章 |
+| 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；Merrill & Gilbert 2008 |
+| 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002；2007 |
+| 8 | merrill-component-knowledge-skill-analysis | 整体任务的成分知识与技能分析 | Merrill 2007；2009 |
+| 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2009；2012第1章 |
+| 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill & Gilbert 2008；Merrill 2009 |
+| 11 | merrill-multimedia-instructional-fit | 多媒体与教学功能匹配审查 | Merrill 2002；2009；2012第1章 |
+
+完整来源范围、章节目录、版本差异与限制见 `sources/m59-merrill-first-principles-2012-source-audit.md`。只有取得并审查2012年原著第2–22章、完成逐项证据定位和工作稿复核后，才能合并/拆分候选Skill并进行最终验收。
