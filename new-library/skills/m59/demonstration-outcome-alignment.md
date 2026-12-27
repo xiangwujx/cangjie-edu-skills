@@ -10,6 +10,7 @@ source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.9–11."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26, especially Table 3 Demonstration e3 Quality Rubric."
   - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial guidance passage)."
   - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
 
@@ -53,10 +54,11 @@ quality_checks:
 8. 用信号、标注或问题把学习者注意力引向关键属性和关键步骤。
 9. 比较文字、图像、操作或其他表征之间的对应关系，帮助学习者把具体实例联系到一般信息和组织结构。
 10. 检查媒体是否与内容相关、是否存在无关信息或注意竞争。
+11. 可用Merrill 2009年示范质量量规作课程审查：按kinds/how-to/what-happens/whole task检查信息、表征、指导、多媒体、结构，并把“至少3个实例/递进情境”作为作者提出的质量检查项；具体数量需结合内容和学习者情况解释，不作为适用于所有课程的硬性定律。
 产出：目标—示范匹配表、示范脚本、正反例集、过程表征、关键属性标注和媒体审查记录。
 # B — Boundaries
 
-原著明示：Merrill 2002、2007综合稿和2009年章节强调示范必须与成分知识类型一致；2007综合稿明确列出五类知识及Tell/Show对应关系，2009年章节另指出行为目标需要行为建模。Merrill 2006提出示范指导应聚焦一般信息与具体表征之间的对应关系，并强调媒体必须与示范内容相关。2012年第一章批评只有Tell、缺乏Show的教学（印刷pp.9–11）；第二章p.39的片段补充了示范后指导如何建立信息、应用与既有知识结构之间的联系。操作化扩展：目标—示范匹配表。
+原著明示：Merrill 2002、2007综合稿和2009年章节强调示范必须与成分知识类型一致；2007综合稿明确列出五类知识及Tell/Show对应关系，2009年章节另指出行为目标需要行为建模；Merrill 2009年E3论文的Table 3提供按五类内容检查示范的质量量规，并建议检查多实例/递进情境、指导、结构和媒体。Merrill 2006提出示范指导应聚焦一般信息与具体表征之间的对应关系，并强调媒体必须与示范内容相关。2012年第一章批评只有Tell、缺乏Show的教学（印刷pp.9–11）；第二章p.39的片段补充了示范后指导如何建立信息、应用与既有知识结构之间的联系。操作化扩展：目标—示范匹配表。
 边界：作者的类型分类是设计框架，不应被误写成穷尽一切学习目标的心理学分类。
 
 ## 原著依据与证据边界
