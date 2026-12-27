@@ -1,5 +1,5 @@
 ---
-name: m116-curriculum-goal-determination
+name: cangjie-m116-curriculum-goal-determination
 description: 审查课程目标的依据、层级关系与确定程序。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
