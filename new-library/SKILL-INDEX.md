@@ -83,7 +83,8 @@
 | 12 | merrill-problem-centered-component-in-context-sequence | 问题/任务中心的整体任务—成分教学序列 | Merrill 2007a综合稿；2007b任务中心论文；2009章 |
 | 13 | merrill-tell-show-ask-do-instructional-interactions | Tell—Show—Ask—Do教学互动事件设计 | Merrill 2007a综合稿；2007b任务中心论文；2009 E3论文 |
 | 14 | merrill-complex-task-performance-scaling-assessment | 复杂任务整体表现分级评估设计 | Merrill 2006；2007b任务中心论文；2009 E3论文 |
+| 15 | merrill-structural-framework-design | 复杂任务的支持性结构与心智模型设计 | Merrill 2009年First Principles章节；2012年第8章标题线索（正文待核验） |
 
-补充：Google Books有限预览还显示“问题原型设计”“问题表征样本获取”“整体问题应用教学事件”“结构框架指导下的教练式应用”“教学与学习质量量表”等候选标题；Merrill 2007a综合稿汇集导航、学习者控制、协作和个性化等Implementation审查项。当前14项不构成全书最终清单。必须取得对应2012年章节正文后，判断这些内容是否为独立方法单元。
+补充：Google Books有限预览还显示“问题原型设计”“问题表征样本获取”“整体问题应用教学事件”“结构框架指导下的教练式应用”“教学与学习质量量表”等候选标题；Merrill 2007a综合稿汇集导航、学习者控制、协作和个性化等Implementation审查项。当前15项不构成全书最终清单。必须取得对应2012年章节正文后，判断这些内容是否为独立方法单元。
 
 完整来源范围、章节目录、版本差异与限制见 `sources/m59-merrill-first-principles-2012-source-audit.md`。只有取得并审查2012年原著第2–22章、完成逐项证据定位和工作稿复核后，才能合并/拆分候选Skill并进行最终验收。
