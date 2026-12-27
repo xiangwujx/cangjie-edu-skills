@@ -7,7 +7,7 @@ source_chapters: [1]
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2009, Finding e3, pp.2–8; 2012 book, Chapter 1, printed pp.5–18."
+  - "Merrill 2009, *Educational Technology*, 49(3), pp.15–26; 2012 book, Chapter 1, printed pp.5–18."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
