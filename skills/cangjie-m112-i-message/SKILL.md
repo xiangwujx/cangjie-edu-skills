@@ -2,8 +2,8 @@
 name: cangjie-m112-i-message
 description: |
   当你对某人的行为不满、想表达困扰却怕变成指责和争吵，想把"你怎么又……"改写成不攻击的表达时使用。语言信号：「你怎么又……」「我跟他说他就顶回来」「怎么提意见不伤关系」。适用于亲子、夫妻、职场反馈、绩效面谈、自我对话；不适用于对方情绪强烈需先倾听的场景，也不是伪装的我信息。英文触发：I-message / I-statement / behavior feeling impact / assertive expression / non-blaming feedback.
-source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
-source_chapter: 四.2核心概念精释◆我信息；一.2立论三；二.2理论革新；三 第四环立舌；六 第五步我信息表达
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised edition (Harmony, 2000, ISBN 9780609806937, 384 pp.). Foundational first edition: P.E.T., Parent Effectiveness Training: The Tested New Way to Raise Responsible Children (P.H. Wyden, 1970, 338 pp.). The 2015 Chinese edition《P.E.T.父母效能训练：让亲子沟通如此高效而简单》（琼林译，中国发展出版社，ISBN 9787517703822）has a 16-chapter contents list matching the 2000 revision; its copyright-page base edition is not independently inspected. The 2019 50th Anniversary edition is a later separate revision. Gordon developed the Confrontive I-Message described in P.E.T. Later Appreciative, Declarative, and Preventive I-Message variants were developed in subsequent Gordon Training International practice (including Linda Adams); do not attribute every later variant to the 2000 book or to Gordon alone.
+source_chapter: 2000 revised edition, Chapter 6 “How to Talk So Kids Will Listen to You” (pp.114–137); Chapter 7 “Putting I-Messages to Work” (pp.138–159); Chapter 8 “Changing Unacceptable Behavior by Changing the Environment” (pp.160–169); Chapter 15 “How Parents Can Prevent Conflicts by Modifying Themselves” (pp.309–321). Later I-Message variants require separate GTI source attribution.
 tags: [i-message, feedback, nonviolent, expression, responsibility]
 related_skills: [cangjie-m112-behavior-window, cangjie-m112-active-listening, cangjie-m112-shifting-gears]
 ---
