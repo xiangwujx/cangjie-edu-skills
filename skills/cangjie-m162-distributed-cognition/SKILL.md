@@ -2,7 +2,8 @@
 name: cangjie-m162-distributed-cognition
 description: |
   当你把"能力"全归到个人头脑、想弄清某个能力到底依赖哪些外部工具与他人、或要重新设计工具与协作时使用。语言信号：「全靠他自己会才行吗」「换个工具就不会了」「是不是人不行」「能不能让他用计算器/查资料」。适用于工具设计、协作流程、能力评估、培训环境设计；不适用于只想测纯脑内记忆或刻意训练无工具能力的场合。英文触发：distributed cognition / extended mind / tools and artifacts / cognition in the wild / scaffolding artifacts.
-source_book: 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
+source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
 source_chapter: 第3节F7"分布认知"；第2节核心立论其七；第6节论点6与金句⑥；第8节"情境审计"中的分布要素
 tags: [distributed-cognition, artifacts, tools, extended-mind, affordance]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, cangjie-m162-problem-deconstruction, cangjie-m162-transfer-cooling]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, c
 
 # 分布认知：能力不在头脑之内，而在人—物—关系之间
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「认知分布在人、器物、活动与关系之间。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：超市中的算术脚手架（第2节/第3节F7）
 - **问题**：购物者为何在超市算得准、在试卷上算不出？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, c
 - 只想评估个体内部能力且已明确这一目的。
 - 时间极紧、需要快速判断个人责任的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 颅内主义：把能力全归于头脑，忽略器物与关系的支撑（第2节立论其七）。
 - 把"依赖脚手架"误读为"没有能力"——信息加工范式的反驳需认真对待（第7节）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 与"延展心灵"的规范地位问题不同，本书未裁决能力边界的哲学争论（第4节边界表）。
 - 1988年未见数字工具与AI化工作，分布结构已变，需当代重铸（第7节）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第3节F7、第2节立论其七、第6节论点6与金句⑥、第7节反驳多处佐证）／V2 ✓（可外推到工具设计、协作流程、AI辅助评估等书中未明说场景）／V3 ✓（"能力部分存在于计算器与标签之中"为反直觉判断）
-- **来源文件**：让·莱夫《实践中的认知》Y.md
+- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
+- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
 - **蒸馏时间**：2026-12-18
