@@ -56,3 +56,12 @@ source_coverage：author_preface_summary_plus_bibliographic_evidence。
 - 1966年 *The School Review* 论文“Moral Education in the Schools: A Developmental View”与1967年书章题名相近、主题相关，但不能未经逐页校勘视为同一文本。
 - 1984年Kohlberg本人卷首对第八章的回顾仍是目前关于章节论点的直接作者证据；它可以支持候选主题，但不能替代原章。
 - 本轮没有找到可公开核验的1981年第八章或1967年书章全文，故状态不变：provisional_source_limited。
+
+
+## 1967年原始文集版本链补充
+
+CiNii Books记录确认，Theodore R. Sizer编 *Religion and Public Education* 原版由Houghton Mifflin于1967年出版；该书收录1966年5月在Cambridge举行的“Conference on the Role of Religion in Public Education”论文修订稿。1982年University Press of America重印本带有新序言。当前没有证据证明Kohlberg的pp.164–183章节在1967与1982版本间是否有正文修订，故不能将1982重印本当作逐字相同的1967原版。
+
+来源：
+- CiNii Books 1967原版书目：https://ci.nii.ac.jp/ncid/BA38884998
+- CiNii Books 1982重印本书目及版本说明：https://ci.nii.ac.jp/ncid/BA51494375?l=en
