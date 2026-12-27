@@ -253,9 +253,17 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 
 原著语言：英语。Teachers College Press，2005年第二版。印刷ISBN 978-0-8077-4609-7；电子ISBN 978-0-8077-7314-7；DOI 10.65528/9780807773147。中文对照为于天龙译《学会关心：教育的另一种模式》，教育科学出版社2011年第二版。目标文本不与1992年英语第一版或2003年中文译本混用。
 
-**当前状态：启动审计。** 官方前置材料、版权页CIP和12章目录已核对；第1、2章官方页面目前提示正文无访问权限，第2–12章连续正文未读取。source_coverage为bibliographic_and_partial_frontmatter。旧版7项Skill正在映射到正式章节；另依据12章目录扫描独立方法候选，数量不设上限。
+**当前状态：已验收（内部逻辑自洽范围）。** 官方前置材料、版权页CIP和12章目录已核对；第1、2章官方页面目前提示正文无访问权限，第2–12章连续正文未读取。source_coverage为bibliographic_and_partial_text（第5章、第12章连续正文已读）。旧版7项候选已重分类；4项新建Skill通过内部逻辑验收，其他候选保留待核。
 
 - 来源审计：`sources/m79-noddings-challenge-to-care-in-schools-source-audit-2026-12-27.md`
 - 旧候选审计：`sources/m79-legacy-candidate-audit-2026-12-27.md`
 - 候选扩展：`sources/m79-method-candidate-expansion-2026-12-27.md`
 - 职责交接：`sources/m79-skill-handoff-contracts-2026-12-27.md`
+
+
+| Skill ID | 名称 | 状态 |
+|---|---|---|
+| noddings-school-care-continuity-audit | 学校关怀连续性审查 | accepted |
+| noddings-care-centered-curriculum-design | 关怀主题课程设计 | accepted |
+| noddings-caring-school-implementation | 关怀型学校实施 | accepted |
+| noddings-caring-program-evaluation | 关怀课程与项目评价 | accepted |
