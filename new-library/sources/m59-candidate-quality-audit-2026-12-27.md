@@ -136,7 +136,7 @@ USU iBook项目展示的Chapter 2目录显示2.4“First Principles of Instructi
 
 已从Merrill作者官网直接读取2009年章节原始PDF，确认其中包含“A Scale for Rating Instructional Strategies”，并提出随示范、应用、任务中心、激活、整合原则逐项加入，教学质量相应提高的尺度。2012年Google Books索引另出现“Teaching and Learning Quality Scales”。
 
-这可能超出现有E3课程诊断Skill的职责范围，也可能与E3评价或复杂任务表现评价部分重叠。列为第4个待核验方向：**教学策略质量等级/Teaching and Learning Quality Scales**。在取得2012年相关章节正文前，不新增正式Skill，也不把2009年尺度直接视为2012年工具。
+这可能超出现有E3课程诊断Skill的职责范围，也可能与E3评价或复杂任务表现评价部分重叠。这一方向应重新界定为**Merrill教学策略层级（Levels of Instructional Strategy）**，与第2章提出的“教学策略层级及适用条件”属于同一待核验方向，不另计一项。2009年章节第2页的“A Scale for Rating Instructional Strategies”实际位于编辑前言并署名CMR & ACC；Merrill本人第21页另提出Instructional Strategy Scaling假设。Google Books的“TALQ Scales”则属于Frick等人开发的外部学生课程评价量表，不是Merrill原创Skill。
 
 
 ## 十四、2026-12-27本轮继续审计：来源排除、22章目录与方法缺口
@@ -166,7 +166,7 @@ Wiley官方产品页与独立书商目录交叉确认了2012年版22章的完整
 - 第2章连续正文及第3–22章正文：未取得。
 - 目录覆盖：22章标题及起始页已核验；目录核验不等于正文审计。
 - 误命中来源：SciSpace的17页PDF已确认是2002年论文，排除。
-- 待核验方法方向：至少4项；另有第12、17、18章等章节级方法缺口。
+- 待核验的独立方法方向：3项（教学策略层级及适用条件、复杂问题解决表现评价、示范中的注意聚焦指导/指导推论）；另有Frick等人的TALQ外部研究量表需作为第20–21章研究证据核查，不计为Merrill方法候选。另有第12、17、18章等章节级方法缺口。
 - m59状态：进行中，不计入完成书数。
 
 
