@@ -2,9 +2,9 @@
 name: cangjie-m157-microworld-design
 description: |
   当你要设计一个供人自由探索的学习环境/沙盒/课件，想让学习者像科学家一样先操作后概念、无需教师先讲规则就能发现规律时使用。语言信号：「让他自己探索」「做个沙盒」「试错能重来」「别一上来就讲规则」。适用于教育软件、模拟沙盒、课程环境设计、产品原型；不适用于需要系统传授既定结论或规则不可探索的场景。英文触发：microworld / sandbox learning / rule-explorable / exploration before instruction.
-source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 原著锚点：第5章「Microworlds: Incubators for Knowledge」；第6章「Powerful Ideas in Mid-Size Bites」。规则可探索、错误可回退、观念可触摸三条件为本Skill设计检查表，不是原著固定三条件。
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 第5章「Microworlds: Incubators for Knowledge」（1993年第二版p.120）；第6章「Powerful Ideas in Mid-Size Bites」（p.135）。微世界为原著概念；“规则可探索、错误可回退、观念可触摸”三条件为本Skill设计清单，不是原著固定模型。
 tags: [microworld, sandbox, exploration, environment-design, learning-by-doing]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
 ---
@@ -29,7 +29,7 @@ Papert的微世界是围绕某些重要观念构造、可供学习者探索的�
 
 它对抗的是"操练软件"——把计算机变成按部就班的练习题。微世界与沙盒、模拟是近亲，但更强调"观念的容器"：它存在的目的是让强大观念可及，而非单纯有趣。
 
-派珀特诚实标注了边界：微世界适合探索性概念，系统学科知识能否全靠环境设计获得，本书以乐观代替论证——这是无课程学习的天花板。且教师工作被宣言文体隐身，是建造主义后来规模化困难（教师依赖）的根源。
+本书主要通过理论论述与LOGO等例子展示微世界的教育潜力；它并未提供足以证明微世界可独立覆盖完整学科课程、或可在所有学校规模化的比较性证据。微世界设计也不能消除教师工作：任务选择、支架、讨论、评价和资源保障仍然重要。以上是对证据范围的评析，不应伪装成Papert自认的结论。
 
 ---
 
@@ -37,16 +37,16 @@ Papert的微世界是围绕某些重要观念构造、可供学习者探索的�
 
 > **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
-### 案例 1：原著讨论的LOGO/微世界实践案例（具体项目与地点待原文核对）
-- **问题**：发展中国家能否先行，让儿童在微世界中做数学？
-- **方法论的使用**：原著以LOGO与微世界实践说明儿童可通过操作计算机对象学习数学；“巴西项目”具体出处与细节尚未逐页核对，不据此作确定性历史陈述。
+### 案例 1：Papert对LOGO与微世界学习环境的原著论述（具体项目细节不在本轮确证范围内）
+- **问题**：计算机环境如何让学习者探索数学关系与重要观念？
+- **方法论的使用**：Papert以LOGO、海龟几何等讨论说明学习者可通过操作计算机对象探索数学关系；本条不补写未核实的项目地点、参与人数或效果数据。
 - **结论**：微世界为数学探索提供了一种环境设计思路；资源可及性与制度条件仍影响其推广。
-- **结果**：成为"微世界能否规模化"的正面论据【转述·推断：案例归属】。
+- **结果**：提供微世界设计的概念与案例依据；不能单独证明规模化效果。
 
 ### 案例 2：解析者对微世界适用边界的批判性评析（非原著案例）
 - **问题**：微世界能否承担系统学科知识的主要通道？
 - **方法论的使用**：评析者追问微世界能否独立承担系统学科知识教学，并指出原著对制度化教学的讨论与论证范围存在边界。
-- **结论**：微世界改变的是边缘的创新学校，未能改变中心的学校语法；瓶颈在制度而非计算机。
+- **结论**：微世界的推广不仅取决于技术，也受课程、评价、教师发展、资源与学校制度影响；具体瓶颈须结合实施证据判断。
 - **结果**：提醒设计者把微世界与系统讲授、练习和教师支架结合，避免将其当作万能教学方案。
 
 ---
@@ -79,12 +79,11 @@ Papert的微世界是围绕某些重要观念构造、可供学习者探索的�
 
 1. **界定观念世界**：确定这个环境要让学习者发现哪个（些）核心规律。
    - 完成标准：写出 1—2 条可被发现的核心规律。
-2. **检验三条件**：逐项检查规则可探索、错误可回退、观念可触摸。
-   - 完成标准：三条件各有具体设计对应物。
-   - 判停条件：任一条件不满足，先补齐再进入下一步，否则探索会失败。
-3. **移除前置讲授**：把原本"先讲规则"的内容改为让环境自己呈现。
-   - 完成标准：学习者在无讲授情况下能开始操作并产生预测。
-4. **配置教师角色**：明确教师作为环境设计者与讨论主持人的任务，而非讲授。
+2. **检查设计条件**：检查规则是否可观察和探索、试错是否可安全进行、目标观念是否能通过操作或表征变得可理解。
+   - 完成标准：说明各项条件如何实现，以及哪些条件需要通过教师支架补足；三项是设计检查表，不是刚性门槛。
+3. **设计探索入口**：让学习者先尝试、预测或比较；在必要时提供简短示范、概念提示或前置知识，不把“零讲授”当作原则。
+   - 完成标准：学习者能开始有目的地探索，并知道可以向教师寻求何种支架。
+4. **配置教师支架**：明确教师何时示范、提问、解释、组织讨论或补充系统知识。
    - 完成标准：列出教师的支架动作与讨论主持方案。
 5. **讨论与外化**：组织学习者分享发现、比较不同策略。
    - 完成标准：产出可讨论的作品或发现清单。
@@ -126,8 +125,12 @@ Papert的微世界是围绕某些重要观念构造、可供学习者探索的�
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
-- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
-- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
+- **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
+- **1993年第二版目录与页码**：前言“The Gears of My Childhood”（pp. xviii–xx）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
+- **理论归属规则**：body-syntonic、microworld、powerful ideas、Proteus of machines等为Papert原著概念；各Skill中的五步法、三条件、诊断流程、评审清单、制度化“错误病历”等为蒸馏者的应用建模，不得倒置为Papert原样提出的程序。
+- **文本核验限制**：MIT Media Lab公开的1993年第二版文本可作为英文原文核验入口；本轮没有逐页核完所有案例与每一处引文。未核实的具体历史项目、案例效果和译文逐字措辞不得标为原文事实。
+- **书目核对来源**：MIT Media Lab原著页面及目录；Basic Books/Hachette官方2020版书目；中文译本图书馆目录与书目记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
