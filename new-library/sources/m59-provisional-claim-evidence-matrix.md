@@ -368,3 +368,14 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 | 第13章 Design a Problem Prototype（p.299） | Acquire a Sample of Problem Portrayals；Furniture Sales；Design a Problem Prototype | 问题表征样本收集、比较和问题原型构建 | Whole-task Skill负责任务规格，未覆盖样本选择和原型构建规则 | 仅索引线索，正文未取得 |
 
 不得从这些词项推断步骤、样本数量、典型性标准或停止条件。
+
+
+## 第3–5章内容、互动与教学策略交叉核验
+
+| 章节 | 2012正文 | 二手书评概述 | 作者原始文本交叉证据 | 候选覆盖/缺口 |
+|---|---|---|---|---|
+| 3 Instructional Content（p.47） | 未取得 | 五类组件技能并与E3原则匹配 | Merrill 2009 Table 6、Table 7；2007b任务中心论文 | component-knowledge-skill-analysis；具体访谈与检查表另见第15章缺口 |
+| 4 Instructional Interaction（p.69） | 未取得 | Tell/Show/Ask/Do，含指导、多媒体、教练和反馈 | Merrill 2009 E3论文、First Principles章节 | tell-show-ask-do、demonstration、application、multimedia等专项候选 |
+| 5 Instructional Strategies（p.87） | 未取得 | 将教学内容和互动组合为规定教学事件集合 | Merrill 2007b Table 2/Table 3；Merrill 2009 E3事件摘要和质量量规 | 本轮补强成分级规定教学事件包；具体事件处方顺序待2012原文核验 |
+
+二手来源：Sever, N. S. (2014). Book Review: First Principles of Instruction. Contemporary Educational Technology, 5(4), 341–344. DOI/source PDF: https://cedtech.editorialpark.com/download/book-review-first-principles-of-instruction-identifying-and-designing-effective-efficient-and-6135.pdf。书评只作章节内容导航，不作为原著方法证据。
