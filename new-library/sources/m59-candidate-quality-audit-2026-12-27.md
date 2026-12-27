@@ -596,3 +596,10 @@ Merrill 2002原文明确表示当时未在该论文中识别原则的实证支�
 - Thomas H. (2019)外部评论对第21章的研究质量提出批评，但不能扩大解释为First Principles领域完全没有同行评审研究。
 
 处置：不新增证据评价Skill；将证据类型、研究设计、样本和推论边界纳入第21章审计。2012年第21章正文未取得，以上均为外部交叉证据，不映射为原章直接覆盖。
+
+
+## 四十五、E3课程审查与TALQ外部问卷边界补强
+
+已修订 e3-course-critique-audit：明确Frick等人开发的Teaching and Learning Quality (TALQ)是独立的学生课程评价问卷，不是Merrill的E3 Course Critique Rubric，也不是第19章e3 ID Checklist或学习者复杂任务表现测量。
+
+TALQ可作为外部研究证据，支持对课程中五项原则实施情况与学习者/教师评价之间关系的研究；但不能把其题项、量表分数或观察性相关结果并入Merrill原著课程审查流程。已将Frick et al. (2010)列为外部来源并保留来源归属。
