@@ -12,7 +12,7 @@ source_refs:
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26, especially Table 4 Application e3 Quality Rubric."
   - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial application passage)."
-  - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
+  - "Merrill 2007b, JRTE 40(1), p.13 (Table 2)."
   - "Merrill, M. D. (2018). Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging, chapter 21 in Foundations of Learning and Instructional Design Technology (author’s later synthesis; not the 2012 book text). https://pressbooks.pub/lidtfoundations/chapter/using-the-first-principles-of-instruction-to-make-instruction-effective-efficient-and-engaging/"
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
