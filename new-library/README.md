@@ -803,3 +803,14 @@ John Dewey, *How We Think*（D. C. Heath & Co., 1910年英文初版）。
 - 旧库版本风险：原有七项Skill中，attitude-skill-unity明确依赖1933年版三态度论；本次1910年新蒸馏已排除该版本内容，旧库迁移时需拆分或重新归属。
 - 16项Skill均采用六段结构并通过内部质量检查。
 - 结项记录：sources/m139-final-acceptance-2026-12-28.md
+
+
+## m140《民主主义与教育》
+
+John Dewey, *Democracy and Education: An Introduction to the Philosophy of Education*（Macmillan，1916年英文原版，434页）。
+
+- 新库Skill：skills/m140/（26项，对应原著26章）。
+- 原著来源：Project Gutenberg eBook #852完整英文转录；Google Books确认1916年Macmillan书目及434页篇幅。已核对完整目录并审读关键正文区段。
+- 旧库7项Skill已读取并作为跨章节操作工具参考；其中五问过滤、七步经验改造属于仓库操作化，不冒称杜威原著逐条程序。High Tech High等属于后续案例，不归为原著案例。
+- 26项Skill均采用六段结构，含quality_checks和related_skills。
+- 结项记录：sources/m140-final-acceptance-2026-12-28.md
