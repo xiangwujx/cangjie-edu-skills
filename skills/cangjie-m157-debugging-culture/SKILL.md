@@ -4,7 +4,7 @@ description: |
   当你想改变自己或团队对待错误的态度——从"出错即失败、掩盖追责"改成"错误是可诊断的对象、可复用的学习资源"，或要建立错误复盘/病历机制时使用。语言信号：「又错了」「别怕犯错」「复盘一下」「把错误记下来」。适用于课堂纠错文化、团队复盘、产品调试、个人错题与失败管理；不适用于错误代价不可逆、必须零容错的场景。英文触发：debugging culture / errors as diagnosable / error journal / failure as resource.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 调试相关章【转述·推断：章题】；第4节核心概念「调试文化」；第5节五步流程第四步·调试文化建设；第6节金句⑦
+source_chapter: 原著锚点：第4章「Languages for Computers and for People」；第5章「Microworlds: Incubators for Knowledge」；第6章「Powerful Ideas in Mid-Size Bites」。调试文化的班级/组织制度流程为本Skill迁移建构。
 tags: [debugging, error-culture, reflection, iteration, learning-from-failure]
 related_skills: [cangjie-m157-inversion-principle, cangjie-m157-gear-model, cangjie-m157-microworld-design, cangjie-m157-powerful-ideas-audit]
 ---
@@ -23,11 +23,11 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-gear-model, cang
 
 ## I — 方法论骨架 (Interpretation)
 
-派珀特把编程里的"调试"（debugging）提升为一种普遍的学习观：错误不是能力的污点，而是可以被观察、定位、诊断和修复的对象。儿童改程序时不会因报错而羞耻——程序错了就查哪里错，这种"错误可诊断"的体验，恰恰是治愈数学恐惧的通道。
+Papert把编程中的调试作为一种有教育价值的思维实践：错误可以被观察、定位、诊断和修复。儿童在修改程序时有机会把错误视为信息，而非单纯的失败；这种体验可能改变其面对错误的态度，但不能据此断言它必然治愈数学恐惧。
 
 它对抗的是"错误即失败"的文化：学生怕错、藏错，错误因此失去信息价值；教师把红叉当判决，而非线索。调试文化要求把错误外化成一个"病例"——可记录、可讨论、可追踪修复过程。
 
-派珀特把它做成一套可迁移的日常机制：班级建立"错误病历"传统，团队把发布事故写成病历而非追责，个人把错题当成可诊断的对象。其要害是态度与制度的双重转变——既要允许犯错，也要有把错误转化为知识的流程。
+本Skill把调试思想迁移为日常机制：班级可建立错误记录，团队可复盘事故，个人可分析错题。此类“错误病历”制度是本Skill的应用设计，不是Papert原著中完整提出的组织管理流程。
 
 "调试"本身也是派珀特所说的一条强大观念：它让学生第一次学会面对"我的思维哪里出了错"。这也是它和外部"成长型思维"话语的区别——它有一个可操作的技术内核（定位—假设—修复—验证），而不是一句鼓励。
 
@@ -71,7 +71,7 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-gear-model, cang
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m157-inversion-principle` 的区别：倒转命题把思维外化成对象，调试文化处理对象出错后的诊断与迭代。
-- 与 `cangjie-m157-gear-model` 的区别：调试文化是面向所有人的通用错误处理机制，齿轮模型专注恐惧学习者的私人化诊断。
+- 与 `cangjie-m157-gear-model` 的区别：调试文化关注错误的可诊断性，齿轮模型关注个人经验与概念之间的联结；二者都需考虑学习者差异，不能假定适用于所有人。
 
 ---
 
