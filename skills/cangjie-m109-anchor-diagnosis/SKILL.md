@@ -1,7 +1,7 @@
 ---
 name: cangjie-m109-anchor-diagnosis
 description: |
-  当你要教、要讲、要培训之前，想先探明对方"已经知道了什么"并据此施教时使用。语言信号：「学生基础怎么样」「他们已经懂什么」「为什么讲了没用」「怎么做学情诊断」。适用于备课学情分析、培训需求分析、用户研究、面试评估；不适用于完全零基础的全新领域或只需单向告知的场合。英文触发：prior knowledge / learner diagnosis / readiness / cognitive structure audit.
+  当你要教、要讲、要培训之前，想先探明对方"已经知道了什么"并据此施教时使用。语言信号：「学生基础怎么样」「他们已经懂什么」「为什么讲了没用」「怎么做学情诊断」。适用于备课学情分析、培训需求分析、用户研究、面试评估；若学习者缺少本领域知识，可先用更一般的相关概念建立锚点；若无任何相关概念基础，先建立必要背景。只需单向告知的场合不必启动完整诊断。英文触发：prior knowledge / learner diagnosis / readiness / cognitive structure audit.
 source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
 source_chapter: Dedication page (unpaginated) for the “what the learner already knows” maxim; Chapter 4 “Cognitive Structure and Transfer” (pp.127–174), especially “Principal Cognitive Structure Variables” (p.130), “Availability of Relevant Anchoring Ideas” (p.133), “The Role of Discriminability” (p.142), and “Stability and Clarity of Anchoring Ideas” (p.145). The three variables are Ausubel’s original framework; the diagnostic worksheet and scoring rules are distiller operationalizations.
 tags: [diagnosis, prior-knowledge, schema, readiness, three-properties]
@@ -97,7 +97,7 @@ related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typin
 - 只需单向告知结论的紧急场合。
 - 动作技能与态度养成的直接指导（理论解释力弱，8.5）。
 
-### 作者在书中警告的失败模式
+### 原著原则的适用风险
 
 - 以“零基础”假设备课，忽略学习者带来的错误锚定；已有结构既可能成为学习资产，也可能成为干扰来源。
 - 把准备状态归于成熟宿命，放弃教学创造准备的责任。
