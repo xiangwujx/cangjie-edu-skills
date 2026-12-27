@@ -2,8 +2,8 @@
 id: illeris2007-learning-type-fit
 name: 学习类型与目标适配
 skill_type: diagnostic
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
 ---
 # R — Role
