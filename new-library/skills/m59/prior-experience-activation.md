@@ -3,13 +3,14 @@ id: merrill-prior-experience-activation
 title: 先备经验激活与认知结构搭桥
 domain: education
 source_book: m59
-source_chapters: [1]
+source_chapters: [1, 2]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.45–47; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.13–14."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2012, Chapter 2, printed p.50 (author-provided iBook project excerpt; discontinuous page fragment)."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
@@ -46,12 +47,12 @@ quality_checks:
 4. 经验不足时，提供直接观察、操作、案例或模拟体验。
 5. 提供可组织新知识的结构，并说明它如何支持后续示范、练习和反思。
 6. 说明新内容的相关性和实际用途；必要时用学习者既往的相似成功经验支持其信心。
-7. 检查激活的经验是否真正相关，避免无关主题引入竞争性心智模型。
+7. 检查激活的经验是否真正相关，避免无关主题引入竞争性心智模型。2012年第二章p.50的急救开场情境片段，直接把情境设计与唤起学习者曾见过的急救经历及相关心智模型联系起来。
 产出：先备经验地图、经验缺口说明、组织结构。
 
 # B — Boundaries
 
-原著明示：Merrill 2002区分调用已有经验、提供新经验、提供组织结构；并指出单纯回忆事实或无关主题不等于有效激活。2012年第一章也明确批评与目标内容无关的主题可能增加认知负荷（印刷pp.13–14）。操作化扩展：经验诊断表。
+原著明示：Merrill 2002区分调用已有经验、提供新经验、提供组织结构；并指出单纯回忆事实或无关主题不等于有效激活。2012年第一章也明确批评与目标内容无关的主题可能增加认知负荷（印刷pp.13–14）；第二章p.50的作者提供片段则展示以目标相关开场情境激活经验的案例。操作化扩展：经验诊断表。
 边界：不能把“激活先备知识”简化为每节课都做前测；应关注经验与新任务的结构关系。2007年作者综合稿还将目标相关性和学习信心列入激活检查，但它们不能替代相关经验与组织结构。
 
 ## 原著依据与证据边界
