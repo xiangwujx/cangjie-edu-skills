@@ -376,3 +376,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m90-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m90-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m90-final-acceptance-2026-12-27.md`
+
+
+## m91 — Comenius, *Didactica Magna* (1657 Latin edition)
+
+1657年拉丁文原著，约1633–1638年形成。8项Skill通过内部逻辑验收：universal-education-access、pansophic-curriculum-architecture、nature-aligned-teaching-order、sensory-grounded-instruction、teach-less-learn-more-principle、four-tier-school-architecture、class-year-organization、school-discipline-and-vigilance。已核验相关章节拉丁原文。
+
+- 来源审计：`sources/m91-comenius-didactica-magna-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m91-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m91-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m91-final-acceptance-2026-12-27.md`
