@@ -2,7 +2,8 @@
 name: cangjie-m162-problem-deconstruction
 description: |
   当你要把真实困境改写成"题目/需求/指标"、或怀疑考核题目本身制造了它想测的问题时使用。语言信号：「这不就是一道题吗」「把需求写清楚」「为什么实际遇到的和题目不一样」「指标达标却没解决问题」。适用于教学设计、需求定义、考核命题、产品指标设定与教育评价批判；不适用于本就需要抽象题目训练的场合。英文触发：problem framing / constructed task / school epistemology / school knowledge critique / measurement critique.
-source_book: 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
+source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
 source_chapter: 第3节F4"题目的建构性"与F8"学校认识论批判"；第6节论点3、7与金句④⑦；第5节"真问题二"
 tags: [problem-framing, school-epistemology, measurement-critique, task-design, constructed-difficulty]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-distributed-cognition]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 # 题目解构：生活中没有题目，只有活动中的困难
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「生活中没有题目，只有活动中遇到的困难。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：试卷题与购物中真实困难的对照（第4节 单元表）
 - **问题**：试卷上的分数题与购物中的比价困难，是同一种"题目"吗？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 - 真实困难无法获得或无法描述的纯理论场景。
 - 需要快速命题、暂不做元层面审计的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把生活改写成题目——"改写已是第一步扭曲"（F4、金句④）。
 - 用试卷格式定义能力，形成"学校制造它测量的东西"的自证循环（F8、金句⑦）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 纠偏指出学校格式亦有正当功能（抽象训练），批判不应走向取消题目（第7节）。
 - 参与/批判纲领对"如何设计题目"给出的是否定性指引，正向设计指引薄弱（第7节适用短板）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第3节F4/F8、第6节论点3/7与金句④⑦、第5节真问题二多处佐证）／V2 ✓（可外推到需求定义、指标设定、命题评价等书中未明说场景）／V3 ✓（"生活中没有题目""学校制造它测量的东西"为反直觉判断）
-- **来源文件**：让·莱夫《实践中的认知》Y.md
+- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
+- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
 - **蒸馏时间**：2026-12-18
