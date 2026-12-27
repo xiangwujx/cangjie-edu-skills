@@ -2,9 +2,9 @@
 name: cangjie-m158-three-educations-audit
 description: |
   当你发现一个人接收到的多方信号互相矛盾（家庭说一套、学校做一套、同伴信一套），导致人格扭曲或执行走样，想做一致性审计时使用。语言信号：「说的一套做的一套」「言行不一」「到底听谁的」「制度和文化打架」。适用于家庭教育、组织制度与文化诊断、教育方案协调性审查；不适用于单一信号源或信号本身无冲突的场景。英文触发：three educations / consistency audit / mixed signals / institutional alignment.
-source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
-source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 原著锚点：Livre I开篇关于自然、人的教育与事物的教育三种来源及其协调关系。三渠道一致性审计表与组织迁移模型为本Skill建构。
+source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译本：《爱弥儿：论教育》（李平沤译）
+source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
+source_chapter: Livre I开篇关于自然的教育、人的教育与事物的教育三种来源及其协调关系。一致性审计表与组织迁移模型为本Skill建构。
 tags: [consistency, three-educations, alignment, diagnosis, values-audit]
 related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-audit, cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop]
 ---
@@ -23,7 +23,7 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 
 ## I — 方法论骨架 (Interpretation)
 
-卢梭区分三种教育来源：自然的教育（人的能力与器官的内在发展）、人的教育（他人教导我们如何运用这些能力）、事物的教育（我们从周围对象与经验中获得的经验）。将人的教育简化为课程、说教、奖惩，或将事物教育简化为客观后果，都只是便于分析的缩写。"只有使三种教育协调一致的教育，才是好的教育。"——教育的定义性难题就是让三者同向。
+卢梭区分三种教育来源：自然的教育（人的能力与器官的内在发展）、人的教育（他人教导我们如何运用这些能力）、事物的教育（我们从周围对象与经验中获得的经验）。将人的教育简化为课程、说教、奖惩，或将事物教育简化为客观后果，都只是便于分析的缩写。卢梭认为，只有在自然的教育、人的教育与事物的教育尽可能协调时，教育才有望达成其目标。此处为观点转述，不作为中文译本逐字引文。教育难题在于让三种来源相互配合。
 
 卢梭强调三种教育应尽可能协调，并要求人的教育与事物教育服从自然发展秩序；不能简单说他主张以“事物的教育”单独统合或取代另外两种教育。当成人教导、事物经验与自然发展要求相互冲突时，学习者可能陷入矛盾或依赖；这是本Skill用于说明协调问题的示例，不应写成“必然产生犬儒主义者”的因果定律。
 
@@ -41,12 +41,12 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 - **问题**：孩子在学校习得"诚实"，却发现作弊获利无后果、同伴奖励圆滑。
 - **方法论的使用**：把三种教育分列——人为教育（诚实）、事物教育（作弊获利）、自然的社会影响（奖励圆滑），检查是否同向。
 - **结论**：三种教育来源出现明显冲突时，学习者可能收到相互矛盾的信号；犬儒主义只是一个假设结果，不是必然结局。
-- **结果**：反向证明"三教育协调"是病理学诊断而非理想。
+- **结果**：展示三种教育信号冲突时可能出现的解释困难；这是分析示例，不构成对卢梭理论的反向证明。
 
 ### 案例 2：个人"三种教育"账户审计（9.6 应用启示）
 - **问题**：个人成长中三类输入的配比是否失衡？
 - **方法论的使用**：按自然发展、他人教导、事物经验三类来源检查个人成长条件，记录各类输入的作用与冲突，不预设固定配比。
-- **结论**：说教账户常年超支是多数人的病灶。
+- **结论**：该审计可帮助识别说教、经验和发展条件之间的失衡；“多数人的病灶”缺少证据，不作普遍判断。
 - **结果**：形成定性的一致性检查表；不以未经验证的固定比例给三类教育评分。
 
 ---
@@ -102,16 +102,16 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 ### 常见误用与失效模式（本Skill归纳）
 
 - 加码说教——只加强人为教育，无视另外两股力量的反向作用。
-- 三种教育不协调却期待好人格——等于让对象在撕扯中形成犬儒。
+- 三种教育信号不协调可能造成困惑或依赖，但不必然形成犬儒；需观察具体学习者的理解与行为。
 
 ### 理论局限与待核问题（评析者判断）
 
-- 卢梭以"事物教育"统合三者，预设了客观后果可被设计，在复杂系统（如校园霸凌）中后果未必可控。
+- 卢梭强调三种教育的协调，并要求人的教育与事物教育尽可能顺应自然发展；不能说他以事物教育单独统合或取代另外两种教育。复杂系统中的客观后果也未必可控。
 - 三渠道划分是理想化模型，现实中渠道远多于三股。
 
 ### 容易混淆的邻近方法论
 
-- 与组织"文化一致性审计"相近，但本 skill 特有的洞见是"事物教育（客观后果）应成为主导教师"，而非仅仅追求口号一致。
+- 与组织文化一致性审计相近；本Skill额外检查自然发展、他人教导与事物经验之间的关系，不把事物教育设为唯一或绝对主导的教育者。
 
 ---
 
@@ -124,7 +124,13 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
-- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
+- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/ GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
+- **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
+- **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
+- **五卷结构**：Livre I，婴儿与早期教育；Livre II，儿童期（约2—12岁）；Livre III，力量与实用理性发展（约12—15岁）；Livre IV，理性与情感发展（约15—20岁）；Livre V，苏菲、婚姻与进入社会（约20—25岁）。年龄标示是卢梭文本中的教育分期，不是现代发展诊断标准。
+- **理论归属规则**：消极教育、自然/人/事物三种教育、自然后果与发展阶段来自原著；能力—欲望公式、五步流程、内外归因模型、窗口期闸门、三教育一致性审计、双书签法及现代组织/财务迁移均为蒸馏者建模，不得倒置为卢梭原样提出的技术程序。
+- **文本核验限制**：法文原文与目录有公开数字化入口；本轮完成书目和主要卷次锚点核验，但没有逐页检查所有段落。引用中文译文时须区分译文转述与法文原文直引。
+- **书目核对来源**：法国国家图书馆（BnF）1762年初版记录；UQAM《Émile ou De l'éducation》法文目录与电子版；Flammarion 2009版书目；中文译本图书馆目录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
