@@ -293,3 +293,6 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 旧候选审计：`sources/m81-legacy-candidate-audit-2026-12-27.md`
 - 候选扩展：`sources/m81-method-candidate-expansion-2026-12-27.md`
 - 职责交接：`sources/m81-skill-handoff-contracts-2026-12-27.md`
+
+- 阶段验收：`sources/m81-stage-acceptance-2026-12-27.md`
+- 旧Skill交叉审计：`sources/m81-legacy-skill-cross-audit-2026-12-27.md`
