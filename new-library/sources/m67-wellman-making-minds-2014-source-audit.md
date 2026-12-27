@@ -112,3 +112,10 @@ https://citeseerx.ist.psu.edu/document?doi=fd4f11f56797ac1b4936669d6501e667995c5
 ## 9. 发展层次摘要核验
 
 Oxford Academic第13章摘要将发展概括为四个广义层次：infant cognitions、preschool intuitive theories、later reflective ideas、adult reflective theories。旧版三层阶梯已修订为四层发展地图，并明确不等同于五项量表的任务难度顺序。当前只读取章节摘要，未读取第13章正文。
+
+
+## 10. 最终验收范围
+
+现有7项m67 Skills已按用户指令完成内部逻辑整理并标记accepted。2014年*Making Minds*全书正文未读取；官方目录与摘要只支持书目、章节主题和摘要所述发展结构。Wellman与Liu 2004年原论文全文已读取，作为五项量表的直接来源。
+
+最终验收记录见m67-final-acceptance-2026-12-27.md；交接契约见m67-skill-handoff-contracts-2026-12-27.md。不得将2004年量表误归为2014年书籍原创。
