@@ -4,7 +4,10 @@ title: 整体任务递进与复杂度控制
 domain: education
 source_book: m59
 source_chapters: []
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2002). A pebble-in-the-pond model for instructional design. Performance Improvement, 41(7), pp.41–46. DOI: 10.1002/pfi.4140410709; Merrill 2007b, JRTE 40(1), pp.7–9."
