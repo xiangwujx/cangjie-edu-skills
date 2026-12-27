@@ -45,8 +45,8 @@
 
 每本书分开记录“内部逻辑验收”与“原著内容验收”，不得用一个状态掩盖两者差异。
 
-- **accepted**：内部逻辑、职责边界和可执行性通过；该Skill所依赖的关键原著主张已有足够文本证据支持。验收范围和原著覆盖页码必须写明。
-- **provisional_source_limited**：原著连续正文未取得或证据只到书目/摘要/作者回顾，但Skill的职责、逻辑、输入输出、执行步骤和边界已完成内部验收。须设置 `internal_review: passed`、`acceptance_scope: internal_coherence_only`，并明确 `source_coverage`。
+- **accepted**：在声明的验收范围内，内部逻辑、职责边界和可执行性通过；关键主张有与其范围相称的原始文本或一手来源支撑，来源覆盖程度必须如实标注。accepted不自动代表整本原著全文已读。
+- **provisional_source_limited**：内部逻辑、职责边界和可执行性已通过，但关键章节连续正文未取得，现有证据仅到作者回顾、摘要、目录、书目或部分预览，尚不足以作原著内容级确认。须设置 `internal_review: passed`、`acceptance_scope: internal_coherence_only`，并明确 `source_coverage`。
 - **internal_review: pending**：职责或执行逻辑尚未完成，不得结项。
 
 当原著正文入口已经核查且没有可用结果时，不无限重复搜索。记录已取得材料、未取得范围和来源限制；在现有证据边界内完成Skill内部逻辑自洽、职责交接与全书交叉审计后，可以将本书标记为“内部逻辑验收完成（来源受限）”，并进入下一本。
