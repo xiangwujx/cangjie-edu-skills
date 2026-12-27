@@ -4,7 +4,7 @@ description: |
   当你面对成长/学习瓶颈，想弄清"为什么不会"、避免把一切都归咎于"不努力"或"没天赋"时使用。语言信号：「他到底是没开窍还是没练」「是不是天赋不行」「资料给够了怎么还不会」「问题出在哪一环」。适用于学习困难归因、团队能力诊断、自我瓶颈分析、培训复盘；不适用于需要立即给出操作步骤的纯执行场景。英文触发：four-factor attribution / nature vs nurture / growth bottleneck / maturity experience equilibration / root cause of learning failure.
 source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
 source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 六.第二步"机理归因（Explain）"；4.2"四因素发展模型"；9.1"四因素归因盘"；1.2立论三
+source_chapter: 原著锚点：第一部分第2章「Advances in Child and Adolescent Psychology」；第二部分第2章「Education Principles and Psychological Data」。成熟、物理经验、社会传递与平衡化为Piaget发展理论中的四因素框架；本Skill三类“不会”分诊是应用压缩。
 tags: [attribution, four-factors, equilibration, bottleneck, root-cause]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-reinvention-principle]
 ---
