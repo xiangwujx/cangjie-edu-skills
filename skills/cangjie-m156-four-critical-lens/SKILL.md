@@ -2,7 +2,8 @@
 name: cangjie-m156-four-critical-lens
 description: |
   当你评估一个"课堂改革/教育方案"，想识别它的盲区——谁的利益被再生产、学生是否抵抗、秩序如何被互动构成、学科内容是否被忽略——时使用。语言信号：「这个改革方案靠谱吗」「改革盲区」「是不是在再生产不平等」「学生真的买账吗」。适用于改革方案批判、政策评估、教育研究批判阅读；不适用于只需执行落地或纯技术性评审的场景。英文触发：critical lens / hidden curriculum politics / resistance / reform critique / educational critique.
-source_book: 《课堂生活》 菲利普·W·杰克逊
+source_book: 《课堂生活》 Philip W. Jackson
+source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 7.理性批判反思（具名对手四人）；8.应用⑤批判使用；7.学术争议谱系；7.纠偏误读
 tags: [critical-lens, reform-critique, resistance, political-analysis, hidden-curriculum]
 related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-attention-lens, cangjie-m156-three-feature-scan, cangjie-m156-classroom-observation-five-steps]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 # 四批判透镜：识别改革方案背后的旧结构
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「对任何'课堂改革'方案执行四批判（政治化、抵抗、互动、学科）——改革的盲区即旧结构的再生。」【转述·推断，8.应用⑤】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
 ### 案例 1：阿普尔对隐性课程的政治化（7.具名对手③）
 - **问题**：把隐性课程读成"中性适应"是否有问题？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 - 纯技术性评审（如设备采购、安全规范）。
 - 缺乏基本材料、只能凭印象批判的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把隐性课程读成中性适应——忽略其意识形态性。
 - 把学生能动性压制在"适应"框架里——忽略抵抗。
 - 把改革描述当"正确"，忽略旧结构的再生。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 本书自身的描述去政治化、功能主义骨架薄弱——正是四批判要补的。
 - 基于小学课堂观察，年级与文化单一。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（8.应用⑤、7.具名对手四人、7.学术争议谱系、7.纠偏多处佐证）／V2 ✓（可外推到政策评估、文献批判阅读等书中明说的迁移场景）／V3 ✓（"改革盲区即旧结构再生""中性描述即意识形态"为反直觉判断）
-- **来源文件**：菲利普·W·杰克逊《课堂生活》@.md
+- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
 - **蒸馏时间**：2026-12-18
