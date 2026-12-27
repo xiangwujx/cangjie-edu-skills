@@ -2,7 +2,8 @@
 name: cangjie-m152-possible-worlds-simulation
 description: |
   当你想让孩子或自己练习"本可以怎样"的假设思维，或要用假装/情景模拟来预演计划、培养创造与道德判断时使用。语言信号：「要是当时……就好了」「我们来假装一下」「如果换一种做法会怎样」「怎么培养想象力和预判」。适用于育儿游戏、创造性思维、计划与复盘、道德与共情教育；不适用于只需照实描述事实的场合。英文触发：possible worlds / counterfactual thinking / pretend play / what-if simulation / imagination.
-source_book: 《宝宝也是哲学家》 艾莉森・高普尼克
+source_book: 《宝宝也是哲学家》 Alison Gopnik
+source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: Possible Worlds 章「可能世界／反事实」；2.2 立论第3条；3.1 可能世界模型；6.3 金句8【转述·推断】；1.3 两岁儿反事实案例
 tags: [counterfactual, pretend-play, imagination, planning, moral-reasoning]
 related_skills: [cangjie-m152-lantern-spotlight-modes, cangjie-m152-theory-theory-lens, cangjie-m152-intervention-causal-probe]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m152-lantern-spotlight-modes, cangjie-m152-theory-theor
 
 # 可能世界模拟：用"本可以"预演事实之外的世界
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
 > 「假装游戏是幼儿对可能世界的模拟运行，是想象与学习的同一场所。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m152-lantern-spotlight-modes, cangjie-m152-theory-theor
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著中的研究、作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。心理学实验、哲学解释和教育应用不可混写为同一层级证据；解析文本中的编号不是原著表号。
 
 ### 案例 1：两岁儿的反事实话语（1.3 书中案例）
 - **问题**：幼儿是否已具备"本可以"思维？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m152-lantern-spotlight-modes, cangjie-m152-theory-theor
 - 孩子正处强烈情绪中、反事实会加重自责时，先安抚再模拟。
 - 需要立即决策执行、无暇模拟的情境。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把假装当"瞎玩"、无认知价值而压制。
 - 把反事实能力做精确年龄标定——效应量争议存在（3.1）。
 - 只做反事实推演却不落到因果逻辑，变成空想。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 反事实实验的解释与年龄标定随范式变化，稳定性有限。
 - 该章文学笔力强，证据等级需另查（SQ3R Review）。
@@ -119,6 +124,6 @@ related_skills: [cangjie-m152-lantern-spotlight-modes, cangjie-m152-theory-theor
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Possible Worlds 章、2.2、3.1、6.3金句8、1.3案例、5.3 多处锚定）／V2 ✓（可外推到复盘、创意、道德教育等书中明说的场景）／V3 ✓（"假装游戏是反事实体操场、是想象与学习同一场所"为反直觉判断）
+- **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
 - **来源文件**：艾莉森・高普尼克《宝宝也是哲学家》.md（按解析文本；金句8为【转述·推断】）
 - **蒸馏时间**：2026-12-18
