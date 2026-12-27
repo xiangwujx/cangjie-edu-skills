@@ -1,7 +1,7 @@
 ---
 name: cangjie-m106-elaboration-generation
 description: |
-  当你学了新东西却"记不住、用不上、讲不出来"，想把新知挂到旧知网络上，或想让学习者先自己产出再看答案时使用。语言信号：「记不住新概念」「讲给别人听」「用自己的话解释」「先自己试还是先看答案」「怎么才能记得牢」。适用于自学、课堂讲解、培训中的知识整合、费曼式输出；不适用于完全零基础、无旧知可挂接的内容。英文触发：elaboration / generation effect / elaborative interrogation / self-explanation / activate prior knowledge.
+  当你学了新东西却"记不住、用不上、讲不出来"，想把新知挂到旧知网络上，或想让学习者先自己产出再看答案时使用。语言信号：「记不住新概念」「讲给别人听」「用自己的话解释」「先自己试还是先看答案」「怎么才能记得牢」。适用于自学、课堂讲解、培训中的知识整合、费曼式输出；不适用于完全陌生且无法先提供必要线索的内容；可先补背景或示范，再使用低门槛生成任务。英文触发：elaboration / generation effect / elaborative interrogation / self-explanation / activate prior knowledge.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）
 source_chapter: 第4章 “Embrace Difficulties”（pp.67–101），尤其章末关于 elaboration 与 generation 的有效学习策略讨论。解析稿内部定位：4.2细化/生成、六·九步闭环第六步、9.2等。
 tags: [elaboration, generation-effect, prior-knowledge, self-explanation, knowledge-network]
@@ -28,7 +28,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 
 它对抗的是被动接收——只是读过、画过线，知识从未与自己的经验网络发生连接。作者判断：主动解释和生成可能加深理解，但效果取决于生成质量、先备知识与后续反馈，不能简单按努力程度线性推断。
 
-边界是两条：细化必须准确——错误的比喻会造成错误巩固；生成必须有随后的正确反馈——只生成不校准，错误会被巩固。这一方法可迁移到自学、课堂讲解、培训中的知识整合，费曼式"以教为学"是其高效形态。
+边界是两条：细化必须准确——错误的比喻会造成错误巩固；当生成内容存在错误风险或任务复杂时，应安排核对与反馈；反馈时机依任务而定，不能把“立即反馈”或“延迟反馈”绝对化。这一方法可迁移到自学、课堂讲解、培训中的知识整合，费曼式"以教为学"是其高效形态。
 
 ---
 
@@ -95,7 +95,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 
 ### 不要在以下情况使用此 skill
 
-- 完全零基础、无旧知可挂接的领域——需先积累背景。
+- 对完全陌生内容，不直接要求复杂解释或自由生成；先补必要背景或示范，也可采用有提示的填空、预测等低门槛生成。
 - 尚未获得必要背景知识、无法理解题意的内容——先提供必要信息或示范，再采用低门槛生成任务。
 - 时间极紧、只需照做的操作任务。
 
