@@ -1215,3 +1215,32 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m129-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m129-current-status-2026-12-27.md
 - 阶段验收：sources/m129-final-acceptance-2026-12-27.md
+
+
+## m130 — Joseph D. Novak and D. Bob Gowin, *Learning How to Learn* (1984)
+
+**当前状态：provisional_source_limited。** 原著共八章；Chapter 3有略作修改的公开摘录，Chapter 2和Chapter 4–8有章节摘要或有限预览，未取得完整连续正文。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [meaningful-learning-prior-knowledge.md](skills/m130/meaningful-learning-prior-knowledge.md) | 有意义学习与先备知识连接 |
+| 2 | [concept-map-proposition-design.md](skills/m130/concept-map-proposition-design.md) | 概念图命题设计 |
+| 3 | [concept-map-structure-audit.md](skills/m130/concept-map-structure-audit.md) | 概念图结构审计 |
+| 4 | [gowin-five-questions-knowledge-unpacking.md](skills/m130/gowin-five-questions-knowledge-unpacking.md) | Gowin五问：知识文本解剖 |
+| 5 | [gowin-vee-knowledge-production.md](skills/m130/gowin-vee-knowledge-production.md) | Gowin Vee知识生产分析 |
+| 6 | [concept-map-curriculum-planning.md](skills/m130/concept-map-curriculum-planning.md) | 概念图课程规划 |
+| 7 | [concept-map-learning-evaluation.md](skills/m130/concept-map-learning-evaluation.md) | 用概念图评价学习 |
+| 8 | [vee-based-evaluation.md](skills/m130/vee-based-evaluation.md) | 用Vee评价知识质量 |
+| 9 | [interview-as-conceptual-assessment.md](skills/m130/interview-as-conceptual-assessment.md) | 访谈式概念评价 |
+| 10 | [educational-research-knowledge-claim-audit.md](skills/m130/educational-research-knowledge-claim-audit.md) | 教育研究知识主张审计 |
+| 11 | [metaknowledge-reflection.md](skills/m130/metaknowledge-reflection.md) | 元知识反思 |
+| 12 | [learning-evidence-vs-teaching-activity-audit.md](skills/m130/learning-evidence-vs-teaching-activity-audit.md) | 学习证据与教学活动审计 |
+| 13 | [heuristic-purpose-boundary-audit.md](skills/m130/heuristic-purpose-boundary-audit.md) | 启发式工具目的与边界审计 |
+| 14 | [learning-how-to-learn-coordinator.md](skills/m130/learning-how-to-learn-coordinator.md) | 《学习如何学习》协调器 |
+
+- 来源审计：sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md
+- 旧候选审计：sources/m130-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m130-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m130-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m130-current-status-2026-12-27.md
+- 阶段验收：sources/m130-final-acceptance-2026-12-27.md
