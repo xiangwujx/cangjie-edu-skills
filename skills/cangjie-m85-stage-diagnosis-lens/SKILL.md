@@ -2,7 +2,7 @@
 name: cangjie-m85-stage-diagnosis-lens
 description: |
   当你面对一场道德分歧、一次犯错或一封"讲道理"的沟通，想先弄清对方"为什么这样判断"再开口，而不是急着评判对错或贴标签时使用。语言信号：「他怎么这么想」「讲了道理他不听」「他依据什么作判断」「先别急着下结论」。适用于亲子沟通、团队冲突、德育诊断、伦理培训前的对象分析；不适用于需要即时裁决的紧急事件，也不把诊断结果外传给人定级。英文触发：stage diagnosis / moral reasoning level / diagnose before you preach / reason structure.
-source_book: 理论背景参见 Lawrence Kohlberg, The Philosophy of Moral Development (1981)；正式测量依据 Anne Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I–II (1987)
+source_book: 理论背景参见 Lawrence Kohlberg, The Philosophy of Moral Development (1981)；正式测量依据 Anne Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I–II (1987–1988)
 source_chapter: 1981年卷一第4—5章提供阶段与正义的哲学论证，卷末附录 pp.409–412 列出六阶段；1987–1988年《The Measurement of Moral Judgment》卷一提供理论基础与研究验证，卷二提供标准访谈评分手册。
 source_status: 两卷本书目、卷目与测量用途已核实；当前诊断透镜仅作非正式理解工具，不构成标准化测量。
 tags: [stage-diagnosis, moral-reasoning, communication, non-labeling, judgment]
@@ -118,5 +118,5 @@ related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, c
 - **来源验收**：理论基础部分通过；本 Skill 的诊断流程不作为卷一原著直接提出的标准方法。
 - **方法归属**：“先理解理由再回应”是基于阶段理论的实践化应用；不得将暂定判断包装成正式阶段评分。
 - **边界**：单一回答、单次情境或口头表达能力不足以支持稳定人格或发展阶段结论。
-- **来源核验**：Colby & Kohlberg 1987 两卷本的理论卷与评分手册书目信息已核实；正式评分须按手册全文及评分者训练要求执行。
+- **来源核验**：Colby & Kohlberg 1987–1988 两卷本的理论卷与评分手册书目信息已核实；正式评分须按手册全文及评分者训练要求执行。
 - **蒸馏时间**：2026-12-18；本次来源整改：2026-12-27
