@@ -20,7 +20,7 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 
 ## I — 方法论骨架 (Interpretation)
 
-珀金斯强调通过“理解性表现”（performances of understanding）观察学习者能否灵活运用、解释和迁移所学。解释、阐明、应用、观点、移情、自我认识这“六侧面”主要属于Wiggins与McTighe的UbD框架，不能归为珀金斯原创定义。“为理解而教”（Teaching for Understanding）框架的四要素包括生成性主题、理解目标、理解性表现和持续性评估；这是Project Zero相关研究传统，须与UbD六侧面区分。
+本Skill组合了两个不同框架：一是Project Zero“Teaching for Understanding”框架（Blythe 1998），其四要素包括生成性主题、理解目标、理解性表现（performances of understanding）和持续性评估；二是Wiggins与McTighe的UbD框架（1998），其“六侧面”（解释、阐明、应用、观点、移情、自我认识）用于描述理解的表现。二者均不能归为《Future Wise》或珀金斯个人原创定义。
 
 机制是让学生持续"做理解"，而非反复"听讲解"。只会复述不等于理解——必须能在真实任务中解释、应用、论证、迁移。教学以表现性任务为中心：一课一个表现目标，宁深勿滥。
 
@@ -36,7 +36,7 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 - **结论**：理解目标不是记住公式，而是能围绕主题做一件思考要求的事（解释）。
 - **结果**：本示例说明如何把公式目标转为解释任务；未提供可核验的单元测验或迁移测验数据，不报告效果差异。
 
-### 案例 2：二次方程听证会的追问（跨技能迁移示例，主要对应生活价值审计）
+### 案例 2：二次方程式“Try This”练习的追问（跨技能迁移示例，主要对应生活价值审计）
 - **问题**：若二次方程的辩护理由是"训练思维"，有没有更真实的表现载体？
 - **方法论的使用**：追问学生能否用预算、统计、博弈等真实材料做思维的表现，而非解抽象方程。
 - **结论**：理解须在真实表现中证成，而非在符号操练中假设。
@@ -93,7 +93,7 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-s
 - 时间极紧、只需快速核对事实的场合。
 - 评价资源严重不足、无法支撑开放任务评分的场景。
 
-### 作者在书中警告的失败模式
+### 框架应用风险（蒸馏者归纳）
 
 - 把"能复述"当作理解（1.2/4.2）。
 - 表现性任务贪多——应一课一目标、宁深勿滥（4.2边界）。
