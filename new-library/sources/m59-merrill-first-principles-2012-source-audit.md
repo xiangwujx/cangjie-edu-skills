@@ -1817,3 +1817,28 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 本轮确认了2002作者原始论文全文可读，并补强上述方法单元的来源和边界；没有取得2012年目标书第3—22章的新正文。因此2012原著直接覆盖率不变，15项候选仍为draft，不得final或替换旧生产Skills。
 
 来源：Merrill, M. D. (2002). “A Pebble-in-the-Pond Model for Instructional Design.” Performance Improvement, 41(7), 39–44. Author-hosted full text: https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/08/pebble_in_the_pond.pdf 。本轮复核文本页码：模型性质/五阶段约pp.39–40；问题规格及递进约pp.40–41；成分分析和教学策略约pp.41–42；策略序列及研究报告约pp.42–44。
+
+
+## 2026-12-27续审：2014年正式书评对第3—6章方法结构的交叉定位
+
+本轮读取Necip Serdar Sever发表于 *Contemporary Educational Technology* 2014, 5(4), pp.341–344的正式书评全文。该文明确评述的是Merrill 2012年Pfeiffer版目标书，因而可作为**独立二手章节概述**，帮助定位原著第3—6章的核验单元；它不是Merrill本人原文，也不能替代章节正文或计入原著直接覆盖率。
+
+书评提供的章节结构信息：
+- **第3章 Instructional Content**：围绕复杂问题解决所需的五类成分技能展开：information-about、part-of、kind-of、how-to、what-happens，并讨论各类成分与适当E3教学原则的匹配。
+- **第4章 Instructional Interaction**：以Tell、Show、Ask、Do组织教学互动；书评特别指出本章涉及示范原则中的指导、多媒体实施，以及应用原则中的反馈与教练。
+- **第5章 Instructional Strategies**：把教学内容与互动方式组合为规定的教学事件集合，并要求这些事件形成有整合性和内部一致性的结构。
+- **第6章 Instructional Strategies for Problem Solving**：把各个单项技能的教学策略组合成整合的问题解决策略；书评称该章以处方式方法说明一组供学习者解决问题时使用的教学事件，并覆盖个人与组织层面的情境。
+
+书评还指出本书有三个表达层次：principles（原则）、prescriptions（处方）、practices（实践案例）；原则具有较广泛适用性，处方用于降低原则应用时的歧义，实践则呈现具体教学事件。各章含有术语/概念关系图、Quick Look、关键词、案例、Application、Principles and Strategies、To Learn More和Coming Next等固定教学辅助结构。上述是书评作者对全书编排的概括，不视为原书各章逐字结构的完整清单。
+
+### 对候选Skill审计的新增约束
+1. 第3章的五类内容成分分类应与第4章互动事件映射分开核验；不能把Tell/Show/Ask/Do直接当成内容分类。
+2. 第4章的指导、多媒体、反馈和教练是跨原则接口，必须核查各候选Skill是否重复定义同一指导/反馈机制。
+3. 第5章应被视为“内容类型×互动事件→教学事件序列”的组合层。候选Skill若只说明事件映射，尚未覆盖策略组合及事件排序；但在取得原文前，不应据书评自行补写步骤。
+4. 第6章应单独核验“单项技能策略如何组合为整题问题解决策略”，不能由第3章五类成分分析或第5章一般策略组合自动替代。
+5. principles / prescriptions / practices三层区分可作为全书Skill蒸馏的抽象层级检查项，防止把原则陈述误写成操作程序，或把单个案例误写成普遍处方。
+
+### 证据边界
+该书评能增强第3—6章的章节职责定位，但未提供足以复原章节中处方步骤、事件顺序、决策规则或案例细节的连续原文。因此第3—6章仍标记为“目标书正文未取得”；书评不改变2012原著直接覆盖率，也不授权新增或final任何候选Skill。
+
+来源：Sever, N. S. (2014). “Book Review: First Principles of Instruction—Identifying and Designing Effective, Efficient, and Engaging Instruction.” *Contemporary Educational Technology*, 5(4), 341–344. DOI/期刊页信息见期刊正式文章；本轮读取全文网页文本。
