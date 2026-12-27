@@ -194,3 +194,17 @@ Wiley配套站确认第20章“Indirect Support”和第21章“Direct Research 
 2012年目录确认第3章Instructional Content（p.47）、第4章Instructional Interaction（p.69）、第5章Instructional Strategies（p.87）、第6章Instructional Strategies for Problem Solving（p.121）；四章连续正文均未取得。
 
 可用作者其他年份原始文本作交叉核验：2009年E3论文pp.4–5的互动事件摘要、pp.5–8的示范/应用质量量规、pp.9–11的五类成分知识和Tell/Show/Ask/Do策略；Merrill 2007b任务中心论文与2006复杂任务研究可核验任务中心和复杂任务部分。上述材料不能代替2012年章节。相关候选的source_chapters暂保持空值，待目标书正文核验后再填。
+
+
+
+## 17. 五类成分知识与Tell—Show—Ask—Do映射纠错
+
+本轮依据Merrill 2009年作者原始论文Table 6（期刊p.24）、Table 7（期刊p.25）、Figure 1（期刊p.26）完成复核。
+
+关键结果：
+- information-about与parts-of在Table 7中均只列Tell/Ask，不列独立Show/Do。
+- kinds-of、how-to、what-happens分别配置不同的Show/Do。
+- Table 6的parts-of具体表征（部件相对于特定整体的位置）不应被自动推导成Table 7没有列出的Show/Do事件。
+- 整体任务成分分析（共同步骤、产物、属性、子步骤、示范、信息资源）与五类学习结果分类是两条相关但不同的分析轴。
+
+已修订四项候选：demonstration、application、Tell-Show-Ask-Do interaction、component analysis。修订依据和边界写入来源审计、证据矩阵和质量审计。
