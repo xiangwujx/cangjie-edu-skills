@@ -2,8 +2,8 @@
 id: hek2002-five-category-skeleton
 name: 教育技术五范畴分析框架
 skill_type: framework
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
