@@ -7,7 +7,7 @@
 - ISBN：0-06-064760-4
 - catalog.json中文简称“《道德教育的哲学》”不够准确。
 
-## 已建立的Skill文件（3项既有验收项，7项来源受限候选）
+## 已建立的Skill文件（10项；3项原著依据较强，7项来源受限）
 
 1. `is-ought-normative-bridge-audit.md` — 从“是”到“应该”的规范论证审查。
 2. `justice-reversibility-principle-analysis.md` — 正义可逆性原则分析。
@@ -28,9 +28,16 @@
 - plus-one-dialogue：迁移到Blatt/Kohlberg相关研究或共享工具。
 - moral-critical-four：降为全库共享批判工具。
 
-## 当前创建状态
+## 当前结项状态（2026-12-27）
 
-m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8章已建立1项来源受限候选；第9章已建立1项合著来源受限候选；第10章已建立1项来源受限候选，尚未原著内容级验收；第3、7章也各建立1项合著来源受限候选。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
+m85共建立10项Skill，全部完成内部逻辑、输入输出、执行步骤、停止条件、职责边界和跨Skill交接复核。
+
+- **3项 accepted（内部逻辑验收范围）**：第1、4、5章。第1章有1971年原始论文连续文本；第4、5章的章节主题和原始发表信息已核，但1981年卷集连续正文未取得，因此其accepted仅表示内部结构与论证边界验收通过，不代表全文内容级核验。
+- **7项 provisional_source_limited**：第2、3、6、7、8、9、10章。七项均已完成内部逻辑验收（`internal_review: passed`），但对应章节连续原文未取得，故保留来源受限状态。
+- **全书内部交叉审计**：10项职责边界已区分；第7章与第4、5章存在应用重叠，因连续正文缺失，保留候选而不计入独立原著方法的accepted数量；第1/8章、第2/3章、第9/10章均保留各自不同的决策对象。
+- **停止追查规则**：已核查可用的原著、出版者、图书馆和公开书目入口；没有新增可读连续正文的入口，不再重复追查。若以后取得合法原文，再升级相应Skill来源状态。
+
+本书按“内部逻辑验收完成（来源受限）”结项；不得宣称1981年全书原文已完整核验。
 
 ## 来源限制
 
@@ -38,11 +45,13 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 
 ## 报告
 
+- 最终验收：`../../sources/m85-final-acceptance-2026-12-27.md`
+- 当前状态：`../../sources/m85-current-status-2026-12-27.md`
 - 来源审计：`../../sources/m85-kohlberg-philosophy-moral-development-source-audit-2026-12-27.md`
 - 第1章Skill证据：`../../sources/m85-chapter1-value-education-skill-evidence-2026-12-27.md`
 - 旧候选审计：`../../sources/m85-legacy-candidate-audit-2026-12-27.md`
 - 全书交叉审计：`../../sources/m85-core-skill-cross-audit-2026-12-27.md`
-- 旧版最终验收：`../../sources/m85-final-acceptance-2026-12-27.md`（本轮继续创建后已不代表当前全书最终验收）
+- 旧版最终验收：`../../sources/m85-final-acceptance-2026-12-27.md`（已更新为10项Skill最终验收）
 
 - 第2章候选Skill证据：`../../sources/m85-chapter2-socratic-dialogue-skill-evidence-2026-12-27.md`
 
