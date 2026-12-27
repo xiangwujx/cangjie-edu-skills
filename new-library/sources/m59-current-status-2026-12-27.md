@@ -1065,3 +1065,13 @@ CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central�
 - 异常项0。
 
 结构通过不等于内容验收。下一步仍以取得2012年目标书正文为先，重点Chapter 5、6及设计部分Chapter 12–19；已建立22章覆盖矩阵和15项Skill交接契约，后续按该矩阵逐章核验。m59未完成，不进入m60。
+
+
+## 2026-12-27续审：最新交接链修订与结构复验
+
+继续收紧problem-centered component sequence与Tell/Show/Ask/Do之间的边界：
+- component-in-context序列只消费已确定的任务序列和成分分析结果；事件类型以Tell/Show/Ask/Do适用性映射为准，不得给information-about/parts-of强行添加Show/Do；Show材料与Do任务分别由专项Skill提供。
+- component-in-context序列不再重复分析成分，只负责在固定任务序列中安排成分教学时机。
+提交：037e5a295d000e84482cd40bac1b7c99f77ad960、1f4726ea593ecfdb76319aa14e3ab27e8b7f8c6b。
+
+再次逐文件读取15项候选，复验仍全部通过：15文件、15唯一ID、15项draft、六段结构15/15、产出15/15、停止条件15/15、证据边界15/15，异常0。
