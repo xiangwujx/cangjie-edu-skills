@@ -331,3 +331,16 @@ Wiley Companion Site显示第18章资源受密码保护，正文及配套启发�
 - 第19章ID Checklist：待核验是否构成独立设计检查程序，或应作为Pebble设计Skill的验收清单/子程序。
 
 目前仅有官方介绍与目录信息，没有清单条目和正文上下文。不得根据标题或二手案例虚构检查项、评分标准或步骤。第10、19章正文取得后再作最终判断。
+
+
+
+## 二十六、第19章e3 ID Checklist的Skill归属判断
+
+正式书目说明确认e3 ID Checklist与Pebble-in-the-Pond设计模型配套，目标是指导新教学产品设计与开发；e3 Course Critique Checklist则用于评价既有教学产品。二者使用阶段和目的不同。
+
+阶段性归属：
+- e3 Course Critique：保留在 `e3-course-critique-audit`；
+- e3 ID Checklist：暂作为 `pebble-in-pond-content-first-design` 内的设计质量控制/验收层；
+- 暂不新增独立Skill，因为当前没有第19章正文及检查表条目，无法证明它拥有独立的输入、决策、执行和输出结构。
+
+不得据书目介绍虚构清单维度、项目顺序、评分和通过标准。正文取得后，若检查表包含独立且可迁移的诊断流程，再考虑拆分。
