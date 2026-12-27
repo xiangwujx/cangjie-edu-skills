@@ -2,7 +2,7 @@
 name: cangjie-m148-competing-models
 description: |
   当你想弄清一个任务背后真实的加工步骤、或评价一项"任务分析/认知诊断"研究是否扎实时使用。语言信号：「他脑子里到底做了哪几步」「怎么证明这个步骤真的存在」「只测快慢够吗」「模型拟合好就对吗」。适用于认知任务分析、解题步骤研究、测验设计、研究方案评审；不适用于任务不可分解、步骤不可参数化的场合，也不把事后拟合当作必然机制。英文触发：componential analysis / competing models / task analysis / reaction time modeling / process decomposition.
-source_book: 《超越智商》 罗伯特·J.斯腾伯格（中译《超越IQ：人类智力的三元理论》）
+source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 第四节「解析本书方法论：任务分析＋成分建模」；第5—8章实验（流体与晶体能力）；方法论附录（成分分析的模型与拟合）
 tags: [componential-analysis, competing-models, task-analysis, reaction-time, research-design]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe, cangjie-m148-falsifiability-audit, cangjie-m148-novelty-automatization]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 # 竞争模型：让数据淘汰步骤假说，而非只验证一个
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
 > 「写'竞争模型'：至少写三个模型，让数据来淘汰，而不是只验证一个。」「这套方法的要点不在'测得快慢'，而在'用数据判别脑内步骤的排列'。」【转述·推断】
 
@@ -122,6 +124,8 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四节任务分析＋成分建模、第5—8章实验、方法论附录、表4-1/4-2多处佐证）／V2 ✓（可外推到认知诊断、测验设计、研究方案评审等书中未明说场景）／V3 ✓（"要点不在快慢而在判别步骤排列""拟合好不等于必然"为反直觉判断）
-- **来源文件**：罗伯特·J.斯腾伯格《超越智商》LY.md
+- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
+- **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
