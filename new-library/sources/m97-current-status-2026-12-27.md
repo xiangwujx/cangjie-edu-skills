@@ -26,8 +26,10 @@ source_coverage：partial_text。2016年书本身仅核对书目和目录；底�
 - talent-myth-dismantler：重建为innate-talent-claim-evidence-audit；保留遗传、身体条件、资源和动机等约束。
 - three-f-self-training：保留候选，等待2016年英语原文核验。
 
-## 下一步
+## 验收结论
 
-1. 依据1993/2006原始文本重建六项核心Skill。
-2. 3F自我训练因缺少英语原文连续段落暂不验收。
-3. 完成交叉审计与内部逻辑验收。
+m97已完成内部逻辑验收：7项Skill accepted。stretch-zone功能并入challenge-boundary-calibration；3F自我训练保留待核。
+
+source_coverage：partial_text（2016年书目/目录已核；1993年原始论文和2006年Ericsson章节全文已读）。
+验收范围：internal_coherence_only。
+最终报告：m97-final-acceptance-2026-12-27.md。
