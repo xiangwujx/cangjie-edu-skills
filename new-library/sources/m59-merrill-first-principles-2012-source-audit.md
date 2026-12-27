@@ -1414,3 +1414,18 @@ Cook (2019)论文第IV章提供了一套基于Merrill (2013)修订版的完整�
 **审计结论：**第6章可将“单项技能策略整合为整体问题解决策略、个体与组织层级、prescription methodology及有序教学事件”列为有二手依据的主题判断；Doid/Doex与整题应用事件的定义、结构和顺序仍列为未验证缺口。2012年目标书第6章连续正文仍未取得，原文覆盖状态不变。
 
 来源：Sever, N. S. (2014). Book Review: *First Principles of Instruction—Identifying and Designing Effective, Efficient, and Engaging Instruction*. *Contemporary Educational Technology*, 5(4), 341–344. https://doi.org/10.30935/cedtech/6135；Wiley 2012正式目录：https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406。
+
+
+## 4BL. Merrill 2007任务中心论文与第6章术语边界复核（2026-12-27）
+
+本轮重新读取Merrill本人2007年期刊论文 *A Task-Centered Instructional Strategy*（*Journal of Research on Technology in Education*, 40(1), pp.5–22，正式刊页码）。该文可作为作者独立原始文本，直接支持：
+- 以真实完整任务为中心，规定输入、目标、解决活动和可接受表现标准；
+- 以完整任务样例组织递进，逐步增加成分细节或成分技能数量，同时控制每次引入的新成分；
+- 通过信息与具体表征、五类知识/技能、成分分析和Tell/Show/Ask/Do组合形成任务中心教学策略；
+- 在单项成分层级与整体任务层级都安排示范和应用。
+
+该文全文检索未发现“Doid”或“Doex”术语。由此只能确认这些缩写不属于该篇2007论文的显式术语，不能据此断言2012年第6章没有使用；它也不能替代2012年第6章。该文的核心贡献集中在Pebble模型前四个涟漪、成分分析和任务中心策略，对第6章所述“单项技能策略如何组合成整体问题解决策略”的具体事件处方仍没有充分说明。
+
+**审计结论：**2007论文可作为整体任务、任务递进、成分分析及互动策略的作者原始交叉证据；第6章的事件级整合、Doid/Doex、整题应用和结构框架教练仍须2012原文核验。不得把2007论文中一般Tell/Show/Ask/Do策略误当成第6章完整问题解决事件程序。
+
+来源：Merrill, M. D. (2007). A Task-Centered Instructional Strategy. *Journal of Research on Technology in Education*, 40(1), 5–22. https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf。
