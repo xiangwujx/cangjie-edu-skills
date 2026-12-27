@@ -65,27 +65,27 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 | 2012年章节 | 公开原著正文覆盖 | 作者其他原始文本可交叉核验 | 当前处理 |
 |---|---|---|---|
 | 1. What Are the Problems with Instruction? | 完整，印刷pp.5–18 | 2009 E3评价论文 | 已纳入工作稿的边界依据 |
-| 2. First Principles of Instruction | 未取得本章正文 | 2002论文；2009理论章节 | 原理层交叉核验，不等同本章已读 |
-| 3. Instructional Content | 未取得本章正文 | 2007任务中心论文；2009 E3论文 | 内容类型与知识对象有独立文本支撑 |
-| 4. Instructional Interaction | 未取得本章正文 | 2007任务中心论文；2008同伴互动论文；2009 E3论文 | Tell/Show/Ask/Do与同伴互动有独立文本支撑 |
-| 5. Instructional Strategies | 未取得本章正文 | 2002论文；2007任务中心论文；2009理论章节 | 策略原则可交叉核验，章节应用未覆盖 |
-| 6. Instructional Strategies for Problem Solving | 未取得本章正文 | 2007任务中心论文；2009理论章节 | 只能交叉核验部分问题解决设计 |
-| 7. Problem-Centered Instructional Strategy | 未取得本章正文 | 2002论文；2007任务中心论文 | 整体任务策略有独立文本支撑 |
-| 8. Structural Frameworks and Learner Interaction | 未取得本章正文 | 2002论文；2008同伴互动论文；2009 E3论文 | 结构支持与同伴互动有部分支撑 |
-| 9. Multimedia Implementation | 未取得本章正文 | 2002论文；2009 E3论文 | 多媒体原则有独立文本支撑 |
-| 10. Critiquing Existing Instruction | 未取得本章正文 | 2009 E3评价论文 | 课程诊断量规有独立文本支撑 |
-| 11. Pebble-in-the-Pond Model | 未取得本章正文 | 2002 Pebble论文；2007任务中心论文 | 模型核心流程有独立文本支撑 |
+| 2. First Principles of Instruction | 未取得本章正文 | 2002论文；2007a综合稿；2009理论章节 | 原理层交叉核验，不等同本章已读 |
+| 3. Instructional Content | 未取得本章正文 | 2007a综合稿；2007b任务中心论文；2009 E3论文 | 内容类型与知识对象有独立文本支撑 |
+| 4. Instructional Interaction | 未取得本章正文 | 2007a综合稿Implementation检查；2007b任务中心论文；2008同伴互动论文；2009 E3论文 | Tell/Show/Ask/Do与同伴互动有独立文本支撑 |
+| 5. Instructional Strategies | 未取得本章正文 | 2002论文；2007a综合稿；2007b任务中心论文；2009理论章节 | 策略原则可交叉核验，章节应用未覆盖 |
+| 6. Instructional Strategies for Problem Solving | 未取得本章正文 | 2007a综合稿；2007b任务中心论文；2009理论章节 | 只能交叉核验部分问题解决设计 |
+| 7. Problem-Centered Instructional Strategy | 未取得本章正文 | 2002论文；2007a综合稿；2007b任务中心论文 | 整体任务策略有独立文本支撑 |
+| 8. Structural Frameworks and Learner Interaction | 未取得本章正文 | 2007a综合稿Implementation检查；2008同伴互动论文；2009 E3论文 | 结构支持与同伴互动有部分支撑 |
+| 9. Multimedia Implementation | 未取得本章正文 | 2002论文；2007a综合稿；2009 E3论文 | 多媒体原则有独立文本支撑 |
+| 10. Critiquing Existing Instruction | 未取得本章正文 | 2007a综合稿；2009 E3评价论文 | 课程诊断量规有独立文本支撑 |
+| 11. Pebble-in-the-Pond Model | 未取得本章正文 | 2002 Pebble论文；2007a综合稿；2007b任务中心论文 | 模型核心流程有独立文本支撑 |
 | 12. Designing Functional Prototypes | 未取得本章正文 | 现有公开作者文本未完整覆盖 | 缺正文 |
 | 13. Design a Problem Prototype | 未取得本章正文 | 2007任务规格可提供部分背景 | 缺正文 |
-| 14. Design a Problem Progression | 未取得本章正文 | 2002 Pebble论文；2007任务中心论文 | 任务序列有独立文本支撑 |
-| 15. Design Strategies for Component Skills | 未取得本章正文 | 2007任务中心论文；2009 E3论文 | 成分分析有独立文本支撑 |
-| 16. Structural Framework and Peer-interaction Enhancements | 未取得本章正文 | 2008同伴互动论文；2009 E3论文 | 同伴互动有独立文本支撑，章节扩展未覆盖 |
+| 14. Design a Problem Progression | 未取得本章正文 | 2002 Pebble论文；2007a综合稿；2007b任务中心论文 | 任务序列有独立文本支撑 |
+| 15. Design Strategies for Component Skills | 未取得本章正文 | 2007a综合稿；2007b任务中心论文；2009 E3论文 | 成分分析有独立文本支撑 |
+| 16. Structural Framework and Peer-interaction Enhancements | 未取得本章正文 | 2007a综合稿Implementation检查；2008同伴互动论文；2009 E3论文 | 同伴互动有独立文本支撑，章节扩展未覆盖 |
 | 17. Finalize the Functional Prototype | 未取得本章正文 | 现有公开作者文本未完整覆盖 | 缺正文 |
-| 18. Design Assessment and Evaluation | 未取得本章正文 | 2009 E3评价论文 | 课程诊断有部分支撑，设计评估章节未覆盖 |
-| 19. Pebble-in-the-Pond Design Checklist | 未取得本章正文 | 2002 Pebble论文；2009 E3评价论文 | 仅有相关检查思想，不能等同本章清单 |
-| 20. Indirect Support | 未取得本章正文 | 作者公开的综述与引用文献 | 缺正文 |
-| 21. Direct Research Support | 未取得本章正文 | 2002论文明确指出当时尚未完成系统实证支持审查；2009论文含作者后续评价资料 | 必须读取本章，区分研究证据类型 |
-| 22. Future | 未取得本章正文 | 未找到可替代本章的作者原始文本 | 缺正文 |
+| 18. Design Assessment and Evaluation | 未取得本章正文 | 2007a综合稿；2009 E3评价论文 | 课程诊断有部分支撑，设计评估章节未覆盖 |
+| 19. Pebble-in-the-Pond Design Checklist | 未取得本章正文 | 2002 Pebble论文；2007a综合稿；2009 E3评价论文 | 仅有相关检查思想，不能等同本章清单 |
+| 20. Indirect Support | 未取得本章正文 | 2007a综合稿中的引用研究综述可作有限背景交叉核验，不等同本章内容 | 缺正文 |
+| 21. Direct Research Support | 未取得本章正文 | 2007a综合稿汇集被引研究的证据说明；2002论文未系统评估实证支持；2009论文含作者后续评价资料 | 必须读取本章，区分研究证据类型 |
+| 22. Future | 未取得本章正文 | 2007a综合稿有有限未来展望，但不能替代2012年本章正文 | 缺正文 |
 
 **判断：**作者的公开论文足以支持部分原则与设计方法的独立交叉核验，但不能填补第12、13、17、18、19、20、21、22章的原著正文缺口；其余章节也不能因主题相近而视为已完成逐章审查。
 
