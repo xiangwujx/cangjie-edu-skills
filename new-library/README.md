@@ -438,3 +438,20 @@ Ralph W. Tyler, *Basic Principles of Curriculum and Instruction*（1949英语原
 - 交叉审计：sources/m113-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m113-current-status-2026-12-27.md
 - 阶段验收：sources/m113-final-acceptance-2026-12-27.md
+
+
+## m114《价值与教学》
+
+Louis E. Raths, Merrill Harmin, Sidney B. Simon, *Values and Teaching: Working with Values in the Classroom*（1978年英语第二版）。
+
+- 新库Skill：skills/m114/（7项）。
+- 版本：目标为1978年第二版；中国2003年版《价值与教学》馆藏记录为413页。
+- 来源状态：Google Books书目/部分目录与索引可读；ERIC二手资料引述七项标准、三组过程和八类value indicators；未取得完整英语正文。
+- 旧版七项完成重审；撤销无原著依据的“价值混乱八症状”，四类追问与行动时间表标记为本库操作化。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m114-values-and-teaching-1978-source-audit-2026-12-27.md
+- 旧候选审计：sources/m114-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m114-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m114-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m114-current-status-2026-12-27.md
+- 阶段验收：sources/m114-final-acceptance-2026-12-27.md
