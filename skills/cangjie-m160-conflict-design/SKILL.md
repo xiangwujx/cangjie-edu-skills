@@ -3,7 +3,7 @@ name: cangjie-m160-conflict-design
 description: |
   当你想让别人（或自己）真正理解一个概念、改变一个错误观念，而"讲清楚、多重复"都无效时，用受控的认知冲突制造不平衡再重建。语言信号：「讲了还是不懂」「记住了但不会用」「怎么让他真正明白」「直接告诉没用」。适用于概念教学、纠错、科普、培训、说服；不适用于纯技能流程训练或对方承载力不足、会引发系统失衡的场合。英文触发：cognitive conflict / controlled disequilibrium / conservation task / counter-example / misconception repair.
 source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 4.1方法一「反事实的实验设计」与方法五；4.4五步流程第三步〔冲突设计〕；6.5纠偏误读三；7.2③平衡化→个人成长；7.4落地清单「守恒提问」「月度冲突配额」
+source_chapter: 原著锚点：四场Woodbridge讲座（1968年10月）关于知识形成、认知活动与结构协调的论述；守恒实验为Piaget更广泛发展心理学研究中的例证，不能仅凭本书书目将所有实验细节归入本讲座。解析文本4.1、4.4等编号为内部锚点。
 tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
 related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -40,9 +40,9 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 - **问题**：儿童坚信"矮胖杯里的水变少了"，如何让他真正理解守恒？
 - **方法论的使用**：把液体倒入不同形状的杯子，制造旧图式预测失败的情境——不是灌输"守恒"，而是制造不平衡并观察重建。
 - **结论**：守恒概念不是见得多就建成，而是图式重组后才"看见"守恒。
-- **结果**：守恒概念需七八年、跨多个冲突才建成，解释灌输教学的结构性失败。
+- **结果**：守恒任务展示儿童对数量关系的理解可能经历发展变化；具体年龄与发展轨迹来自更广泛的Piaget研究，不能作为本书四场讲座中已逐项核验的数据。
 
-### 案例 2：守恒提问与月度冲突配额（7.4 落地清单）
+### 案例 2：守恒提问与月度观点对照（本Skill构造的教学迁移）
 - **问题**：如何把冲突设计落到日常教学与自我成长？
 - **方法论的使用**：孩子答不出守恒题时不问"记住了吗"，而问"你有什么办法能证明它没有变"；每月读对立立场强版本写反驳提纲。
 - **结论**：把检查变成冲突，把答案变成建构。
