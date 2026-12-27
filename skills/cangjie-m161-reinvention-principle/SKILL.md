@@ -2,7 +2,8 @@
 name: cangjie-m161-reinvention-principle
 description: |
   当你想直接告诉对方答案、代他做好、或纠结"讲明白"与"让他自己想出来"之间如何取舍时使用。语言信号：「我直接告诉你吧」「讲了他还是不会自己做」「要不要手把手教」「怎么让他真正理解」。适用于亲子陪伴、带团队、教学、知识产品设计；不适用于时间极紧必须直接交付答案、或对方已具备结构只需示范标准动作的场合。英文触发：reinvention / construct yourself / guided discovery / don't tell the answer / active learning.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
+source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
+source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
 source_chapter: 4.2"活动教学法与再发明（Active Method & Reinvention）"；1.4终极命题；9.1"建构优先模型"与"再发明过滤器"；7.2核心短句
 tags: [reinvention, active-learning, construction, guidance, autonomy]
 related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-action-symbol-ladder, cangjie-m161-image-vs-operation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibri
 
 # 再发明原则：别剥夺对方亲手发现的机会
 
-## R — 来源摘录（解析稿转述；非逐字引文）
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「每当成人过早地教给儿童他自己本可以发现的东西时，就剥夺了他自己发明它、并因而完整地理解它的机会。」【解析稿转述；原著页码待核】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibri
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
 ### 论点示例：活动教学法的理论根据（解析稿概括，非原著实验案例）
 - **问题**：20世纪初"活动教学法"多出于人道主义直觉，缺乏科学支撑。
@@ -92,12 +97,12 @@ related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibri
 - 对方已具备结构、只需示范标准动作或约定（如软件操作步骤）。
 - 纯约定性知识（人名、符号规定），没有可再发明的逻辑。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 过早告知——剥夺完整理解的机会（7.2核心短句）。
 - 把再发明等同于放任发现，忽略教师设计环境、提供冲突的职责（4.2边界）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 发现法成本高、师资要求高，是大规模落地的瓶颈（4.2）。
 - 对处境不利儿童，"等待自己发现"可能复制不平等（5.Q2；8.1 社会文化作用低估）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibri
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2活动教学法与再发明、1.4终极命题、9.1建构优先模型、7.2核心短句多处佐证）／V2 ✓（可外推到带团队、教程设计、产品引导等书中未明说场景）／V3 ✓（"过早告知即剥夺理解机会"为反直觉判断）
-- **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
+- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
+- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
 - **蒸馏时间**：2026-12-18
