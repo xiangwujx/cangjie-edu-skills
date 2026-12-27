@@ -1,5 +1,5 @@
 ---
-name: m116-content-selection-criteria
+name: cangjie-m116-content-selection-criteria
 description: 依据课程目标、知识价值、学习者发展与社会情境审查课程内容选择。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
