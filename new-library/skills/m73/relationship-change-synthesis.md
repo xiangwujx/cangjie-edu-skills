@@ -1,8 +1,9 @@
 ---
 id: sato2000-relationship-change-synthesis
 name: 课堂与学校关系改进综合框架
+skill_type: orchestration
 status: draft
-acceptance_scope: library_synthesis_only
+acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
@@ -34,3 +35,11 @@ source_coverage: bibliographic_and_partial_toc
 
 # B — Boundaries
 不归为作者原著的固定步骤；不把组织关系问题简化为教师个人态度，不以“共同体”口号替代资源、制度和权力分析。
+
+## 职责交接边界
+
+本Skill是跨工具协调器，不是与六项专项工具同层级的微观技术。仅在问题跨越课堂设计、互动和组织协作时调用；简单问题直接调用专项Skill。
+
+## 来源边界
+
+本框架由本库整合旧候选形成，不是佐藤学原著提出的固定七步法或作者原文Skill。
