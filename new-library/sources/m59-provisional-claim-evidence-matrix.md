@@ -43,17 +43,14 @@
 取得2012年目标版第2–22章正文后，逐章新增证据行/页码，比较作者早期文本与2012版的变化；新增、拆分、合并或删除候选Skill均须留下证据理由。尤其核验第12、13、17、18、19、20、21、22章，目前作者其他公开文本无法完整替代这些章节。只有完整章节证据矩阵、15项及后续新增候选Skill定稿、索引一致性和最终验收记录全部完成后，m59才可标记为完成。
 
 
-## Chapter 2片段引出的待核验候选（不计入14项）
+## Chapter 2片段引出的待核验方法方向（不计入15项）
 
 iBook项目展示的目录截图显示Chapter 2包含“First Principles of Instruction and Levels of Instructional Strategy”“Evaluating Complex Problem Solving”和“Demonstration Course – First Aid”；印刷p.39还出现GUIDANCE及“guidance corollary”。因此需在取得连续正文后核验：
-1. 教学策略层级及其适用条件；
-2. 复杂问题解决表现评价（可能与现有复杂任务表现分级评估Skill重复或需要改写）；
-3. 示范中的注意聚焦指导及指导推论。
+1. Merrill教学策略Level 0–3及其适用条件：2009年章节已有层级假设，需取得2006年 *Levels of Instructional Strategy* 全文，并核对2012年第2、5、6章；与E3课程审查、复杂任务表现评估分开判断。
+2. 复杂问题解决表现评价：与现有复杂任务表现分级评估Skill核对评价对象、任务分级和证据要求。
+3. 示范中的注意聚焦指导及指导推论：核对指导的独立性、适用条件及其与结构框架Skill的关系。
 
 目前只有目录和两个间断页面片段，不能判断其独立性；暂不新增正式Skill。
-
-
-4. Merrill教学策略层级（Levels of Instructional Strategy）：作者2006年独立论文及2009年章节提出信息呈现→示范→应用→任务中心策略的层级假设，需取得2006论文全文并核对2012年第2、5、6章；这与Frick等人的TALQ外部课程评价问卷不同。TALQ由Frick等人开发，属于第20–21章可能涉及的外部研究工具，不计为Merrill Skill候选。
 
 
 ## 2012年22章覆盖状态（目录层，不代表正文审计）
@@ -115,7 +112,7 @@ Google Books的Selected pages/Common terms中出现以下词项：
 2. 问题表征样本获取是否构成问题原型设计的独立方法；
 3. 整体问题应用的规定教学事件是否与现有Tell/Show/Ask/Do或application-feedback Skill重叠；
 4. WhatHappens成分技能访谈和Component Skill Checklists是否需要单独建模；
-5. Teaching and Learning Quality Scales与E3课程审查、学习者复杂任务表现评价的关系；
+5. Frick等人TALQ学生自评量表与Merrill E3课程审查、学习者复杂任务表现评价的关系；
 6. 功能原型最终化与评价修订是否构成独立闭环。
 
 Google Books仅提供索引词项/有限预览元数据，不提供这些方法的完整步骤和上下文；上述项目均为待核验，不计入正式Skill。
