@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 学习者先有概念系统诊断
@@ -49,3 +52,11 @@ Giordan通过血液循环、植物营养等科学概念，分析学习者如何�
 
 ## 验收
 Giordan作者官网论文第2.2及3.1节直接列出并解释conceptions的组成；内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 准确列出questions、operations、cadres sémantiques et de références、signifiants四类相互作用要素。
+- [ ] 不得把概念系统缩减为单一错误答案或固定五项量表。
+- [ ] 诊断必须依据学习者表达、任务表现或表征证据，不以教师猜测代替。
+- [ ] 区分概念系统作为理解起点与其可能构成学习障碍的两种作用。
+- [ ] 执行流程属于本库操作化，不冒充作者规定的诊断程序。
