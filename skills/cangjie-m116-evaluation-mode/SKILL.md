@@ -3,6 +3,8 @@ name: cangjie-m116-evaluation-mode
 description: |
   当你要评价一门课程/培训/方案，却只会用"目标达成没有"这一把尺子、或评价方式与目标错配时使用。语言信号：「怎么评价效果」「除了考试还能怎么评」「评价和目标对得上吗」「过程怎么评」。适用于课程评价设计、培训效果评估、项目复盘；不适用于已明确单一评价场景，也警惕把多模式当万能清单。英文触发：evaluation model / CIPP / responsive evaluation / goal attainment / curriculum evaluation.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
+source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
+source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
 source_chapter: 2.总纲·核心立论⑥课程评价多模式；原理·评价章（目标达成、CIPP、应答、外观模式）；6.核心观点4；8.认知迁移体系·应用②教改评估
 tags: [evaluation, CIPP, responsive-evaluation, assessment, alignment]
 related_skills: [cangjie-m116-alignment-chain, cangjie-m116-implementation-orientation, cangjie-m116-course-analysis-five-step]
