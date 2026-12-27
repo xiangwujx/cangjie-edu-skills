@@ -752,3 +752,14 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 
 原著来源审计提交：de958ef370cd31245a2c619eb730df53b640f290。
 候选质量审计提交：ba9e7dea763f379b31ba17599aee197baea0e99a。
+
+
+## 61. 第6章原文访问路径复核（2026-12-27）
+
+本轮重新打开Wiley Instructor Companion Site：目录逐章列出“Syllabus and Outlines of Heuristic Procedures”配套资源；进入第6章页面可见“Password Protected Assets”，点击配套文件后跳转Wiley Instructor Verification，要求教师账户登录。该资源确认存在，但正文不可读取，不计入原著覆盖。
+
+进一步尝试Google Books目标书2012版选页入口，以印刷p.121及第6章关键词定位。搜索索引仍只返回目录、词项和选页标题；直接打开指定页/HTML选页入口失败，未获得可核验的第6章正文。因此不能据此定义Doid/Doex、复原问题解决事件顺序或编写第6章专属Skill。
+
+本轮结论：第6章原文仍未取得；其潜在缺漏仍为整题问题解决事件分析、整题应用事件编排及结构框架支持下的教练式应用。Merrill 2018与Cook 2019材料继续作为后续作者文本/第三方操作化研究分别对照，不替代2012正文。15项候选维持draft，不新增、不定稿。
+
+本轮检查依据：Wiley Instructor Companion Site目录及第6章页面、教师验证页；Google Books目标书书目与预览入口。详见公开网页来源记录。
