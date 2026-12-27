@@ -3,7 +3,7 @@ name: cangjie-m106-elaboration-generation
 description: |
   当你学了新东西却"记不住、用不上、讲不出来"，想把新知挂到旧知网络上，或想让学习者先自己产出再看答案时使用。语言信号：「记不住新概念」「讲给别人听」「用自己的话解释」「先自己试还是先看答案」「怎么才能记得牢」。适用于自学、课堂讲解、培训中的知识整合、费曼式输出；不适用于完全零基础、无旧知可挂接的内容。英文触发：elaboration / generation effect / elaborative interrogation / self-explanation / activate prior knowledge.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）
-source_chapter: 4.2「细化（Elaboration）」「生成效应（Generation Effect）」；第4章「知识的滚雪球效应」；六「科学学习九步闭环」第六步·细化生成；9.2「以教为学」
+source_chapter: 第4章 “Embrace Difficulties”（pp.67–101），尤其章末关于 elaboration 与 generation 的有效学习策略讨论。解析稿内部定位：4.2细化/生成、六·九步闭环第六步、9.2等。
 tags: [elaboration, generation-effect, prior-knowledge, self-explanation, knowledge-network]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficulties, cangjie-m106-science-learning-loop, cangjie-m106-fluency-calibration]
 ---
@@ -84,7 +84,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 3. **用自己的话解释**：向一个外行讲清"是什么、为什么"。
    - 完成标准：解释中出现因果连接，而非术语复述。
 4. **追问为什么/如何**：连问两层"为什么这样"，给出比喻。
-   - 完成标准：至少有1个准确的比喻或因果链。
+   - 完成标准：至少有一个准确的因果连接或例子；比喻可选，不是必要条件。
    - 判停条件：比喻若歪曲原意，立即修正，防止错误巩固。
 5. **对照校准**：与标准答案/专家解释对照，修正错误。
    - 完成标准：错误被识别并纠正（调用 fluency-calibration）。
@@ -96,7 +96,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 ### 不要在以下情况使用此 skill
 
 - 完全零基础、无旧知可挂接的领域——需先积累背景。
-- 纯事实性、无深层规则的机械记忆内容。
+- 尚未获得必要背景知识、无法理解题意的内容——先提供必要信息或示范，再采用低门槛生成任务。
 - 时间极紧、只需照做的操作任务。
 
 ### 风险提示（作者论证与解析稿归纳，须区分）
