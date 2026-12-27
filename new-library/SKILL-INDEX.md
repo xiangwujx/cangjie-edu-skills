@@ -363,3 +363,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m88-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m88-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m88-final-acceptance-2026-12-27.md`
+
+
+## m89 — D. W. Winnicott, *The Child, the Family and the Outside World* (1964)
+
+35篇文章/广播稿合集。2项Skill通过已读原文范围内的内部逻辑验收：ordinary-maternal-self-reliance-support、infant-as-person-observation。其余旧Skill多来自其他Winnicott论文，已迁移或降级。正文仅读取约pp.1–10。
+
+- 来源审计：`sources/m89-winnicott-child-family-outside-world-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m89-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m89-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m89-final-acceptance-2026-12-27.md`
