@@ -7,7 +7,7 @@ source_chapters: [1]
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.4–8."
+  - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.9–11."
 quality_checks:
   - "方法目标与学习产出类型明确"
