@@ -791,3 +791,15 @@ John Sweller、Paul Ayres、Slava Kalyuga, *Cognitive Load Theory*（Springer，
 - 理论校正：本版以内在负荷和外在负荷作为两种相加来源；germane resources不作为独立第三种负荷。教学效应须受元素交互性、先备知识和任务条件约束；集体工作记忆效应在原书中仍属新兴且证据有限。
 - 20项Skill均通过六段结构、quality_checks、related_skills和边界检查。
 - 结项记录：sources/m138-final-acceptance-2026-12-28.md
+
+
+## m139《我们怎样思维》
+
+John Dewey, *How We Think*（D. C. Heath & Co., 1910年英文初版）。
+
+- 新库Skill：skills/m139/（16项，对应原著16章）。
+- 版本核验：人民教育出版社2005年姜文闵译本馆藏记录指向1910年英文版；1933年修订版为独立的扩充修订文本，本次不混用。
+- 原著来源：Wikisource与Project Gutenberg完整英文转录；标题页、版权声明、序言、16章目录和正文均可读取。
+- 旧库版本风险：原有七项Skill中，attitude-skill-unity明确依赖1933年版三态度论；本次1910年新蒸馏已排除该版本内容，旧库迁移时需拆分或重新归属。
+- 16项Skill均采用六段结构并通过内部质量检查。
+- 结项记录：sources/m139-final-acceptance-2026-12-28.md
