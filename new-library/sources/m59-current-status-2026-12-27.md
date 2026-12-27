@@ -72,10 +72,10 @@ Frick等人2010年的TALQ（Teaching and Learning Quality）是外部学生课�
 这些材料有助于确认Merrill理论的演变和细化，但**不能替代2012年目标书正文**：
 
 - Merrill 2002, *First Principles of Instruction*, ETR&D 50(3), pp.43–59。
-- Merrill 2002, *A Pebble-in-the-Pond Model for Instructional Design*, Performance Improvement 41(7), pp.39–44。
+- Merrill 2002, *A Pebble-in-the-Pond Model for Instructional Design*, Performance Improvement 41(7), pp.41–46。
 - Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*, pp.265–281。
 - Merrill 2007a, *First Principles of Instruction: A Synthesis*, pp.62–71。
-- Merrill 2007b, *A Task-Centered Instructional Strategy*, JRTE 40(1), pp.33–50。
+- Merrill 2007b, *A Task-Centered Instructional Strategy*, JRTE 40(1), pp.5–22（出版商、ERIC及期刊PDF印刷页码；作者个人出版物页面另列pp.33–50）。
 - Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-Centered Instructional Strategy*, Distance Education 29(2), pp.199–207。
 - Merrill 2009, *First Principles of Instruction*, in *Instructional Design Theories and Models*, Vol. III, official pp.41–56。
 - Merrill 2009, *Finding e3 Instruction*, Educational Technology 49(3), pp.15–26。
