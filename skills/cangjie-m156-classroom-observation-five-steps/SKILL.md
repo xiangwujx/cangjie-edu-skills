@@ -3,7 +3,7 @@ name: cangjie-m156-classroom-observation-five-steps
 description: |
   当你需要一套完整、可执行的"听一节课/观察一个场域"的操作程序，而不只是零散概念时使用。语言信号：「怎么听课」「课堂观察怎么做」「观察记录写什么」「五步程序」。适用于课堂观察、教研听评课、会议/组织场域观察、教育民族志入门；不适用于只需了解单一维度或纯量化分析的场景。英文触发：classroom observation / observation protocol / five-step observation / ethnographic listening / lesson study.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：第1章「The Daily Grind」（课堂日常、时间与等待、人群、表扬、权力）；第2章「Students' Feelings about School」；第3章「Involvement and Withdrawal in the Classroom」；第4章「Teachers' Views」；第5章「The Need for New Perspectives」。五步观察程序是解析者基于全书主题构造的工具，不是原著章节结构。
 tags: [classroom-observation, five-steps, ethnography, observation-protocol, lesson-study]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-waiting-audit, cangjie-m156-praise-economy]
@@ -25,9 +25,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 本Skill把杰克逊关于人群、表扬、权力与隐性课程的观察主题，整合成五步课堂观察程序；五步顺序与F1—F4编号均为解析者构造，不是作者提出的正式观察规程。——先描时间结构（等待审计），再描人群结构（注意与拥挤），再描评价经济（表扬分布），再描权力结构（指令—服从），最后审隐性课程（学生学到了什么）。
 
-它对抗的是"听课只看老师讲得好不好、内容对不对"的习俗，把观察者的注意力转向课堂的社会结构。杰克逊的研究示范了细致描述课堂日常的价值；“描述先于理论”是本Skill对其研究姿态的概括，不应当作作者提出的固定研究步骤。
+它对抗的是"听课只看老师讲得好不好、内容对不对"的习俗，把观察者的注意力转向课堂的社会结构。杰克逊强调课堂生活的复杂性，主张综合阅读、观察、倾听、计数、访谈与反思等方式；本Skill据此强调多源材料互证。“描述先于理论”是解析者概括，不是作者规定的研究步骤。
 
-可迁移性：可用于教研听评课、会议观察、组织场域研究。边界：这套程序基于小学课堂，且描述多于解释（what 而非 why）；它忽略学科内容差异，也不直接给出价值判断，需配合批判视角（四批判）使用。
+可迁移性：可作为教研听课或组织观察的启发式清单。边界：五步程序是蒸馏者构造，原著并未提出该标准规程；迁移到会议、家庭或其他学段时须重新定义观察单位，补入学科任务、参与者解释与制度背景，不能把课堂观察清单当作完整民族志方法。
 
 ---
 
@@ -39,13 +39,13 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 - **问题**：如何把三特征框架变成可执行的观察动作？
 - **方法论的使用**：按五步顺序记录等待时长、注意分配、表扬分布、指令模式，最后审隐性课程。
 - **结论**：观察应按结构维度系统地推进。
-- **结果**：形成可复用的课堂观察程序。
+- **结果**：形成一套待在真实课堂中检验的观察清单；此处不是Jackson原著报告的干预结果。
 
 ### 案例 2：解析者将全书主题操作化为F1—F4观察项（非原著编号）
 - **问题**：课堂上真问题如何转化为可验证的观察？
 - **方法论的使用**：把"课堂是什么样""学生学到什么"拆解为时间、人群、评价、权力、隐性课程五类观察项。
 - **结论**：方法论问题须落到可观察项。
-- **结果**：给出"我如何验证/何处失效"的研究意识。
+- **结果**：形成可检验的观察维度；维度效度与观察者间一致性仍需实测。
 
 ---
 
@@ -83,8 +83,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
    - 完成标准：有评价输出的对象分布。
 4. **描权力结构**：记录指令—服从的互动模式。
    - 完成标准：能指出权力如何日常运作。
-5. **审隐性课程**：归纳学生学到的关于世界与自我的教训。
-   - 完成标准：给出隐性课程的初步判断。
+5. **提出隐性课程假设**：在反复出现的互动模式基础上，提出学生可能习得的规范或预期，并寻找学生解释、反例与不同群体差异。
+   - 完成标准：把观察事实、研究者解释和待验证假设分开记录。
    - 判停条件：材料不足时如实标注"无法判断"，勿臆断。
 
 ---
@@ -122,8 +122,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
