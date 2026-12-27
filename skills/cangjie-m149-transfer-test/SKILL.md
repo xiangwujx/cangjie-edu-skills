@@ -2,15 +2,18 @@
 name: cangjie-m149-transfer-test
 description: |
   当学生"原题会做、变式就错"，或你想区分"记住了"与"真会用"时使用。语言信号：「一换题就不会」「原题会做变式就错」「是不是只会死记硬背」「怎么才算真学会」。适用于规则/概念/策略类学习的验收设计、考试命题与迁移训练；不适用于远迁移证据薄弱的跨领域场景，也不把变式做成无同构分析的题海。英文触发：transfer of learning / near transfer / variably practice / teach for transfer / isomorphic problems.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 三.认知迁移建构模型六"迁移设计"；二.总纲表3论点八；四.解析本书方法论第五种"迁移检验"；七.理性批判（迁移假设过强）
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著主题锚点：学习结果的保持与迁移、教学事件及智力技能的变式应用。解析材料锚点：第三节迁移设计模型、表13及第四节迁移检验法；具体原著页码待逐页复核。
 tags: [transfer, variation, isomorphic, assessment, retention]
 related_skills: [cangjie-m149-task-analysis, cangjie-m149-nine-events-checklist, cangjie-m149-outcome-classifier]
 ---
 
 # 迁移检验：用"同构不同面"的新题验"会用"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「不用原题测'学会'，而用'同构不同面'的新题测'会用'；变式覆盖表面差异，保留结构同构。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-nine-events-checklist,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：模型六的迁移设计要素（三.模型六、二.表3论点八）
 - **问题**：为什么会做原题却不会用？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-nine-events-checklist,
 - 需要跨领域、远迁移的场景——证据薄弱，变式训练难以保证。
 - 纯事实记忆（如背单词）目标，无规则同构可分析。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"变式"做成"题海"而无同构分析，等于没设计（三.模型六失效）。
 - 以"原题会"当作"学会"，混淆记住与掌握（二.表3论点八）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 迁移假设过强：变式能改善近迁移，对远迁移与跨领域迁移证据薄弱（七.理性批判）。
 - 认知策略、态度两类结果的迁移难测，解析文本列为"存疑/需修正"。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m149-task-analysis, cangjie-m149-nine-events-checklist,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.模型六、二.表3论点八、六.表13、七.理性批判多处佐证）／V2 ✓（可外推到职业培训验收、变式命题等场景）／V3 ✓（"原题会≠变式会""迁移须设计而非自动"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
