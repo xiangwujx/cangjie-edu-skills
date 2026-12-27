@@ -519,3 +519,26 @@ Bloomsbury Academic，英语第三版，2022年；精装ISBN 9781350145542，平
 - 当前状态：`sources/m100-current-status-2026-12-27.md`
 - 最终验收：`sources/m100-final-acceptance-2026-12-27.md`
 
+
+## m101 — Renée Baillargeon & Susan Carey, “Core Cognition and Beyond” (2012)
+
+**书目身份纠正：这是论文集章节，不是独立专著。** 完整书目：Baillargeon, R., & Carey, S. (2012). “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge.” In S. M. Pauen (Ed.), *Early Childhood Development and Later Outcome* (Chapter 3, pp.33–65). Cambridge University Press. ISBN 978-0-521-76550-3。
+
+**当前状态：原文内容核验完成。** 完整英文章节已取得。新库建立7项Skill，全部通过原文核验、内部逻辑和职责边界复核，全部accepted。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | logic-triad-audit.md | 起点、差异、机制三要素审查 | accepted |
+| 2 | core-cognition-system-analysis.md | PR、OT、OR物理认知系统分析 | accepted |
+| 3 | explanation-based-variable-learning.md | 解释性变量学习 | accepted |
+| 4 | event-category-decalage-diagnosis.md | 事件类别与发展时差诊断 | accepted |
+| 5 | dual-number-system-analysis.md | 数量双系统分析 | accepted |
+| 6 | bootstrapping-integer-concept-acquisition.md | Quinian自举与整数概念建构 | accepted |
+| 7 | domain-specific-learning-mechanism-selection.md | 系统内丰富化与新表征建构的跨案例机制选择 | accepted（本库综合） |
+
+- 来源审计：`sources/m101-baillargeon-carey-core-cognition-source-audit-2026-12-27.md`
+- 旧Skill审计：`sources/m101-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m101-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m101-current-status-2026-12-27.md`
+- 最终验收：`sources/m101-final-acceptance-2026-12-27.md`
+
