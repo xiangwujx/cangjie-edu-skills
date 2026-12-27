@@ -128,8 +128,11 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
-- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
-- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 部分核对。已核对2010年英文第一版书目信息、五位作者、ISBN、全书目录、Introduction pp. 4–6七项原理英文原句及各章起始页；本轮已为七项Skill补入对应英文原理句和页码。部分章节与附录F页码已据可检索文本/目录定位，但未对所有章节案例逐页完成独立审计。
+- **中文引文状态**：中文引号标为译文表达或转述；2012年中文译本的逐字措辞与对应页码尚未逐一核对，不能将英文原理句的核验自动等同于中文译文逐字核验。
+- **V2 应用测试**：未独立测试；尚无真实课程设计、教学实施记录和学习者结果复测。
+- **V3 反例测试**：未系统完成；仍需补充反例、学科差异和失效条件测试。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译，ISBN 9787561795965。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；Skill中“第二节/第四节/第五节/第七节”等编号是解析材料内部编号，不是原著章节编号。
+- **蒸馏时间**：2026-12-18；本轮元数据与引文归属修订：2026-12-28
