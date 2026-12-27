@@ -2,7 +2,8 @@
 name: cangjie-m150-formative-iteration
 description: |
   当你在开发教学材料/课程/培训方案，想在正式定稿前小范围试用并据反馈修订，而非一次性判定好坏时使用。语言信号：「先小范围试一下」「试讲后怎么改」「评价是为了改进还是打分」「形成性和总结性什么区别」。适用于课程开发试用、原型迭代、质量控制；不适用于只需一次性终局评定的场合，也不把形成性评价当形式走过场。英文触发：formative evaluation / iterative revision / pilot testing / summative evaluation / evaluation for improvement.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 评价篇（形成性与总结性评价）；核心立论⑦；第4节概念表"形成性评价"；第8节模型5"形成性迭代"；第5节〔模型〕五步流程⑤
 tags: [formative-evaluation, iteration, pilot-testing, revision, quality-control]
 related_skills: [cangjie-m150-performance-objective, cangjie-m150-addie-loop, cangjie-m150-five-outcomes]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-addie-loop, ca
 
 # 形成性迭代：评价为了修订，而非判定
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「形成性评价：开发过程中即测试试用——评价为了修订而非判定。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-addie-loop, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：试用—修订循环（评价篇，〔书中案例〕）
 - **问题**：教学材料开发过程中如何保证质量？
@@ -93,12 +98,12 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-addie-loop, ca
 - 只需一次性终局评定、无法回头修改的场合。
 - 时间资源极紧、来不及迭代的交付。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把形成性评价当形式走过场——收集了反馈却不修订。
 - 评价为了判定而非改进——失去了评价的设计价值（第8节模型5）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 时间与资源的成本是主要约束，系统性开发的代价高（第8节模型5）。
 - 学习分析的形成性评价大数据化、AI 教案生成是后世发展，本书时代未见（第7节）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-addie-loop, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（评价篇、核心立论⑦、第4节概念表、第8节模型5、第5节流程⑤多处佐证）／V2 ✓（可外推到教材编写、产品开发迭代等书中未明说场景）／V3 ✓（"评价为了修订而非判定"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
