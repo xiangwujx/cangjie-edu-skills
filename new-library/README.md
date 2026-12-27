@@ -309,3 +309,19 @@ Cook (2019)基于Merrill 2013修订版的应用论文提供问题原型、问题
 - sources/m72-legacy-candidate-audit-2026-12-27.md：m72旧候选来源和逻辑审计
 - sources/m72-skill-handoff-contracts-2026-12-27.md：m72七项Skill交接契约
 - sources/m72-final-acceptance-2026-12-27.md：m72最终验收记录
+
+
+## m106《认知天性：让学习轻而易举的心理学规律》
+
+Peter C. Brown、Henry L. Roediger III、Mark A. McDaniel，*Make It Stick: The Science of Successful Learning*（2014）。
+
+- 新库Skill目录：skills/m106/（13项）。
+- 来源覆盖：出版社书目、目录、章节页码及作者合作资源逐章摘要；未取得第1–8章连续正文。
+- 验收：13项通过内部逻辑、职责边界和交接审查；全部保持provisional_source_limited，不宣称全书原文核验。
+- 关键拆分：细化/生成、穿插/变式、检索/间隔、反思/一般复习分别处理。
+- 来源审计：sources/m106-make-it-stick-source-audit-2026-12-27.md
+- 旧候选审计：sources/m106-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m106-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m106-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m106-current-status-2026-12-27.md
+- 最终验收：sources/m106-final-acceptance-2026-12-27.md
