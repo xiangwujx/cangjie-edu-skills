@@ -783,3 +783,28 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m111-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m111-current-status-2026-12-27.md
 - 阶段验收：sources/m111-final-acceptance-2026-12-27.md
+
+
+## m112 — Thomas Gordon, *Parent Effectiveness Training* (2000 revised edition)
+
+**当前状态：来源受限；10项Skill按2000年修订版目录和官方Gordon Model资料建立。** 用户所用2015年中文版本版权信息指向2000年英语修订版；与1970年初版和2019年更新版区分。已取得书目、目录、部分Google Books文本和GTI官方模型说明，未取得完整英语正文。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [behavior-window-problem-ownership.md](skills/m112/behavior-window-problem-ownership.md) | 行为窗口与问题归属 |
+| 2 | [active-listening.md](skills/m112/active-listening.md) | 积极倾听 |
+| 3 | [communication-roadblock-audit.md](skills/m112/communication-roadblock-audit.md) | 沟通绊脚石审查 |
+| 4 | [confrontive-i-message.md](skills/m112/confrontive-i-message.md) | 三段式我信息 |
+| 5 | [shifting-gears.md](skills/m112/shifting-gears.md) | 换挡 |
+| 6 | [environment-modification.md](skills/m112/environment-modification.md) | 环境调整 |
+| 7 | [no-lose-conflict-resolution.md](skills/m112/no-lose-conflict-resolution.md) | 无输家冲突解决 |
+| 8 | [needs-values-collision-triage.md](skills/m112/needs-values-collision-triage.md) | 需求冲突与价值碰撞 |
+| 9 | [parent-self-modification.md](skills/m112/parent-self-modification.md) | 父母自我调整 |
+| 10 | [parental-power-influence-audit.md](skills/m112/parental-power-influence-audit.md) | 父母权力审查 |
+
+- 来源审计：sources/m112-pet-2000-source-audit-2026-12-27.md
+- 旧候选审计：sources/m112-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m112-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m112-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m112-current-status-2026-12-27.md
+- 阶段验收：sources/m112-final-acceptance-2026-12-27.md
