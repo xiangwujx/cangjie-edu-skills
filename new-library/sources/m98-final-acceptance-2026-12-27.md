@@ -14,7 +14,7 @@ source_coverage：partial_text。
 
 ## 三、Skill验收结果
 
-**8/8项Skill通过内部逻辑验收。**
+**8/8项Skill通过内部逻辑验收；状态分为7项accepted、1项provisional_source_limited。**
 
 | 序号 | Skill文件 | 核心功能 | 状态 |
 |---:|---|---|---|
@@ -25,7 +25,7 @@ source_coverage：partial_text。
 | 5 | knowledge-mobilization-and-operationalization.md | 知识动员与操作性检验 | accepted |
 | 6 | didactic-environment-design.md | 变构学习的教学环境设计 | accepted |
 | 7 | epistemic-reflection-and-metacognition.md | 认识活动反思与元认知 | accepted |
-| 8 | questioning-culture-development.md | 质疑文化建设 | accepted |
+| 8 | questioning-culture-development.md | 质疑文化建设 | provisional_source_limited（内部逻辑通过） |
 
 ## 四、旧七项处理
 
@@ -57,7 +57,7 @@ source_coverage：partial_text。
 
 ## 最终结论
 
-m98按已核作者原始理论文本和书目/目录范围完成内部逻辑验收，8项Skill accepted。明确区分1998年原著与作者另行发表的变构模型论文，避免把解析者流程和后期理论误归入原书。
+m98按已核作者原始理论文本和书目/目录范围完成内部逻辑验收，8项均通过内部复核，其中7项accepted、1项provisional_source_limited。明确区分1998年原著与作者另行发表的变构模型论文，避免把解析者流程和后期理论误归入原书。
 
 验收范围：internal_coherence_only。
 source_coverage：partial_text。
