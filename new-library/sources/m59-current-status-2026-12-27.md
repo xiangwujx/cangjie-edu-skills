@@ -81,7 +81,7 @@ Frick等人2010年的TALQ（Teaching and Learning Quality）是外部学生课�
 - Merrill 2009, *Finding e3 Instruction*, Educational Technology 49(3), pp.15–26。
 - Frick et al. 2010, *Theory-Based Evaluation of Instruction*, pp.57–78（外部研究工具TALQ）。
 
-本轮已据Merrill 2002 Pebble原文区分界面设计、教学材料制作与功能原型；据2009 E3论文补强课程审查、成分分析、示范、应用、同伴互动；据2009章节核实Level 0–3及结构—指导—教练—反思循环。
+本轮已据Merrill 2002 Pebble原文区分界面设计、教学材料制作与功能原型；据2009 E3论文补强课程审查、成分分析、示范、应用、同伴互动；据2009章节核实Level 0–3及结构—指导—教练—反思循环。作者正文“Instructional Strategy Scaling”位于该PDF内页标记21–22；Level 0–3为策略递进假设，激活及整合活动带来额外增益，但不增加层级数值。
 
 ## 6. 来源排除与访问限制
 
