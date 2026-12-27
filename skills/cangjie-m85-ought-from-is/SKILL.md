@@ -3,7 +3,8 @@ name: cangjie-m85-ought-from-is
 description: |
   当你从一个"事实描述"直接跳到"价值应当"（如"数据显示更整合，所以更道德/更应该这样"），想检查这个跨越是否合法时使用——识别自然主义谬误，自觉区分描述与规范。语言信号：「数据说明就该这样」「科学证明这是对的」「事实等于价值」「从 is 到 ought」。适用于政策论证、研究结论审查、伦理辩论、任何从实然推应然的场合；不适用于纯事实陈述或纯价值表态（无跨越可言）。英文触发：is-ought / naturalistic fallacy / descriptive vs normative / from is to ought.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 原著第4章 “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development”；解析稿自设章节编号不作为原著章节依据\nsource_status: 章节标题与目录锚点已核实；当前 Skill 的具体论证步骤仍需逐段对照原著全文，不能仅凭二手解析判定。
+source_chapter: 原著第4章 “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development”；解析稿自设章节编号不作为原著章节依据
+source_status: 章节标题与目录锚点已核实；当前 Skill 的具体论证步骤仍需逐段对照原著全文，不能仅凭二手解析判定。
 tags: [is-ought, naturalistic-fallacy, normative, descriptive, philosophical-audit]
 related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test, cangjie-m85-stage-diagnosis-lens]
 ---
@@ -63,7 +64,7 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m85-moral-critical-four` 的区别：本 skill 只查"实然—应然"这一道跨越，四路批判从关怀/话语/实证/品格四角度审计整套方案。
+- 与 `cangjie-m85-moral-critical-four` 的区别：本 skill 只查"实然—应然"这一道跨越，四维外部视角从关怀/交往/发展研究/品格四角度审查整套方案。
 - 与 `cangjie-m85-reversibility-test` 的区别：可逆性检验提供"应当如何"的公正判据，本 skill 检查"从是推应当"这一步是否合法。
 
 ---
@@ -110,7 +111,7 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## 相关 skills
 
-- composes-with: `cangjie-m85-moral-critical-four`（四路批判具体审计规范主张的合法性）
+- composes-with: `cangjie-m85-moral-critical-four`（四维外部视角补充规范主张的外部审查）
 - contrasts-with: `cangjie-m85-reversibility-test`（可逆性给"应当"提供判据，本 skill 查跨越本身）
 - part-of: `cangjie-m85-stage-diagnosis-lens`（诊断描述与规范纠缠时的辅助透镜）
 
