@@ -88,3 +88,27 @@ Oxford Academic官方摘要指出：
 3. 修正概念/表现、五任务量表、发展序列、理论论、语言和文化校准的边界。
 4. 补齐标准R/I/A1/A2/E/B结构、产出、停止条件和来源边界。
 5. 完成内部逻辑验收和交接契约。
+
+
+## 8. 五项ToM量表的直接来源补充核验
+
+旧版m67的“five-task-scale”直接依赖的原始研究并非2014年*Making Minds*，而是：
+Henry M. Wellman & David Liu (2004), “Scaling of Theory-of-Mind Tasks,” *Child Development*, 75(2), 523–541.
+
+该2004年论文全文已读取。原研究先测试七项任务，再识别出五项可复现Guttman量表：
+1. Diverse Desires；
+2. Diverse Beliefs；
+3. Knowledge Access；
+4. Contents False Belief；
+5. Real–Apparent Emotion。
+
+旧Skill把第五项写成“隐藏情绪”是错误，已改正。原研究七项任务中另有Explicit False Belief和Belief–Emotion，两项未纳入五项Guttman量表，但论文说明这不意味着它们不属于ToM发展概念范围。
+
+原研究样本为75名学前儿童，年龄范围2岁11个月至6岁6个月。该研究不支持把五项量表宣称为全球统一标准或已完成跨文化测量不变性验证。原论文也报告了非典型作答模式，故不能要求所有个体严格符合单一发展顺序。
+
+原论文全文来源：
+https://citeseerx.ist.psu.edu/document?doi=fd4f11f56797ac1b4936669d6501e667995c56a3&repid=rep1&type=pdf
+
+## 9. 发展层次摘要核验
+
+Oxford Academic第13章摘要将发展概括为四个广义层次：infant cognitions、preschool intuitive theories、later reflective ideas、adult reflective theories。旧版三层阶梯已修订为四层发展地图，并明确不等同于五项量表的任务难度顺序。当前只读取章节摘要，未读取第13章正文。
