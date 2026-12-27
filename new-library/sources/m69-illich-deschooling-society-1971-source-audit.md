@@ -84,3 +84,15 @@ https://s3.amazonaws.com/arena-attachments/74898/Ivan_Illich-Deschooling_Society
 3. 核验“激进垄断”“制度谱系”“学习网络四类资源”等关键概念。
 4. 检查旧Skill是否把作者的批判推成绝对结论，或把本库操作化误称为作者步骤。
 5. 完成标准R/I/A1/A2/E/B结构、交接契约和内部逻辑验收。
+
+
+## 8. 全文核验中的关键原文边界
+
+1. **学校与学习并非简单互斥**：Chapter 1 lines 108–116明确说教学在某些条件下能促进某些学习；但多数知识在学校之外获得，且有计划的学习仍可能受益于计划性教学。不能把Illich批判写成“学校不能教会任何东西”。
+2. **Title I失败的三种解释**：Chapter 1 lines 57–63列出经费不足、资金使用不当、学校内教育无法治愈教育劣势三种解释；Illich认为前两种在学校预算结构下部分成立，并将第三种作为更深层批判。诊断—方案审计应区分作者列举的解释与分析者对证据充分性的评价。
+3. **隐性课程**：Chapter 2 lines 247–249明确将学校的仪式/礼仪本身称为隐性课程，并联系社会歧视、消费社会和制度依赖。Chapter 6 lines 502–505进一步讨论学校系统如何再生产消费主义和官僚依赖。应用到现实学校时，这些是需要观察和验证的理论主张，不能不经证据直接当作所有学校的普遍事实。
+4. **制度谱系**：Chapter 4 lines 427–447讨论制度的left/right continuum、manipulative与convivial制度风格，并将making与doing/praxis联系起来。此处的left/right不是简单的政党左右标签；不同机构也可能在不同功能上呈现混合特征。
+5. **“激进垄断”术语核验**：全文搜索未发现“radical monopoly”这一术语。原书确实多次讨论school monopoly、professional monopoly、monopoly over social imagination及对学习资源和社会角色分配的控制（如Chapter 1 lines 44–54、97–107，Chapter 3 lines 253–276）。因此本书对应的应是“学校/制度垄断”分析；“radical monopoly”作为后续理论术语须另引Illich 1973年*Tools for Conviviality*，不得归入1971年本书。
+6. **学习网络四类资源**：Chapter 6 lines 517–538提出things、models、peers、elders四类学习资源，并明确列出四种网络：Reference Services to Educational Objects、Skill Exchanges、Peer-Matching、Reference Services to Educators-at-Large。作者同时说明四类渠道“可能三类也够”，因此四项是其具体展开的方案结构，不是所有学习场景都必须完整配置的硬性清单。
+7. **学习网络不是自动有效的技术平台**：Chapter 6 lines 528–538强调从学习者想接触什么人和事物出发，并指出网络需要行政、技术、尤其法律安排；访问物品与接触人的条件不同，后者还需要对方同意。Skill设计应保留权利、隐私、资源可及和治理问题。
+8. **Epimethean主题不是反技术**：Chapter 7 lines 701–702和765–795把Promethean/Epimethean作为神话意象，强调希望、人与人、照料和有限性；同时明确Epimethean人与Promethean兄弟合作使用火与工具。不能把Epimethean解读为拒绝技术或反理性。
