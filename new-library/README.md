@@ -756,3 +756,15 @@ John H. Flavell, Patricia H. Miller, and Scott A. Miller, *Cognitive Development
 - 交叉审计：sources/m132-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m132-current-status-2026-12-27.md
 - 阶段验收：sources/m132-final-acceptance-2026-12-27.md
+
+
+## m136《人是如何学习的》
+
+National Research Council, *How People Learn: Brain, Mind, Experience, and School*（1999年英文原版；John D. Bransford、Ann L. Brown、Rodney R. Cocking 编）。
+
+- 新库Skill：skills/m136/（10项，对应原版十章）。
+- 版本边界：仅以1999年原版 DOI 10.17226/6160 为目标；与2000年 Expanded Edition（DOI 10.17226/9853）及1999年独立报告 *How People Learn: Bridging Research and Practice*（DOI 10.17226/9457）严格区分。
+- 来源状态：provisional_source_limited。官方出版记录、编者、页数、十章目录和页码已核实；官方在线阅读器正文加载失败，未取得1999年原版连续正文。
+- 十项Skill均按章节锚定并明确标注操作化边界，不冒称全文蒸馏或原著逐字程序。
+- 内部验收：十项均采用 R/I/A1/A2/E/B 六段结构，包含 quality_checks、related_skills 和来源限制。
+- 结项记录：sources/m136-final-acceptance-2026-12-28.md
