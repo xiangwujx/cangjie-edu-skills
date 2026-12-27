@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_original_text_claim_check
 claim_status: author_definition_plus_analyst_operationalization
 tags: [wang-guowei, education-purpose, complete-person, whole-person]
-related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-integrated-education-design]
+related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-integrated-three-education-design]
 ---
 
 # 完全之人物审查：检查身体与精神是否得到协调发展
