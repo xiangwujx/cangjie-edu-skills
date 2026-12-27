@@ -3,7 +3,7 @@ name: cangjie-m156-four-critical-lens
 description: |
   当你评估一个"课堂改革/教育方案"，想识别它的盲区——谁的利益被再生产、学生是否抵抗、秩序如何被互动构成、学科内容是否被忽略——时使用。语言信号：「这个改革方案靠谱吗」「改革盲区」「是不是在再生产不平等」「学生真的买账吗」。适用于改革方案批判、政策评估、教育研究批判阅读；不适用于只需执行落地或纯技术性评审的场景。英文触发：critical lens / hidden curriculum politics / resistance / reform critique / educational critique.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著锚点：第5章「The Need for New Perspectives」。阿普尔、威利斯、梅汉、斯蒂格勒等人的批评与补充属于后续学术回应，不是杰克逊原著中的四个批判步骤。
 tags: [critical-lens, reform-critique, resistance, political-analysis, hidden-curriculum]
 related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-attention-lens, cangjie-m156-three-feature-scan, cangjie-m156-classroom-observation-five-steps]
@@ -23,11 +23,11 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 ## I — 方法论骨架 (Interpretation)
 
-四批判透镜是本Skill将杰克逊之后的几路学术回应整理成的评析工具，并非原著提出的四步框架：①**政治化**（阿普尔）——表扬与权力的分配再生产阶级关系，中性描述本身是意识形态；②**抵抗**（威利斯）——学生并非只会适应，也会以反讽、风格创造性抵抗；③**互动**（梅汉）——秩序不是背景而是每一分钟被重新协商的成就；④**学科**（TIMSS/斯蒂格勒）——课堂生活忽略学科文化差异，任何学科的课堂被描述成同一套人群-表扬-权力。
+四个分析切面是蒸馏者整合的外部批判视角，不是Jackson原著提出的四步框架，也不意味着这些学者都在直接回应Jackson：①**政治经济与再生产**（可参照Michael W. Apple关于学校知识、意识形态与权力的研究）；②**学生能动性与抵抗**（可参照Paul Willis的工人阶级学生民族志）；③**互动秩序的生成**（可参照Hugh Mehan的课堂互动研究）；④**学科内容与教学实践差异**（可参照James W. Stigler与James Hiebert的跨文化课堂教学比较）。第四项不能简化成“学科内容”已被Stigler直接批评Jackson；四项均须回到各自原著论证，避免把理论谱系压成Jackson的四位批评者。
 
 它对抗的是“改革方案自带正确性、只需执行”的思维，也用于补充杰克逊原著的分析边界。阿普尔、威利斯、梅汉、斯蒂格勒等人的理论贡献各有来源与论证，不能统称为杰克逊本人提出的批判。
 
-可迁移性：评估任何课堂/组织改革时，用四把刀检查盲区。边界：四批判是"发现问题"的工具，不直接给出替代方案；且需避免过度政治化滑向阴谋论——阿普尔与杰克逊之间的"分析空间"才是关键。
+可迁移性：评估任何课堂/组织改革时，用四个切面提出可检验的问题；不得预设每项批判都适用于当前方案。边界：四批判是"发现问题"的工具，不直接给出替代方案；且需避免过度政治化滑向阴谋论——阿普尔与杰克逊之间的"分析空间"才是关键。
 
 ---
 
@@ -35,17 +35,17 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 > **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
-### 案例 1：后续学者阿普尔对隐性课程的政治化批评（外部文献）
+### 案例 1：Apple关于课程、知识与权力的批判视角（外部理论参照，非对Jackson的直接回应）
 - **问题**：把隐性课程读成"中性适应"是否有问题？
 - **方法论的使用**：用政治化批判指出表扬与权力的分配再生产阶级关系，把隐性课程读成适应即再生产理论的共谋。
 - **结论**：中性描述本身带有意识形态性。
-- **结果**：隐性课程被政治化，成为课程社会学的核心议题。
+- **结果**：提供分析学校知识与权力关系的外部理论视角；具体方案是否再生产不平等，仍须凭制度与课堂证据判断。
 
-### 案例 2：后续学者威利斯的抵抗民族志（外部文献）
+### 案例 2：Willis对学生能动性与抵抗的民族志研究（外部理论参照，非对Jackson的直接回应）
 - **问题**：学生真的只是"适应"结构吗？
-- **方法论的使用**：以工人阶级"小子们"的反学校文化说明，学生面对同样的人群-表扬-权力时是创造性抵抗而非顺从。
+- **方法论的使用**：以《学做工》中的民族志材料说明学生会形成特定的反学校文化；不能据此推断所有学生都会抵抗，也不能把其研究场域与Jackson的小学课堂等同。
 - **结论**：适应叙事遮蔽了反讽、风格与自我剥夺的复杂。
-- **结果**：补充了学生能动性的维度。
+- **结果**：提醒分析者同时考察顺从、协商、抵抗及其代价。
 
 ---
 
@@ -83,7 +83,7 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
    - 完成标准：给出适应与抵抗两种可能反应。
 4. **互动批判**：检查方案是否把秩序当静态背景而非互动成就。
    - 完成标准：指出互动机制是否被考虑。
-5. **学科批判**：检查方案是否忽略学科/内容文化差异。
+5. **学科与内容检验**：检查方案是否考虑学科知识结构、任务性质与教学实践差异；如引用Stigler与Hiebert，应将其作为跨文化课堂教学比较的外部参照，而非称其为Jackson的直接批评者。
    - 完成标准：给出内容维度的遗漏清单。
    - 判停条件：避免滑向阴谋论，保持"分析空间"。
 
@@ -123,8 +123,11 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
