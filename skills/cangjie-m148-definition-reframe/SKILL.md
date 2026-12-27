@@ -3,7 +3,7 @@ name: cangjie-m148-definition-reframe
 description: |
   当你面对一个被分数、标签或单一指标定义的概念（智力、能力、绩效），想把它从"排序"改成"诊断"、或读到"重新定义X"的主张想抓住其枢纽时使用。语言信号：「这人到底强在哪」「分数说明不了什么」「换个角度定义」「三元是不是三种」。适用于人才评估、教育评价、读定义型理论；不适用于只需沿用现成标准打分、且无诊断需求的场合，也不把"换定义"当成否定原有测量。英文触发：redefine intelligence / definition-first / beyond IQ / from score to profile / diagnostic reframing.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第1章智力概念史；第2节「总纲与学术坐标」；第10节「四问读懂任何'重新定义X'的主张」
+source_chapter: 原著锚点：第1章智力概念史；第2章情境亚理论；第11章智力测验含义。解析材料锚点：第二节总纲与第十节定义审查工具。
 tags: [definition-reframe, diagnosis, intelligence, concept-audit, beyond-iq]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit, cangjie-m148-competing-models, cangjie-m148-three-strategies]
 ---
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：比奈—推孟的测验转向（第二节 对话者一）
 - **问题**：比奈的测验本为"找出需要帮助的儿童"，推孟把它变成"排序的分数"，测验用途被偷换。
@@ -97,13 +99,13 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 - 定义争议纯属术语偏好、不改变任何决策时。
 - 把"换定义"当作否定既有测量的理由——本书承认IQ测到一面。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"三元"读成"三种智力"，给每人贴"分析型／创造型／实践型"标签。
 - 抽掉定义只记三个方面，使理论退化为常识清单。
 - 换了定义却不兑现测量承诺（STAT增量效度未稳固）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 解析者未逐页通读原书，页码标【待核实】，金句均为转述；正式引用须回原书核对。
 - 定义中的"目的"与"相关"是评价词，标准仍来自情境，易滑向循环论证（见 `cangjie-m148-falsifiability-audit`）。
