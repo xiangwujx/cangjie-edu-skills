@@ -1600,3 +1600,20 @@ CiNii Books记录目标书ISBN 9780470900406，列出日本两处大学馆藏：
 - Open Library官方借阅说明：https://openlibrary.org/help/faq/borrow
 
 **状态：**未取得原文；章节覆盖率不变。
+
+
+## 4BU. Wiley官方产品页与教师资源逐章入口再次核查（2026-12-27）
+
+本轮再次检索并打开Wiley官方产品页与Instructor Companion Site，确认以下事项：
+
+1. Wiley产品页（ISBN 978-0-470-90040-6）公开列出三类可下载材料入口：Table of Contents (PDF)、Chapter 1 (PDF)、Index (PDF)。本轮搜索结果能确认这些入口存在，但页面无法通过当前网页读取器打开其下载链接；尝试按常见命名方式直接访问索引/目录PDF也未成功，因此**没有取得索引PDF或目录PDF文件本身**。不得将“入口存在”写成“已读索引”。
+2. Wiley Instructor Companion Site逐章列出第1—22章；每章均提供“Syllabus and Outlines of Heuristic Procedures”资源入口。打开第6章页面后，正文明确显示“Password Protected Assets”，其资源链接跳转至Wiley Instructor Verification登录页面，要求教师账户登录。由此进一步确认：第6章配套启发式程序确实有官方资源，但当前无权限读取，不能声称已核验其内容。
+3. 官方逐章目录中，第6章为“Instructional Strategies for Problem Solving”；第12—19章依次列出Functional Prototypes、Problem Prototype、Problem Progression、Component Skills、Structural Framework/Peer Interaction Enhancements、Finalize Functional Prototype、Assessment and Evaluation、Pebble-in-the-Pond Instructional Design Checklist。页面只给章节和受限资源入口，不呈现章节正文。
+
+本轮结论：官方资源入口信息得到进一步确认，但没有新增2012原著正文，也没有取得索引PDF。正文覆盖率不变。第6章及第12—19章仍按“正文未取得”处理；15项候选仍全部draft。
+
+来源：
+- Wiley产品页（官方列出TOC、Chapter 1及Index PDF入口）：https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406
+- Wiley Instructor Companion目录：https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407
+- Wiley第6章页面（Password Protected Assets）：https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82890&itemId=0470900407
+- Wiley教师验证页（登录要求）：https://professor.wiley.com/CGI-BIN/JSMPROXY?DOCUMENTID=0470900407&DOCUMENTSUBID=1&PRFVALNAME=doc%2FSyllabusandOutlinesofHeuristicProcedures.doc&service=DOCUMENTDIRECTORDEV
