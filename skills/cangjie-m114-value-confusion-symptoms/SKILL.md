@@ -2,8 +2,8 @@
 name: cangjie-m114-value-confusion-symptoms
 description: |
   当你看到一个人或群体言行无常、冷漠或从众，想判断这是"品行问题"还是"价值未成型"，从而找到对症入口时使用。语言信号：「人心散了」「冷漠从众」「反复无常」「这人是态度问题吗」。适用于团队/群体状态诊断、德育观察入口、组织文化判断；不适用于直接做道德评判或贴标签，也不用于临床心理诊断。英文触发：value confusion / value indicators / apathy / conformity / symptom diagnosis.
-source_book: Louis E. Raths, Merrill Harmin and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill, 1978; first edition 1966, ISBN 9780675085144 for the second edition). Chinese translation《价值与教学》，谭松贤译，浙江教育出版社2003年，ISBN 7-5338-4652-4
-source_chapter: 解析稿内部编号（§号不是原书章节编号）：§2.2 论证链·诊断；§3.3 核心论点6；§4.1 模型四·价值混乱的八种症状（诊断入口）
+source_book: Louis E. Raths, Merrill Harmin, and Sidney B. Simon, Values and Teaching: Working with Values in the Classroom, 2nd ed. (Charles E. Merrill Publishing Co., Columbus, 1978, 353 pp., ISBN 9780675085144). First edition: 1966 (275 pp.); the 1978 edition is an author-revised edition with additions and revisions. Chinese translation《价值与教学》（谭松贤译，浙江教育出版社，2003，ISBN 7-5338-4652-4）；the exact English base edition stated on the Chinese copyright page has not been independently inspected.
+source_chapter: 1978 second edition, Part Two “A Theory of Values,” especially “The Difficulty of Developing Values” (p.15). The eight value-related behavior patterns—apathy, flightiness, extreme uncertainty, inconsistency, drifting, over-conformity, over-dissenting, and role-playing—are presented as possible indicators of valuing difficulty, not as a clinical diagnostic taxonomy.
 tags: [diagnosis, symptoms, value-confusion, observation, organizational-culture]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-seven-criteria-test]
 ---
