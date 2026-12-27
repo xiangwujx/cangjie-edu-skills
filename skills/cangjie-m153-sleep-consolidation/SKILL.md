@@ -15,6 +15,8 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
+> **原著可核验材料：**作者官网提供的2014年原著节选包含版权页、目录及第1—2章正文，可核对出版信息、全书章节标题与起始页；该节选不覆盖本卡涉及的全部后续章节，因此不能据此声称已逐页核验后续章节或逐字引文。 [作者官网原著节选](https://barbaraoakley.com/wp-content/uploads/2016/12/A_Mind_for_Numbers_Oakley_Chs_1-2-1.pdf)
+
 > 睡眠与学习后的记忆加工有关；本Skill将睡眠安排纳入学习计划，但不把前言作者的论述冒充为Oakley正文的直接引文。【本Skill概括】
 
 — 原著定位：Chapter 3, p. 45「The Importance of Sleep in Learning」；Chapter 2相关段落涉及专注/发散模式与睡眠，具体页码索引为pp. 32、34、39、44–46。Sejnowski前言pp. xv–xvi另有睡后洞见说明，但须与Oakley正文区分。当前依据可检索英文文本镜像定位，仍应在正式原著印本/授权电子版上复核页码；本句为概括，不作逐字引文。
