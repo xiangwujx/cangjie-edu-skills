@@ -389,3 +389,19 @@ David Perkins, *Future Wise: Educating Our Children for a Changing World*（2014
 - 交叉审计：sources/m110-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m110-current-status-2026-12-27.md
 - 阶段验收：sources/m110-final-acceptance-2026-12-27.md
+
+
+## m111《数学觉醒》
+
+David Bessis, *Mathematica : une aventure au cœur de nous-mêmes*（2022法语原著）。
+
+- 新库当前Skill：skills/m111/（7项）。
+- 来源状态：法语原著书目信息和20章目录已核；APMEP专业书评提供第9、11、12、13章部分引述/转述；未取得完整法语正文。
+- 旧版七项已审查；六项主题重写，写作即理解并入系统3作为可选外化工具；新增数学语言陷阱诊断。
+- 当前验收仅限可得材料范围，不宣称全书完成。
+- 来源审计：sources/m111-mathematica-french-source-audit-2026-12-27.md
+- 旧候选审计：sources/m111-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m111-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m111-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m111-current-status-2026-12-27.md
+- 阶段验收：sources/m111-final-acceptance-2026-12-27.md
