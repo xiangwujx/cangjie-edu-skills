@@ -245,3 +245,16 @@ m59继续保持未验收。
 Google Books目标书内容索引出现“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Doid”“Doex”“Problem-Solving Event”等词项。Cook 2019博士论文基于Merrill 2013修订版，提供结果—条件—步骤分析及Doid/Doex教学事件的领域操作化实例。
 
 这使第6章潜在缺漏更具体：可能存在“问题解决事件分析与整题应用事件编排”方法单元，现有15项候选尚未证明覆盖。由于2012年第6章正文未取得，当前只登记线索，不新增Skill、不标记覆盖。待正文核验后再决定与component analysis/application Skill的边界。
+
+
+## 21. 第6–7章继续审计：当前结论
+
+### 第6章
+本轮重新核对Google Books目标书页面。索引/选页词项包括Doid、Doex、Problem-Solving Event、Prescribed Instructional Events for Whole Problem Application、Coached Problem Application Using Structural Framework。它们强化了第6章可能包含独立问题解决事件编排方法的判断，但仍非正文，不能定义Doid/Doex或推断操作顺序。当前仍登记为可能缺漏，不新增Skill。
+
+### 第7章
+2012年第7章正文仍未取得。Merrill 2009作者章节官方印刷pp.53–55交叉说明任务中心教学循环：示范整体任务、直接教学成分、展示成分如何用于整体任务、引入更复杂任务并应用已学成分、补充新成分、再次展示整体应用；循环重复并逐步减少教练支持。作者明确区分任务中心的结构化直接教学与弱指导PBL。
+
+现有 `problem-centered-component-in-context-sequence` 已补入该循环的显式检查步骤；`problem-centered-whole-task-design`已保留策略边界。当前无证据要求新增第7章专属Skill。以上仅为作者其他年份原始文本交叉核验，不能标记2012第7章正文覆盖。
+
+m59仍未验收，15项候选仍为draft。
