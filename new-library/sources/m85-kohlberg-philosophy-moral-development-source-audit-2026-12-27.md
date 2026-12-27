@@ -64,3 +64,18 @@ Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Id
 - 1973年“Claim to Moral Adequacy”原始论文DOI：https://doi.org/10.2307/2025030
 
 source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。
+
+
+## 第6、8、10章来源链补充（2026-12-27）
+
+- **第6章**：1981年章节pp.231–242首次发表于1977年 *Proceedings of the Annenberg Conference on the Future of the West*，此信息由 *World Politics* 学术论文脚注明确记载；1980年又收入 *Moral Development and Politics*，pp.55–68。当前未取得三个版本的连续正文。
+- **第8章**：Kohlberg本人1984年卷首将该章追溯至1967年；原始书章收入Theodore Sizer编 *Religion and Public Education*，pp.164–183。另有1966年 *The School Review* 论文，不能未经校勘视为同一文本。1967年书章与1981年章节连续正文尚未取得。
+- **第10章**：Kohlberg本人1984年著作目录（pp.712–713）列出1973年书章“Moral Psychology and the Study of Tragedy”，收入S. Weintraub与P. Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*（Pennsylvania State University Press, 1973）；1975年 *Current Bibliography* 亦列出该书章。该书章与1981年“Moral Development and the Theory of Tragedy”题名不同，连续正文、页码及文本关系未核验。
+
+以上发现完善了出版来源链，但未取得第6、8、10章足以进行内容级验收的连续原文。不得将书目确认误写为正文已核验。
+
+来源：
+- 1977年Annenberg首次发表信息：https://www.cambridge.org/core/journals/world-politics/article/abs/moral-development-and-political-change/421932257EFCDA5F2982418993EE57D8
+- Kohlberg 1984年本人著作目录：https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html
+- 1975年 *Current Bibliography*：https://dostoevsky.org/wp-content/uploads/2020/09/Bulletin-1975-No.5.pdf
+- 1967年章节书目旁证：https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119171492.wecad328
