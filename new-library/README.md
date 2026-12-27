@@ -652,3 +652,19 @@ Martha C. Nussbaum, *Cultivating Humanity: A Classical Defense of Reform in Libe
 - 交叉审计：sources/m126-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m126-current-status-2026-12-27.md
 - 阶段验收：sources/m126-final-acceptance-2026-12-27.md
+
+
+## m127《把整个心灵献给孩子》
+
+Василий Александрович Сухомлинский, *Сердце отдаю детям*（1969年俄语初版）。
+
+- 新库Skill：skills/m127/（11项）。
+- 来源状态：provisional_source_limited；当前无法读取连续1969年俄语正文。可读的2016年英文译本依据2012年俄文版，后者以1966年手稿为基础，与1969年出版版存在显著差异。
+- 旧版七项全部审查；纠正“德智体美劳”误归、未核实的玫瑰案例、“兴致最高时结束”定律和“知识只在被需要时学习”的过度概括。
+- 当前验收：现有材料范围内内部重建完成，不宣称1969年原著全文核验完成。
+- 来源审计：sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md
+- 旧候选审计：sources/m127-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m127-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m127-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m127-current-status-2026-12-27.md
+- 阶段验收：sources/m127-final-acceptance-2026-12-27.md
