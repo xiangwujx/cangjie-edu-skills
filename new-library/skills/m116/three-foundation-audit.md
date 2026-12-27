@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_structure_and_claim_boundary_only
 claim_status: author_textual_topics_plus_analyst_synthesis_and_literature_review
 tags: [shi-liangfang, curriculum-theory, curriculum-design, curriculum-research]
-related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-analysis-coordinator]
+related_skills: [cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-analysis-coordinator, cangjie-m116-curriculum-paradigm-positioning]
 ---
 
 # 课程三基础审查：心理学、社会学与哲学
@@ -36,11 +36,11 @@ related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-de
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 提取方案关于学习者和学习机制的假设。
-2. 2. 检查其对社会结构、文化和现实需要的理解。
-3. 3. 检查其教育价值、知识观和人的发展观。
-4. 4. 比较三类基础之间是否冲突或缺失。
-5. 5. 标注需要补充的学科视角。
+1. 提取方案关于学习者和学习机制的假设。
+2. 检查其对社会结构、文化和现实需要的理解。
+3. 检查其教育价值、知识观和人的发展观。
+4. 比较三类基础之间是否冲突或缺失。
+5. 标注需要补充的学科视角。
 
 **完成标准：** 能指出所用课程理论视角、证据来源、关键判断及其适用边界。
 
