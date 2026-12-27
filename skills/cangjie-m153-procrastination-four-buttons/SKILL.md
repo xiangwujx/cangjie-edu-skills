@@ -4,7 +4,7 @@ description: |
   当你明知该做却迟迟不动、总想"等状态好了再开始"，或反复自责"我就是拖延的人"时使用。语言信号：「不想开始」「等会儿再做」「我就是爱拖」「明早再说」「一坐下就拿起手机」。适用于启动困难、建立学习/工作习惯、戒掉手机分心、备考启动；不适用于伴随焦虑或抑郁的病理性拖延（需专业支持）。英文触发：procrastination / habit loop / pomodoro / cue routine reward / just start 25 minutes。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第5—6章「预防拖延／小恶魔」；第9章「与拖延症较劲」；1.2立论四（拖延管理论）；4.2「拖延的习惯僵尸」；4.2「番茄工作法」；七.1论点五
+source_chapter: 第5章「Preventing Procrastination」（pp. 83–92）；第6章「Zombies Everywhere」（pp. 93–111）；第9章「Procrastination Zombie Wrap-Up」（pp. 144–154，复习与整合）。
 tags: [procrastination, habit-loop, pomodoro, cue-routine-reward, activation]
 related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m153-illusion-of-competence, cangjie-m153-sleep-consolidation]
 ---
