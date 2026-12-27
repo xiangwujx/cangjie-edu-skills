@@ -2,7 +2,7 @@
 name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
-source_book: Anne Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I: Theoretical Foundations and Research Validation; Vol. II: Standard Issue Scoring Manual (1987–1988)
+source_book: Ann Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I: Theoretical Foundations and Research Validation; Vol. II: Standard Issue Scoring Manual (1987–1988)
 source_chapter: Vol. I 理论基础与研究验证；Vol. II 标准议题评分手册。m85《道德教育的哲学》卷一仅提供哲学背景，不是本访谈工具的完整方法来源。
 source_status: 1987年两卷本书目、卷目与用途已核实；标准评分流程尚未逐条对照全文，简化五步只作教学提要。
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
