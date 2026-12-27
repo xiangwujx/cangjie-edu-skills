@@ -1034,3 +1034,34 @@ Google Books显示2012年书目有预览入口，但部分记录明确标注“N
 - 15项文件的R/I/A1/A2/E/B、产出、停止条件、证据边界已通过结构复验。
 - 原著直接覆盖仍为：Chapter 1完整公开摘录；Chapter 2作者提供的p.39、p.50间断页及概念图；Chapter 3–22无连续正文。
 - m59未完成，不进入m60。
+
+
+## 2026-12-27续审：第四轮职责去重与交接修订
+
+新增修订：
+- problem-centered-component-in-context-sequence：只接收既定任务序列和成分分析结果，安排成分信息呈现、示范、应用和整体任务回归的时机；具体成分内容、Show脚本、Do任务及反馈分别由上游/专项Skill提供。提交：a1c916d533d96746e0b304b97a8dbf6a5648e713。
+- tell-show-ask-do-instructional-interactions：接收既有成分分类，只输出事件适用性映射；不重复整体任务定义、成分拆解、Show脚本、Do练习或任务序列编排。提交：ffce1d7f95a3204416120516735b5d4067d60893。
+- prior-experience-activation：支持性结构的具体构建交由结构框架Skill；激活Skill只判断结构与先备经验/目标任务的联系。提交：1215e387c2b5cb92f3101f778d694c44068a242d。
+- demonstration-outcome-alignment：不再负责Tell信息编制；information-about按事件映射不配置独立Show。提交：d3da82eb78fc063feac00c49420b1ab30ac37998。
+- structured-peer-interaction：只接收既定任务序列，负责同伴机制；不再重新确定任务序列。提交：68e8f9103f8137a7a5848625d35db7c7401ba78f。
+- component-knowledge-skill-analysis：输出示范需求清单，不再声称产出示范材料。提交：3a0a30ac05f2324bb5ac6bfb1c3309ec3fd1e197。
+- e3-course-critique-audit：版本差异集中在Tell/Show/Ask/Do Skill和原著来源审计，课程审查只标注采用版本。提交：3bfbd234f86dc7230f1e11de3787a1c9c992f433。
+
+## 2026-12-27续审：预览与访问路径复核
+
+Google Books的另一条2012书目记录显示“Limited preview”，但点击关联版本后进入的目标书记录标明“No eBook available”，当前可读取页面只呈现书目和封面，按页码打开正文失败；没有获得Chapter 3–22可读正文。Wiley官方产品页明确提供的公开文件仍只有目录、索引和Chapter 1摘录，另有“Online Premium Content”链接，但当前访问路径无法打开该内容页。不能将这些入口记为已获得正文。
+
+CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central（375.1||M 02871975）与Ritsumeikan University Main Library（21000582693）；两馆OPAC链接当前无法读取实时状态。东京公共图书馆馆藏未确认。页数差异（Wiley 528 pages；CiNii xxii, 494 p.）暂不继续追查，因为ISBN相同且尚无章节内容差异证据。
+
+## 2026-12-27续审：最新结构复验
+
+15项候选全部重新读取并通过：
+- 15个文件、15个唯一ID；
+- 15项均为draft；
+- R/I/A1/A2/E/B六段结构15/15；
+- 明确产出15/15；
+- 显式停止条件15/15；
+- 原著依据与证据边界15/15；
+- 异常项0。
+
+结构通过不等于内容验收。下一步仍以取得2012年目标书正文为先，重点Chapter 5、6及设计部分Chapter 12–19；已建立22章覆盖矩阵和15项Skill交接契约，后续按该矩阵逐章核验。m59未完成，不进入m60。
