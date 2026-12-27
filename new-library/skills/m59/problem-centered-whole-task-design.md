@@ -4,7 +4,10 @@ title: 真实整体任务导向的教学设计
 domain: education
 source_book: m59
 source_chapters: [1]
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.43–59; Merrill 2007b, JRTE 40(1), pp.9–10."
