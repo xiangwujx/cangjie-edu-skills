@@ -11,6 +11,7 @@ Piero Ferrucci, *I bambini ci insegnano*，Mondadori，1997年，约155页。中
 - 作者官方短篇节选支持成人自我观察、养育成长机会和向孩子学习。
 - 1999年书评报告Truth、Trust、Patience、Will、Love等主题；该结构尚未由原著目录核实。
 - 内部职责：10项工具分工明确，作者主题、二手书评信息和本库操作化已区分。
+- 静态检查：10项均具备R、I、A1、A2、E、B六段结构和quality_checks；related_skills无断链。
 - 原著状态：provisional_source_limited，不宣称全书逐段原文核验完成。
 
 ## 三、主要纠错
