@@ -551,3 +551,19 @@ Carolyn Edwards、Lella Gandini、George Forman编，*The Hundred Languages of C
 - 交叉审计：sources/m121-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m121-current-status-2026-12-27.md
 - 阶段验收：sources/m121-final-acceptance-2026-12-27.md
+
+
+## m120《育儿脑科学》
+
+池谷裕二，『パパは脳研究者 子どもを育てる脳科学』（2017日语原著）。
+
+- 新库Skill：skills/m120/（9项）。
+- 来源状态：NDL书目、出版社简介和年龄目录已核；未取得连续可检索日文正文。
+- 旧版七项全部重写，新增月龄观察和脑科学主张审查；撤销未核实的九步闭环、三次刻模律和正态分布差异带宽。
+- 当前验收仅限可得材料范围，不宣称全文原文核验完成。
+- 来源审计：sources/m120-ikeya-parenting-neuroscience-source-audit-2026-12-27.md
+- 旧候选审计：sources/m120-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m120-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m120-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m120-current-status-2026-12-27.md
+- 阶段验收：sources/m120-final-acceptance-2026-12-27.md
