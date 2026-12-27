@@ -215,3 +215,12 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 **当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。跨Skill重复审查通过；“意识阶梯”“五条件”“解放九步”等未作为作者原著固定模型。
 
 **原著覆盖：bibliographic_and_partial_toc。** 葡萄牙语手稿及各语言版本连续正文未读取。本次验收不等于葡萄牙语原著内容级蒸馏。最终记录见sources/m76-final-acceptance-2026-12-27.md。
+
+
+## m77 — Knud Illeris《Læring》（丹麦语原著，1999/2006）
+
+原著语言：丹麦语。第一版《Læring》1999年；第二修订版《Læring》2006年。英语译本 *How We Learn: Learning and Non-learning in School and Beyond* 由Margaret Malone翻译，Routledge，2007年；英语第二版2017年。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。Kolb经验学习圈与Polanyi默会知识已区分理论来源；九步闭环明确降为本库综合协调器；跨Skill职责审查通过。
+
+**原著覆盖：bibliographic_and_partial_text。** 2017年英语第二版预览取得前言、目录、第一章全文和第二章部分文本；丹麦语1999/2006版及英语2007年版连续正文未读取。本次验收不等于丹麦语原著内容级蒸馏。最终记录见sources/m77-final-acceptance-2026-12-27.md。
