@@ -1,0 +1,31 @@
+# m74 — 何克抗、李文光《教育技术学》（2002第一版）
+
+- 出版社：北京师范大学出版社
+- 版本：第一版，2002年10月
+- ISBN：7-303-06328-5 / 9787303063284
+- 篇幅：428页
+- 结构：十章
+- 原著语言：中文
+- 来源基准：../../sources/m74-hekang-liwenguang-educational-technology-source-audit-2026-12-27.md
+
+## 当前状态
+
+启动审计。旧版七项Skill仅作为逻辑候选，不能直接视为原著已验证方法。原著连续正文当前不可得，source_coverage为bibliographic_and_partial_toc。
+
+## 七项候选
+
+- structure-before-tool：结构先行决策闸门
+- balanced-design：学教并重系统设计
+- dual-subject-configuration：双主动态配置
+- five-category-skeleton：五范畴结构框架
+- experiment-touchstone：实践试验与证据检验
+- definition-waypoint：定义演化与前提审查
+- tech-intervention-loop：教育技术介入协调闭环（本库协调器）
+
+## 审计重点
+
+1. 将2002原著与2005/2007/2017年后续定义及外部研究分开。
+2. 将二次解析文档的节次编号与原书十章分开。
+3. 删除或降级未经原文核验的直接引语、效应量、因果断言和比较性评价。
+4. 六项专项技能加一项协调技能，避免总流程与局部方法重复。
+5. 原著覆盖不足时只验收内部逻辑，不伪称完成原著蒸馏。
