@@ -993,3 +993,26 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m120-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m120-current-status-2026-12-27.md
 - 阶段验收：sources/m120-final-acceptance-2026-12-27.md
+
+
+## m121 — *The Hundred Languages of Children* (3rd ed., 2012)
+
+**当前状态：来源受限；8项Skill依据2012年第三版书目、编者信息、出版社预览和目录重建。** 本书为多作者编著文集，不能把全书观点归为Malaguzzi个人著作；未取得全书连续英语正文。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [image-of-child-agency.md](skills/m121/image-of-child-agency.md) | 儿童形象与能动性 |
+| 2 | [pedagogical-documentation-cycle.md](skills/m121/pedagogical-documentation-cycle.md) | 教育性记录 |
+| 3 | [emergent-project-inquiry.md](skills/m121/emergent-project-inquiry.md) | 生成性项目探究 |
+| 4 | [teacher-as-researcher-co-learner.md](skills/m121/teacher-as-researcher-co-learner.md) | 教师作为研究者 |
+| 5 | [hundred-languages-expression.md](skills/m121/hundred-languages-expression.md) | 一百种语言 |
+| 6 | [listening-as-pedagogical-practice.md](skills/m121/listening-as-pedagogical-practice.md) | 倾听作为教育实践 |
+| 7 | [environment-as-third-teacher.md](skills/m121/environment-as-third-teacher.md) | 环境作为第三位教师 |
+| 8 | [family-community-partnership.md](skills/m121/family-community-partnership.md) | 家庭与社区伙伴关系 |
+
+- 来源审计：sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md
+- 旧候选审计：sources/m121-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m121-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m121-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m121-current-status-2026-12-27.md
+- 阶段验收：sources/m121-final-acceptance-2026-12-27.md
