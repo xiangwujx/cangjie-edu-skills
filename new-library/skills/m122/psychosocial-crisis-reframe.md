@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_claim_boundary
 claim_status: author_theory_plus_analyst_operationalization
 tags: [erikson, psychosocial-development, childhood-and-society, identity, culture]
-related_skills: [cangjie-m122-psychosocial-crisis-reframe, cangjie-m122-eight-stage-psychosocial-map, cangjie-m122-historical-relativity-case-reading]
+related_skills: [cangjie-m122-eight-stage-psychosocial-map, cangjie-m122-epigenetic-development-principle, cangjie-m122-historical-relativity-case-reading]
 ---
 
 # 心理社会危机重释：把发展冲突理解为转折任务
@@ -36,12 +36,12 @@ Erikson以psychosocial crisis描述生命发展中的关键转折：个体在一
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 描述当前发展困境。
-2. 2. 判断其是否对应特定发展任务。
-3. 3. 识别冲突双方的需要和风险。
-4. 4. 分析家庭、社会和文化条件。
-5. 5. 观察个体如何整合两极并形成新的能力。
-6. 6. 根据后续发展修正判断。
+1. 描述当前发展困境。
+2. 判断其是否对应特定发展任务。
+3. 识别冲突双方的需要和风险。
+4. 分析家庭、社会和文化条件。
+5. 观察个体如何整合两极并形成新的能力。
+6. 根据后续发展修正判断。
 
 **完成标准：** 能区分理论概念、案例证据、历史文化背景和分析者推论。
 
