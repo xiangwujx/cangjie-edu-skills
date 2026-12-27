@@ -390,3 +390,34 @@ Sever (2014)书评进一步概述第6章：作者将单项技能相关教学策�
 但书评未给出事件定义、Doid/Doex解释、具体顺序、输入输出或判断标准，不能用它来复原方法。现有15项候选仍无法证明覆盖这一整题问题解决事件编排程序；继续登记缺漏，不新增Skill，直到2012年第6章正文取得。
 
 来源：Sever (2014), pp.342–343。
+
+
+## 全书22章及附录的覆盖总表
+
+| 章节 | 起始页 | 2012年目标书正文覆盖 | 交叉核验/当前判断 |
+|---|---:|---|---|
+| 1 What Are the Problems with Instruction? | 5 | 完整摘录pp.5–18 | 已逐段核验；可直接支持诊断性候选Skill |
+| 2 First Principles of Instruction | 19 | 仅p.39、p.50两个间断片段 | 不能视为整章；五原则、Level 0–3等还需原章核验 |
+| 3 Instructional Content | 47 | 未取得 | 2014书评概述五类组件技能；作者2009文本交叉支持 |
+| 4 Instructional Interaction | 69 | 未取得 | 2014书评概述Tell/Show/Ask/Do及指导、媒体、反馈；作者2009文本交叉支持 |
+| 5 Instructional Strategies | 87 | 未取得 | 2014书评概述内容与互动组合成规定教学事件；候选已补强事件包 |
+| 6 Instructional Strategies for Problem Solving | 121 | 未取得 | Doid/Doex、整题应用、结构框架教练事件为高优先级缺漏 |
+| 7 Problem-Centered Instructional Strategy | 149 | 未取得 | Merrill 2009作者章节交叉核验任务中心循环及其与弱指导PBL的区别 |
+| 8 Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction | 171 | 未取得 | Merrill & Gilbert 2008及Merrill 2009作者文本交叉核验 |
+| 9 Multimedia Implementation of Instructional Strategies | 191 | 未取得 | Merrill 2009 E3论文列出外部Clark/Mayer媒体规则；来源归属已修正 |
+| 10 Critiquing Instructional Strategies in Existing Instruction | 219 | 未取得 | Merrill 2009 E3论文Tables 1–4交叉核验，现有审查Skill已覆盖其主要工具 |
+| 11 A Pebble-in-the-Pond Model for Instructional Design | 249 | 未取得 | Merrill 2002作者原文交叉核验早期设计层级 |
+| 12 Designing Functional Prototypes | 273 | 未取得 | 原型构建步骤/验收标准缺漏 |
+| 13 Design a Problem Prototype | 299 | 未取得 | 问题表征样本收集、比较与原型构建缺漏 |
+| 14 Design a Problem Progression | 315 | 未取得 | 任务递进候选有早期作者文本支持；2012原章程序待核验 |
+| 15 Design Strategies for Component Skills | 325 | 未取得 | WhatHappens访谈、组件技能检查表和实例模板为新增索引缺漏 |
+| 16 Design Structural Framework and Peer-interaction Strategy Enhancements | 339 | 未取得 | 现有两个增强候选可交叉核验；具体设计集成流程缺漏 |
+| 17 Finalize the Functional Prototype | 353 | 未取得 | 原型最终化与验收标准缺漏 |
+| 18 Design Assessment and Evaluation | 369 | 未取得 | 设计阶段评价对象、数据和迭代程序缺漏 |
+| 19 The Pebble-in-the-Pond Instructional Design Checklist | 381 | 未取得 | 可确认工具用途；检查项、顺序、评分和通过标准未知 |
+| 20 Indirect Support for First Principles of Instruction | 395 | 未取得 | 理论/模型间接支持需与实证研究分开 |
+| 21 Direct Research Support for First Principles of Instruction | 417 | 未取得 | 外部研究已分层；2012原章研究清单与作者结论未知 |
+| 22 First Principles of Instruction and the Future | 437 | 未取得 | 不从标题推断未来议程；无独立Skill |
+| Appendix Adding Assessment Capabilities to PowerPoint | 451 | 未取得 | 作为工具/技术方法单元待核验 |
+
+覆盖统计：第1章完整公开摘录；第2章仅两个间断片段；第3–22章连续正文未取得；附录未取得。交叉文本不等于2012目标书正文。
