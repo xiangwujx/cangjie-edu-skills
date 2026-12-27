@@ -2,9 +2,9 @@
 name: cangjie-m157-gear-model
 description: |
   当一个孩子/学习者对某学科（尤其数学）恐惧、学不进去，你想找到他特有的"理解引擎"和恐惧来源，而非泛泛鼓励或使用统一教法时使用。语言信号：「他就是怕数学」「怎么教都不开窍」「找到他的兴趣点」「恐惧是怎么来的」。适用于一对一辅导、亲子教育、学习困难诊断；不适用于群体标准化教学或知识本身无个人联结必要的场景。英文触发：gear model / personal model / math anxiety / find their gear.
-source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 原著锚点：序言「The Gears of My Childhood」；第2章「Mathophobia: The Fear of Learning」；第3章「Turtle Geometry: A Mathematics Made for Learning」。齿轮故事是Papert的自传性例证；通用诊断流程为本Skill建构。
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 前言「The Gears of My Childhood」（1993年第二版pp. xviii–xx）；第2章「Mathophobia: The Fear of Learning」（p.38）；第3章「Turtle Geometry: A Mathematics Made for Learning」（p.55）。齿轮故事是Papert自传性例证；个人齿轮诊断流程为本Skill建构。
 tags: [gear-model, math-anxiety, personalization, diagnosis, interest]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-proteus-choice, cangjie-m157-inversion-principle]
 ---
@@ -23,11 +23,11 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 ## I — 方法论骨架 (Interpretation)
 
-派珀特把自己的数学热爱追溯到童年对齿轮的痴迷——差速齿轮让他第一次把抽象的运动关系变成可触摸、可摆弄的具体模型。本Skill把Papert的齿轮自传故事提炼为“个人化具体模型”启发：学习者可能借助与自身兴趣、经验相关的对象理解抽象概念。不能把“每个人都有一个固定齿轮”当作普遍心理规律或标准化诊断工具。
+Papert在自传性前言中回忆童年对齿轮的兴趣，并说明齿轮帮助他形成关于运动与关系的具体思维模型。此为作者个人经验，不能将其写成所有学习者理解数学的普遍路径。本Skill把Papert的齿轮自传故事提炼为“个人化具体模型”启发：学习者可能借助与自身兴趣、经验相关的对象理解抽象概念。不能把“每个人都有一个固定齿轮”当作普遍心理规律或标准化诊断工具。
 
 与齿轮模型配套的是"数学恐惧诊断"：Papert批评学校中的某些数学教学方式会加剧数学恐惧，例如机械操练、过早抽象和羞辱性评价。教学可能是数学恐惧的重要来源之一，但数学焦虑也可能受到先备经验、社会期待、个体差异等因素影响，不能断言恐惧完全由教学制造。
 
-机制是"观察—寻源—联结"：先看学习者自发摆弄什么（那是理解模型的种子），再诊断恐惧具体来自哪个教学环节，最后把目标概念联结到他的私人齿轮上。它对抗的是"统一教法 + 能力决定论"——把学不会归咎于天赋，忽略了个体的具体模型与教学致病的可能。
+本Skill将自传性故事转化为“观察兴趣—探查学习障碍—寻找结构联结”的辅导启发。兴趣对象只有在其结构与目标概念确有联系时才有解释价值；不能为了贴合故事而强行寻找“私人齿轮”。它对抗的是"统一教法 + 能力决定论"——把学不会归咎于天赋，忽略了个体的具体模型与教学致病的可能。
 
 本Skill的边界是：齿轮故事来自Papert个人传记，不能直接复制为他人的标准方案；需要通过观察与对话寻找学习者自己的兴趣联结。它是一对一辅导与亲子教育的工具，不是标准化课堂方案；且处方依赖"无课程压力环境"的可得性。
 
@@ -40,7 +40,7 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 ### 案例 1：差速齿轮与微积分的童年联结（第4节配套案例）
 - **问题**：抽象的数学关系如何变成可理解的东西？
 - **方法论的使用**：派珀特童年摆弄差速齿轮，把运动关系变成私人化的具体模型，形成对数学的深层联结。
-- **结论**：真正的理解源于个人化的具体模型——齿轮就是他的"理解引擎"。
+- **结论**：齿轮是Papert个人形成数学兴趣与思维模型的重要经验之一；它支持“具体经验可能帮助理解”的假设，不证明所有理解都必须依赖私人模型。
 - **结果**：齿轮篇成为教育自传的开山范本，论证功能远超抒情。
 
 ### 案例 2：本Skill构造的“个人齿轮”辅导流程（解析者迁移示例，非原著案例）
@@ -79,15 +79,15 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 1. **记录自发摆弄**：观察学习者空闲时自发做什么、玩什么、问什么。
    - 完成标准：列出至少 3 项他自发投入的对象或活动。
-2. **诊断恐惧来源**：判断恐惧来自操练、抽象先行、羞辱还是其他教学环节。
-   - 完成标准：指认一个具体的致病环节，而非笼统"没天赋"。
+2. **探查学习障碍**：结合学习者叙述、学习经历和实际任务，了解恐惧或回避可能与哪些教学安排、先备知识、评价经历或外部因素有关。
+   - 完成标准：提出一个有证据支持的可能影响因素；没有充分证据时保留多种解释，不把相关性写成病因。
    - 判停条件：若判断为能力/发展障碍问题，转介专业评估，不套用本模型。
 3. **选定私人齿轮**：从自发对象中选出与目标概念最可能联结的一个。
    - 完成标准：说明该对象与目标概念的具体联结方式。
-4. **无压力联结**：在低课程压力环境中，借该对象引出目标概念。
+4. **建立概念联结**：在支持性、低羞辱且仍有适当挑战的环境中，借助该兴趣对象引出目标概念。
    - 完成标准：学习者出现主动探索与提问。
 5. **验证与扩展**：确认理解是否发生，并逐步扩展到相近概念。
-   - 完成标准：学习者能借自己的齿轮解释至少一个目标概念。
+   - 完成标准：学习者能借该对象解释目标概念的一部分，并能指出类比的适用范围与局限。
 
 ---
 
@@ -124,8 +124,12 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
-- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
-- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
+- **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
+- **1993年第二版目录与页码**：前言“The Gears of My Childhood”（pp. xviii–xx）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
+- **理论归属规则**：body-syntonic、microworld、powerful ideas、Proteus of machines等为Papert原著概念；各Skill中的五步法、三条件、诊断流程、评审清单、制度化“错误病历”等为蒸馏者的应用建模，不得倒置为Papert原样提出的程序。
+- **文本核验限制**：MIT Media Lab公开的1993年第二版文本可作为英文原文核验入口；本轮没有逐页核完所有案例与每一处引文。未核实的具体历史项目、案例效果和译文逐字措辞不得标为原文事实。
+- **书目核对来源**：MIT Media Lab原著页面及目录；Basic Books/Hachette官方2020版书目；中文译本图书馆目录与书目记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
