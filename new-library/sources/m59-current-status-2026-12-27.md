@@ -696,3 +696,12 @@ Wiley Instructor Companion Site列出第1—22章和每章的“Syllabus and Out
 本轮未取得原著正文，章节覆盖状态不变。OverDrive/Libby仍是目前确认存在该ISBN电子书记录的合法借阅检索路径，但具体馆藏和借阅权限尚未确认。详细记录见原著来源审计4BT。
 
 原著来源审计本轮提交：868a13e2cc18e35e9dc33b9e21222ae46ac8299c。
+
+
+## 55. Wiley产品页及教师资源权限复核（2026-12-27）
+
+Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三个材料入口；本轮确认入口存在，但当前网页读取器无法取得索引/目录PDF，故不计为已读。Wiley Instructor Companion Site逐章列出第1—22章，并为每章提供“Syllabus and Outlines of Heuristic Procedures”入口；第6章页面明确显示“Password Protected Assets”，链接转至教师登录验证页面。资源存在已确认，正文内容仍未取得。
+
+因此本轮没有新增2012原著正文，覆盖率不变：第1章完整摘录；第2章p.39、p.50间断片段；第3—22章连续正文未取得。15项候选继续保持draft。
+
+原著来源审计记录：4BU；提交 6e14c966b418586a006259b593b6c131db918a80。
