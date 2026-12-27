@@ -27,9 +27,10 @@ source_coverage：bibliographic_and_partial_text。已读取Horn选编本目录/
 - soul-signal-watch：“眼睛里有没有光是唯一实时指标”未见原文依据，撤销作者方法归属。
 - type-diagnosis：三种教育形态有1923年原文直接依据，重建为教育形态分析。
 
-## 下一步
+## 验收结论
 
-1. 以1923年原文重建三种教育形态、苏格拉底助产、权威与自由三项Skill。
-2. 将Bildung候选与Jaspers《Von der Wahrheit》《Philosophie》等原始文本对应，判断是否独立建Skill。
-3. 对九步闭环、外包审计、灵魂信号等错误归属作共享工具降级或删除。
-4. 完成职责交叉审计和内部逻辑验收。
+m87已完成内部逻辑验收：3项Skill accepted。Bildung候选保留待原始来源逐段核验；九步闭环和外包审计降为共享工具；灵魂信号观察撤销作者方法归属。
+
+source_coverage：bibliographic_and_partial_text。
+验收范围：internal_coherence_only。
+最终报告：m87-final-acceptance-2026-12-27.md。
