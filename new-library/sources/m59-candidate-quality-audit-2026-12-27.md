@@ -181,3 +181,25 @@ Wiley官方产品页与独立书商目录交叉确认了2012年版22章的完整
 - 将该候选的目标章节映射限定为2012年第11章主题对应，明确该章正文仍未取得。
 
 该修订只增强了2002年作者原始文本的交叉证据，不提高2012年目标书的章节正文覆盖率。
+
+
+## 十六、调用教育学库方法论框架进行第二层质量校验
+
+本轮同时对照仓库根目录 `FRAMEWORK.md`（教育学方法论框架），以“目标—内容—教学—评价”四段闭环及L1–L5五层能力，对m59候选Skill作第二层校验。
+
+| 教育学框架层 | Merrill候选Skill覆盖 | 审计判断 |
+|---|---|---|
+| L1 学习机制与起点诊断 | prior-experience-activation；demonstration-outcome-alignment中的先备结构关联 | 有覆盖，但仍需原著核验诊断学习者已有经验/心智模型的具体工具 |
+| L2 内容与课程结构 | problem-centered-whole-task-design；task-progression-complexity-design；component-knowledge-skill-analysis；pebble-in-pond-content-first-design | 覆盖较强；第3章内容类型、第12章原型规格仍是关键缺口 |
+| L3 教学与支架 | tell-show-ask-do；demonstration；application-feedback-coaching-fade；structural-framework-design；structured-peer-interaction；multimedia-instructional-fit | 覆盖较强；需取得第3–9、15–16章正文核对策略选择和组合边界 |
+| L4 评价与反馈 | e3-course-critique-audit；complex-task-performance-scaling-assessment；application-feedback-coaching-fade | 有初步覆盖；第18章评价与评估设计、第19章正式检查表尚未核验 |
+| L5 制度与文化约束 | 目前候选没有独立处理课时、班额、制度、资源、教师工作量和组织实施约束 | 这是教育学总框架的外部适用性检查，不足以证明Merrill 2012书中存在独立方法；只需在相关Skill的A2/B边界提示，不为凑齐五层而新增Skill |
+
+### 闭环校验
+
+- 诊断线：应明确学习者起点、先备经验与错误心智模型；不能把激活活动等同于充分诊断。
+- 设计线：从整体任务、内容成分和依赖顺序生成课程内容；不先用媒介或活动替代内容分析。
+- 施教线：示范—引导练习—独立练习必须有指导强度和撤架标准。
+- 验效线：评价任务必须与目标表现对齐，并包含真实任务迁移证据；课程质量评价不能替代学习者表现评价。
+
+该框架用于检查m59候选集是否形成完整的教育设计闭环，不改变原著归属与证据等级。L5是跨库约束审查，不应被错误归入Merrill原著方法。
