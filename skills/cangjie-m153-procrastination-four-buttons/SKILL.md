@@ -15,6 +15,8 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
+> **原著可核验材料：**作者官网提供的2014年原著节选包含版权页、目录及第1—2章正文，可核对出版信息、全书章节标题与起始页；该节选不覆盖本卡涉及的全部后续章节，因此不能据此声称已逐页核验后续章节或逐字引文。 [作者官网原著节选](https://barbaraoakley.com/wp-content/uploads/2016/12/A_Mind_for_Numbers_Oakley_Chs_1-2-1.pdf)
+
 > 「拖延可以从触发线索、惯常行为和即时奖励等环节进行分析与调整。」【本Skill概括；“四按钮”是蒸馏者整合模型】
 
 — 据解析文本「7.2 核心短句」与「4.2 全书核心概念精释◆拖延的习惯僵尸」【本Skill概括，非原著逐字引文】，锚点：第5—6章、第9章、1.2立论四、4.2番茄工作法、七.1论点五
