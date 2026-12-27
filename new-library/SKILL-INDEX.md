@@ -1112,3 +1112,29 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m125-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m125-current-status-2026-12-27.md
 - 最终验收：sources/m125-final-acceptance-2026-12-27.md
+
+
+## m126 — Martha C. Nussbaum, *Cultivating Humanity* (1997)
+
+**当前状态：来源受限；11项Skill依据JSTOR章节预览、Google Books目录和有限检索、ERIC摘要及作者改编节选重建。** 未取得连续完整英文正文；所有课程设计、评分和协调流程均明确标记为本库操作化。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [socratic-self-examination.md](skills/m126/socratic-self-examination.md) | 苏格拉底式自我省察 |
+| 2 | [world-citizenship-concentric-circles.md](skills/m126/world-citizenship-concentric-circles.md) | 世界公民与同心圆 |
+| 3 | [narrative-imagination-judgment.md](skills/m126/narrative-imagination-judgment.md) | 叙事想象力与判断 |
+| 4 | [humanitas-aims-first-design.md](skills/m126/humanitas-aims-first-design.md) | 以Humanitas为目标的课程设计 |
+| 5 | [canonical-reform-internal-critique.md](skills/m126/canonical-reform-internal-critique.md) | 经典内部的改革性诠释 |
+| 6 | [claim-evidence-boundary-audit.md](skills/m126/claim-evidence-boundary-audit.md) | 主张—证据—边界审计 |
+| 7 | [three-core-values-self-review.md](skills/m126/three-core-values-self-review.md) | 三项核心价值自我复核 |
+| 8 | [cross-cultural-curriculum-inquiry.md](skills/m126/cross-cultural-curriculum-inquiry.md) | 跨文化课程探究 |
+| 9 | [curriculum-voice-historical-recovery.md](skills/m126/curriculum-voice-historical-recovery.md) | 课程声音与历史经验补足 |
+| 10 | [religious-context-socratic-inquiry.md](skills/m126/religious-context-socratic-inquiry.md) | 宗教情境中的苏格拉底式探究 |
+| 11 | [cultivating-humanity-coordinator.md](skills/m126/cultivating-humanity-coordinator.md) | 培养人性协调器 |
+
+- 来源审计：sources/m126-nussbaum-cultivating-humanity-source-audit-2026-12-27.md
+- 旧候选审计：sources/m126-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m126-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m126-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m126-current-status-2026-12-27.md
+- 阶段验收：sources/m126-final-acceptance-2026-12-27.md
