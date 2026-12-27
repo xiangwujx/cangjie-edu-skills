@@ -4,7 +4,7 @@ description: |
   当你想让学习者真正理解而非被动接受、想把"讲给他听"改成"让他把规则写/讲出来"，或要判断一项活动里到底谁在主导思维时使用。语言信号：「让他自己讲清楚」「讲出来才算懂」「到底是孩子在学还是在被教」。适用于编程启蒙、费曼式输出、培养可迁移理解、审视人机/师生权力方向；不适用于纯记忆背诵或以最小成本传递固定信息的场景。英文触发：child teaches computer / inversion / externalize thinking / programming as thinking.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 第一章；第2节F2倒转命题；第6节金句④；第5节真问题一「编程能改变思维吗」
+source_chapter: 原著锚点：导论「Computers for Children」；第1章「Computers and Computer Cultures」；第4章「Languages for Computers and for People」。孩子教计算机的倒转命题为原著核心主张；其通用输出/诊断流程为本Skill操作化。
 tags: [inversion, externalization, programming, agency, thinking]
 related_skills: [cangjie-m157-proteus-choice, cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-powerful-ideas-audit]
 ---
@@ -29,7 +29,7 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-body-syntonic, cangji
 
 它对抗的是"覆盖式传递"：教师讲、学生听，理解始终停留在不可验证的内心。倒转命题要求把理解变成一个能被别人（和机器）执行的明确对象，含糊不得。
 
-派珀特的判断是——编程第一次让皮亚杰的建构主义成为可安装的教育现实。但他也承认关键软肋：'思维的对象化'体验不等于可测量的一般迁移（皮亚与库尔兰 1984 的证伪）。所以本 skill 的诚实版本是：编程提供思维对象化的材料，能否改变思维取决于教学法与文化，而非软件本身。
+Papert的建构主义（constructionism）受到Piaget建构主义（constructivism）的启发，但二者并非同义：Papert强调学习者通过制作可分享、可反思的公共作品来建构知识。编程可为思维外化提供材料，但是否产生一般认知迁移并无自动保证；Pea与Kurland（1984）的研究对编程迁移的强主张提出了限制。
 
 ---
 
