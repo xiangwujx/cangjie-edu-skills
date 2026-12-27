@@ -4,7 +4,7 @@ description: |
   当你要比较两组的表现、声称"A场景的成绩说明B场景的能力"、或要把跨情境数据当作同一能力的证据时使用。语言信号：「这两个题目是一样的吧」「成绩差说明他不行」「同一道题换个说法就不会」「凭这个能对比吗」。适用于测评研究、跨文化比较、A/B测试、培训前后测、数据审计；不适用于已证明等价或本就不打算比较的场景。英文触发：task equivalence / comparability / measurement validity / cross-cultural comparison / same task fallacy.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第8节"等价性检查"；第5节"第三步·等价性质疑"；第3节"论证结构审计"与F2；第5节"真问题二"
+source_chapter: 原著锚点：第2章对实验室任务与迁移实验的批判；第3章对学校数学与日常数学不连续性的讨论；第5—6章关于超市活动、任务与工具的分析。等价性检查表为本Skill的方法论补充。
 tags: [equivalence, measurement, validity, comparison, audit]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, cangjie-m162-dual-scenario-training, cangjie-m162-problem-deconstruction]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「等价性检查：宣称'同一任务'前证明两情境困难结构等价。」【转述·推断】
 
