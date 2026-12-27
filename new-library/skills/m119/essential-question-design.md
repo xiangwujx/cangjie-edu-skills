@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_text_claim_check_and_internal_logic
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wiggins, mctighe, understanding-by-design, backward-design, curriculum-design]
-related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-essential-question-design]
+related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-six-facets-understanding-evidence]
 ---
 
 # 基本问题设计：按意图与范围组合开放、引导、主题和统摄问题
@@ -36,12 +36,12 @@ related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-ide
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确问题要服务的大概念。
-2. 2. 判断问题范围是跨单元/课程的统摄问题，还是具体主题问题。
-3. 3. 判断问题意图是开放探究，还是引导学生形成特定理解。
-4. 4. 用六项标准检查探究价值。
-5. 5. 将问题与学习活动和评价证据配套。
-6. 6. 检查问题是否真的影响学生后续思考，而非只作课堂开场。
+1. 明确问题要服务的大概念。
+2. 判断问题范围是跨单元/课程的统摄问题，还是具体主题问题。
+3. 判断问题意图是开放探究，还是引导学生形成特定理解。
+4. 用六项标准检查探究价值。
+5. 将问题与学习活动和评价证据配套。
+6. 检查问题是否真的影响学生后续思考，而非只作课堂开场。
 
 **完成标准：** 能指出目标、证据、学习计划或评价质量的依据，并说明设计如何支持理解和迁移。
 
