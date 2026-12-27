@@ -343,3 +343,21 @@ Selected pages/Contents中出现下列具体标题或词项：
 ### 版本和证据边界
 
 本节引用的全部2012年书页码均为目标版Chapter 1正式印刷页码pp.5–18。公开PDF的PDF阅读器页序/文件内部页码不得替代印刷页码。该次复核只增加第1章证据覆盖，不改变第2–22章尚未取得连续正文的事实，也不构成整本书验收。
+
+
+## 4M. Wiley配套资源权限的逐章核验
+
+本轮直接打开Wiley Instructor Companion Site的目录页，并点击第2章的“Syllabus and Outlines of Heuristic Procedures”资源入口：
+
+- 目录页列出Chapter 1至Chapter 22，并逐章提供同名配套资源入口。
+- 点击资源后跳转至Wiley Instructor Verification登录页，明确要求教师登录。
+- 第2章页面本身标示“Password Protected Assets”，资源链接同样要求注册/登录。
+- 因此只能确认出版社为教师提供逐章教学大纲/启发式程序资源，不能读取这些资源内容；不能将其视为已获得的2012年图书正文或公开证据。
+- 这一访问限制不影响第一章公开摘录的有效性，也不改变第2–22章正文未取得的状态。
+
+可复核入口：
+- 22章资源目录：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
+- 第2章页面：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82886&itemId=0470900407>
+- 第2章配套资源的教师登录入口：<https://professor.wiley.com/CGI-BIN/JSMPROXY?DOCUMENTID=0470900407&DOCUMENTSUBID=1&PRFVALNAME=doc%2FSyllabusandOutlinesofHeuristicProcedures.doc&service=DOCUMENTDIRECTORDEV>
+
+本次点击核验的结果是权限受限，不得尝试绕过登录或将受限资源推断为可公开获取。
