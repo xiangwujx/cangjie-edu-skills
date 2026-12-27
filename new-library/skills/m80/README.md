@@ -51,3 +51,7 @@ Skill数量不设上限，按独立决策功能和原文证据决定。
 7. `affect-intellect-dynamics.md` — 情感—智力动态关系分析。
 
 七项采用统一R/I/A1/A2/E/B结构，补齐输入、适用条件、执行步骤、产出、停止条件和职责交接。验收范围为internal_coherence_only。
+
+## 最终验收
+
+m80七项核心Skill已通过内部逻辑验收，最终报告：`../../sources/m80-final-acceptance-2026-12-27.md`；交叉审计：`../../sources/m80-core-skill-cross-audit-2026-12-27.md`。第6章候选待核，原著来源范围限制保留。
