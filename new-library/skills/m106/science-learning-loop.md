@@ -1,7 +1,7 @@
 ---
 name: cangjie-m106-science-learning-loop
 description: |
-  当需要把检索、间隔、穿插、变式、细化、生成和校准组织成一个可持续学习流程时使用。该流程是本库对全书策略的综合，不是作者提出的“九步闭环”。
+  当需要把检索、间隔、穿插、变式、细化、生成、反思、助记和校准组织成一个可持续学习流程时使用。该流程是本库对全书策略的综合，不是作者提出的“九步闭环”。
 source_book: Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel, Make It Stick: The Science of Successful Learning (2014)
 source_chapters: Cross-chapter synthesis of Chapters 1–8
 source_coverage: publisher_toc_and_author_book_overview
@@ -12,7 +12,6 @@ claim_status: analyst_synthesis_not_author_named_method
 source_book_role: cross_chapter_operational_synthesis
 tags: [learning-workflow, retrieval, spacing, interleaving, reflection, calibration]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice, cangjie-m106-interleaving-practice, cangjie-m106-varied-practice, cangjie-m106-elaboration, cangjie-m106-generation-before-instruction, cangjie-m106-reflection-practice, cangjie-m106-mnemonic-cue-design, cangjie-m106-fluency-calibration]
-related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice, cangjie-m106-interleaving-practice, cangjie-m106-varied-practice, cangjie-m106-elaboration, cangjie-m106-generation-before-instruction, cangjie-m106-fluency-calibration]
 ---
 
 # 科学学习工作流：把有效策略组织成可复核循环
@@ -51,7 +50,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-practice,
 9. 比较预测与实际表现，校准掌握判断。
 10. 用延迟测验和新情境应用决定下一轮学习内容。
 
-完成标准：每一轮都有目标、练习安排、提取记录、反馈、校准和延迟复核。
+完成标准：每一轮都有目标、练习安排、提取记录、反馈、反思或校准记录，以及延迟复核。
 
 ## B — 边界
 
