@@ -247,3 +247,15 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 | noddings-education-for-care-and-life | 面向关怀与生活的教育课程审查 | 出版社简介/目录支持主题；执行步骤为本库操作化 |
 
 最终验收报告见 `sources/m78-final-acceptance-2026-12-27.md`；核心交叉审计见 `sources/m78-core-skill-cross-audit-2026-12-27.md`。
+
+
+## m79 — Nel Noddings, *The Challenge to Care in Schools: An Alternative Approach to Education*, Second Edition (2005)
+
+原著语言：英语。Teachers College Press，2005年第二版。印刷ISBN 978-0-8077-4609-7；电子ISBN 978-0-8077-7314-7；DOI 10.65528/9780807773147。中文对照为于天龙译《学会关心：教育的另一种模式》，教育科学出版社2011年第二版。目标文本不与1992年英语第一版或2003年中文译本混用。
+
+**当前状态：启动审计。** 官方前置材料、版权页CIP和12章目录已核对；第1、2章官方页面目前提示正文无访问权限，第2–12章连续正文未读取。source_coverage为bibliographic_and_partial_frontmatter。旧版7项Skill正在映射到正式章节；另依据12章目录扫描独立方法候选，数量不设上限。
+
+- 来源审计：`sources/m79-noddings-challenge-to-care-in-schools-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m79-legacy-candidate-audit-2026-12-27.md`
+- 候选扩展：`sources/m79-method-candidate-expansion-2026-12-27.md`
+- 职责交接：`sources/m79-skill-handoff-contracts-2026-12-27.md`
