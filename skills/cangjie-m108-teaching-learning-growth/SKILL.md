@@ -2,7 +2,7 @@
 name: cangjie-m108-teaching-learning-growth
 description: |
   当你发现"教了很多遍自己才真懂"，或想用输出倒逼自己与团队深化理解时使用。语言信号：「教是最好的学」「讲一遍才发现自己没懂」「为什么我讲完反而更清楚了」「怎么让教研组一起成长」。适用于备课与试讲、同伴教学、讲解式学习/费曼式输出（现代比较，不主张历史谱系）、复盘分享；不适用于把"相长"误当师生自动互学的场景。英文触发：teaching and learning grow together / learning by teaching / protégé effect / explain to learn / reflection through teaching.
-source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
+source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，成篇时间大致战国中期至西汉初期，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
 source_chapter: “虽有嘉肴，弗食，不知其旨”至“故曰教学相长也”段，并包括《说命》“学学半”引文；郑玄注与孔颖达疏。孔疏明确指出“但此礼本明教之长学”，须区分经文互长表述与注疏所强调的教对学的促进。
 tags: [teaching-learning-growth, learning-by-teaching, reflection, self-improvement, peer-teaching]
 related_skills: [cangjie-m108-five-step-reading-audit, cangjie-m108-shanyu-three-rules, cangjie-m108-yushi-sunmo, cangjie-m108-question-bell-rhythm]
