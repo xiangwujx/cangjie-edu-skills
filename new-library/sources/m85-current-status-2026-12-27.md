@@ -79,3 +79,17 @@ m85当前新库Skill文件共7项，其中3项既有Skill通过内部逻辑验�
 当前证据覆盖：author_preface_summary_plus_bibliographic_and_secondary_evidence。已建立候选Skill并完成内部设计审查；1981年章节连续正文未取得，1973年是否另有正式独立出版版本亦未确认，故状态为provisional_source_limited，不标记accepted。完整证据记录见m85-chapter10-tragedy-skill-evidence-2026-12-27.md。
 
 m85当前新库Skill文件共8项，其中3项既有Skill通过内部逻辑验收，5项为第2、6、8、9、10章来源受限候选；全书创建与最终交叉验收仍在进行中。
+
+## 第3章Skill创建进展（2026-12-27继续）
+
+新增合著候选：developmental-philosophic-aims-analysis.md。Kohlberg本人1984年回顾第一卷第三章时说明，他与Rochelle Mayer试图澄清教育目标制定中心理学理论与哲学伦理理论的关系，并阐述把认知发展心理学与自由主义伦理哲学结合起来的杜威式进步主义教育观。1972年Harvard Educational Review原始论文摘要确认其比较浪漫主义、文化传递和进步主义三种教育意识形态，并以认知发展心理学、互动主义认识论和哲学审查过的伦理学作为进步主义基础。
+
+当前证据覆盖：author_preface_summary_plus_publisher_abstract_and_bibliographic_evidence。已建立候选Skill并完成内部设计审查；1972年论文及1981年章节连续正文尚未取得，故状态为provisional_source_limited。作者归属保留Kohlberg与Rochelle Mayer共同署名。完整证据记录见m85-chapter3-developmental-philosophic-aims-evidence-2026-12-27.md。
+
+## 第7章Skill创建进展（2026-12-27继续）
+
+新增合著候选：capital-punishment-constitutional-moral-analysis.md。Kohlberg本人1984年回顾第一卷第七章时说明，他与Donald Elfenbein详细讨论死刑问题的哲学和心理学方面，并以不同发展阶段对死刑的接受或拒绝说明道德思维内容与结构的关系。1975年原始合著论文的PubMed/Wiley出版者资料确认20年纵向研究摘要，及作者将最高阶段道德推理与死刑不道德/违宪主张相联系的论证方向。
+
+当前证据覆盖：author_preface_summary_plus_original_article_metadata_and_abstract。已建立候选Skill并完成内部设计审查；1975年论文及1981年章节连续正文尚未取得，故状态为provisional_source_limited。作者归属保留Kohlberg与Donald Elfenbein共同署名。完整证据记录见m85-chapter7-capital-punishment-skill-evidence-2026-12-27.md。
+
+m85当前新库Skill文件共10项，其中3项既有Skill通过内部逻辑验收，7项为第2、3、6、7、8、9、10章来源受限候选；全书创建与最终交叉验收仍在进行中。
