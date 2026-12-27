@@ -3,7 +3,7 @@ name: cangjie-m159-speech-function-lens
 description: |
   当你听到一段话（孩子、会议、网络发言），想判断它到底是"说给自己听"还是"说给别人听"、想鉴别热闹讨论里有多少是真交流时使用。语言信号：「各说各话」「热闹但没交流」「这算讨论吗」「他是不是在自言自语」。适用于幼儿语言观察、会议复盘、亲子倾听、课堂讨论诊断；不适用于只需逐字记录或纯翻译的场合，也不把功能分类当成价值评判。英文触发：egocentric speech / socialized speech / collective monologue / functional classification of speech.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
+source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 原著锚点：第1章「The Functions of Language of Two Six-Year-Old Children」；第2章儿童自我中心思维；第4章儿童两种思维类型。功能分类表应以原著分类为准，解析者归并需另行标注。
 tags: [speech-function, egocentric, socialized, observation, diagnosis]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangjie-m159-clinical-probe, cangjie-m159-nine-step-listening-loop]
