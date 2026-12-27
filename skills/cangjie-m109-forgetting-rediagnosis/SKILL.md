@@ -2,8 +2,8 @@
 name: cangjie-m109-forgetting-rediagnosis
 description: |
   当学生或自己"学了又忘、背了还是混"，你想判断遗忘的真正机制再决定复习处方时使用。语言信号：「学了又忘」「背了还是记不住」「复习怎么安排」「为什么会混淆」。适用于复习计划设计、错题归因、个人知识库整理；不适用于程序性技能遗忘或痕迹衰退主导的简单记忆任务。英文触发：forgetting / obliterative subsumption / memory decay / interference / consolidation.
-source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
-source_chapter: 2.2「遗忘的同化理论」；3.1案例2「遗忘曲线的再解释」；4.2「模糊性同化（Obliterative Subsumption）与保持」；7.2核心短句4
+source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
+source_chapter: Chapter 3 “Meaningful Reception Learning and Retention” (pp.83–126), especially the assimilation process (pp.95–105), “Sources of Forgetting” (p.106), “Meaningful versus Rote Learning” (pp.107–109), and “Alternative Theories of Retention and Forgetting” (from p.110). The original discusses obliterative subsumption/assimilation alongside other forgetting mechanisms.
 tags: [forgetting, subsumption, retention, discriminability, review-strategy]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-advance-organizer, cangjie-m109-five-step-lesson-loop]
 ---
