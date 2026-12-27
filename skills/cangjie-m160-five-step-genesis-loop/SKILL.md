@@ -3,7 +3,7 @@ name: cangjie-m160-five-step-genesis-loop
 description: |
   当你面对一个学习/教学/认知改造任务，想要一套从分类到有效性追认的端到端闭环——把学习从"信息搬运"改写为"结构改造"时使用。语言信号：「怎么才算真学会」「从零设计学习流程」「完整的建构步骤」「学完怎么验收」。适用于课程设计、深度学习规划、教学设计与自我学习验收；不适用于纯流程执行或只需现成结论的场合。英文触发：genetic learning loop / constructivism steps / structure transformation / learning validation.
 source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 4.4「五步可复用流程（本书专属思维解题闭环）」；3.5递进式闭环逻辑链条；7.4落地清单；第9节终极总括
+source_chapter: 原著锚点：四场Woodbridge讲座整体。五步生成闭环由解析者整合知识类型、认知结构、平衡化与有效性讨论而成，不是原著目录或Piaget正式流程。
 tags: [workflow, constructivism, genesis, validation, learning-design]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governance, cangjie-m160-conflict-design, cangjie-m160-genetic-audit]
 ---
@@ -45,8 +45,8 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governanc
 ### 案例 2：守恒概念作为闭环的实证（4.4 / 第9节）
 - **问题**：守恒概念为何需七八年才建成？
 - **方法论的使用**：跨越多个冲突—重建—收敛，逐步达成可逆性与守恒。
-- **结论**：逻辑的终点是发生的沉淀，有效性搭在冲突之上。
-- **结果**：解释灌输教学的结构性失败——未到时序的概念无法灌输，只能等待或搭建冲突情境。
+- **结论**：认知结构变化可从发生过程理解，但有效性仍需逻辑与经验检验；冲突不是知识有效性的基础。
+- **结果**：提示教学者关注学习者已有结构与理解准备；不把所有教学解释成灌输失败，也不主张只能等待或制造冲突。
 
 ---
 
