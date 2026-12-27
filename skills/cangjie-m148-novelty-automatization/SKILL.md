@@ -3,7 +3,7 @@ name: cangjie-m148-novelty-automatization
 description: |
   当你在教学或带人时纠结"该给多少支架"，或发现专家在新任务上反而僵化、新手面对全新任务无从下手时使用。语言信号：「太新了教不会」「他熟了就不用管了」「专家反而转不过弯」「支架什么时候撤」。适用于课堂教学分层、培训设计、专长培养、任务难度调节；不适用于把"难度越大越聪明"当口号，也不把自动化当成教学的唯一终点。英文触发：novelty automatization continuum / scaffolding fading / expertise reversal / novice expert / overlearning.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第3章经验（新异与自动化）；第10章天才、迟钝、专家—新手；第三节「模型三：新异—自动化连续体」与迁移五；第七节与斯威勒对读
+source_chapter: 原著锚点：第3章「Experience and Intelligence」；第10章相关讨论。解析材料锚点：第三节新异—自动化连续体模型及迁移示例。
 tags: [novelty, automatization, scaffolding, expertise, instruction]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-demo, cangjie-m148-competing-models, cangjie-m148-three-strategies]
 ---
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：按新异度调节课堂支架（第三节 迁移五，分析者重建）
 - **问题**：同一任务对不同熟练度的学生效果不同，统一教法难以兼顾。
@@ -97,14 +99,14 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-
 - 把"难度越大越聪明"当目标，刻意制造全新任务。
 - 学习困难来自动机或情绪而非熟悉度时。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把新异度当能力标签，认为"难度越大越聪明"。
 - 把原著的两个重要观察点误写成“中间段最显智力”。
 - 将自动化可能带来的僵化风险作为斯腾伯格原著的直接结论；若讨论专家僵化，应另引专长逆转、认知固着等研究。
 - 支架不随熟练度撤除，或撤除后不加变式导致专长逆转。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 新异与自动化是否为同一连续体两端存疑（第七节 J5 反诘）。
 - 解析者未逐页通读原书，页码标【待核实】，实验章节细节有限。
