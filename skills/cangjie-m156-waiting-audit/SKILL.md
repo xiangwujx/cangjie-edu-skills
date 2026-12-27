@@ -2,7 +2,8 @@
 name: cangjie-m156-waiting-audit
 description: |
   当你想弄清一个课堂/会议/流程里"有多少时间是在等待、被打断"，或想诊断低效与疲惫的时间根源时使用。语言信号：「时间都花哪了」「一直在等」「打断太多」「等待有没有意义」。适用于课堂时间分析、会议效率诊断、儿童时间审计、流程优化；不适用于需考察内容质量而非时间结构的场景。英文触发：waiting audit / time structure / classroom time / interruption / delayed learning.
-source_book: 《课堂生活》 菲利普·W·杰克逊
+source_book: 《课堂生活》 Philip W. Jackson
+source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 时间结构章【推断】；F1人群框架③等待是常态；6.核心论点3；8.认知迁移体系·模型2等待审计；8.应用③家长应用
 tags: [waiting-audit, time-structure, interruption, classroom-time, patience]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-classroom-observation-five-steps, cangjie-m156-praise-economy]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 # 等待审计：把"等待"当作可分析的时间结构
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「学生的大量时间在等待中度过。」【转述·推断，时间结构章·通行表述】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
 ### 案例 1：课堂时间的时间表分析（4.核心概念表·时间章【推断】）
 - **问题**：一节课的时间究竟如何分配？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 - 无法进行基本观察或记录的场景。
 - 把等待一律视为恶，忽略节奏学习。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 误把"课堂时间都在有效学习"——等待是常态。
 - 误把等待全当浪费——等待中也在学习节奏与耐心。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 基于小学课堂的时间观察，年级与文化单一。
 - 数字时代的注意力竞争改写等待性质，未预见。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（时间结构章【推断】、F1③、6.论点3、8.模型2与应用③多处佐证）／V2 ✓（可外推到会议诊断、家庭教育、流程优化等书中明说的迁移场景）／V3 ✓（"等待是课堂常态且非全恶"为反直觉判断）
-- **来源文件**：菲利普·W·杰克逊《课堂生活》@.md
+- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
 - **蒸馏时间**：2026-12-18
