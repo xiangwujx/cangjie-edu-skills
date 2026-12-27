@@ -1,14 +1,14 @@
 ---
 name: cangjie-m109-meaning-form-matrix
 description: |
-  当团队陷入"讲授还是探究""模仿还是原创""集权还是授权"这类形式之争，你想把争论拉回"是否有意义"这一性质问题时使用。语言信号：「讲授好还是探究好」「形式重要还是实质重要」「是不是机械学习」「怎么终结这场争论」。适用于教研争论裁决、学习方法选择、管理路线辨析；不适用于与形式/性质无关的其他维度争论。英文触发：meaningful vs rote / reception vs discovery / orthogonal matrix / form versus substance.
+  当团队陷入"讲授还是探究""模仿还是原创""集权还是授权"这类形式之争，你想把争论拉回"是否有意义"这一性质问题时使用。语言信号：「讲授好还是探究好」「形式重要还是实质重要」「是不是机械学习」「怎么澄清形式与性质的混淆」。适用于教研争论裁决、学习方法选择、管理路线辨析；不适用于与形式/性质无关的其他维度争论。英文触发：meaningful vs rote / reception vs discovery / orthogonal matrix / form versus substance.
 source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
 source_chapter: Chapter 1 “The Role and Scope of Educational Psychology” (pp.1–36), “Types of Learning” (p.20); Chapters 2–3 (pp.37–126) for meaningful versus rote and reception learning; Chapter 14 “Learning by Discovery” (pp.457–504) for the discovery-learning dimension. The 2×2 matrix is a modern display of two distinctions present in the original.
 tags: [matrix, orthogonality, meaningful-learning, debate-triage, conceptual-tool]
 related_skills: [cangjie-m109-assimilation-typing, cangjie-m109-anchor-diagnosis, cangjie-m109-five-step-lesson-loop]
 ---
 
-# 形式与性质正交矩阵：一个矩阵终结一类争论
+# 形式与性质正交矩阵：澄清一类争论
 
 ## R — 来源锚点与版本状态 (Reading)
 
