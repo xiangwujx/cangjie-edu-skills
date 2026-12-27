@@ -3,6 +3,8 @@ name: cangjie-m116-course-analysis-five-step
 description: |
   当你拿到一份课程文件/课改方案/培训设计，想用一套完整流程系统分析它、而不只看某一环节时使用。语言信号：「怎么系统分析一份课程方案」「从哪几个维度审」「这个教改方案靠不靠谱」「有没有一套分析框架」。适用于课程文件审查、教改评估、方案评审全流程；不适用于只需单点判断的场合，也不把流程当僵化清单。英文触发：curriculum analysis procedure / five-step framework / program review / curriculum evaluation framework.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
+source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
+source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
 source_chapter: 5.问题与操作化·五步可复用流程；8.认知迁移体系·实操方法论①课程分析②教改评估；2.总纲（三支柱与编制链）；12.终极一句话总括
 tags: [analysis-framework, curriculum, five-step, program-review, workflow]
 related_skills: [cangjie-m116-definition-awareness, cangjie-m116-three-foundation-audit, cangjie-m116-alignment-chain]
