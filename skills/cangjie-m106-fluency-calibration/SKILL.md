@@ -3,7 +3,7 @@ name: cangjie-m106-fluency-calibration
 description: |
   当你"感觉学会了但一考就崩"、想判断自己或学生到底掌握没有，或需要清算"以为会了其实不会"的清单时使用。语言信号：「我觉得我懂了」「看书都看懂了考试不会」「高估了自己」「怎么判断学没学会」「熟悉感骗了我」。适用于自查掌握程度、元认知训练、教学评估设计、培训效果检验；不适用于有客观即时反馈的场景或纯技能操作流程。英文触发：metacognition / calibration / fluency illusion / illusion of competence / know what you know.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）
-source_chapter: 4.2「元认知与校准（Metacognition & Calibration）」；第5章「打造适合自己的心智模型」；9.1「流畅性警戒器」「校准复盘制」；8.1「理论局限·元认知不可靠」
+source_chapter: 第5章 “Avoid Illusions of Knowing”（pp.102–130）。解析稿内部定位：4.2元认知与校准、9.1流畅性警戒器与校准复盘制等。
 tags: [metacognition, calibration, fluency-illusion, self-assessment, feedback]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficulties, cangjie-m106-science-learning-loop, cangjie-m106-elaboration-generation]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 
 ## I — 方法论骨架 (Interpretation)
 
-流畅性校准直指学习中最顽固的错觉：读起来顺≠学会了。元认知（对自己学习状态的感知）系统性地不可靠——重读带来的熟悉感让人高估掌握程度。熟悉感是记忆最擅长伪造的货币。
+流畅性校准直指学习中最顽固的错觉：读起来顺≠学会了。学习者对掌握程度的判断容易受熟悉感、加工流畅性和近期提取成功影响，因而在一些条件下出现系统偏差；不能据此说元认知判断一概不可靠。熟悉感是记忆最擅长伪造的货币。
 
 机制是"用实绩替代感觉"：以低风险、频繁自测的提取实绩作为"学会了"的判据，而非阅读的流畅快感。配套两个工具——"流畅性警戒器"（读起来顺时拉响警报）和"校准复盘制"（定期清算"以为会了其实不会"的清单）。
 
@@ -38,7 +38,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 
 ### 案例 1：立即测试与延迟回忆：39%对28%的差距（1.2、4.2、7.2）
 - **问题**：阅读后的感觉能否作为掌握判据？
-- **方法论的使用**：用自测实绩替代感觉——一周后的回忆率为：立即测试组39%，未立即测试组28%；立即测试组初测为53%，暴露"熟悉≠掌握"。
+- **方法论的使用**：书中报告立即测试组初测回忆53%、一周后39%，未立即测试组一周后28%。这项研究直接支持测试改善延迟回忆；它本身不能单独证明重读造成流畅性错觉。此处仅将其作为“用客观提取表现补充主观判断”的例证。
 - **结论**：熟悉感可能高估掌握程度，需用独立提取与反馈校准。
 - **结果**：测试效应同时成为学习工具与校准工具（4.2检索练习、7.1论点五）。
 
@@ -94,7 +94,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficu
 
 ### 不要在以下情况使用此 skill
 
-- 有客观即时反馈的场景——反馈已自动完成校准。
+- 任务已有可靠、完整且可解释的客观反馈，且无需汇总多次表现或预测偏差时；如需比较主观预测与实际表现，仍可使用本工具。
 - 纯技能操作流程（如软件点击）——无可竞争的理解状态。
 - 时间极紧、只需一次性告知的场合。
 
