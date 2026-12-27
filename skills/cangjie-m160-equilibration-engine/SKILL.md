@@ -2,7 +2,7 @@
 name: cangjie-m160-equilibration-engine
 description: |
   当你想理解一个系统/信念/团队为何停滞或升级、需要诊断"是什么在推动变化"、或想解释"平静其实是停滞"时使用。语言信号：「为什么一直没进步」「舒服区待久了」「矛盾反而带来了突破」「系统怎么进化的」。适用于个人成长诊断、组织变革分析、学习瓶颈分析、系统思维；不适用于只需静态快照或需立即止损的危机处置。英文触发：equilibration / assimilation accommodation / cognitive conflict / disequilibrium / self-regulation.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座中关于认知结构、同化/顺应与知识形成的讨论；具体讲座映射和页码待原文复核。解析文本3.3、5.2为内部锚点。
 tags: [equilibration, system-change, cognitive-conflict, diagnosis, self-regulation]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, cangjie-m160-genetic-audit, cangjie-m160-five-step-genesis-loop]
