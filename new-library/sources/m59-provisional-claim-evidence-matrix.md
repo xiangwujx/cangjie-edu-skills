@@ -152,3 +152,5 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 ## 第19章两种E3清单的用途区分（待原文核验）
 
 官方书目介绍区分e3 Course Critique Checklist（用于评价既有教学产品）与e3 ID Checklist（配套Pebble设计模型、指导设计与开发新教学产品）。前者由 `e3-course-critique-audit` 暂时承担；后者待第19章正文核验是否构成独立检查程序或Pebble设计Skill的验收子程序。当前没有清单正文，不补写条目、评分或验收规则。
+
+
