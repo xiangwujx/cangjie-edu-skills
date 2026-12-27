@@ -40,3 +40,13 @@
 ## 后续必须补齐
 
 取得2012年目标版第2–22章正文后，逐章新增证据行/页码，比较作者早期文本与2012版的变化；新增、拆分、合并或删除候选Skill均须留下证据理由。尤其核验第12、13、17、18、19、20、21、22章，目前作者其他公开文本无法完整替代这些章节。只有完整章节证据矩阵、14项及新增候选Skill定稿、索引一致性和最终验收记录全部完成后，m59才可标记为完成。
+
+
+## Chapter 2片段引出的待核验候选（不计入14项）
+
+iBook项目展示的目录截图显示Chapter 2包含“First Principles of Instruction and Levels of Instructional Strategy”“Evaluating Complex Problem Solving”和“Demonstration Course – First Aid”；印刷p.39还出现GUIDANCE及“guidance corollary”。因此需在取得连续正文后核验：
+1. 教学策略层级及其适用条件；
+2. 复杂问题解决表现评价（可能与现有复杂任务表现分级评估Skill重复或需要改写）；
+3. 示范中的注意聚焦指导及指导推论。
+
+目前只有目录和两个间断页面片段，不能判断其独立性；暂不新增正式Skill。
