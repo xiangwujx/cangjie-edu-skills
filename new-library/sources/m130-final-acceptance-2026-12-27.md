@@ -11,6 +11,7 @@ Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*，Cambridge University
 - 原著八章结构已由Cambridge Core核对。
 - Chapter 3有略作修改的公开章节摘录；Chapter 2和Chapter 4–8有章节摘要或有限预览。
 - 原著完整连续正文未取得，状态为provisional_source_limited。
+- 静态检查：14项均具备R、I、A1、A2、E、B六段结构和quality_checks；related_skills无断链。
 - 原著后半部课程规划、概念图评价、Vee评价、访谈和教育研究已纳入新库。
 
 ## 三、主要纠错
