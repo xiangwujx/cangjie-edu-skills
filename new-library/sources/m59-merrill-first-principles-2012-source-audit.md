@@ -64,10 +64,10 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 
 1. Merrill, M. D. (2002). “First Principles of Instruction.” *Educational Technology Research and Development*, 50(3), 43–59. 作者网站公开17页PDF。覆盖五项原则、四阶段循环、推论、演示与应用的内容匹配、反馈、指导逐步撤除、变式任务、整合与迁移。
 2. Merrill, M. D. (2002). “A Pebble-in-the-Pond Model for Instructional Design.” *Performance Improvement*, 41(7), 39–44. 作者网站公开6页PDF。覆盖以整体任务为起点、任务递进、成分知识/技能、教学策略、界面设计的扩展涟漪。
-3. Merrill, M. D. (2007). “A Task-Centered Instructional Strategy.” *Journal of Research on Technology in Education*, 40(1), 5–22. Published-version pagination verified against the journal PDF. 作者网站公开18页PDF。覆盖真实任务规格、任务序列、成分分析、知识对象、信息与实例表征、tell/show/ask/do策略。
+3. Merrill, M. D. (2007). “A Task-Centered Instructional Strategy.” *Journal of Research on Technology in Education*, 40(1), 5–22. Published-version pagination verified against the journal PDF. 已取得公开期刊PDF（正式刊页码5–22）。覆盖真实任务规格、任务序列、成分分析、知识对象、信息与实例表征、tell/show/ask/do策略。
 4. Merrill, M. D., & Gilbert, C. G. (2008). “Effective Peer Interaction in a Problem-centered Instructional Strategy.” *Distance Education*, 29(2), 199–207. 作者网站公开11页PDF。覆盖以任务序列组织同伴协作、结构化同伴互动与评价。
 5. Merrill, M. D. (2009). “Finding e3 (Effective, Efficient and Engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 作者网站公开17页PDF。覆盖课程评价表、教学事件摘要、演示/应用质量量规、组件技能分析、同伴互动及多媒体原则。
-6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
+6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
 
 这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
 
