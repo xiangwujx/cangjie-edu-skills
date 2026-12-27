@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_structure_and_claim_boundary_only
 claim_status: author_textual_topics_plus_analyst_synthesis_and_literature_review
 tags: [shi-liangfang, curriculum-theory, curriculum-design, curriculum-research]
-related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-analysis-coordinator]
+related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-analysis-coordinator, cangjie-m116-curriculum-chain-consistency-audit]
 ---
 
 # 课程定义辨析：先明确讨论对象再选择分析视角
@@ -36,11 +36,11 @@ related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-de
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 收集参与者对“课程”的实际用法。
-2. 2. 区分其关注的是学科内容、学习经验、计划安排还是目标结果。
-3. 3. 检查不同定义带来的分析重点和盲区。
-4. 4. 选择最适合当前问题的定义，必要时并用多个视角。
-5. 5. 明确该定义的适用边界。
+1. 收集参与者对“课程”的实际用法。
+2. 区分其关注的是学科内容、学习经验、计划安排还是目标结果。
+3. 检查不同定义带来的分析重点和盲区。
+4. 选择最适合当前问题的定义，必要时并用多个视角。
+5. 明确该定义的适用边界。
 
 **完成标准：** 能指出所用课程理论视角、证据来源、关键判断及其适用边界。
 
