@@ -2,8 +2,8 @@
 name: cangjie-m112-roadblock-scan
 description: |
   当你想搞清楚"为什么我一开口对方就闭嘴"、怀疑自己的好心话在帮倒忙，想扫描并替换日常沟通里的坏习惯话术时使用。语言信号：「我一说他就沉默」「我明明是为他好」「怎么越聊越僵」。适用于亲子、夫妻、职场、客服等倾听前自检；不适用于对方明确要方案/建议的场景，也不要把清单当僵化禁令。英文触发：communication roadblocks / listening blocks / why they stop talking / helping that hurts / good intentions bad results.
-source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
-source_chapter: 二.2理论革新·十二种沟通绊脚石；四.2核心概念精释◆十二种沟通绊脚石；六 第二步清障；一.2立论二
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised edition (Harmony, 2000, ISBN 9780609806937, 384 pp.). Foundational first edition: P.E.T., Parent Effectiveness Training: The Tested New Way to Raise Responsible Children (P.H. Wyden, 1970, 338 pp.). The 2015 Chinese edition《P.E.T.父母效能训练：让亲子沟通如此高效而简单》（琼林译，中国发展出版社，ISBN 9787517703822）has a 16-chapter contents list matching the 2000 revision; its copyright-page base edition is not independently inspected. The 2019 50th Anniversary edition is a later separate revision. The 12 Communication Roadblocks are presented in the P.E.T. communication/listening material and summarized in the 2000 edition’s Appendix; later GTI training materials use the list as a core course tool.
+source_chapter: 2000 revised edition, Chapter 3 “How to Listen So Kids Will Talk to You: The Language of Acceptance” (pp.36–70); Chapter 4 “Putting Your Active Listening Skill to Work” (pp.71–105); Appendix (pp.332–356), which contains the communication-roadblock material. The 12-item scan is a diagnostic use of the book’s list, not a separate author chapter.
 tags: [roadblocks, self-check, listening, communication, habit]
 related_skills: [cangjie-m112-active-listening, cangjie-m112-behavior-window, cangjie-m112-i-message]
 ---
