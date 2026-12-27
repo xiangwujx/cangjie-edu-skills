@@ -1206,3 +1206,42 @@ Merrill 2009年作者原始论文 *Finding e3 Instruction* 的“Principles for 
 Wiley出版社当前公开页面仍只列出目录、索引和Chapter 1 PDF/摘录入口；教师配套站列出各章“Heuristic Procedures”，但章节资源需要教师登录，已实际打开第12、18、19、20、21章页面，显示“Password Protected Assets”。Google Books目录页虽然有“Selected pages”和“Common terms and phrases”，但尝试打开目录页和“Design a Problem Prototype”选页时，页面端均返回不可访问错误，无法取得正文文本。
 
 因此，当前直接可读范围没有变化：第1章印刷pp.5–18完整公开摘录；第2章印刷p.39、p.50两个间断作者内容片段；第3–22章连续正文未取得。现阶段不存在可合法公开读取的2012年目标书全文路径。后续仍可继续核验作者公开原始论文、公开研究与索引线索，但它们只能作为独立交叉证据，不能提升2012目标书正文覆盖率。
+
+
+## 4BA. 第21章研究证据补充：同行评审研究与随机分组探索研究
+
+本轮继续检索第21章相关研究，找到两类此前未充分区分的材料。它们可作为2012年第21章的外部证据线索，但不能替代第21章原文，也不能推断该章完整研究清单。
+
+### 1. Frick et al. (2010)：同行评审观察性研究
+Frick, T. W., Chadha, R., Watson, C., & Zlatkovska, E. (2010). *Improving course evaluations to improve instruction and complex learning in higher education*. Educational Technology Research and Development, 58, 115–136. DOI: 10.1007/s11423-009-9131-z。
+
+- 研究对象：464名学生、12门课程、8名教师，跨多个学科；学生填写TALQ，教师在课程结束后独立评价学生对课程目标的掌握程度。
+- TALQ包含五项First Principles学生评价量表、Academic Learning Time (ALT)、学习进步、满意度和课程/教师总体评价。
+- 结果：学生报告课程实施了First Principles且报告较高ALT时，教师将其评为高水平掌握者的可能性更高；作者报告约5.2倍的高掌握概率比，并发现低掌握概率差异。
+- 研究限制：这是观察性课程评价研究，依赖学生对教学原则实施情况的自评；教师掌握评价是课程结束后的独立评分，但没有随机分派课程教学原则，也没有控制所有潜在混杂变量。它显示变量之间的关联，不足以证明五项原则整体的独立因果效应。
+- 作者在论文中明确指出，此前相关实证研究数量仍然较少；论文结论使用“与理论预测一致”的表述，不能改写为因果验证。
+
+### 2. Gardner (2011)：随机分组的探索性博士论文
+Gardner, J. L. (2011). *Testing the Efficacy of Merrill’s First Principles of Instruction in Improving Student Performance in Introductory Biology Courses*. PhD dissertation, Utah State University。
+
+- 研究对象：40名大学生，随机分配到First Principles模块或传统网络模块；两组使用时间约相同。
+- First Principles模块采用整体问题递进、示范和应用活动；对照模块以信息呈现和有限示例为主。
+- 结果：实验组问题解决前后测有显著提升，但组间问题解决增益差异未达到统计显著（p=.125）；控制前测后的组间后测差异也未显著（p=.309）。记忆和理解指标的组间差异同样未显著。
+- 作者将研究明确定位为探索性研究，并承认样本量较小、统计功效有限、延迟测验结果不稳定等限制。
+- 研究设计包含随机分组，但不能仅凭组内前后测显著就宣称实验模块优于对照模块。
+
+### 3. 对2019年外部评论的修正
+Thomas H. (2019)曾对2012年第21章所呈现的研究证据作出批判性摘要，称该章涉及的作者及学生研究证据有限，且相关研究未在同行评审期刊发表。现在找到Frick et al. (2010)这一同行评审论文，证明First Principles相关研究领域确有同行评审的实证关联研究。因此，不能把外部评论扩大解释为“First Principles没有同行评审实证研究”。更准确的说法是：同行评审研究提供了观察性关联证据；随机分组探索研究样本较小且组间主要结果未显著；这些证据尚不足以证明五项原则整体的因果效应。该修正不改变第21章原文未取得的事实。
+
+### 4. 证据归类
+- Frick et al. 2010：同行评审观察性关联研究，TALQ测量工具开发/应用研究，不是Merrill原创量表。
+- Gardner 2011：随机分组探索性博士论文，非同行评审期刊论文；组内变化与组间差异必须分开报告。
+- Mendenhall 2012：设计者在真实项目中的实施案例/博士论文，主要回答原则在项目约束下如何被使用，不等同于学习成效因果检验。
+- 课程设计应用案例：可说明可行性和实现方式，不能独立证明原则有效。
+- Merrill 2012第21章：正文仍未取得；以上资料不构成该章的完整研究清单或作者结论。
+
+来源：
+- Frick et al. 2010全文：https://tedfrick.me/etrd/ETRD2010ImprovingCourseEvaluations.pdf
+- Gardner 2011论文：https://digitalcommons.usu.edu/etd/885/
+- Mendenhall 2012，ERIC ED552254：https://eric.ed.gov/?id=ED552254
+- Thomas H. 2019外部评论：https://mybrainisopen.net/research-evidence-and-use
