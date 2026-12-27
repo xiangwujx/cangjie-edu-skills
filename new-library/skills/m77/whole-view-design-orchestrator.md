@@ -2,8 +2,8 @@
 id: illeris2007-whole-view-design-orchestrator
 name: 全视角学习设计综合协调器
 skill_type: orchestration
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
 ---
 # R — Role
