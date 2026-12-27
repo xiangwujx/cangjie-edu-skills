@@ -3,12 +3,13 @@ id: merrill-structured-peer-interaction
 title: 围绕任务序列的结构化同伴互动
 domain: education
 source_book: m59
-source_chapters: []
+source_chapters: [1]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71 (general collaboration implementation dimension only)."
+  - "Merrill 2012, Chapter 1, printed pp.15–16 (guided learner interaction boundary)."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
@@ -45,7 +46,7 @@ quality_checks:
 产出：分阶段同伴互动设计表、案例/问题材料、评价量规、修订前后作品及表现证据。
 # B — Boundaries
 
-原著明示：Merrill与Gilbert 2008将同伴互动安排在真实任务递进中，区分激活阶段的经验分享、示范阶段的讨论/同伴示范、应用阶段的协作解决问题、整合阶段的同伴批评与问题扩展。Merrill 2007b明确指出协作可以使用，但不是任务中心策略的核心或必需条件；因此本Skill是可选增强策略。Merrill 2007a综合稿仅将协作列为实施检查维度，未提供上述四阶段的同伴互动程序。操作化扩展：把四阶段要求转化为分阶段设计表和前后表现检查。
+原著明示：2012年第一章指出，学习者互动只有在受到引导并强化有效教学策略时才可能促进学习（印刷pp.15–16）；Merrill与Gilbert 2008进一步将同伴互动安排在真实任务递进中，区分激活阶段的经验分享、示范阶段的讨论/同伴示范、应用阶段的协作解决问题、整合阶段的同伴批评与问题扩展。Merrill 2007b明确指出协作可以使用，但不是任务中心策略的核心或必需条件；因此本Skill是可选增强策略。Merrill 2007a综合稿仅将协作列为实施检查维度，未提供上述四阶段的同伴互动程序。操作化扩展：把四阶段要求转化为分阶段设计表和前后表现检查。
 边界：同伴互动并非每种学习任务的必要条件，也不能取代教师示范、反馈和指导；对新手应提供更明确结构。
 
 ## 原著依据与证据边界
