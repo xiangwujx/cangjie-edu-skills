@@ -4,7 +4,8 @@
 
 ## 当前重建进度
 
-- 当前书目：m58 — Jerome S. Bruner, *The Process of Education*（1960）
+- 已完成：m58 — Jerome S. Bruner, *The Process of Education*（1960）
+- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）；原著第1章可读，已建立11项工作稿，尚未验收。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
@@ -14,11 +15,13 @@
 ## 目录
 
 - sources/m58-final-acceptance.md：m58《教育过程》最终验收记录
+- sources/m59-merrill-first-principles-2012-source-audit.md：m59原著来源范围与覆盖审计
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
 - sources/：原著版本、来源、可得范围、章节证据、Skill证据矩阵与最终验收报告
 - skills/m58/：从《教育过程》蒸馏的新 Skills（当前28条候选）
+- skills/m59/：梅里尔《首要教学原理》工作稿（11项，待完整原著覆盖后复核）
 
 ## 单本完成标准
 
