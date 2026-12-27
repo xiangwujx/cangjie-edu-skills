@@ -2,9 +2,11 @@
 
 ## 一、目标文本
 
-Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Motivation*，G. P. Putnam's Sons，1995年英语原著。
+Edward L. Deci with Richard Flaste, *Why We Do What We Do: The Dynamics of Personal Autonomy*，G. P. Putnam's Sons，1995年英语原著。
 
 ## 二、来源状态
+
+题名已区分：1995年Putnam初版副标题为“The Dynamics of Personal Autonomy”；1996年Penguin平装版副标题为“Understanding Self-Motivation”。
 
 英文书目和13章目录已核；Google Books/Open Library可见有限预览；未取得完整英语正文。状态为provisional_source_limited。
 
