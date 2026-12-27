@@ -2,9 +2,9 @@
 name: cangjie-m85-reversibility-test
 description: |
   当你要检验一条规则、一个决定或一项主张是否真的"公平/正义"，而不只是听起来冠冕堂皇时，用立场互换的程序做一次可逆性检验。语言信号：「这公平吗」「换个位置你同意吗」「凭什么对你例外」「justice 怎么论证」。适用于规则制定、政策评估、伦理审查、契约设计、日常争议裁决；不适用于需要照顾关怀与具体关系的情境（可逆性偏冷峻），也不把形式正义当道德全部。英文触发：reversibility test / role reversal / veil of ignorance / procedural justice / golden rule.
-source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
+source_book: Lawrence Kohlberg, “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment” (1978); reprinted in *The Philosophy of Moral Development* (1981), ch. 5, pp. 190–226; Chinese translation: 《道德教育的哲学》(2000).
 source_chapter: 原著第5章 “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment”；解析稿自设章节编号不作为原著章节依据
-source_status: 章节标题与目录锚点已核实；可逆性转为通用规则审查属于蒸馏者操作化，尚需全文逐段核对。
+source_status: 1978年论文原始发表信息、1981年卷一重印章节目录与页码已核实；可逆性转为通用规则审查属于蒸馏者操作化，尚需全文逐段核对。
 tags: [reversibility, justice, role-reversal, rawls, procedural-fairness]
 related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
