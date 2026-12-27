@@ -1,7 +1,8 @@
-# m123 — Edward L. Deci with Richard Flaste, *Why We Do What We Do* (1995)
+# m123 — Edward L. Deci with Richard Flaste, *Why We Do What We Do: The Dynamics of Personal Autonomy* (1995)
 
 - 原著语言：英语。
 - 目标版本：G. P. Putnam's Sons，1995年，13章。
+- 版本题名：1996年Penguin平装版副标题为“Understanding Self-Motivation”，不与1995年初版题名混用。
 - 原文范围：英文书目和目录已核；Google Books/Open Library有限预览可读；未取得完整英语正文。
 - 当前状态：provisional_source_limited；8项Skill在可得材料范围内重建。
 - 重要纠错：六类人生愿望来自Kasser/Ryan后续研究；完整调节连续体和三需要模型需参照更广SDT文献；1999年元分析晚于原书。
