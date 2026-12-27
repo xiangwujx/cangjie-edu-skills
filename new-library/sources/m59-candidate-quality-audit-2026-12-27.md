@@ -891,4 +891,4 @@ Frick et al. (2010)研究为观察性关联证据，不构成First Principles单
 
 ## 2026-12-27续审：整体任务四层表现结构复核通过
 
-复核Merrill 2002年ETR&D论文p.45，确认作者明确把完整任务学习区分为四个表现层级：problem、task、operation、action，并要求教学覆盖这四个层级。因此 `problem-centered-whole-task-design.md` 中“问题层—任务层—操作层—动作层”的分解不是候选Skill自行发明的四层模型，来源映射准确，无需修订。该四层结构属于2002年作者论文，不能自动归入2012目标书第1章，除非目标书正文直接确认。
+复核Merrill 2002年ETR&D论文p.46，确认作者明确把完整任务学习区分为四个表现层级：problem、task、operation、action，并要求教学覆盖这四个层级。因此 `problem-centered-whole-task-design.md` 中“问题层—任务层—操作层—动作层”的分解不是候选Skill自行发明的四层模型，来源映射准确，无需修订。该四层结构属于2002年作者论文，不能自动归入2012目标书第1章，除非目标书正文直接确认。
