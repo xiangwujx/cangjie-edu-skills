@@ -789,3 +789,11 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 研究报告：学生同时认可First Principles实施且认可较高ALT时，教师独立评为高掌握的可能性约为两者均不被认可时的5倍，低掌握可能性约低26倍。此为观察性研究与关联结果，不能据此作因果推断，也不能证明单独实施First Principles的因果效应。
 
 必须区分四类评价对象：①学习者对课程目标的掌握/表现评价；②学生对课程教学质量的TALQ体验评价；③设计阶段对功能原型的形成性评价和修订；④现有课程的E3诊断。Google Books将“Teaching and Learning Quality Scales”列为目标书内部检索词，但目前无法确定其所在章节和具体上下文；第18章“Design Assessment and Evaluation”正文仍未取得。因此不得将TALQ直接视为第18章原文方法，也不得与第10章课程诊断或第12/17章原型评价混并。详见原著来源审计新增TALQ段落。
+
+
+## 64. 本轮仓库提交索引（2026-12-27）
+
+- Google Books内部标题线索及Merrill 2009作者章节交叉核验：原著来源审计提交 `01c4a13edd9702192230a0007496e555e877ebc4`；进度记录提交 `4628483bd34a4bb5455ee07e931f70a2da539ceb`。
+- Frick et al. (2010) TALQ测量设计、结果与评价对象边界：原著来源审计提交 `89412abf57fbc8a522bbd38579f96fce34cebb8a`；候选质量审计提交 `b49942ade529120e6a203834f7dccdaf467bc160`；进度记录提交 `5de55d7000e7f53e274b11e111672115ee1b979c`。
+
+上述提交均只补充来源证据、章节定位和验收边界，没有改变2012原著正文覆盖状态；15项候选继续draft。
