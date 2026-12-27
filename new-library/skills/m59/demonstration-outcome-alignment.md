@@ -3,13 +3,14 @@ id: merrill-demonstration-outcome-alignment
 title: 演示形式与学习结果类型匹配
 domain: education
 source_book: m59
-source_chapters: [1]
+source_chapters: [1, 2]
 status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.9–11."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial guidance passage)."
   - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
@@ -30,7 +31,7 @@ quality_checks:
 - information-about通常以准确陈述和回忆为主；只有当学习者需要识别具体实体时，才补充相应实例表征。
 - parts-of需要在整体情境中示范部件名称、描述和位置；kinds-of需要定义、正例、反例和关键属性；how-to需要完整程序与操作示范；what-happens需要过程、条件、事件变化和结果的可视化表征。
 - 行为表现用可观察的行为示范或角色建模。
-- 指导学习者注意关键属性，比较多种表征，并把新信息与已激活的组织结构联系起来。
+- 指导学习者注意关键属性，比较多种表征，并把新信息与已激活的组织结构联系起来。2012年第二章p.39的作者提供片段指出，指导可帮助学习者理解一般信息与具体应用的关系，并将其联系到先前获得的技能或知识结构。
 - 检查演示是否真正呈现目标表现，不能用口头解释替代必要的操作、实例或过程展示。
 # A1 — Inputs
 
@@ -55,7 +56,7 @@ quality_checks:
 产出：目标—示范匹配表、示范脚本、正反例集、过程表征、关键属性标注和媒体审查记录。
 # B — Boundaries
 
-原著明示：Merrill 2002、2007综合稿和2009年章节强调示范必须与成分知识类型一致；2007综合稿明确列出五类知识及Tell/Show对应关系，2009年章节另指出行为目标需要行为建模。Merrill 2006提出示范指导应聚焦一般信息与具体表征之间的对应关系，并强调媒体必须与示范内容相关。2012年第一章批评只有Tell、缺乏Show的教学（印刷pp.9–11）。操作化扩展：目标—示范匹配表。
+原著明示：Merrill 2002、2007综合稿和2009年章节强调示范必须与成分知识类型一致；2007综合稿明确列出五类知识及Tell/Show对应关系，2009年章节另指出行为目标需要行为建模。Merrill 2006提出示范指导应聚焦一般信息与具体表征之间的对应关系，并强调媒体必须与示范内容相关。2012年第一章批评只有Tell、缺乏Show的教学（印刷pp.9–11）；第二章p.39的片段补充了示范后指导如何建立信息、应用与既有知识结构之间的联系。操作化扩展：目标—示范匹配表。
 边界：作者的类型分类是设计框架，不应被误写成穷尽一切学习目标的心理学分类。
 
 ## 原著依据与证据边界
