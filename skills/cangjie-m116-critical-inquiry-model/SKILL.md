@@ -1,5 +1,5 @@
 ---
-name: m116-critical-inquiry-model
+name: cangjie-m116-critical-inquiry-model
 description: 识别课程中的权力、意识形态与不平等机制，开展课程批判探究。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
