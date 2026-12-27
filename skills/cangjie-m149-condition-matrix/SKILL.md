@@ -2,15 +2,18 @@
 name: cangjie-m149-condition-matrix
 description: |
   当同一目标/教法在这个班行、在那个班不行，或想诊断"为什么讲了还学不会"时使用。语言信号：「同样教法效果差很多」「这个班行那个班不行」「他到底是没基础还是没听进去」「怎么做到因材施教」。适用于培训诊断、个别化补救、教学失效归因；不适用于无学情数据可依的空想归因，也不把外部条件当成能替代内部基础。英文触发：conditions of learning / internal external conditions / aptitude treatment / diagnose prerequisite / individualized remediation.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 三.认知迁移建构模型三"内部—外部条件矩阵"；表5"内部—外部条件矩阵"；二.总纲表3论点三、四；四.解析本书方法论第四种"条件对照"
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著主题锚点：学习结果类型、内部学习条件与外部教学条件。解析材料锚点：第三节内部—外部条件矩阵、表5及第四节条件对照法；具体原著页码待逐页复核。
 tags: [conditions, diagnosis, remediation, aptitude, internal-external]
 related_skills: [cangjie-m149-outcome-classifier, cangjie-m149-task-analysis, cangjie-m149-nine-events-checklist]
 ---
 
 # 内外条件矩阵：把"因材施教"变成可执行的查缺表
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「为每类结果列'内部条件/外部条件'两栏，逐条对照；缺内部条件则补基础，缺外部条件则改教学。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-outcome-classifier, cangjie-m149-task-analysis, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：表5的查缺—补救矩阵（三.表5）
 - **问题**：同一目标，为何这个班行、那个班不行？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m149-outcome-classifier, cangjie-m149-task-analysis, ca
 - 完全没有学情/前测数据，只能凭空猜测"他缺什么"的场合。
 - 问题本质是价值观或兴趣冲突，而非能力/条件缺口的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把外部条件当成能"替代"内部条件——外部只能接通，不能替代（三.模型三、二.表3论点四）。
 - 矩阵沦为"事后归因表"——内部条件难测，缺环诊断失真（三.模型三失效）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 解析文本明言"内部条件诊断薄弱"是全理论最脆弱一环：无低成本可信的诊断工具，只能靠前测＋教师经验。
 - 对动机、情感、社会关系着墨有限；"氛围与态度"一行虽列出，但条件不具体。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m149-outcome-classifier, cangjie-m149-task-analysis, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.模型三、表5矩阵、二.表3论点三四、四.条件对照法多处佐证）／V2 ✓（可外推到培训诊断、个别化补救等书中明说场景）／V3 ✓（"外部只能接通不能替代内部""以考定缺循环"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
