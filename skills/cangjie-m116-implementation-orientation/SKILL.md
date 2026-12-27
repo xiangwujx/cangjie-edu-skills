@@ -3,6 +3,8 @@ name: cangjie-m116-implementation-orientation
 description: |
   当一份课程/改革方案要落地，你想知道该忠实执行、适度调整还是让师生重新创造时使用。语言信号：「方案落地走样了」「要不要严格按计划执行」「老师其实在改造方案」「忠实还是创生」。适用于课改评估、培训落地诊断、方案执行的姿态选择；不适用于把三取向当固定标签，也不用于方案设计阶段。英文触发：implementation orientation / fidelity / mutual adaptation / curriculum enactment / Snyder.
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
+source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
+source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
 source_chapter: 2.总纲·核心立论⑤实施三取向；4.关键核心概念·实施三取向；原理·实施章（Snyder 分类）；8.认知迁移体系·模型3实施取向选择
 tags: [implementation, fidelity, adaptation, enactment, diagnosis]
 related_skills: [cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five-step, cangjie-m116-evaluation-mode]
