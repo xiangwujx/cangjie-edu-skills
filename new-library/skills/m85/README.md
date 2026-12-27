@@ -7,10 +7,11 @@
 - ISBN：0-06-064760-4
 - catalog.json中文简称“《道德教育的哲学》”不够准确。
 
-## 已建立的两项Skill
+## 已建立的三项Skill
 
 1. `is-ought-normative-bridge-audit.md` — 从“是”到“应该”的规范论证审查。
 2. `justice-reversibility-principle-analysis.md` — 正义可逆性原则分析。
+3. `value-education-anti-indoctrination.md` — 价值教育中的灌输—相对主义诊断（第1章；依据1971年原始论文全文）。
 
 ## 旧版七项处理
 
@@ -19,6 +20,10 @@
 - just-community：迁移到后续学校实践论文。
 - plus-one-dialogue：迁移到Blatt/Kohlberg相关研究或共享工具。
 - moral-critical-four：降为全库共享批判工具。
+
+## 当前创建状态
+
+m85 Skill 创建继续进行中。第1章已新增独立Skill；第2、6、8、9、10章继续按原始论文、章节作者和可得正文判断是否存在独立可迁移的方法单元。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
 
 ## 来源限制
 
