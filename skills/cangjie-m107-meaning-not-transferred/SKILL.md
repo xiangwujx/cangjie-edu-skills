@@ -2,8 +2,8 @@
 name: cangjie-m107-meaning-not-transferred
 description: |
   当你反复"讲清楚了"对方却没懂，或以为发完文档、邮件、需求就完成了沟通时使用。语言信号：「我明明讲清楚了」「你听懂了吗」「发了文档怎么还是做错了」「为什么我说的是这个他听成那个」。适用于团队沟通、教学讲解、需求传达、科普写作；不适用于合同、操作手册等必须追求精确形式传递的场景。英文触发：meaning cannot be transferred / communication as coordination / listener reconstructs / tell me in your own words.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第七章「语言、意义与沟通」；第五节论点三「语言不搬运意义」；第三节框架三（不可传递律）；第四节枢纽问题三段式；第七节实操①「输出检验」与第五节消化一问
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第7章 “On Language, Meaning, and Communication”（pp.129–145），重点为“The Construction of Meaning”（p.134）、“Theory of Communication”（p.138）及“To Understand Understanding”（p.141）；第6章 “Constructing Agents: The Self and Others”（pp.113–128）为主体间理解的相关背景。输出检验清单为蒸馏者应用。
 tags: [communication, meaning, transfer, reconstruction, coordination]
 related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-construct-audit, cangjie-m107-viability-over-truth]
 ---
@@ -36,7 +36,7 @@ related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeolo
 
 ### 案例 1：枢纽问题"讲清楚了还是不会"的分析（蒸馏者归纳，非原著实证案例）
 - **问题**：教师困惑于自己反复讲解，学生测验仍出错。
-- **方法论的使用**：先把"讲解"操作化——讲解只是教师意义建构的公开表演；语言不搬运意义，学生听到的词触发自有图式；"听懂了"只是当下没有出现扰动。
+- **方法论的使用**：先把"讲解"操作化——讲解表达教师自己的意义结构，不能保证听者形成相同结构；语言线索会在听者既有经验和概念图式中被解释。
 - **结论**：教师清楚表达是必要资源之一，但不能单独保证学生形成相同理解；还需通过复述、举例、任务表现和追问检查双方是否达成足够一致的理解。
 - **结果**：教学任务重新定义为"促进概念的重组"，并用提问代替告知。
 
@@ -93,13 +93,13 @@ related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeolo
 
 ### 不要在以下情况使用此 skill
 
-- 合同、法规、操作手册——此类场景必须追求精确的形式化传递，不能靠对话重建。
+- 合同、法规、操作手册和技术规范——须使用明确定义、版本控制、示例、测试与签收记录；不能仅凭口头协商或“对方点头”判断理解一致。
 - 紧急指令场景，告知义务优先于建构浪漫。
 - 纯社交性寒暄，无"意义协调"任务。
 
 ### 理论边界与风险提示（作者论述/解析稿归纳须区分）
 
-- 把"讲清楚"当成教学完成——"讲清楚在逻辑上不可能"（第七、十章）。
+- 把发送信息或完成讲解当成理解已经发生；原著讨论的是意义不能像包裹一样原样搬运，不等于沟通、学习或共同理解不可能。
 - 把课堂沉默当听懂、把讲台流畅当理解。
 - 误以为语言先于个体建构——语言的符号中介功能被低估（第六节前提审计、维果茨基学派反驳）。
 
