@@ -42,3 +42,5 @@ m80七项核心Skill通过内部逻辑验收。第1–5章、第7章直接文本
 验收范围：internal_coherence_only。
 source_coverage：bibliographic_and_partial_text。
 
+
+最终验收报告：m80-final-acceptance-2026-12-27.md。交叉审计：m80-core-skill-cross-audit-2026-12-27.md。验收范围internal_coherence_only。
