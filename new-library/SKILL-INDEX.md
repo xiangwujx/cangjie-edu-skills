@@ -166,3 +166,14 @@
 ## m65 — Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*（2025）
 
 出版社：Conjecture Institute。出版日期：2025-01-13。平装ISBN 9781544547978；eBook ISBN 9781544547985；210页。**当前状态：启动中。** 现有7项Skill正在按内部逻辑、概念边界、输入输出和交接关系复核。书中思想来源、作者观点与本库操作化必须区分；不把作者倡导的育儿立场直接当作已验证的普遍实证结论。
+
+
+## m65 — Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*（2025）
+
+出版社：Conjecture Institute。出版日期：2025-01-13。平装ISBN 9781544547978；eBook ISBN 9781544547985；210页。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 7项候选已标准化并全部accepted；验收范围internal_coherence_only，原著覆盖partial_2025_publisher_summary_only。执行流程均标记为旧候选的本库操作化，不冒充Stupple原文方法。最终记录见sources/m65-final-acceptance-2026-12-27.md。
+
+## m66 — Henry A. Giroux, *Teachers as Intellectuals: Toward a Critical Pedagogy*（《教师作为知识分子：迈向批判教育学》）
+
+**当前状态：启动中。** 先确认原著版本、出版信息、现有旧Skill候选及其来源映射；按用户指令以内部逻辑自洽、职责边界、输入输出和交接关系作为验收标准，不因无结果入口反复追查。
