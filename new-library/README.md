@@ -43,7 +43,8 @@
 - 已完成：m94 — Pinar、Reynolds、Slattery、Taubman《理解课程》（1995年英语原著）。完成旧Skill来源归属审计；因全书正文不可得，新Skill 0项accepted，三项候选待核。最终记录：sources/m94-final-acceptance-2026-12-27.md。
 - 已完成：m95 — NRC《人是如何学习的：大脑、心理、经验及学校》（2000年Expanded Edition）。11项Skill通过已核原文范围内的内部逻辑验收。最终记录：sources/m95-final-acceptance-2026-12-27.md。
 - 已完成：m96 — Anthony T. Kronman《教育的终结》（2007年英语原著）。完成旧Skill来源归属审计；因正文不可得，新Skill 0项accepted。最终记录：sources/m96-final-acceptance-2026-12-27.md。
-- 当前下一本：m97 — Anders Ericsson、Robert Pool《刻意练习：如何从新手到大师》，核对英文原著版次和原始研究来源。
+- 已完成：m97 — Anders Ericsson、Robert Pool《Peak》（2016年英语原著）。7项Skill依据底层原始研究通过内部逻辑验收；3F候选待英语原文。最终记录：sources/m97-final-acceptance-2026-12-27.md。
+- 当前下一本：m98 — André Giordan《学习的本质》，核对法语原著正式书名、版本和章节结构。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
