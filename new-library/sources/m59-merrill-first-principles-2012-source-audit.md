@@ -128,7 +128,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - 课程E3评价与教学诊断；
 - 结构化同伴协作与同伴批评；
 - 多媒体与教学目标/注意资源匹配；
-- 问题中心的整体任务—成分教学序列（Merrill 2007a/b原始文本支持，待2012年第7章正文复核）；
+- 问题/任务中心的整体任务—成分教学序列（Merrill 2007a/b原始文本支持，待2012年第7章正文复核）；
 - Tell—Show—Ask—Do教学互动事件设计（Merrill 2007b及2009 E3原始文本支持，待2012年第4章正文复核）；
 - 教学实施支持：导航、学习者控制、协作和个性化（见Merrill 2007a综合稿Implementation部分；待核验2012年相关章节是否形成独立方法单元）；
 - structure–guidance–coaching–reflection教学结构循环（待2012年相关章节正文确认）；
