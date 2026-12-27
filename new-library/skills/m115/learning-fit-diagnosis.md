@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_scope_and_internal_logic_only
 claim_status: author_case_themes_plus_analyst_operationalization
 tags: [saito-takashi, learning-methods, study-skills, adult-learning]
-related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-learning-output-loop]
+related_skills: [cangjie-m115-trial-match-learning, cangjie-m115-mismatch-attribution, cangjie-m115-learning-output-loop]
 ---
 
 # 学习方式适配诊断：识别目标、环境与方法的匹配
@@ -36,12 +36,12 @@ related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-l
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确当前学习目标。
-2. 2. 记录学习任务的性质和难度。
-3. 3. 检查一天中较易专注的时段。
-4. 4. 检查环境中影响注意力的因素。
-5. 5. 选择一种可执行的学习方法。
-6. 6. 用学习产出和持续性评估匹配程度。
+1. 明确当前学习目标。
+2. 记录学习任务的性质和难度。
+3. 检查一天中较易专注的时段。
+4. 检查环境中影响注意力的因素。
+5. 选择一种可执行的学习方法。
+6. 用学习产出和持续性评估匹配程度。
 
 **完成标准：** 能明确学习目标、所选方法、实际产出和复核依据。
 
