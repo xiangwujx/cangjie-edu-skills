@@ -38,3 +38,7 @@
 - 交叉审计：`../../sources/m82-core-skill-cross-audit-2026-12-27.md`
 
 验收范围：internal_coherence_only；source_coverage：bibliographic_and_partial_text。
+
+## 最终验收
+
+m82六项Skill均已accepted并通过交叉审计。最终报告：`../../sources/m82-final-acceptance-2026-12-27.md`。source_coverage为bibliographic_and_partial_text；1978年版第1–4章1930年稿的文本学争议保留。
