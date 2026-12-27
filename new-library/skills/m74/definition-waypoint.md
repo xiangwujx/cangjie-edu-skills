@@ -2,8 +2,8 @@
 id: hek2002-definition-waypoint
 name: 定义演化与学科前提审查
 skill_type: conceptual-audit
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
