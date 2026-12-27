@@ -70,3 +70,19 @@ Current direct target-book coverage:
 - Secondary chapter-level review (used only to locate chapter responsibilities, not as a substitute for 2012 body text): Necip Serdar Sever, 2014, *Contemporary Educational Technology*, 5(4), pp.341–344.
 
 The page-count difference between Wiley's 528 pages and CiNii's xxii, 494 p. is not pursued further at this stage: both records point to the same ISBN, and no evidence currently shows a difference in chapter content or structure.
+
+
+## Additional Wiley access-route check — 2026-12-27
+
+Wiley's official Instructor Companion Site for *First Principles of Instruction* is publicly discoverable:
+https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407
+
+The site lists chapter-specific resources for Chapters 1–22, including a resource titled “Syllabus and Outlines of Heuristic Procedures.” The chapter page for Chapter 6 confirms the title and displays “Password Protected Assets”; its heuristic-procedure link redirects to Wiley Instructor Verification and requires an instructor Wiley account sign-in. Chapter 12, Chapter 18 and Chapter 19 pages show the same password-protected asset status. This is a legitimate potential access route, but no chapter content was retrieved through it and it does not count as body-text coverage.
+
+Relevant pages:
+- Chapter 6: https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82890&itemId=0470900407
+- Chapter 12: https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82896&itemId=0470900407
+- Chapter 18: https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82902&itemId=0470900407
+- Chapter 19: https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82903&itemId=0470900407
+
+Decision: do not attempt to bypass Wiley access controls. If a legitimate instructor account or library subscription is available to the user, the companion materials may be requested through that route. Until obtained, keep all relevant chapters marked unverified.
