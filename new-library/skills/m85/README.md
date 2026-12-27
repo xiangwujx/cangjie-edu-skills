@@ -14,6 +14,7 @@
 3. `value-education-anti-indoctrination.md` — 价值教育中的灌输—相对主义诊断（第1章；依据1971年原始论文全文）。
 4. `socratic-developmental-moral-dialogue.md` — 苏格拉底式发展性道德对话设计（第2章候选；作者1984年回顾+部分二手引文，尚缺1981年章节连续正文，状态 provisional_source_limited）。
 5. `political-ideology-moral-development-analysis.md` — 政治意识形态与道德发展结构分析（第6章候选；依据作者1984年回顾和书目/二手证据，尚缺章节连续正文，状态 provisional_source_limited）。
+6. `public-school-justice-education-boundary-analysis.md` — 公立学校正义教育的权利与制度边界分析（第8章候选；依据作者1984年回顾及1966/1967年书目证据，尚缺连续正文，状态 provisional_source_limited）。
 
 ## 旧版七项处理
 
@@ -25,7 +26,7 @@
 
 ## 当前创建状态
 
-m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8、9、10章继续按原始论文、章节作者和可得正文判断是否存在独立可迁移的方法单元。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
+m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8章已建立1项来源受限候选；第9、10章继续按原始论文、章节作者和可得正文判断是否存在独立可迁移的方法单元。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
 
 ## 来源限制
 
@@ -42,3 +43,5 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 - 第2章候选Skill证据：`../../sources/m85-chapter2-socratic-dialogue-skill-evidence-2026-12-27.md`
 
 - 第6章候选Skill证据：`../../sources/m85-chapter6-political-ideology-skill-evidence-2026-12-27.md`
+
+- 第8章候选Skill证据：`../../sources/m85-chapter8-public-school-justice-skill-evidence-2026-12-27.md`
