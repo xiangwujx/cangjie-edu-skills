@@ -11,6 +11,7 @@ source_refs:
   - "Merrill 2012, Chapter 1, printed pp.13–14."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
 
+  - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
