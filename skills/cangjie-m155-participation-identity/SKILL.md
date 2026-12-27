@@ -2,9 +2,9 @@
 name: cangjie-m155-participation-identity
 description: |
   当你设计学习或入职方案时，只盯着"技能有没有教会"却忽略了"新人是否觉得自己属于这里"，或想解释为何有人学了技能仍觉得自己是局外人时使用。语言信号：「归属感」「觉得自己是外人」「怎么让他真正融入」「能力和身份一起长」。适用于职业身份养成、入职融入、专业成长、社群成员转化；不适用于无身份指向的通识或临时兴趣学习。英文触发：identity transformation / participation-identity / belonging / insider-outsider / professional identity.
-source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名为《情景学习：合法的边缘性参与》）
 source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
-source_chapter: 第4章「合法的边缘性参与」；三（三）模型三：参与-身份转化模型；二（二）核心立论；六（一）核心论点；六（二）核心概念表
+source_chapter: 第2章（pp.45–58）关于实践、个人与社会世界；第4章（pp.89–118），尤其「Motivation and identity: Effects of participation」（pp.110–113）。
 tags: [identity-transformation, belonging, participation, professional-identity, insider]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-apprenticeship-five-steps, cangjie-m155-situated-learning-lens]
 ---
@@ -35,17 +35,17 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 > **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
-### 案例 1：医学生 hospital 实习成长（三（一）现实案例）
+### 案例 1：医学生临床实习（本Skill构造的迁移示例，非本书第3章民族志案例）
 - **问题**：医学生如何从"学生"变成"医生"？
 - **方法论的使用**：从旁站观察、辅助操作到独立诊治，在参与临床实践的同时逐步获得"医生"身份认同。
 - **结论**：能力发展与身份认同相互关联，但具体节奏与变化方向因人、实践和共同体结构而异。
 - **结果**：实习可能成为参与和身份变化的场域；不能仅凭技能进步就推断身份认同已经完成。
 
-### 案例 2：助产士学徒的身份内化（三（一）（三）书中案例）
+### 案例 2：尤卡坦助产士学徒（原著第3章案例）
 - **问题**：学徒何时真正成为助产士共同体的一员？
 - **方法论的使用**：在跟随接生、逐步承担核心任务的过程中，内化共同体的文化与身份。
 - **结论**：学习设计要关照归属感与身份感。
-- **结果**：案例可用于观察技能学习与身份关系的相互作用，不应推断二者必然同步。
+- **结果**：案例可用于分析实践参与与身份关系；不应推断技能学习和身份认同必然同步。
 
 ---
 
@@ -122,8 +122,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
-- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
-- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
+- **验收状态**：V1 部分核对。已核对剑桥大学出版社1991年原著书目信息、正式目录、各章标题与页码，并据此修正章节归属；可访问的出版社章节摘要可辅助核对核心概念。尚未取得可逐页复核的完整原著正文/LY.md，因此不把未逐页核验的具体论断、案例细节或中文译文措辞标为原文直引。V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系、排斥机制与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991. Hardback ISBN 9780521413084；paperback ISBN 9780521423748；DOI 10.1017/CBO9780511815355。
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译，ISBN 9787561736197。中文译本章节编排/页码与英文原版不直接等同；本Skill引用页码均指英文原著版。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；“模型一至四”“五步法”等为解析者或蒸馏者整理，不得当作原著章节结构或作者原样提出的模型。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
