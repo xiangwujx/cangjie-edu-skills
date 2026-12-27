@@ -2,8 +2,8 @@
 name: cangjie-m110-understanding-performance
 description: |
   当你想判断学生是否真的理解、或要设计一个能"考出理解"的任务，而不是只会复述时使用。语言信号：「怎么算学会了」「怎么考出理解」「只会复述怎么办」「怎么设计表现性任务」。适用于教学目标设定、表现性评价设计、理解性课堂；不适用于纯记忆性内容与标准化事实测验。英文触发：performance of understanding / teaching for understanding / authentic assessment / demonstrate understanding.
-source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Related frameworks: Tina Blythe, The Teaching for Understanding Guide (Jossey-Bass, 1998); Grant Wiggins and Jay McTighe, Understanding by Design (ASCD, 1998/2005), source of the six facets of understanding
-source_chapter: 1.2「立论四·理解表现论」；4.2「理解性表现（Performances of Understanding）」；六「第三步·理解目标设定」；9.1「理解表现检核器」
+source_book: Primary frameworks: Tina Blythe, The Teaching for Understanding Guide (Jossey-Bass, 1998, ISBN 9780787909932), which explains the four components including “performances of understanding”; Grant Wiggins and Jay McTighe, Understanding by Design (ASCD, 1998 first edition, ISBN 9780871203138), Chapter 4 “The Six Facets of Understanding.” Future Wise 2014 is contextual only, not the source of these named frameworks.
+source_chapter: Blythe 1998, Teaching for Understanding framework: generative topics, understanding goals, performances of understanding, and ongoing assessment; Wiggins and McTighe 1998 Chapter 4 “The Six Facets of Understanding.” Future Wise Chapter 3 “Big Understandings” (pp.49–70) is a related content context, not the origin of either framework.
 tags: [understanding, performance, authentic-assessment, teaching-for-understanding, six-faces]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-future-wise-nine-steps, cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-handover]
 ---
