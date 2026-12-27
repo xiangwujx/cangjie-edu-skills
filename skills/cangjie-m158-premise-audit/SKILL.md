@@ -2,7 +2,8 @@
 name: cangjie-m158-premise-audit
 description: |
   当你要采纳一套教育/管理方法论、经典理论或宏大方案，想检查"它依赖的前提现实中是否真能满足"，并防止原则被误用时使用。语言信号：「这套方法能用吗」「前提成立吗」「别人用怎么失败了」「会不会被用歪」。适用于经典理论的批判性继承、方案可行性评估、识别误用通道；不适用于前提已验证、只需执行的场景。英文触发：premise audit / enabling conditions / misuse channel / critical inheritance / ideal type.
-source_book: 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau）
+source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
+source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
 source_chapter: 6.2应用启示「前提可满足性审查」；8.1理论局限「导师悖论」；8.6案例2「误用通道」；8.7应用启示「批判性继承协议」
 tags: [premise-audit, feasibility, misuse, critical-inheritance, ideal-type]
 related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit, cangjie-m158-capacity-desire-ratio, cangjie-m158-negative-education]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 
 # 前提可满足性审查：理想型方案为何落地失败
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
 > 使用五步闭环时，第一步永远附带"前提可满足性"审查——所需资源、所需角色、所需时间是否真实具备；不具备时缩小方案而非硬推。【原文】
 
@@ -32,7 +35,9 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**卢梭在原著中的虚构教育实验、其个人生平史实、解析者重建与本Skill构造的现代应用必须分别标明。艾弥儿是哲学教育实验中的虚构人物，不是历史个案；现代管理、金融、组织和家庭场景均为迁移，不是原著证据。
 
 ### 案例 1：卢梭自己的失败与导师悖论（6.1 案例1 / 8.1）
 - **问题**：纸面完备的五步闭环为何在卢梭自己手上失败？
@@ -98,12 +103,12 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 - 低成本、可快速试错的场景——先试往往比先审更有效。
 - 用"前提不足"作为拒绝一切改变的借口。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把教育哲学当操作手册——规范性力量远大于可操作性。
 - 忽视导师悖论与资源条件，把理想型当现实。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 前提审查本身也可能被滥用为保守主义——卢梭未给出"审查到什么程度该行动"的标准。
 - 误用通道分析依赖批判者的预见力，难以穷尽所有误用方式。
@@ -123,6 +128,7 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（6.1、6.2、8.1、8.6、8.7 多锚佐证）／V2 ✓（可外推到经典理论采纳、方案可行性评估）／V3 ✓（"失败不在逻辑而在前提""批判须下钻误用通道"为反直觉判断）
-- **来源文件**：让-雅克·卢梭《爱弥儿》Y.md
+- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
 - **蒸馏时间**：2026-12-18
