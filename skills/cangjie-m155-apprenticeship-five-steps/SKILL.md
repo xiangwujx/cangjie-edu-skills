@@ -9,7 +9,7 @@ tags: [apprenticeship, onboarding, five-steps, mentoring, learning-pathway]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-participation-identity, cangjie-m155-learning-curriculum]
 ---
 
-# 实践共同体参与五步法：从识别共同体到完成身份转化的完整闭环
+# 实践共同体参与五步法：从识别共同体到持续参与的应用闭环
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## I — 方法论骨架 (Interpretation)
 
-本Skill把LPP理论转译为一个便于设计新人培养的五步检查流程：①识别实践共同体；②确认参与的合法性与可进入位置；③参与有意义的真实活动；④在条件允许时扩大任务、关系与责任范围；⑤反思参与方式和成员关系的变化。**五步法是蒸馏者构造的应用框架，不是Lave与Wenger原著提出的阶段模型。**LPP也不要求所有参与者沿单一路径抵达中心位置。
+本Skill把LPP理论转译为一个便于设计新人培养的五步检查流程：①识别实践共同体；②确认参与的合法性与可进入位置；③参与有意义的真实活动；④在条件允许时扩大任务、关系与责任范围；⑤反思参与方式和成员关系的变化。**五步法是蒸馏者构造的应用框架，不是Lave与Wenger原著提出的阶段模型。**LPP不要求所有参与者沿单一路径抵达共同体中心；参与轨迹可能分化，边缘位置也可能长期具有价值。
 
 它对抗的是"入门靠自己摸索"或"一次性灌输培训"两种极端。LPP强调学习、身份与共同体参与相互关联。本Skill据此建议同时观察参与机会、责任变化和身份认同，但不预设每个人都会按固定次序向共同体中心移动。
 
