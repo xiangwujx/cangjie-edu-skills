@@ -130,3 +130,10 @@ USU iBook项目展示的Chapter 2目录显示2.4“First Principles of Instructi
 - README：15项。
 
 当前目录、索引和矩阵数量一致。该结果只确认文件结构与管理记录完整；第15项依赖2009年原始章节且2012年第8章正文未取得，所有候选仍为draft。
+
+
+## 十三、2009年作者原始章节带来的质量尺度待核验项
+
+已从Merrill作者官网直接读取2009年章节原始PDF，确认其中包含“A Scale for Rating Instructional Strategies”，并提出随示范、应用、任务中心、激活、整合原则逐项加入，教学质量相应提高的尺度。2012年Google Books索引另出现“Teaching and Learning Quality Scales”。
+
+这可能超出现有E3课程诊断Skill的职责范围，也可能与E3评价或复杂任务表现评价部分重叠。列为第4个待核验方向：**教学策略质量等级/Teaching and Learning Quality Scales**。在取得2012年相关章节正文前，不新增正式Skill，也不把2009年尺度直接视为2012年工具。
