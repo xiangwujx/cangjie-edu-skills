@@ -8,7 +8,8 @@ status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.49–50; Merrill 2009, Chapter 3 in *Instructional-Design Theories and Models*, Vol. III, official publication pp.41–56; the author-posted PDF uses different internal pagination."
-  - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
+  - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."- "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
