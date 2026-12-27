@@ -11,6 +11,7 @@ John H. Flavell, Patricia H. Miller, and Scott A. Miller, *Cognitive Development
 - 版本演变和第四版九章结构已核对。
 - 第四版序言和目录支持理论取向地图及专题分工。
 - 完整连续英文正文未取得，来源状态为provisional_source_limited。
+- 静态检查：15项均具备R、I、A1、A2、E、B六段结构和quality_checks；related_skills无断链。
 - 新库覆盖婴儿知觉、婴儿认知、表征与概念、推理与问题解决、社会认知、记忆、语言和理论取向。
 
 ## 三、主要纠错
