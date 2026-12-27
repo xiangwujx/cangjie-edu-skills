@@ -1,7 +1,7 @@
 ---
 name: cangjie-m109-five-step-lesson-loop
 description: |
-  当你要完整设计一堂课、一次培训或任一知识传递过程，希望从诊断到落地形成闭环而非凭经验拼凑时使用。语言信号：「怎么设计一节课」「备课流程」「教案怎么审查」「培训怎么安排」。适用于备课、企业内训、研学课程设计；不适用于动作技能与态度养成、学前儿童直接应用。英文触发：lesson design / instructional design / teaching loop / five-step planning.
+  当你要完整设计一堂课、一次培训或任一知识传递过程，希望从诊断到落地形成闭环而非凭经验拼凑时使用。语言信号：「怎么设计一节课」「备课流程」「教案怎么审查」「培训怎么安排」。适用于备课、企业内训、研学课程设计；不直接用于动作技能与态度养成；用于学前儿童时须降低抽象程度并提供发展适宜的支架。英文触发：lesson design / instructional design / teaching loop / five-step planning.
 source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
 source_chapter: Distiller synthesis, not an Ausubel-authored five-step lesson procedure. It draws mainly on Chapter 1 “The Role and Scope of Educational Psychology” (pp.1–36), Chapters 2–4 (pp.37–174), Chapter 8 “Practice” (pp.273–319), and Chapter 9 “Instructional Materials” (pp.320–362).
 tags: [instructional-design, five-step, lesson-planning, teaching-loop, meaning-learning]
@@ -125,6 +125,6 @@ related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-assimilation-typing
 
 ## 审计信息
 
-- **三重验证**：V1 部分核验（1968年初版书目与目录由Google Books/馆藏记录交叉核对，相关章节页在可访问扫描件中核查；中文译本实际底本/版权页与原始解析MD仍待核）（六STEP1–5、闭环检验三问、6.1案例1/2、9.3教师层多处佐证）／V2 ✓（可外推到企业内训、研学课程、培训体系设计等书中9.2/9.3所列场景）／V3 ✓（"任何教案未经五栏不得进课堂""干预技术从机制严格派生而非技巧汇编"为反直觉判断）
+- **三重验证**：V1 部分核验（1968年初版书目与目录由Google Books/馆藏记录交叉核对，相关章节页在可访问扫描件中核查；中文译本实际底本/版权页与原始解析MD仍待核）（六STEP1–5、闭环检验三问、6.1案例1/2、9.3教师层多处佐证）／V2 ✓（可外推到企业内训、研学课程、培训体系设计等书中9.2/9.3所列场景）／V3 ✓（五步表是备课检查工具，不是课堂准入制度；教学技术也不是学习理论的机械演绎）
 - **来源文件**：戴维·保罗·奥苏贝尔《教育心理学：认知观点》.md
 - **蒸馏时间**：2026-12-18
