@@ -1634,3 +1634,22 @@ YES24韩国电子书页面确认ISBN 9781118235027、EPUB DRM、出版日期2012
 - Google Books电子版ISBN 9781118221198记录：https://books.google.com/books?id=xxzHLboxahoC
 
 **状态：**只增加电子版书目与可得性证据，没有取得原著正文；章节覆盖率不变。
+
+
+## 4BW. Merrill本人视频教程与配套博客线索（2026-12-27）
+
+本轮发现Merrill本人YouTube频道（@mdavidMerrill），频道说明明确表示：视频教程用于回顾、阐释并扩展其 *First Principles of Instruction* 一书内容，并建议读者以该书获得更完整呈现。频道列出以下课程：
+- First Principles of Instruction Theory（约26分钟）
+- Pebble-in-the-Pond ID Model（约31分钟）
+- Is Your Instruction effective, efficient, engaging（约43分钟）
+- Lesson 1–15，涉及PowerPoint模板、互动学习事件、Show Demonstration、Matched Example、Application Learning Event、音视频书签、滚动文本框、交互模板宏、数据保存宏、PowerPoint问卷与构造性作答等。
+
+这批材料具有作者本人来源价值，尤其可能为第11–19章设计模型、附录PowerPoint评价功能提供实施说明。但频道明确称其为“review, elaborate, and enhance”材料，且视频中可能加入书中未写的后续解释。因此证据归属必须分开：
+- 可用于解释作者的设计意图、操作示范和附录技术实现；
+- 不得将视频新增内容倒灌为2012年图书正文；
+- 只有当视频明确指向书中某章/页，且可与2012原文对应时，才能标记为作者配套解释证据；
+- 视频本身没有可读转录时，不凭标题推断内容。
+
+频道元数据还显示第15a–15d课涉及学生注册、应用幻灯片设计、PowerPoint构造性作答和问卷；第12–14课涉及音视频书签、滚动文本框、交互模板宏与学习者数据保存。这为附录第451页“Adding Assessment Capabilities to PowerPoint”提供了新的作者配套实施材料追踪路径。当前只核验到频道及视频标题/简介，尚未逐视频读取或取得转录，因此没有新增原著正文覆盖。
+
+来源：M. David Merrill本人YouTube频道搜索结果与频道说明：https://www.youtube.com/@mdavidMerrill
