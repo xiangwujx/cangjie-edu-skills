@@ -714,3 +714,10 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 本轮仍无新增正文，章节覆盖率不变；15项候选全部draft。
 
 原著来源审计提交：b3563acb3e8a2d599eb039dbf5f167608fbc1a4c。
+
+
+## 57. Merrill本人视频教程成为附录与设计章节的新交叉核验入口（2026-12-27）
+
+发现Merrill本人YouTube频道@mdavidMerrill。频道说明称视频教程用于回顾、阐释和扩展 *First Principles of Instruction* 一书内容；列有First Principles理论、Pebble模型、E3教学检查，以及Lesson 1–15。Lesson 12–15d标题涉及音视频书签、滚动文本框、交互模板宏、学习者数据保存、PowerPoint应用幻灯片、构造性作答和问卷；这为附录“Adding Assessment Capabilities to PowerPoint”提供了作者本人配套材料的新路径。视频属于作者配套解释/扩展，不得冒充2012年图书正文；目前仅取得频道说明和标题，尚未逐视频核验内容或转录。正文覆盖率不变。详见原著来源审计4BW。
+
+原著来源审计提交：32b6f5fc63dfd28aaec0da755c8dc6477a8ad425。
