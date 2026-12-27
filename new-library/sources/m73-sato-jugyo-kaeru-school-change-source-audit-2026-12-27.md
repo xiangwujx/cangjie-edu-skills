@@ -87,3 +87,9 @@ CiNii Books与Kinokuniya书目页均列出四部分结构及各部分若干目�
 ## 6. 暂定结论
 
 作品身份已纠正：m73对应《授業を変える・学校が変わる》（2000），《静悄悄的革命》是其中文译本书名。旧版七项Skill可继续作为内部逻辑审计对象，但其“原文”引句、章节定位、精确执行参数和案例证据均须降级为待核验内容。
+
+## 7. 可追溯书目链接
+- 佐藤学官方网站著作目录（含2003年中文译本与日文原著对应说明）：https://manabusato.com/works/
+- CiNii Books原著书目及四部分目录概要：https://ci.nii.ac.jp/ncid/BA47617992
+- 版元ドットコム出版书目：https://www.hanmoto.com/bd/isbn/9784098373352
+- Kinokuniya书目与目录：https://www.kinokuniya.co.jp/f/dsg-01-9784098373352
