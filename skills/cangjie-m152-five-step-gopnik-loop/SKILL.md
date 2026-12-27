@@ -1,10 +1,10 @@
 ---
 name: cangjie-m152-five-step-gopnik-loop
 description: |
-  当你要研究"某个知识/能力到底怎么形成"，或要完整走一遍从追问成因到验证机制的解题流程时使用。语言信号：「这东西到底怎么来的」「怎么研究一个机制」「光有相关够不够」「有没有一套通用的解题流程」。适用于认知研究、产品用户研究、学习机制分析、复杂问题诊断；不适用于只需直接套用现成结论的例行任务。英文触发：Gopnik five-step / developmental origin / prediction failure / intervention / evolutionary function / causal explanation loop.
+  当你要研究"某个知识/能力到底怎么形成"，或要完整走一遍从追问成因到验证机制的解题流程时使用。语言信号：「这东西到底怎么来的」「怎么研究一个机制」「光有相关够不够」「有没有一套通用的解题流程」。适用于认知研究、产品用户研究、学习机制分析、复杂问题诊断；不适用于只需直接套用现成结论的例行任务。英文触发：developmental origin / prediction failure / causal intervention / evolutionary function / causal explanation workflow.
 source_book: 《宝宝也是哲学家》 Alison Gopnik
 source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
-source_chapter: 4.3「五步可复用流程（Gopnik 式解题闭环）」；4.2 问题—分析—解决路径；3.1 六大思维模型；5.1 五框架表
+source_chapter: 解析文本4.3「五步可复用流程」（蒸馏者建构，并非原著固定程序）；4.2问题—分析—解决路径；3.1六大思维模型；5.1五框架表
 tags: [problem-solving, mechanism, prediction-failure, intervention, evolutionary-function]
 related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-causal-probe, cangjie-m152-exploration-exploitation-childhood]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-intervention-caus
 
 > **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
-> 「第1步回到出厂状态：研究任何成品的形成，先看它在童年如何被造出——发展是最好的机制实验。第2步寻找预测失败：理论工作的信号不是答对，而是意外后的修正行为。」【原文·短句】
+> 「第1步回到出厂状态：研究任何成品的形成，先看它在童年如何被造出——发展是最好的机制实验。第2步寻找预测失败：理论工作的信号不是答对，而是意外后的修正行为。」【解析文本对研究取向的归纳，五步结构为本Skill建构，非原著逐字表述】
 
 — 据解析文本「4.3 五步可复用流程」「4.2 问题—分析—解决路径」【原文·短句】，锚点：4.3、4.2、3.1、5.1
 
