@@ -2,7 +2,8 @@
 name: cangjie-m156-hidden-curriculum-awareness
 description: |
   当你想知道一个环境（学校、公司、家庭）除了明面上的目标，还在暗中教会成员什么——等待、服从、竞争、自处——或想解释"学生学到的远不止课程表"时使用。语言信号：「学校到底教了什么」「课程之外的东西」「潜移默化」「隐性课程」。适用于教育评价、组织文化诊断、改革方案批判、家长反思；不适用于只关心显性课程内容传递的场景。英文触发：hidden curriculum / implicit learning / unintended learning / school culture / what schools really teach.
-source_book: 《课堂生活》 菲利普·W·杰克逊
+source_book: 《课堂生活》 Philip W. Jackson
+source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 隐性课程章；F4隐性课程框架；4.核心概念表·隐性课程；6.核心论点2；8.认知迁移体系·模型5隐性课程自觉
 tags: [hidden-curriculum, implicit-learning, school-culture, unintended-consequences, critical-awareness]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-lens, cangjie-m156-waiting-audit, cangjie-m156-classroom-observation-five-steps]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 # 隐性课程自觉：追问一个环境"暗中教了什么"
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「学生在学校学到的不只是课程，而是关于世界与自我的深层教训——如何做一个在人群中等待的人。」【转述·推断，2.总纲】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**杰克逊的课堂观察、书中论证、后续学者对杰克逊的批评，以及本Skill构造的观察工具必须分别标明。阿普尔、威利斯、梅汉、斯蒂格勒等后续研究者的观点，不得写成杰克逊本人提出的批评。
 
 ### 案例 1：等待与中断中的学习（4.核心概念表·隐性课程章）
 - **问题**：正式课程之外，学生在课堂上还学到了什么？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 - 缺乏可观察日常结构的短期接触场景。
 - 把隐性课程当"阴谋"而非可分析的结构后果。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 误读为"隐性课程是杰克逊发明的"——概念因本书流行而非首创。
 - 把隐性课程读成纯粹的适应，忽略抵抗（威利斯）。
 - 把中性描述误当作价值中立，忽略其意识形态性（阿普尔）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 功能主义的适应观压制了学生能动性。
 - 基于小学课堂观察，年级与文化单一；数字时代未预见。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（隐性课程章、F4、4.核心概念表、6.论点2、8.模型5多处佐证）／V2 ✓（可外推到组织文化、家庭教育、改革批判等书中明说场景）／V3 ✓（"最深的教育不在课程表而在隐性课程"为反直觉判断）
-- **来源文件**：菲利普·W·杰克逊《课堂生活》@.md
+- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
 - **蒸馏时间**：2026-12-18
