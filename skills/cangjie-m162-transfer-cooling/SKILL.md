@@ -4,7 +4,7 @@ description: |
   当你或他人默认"培训考过了就等于会用了""学会就能迁移到岗位"，想检验这种声称是否成立时使用。语言信号：「考过了应该没问题吧」「学完就能用」「怎么一到实际就傻眼」「这个证书有用吗」。适用于培训效果评估、证书价值审计、教学设计的目标重述、绩效归因；不适用于已明确需要跨场景迁移且已设计过对应训练的情形，也不否定一切迁移。英文触发：transfer myth / training transfer / far transfer / learned but not used / assessment validity.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第8节"迁移降温"；第3节F5"迁移批判"；第5节"真问题一：迁移真的罕见吗"；第6节金句⑤
+source_chapter: 原著锚点：第2章「Missionaries and cannibals (indoors)」关于学习迁移实验的文化；第3章「Life after school」小节「From transfer of learning to situational specificity」；迁移降温是本Skill对原著批评的操作化。
 tags: [transfer, assessment-audit, training, evidence, boundary-conditions]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-participation-map]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「迁移降温：'考过＝会用'不成立——跨场景使用须单独训练与测试。」【转述·推断】
 
