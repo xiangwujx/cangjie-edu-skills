@@ -1,6 +1,6 @@
 ---
 id: sawyer-evidence-weighting
-name: 学习科学证据辨析与加权
+name: 学习科学证据辨析与适配
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2014_preface_only
@@ -9,7 +9,9 @@ reviewed_on: 2026-12-27
 ---
 # R — Role
 
-评估关于学习、教学或教育改革的主张时，判断不同证据与具体问题的匹配程度，形成有边界、可追溯的结论。
+本Skill中的“适配”指证据与待判断主张之间的匹配及其支持边界，不进行脱离问题的数值加权，也不建立通用证据排名。
+
+评估关于学习、教学或教育改革的主张时，判断研究、案例和实施数据与具体问题的匹配程度，形成有边界、可追溯的结论。学生学习表现的测量任务由目标与评价Skill设计；本Skill审查这些结果及其他研究证据能否支持相应主张。
 
 # I — Instructions
 
