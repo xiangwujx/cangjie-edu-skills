@@ -3,7 +3,7 @@ name: cangjie-m85-ought-from-is
 description: |
   当你从一个"事实描述"直接跳到"价值应当"（如"数据显示更整合，所以更道德/更应该这样"），想检查这个跨越是否合法时使用——识别自然主义谬误，自觉区分描述与规范。语言信号：「数据说明就该这样」「科学证明这是对的」「事实等于价值」「从 is 到 ought」。适用于政策论证、研究结论审查、伦理辩论、任何从实然推应然的场合；不适用于纯事实陈述或纯价值表态（无跨越可言）。英文触发：is-ought / naturalistic fallacy / descriptive vs normative / from is to ought.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第4章「从是到应该篇：自然主义谬误的自觉跨越（1971）」；第3章「F3 规范框架」；第6章「核心论点6」；第7章「前提审计」
+source_chapter: 原著第4章 “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development”；解析稿自设章节编号不作为原著章节依据
 tags: [is-ought, naturalistic-fallacy, normative, descriptive, philosophical-audit]
 related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test, cangjie-m85-stage-diagnosis-lens]
 ---
@@ -12,9 +12,7 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## R — 原文 (Reading)
 
-> 「从是到应该：自然主义谬误的自觉跨越——心理描述与哲学规范的联姻。」「最高阶段的充分性主张……规范与描述的纠缠——不可检验。」【原文】
-
-— 据解析文本「第4章 从是到应该篇（1971）」「第3章 F3 规范框架」与「第6章 核心论点6」【原文】，锚点：第4章方法论自觉篇（1971）、第3章F3、第6章核心论点6、第7章前提审计
+原著第4章标题本身以反讽方式提出“如何犯自然主义谬误并在道德发展研究中逃脱”的问题。标题不能被解释为作者承认自己已经犯下谬误；本 Skill 的步骤是对该章论证问题所作的审计性操作化，并非逐字引文。
 
 ---
 
@@ -32,13 +30,13 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：1971 年《从是到应该》的架桥（第4章 从是到应该篇）
+### 案例 1：原著第4章对实然与应然关系的论证
 - **问题**：如何为"后期阶段更充分"提供非任意的标准，从发展事实过渡到道德应当？
 - **方法论的使用**：以"分化整合提高、矛盾解决、可普遍化"三标准论证更充分，试图搭起 is 到 ought 的桥。
 - **结论**：作者自认搭成了桥，批评者认为桥墩是空的。
 - **结果**：成为全书最勇敢也最受攻击的一步，构成 F3 规范框架。
 
-### 案例 2：阶段6的塔尖悬空（第3章 论证结构审计、第7章）
+### 案例 2：对阶段6规范地位的争议性检验（需结合后续批评文献）
 - **问题**：阶段6既是心理终点又是道德理想，这一双重身份能否成立？
 - **方法论的使用**：审计"规范主张与经验描述的纠缠"——经验上无人稳定达到阶段6，规范大厦失去参照。
 - **结论**：描述与规范无法分离检验，塔尖悬空。
@@ -118,6 +116,6 @@ related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章从是到应该篇、第3章F3、第6章核心论点6、第7章前提审计多处佐证）／V2 ✓（可外推到政策论证、研究审查、伦理辩论等书中点明的场景）／V3 ✓（"作者自认犯了自然主义谬误并试图逃脱、塔尖悬空"为反直觉判断）
+- **三重验证**：V1 部分通过（原著第4章主题直接对应；原先第3、6、7章的解析稿编号已撤销，不再冒充原著章节）／V2 ✓（可外推到政策论证、研究审查、伦理辩论等书中点明的场景）／V3 ✓（"作者自认犯了自然主义谬误并试图逃脱、塔尖悬空"为反直觉判断）
 - **来源文件**：劳伦斯·科尔伯格《道德教育的哲学》.md
 - **蒸馏时间**：2026-12-18
