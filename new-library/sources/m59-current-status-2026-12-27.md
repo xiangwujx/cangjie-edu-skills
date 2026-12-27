@@ -1202,3 +1202,7 @@ Merrill 2007b与2009年作者论文可交叉确认前两层的部分理论，但
 - 教练渐退继续由application-feedback-coaching-fade负责，成分教学序列只记录支持需求。
 
 handoff contract同步更新。全量复验15项候选：唯一ID 15/15、draft 15/15、六段结构15/15、产出15/15、停止条件15/15、证据边界15/15，异常0。以上是结构与交接验收，不提升2012年目标书正文覆盖率。
+
+## 2026-12-27续审：Merrill 2009 E3量规表号交叉核验
+
+重新逐段核对Merrill 2009年作者原始论文。表格实际编号为：Table 1课程评价表、Table 2教学事件摘要、Table 3示范质量量规、Table 4应用质量量规。作者在使用程序第4步写出“Tables 4 and 5”，但紧接着的句子明确把示范对应Table 3、应用对应Table 4，属于原文内部表号误植。现有e3-course-critique-audit已正确使用Table 3和Table 4，无需修改。详情见m59-2009-e3-table-number-crosscheck-2026-12-27.md。此项是2009年独立作者文本核验，不增加2012年Chapter 10正文覆盖率。
