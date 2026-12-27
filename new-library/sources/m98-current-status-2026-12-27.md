@@ -31,8 +31,10 @@ source_coverage：partial_text（1998年书目和目录已核；作者官网变�
 - didactic-environment-design（作者官网论文第3.4节）
 - epistemic-reflection-and-metacognition（“savoir sur le savoir”）
 
-## 下一步
+## 验收结论
 
-1. 重建旧六项独立功能，合并社会对峙。
-2. 新增教学环境设计和认识活动反思两项Skill。
-3. 完成交叉审计与内部逻辑验收。
+m98已完成内部逻辑验收：8项Skill accepted。社会对峙并入真实对峙设计；教学环境设计和认识活动反思作为新增独立功能。
+
+source_coverage：partial_text（1998年书目/目录已核；作者官网变构模型论文全文已读；1998年书本身未取得连续正文）。
+验收范围：internal_coherence_only。
+最终报告：m98-final-acceptance-2026-12-27.md。
