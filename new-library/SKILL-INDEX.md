@@ -328,3 +328,13 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 旧候选审计：`sources/m85-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m85-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m85-final-acceptance-2026-12-27.md`
+
+
+## m86 — Lawrence Kohlberg, *The Psychology of Moral Development* (1984)
+
+*Essays on Moral Development* Vol.2，Harper & Row，729页。5项Skill通过内部逻辑验收：moral-stage-scoring、moral-orientation-analysis、judgment-action-process-analysis、cross-cultural-stage-validation、moral-stage-sequence-validity。1976年原始章节已读取；1984年全书连续正文未读取。source_coverage为bibliographic_and_partial_text。
+
+- 来源审计：`sources/m86-kohlberg-psychology-moral-development-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m86-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m86-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m86-final-acceptance-2026-12-27.md`
