@@ -2,7 +2,8 @@
 name: cangjie-m152-intervention-causal-probe
 description: |
   当你只有相关数据、却想知道"A 是不是导致 B 的原因"，或想检验别人（孩子/用户/团队）到底懂不懂某个机制时使用。语言信号：「相关不等于因果」「怎么知道是谁导致的」「光看他复述没用」「让他动手改一个变量试试」。适用于因果推断、教学评估、产品实验、根因分析；不适用于无法干预的观察性场景或只需预测的场合。英文触发：causal learning / intervention / do-calculus intuition / blicket detector / correlation vs causation.
-source_book: 《宝宝也是哲学家》 艾莉森・高普尼克
+source_book: 《宝宝也是哲学家》 Alison Gopnik
+source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: "因果"乐章 Gopnik, Glymour & Sobel 2004 因果学习；3.1 因果贝叶斯网模型；2.2 立论第2条；6.1 论点第2条；3.3 评估理解靠干预
 tags: [causal-learning, intervention, bayesian-network, root-cause, assessment]
 related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-loop, cangjie-m152-possible-worlds-simulation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 
 # 干预式因果探测：动手改一个变量，才能看见因果模型
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**原著底本为Alison Gopnik, *The Philosophical Baby*（2009）。本卡引号中的中文表述多为解析转述、作者观点概括或蒸馏者建模；只有明确标注并可回查的短句才可视为引文。解析文本中的章节编号、模型名称、金句编号和流程均不自动等同原著结构。儿童发展研究的实验结论、作者的哲学解释与本Skill的教育迁移必须分开。
 
 > 「因果学习不是被动接收统计规律，而是通过干预主动做实验。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著中的研究、作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。心理学实验、哲学解释和教育应用不可混写为同一层级证据；解析文本中的编号不是原著表号。
 
 ### 案例 1：blicket 检测器任务（1.3、3.1）
 - **问题**：幼儿如何判断哪个积木让机器发声？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 - 只需预测、无需理解因果的场合。
 - 干预成本极高且收益不明的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"相关"当因果，忽略共同原因与反向因果。
 - 把"复述正确"当理解，不用干预检验。
 - 把"行为拟合贝叶斯网"当成"头脑在算贝叶斯"——just-so 故事（Bowers & Davis 2012）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 计算层→算法层跨层推断缺独立证据，是全书画质最脆弱一环（5.3）。
 - 注视/选择行为能否透射理论结构，是被默认的前提（7.2）。
@@ -119,6 +124,6 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（因果乐章、3.1、2.2、6.1、3.3、6.3金句7 多处锚定）／V2 ✓（可外推到根因分析、A/B 实验等书中未明说场景）／V3 ✓（"复述只暴露记忆、干预才暴露模型"为反直觉判据）
+- **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
 - **来源文件**：艾莉森・高普尼克《宝宝也是哲学家》.md（按解析文本；金句7为【转述·推断】）
 - **蒸馏时间**：2026-12-18
