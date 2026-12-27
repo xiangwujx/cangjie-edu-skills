@@ -2,7 +2,7 @@
 name: cangjie-m123-intrinsic-extrinsic-motivation-distinction
 description: |
   学习或工作表现良好，但参与者只为奖励、评价或避免惩罚而行动，需要分析动机质量时使用。
-source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: Understanding Self-Motivation (1995)
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995; G. P. Putnam's Sons)
 source_chapter: Chapter 4 — Intrinsic and Extrinsic Motivation: The Yields of Each
 source_pages: "Chapter-level anchor; exact pagination to be checked against full text"
 source_coverage: 1995_english_bibliographic_record_and_table_of_contents_plus_preview
@@ -38,7 +38,7 @@ related_skills: [cangjie-m123-autonomy-supportive-context-design, cangjie-m123-c
 
 1. 描述具体行动和情境。
 2. 询问行动者为何参与。
-3. 区分兴趣驱动、价值认同、外部奖惩和压力驱动。
+3. 区分活动本身的兴趣与外部调节；外部调节还要区分奖惩驱动、内在压力和价值认同。
 4. 检查外部要求是否削弱自主感。
 5. 调整任务意义、选择空间和反馈方式。
 6. 观察参与质量和持续性变化。
@@ -47,7 +47,7 @@ related_skills: [cangjie-m123-autonomy-supportive-context-design, cangjie-m123-c
 
 ## B — 边界与误用风险
 
-外在动机不等于必然有害；内在动机也不意味着所有任务都必须有趣。不能把动机简化为单一二分标签。
+外在动机不等于必然有害；认同调节、整合调节仍属外在动机，但自主程度较高，不等于内在动机。内在动机也不意味着所有任务都必须有趣。不能把动机简化为单一二分标签。相关调节连续体见 socialization-internalization-process。
 
 - 原书是自我动机理论的通俗阐释，不替代SDT学术原始论文。
 - 本Skill流程属于本库操作化。
