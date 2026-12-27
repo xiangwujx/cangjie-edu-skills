@@ -13,6 +13,7 @@ source_refs:
   - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26, especially Table 4 Application e3 Quality Rubric."
   - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial application passage)."
   - "Merrill 2007b, JRTE 40(1), p.15 (Table 2)."
+  - "Merrill, M. D. (2018). Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging, chapter 21 in Foundations of Learning and Instructional Design Technology (author’s later synthesis; not the 2012 book text). https://pressbooks.pub/lidtfoundations/chapter/using-the-first-principles-of-instruction-to-make-instruction-effective-efficient-and-engaging/"
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
@@ -44,7 +45,7 @@ quality_checks:
 
 1. 让练习与五类目标表现一致：information-about要求回忆相关事实/关联；parts-of要求回忆部件名称、描述及其在特定整体中的位置；kinds-of要求分类新例；how-to要求执行程序；what-happens要求预测结果或诊断异常条件。Merrill 2009年Table 7没有为information-about和parts-of列出独立Do应用事件，不应强制为这两类成分编造独立Do任务。
 2. 练习任务必须不同于示范实例，避免只复现原答案。
-3. 将应用层级明确区分：Level 0仅提供信息；加入适当示范可提升学习；Level 2在信息+示范基础上增加应用。2012年第二章p.39明确指出，回忆刚讲过的信息或仅做标记为练习的选择题不等于应用；应用要求学习者使用技能完成多种具体问题。该页在“Consistent application for kinds-of...”处截断，因此不从此片段推导五类成分各自的完整应用规则。
+3. 将应用层级明确区分：Level 0仅提供信息；加入适当示范可提升学习；Level 2在信息+示范基础上增加应用。另按Merrill 2018作者章节区分DOidentify（识别新实例/正确步骤及其结果）与DOexecute（实际执行程序步骤）；此为作者后续概括，不得据此推定2012年各章完全采用同样术语。2012年第二章p.39明确指出，回忆刚讲过的信息或仅做标记为练习的选择题不等于应用；应用要求学习者使用技能完成多种具体问题。该页在“Consistent application for kinds-of...”处截断，因此不从此片段推导五类成分各自的完整应用规则。
 4. 设计能让学习者看到行动后果的内在反馈，并补充必要的纠正性反馈。
 5. 早期提供示范、提示和教练支持。
 6. 随着任务推进逐步减少提示，把判断和控制权交还学习者。
@@ -54,9 +55,9 @@ quality_checks:
 
 # B — Boundaries
 
-原著明示：2012年第一章指出记忆题不能证明学习者能在具体情境中运用规则，并以办公室安全问题中的识别与纠正行动作为应用方向（印刷pp.11–13）；2012年第二章p.39的作者提供片段明确将应用界定为把技能用于多种具体问题。Merrill 2009年E3论文Table 7将information-about与parts-of对应于Tell/Ask（回忆），没有列出独立Do应用事件；Do应用明确对应kinds-of（分类新例）、how-to（执行程序）、what-happens（预测后果/找出条件），另有whole task层面的Do。2009年E3论文Table 4的应用质量量规也聚焦kinds-of、how-to、what-happens和whole task。2009年章节进一步区分内在反馈与纠正性反馈，并提出教练逐步撤除。操作化扩展：渐退表和练习序列模板。
+原著明示：2012年第一章指出记忆题不能证明学习者能在具体情境中运用规则，并以办公室安全问题中的识别与纠正行动作为应用方向（印刷pp.11–13）；2012年第二章p.39的作者提供片段明确将应用界定为把技能用于多种具体问题。Merrill 2009年E3论文Table 7将information-about与parts-of对应于Tell/Ask（回忆），没有列出独立Do应用事件；Do应用明确对应kinds-of（分类新例）、how-to（执行程序）、what-happens（预测后果/找出条件），另有whole task层面的Do。Merrill 2018作者章节进一步将应用概括为DOidentify与DOexecute：前者识别新实例、正确步骤及其结果，后者实际执行程序步骤。该术语说明属于2018年后续文本。Cook (2019)对Merrill 2013版问题解决事件中的Doid/Doex有不同的层级化操作说明；不能把Cook的Doex（定义框概括为预测后果）直接等同于Merrill 2018的DOexecute，也不能把两套术语无条件合并。2009年E3论文Table 4的应用质量量规也聚焦kinds-of、how-to、what-happens和whole task。2009年章节进一步区分内在反馈与纠正性反馈，并提出教练逐步撤除。操作化扩展：渐退表和练习序列模板。
 边界：若information-about或parts-of是复杂整体任务中的必要信息/成分，可以在整体任务中被调用；这不等于该成分类型本身在作者Table 7中有独立Do应用策略。
-边界：反馈不等于告知对错；指导撤除应依据学习表现，而不是按固定课时机械撤除。
+边界：反馈不等于告知对错；指导撤除应依据学习表现，而不是按固定课时机械撤除。DOidentify/DOexecute来自Merrill 2018后续作者章节；Cook 2019的Doid/Doex来自其对Merrill 2013版的分析，二者均不能替代2012第6章原文核验。
 
 ## 原著依据与证据边界
 
