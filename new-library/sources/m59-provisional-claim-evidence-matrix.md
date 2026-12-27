@@ -335,7 +335,7 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 研究 | 类型/发表状态 | 样本与设计 | 可支持的结论 | 不可推出的结论 |
 |---|---|---|---|---|
 | Frick et al. 2010, ETR&D 58, 115–136 | 同行评审观察性研究 | 464名学生、12门课程；学生TALQ自评与教师独立掌握评价 | TALQ中First Principles/ALT评分与教师评价的课程目标掌握水平存在关联 | 不能证明原则整体的独立因果效应；TALQ不是Merrill原创量表 |
-| Gardner 2011, Utah State University dissertation | 随机分组探索性研究，博士论文 | 40名学生；First Principles模块与传统模块比较 | 实验组问题解决前后测有改善，提供探索性线索 | 组间问题解决增益差异不显著；不能宣称实验组优于对照组 |
+| Gardner 2011, Utah State University dissertation | 随机分组探索性研究，博士论文 | 40名学生（实验组21、对照组19）；约90分钟干预 | 实验组问题解决前后测改善，提供探索性线索 | 组间问题解决增益不显著（p=.125）；ANCOVA组间后测不显著（p=.309）；事后统计功效仅0.147；不能宣称实验组优于对照组 |
 | Mendenhall 2012, Florida State University dissertation | 真实项目实施案例/博士论文 | 15名设计人员参与49个在线K-12教师培训模块的快速开发 | 说明项目约束、人员经验和培训影响原则实际落实 | 不能作为学习成效因果检验，也不能把实施偏差归为原则本身无效 |
 | Merrill 2012第21章 | 正文未取得 | 仅有章节标题与目录信息 | 无法核验作者具体研究清单和结论 | 不得用外部研究拼接成第21章内容 |
 
