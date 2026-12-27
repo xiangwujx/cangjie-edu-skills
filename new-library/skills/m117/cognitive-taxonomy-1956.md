@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_scope_and_claim_boundary
 claim_status: original_taxonomy_claims_plus_later_frameworks_and_analyst_operationalization
 tags: [bloom, krathwohl, taxonomy, educational-objectives, assessment]
-related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-taxonomy-scope-and-limits]
+related_skills: [cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-psychomotor-domain-attribution, cangjie-m117-cognitive-task-level-diagnosis]
 ---
 
 # 认知领域六类目标：按知识与智力操作分类
@@ -36,11 +36,11 @@ related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-do
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确目标所指的知识或内容。
-2. 2. 判断学生需要执行的认知操作。
-3. 3. 对照六类定义定位最贴切类别。
-4. 4. 检查任务实际要求是否与目标一致。
-5. 5. 对边界案例记录理由，不强行归类。
+1. 明确目标所指的知识或内容。
+2. 判断学生需要执行的认知操作。
+3. 对照六类定义定位最贴切类别。
+4. 检查任务实际要求是否与目标一致。
+5. 对边界案例记录理由，不强行归类。
 
 **完成标准：** 能说明所用分类版本、目标领域、任务证据和适用边界。
 
