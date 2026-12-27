@@ -1500,3 +1500,27 @@ Gardner (2011)博士论文的USU机构记录和摘要确认：研究将学生随
 **对m59的修正要求：**原4BH中“Doex=预测后果”只保留为Cook论文定义框中的概括，不得把它当作所有Doex子项的共同动作定义；Doex-S须区分成分步骤执行和整体问题完整执行两个层级。第6章2012年原文仍未取得，Doid/Doex不得映射为2012原著已证实的方法。此处只修正后续版本对照的精度，不改变2012正文覆盖状态。
 
 来源：Cook, M. J. (2019). *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*. Indiana University dissertation, printed pp.70–74, Table 7 and definition box. https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/0d6e0764-3e15-406c-a936-9b98366eebd2/content
+
+
+## 4BQ. 2012 iBook项目中第2章p.39、p.50作者内容重新逐行核验（2026-12-27）
+
+本轮重新打开Utah State University公开的 *First Principles of Instruction – iBook Textbook Creative Project*。文件首页说明教材内容和图表由M. David Merrill提供，版权归Wiley；该文件是iBook项目展示材料，不是目标书连续电子版。当前可见的原著内容仍只包括印刷p.39和p.50两个页面片段。
+
+### p.39可直接核验的作者表述
+- **Guidance**：指导帮助学习者看清一般信息与特定情境应用之间的关系，并帮助学习者把信息及其应用联系到已有技能或知识结构；适当指导能提升示范所产生的学习效果。
+- **Multimedia**：多媒体的适当用途是实现预先规定的教学事件；若仅为增加趣味或装饰吸引力而加入，可能分散注意并妨碍学习。页面可见的多媒体推论框表述为：当多媒体实现规定的教学事件与功能时，学习会得到促进。
+- **Application / Level 2**：Level 2是在信息加示范的策略上加入应用；仅让学习者回忆刚听到的信息、回答被称作“练习”的选择题，并不等于应用。应用要求学习者运用已获得的技能完成具体问题，并在不同问题中持续练习。
+- **Guidance corollary**：页面显示“guidance corollary states”引导语，但完整推论句被屏幕标注遮挡，不能根据可见片段补写其全文。
+
+### p.50可直接核验的作者内容
+急救课程开场交互情境用于唤起学习者曾经经历或见过的急救相关事件，并激活可能已有的心智模型；该片段支持激活原则在具体课程开场中的应用。
+
+### 对15项候选的映射修订
+- Guidance的可见功能属于示范质量增强：帮助学习者识别信息、示范与先备知识结构之间的联系。暂并入 'demonstration-outcome-alignment' 的指导检查点，不另立Skill；完整guidance corollary仍待第2章原文。
+- Multimedia片段直接支持 'multimedia-instructional-fit' 的核心判据：媒体是否实现教学事件和功能，而非是否更漂亮或更有趣。
+- Level 2片段支持 'application-feedback-coaching-fade' 与 'tell-show-ask-do-instructional-interactions' 的边界：回忆/识别不等于应用；应用必须让学习者实际完成具体问题。
+- p.50片段继续支持 'prior-experience-activation' 的课程开场激活机制。
+
+**证据边界：**以上仅是2012年目标书第2章的两个间断页面片段；没有新增连续章节正文。不得据此标记第2章完成，也不得推断完整guidance corollary。原文件说明教材内容由Merrill提供、版权归Wiley；本审计只记录可见的有限作者内容与页码，不复制未公开全文。
+
+来源：Utah State University, *First Principles of Instruction – iBook Textbook Creative Project*, printed pp.39, 50. https://cehhs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf
