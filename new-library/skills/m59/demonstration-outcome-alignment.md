@@ -7,7 +7,7 @@ source_chapters: [1, 2]
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.41–56."
+  - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill, M. D. (2009). “First Principles of Instruction.” In C. M. Reigeluth & A. A. Carr-Chellman (Eds.), Instructional-Design Theories and Models: Building a Common Knowledge Base, Vol. III, pp.41–56. (Separate edited-volume chapter; not the 2012 target book’s Chapter 3.)"
   - "Merrill 2012, Chapter 1, printed pp.9–11."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill, M. D. (2009). Finding e3 (effective, efficient and engaging) Instruction, Educational Technology, 49(3), pp.15–26; Table 3 Demonstration e3 Quality Rubric (journal p.20), Table 6 (journal p.24), Table 7 (journal p.25)."
