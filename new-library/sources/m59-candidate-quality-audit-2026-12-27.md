@@ -97,3 +97,15 @@ USU iBook项目展示的Chapter 2目录显示2.4“First Principles of Instructi
 3. 示范中的注意聚焦指导及指导推论。
 
 原因：目前只有目录截图、p.39和p.50两个间断片段，尚无足够正文判断它们是独立方法、原则推论、章节案例还是既有候选Skill的组成部分。当前候选Skill仍为14项，以上三个方向只列为待核验，不计数。
+
+
+## 十、索引、矩阵与目录一致性复核
+
+本轮再次从GitHub目录读取并逐项回读全部m59文件，交叉核对：
+- Skill目录文件：14项；
+- 14项均为draft，均具备R/I/A1/A2/E/B六个结构段、source_refs和quality_checks；
+- SKILL-INDEX.md中的m59条目：14项；
+- 阶段性Claim–Evidence Matrix中的Skill条目：14项；
+- README明确记载14项候选，并正确标注Chapter 2只有间断片段。
+
+以上文件数量与索引一致。该检查只证明当前文件结构和管理记录一致，不证明全书方法单元已经穷尽或原著覆盖完成。
