@@ -887,3 +887,41 @@ Tokai官方规定，湘南校舍四馆（包括中央图书馆）仅向特定类
 Ritsumeikan官方ILL规则说明借入图书仅限馆内阅览，复制不得超过单项著作物一半，且受出借馆政策约束。当前未确认用户具备其馆内用户资格或该馆愿意向外部公共图书馆提供此书。
 
 当前最可行的合法路径：由用户所在区市町村公共图书馆参考咨询/馆际互借部门，向Tokai中央图书馆正式事前照会，询问现场阅览及相关章节的合法复制许可。个人不应直接向Tokai提交申请。此路径尚未执行，原著正文覆盖率不变。
+
+
+## 2026-12-27续审：15项候选Skill职责去重与修订写回
+
+本轮对15项候选的Role、Instructions、Execution及Boundaries逐项复读，针对重复流程实际修订6项文件：
+
+1. `task-progression-complexity-design.md`：删除任务递进Skill中对成分教学具体时序、反馈教练渐退的重复规定；保留任务家族、任务完整性、复杂度、变式、排序和覆盖。成分教学时序交由问题中心成分教学序列Skill，教练渐退交由应用支持Skill。
+2. `pebble-in-pond-content-first-design.md`：将宏观设计流程与专项教学程序分开；Tell/Show/Ask/Do映射、Show、Do分别交由对应专项Skill，Pebble只检查阶段输出和追溯关系。
+3. `demonstration-outcome-alignment.md`：缩小为Show设计；五类成分与事件适用矩阵以互动事件Skill为准；课程评价量规由E3课程审查Skill负责。
+4. `application-feedback-coaching-fade.md`：缩小为Do应用、反馈、教练与渐退；不再重复维护五类成分完整事件矩阵和parts-of版本沿革。
+5. `integration-transfer-public-performance.md`：同伴互评程序交由结构化同伴互动Skill；本Skill只记录整合表现及修订结果。
+6. `e3-course-critique-audit.md`：明确作为评价编排层，调用示范、应用、结构、任务递进等专项Skill，不再重复编写设计实施程序。
+
+复验结果：6项均成功写回并重新读取；文件结构R/I/A1/A2/E/B完整，状态均为draft。提交：
+- task progression: 4b43912c77566808f491b7d641ea12c87fb0f60c
+- Pebble: e2da33723077e72ba06eda758d50d3708c59ce1e
+- demonstration: bdcae75e20fdf983b10013ea77c71036ef9d184c
+- application: 4a1e2118ff16f3586dab1582303b90cf610d4014
+- integration: df9ece858749d462f7a295b31657eda56ba94428
+- course critique: 2d3380d0c4791c4ca560feb30110a7fbf57b171e
+
+## 2026-12-27续审：Chapter 5/6结构缺口的原著图示证据
+
+重新核对USU iBook项目PDF第6页，确认其展示Merrill提供的目标书第2章概念图。图示明确区分：
+- Content与Interaction共同形成Instructional Strategies；
+- Instructional Strategies进一步整合为Problem Solving Strategies；
+- Problem Solving Strategies再进入Problem-Centered Strategy；
+- Peer Interaction、Structural Frameworks、Media Implementation作为增强项连接到问题解决策略层；Course Critique Checklist单独列示。
+
+该图是目标书直接结构证据，但不包含第5、6章的完整操作步骤。它强化Chapter 5（内容+互动→教学策略）与Chapter 6（教学策略→问题解决策略）的层级区分，不能据此声称两章已完成正文核验。15项候选尚未证明完整覆盖这两个章节，缺口继续保留，不据图示仓促增加Skill。
+
+## 2026-12-27续审：Google Books预览入口检查
+
+Google Books记录确认目标书书目和预览入口，但当前研究路径无法打开可读取的预览正文。Wiley官方页面仍只提供目录、索引和第1章摘录。未获得2012年第3–22章连续正文；原著覆盖率不提高。
+
+## 当前状态
+
+15项候选总数不变，15个唯一ID，全部draft。6项职责去重修改已写回并复验。m59仍未验收；下一步继续查找合法可读的2012年原著正文，优先第3–7章，并围绕Chapter 5与Chapter 6的独立程序进行核验。不得进入m60。
