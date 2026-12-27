@@ -32,6 +32,7 @@
 - sources/m60-skill-handoff-contracts-2026-12-27.md：m60七项Skill交接契约
 - sources/m60-final-acceptance-2026-12-27.md：m60最终验收记录
 - sources/m61-sawyer-handbook-2022-source-audit.md：m61第三版原著书目与文本范围基准
+- sources/m61-current-status-2026-12-27.md：m61当前进度与续接基准
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
