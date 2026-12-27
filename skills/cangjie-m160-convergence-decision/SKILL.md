@@ -3,7 +3,7 @@ name: cangjie-m160-convergence-decision
 description: |
   当团队要做重大决策、想区分"真正的共识"与"先对齐后的回声"时使用。语言信号：「大家都同意」「先统一口径」「独立判断再汇总」「怎么防止从众」。适用于团队决策、评审、预测汇总、避免群体思维；不适用于时间紧迫需快速决断或需要明确领导的危机场合。英文触发：independent judgment / convergence / groupthink / red team / wisdom of crowds.
 source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 3.4底层框架四「发生的收敛」结论③；5.1论点⑥；7.1模型四（收敛模型）；7.2④收敛性→团队决策；7.4「独立—收敛决策法」
+source_chapter: 原著锚点：四场Woodbridge讲座及结论中关于知识形成、科学知识与认识论方法的讨论。独立判断后汇总的团队决策法是本Skill的现代迁移，不是原著论证或Piaget提出的决策规则。
 tags: [convergence, decision, groupthink, independent-judgment, objectivity]
 related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -36,11 +36,11 @@ related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, 
 
 > **案例归属规则：**Piaget在讲座中的理论论证、他引用的实验研究、解析者的哲学化重建和本Skill构造的教学/组织应用必须分别标明。不能把后续发展心理学研究或蒸馏流程倒置为1970年讲座的原始内容。
 
-### 案例 1：收敛作为客观性的发生学证明（3.4 / 5.1）
-- **问题**：没有先天正确、也没有经验成功作判据，凭什么说一个结构是有效的？
-- **方法论的使用**：以"不同路径抵达同一逻辑结构"的收敛为有效性担保——结构可信度因此超过每条单独路径。
-- **结论**：发生的收敛即有效性的证明，殊途同归即客观性的替身。
-- **结果**：跨文化收敛证据成为皮亚杰毕生的经验工程。
+### 案例 1：不同研究路径的交叉核验（本Skill的认识论解释，不作为Piaget原著的收敛定律）
+- **问题**：当不同研究方法得到相似结论时，这种一致性能够提供什么证据？
+- **方法论的使用**：将不同研究路径的结果作比较，检查结论是否依赖某一种方法或共同假设；这是一种证据三角互证策略，不把收敛本身当作有效性担保。
+- **结论**：多路径一致可以增强结论的稳健性，但仍需审查方法独立性、共同偏差与反例。
+- **结果**：形成多方法交叉核验的思路；不声称“收敛即有效性”是Piaget的正式判据。
 
 ### 案例 2：独立—收敛决策法（7.2④ / 7.4）
 - **问题**：团队"一致同意"的决定常常出错，如何获得真信息？
