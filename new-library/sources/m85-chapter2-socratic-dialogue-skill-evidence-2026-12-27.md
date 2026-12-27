@@ -53,5 +53,11 @@ source_coverage：author_preface_summary_plus_partial_secondary_citations。
 - Google Books 1981年卷集：https://books.google.com/books?id=Deh-AAAAMAAJ
 - Kohlberg 1984年卷二（作者对卷一各章的回顾，包含第二章概述）：https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html
 - 1970年早期版本书目：https://philpapers.org/rec/KOHEFJ
+- Harvard University Press电子书章节记录（1970年文本）：https://doi.org/10.4159/harvard.9780674424944.c3；该记录支持章节身份与版本定位，但本轮未能取得可核验的连续正文。
 - Paul Crittenden, *Virtue Ethics and Moral Education*（二手批判性研究）：https://manuals.plus/m/961c9b3a337a2a3abc65aff03f0ef628620427964b8467df83c956d22cb39c51
 
+
+
+## 本轮补充版本核验（2026-12-27）
+
+Harvard University Press电子书目录为1970年“Education for Justice: A Modern Statement of the Platonic View”提供章节DOI：10.4159/harvard.9780674424944.c3。该元数据进一步确认早期文本的出版身份。1981年卷集采用“Socratic View”题名；Kohlberg 1984年卷首仍将该章标注为1970年文本。由于未取得两版本连续正文，尚不能判断改题之外的实质修订程度，也不能将1970年文本视为1981年章节的逐字替代本。
