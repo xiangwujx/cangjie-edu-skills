@@ -673,3 +673,17 @@ Wiley Instructor Companion Site列出第1—22章和每章的“Syllabus and Out
 - activation：`f78396dcb7a9ae701fcd17110329590bc9cb0c45`
 
 此项只完成基于两个间断片段的局部修订，不构成第2章或15项Skill最终验收。
+
+
+## 53. Google Books精确索引词项与日本馆藏路径复核（2026-12-27）
+
+本轮重新检索Google Books的Selected pages/Contents/Common terms，补充了第6章和第15章的原文定位清单：
+- 第6章出现“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Problem-solving event procedure”“Doid”“Doex”等词项。它们提示整题应用事件处方、结构框架支持下的教练式应用和问题解决事件程序可能是独立核验单元，但索引词项没有给出连续正文、定义、步骤或页码。
+- 第15章出现“Content for WhatHappens Component SkillInterview”“Component Skill Checklists”“Checklist for Component Skills in Photograph Composition”。待核验内容因此细化为组件技能访谈材料、检查表构建规则及领域案例检查表；尚未取得具体访谈问题和清单条目。
+- 第12、13、17、18、19章另出现功能原型、问题原型、原型最终化、评价设计和Pebble设计检查表等词项，与正式目录主题相符，但不提供正文内容。
+
+日本馆藏复核：CiNii列出东海大学中央图书馆和立命馆大学图书馆两处馆藏；OverDrive/Libby存在该ISBN电子书记录及按城市/图书馆查找入口，但没有证明东京具体馆藏或开放全文。馆际获取路径细节已记录于原著来源审计4BO，本轮词项和馆藏线索详见4BS。
+
+**本轮没有取得新增原著正文。**章节覆盖状态不变：第1章完整摘录；第2章仅p.39、p.50间断片段；第3–22章仍未取得连续正文。15项候选仍全部draft，不得final或替换旧生产Skill。
+
+原著来源审计档案本轮提交：b505a74a992b30780e0f2519cc8b5c7141d3ffed。
