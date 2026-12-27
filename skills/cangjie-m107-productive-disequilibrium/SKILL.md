@@ -2,8 +2,8 @@
 name: cangjie-m107-productive-disequilibrium
 description: |
   当你想让人真正学会而不是"听懂就算"，需要设计一个让学习者能够观察旧方法适用边界、并在支持下尝试新解释的任务时使用。语言信号：「怎么让他发现自己的方法不行」「设计一个反例」「别把困难都抹平」「要制造一点认知冲突」。适用于课堂导入、培训任务设计、产品新手引导、纠正根深蒂固的直觉；不适用于学习者已崩溃或基础技能尚需直接操练的场景。英文触发：productive disequilibrium / cognitive conflict / design a failing task / accommodation / pose a disconfirming situation.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第四节③设（情境制造）；第三节框架四结论c（失衡是解释认知调整的一种重要机制，但不是学习的唯一机制）；第三、四章（皮亚杰同化—顺应）；第七节实操③情境设计；第一节制度线「新数学改革失败」
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第3章 “Piaget’s Constructivist Theory of Knowing”（pp.53–75），重点为Assimilation（p.62）、Accommodation（p.65）、Equilibration（p.67）与Learning（p.68）；第10章教学论述（pp.176–192）；第9章数概念模型（pp.160–175）。生产性失衡教学流程为蒸馏者综合，不是作者提出的固定程序。
 tags: [disequilibrium, accommodation, task-design, cognitive-conflict, teaching]
 related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-viability-over-truth, cangjie-m107-construct-audit]
 ---
@@ -24,7 +24,7 @@ related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeolo
 
 生产性失衡把"困难"从需要清除的障碍，改成学习发生的引擎：在皮亚杰框架中，同化与顺应参与图式变化；失衡可能促使调整，但不意味着每次失衡都会自动引发顺应或结构升级。教学可通过适度问题、反例或材料促使学习者检查既有图式；并非所有学习都需要制造冲突，挑战也不应超过学习者可获得的支持范围。
 
-它对抗的是"舒适即有效"的错觉——讲得顺、练得熟，只是同化在重复自己。真正的变化发生在旧图式失灵的那一刻。作者强调"只提供材料与问题，不提供答案"：失衡之后必须给可操作的材料与问题，让新建构在对方那里长出来，否则只剩挫败。【转述·推断】
+它对抗的是"舒适即有效"的错觉——讲得顺、练得熟，只是同化在重复自己。真正的变化发生在旧图式失灵的那一刻。第10章强调帮助学习者形成概念，而非把教学简化为机械训练。将其概括为“只提供材料与问题，不提供答案”过于绝对；教学仍可包含必要的提示、示范、讲解与纠错。【转述·推断】
 
 可迁移性：课堂导入、培训任务、产品新手引导、观念更新，凡需"从旧解释走向新解释"处皆可用。前提是已读出对方图式——失衡必须打在断裂处，泛化的难题只会制造焦虑。
 
@@ -37,8 +37,8 @@ related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeolo
 ### 案例 1：数概念研究——最简单的概念也是长期建构的结晶（第三节框架四结论d／第九、十章）
 - **问题**：为什么"数"这种看似基础的概念，传递模式也教不会？
 - **方法论的使用**：跟踪儿童在实际任务中同化—顺应的次序，让概念在失衡中生成，而非由定义灌输。
-- **结论**：数学是建构论最硬的试金石，传递模式在此溃败最明显。
-- **结果**：为失衡设计提供了学科证据，也解释了"新数学"改革失败的制度线背景（第一节）。
+- **结论**：第9章提出关于单位、复数与数的假设模型，并讨论儿童算术概念的形成；这为数学概念建构提供理论案例，不足以推出“传递模式在数学教育中普遍失败”。
+- **结果**：可为理解概念建构提供数学教育案例；“新数学”改革的历史背景不能单独作为该教学流程有效或无效的因果证据。
 
 ### 案例 2：情境设计落地四件事（蒸馏者迁移示例，非原著案例）
 - **问题**：教任何人任何技能时，如何启动真正的学习？
@@ -80,9 +80,9 @@ related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeolo
    - 判停条件：读不准就回到错误考古，不要硬设情境。
 2. **找断裂点**：列出旧规则会失效的具体条件。
    - 完成标准：至少一条条件是可课堂/任务内实现的。
-3. **造微情境**：设计一个几分钟内让旧规则必然失败的小任务。
+3. **造微情境**：设计一个可能暴露旧规则适用边界的小任务；先观察学习者反应，再决定是否调整难度。
    - 完成标准：失败可见、可指认，而非"感觉有点难"。
-4. **给材料不给答案**：提供可操作的材料与问题，让顺应自行发生。
+4. **给材料与支架**：提供可操作材料和问题，让学习者尝试解释；必要时增加提示、示范或讲解，不把撤除帮助当作建构主义原则。
    - 完成标准：新解释由对方说出，你未宣布结论。
 5. **验迁移**：换情境看新图式是否站得住。
    - 完成标准：新情境中用对并说明理由；否则回到第1步。
@@ -106,7 +106,7 @@ related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeolo
 ### 蒸馏者评注与认识论争议（非作者自述）
 
 - 情感与动机维度稀薄：失衡带来的恐惧、羞耻在本书几乎留白。
-- 学科窄化：数学与物理证据扎实，向人文、艺术、道德教育外推力骤减。
+- 学科范围：本书的具体概念建构案例主要集中在数学教育；向人文、艺术、道德教育迁移时，需另行检验，不能假定效果相同。
 - 对教师实践的技术供给不足：只给原则，缺可复制的情境库。
 
 ### 容易混淆的邻近方法论
