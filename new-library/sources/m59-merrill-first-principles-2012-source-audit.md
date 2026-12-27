@@ -1267,3 +1267,12 @@ Thomas H. (2019)曾对2012年第21章所呈现的研究证据作出批判性摘�
 5. 取得正文后判断访谈和检查表是一个完整Skill、两个独立Skill，还是现有成分分析Skill的两个执行模块。
 
 来源边界：Google Books 2012目标书内容索引/Selected pages，仅为索引线索，不是第13或第15章正文。
+
+
+## 4BC. 附录：PowerPoint评价能力的工具方法待核验
+
+2012年目标书目录在第22章后另列Appendix *Adding Assessment Capabilities to PowerPoint*，起始p.451。Wiley目录、Google Books索引和其他书目均确认该附录存在，但未取得附录连续正文或可运行文件。
+
+索引/目录只能确认它涉及PowerPoint中的assessment capabilities；不能推断其是宏、VBA、表单、测验按钮、数据汇总还是其他实现方式。也不能据此把附录直接归入现有复杂任务表现分级Skill或第18章设计评价Skill。
+
+处理：将附录列为独立的工具/技术方法待核验项。若取得正文，应审查其目标、运行环境、所需输入、执行步骤、输出、版本兼容性和安全限制，再决定是否形成独立技术Skill或作为评价Skill的工具附件。当前不新增Skill。
