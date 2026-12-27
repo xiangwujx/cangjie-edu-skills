@@ -2,8 +2,8 @@
 name: cangjie-m109-advance-organizer
 description: |
   当你要把一块新知识/新内容讲给别人，却担心对方"没有接收框架、听了也挂不住"时使用。语言信号：「怎么导入」「怎么让新内容接得上」「桥怎么搭」「学生没有锚点」。适用于备课开场、汇报引入、写作承接、产品新手引导；不适用于纯机械记背、对方对领域完全陌生到无任何旧知可挂的场合。英文触发：advance organizer / cognitive bridge / anchoring / scaffolding new material.
-source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
-source_chapter: 第6章「STEP 3 组织者设计」；4.2「先行组织者（Advance Organizer）」；7.2核心短句5；6.2「组织者质量三检」
+source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
+source_chapter: Chapter 4 “Cognitive Structure and Transfer” (pp.127–174), especially “The Effect of Advance Organizers on Learning and Retention” (pp.136–138) and the three functions of organizers described around pp.137–139. The 1961 Buddhism/Christianity organizer study is discussed here; the 1963 Buddhism/Zen study is a separate discriminability study, not a direct organizer-treatment experiment.
 tags: [advance-organizer, anchoring, bridge, meaningful-learning, instructional-design]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-five-step-lesson-loop, cangjie-m109-forgetting-rediagnosis]
 ---
