@@ -29,10 +29,11 @@
 | merrill-problem-centered-component-in-context-sequence | Chapter 1, pp.17–18只确立真实问题目标，未直接给出整体—成分教学序列。 | Merrill 2007 synthesis, pp.62–71；Merrill 2007b, JRTE 40(1), pp.16–18；Merrill 2009 chapter, pp.41–56。 | 八步流程为跨文本操作化整理。Chapter 6、7正文缺失；须核对2012年术语和结构是否有变化。 |
 | merrill-tell-show-ask-do-instructional-interactions | Chapter 1, pp.9–13直接涉及Tell/Show和Ask/Do的差异，但未完整呈现四类互动体系及五类内容映射。 | Merrill 2007b, JRTE 40(1), p.15 (Table 2)；Merrill 2007 synthesis, pp.62–71；Merrill 2009 E3, pp.15–26。 | 四类事件—五类知识映射表为跨文本操作化整理。Chapter 4正文缺失。 |
 | merrill-complex-task-performance-scaling-assessment | Chapter 1未提供复杂任务表现分级量规。 | Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*, pp.265–281；Merrill 2007b, pp.10–11；Merrill 2009 E3, pp.15–26。 | 三种分级方案转成选择流程属操作化。2006论文中的策略等级是hypotheses，非标准化量表；Chapter 18、21正文缺失。 |
+| merrill-structural-framework-design | Chapter 2 p.39（作者提供iBook项目片段）涉及指导把信息/应用联系到既有知识结构；Chapter 8仅有目录标题线索。 | Merrill 2009, *First Principles of Instruction*, section 'Supporting Structure and Structure-Guidance-Coaching-Reflection Cycle'; Merrill 2007 synthesis, pp.62–71。 | 结构图选择、设计、嵌入教学和迁移验证流程为操作化。2012 Chapter 8正文缺失，不能确认其完整方法或独立性。 |
 
 ## 本矩阵当前可以证明什么
 
-1. 14项候选Skill均可追溯到作者公开的英文原始文本；其中部分有2012年第一章直接证据，其他部分依赖作者更早的独立论文/章节。
+1. 15项候选Skill均可追溯到作者公开的英文原始文本；其中部分有2012年第一章直接证据，其他部分依赖作者更早的独立论文/章节。
 2. 2012年第一章直接摘录与第二章p.39、p.50的作者提供间断片段，只用于支持对应原则和边界，不据此推导未公开章节的完整程序。
 3. 作者不同时期文本存在术语、表述和结构演变，不能默认2002、2006、2007、2008、2009与2012版本完全相同。
 4. 当前证据尚不能证明2012年书第2–22章已被覆盖，也不能证明14项已穷尽全书的独立方法单元。
