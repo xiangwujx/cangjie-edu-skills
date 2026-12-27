@@ -349,3 +349,12 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 现有 component-knowledge-skill-analysis 能处理整体任务分解、产物、属性、步骤和五类成分分类，但尚未证明覆盖领域专家访谈、WhatHappens成分信息采集、组件技能检查表制作与应用。
 
 处理：将访谈/信息采集和组件技能检查表登记为第15章可能的方法单元；不依据索引词项推断具体问题、表格字段、步骤或评分规则；不新增Skill。取得2012年第15章正文及其表格/附录后，再决定将它们并入现有成分分析Skill还是拆为独立工具/方法Skill。
+
+
+## 附录PowerPoint评价工具：原著覆盖状态
+
+| 附录 | 页码 | 2012正文 | 可确认信息 | 未决方法单元 |
+|---|---:|---|---|---|
+| Adding Assessment Capabilities to PowerPoint | 451 | 未取得 | 目录标题及索引确认涉及PowerPoint assessment capabilities | 功能实现方式、操作步骤、输入输出、运行环境和兼容性未知 |
+
+不将该附录直接归入学习者复杂任务表现评价或第18章设计评价；取得正文后再判断其是独立工具Skill还是评价Skill的技术附件。
