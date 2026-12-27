@@ -3,7 +3,7 @@ name: cangjie-m148-component-diagnosis
 description: |
   当一个人做事失败、你想知道"到底坏在哪一步"而不是笼统说"能力不行"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三层成分当成三种固定能力类型。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第4章成分（元成分、操作成分、知识获得成分）；第5—8章流体与晶体能力实验；第三节「认知迁移建构」模型一与迁移一/三
+source_chapter: 原著锚点：第4章「Components of Intelligence」；第5—8章流体与晶体能力相关实验。解析材料锚点：第三节「三层成分」模型及迁移示例。
 tags: [components, metacomponents, diagnosis, task-analysis, learning]
 related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe, cangjie-m148-novelty-automatization, cangjie-m148-tacit-knowledge-demo]
 ---
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：儿童研学的三栏任务单（第三节 迁移一，分析者重建）
 - **问题**：研学活动容易变成"走一圈"，看不出儿童是否带着监控在观察。
@@ -97,13 +99,13 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 - 任务不可分解或步骤高度并行耦合时（成分可加的前提不成立）。
 - 只需要结果对错、无需过程诊断的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把三层当成三种固定能力，给人贴"分析型／实务型"标签。
 - 把元成分等同泛泛的"反思"，凡反思皆称元认知。
 - 过度监控挤占执行资源，反而降低表现。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 成分证据多来自大学生样本与秒级实验室任务，生态效度有限；情境亚理论所谈的"现实环境"恰是实验室最缺的（第四节弱点二）。
 - 解析者未逐页通读原书，具体页码标【待核实】。
