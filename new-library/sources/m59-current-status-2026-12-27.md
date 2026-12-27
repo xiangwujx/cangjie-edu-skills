@@ -656,3 +656,20 @@ m59仍未验收。
 Wiley Instructor Companion Site列出第1—22章和每章的“Syllabus and Outlines of Heuristic Procedures”，但第6章页面明确显示Password Protected Assets，启发式程序文档链接转至Wiley教师登录页面。此资源存在，但公开访问受教师身份验证限制；不能算已取得第6章方法内容。
 
 详尽证据与链接已追加至原著来源审计档案4BR。第2章仍只有两个间断片段；第6章正文/启发式程序仍未取得。正文覆盖状态不变。
+
+
+## 52. 四项相关Skill依据第2章片段完成针对性修订（2026-12-27）
+
+依据本轮核验的印刷p.39、p.50，对四项候选Skill工作稿作了针对性修订：
+- `merrill-demonstration-outcome-alignment`：把指导的可见功能准确限定为连接一般信息、具体应用和先前技能/知识结构；不补写被遮挡的指导定义。
+- `merrill-multimedia-instructional-fit`：补入多媒体实施规定教学事件及其功能的完整推论含义，并保留装饰性媒体可能分散注意的限制。
+- `merrill-application-feedback-coaching-fade`：补入Level 0、信息+示范、Level 2应用的层级区分；注明p.39在“kinds-of...”处截断，不从此片段推导五类成分的完整应用规则。执行步骤编号已复核。
+- `merrill-prior-experience-activation`：将p.50开场案例的四项检查补入：相关经验唤起、课程相关性、学习动机、已有心智模型激活；明确这是案例检查，不是所有课程必须使用的固定脚本。
+
+四份文件均已重新读取，RIA六段结构完整，status继续保持draft；SKILL-INDEX无需变更。相关提交：
+- demonstration：`2d3c194aeba5373b628e46c2ae28bb80cab06cb1`
+- multimedia：`681239ffec1369eda32764bdca728a414648c34c`
+- application：`31ba6128fa072402ccb49ab01306fc18c6e64f65`
+- activation：`f78396dcb7a9ae701fcd17110329590bc9cb0c45`
+
+此项只完成基于两个间断片段的局部修订，不构成第2章或15项Skill最终验收。
