@@ -721,3 +721,12 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 发现Merrill本人YouTube频道@mdavidMerrill。频道说明称视频教程用于回顾、阐释和扩展 *First Principles of Instruction* 一书内容；列有First Principles理论、Pebble模型、E3教学检查，以及Lesson 1–15。Lesson 12–15d标题涉及音视频书签、滚动文本框、交互模板宏、学习者数据保存、PowerPoint应用幻灯片、构造性作答和问卷；这为附录“Adding Assessment Capabilities to PowerPoint”提供了作者本人配套材料的新路径。视频属于作者配套解释/扩展，不得冒充2012年图书正文；目前仅取得频道说明和标题，尚未逐视频核验内容或转录。正文覆盖率不变。详见原著来源审计4BW。
 
 原著来源审计提交：32b6f5fc63dfd28aaec0da755c8dc6477a8ad425。
+
+
+## 58. Merrill本人在线课程与互动模板工作坊权限核验（2026-12-27）
+
+作者个人网站确认First Principles of Instruction Course包含8个模块、6项设计作业，目标是设计问题中心课程；教材说明并示范作业内容，作者会对作业给出反馈并允许修订。但报名页要求Email和Password，当前无法读取课程模块/作业。作者另有19节、约2小时的“Designing Interactive Instructional Templates”公开视频工作坊播放列表；目前可见播放列表及部分Lesson 1–15标题，尚未取得完整转录。此类材料属于作者本人配套教学与扩展，不等同于2012年图书正文。详见原著来源审计4BX。
+
+本轮未新增原著正文，覆盖率不变；m59继续进行中，15项候选均draft。
+
+原著来源审计提交：9128bab78f9fc7b05e5920e9ff22699de1c70dd3。
