@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_snippets_and_secondary_evidence_only
 claim_status: original_framework_as_reported_plus_analyst_operationalization
 tags: [raths, harmin, simon, values-clarification, value-education]
-related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-value-indicator-vs-value, cangjie-m114-seven-criteria-valuing-audit]
+related_skills: [cangjie-m114-value-indicator-vs-value, cangjie-m114-seven-criteria-valuing-audit, cangjie-m114-value-indicator-observation]
 ---
 
 # 价值与价值形成：区分持有的价值和价值澄清过程
@@ -36,11 +36,11 @@ Raths、Harmin、Simon在1978年第二版目录中明确列出“Distinguishing 
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 找出陈述中的核心价值词。
-2. 2. 区分这是态度、兴趣、信念、目标，还是已经稳定的价值。
-3. 3. 识别陈述是否只是价值指示物。
-4. 4. 检查是否存在选择、珍视和行动证据。
-5. 5. 根据缺口决定澄清、讨论或行为观察。
+1. 找出陈述中的核心价值词。
+2. 区分这是态度、兴趣、信念、目标，还是已经稳定的价值。
+3. 识别陈述是否只是价值指示物。
+4. 检查是否存在选择、珍视和行动证据。
+5. 根据缺口决定澄清、讨论或行为观察。
 
 **完成标准：** 能指出价值议题、证据缺口、澄清方式和公共责任边界。
 
