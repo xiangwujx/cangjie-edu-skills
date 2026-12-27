@@ -737,3 +737,18 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 找到Thomas H. (2019)对Merrill概念/kinds-of component skill的二手专题说明，并定位Merrill 2015 Lesson 8“Matched Example Instructional Template”视频。该线索提示第3章核验概念类名、区分属性、正反例/matched examples、未见实例应用及难度递进等内容。2019文章是二手解释；2015视频是作者后续配套教学材料；二者均不能冒充2012第3章正文。与现有component analysis、demonstration alignment、application feedback候选相关，暂不新增Skill。未取得2012第3章正文或视频转录，覆盖率不变。详见原著来源审计4BY。
 
 原著来源审计提交：7764fb0e1efa540566704560037a9029ab6043c7。
+
+
+
+## 60. Merrill 2018作者章节对Doid/Doex与问题中心序列的后续核验（2026-12-27）
+
+本轮读取Merrill本人2018年公开章节 *Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging*。它是作者后续综合文本，不是2012年目标书正文。
+
+重要术语区分：Merrill 2018把DOidentify用于识别新实例、正确步骤及其结果；把DOexecute用于实际执行程序步骤。Cook (2019)对Merrill 2013版Doid/Doex的分析则将Doex定义框概括为“预测后果”，但表格子项还把Doex用于步骤执行和整体任务执行。两者不能简单等同；Doex不得直接统一译为DOexecute。
+
+2018作者章节还提供跨整体任务递进的Tell–Show–Do序列，以及以主题为行、Tell/Ask/Show/Do为列的课程修订矩阵。相关交叉核验已补入application-feedback-coaching-fade、problem-centered-component-in-context-sequence、tell-show-ask-do-instructional-interactions和e3-course-critique-audit四项候选文件；全部仍为draft，2018文本不填入2012 source_chapters。
+
+**对m59的影响：**第6章潜在问题解决事件方法的术语不确定性进一步明确，需区分内容类型、事件层级与不同年份术语；第6章2012正文仍未取得。正文覆盖率不变：第1章完整摘录，第2章p.39/p.50间断片段，第3–22章连续正文未取得。15项候选均draft。
+
+原著来源审计提交：de958ef370cd31245a2c619eb730df53b640f290。
+候选质量审计提交：ba9e7dea763f379b31ba17599aee197baea0e99a。
