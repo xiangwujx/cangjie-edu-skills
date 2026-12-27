@@ -1587,3 +1587,16 @@ CiNii Books记录目标书ISBN 9780470900406，列出日本两处大学馆藏：
 - Google Books, *First Principles of Instruction* (ISBN 9780470900406): https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C
 - CiNii Books, NCID BB26893809: https://ci.nii.ac.jp/ncid/BB26893809
 - OverDrive/Libby, ISBN 9780470900406: https://www.overdrive.com/media/1093929/first-principles-of-instruction
+
+
+## 4BT. Open Library / Internet Archive借阅目录核查（2026-12-27）
+
+按ISBN 9780470900406检索Open Library，找到对应书目记录（OL25376493M），记录书名、作者、ISBN、LCCN及馆藏目录来源；当前公开记录显示的是书目元数据，没有呈现可借阅电子版或BookReader正文入口。因此，Open Library可作为书目核验入口，但本轮不能将其视为已获得合法电子借阅权限或原著正文。Internet Archive/Open Library官方借阅说明显示，只有存在可借阅数字版本的条目才可通过BookReader或受控下载借阅；不能仅凭书目记录推定可借。
+
+这条路径当前不优于已确认的OverDrive/Libby电子书馆藏检索入口，也没有产生新的章节证据。后续若用户或图书馆账户实际显示Borrow/Read in Browser选项，再据授权读取；否则不继续将Open Library列为有效正文来源。
+
+来源：
+- Open Library目标书目记录：https://openlibrary.org/books/OL25376493M/First_principles_of_instruction
+- Open Library官方借阅说明：https://openlibrary.org/help/faq/borrow
+
+**状态：**未取得原文；章节覆盖率不变。
