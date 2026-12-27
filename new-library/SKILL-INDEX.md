@@ -107,3 +107,22 @@
 | 6 | sawyer-evidence-weighting | 学习科学证据辨析与加权 | 候选第8–13、21、22章；跨章节综合，正文未读 |
 | 7 | sawyer-learning-design-loop | 学习设计与研究迭代闭环 | 本库跨章节综合，不声称为原著单一五步流程 |
 
+
+
+## m61 — R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition (2022)
+
+原著语言：英语。出版社：Cambridge University Press。ISBN 978-1-108-84098-9（精装）、978-1-108-74466-9（平装）、978-1-108-88829-5（ePub）；DOI 10.1017/9781108888295。第三版共33章、六部分，与m60第二版36章结构不同。
+
+**当前状态：进行中。** 已确认官方版权页、前言和完整目录；旧版7项m61 Skills正在按内部逻辑自洽标准重写。原著覆盖限制为partial_2022_frontmatter_only，不宣称完成33章正文覆盖。Sawyer为主编，各章观点归属于各章作者。
+
+| 序号 | 旧版候选 | 新版文件 | 候选原著章节 |
+|---:|---|---|---|
+| 1 | cognitive-apprenticeship | cognitive-apprenticeship.md | 第8章 |
+| 2 | concept-change-loop | concept-change-loop.md | 第6章 |
+| 3 | design-research-loop | design-research-loop.md | 第9章 |
+| 4 | five-variables-lens | five-variables-lens.md | 跨章节综合，非单章模型 |
+| 5 | knowledge-building-version | knowledge-building-version.md | 第19、20章 |
+| 6 | metacognition-calibration | metacognition-calibration.md | 第5章 |
+| 7 | scaffolding-fading | scaffolding-fading.md | 第3章 |
+
+旧版Skills中的3.1、3.2、3.5、4.2、4.7等标签是中文解析文档内部编号，不是原著章节号。尤其design-research-loop所称“本书专属六步闭环”必须作为本库综合重新标记，不归为Sawyer或Barab原著提出。
