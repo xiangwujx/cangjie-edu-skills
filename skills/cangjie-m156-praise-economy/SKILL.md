@@ -4,7 +4,7 @@ description: |
   当你想理解一个环境里的表扬、批评、评分如何像"通货"一样流通，或想诊断表扬过多贬值、评价挤出内在动机的问题时使用。语言信号：「表扬怎么给」「评价太多」「奖励失灵」「自尊被分数牵着走」。适用于教师反馈设计、组织激励、育儿表扬、评价制度改革；不适用于无评价流通或纯技能操作步骤场景。英文触发：praise economy / classroom currency / extrinsic rewards / overjustification effect / evaluation economy.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 表扬章；F2表扬框架；4.核心概念表·表扬；6.核心论点；8.认知迁移体系·模型3表扬经济学
+source_chapter: 原著主题锚点：第1章「The Daily Grind」中的评价、表扬与课堂生活讨论；第2章学生学校体验及第4章教师视角。表扬经济学是解析者的概念化，不是原著章节标题。
 tags: [praise-economy, evaluation, extrinsic-rewards, self-esteem, feedback]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-lens, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-waiting-audit]
 ---
@@ -23,9 +23,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-power-attention-l
 
 ## I — 方法论骨架 (Interpretation)
 
-表扬经济学把教师的表扬、批评、打分视为一种"通货"：它是教师最频繁的输出，学生的自尊被这种通货"市场化"地管理。三个要点：表扬是课堂通货、评价被管理化、自尊被市场化。
+本Skill用“通货”比喻分析教师的表扬、批评与评分如何在课堂中分配认可、地位和自我评价机会。“表扬经济学”“通胀/稀缺”等是解析者的概念化工具，不应写成杰克逊原著的正式理论术语。
 
-它对抗的是"表扬只是善意鼓励、多多益善"的常识。作者把表扬放进"经济"框架，提示通胀（表扬过多而贬值）与稀缺（表扬稀缺而竞争激烈）两种状态都值得分析。后来的德西效应（外在评价挤出内在动机）正是这条线索的现代注脚。
+它对抗的是"表扬只是善意鼓励、多多益善"的常识。杰克逊分析表扬与课堂评价的社会意义。本Skill进一步借用经济学隐喻，讨论评价过量、稀缺与竞争；外在奖励对内在动机的影响属于后续动机研究的补充证据，不能说是杰克逊这段论述的直接推论。
 
 可迁移性：教师反馈设计、组织激励、育儿表扬——凡涉及"评价如何流通"的场景都可用。边界：表扬经济学描述通货的流通，但不替你决定道德上该如何发行通货；"通货发行的道德"需结合内在动机等因素判断。
 
