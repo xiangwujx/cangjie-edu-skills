@@ -26,9 +26,10 @@ source_coverage：bibliographic_and_partial_preview。1981年原书全文未读�
 - reversibility-test：对应第5章/1973论文及1979文本，保留并重写为规范性可逆性论证分析。
 - stage-diagnosis-lens：完整阶段诊断和评分协议主要属于其他原始研究/Essay Vol.2，迁移到m86候选，不在m85重复。
 
-## 下一步
+## 验收结论
 
-1. 重建第4章自然主义谬误与规范论证Skill。
-2. 重建第5章可逆性与最高阶段道德充分性论证Skill。
-3. 评估第1、2章道德教育目标/苏格拉底教育是否能提炼独立方法。
-4. 将其他Skill按来源迁移到m86或共享工具，完成内部逻辑交叉审计。
+m85已完成内部逻辑验收：2项新建Skill accepted。dilemma-interview和stage-diagnosis-lens迁移至m86；just-community迁移到后续实践来源；plus-one-dialogue转共享/外部来源；moral-critical-four降为共享工具。
+
+source_coverage：bibliographic_and_partial_preview。
+验收范围：internal_coherence_only。
+最终报告：m85-final-acceptance-2026-12-27.md。
