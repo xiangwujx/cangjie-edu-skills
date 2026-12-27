@@ -7,7 +7,7 @@ source_chapters:
   - Introduction, pp.1–14
   - Chapter One, Socratic Self-Examination, pp.15–49
   - Chapter Two, Citizens of the World, pp.50–84
-claim_status: interpretation_with_operational_extension
+claim_status: provisional_source_limited_interpretation
 source_edition: "1997 English first edition. Full continuous text was not available during this audit; source anchors are limited to JSTOR chapter previews, publisher/book metadata, and identified excerpts. Treat every chapter-level application as provisional until full text is supplied."
 related_skills:
   - cangjie-m126-socratic-self-examination
