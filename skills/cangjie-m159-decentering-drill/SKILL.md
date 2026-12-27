@@ -3,7 +3,7 @@ name: cangjie-m159-decentering-drill
 description: |
   当你想训练自己或孩子"站到别人立场上看"、化解自我中心、提升观点采择能力时使用。语言信号：「他只从自己角度看」「换位思考」「如果你是他会怎么想」「以自我为中心」。适用于亲子游戏、冲突调解、共情训练、写作视角转换、成人自我反思；不适用于需要坚持原则底线或对方立场有毒不宜采择的场合。英文触发：decentering / perspective taking / socio-centric shift / egocentrism / theory of mind.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
+source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 原著锚点：第2章「The Language and Thought of the Child」；第3章「The Language and Logic of the Child」；第4章「The Two Types of Thought in the Child」。观点采择练习是本Skill的现代教学迁移。
 tags: [decentering, perspective-taking, egocentrism, empathy, development]
 related_skills: [cangjie-m159-clinical-probe, cangjie-m159-speech-function-lens, cangjie-m159-nine-step-listening-loop, cangjie-m159-understanding-explanation-gap]
