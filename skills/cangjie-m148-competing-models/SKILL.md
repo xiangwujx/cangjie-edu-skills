@@ -3,7 +3,7 @@ name: cangjie-m148-competing-models
 description: |
   当你想弄清一个任务背后真实的加工步骤、或评价一项"任务分析/认知诊断"研究是否扎实时使用。语言信号：「他脑子里到底做了哪几步」「怎么证明这个步骤真的存在」「只测快慢够吗」「模型拟合好就对吗」。适用于认知任务分析、解题步骤研究、测验设计、研究方案评审；不适用于任务不可分解、步骤不可参数化的场合，也不把事后拟合当作必然机制。英文触发：componential analysis / competing models / task analysis / reaction time modeling / process decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第四节「解析本书方法论：任务分析＋成分建模」；第5—8章实验（流体与晶体能力）；方法论附录（成分分析的模型与拟合）
+source_chapter: 原著锚点：第4章「Components of Intelligence」；第5—8章相关认知任务实验；方法论附录「Testing componential models via componential analysis」。解析材料锚点：第四节「任务分析＋成分建模」。
 tags: [componential-analysis, competing-models, task-analysis, reaction-time, research-design]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe, cangjie-m148-falsifiability-audit, cangjie-m148-novelty-automatization]
 ---
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：类比推理的成分模型拟合（第四节 一；表4-1）
 - **问题**：解题时"聪明人多做了哪几步"，如何被证明而非猜测？
@@ -98,13 +100,13 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 - 只有相关数据、无法形成竞争模型的场合。
 - 把方法当证明"必然机制"的最终工具。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 事后拟合：模型在数据后写，拟合好只证明能解释，不证明必然如此。
 - 样本与生态局限：大学生样本、秒级任务，缺"现实环境"证据。
 - 只验证一个模型，不写备择，导致"想证明什么就证明什么"。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 解析者未逐页通读原书，方法论附录细节有限，页码多标【待核实】。
 - 三个前提（可分解、可参数化、可加）在真实耦合任务中常不成立。
