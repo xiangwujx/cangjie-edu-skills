@@ -720,3 +720,21 @@ Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*（Cambridge University
 - 交叉审计：sources/m130-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m130-current-status-2026-12-27.md
 - 阶段验收：sources/m130-final-acceptance-2026-12-27.md
+
+
+## m131《充实三元模型》
+
+Joseph S. Renzulli, *The Enrichment Triad Model: A Guide for Developing Defensible Programs for the Gifted and Talented*（Creative Learning Press，1977年，89页）。
+
+- 新库Skill：skills/m131/（11项）。
+- 来源状态：provisional_source_limited；1977年原书完整正文未取得。ERIC提供1977年论文摘要，Google Books提供书目和部分目录，UConn提供后续官方说明。
+- 旧版七项全部审查；将三元模型与三环资优观分开，将“漏斗”改为三元结构，将“三真”标记为本库审计框架。
+- Flow不作为1977年原著Skill；消费者—生产者转变并入Type III成果与受众设计，不保留未核实逐字引文。
+- 11项Skill全部通过六段结构、quality_checks和related_skills静态检查。
+- 当前验收：现有材料范围内内部重建完成，不宣称1977年原书全文逐段核验。
+- 来源审计：sources/m131-renzulli-enrichment-triad-source-audit-2026-12-27.md
+- 旧候选审计：sources/m131-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m131-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m131-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m131-current-status-2026-12-27.md
+- 阶段验收：sources/m131-final-acceptance-2026-12-27.md
