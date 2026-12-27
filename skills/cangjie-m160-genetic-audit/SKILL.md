@@ -3,7 +3,7 @@ name: cangjie-m160-genetic-audit
 description: |
   当你评估一个信念/概念/判断"靠不靠谱"、想追问它的来源而非只问它对不对时使用。语言信号：「这到底怎么来的」「你怎么知道的」「这个结论可靠吗」「怎么形成的」。适用于知识管理、自我认知审计、团队判断审查、概念溯源；不适用于需要即时行动或来源无关紧要的场合。英文触发：genetic epistemology / genetic audit / how did this arise / origin tracing / construct vs given.
 source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.1哲学级定调；2.2核心立论①；3.5递进式闭环；7.1模型一（发生模型）；7.2①发生学视角→知识管理；7.4落地清单「发生审计」；第9节终极总括
+source_chapter: 原著锚点：四场Woodbridge讲座对发生认识论研究对象、方法及科学知识形成的整体阐述。个人知识来源审计是本Skill的现代迁移，不是原著规定的审计程序。
 tags: [genetic, origin-tracing, epistemology, belief-audit, construction]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesis-loop, cangjie-m160-equilibration-engine, cangjie-m160-convergence-decision]
 ---
@@ -38,9 +38,9 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 
 ### 案例 1：把认识论从规范改写为发生（2.2 / 第9节）
 - **问题**：传统认识论审问"知识是否符合实在"，发生与有效性长期对立。
-- **方法论的使用**：皮亚杰把问题改写为"知识如何被建构"，以发生过程为有效性的审问现场。
-- **结论**：发生即有效性之所系，认识论走下先验祭坛，走进儿童的守恒实验。
-- **结果**：完成"发生学转向"，在经验论与先验论之外确立建构主义第三条路。
+- **方法论的使用**：Piaget把研究焦点转向知识形式与认知结构如何发生、发展；发生分析解释知识的形成条件，但不单独裁决知识有效性。
+- **结论**：发生认识论将认识论问题与心理发展、科学史和知识结构研究联系起来；不等于以儿童实验取代逻辑和经验检验。
+- **结果**：提供一种研究知识形成过程的路径；其与经验论、先验论的关系需要按Piaget的具体论证说明，不简化为单一“第三条路”。
 
 ### 案例 2：对自己最自信的判断做发生审计（7.4 落地清单）
 - **问题**：如何识别自己"最自信"的判断中哪些其实是脆弱的？
