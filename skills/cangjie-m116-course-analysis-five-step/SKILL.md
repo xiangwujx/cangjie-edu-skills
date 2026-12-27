@@ -1,23 +1,26 @@
 ---
 name: cangjie-m116-course-analysis-five-step
+legacy_slug: 保留旧名以兼容既有调用；当前实际为七步执行、六层可回退的统筹工作流
 description: |
   统筹调用《课程理论》各专门 Skill，对课程文件、课程改革方案或课程研究问题开展系统分析。它是本库综合工作流，不是施良方原著直接提出的固定五步法。
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
 source_edition: 1996初版；2020第二版
 source_chapter: 跨编综合转译；非原著单一章节
-source_chapter_status: 本库综合工作流，须与原著观点和外部理论区分
+source_chapter_status: 本库综合工作流，须与原著观点和外部理论区分；名称中的“五步”是历史命名，不代表当前步骤数
 evidence_status: synthesis-tool
 tags: [analysis-framework, curriculum, workflow, program-review]
 related_skills: [cangjie-m116-definition-awareness, cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-goal-orientation, cangjie-m116-curriculum-goal-determination, cangjie-m116-curriculum-content-orientations, cangjie-m116-content-selection-criteria, cangjie-m116-content-organization-principles, cangjie-m116-alignment-chain, cangjie-m116-implementation-orientation, cangjie-m116-evaluation-mode, cangjie-m116-process-inquiry-model, cangjie-m116-practical-inquiry-model, cangjie-m116-critical-inquiry-model, cangjie-m116-curriculum-theory-construction, cangjie-m116-curriculum-issues-analysis, cangjie-m116-curriculum-futures-inquiry, cangjie-m116-paradigm-positioning]
 ---
 
-# 全书课程分析统筹流程
+# 全书课程分析统筹流程（旧名：课程分析五步）
 
 ## R — 来源与性质
 
 本 Skill 是依据全书结构及本库专门 Skill 建立的统筹流程。它不属于施良方原著逐字提出的固定程序。各专门 Skill 的理论来源、作者归属和证据状态以各自文件为准。
 
 ## I — 方法论骨架
+
+**命名校正**：该 Skill 沿用旧 slug `course-analysis-five-step` 以兼容既有引用；当前流程实际为六个工作层、七项执行步骤。后续如进行全库批量重命名，再统一处理文件路径、catalog、索引和相关引用。本轮不单独改 slug，避免制造断链。
 
 将课程分析分成六个可回退的工作层：
 1. **概念与基础**：先明确课程定义，再审查心理学、社会学、哲学基础。
