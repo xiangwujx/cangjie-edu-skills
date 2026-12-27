@@ -86,3 +86,12 @@ Kohlberg在1984年对第一卷第十章的回顾中说明，该章运用正义�
 ## 1973年正式出版文本补证
 
 Kohlberg 1984年本人著作目录（pp.712–713）和1975年《Current Bibliography》均列出其1973年书章“Moral Psychology and the Study of Tragedy”，收入Weintraub与Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*。因此，本Skill的来源基础已从“作者回顾+1981目录”扩展为“作者本人书目+同期书目记录”。但1973年书章正文、页码及其与1981年第10章的文本关系仍未核验，状态继续为provisional_source_limited。
+
+
+## quality_checks
+
+- [ ] 区分悲剧形式、悲剧经验与道德判断理论。
+- [ ] 不把悲剧经验当作推翻正义原则或阶段理论的直接证据。
+- [ ] 区分1973年先行书章与1981年第10章，未核实前不宣称同文重印。
+- [ ] 明确第10章连续正文、1973书章页码和文本关系仍未取得。
+- [ ] 将可执行分析步骤标为本库操作化，不伪称作者原话。
