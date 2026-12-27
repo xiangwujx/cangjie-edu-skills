@@ -2,8 +2,8 @@
 name: cangjie-m113-evaluation-as-contrast
 description: |
   当你要判断课程/培训是否真的达成了目标，却只有期末考试或满意度打分，或想在教学前就设计好"怎么算成功"时使用。语言信号：「怎么知道有没有效」「怎么评价学习效果」「 Evaluation 提前设计」「考试只是排名吗」。适用于课程评价设计、培训效果评估、形成性反馈、逆向设计；不适用于只需一次性告知结果或纯排名选拔的场合。英文触发：evaluation / formative assessment / behavioral objectives alignment / backward design.
-source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
-source_chapter: 第四章「如何确定这些目标正在实现」；核心立论⑧⑨；认知迁移体系·模型5评价即对照
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; originally circulated as Syllabus for Education 360, 128 pp.). The 2013 University of Chicago Press reprint adds a foreword by Peter S. Hlebowitsh (ISBN 9780226086507 / 9780226086644). The 2014 Chinese bilingual edition《课程与教学的基本原理》（ISBN 9787501994564）contains the five-chapter structure and an English text section; its exact copyright-page base printing has not been independently inspected. Page numbers are omitted here because 1949, 2013, and bilingual reprint pagination differs.
+source_chapter: 1949 original, Chapter 4 “How Can the Effectiveness of Learning Experiences Be Evaluated?”; Chapter 5 “How a School or College Staff May Work on Curriculum Building” for staff review and curriculum improvement. “Evaluation-as-contrast” is the Skill’s interpretive shorthand; Tyler’s question is how to determine the extent to which educational objectives are being attained.
 tags: [evaluation, formative, assessment, alignment, backward-design]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-two-dimension-objective, cangjie-m113-organization-three-principles]
 ---
