@@ -55,3 +55,17 @@ Utah State University iBook项目PDF第6页展示由Merrill提供内容的目标
 - Peer Interaction、Structural Frameworks、Media Implementation作为增强项连接到问题解决策略层；Course Critique Checklist另列。
 
 该图直接支持Chapter 5和Chapter 6属于两个不同的策略层级：前者组合内容与互动形成教学策略，后者把教学策略整合为问题解决策略；Chapter 7再进入问题中心策略。图示是结构证据，不是第5、6章的操作程序证据。当前15项候选中尚无候选能以2012年正文证明完整承担这两个章节的程序职责，因此缺口继续保留，不以图示自行补写方法，也不急于增加Skill。
+
+
+## 2026-12-27续审：第4章互动事件与第5章策略组合的边界收紧
+
+复核Tell/Show/Ask/Do候选后发现，其原Execution曾要求为每个成分形成包含事件衔接、指导、反馈/教练和整体任务应用的“规定教学事件包”。这已越过事件分类/映射，部分进入第5章Instructional Strategies的组合层。
+
+已修订 `tell-show-ask-do-instructional-interactions.md`：
+- 保留五类成分与Tell/Show/Ask/Do的事件适用性矩阵；
+- 只记录每个成分适用的事件及功能；
+- Show细节交给示范Skill，Do与支持交给应用Skill；
+- 不再声称本Skill负责完整教学策略包或问题解决策略整合；
+- 第5章Content+Interaction→Instructional Strategies、第6章Instructional Strategies→Problem Solving Strategies继续列为独立待核验职责。
+
+提交：5fb0819e689b17c36b6a1e4c1227748f7ec52d70。
