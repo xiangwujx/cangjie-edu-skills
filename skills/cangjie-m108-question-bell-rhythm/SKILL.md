@@ -2,7 +2,7 @@
 name: cangjie-m108-question-bell-rhythm
 description: |
   当你要设计提问与答疑——问什么先、问什么后、答多深、什么时候停下来等对方想——时使用。语言信号：「问题怎么问才问到点子上」「先问简单的还是难的」「答得太细他就不想了」「怎么把握回答的分寸」。适用于课堂问答、技术面试、辅导答疑、客服与支持文档设计；不适用于只需一句标准答案的查询场景。英文触发：ask like splitting wood / answer like a bell / question sequencing / wait for the resonance / shan wen shan da.
-source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
+source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，成篇时间大致战国中期至西汉初期，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
 source_chapter: “善问者如攻坚木，先其易者，后其节目”及“善待问者如撞钟”段；郑玄注释“从容”及撞钟之喻；孔颖达疏解释问者先易后难、答者随所问大小逐问回应。“善待问”是经文原词；下文“不善答问者反此”说明该段也讨论回应者，但不应把原句改写成“善答者如撞钟”。
 tags: [questioning, sequencing, answering, pacing, dialogue]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-yushi-sunmo]
