@@ -7,7 +7,7 @@
 - ISBN：0-06-064760-4
 - catalog.json中文简称“《道德教育的哲学》”不够准确。
 
-## 已建立的三项Skill（另有1项来源受限候选）
+## 已建立的Skill文件（3项既有验收项，1项来源受限候选）
 
 1. `is-ought-normative-bridge-audit.md` — 从“是”到“应该”的规范论证审查。
 2. `justice-reversibility-principle-analysis.md` — 正义可逆性原则分析。
