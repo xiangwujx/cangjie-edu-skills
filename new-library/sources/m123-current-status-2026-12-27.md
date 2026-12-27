@@ -2,7 +2,7 @@
 
 ## 目标作品
 
-Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Motivation*，G. P. Putnam's Sons，1995年，英语原著。
+Edward L. Deci with Richard Flaste, *Why We Do What We Do: The Dynamics of Personal Autonomy*，G. P. Putnam's Sons，1995年，英语原著。
 
 ## 原文范围
 
@@ -25,7 +25,7 @@ Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Mo
 
 ## 旧版七项处置
 
-七项全部重写，新增内外在动机区分。六类人生愿望归属Kasser/Ryan；完整调节连续体和三需要框架按更广SDT理论标注；1999年元分析不再写入1995年原著。
+七项全部重写，新增内外在动机区分。人生愿望目标内容（1996研究含四类内在目标、三类外在目标）归属Kasser/Ryan；完整调节连续体和三需要框架按更广SDT理论标注；1999年元分析不再写入1995年原著。
 
 ## 验收状态
 
