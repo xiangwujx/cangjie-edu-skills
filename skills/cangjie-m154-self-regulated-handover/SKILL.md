@@ -4,7 +4,7 @@ description: |
   当你想让学生从"被教"走向"自学"、考后只会难过不会归因，或想设计"扶上马再松手"的自我诊断机制时使用。语言信号：「怎么让他自己学」「考完就忘了」「不会复盘」「自主学习」「考试反思表」。适用于考后复盘、培养自主学习、元认知训练、家长/管理者逐步放权；不适用于新手早期与危机情境（此时不放手）。英文触发：self-regulated learning / exam wrapper / metacognition / scaffold fading / evaluate monitor adjust。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第七章（原理七）；第二节原理七分条（B级）；第五节论点六／金句表第七章；第四节五步流程⑤放；附录F「考试反思表」；第七节「移交循环」模型／对读三（SRL）
+source_chapter: 第七章（原理七；章首页188，正文188—216）；第二节原理七分条；第五节论点六；第四节五步流程⑤放；附录F「Exam Wrappers」pp. 251–254；第七节「移交循环」模型（蒸馏材料）
 tags: [self-regulated-learning, exam-wrapper, metacognition, scaffold-fading, autonomy]
 related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-motivation-three-plug, cangjie-m154-development-climate-fit]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 > 「要想成为自主学习者，学生必须学会评估任务的要求，评价自己的知识和技能，设计自己的学习方法，监控自己的学习进步，并根据需要调整自己的学习策略。」【原文】
 
-— 据解析文本「第五节 原文金句·第七章」与「第二节 原理七」【原文】，锚点：第七章原理句（B级·豆瓣读记转引）、第五节论点六、第四节五步⑤放、附录F考试反思表、第七节移交循环
+— 原著定位：Introduction, p. 6（原理七总述）；Chapter 7, pp. 188–216；Appendix F, pp. 251–254。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；「移交循环」是蒸馏者模型。
 
 ---
 
