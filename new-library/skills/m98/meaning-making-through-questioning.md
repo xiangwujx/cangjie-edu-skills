@@ -5,6 +5,9 @@ source_primary_text: Le modèle allostérique et les théories contemporaines
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
+internal_review: passed
+claim_status: author_primary_text_summary_plus_operational_extension
+source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
 # 以问题驱动意义生成
@@ -49,3 +52,11 @@ Giordan用血液循环和植物营养举例，指出仅告诉学生“血液循�
 
 ## 验收
 Giordan作者官网论文第3.1、3.3节直接支持学习者问题、意义生成和概念网络重组；1998年书目/目录确认第8章主题。内部逻辑验收通过。
+
+## quality_checks
+
+- [ ] 明确意义生成依赖学习者的问题、既有概念系统与新信息之间的关系。
+- [ ] 不得把‘问题先于知识’解释为不需要学科知识、系统讲解或教师指导。
+- [ ] 区分作者关于问题和意义生成的论述与本库七步教学流程。
+- [ ] 问题必须与目标知识、证据和可检验解释相连接。
+- [ ] 不得将中文译名‘意义炼制’扩写成作者提出的固定五步法。
