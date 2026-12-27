@@ -2,9 +2,9 @@
 name: cangjie-m157-proteus-choice
 description: |
   当你面对一项通用技术/工具（尤其是计算机、AI、编程环境），要决定把它塑造成"灌输/操练的载体"还是"让使用者主动建构的材料"时使用。语言信号：「这个工具到底该用来做什么」「是让孩子被动用还是主动做」「别又变成电子课本」。适用于教育科技选型、课程与产品设计、引入新工具的路线抉择；不适用于工具能力单一、无塑造空间的场合。英文触发：Proteus of machines / tool shaping choice / construction vs drill / who teaches whom.
-source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 原著锚点：导论「Computers for Children」；第1章「Computers and Computer Cultures」；第8章「Images of the Learning Society」。普罗透斯隐喻为原著概念；技术选型审计流程为本Skill迁移。
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 导论「Computers for Children」（1993年第二版p.3）；第1章「Computers and Computer Cultures」（p.19）；第8章「Images of the Learning Society」（p.177）。“Proteus of machines”与计算机可被塑造成不同教育工具的论述来自原著；技术选型审计流程为本Skill迁移。
 tags: [proteus, technology-choice, constructionism, cai-critique, design-decision]
 related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit, cangjie-m157-microworld-design, cangjie-m157-debugging-culture]
 ---
@@ -38,15 +38,15 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 > **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
 ### 案例 1：电子课本 vs 建构材料的抉择（第一章·计算机文化章）
-- **问题**：1980 年前后 Apple II 进入学校，行为主义的 CAI 操练软件正占领机房，被当作"更高效的教科书"。
-- **方法论的使用**：派珀特不追问机器性能，而追问塑造方向——是把计算机做成传递知识的电子课本，还是做成儿童建构知识的材料。
+- **问题**：计算机进入教育后，究竟被用来传递和操练既定内容，还是成为学习者编程、探索和表达思想的材料？
+- **方法论的使用**：比较两种使用路径——把计算机做成传递知识的教学机器，或作为儿童建构、探索和表达思想的材料；不把两者简化成“CAI一概错误、编程一概正确”。
 - **结论**：计算机的教育价值取决于具体用途与教学设计；Papert批判把计算机仅用作电子教科书的倾向，但不应将所有CAI活动一概判为无效。
 - **结果**：确立全书第一命题，并由"倒转命题"给出具体方向——让孩子为计算机编程。
 
 ### 案例 2：后续学者Neil Selwyn对LOGO/教育技术乐观叙事的批判（外部文献）
 - **问题**：LOGO 的乐观叙事遮蔽了什么？
-- **方法论的使用**：对"每个孩子一台微世界"的愿景施加三问——谁受益、谁付费、机房归谁。
-- **结论**：普罗透斯"可塑为任何形式"也意味着塑造方向受阶层与制度左右，"每个孩子"易落地为"某些学校的孩子"。
+- **方法论的使用**：本Skill构造公平性审计三问：谁能获得设备与账号？谁承担费用和维护？谁能决定工具的使用规则与学习内容？这三问是本Skill的制度分析工具，不归于Neil Selwyn原话。
+- **结论**：技术的可塑性同时带来资源、所有权和治理问题；是否造成不平等，须用实际接触机会、费用、数据治理与学习结果证据判断。
 - **结果**：提示技术选型还需审查资源分配、所有权与制度权力；这是后续批判视角的补充，不是Papert原著中的案例结论。
 
 ---
@@ -83,7 +83,7 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
    - 完成标准：明确标注每条路径的权力归属。
 3. **对照 CAI 反例**：把拟定方案与"电子课本"逐项比对，看是否只是换了外壳的操练。
    - 完成标准：能说出方案与 CAI 的三点差异；若说不出，判停并回到第2步。
-4. **施加塞尔温三问**：谁受益、谁付费、谁能接触（机房/账号/权限归谁）。
+4. **进行可及性与治理审计**：检查谁能接触工具、谁承担费用和维护、谁控制数据与使用规则；注明这是本Skill构造的制度审计问题。
    - 完成标准：三问均有具体回答，识别可得性风险。
 5. **写下方向声明**：用一句话锁定塑造方向与禁止方向。
    - 完成标准：产出"塑造成X、绝不塑造成Y"的定调句，作为后续设计的最高约束。
@@ -105,8 +105,8 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 ### 理论局限与待核问题（评析者判断）
 
-- 塑造方向由社会决定——派珀特的乐观低估了制度惯性（塞尔温、波斯曼的批判）。
-- 1980 年的硬件参照已陈旧；生成式 AI 使"孩子教计算机"命题被根本改写（第7节时代边界）。
+- 技术的塑造方向受学校制度、资源分配、平台治理和教师工作条件影响；这是本Skill提出的外部批判问题，具体判断须另有研究证据。
+- 1980年的技术环境与当代生成式AI不同；新工具改变了交互形式，但Papert关于学习者主动建构、外化想法和检验规则的问题仍可重新审视，不能简单宣告其命题失效。
 
 ### 容易混淆的邻近方法论
 
@@ -123,8 +123,12 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
-- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
-- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
+- **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
+- **1993年第二版目录与页码**：前言“The Gears of My Childhood”（pp. xviii–xx）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
+- **理论归属规则**：body-syntonic、microworld、powerful ideas、Proteus of machines等为Papert原著概念；各Skill中的五步法、三条件、诊断流程、评审清单、制度化“错误病历”等为蒸馏者的应用建模，不得倒置为Papert原样提出的程序。
+- **文本核验限制**：MIT Media Lab公开的1993年第二版文本可作为英文原文核验入口；本轮没有逐页核完所有案例与每一处引文。未核实的具体历史项目、案例效果和译文逐字措辞不得标为原文事实。
+- **书目核对来源**：MIT Media Lab原著页面及目录；Basic Books/Hachette官方2020版书目；中文译本图书馆目录与书目记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
