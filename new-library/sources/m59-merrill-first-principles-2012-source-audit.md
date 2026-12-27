@@ -1083,3 +1083,21 @@ Cook论文书目信息：Mary Jane Cook, *Designing Motivational Interviewing In
 审计判断：现有 `problem-centered-component-in-context-sequence` 已覆盖该循环的主要结构，本轮补入明确的循环核对步骤和2009原文页码；`problem-centered-whole-task-design` 已保留任务中心教学与弱指导PBL的边界。当前没有足够证据要求为第7章另增Skill。但2012年第7章仍未被原文覆盖，以上不能标记为该章已完成。
 
 来源：Merrill (2009), *First Principles of Instruction*, official pp.53–55, author-hosted PDF; https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf。
+
+
+## 4AT. 第8章结构框架与学习者互动：作者原始交叉文本核验
+
+2012年目录确认第8章 *Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction* 起始于印刷p.171；本轮仍未取得该章连续正文。
+
+本轮读取Merrill & Gilbert (2008)作者官网原始稿 *Effective Peer Interaction in a Problem-centered Instructional Strategy*（*Distance Education*, 29(2), pp.199–207）。该文直接给出：
+- 同伴互动应嵌入真实问题递进，并由教师设计必要的方向与结构；支持物可包括worked problems、结构化问题和评价量规。
+- 四阶段互动形式：激活阶段peer-sharing；示范阶段peer-discussion与peer-demonstration；应用阶段peer-collaboration；整合阶段peer-critique及问题扩展。
+- 纯粹的peer-telling（轮流汇报/复述信息）通常是较弱形式，不能替代围绕问题解决的讨论和协作。
+- 同伴批评应采用建设性方式，批评须伴随改进建议；各阶段互动在实际教学中可自然衔接、重叠。
+- 结构化问题为互动提供学习目标、方向和表现依据，帮助学习者检验并调整心智模型。
+
+现有 `structured-peer-interaction` 已覆盖四阶段形式和个人先做—小组整合—同伴批评程序；本轮补入反peer-telling边界、建设性反馈和阶段衔接要求。现有 `structural-framework-design` 已覆盖结构—指导—教练—反思循环，但该循环的证据来自Merrill 2009章节，不应误归为2012年第8章已核验内容。
+
+审计判断：第8章标题与2008作者论文共同支持结构框架和学习者互动是相互关联的增强模块，但没有2012第8章正文，不能确认其具体组织方式、结构模板、执行顺序和评价要求。当前不新增Skill，不标记第8章覆盖完成。
+
+来源：Merrill, M. D., & Gilbert, C. G. (2008). *Effective Peer Interaction in a Problem-centered Instructional Strategy*. Distance Education, 29(2), 199–207. 作者原始稿：https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf。
