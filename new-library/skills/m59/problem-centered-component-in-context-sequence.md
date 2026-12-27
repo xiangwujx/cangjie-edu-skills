@@ -8,7 +8,7 @@ status: draft
 claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2007a). First Principles of Instruction: A Synthesis, pp.62–71."
-  - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, JRTE 40(1), pp.5–22."
+  - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, JRTE 40(1), pp.16–18."
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
   - "Merrill, M. D. (2002). First Principles of Instruction, ETR&D 50(3), pp.43–59."
 quality_checks:
