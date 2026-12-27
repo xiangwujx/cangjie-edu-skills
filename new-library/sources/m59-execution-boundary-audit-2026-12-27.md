@@ -55,3 +55,12 @@ Corrected output to:
 - assessment-task interface.
 
 This keeps the progression Skill responsible for instructional sequence architecture while exposing the data needed by the separate assessment Skill. GitHub update succeeded.
+
+### 4. Skill handoff graph correction
+
+The cross-Skill handoff contract initially placed Tell/Show/Ask/Do event mapping after the component-in-context sequence. That order was inconsistent with the actual dependency: the sequence Skill must consume the event applicability map to decide when each valid event enters the fixed task progression.
+
+Corrected the handoff graph to:
+whole-task specification → task progression → component analysis → Tell/Show/Ask/Do applicability mapping → component-in-context scheduling → Show/Do implementation.
+
+The component-in-context contract now explicitly receives the event applicability map and outputs a task–component–event timing matrix plus support-needs record. It does not own event classification or coaching fade. GitHub update succeeded.
