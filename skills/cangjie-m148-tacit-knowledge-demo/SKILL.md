@@ -3,7 +3,7 @@ name: cangjie-m148-tacit-knowledge-demo
 description: |
   当老手"一眼看出问题却说不出理由"、你想选人用人却只有分数、或想把说不清的经验变成可传递的能力时使用。语言信号：「他说不出为什么」「凭直觉但一直对」「怎么把经验教给别人」「高分不等于会干」。适用于关键岗位选聘、专家经验传承、实用智力评估、师徒制；不适用于把"说不清"当拒绝说明的挡箭牌，也不把缄默知识当玄学直觉或情商。英文触发：tacit knowledge / practical intelligence / hard to articulate / expert intuition / situation judgment test.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第9章社会与实用智力（缄默知识、社会判断）；第10章异常智力；表6-1十二个关键概念；第七节与布迪厄对读
+source_chapter: 原著锚点：第9章「Social and Practical Intelligence」；第10章相关讨论。解析材料锚点：第三节缄默知识迁移示例及第七节与布迪厄的比较。
 tags: [tacit-knowledge, practical-intelligence, expertise, demonstration, selection]
 related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatization, cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 > **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
-> 「最要紧的知识，往往是最说不出口的那部分。」「他知道'怎么做'却说不出的那部分，能不能让他示范一次？——这是缄默知识的唯一入口。」【转述·推断】
+> 「最要紧的知识，往往是最说不出口的那部分。」「他知道'怎么做'却说不出的那部分，能不能让他示范一次？」【转述·推断；示范是可用方法之一，不是唯一入口】
 
 — 据解析文本「第六节 三、金句式表述（转述）」与「第三节 二、问句四」【转述·推断】，锚点：第9章社会与实用智力、表6-1、第七节对读布迪厄
 
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：关键岗位选聘的情境判断＋示范讲述（第三节 迁移四，分析者重建）
 - **问题**：IQ／学业分数高不等于缄默知识厚，反之亦然，单靠分数选人会失灵。
@@ -97,13 +99,13 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 - 把缄默知识等同直觉玄学或情商。
 - 需要明确规则、可审计流程的合规场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把实用智力当情商，混用两个构念。
 - 把实用智力当情商，混用两个构念。
 - 宣称文化公平，却仍以主流标准判"适应"（第七节表7-1）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 缄默知识测量以自评为主，增量效度弱（第七节成败评估表7-2）。
 - 无学校教育人群的田野研究的细节标【待核实】，跨文化证据有限。
