@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_scope_and_internal_logic_only
 claim_status: author_case_themes_plus_analyst_operationalization
 tags: [saito-takashi, learning-methods, study-skills, adult-learning]
-related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-learning-output-loop]
+related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-mismatch-attribution]
 ---
 
 # 学习输出循环：把输入转化为可检验的表达与应用
@@ -36,12 +36,12 @@ related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-l
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 输入材料并标出关键概念。
-2. 2. 用自己的话解释核心内容。
-3. 3. 生成笔记、图示、问题或作品。
-4. 4. 在新情境中应用。
-5. 5. 收集反馈并定位理解缺口。
-6. 6. 回到材料补学并再次输出。
+1. 输入材料并标出关键概念。
+2. 用自己的话解释核心内容。
+3. 生成笔记、图示、问题或作品。
+4. 在新情境中应用。
+5. 收集反馈并定位理解缺口。
+6. 回到材料补学并再次输出。
 
 **完成标准：** 能明确学习目标、所选方法、实际产出和复核依据。
 
