@@ -13,7 +13,6 @@ description: |
   当现有学校结构持续阻碍教育目标实现时，探索超越局部修补的制度替代方案。
 source_chapters:
   - "Chapter 10, Beyond the Schools We Have"
-claim_status: provisional_source_limited
 
 # 学校制度重构与未来方案设计
 
