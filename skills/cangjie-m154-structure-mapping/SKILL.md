@@ -2,7 +2,8 @@
 name: cangjie-m154-structure-mapping
 description: |
   当你教一个复杂领域、学生记住了点却串不成网、想解释"专家和新手差在哪"时使用。语言信号：「知识点记了不会用」「给他地图别只添景点」「专家新手差距」「画概念图」「知识串不起来」。适用于课程设计、概念图绘制、显性化知识结构、帮助迁移；不适用于启蒙阶段过度结构化（会压灭兴趣）。英文触发：knowledge organization / expert novice / concept map / structure of knowledge / schema。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第二章（原理二）；第二节原理二分条；第五节论点二／金句表第二章；第四节五步流程②织；第七节「织网优先」模型
 tags: [knowledge-organization, expert-novice, concept-map, schema, structure]
 related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-conditions, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 # 织网明构：差距在结构，不在数量
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「学生组织知识的方式会影响其学习方式和知识运用。」【原文】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1："听懂却不会"的知识组织断点（第四节枢纽问题）
 - **问题**：讲解清晰、例题充分，学生却无法运用。
@@ -95,13 +100,13 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 - 结构优势不成立的跨域场景——专家图式只在相关领域有效。
 - 纯技能操作训练（结构价值低时）。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 只教景点不教地图——堆积知识点而不显性化结构。
 - 把结构当清单——概念图画成条目罗列，没有联结。
 - 启蒙期过度结构化——网要随图长大，不能一上来就塞满。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 默认教师有调节权，但结构化教学的制度条件书中未讨论。
 - 案例以大学课堂为主，向中小学转译需读者自行完成。
@@ -121,6 +126,8 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二章原理句A级双源核验、第五节金句表与论点二、第四节五步②织、第七节织网优先多处佐证）／V2 ✓（可外推到自学、课程设计、知识管理等书中未逐一展开的场景）／V3 ✓（"差距在结构不在数量""给地图别只添景点"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
