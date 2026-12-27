@@ -2,7 +2,7 @@
 name: cangjie-m123-motivation-analysis-coordinator
 description: |
   面对学习、工作或家庭中的低参与、被动服从或短期高表现，需要综合分析动机和环境时使用。
-source_book: Analyst synthesis across Deci and Flaste, Why We Do What We Do (1995)
+source_book: Analyst synthesis across Deci and Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995)
 source_chapter: Whole-book synthesis; no author-defined nine-step model
 source_pages: "Analyst-created four-part coordinator"
 source_coverage: 1995_english_bibliographic_record_and_table_of_contents_plus_preview
@@ -18,7 +18,7 @@ related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangji
 
 ## R — 原著依据与职责
 
-旧版“动机九步流程”未在Deci与Flaste 1995年原著中核实为作者提出的正式模型。本库将原书关于内在/外在动机、自主性、胜任感、奖励和社会环境的主题整合为四个分析阶段：观察行动、识别调节方式、审查环境支持、调整并复盘。
+旧版“动机九步流程”未在Deci与Flaste 1995年原著中核实为作者提出的正式模型。本库将原书关于内在/外在动机、自主性、胜任感、奖励和社会环境的主题整合为四个分析阶段：①观察行动并识别调节方式；②审查环境支持；③设计并实施调整；④观察结果并修订判断。
 
 ## I — 方法论原则
 
@@ -34,12 +34,10 @@ related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangji
 
 ## E — 执行步骤（本库操作化）
 
-1. 观察行动表现及其发生条件。
-2. 询问行动者为何参与，区分兴趣、价值认同、压力和奖惩。
-3. 检查环境是否支持自主、胜任和关系需要。
-4. 调整任务意义、选择空间、反馈和支持方式。
-5. 观察参与质量和持续性是否改变。
-6. 根据新证据修订判断。
+1. **观察与识别：** 记录行动表现及发生条件，询问行动者为何参与，区分兴趣、价值认同、压力和奖惩。
+2. **环境审查：** 检查环境是否支持自主、胜任和关系需要，并核对任务难度、规则与反馈。
+3. **调整设计：** 调整任务意义、选择空间、反馈和支持方式，明确可检验的变化指标。
+4. **复测修订：** 观察参与质量和持续性，根据新证据修订判断。
 
 **完成标准：** 能把行动表现、动机调节方式和环境条件联系起来，并提出可检验的调整方案。
 
