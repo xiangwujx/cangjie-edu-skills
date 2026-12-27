@@ -6,6 +6,7 @@
 - 方法论框架：见 `FRAMEWORK.md`（能力分层与工作线）
 - m116《课程理论》体系重构：见 `audits/m116/SYSTEM-ARCHITECTURE.md`（十八项 Skill 的职责边界、调用顺序与理论归属控制）
 - m116《课程理论》教材溯源：见 `audits/m116/SOURCE-MAP.md`（2020第二版正式目录、1996初版页码及版本使用边界）
+- m116《课程理论》平行一手论文：见 `audits/m116/PRIMARY-SOURCE-1994-PARADIGMS.md`（施良方1994年课程探究范式论文，作为第八至十章的理论来源对照）
 - m116《课程理论》缺口审查：见 `audits/m116/GAP-ANALYSIS.md`（十八项体系、章节映射及待核验缺口）
 - 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
 
