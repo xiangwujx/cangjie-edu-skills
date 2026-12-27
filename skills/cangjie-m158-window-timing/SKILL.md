@@ -4,7 +4,7 @@ description: |
   当你要决定"现在该不该做这件事"——判断学习者/团队/自己是否已到可接受的成熟窗口，担心提前施教或错过时机时使用。语言信号：「现在是不是太早」「时机到了吗」「还没准备好」「拔苗助长」「敏感期」。适用于育儿与教学分期、人才培养梯队、谈判与个人学习路径设计；不适用于时机成本极低、可随时重试的场景。英文触发：window of opportunity / readiness / sensitive period / developmental timing / stage gate.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 4.2核心概念「敏感期与发展的内在秩序」；六.STEP3找到对象的内在秩序（时机分析）；3.2应用启示「阶段不可逆检查表」；9.2思维模型「窗口期决策」
+source_chapter: 原著锚点：Livre I—V关于儿童发展阶段与教育安排的整体论述，尤其Livre I—III。现代“敏感期/窗口期/阶段闸门”术语为分析者迁移，不是卢梭原著的神经发展术语。
 tags: [timing, readiness, sensitive-period, staging, patience]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop, cangjie-m158-capacity-desire-ratio, cangjie-m158-pollution-source-diagnosis]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-consequence-feedb
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 心智能力有其不可提前的自然成熟期，提前施教等于对未成熟的器官施加重负。【原文·要点】
+> 卢梭主张教育安排应考虑儿童能力的发展阶段，避免超越其经验与判断准备程度。【原著观点概括；“敏感期/窗口期”为后来的分析性转译】
 
 — 据解析文本「4.2 敏感期与发展的内在秩序」与「六.STEP3」【原文·要点】，锚点：4.2敏感期、六.STEP3、3.2阶段不可逆检查表、9.2窗口期决策
 
