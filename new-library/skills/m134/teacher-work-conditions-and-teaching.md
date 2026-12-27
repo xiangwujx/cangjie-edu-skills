@@ -13,7 +13,6 @@ description: |
   当教学质量改进只要求教师个人努力时，检查工作条件、专业支持和组织安排。
 source_chapters:
   - "Chapter 6, Teachers and the Circumstances of Teaching"
-claim_status: provisional_source_limited
 
 # 教师工作条件与教学质量分析
 
