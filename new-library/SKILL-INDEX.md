@@ -65,7 +65,7 @@
 
 原著语言：英语。版本：Pfeiffer / John Wiley & Sons，2012，ISBN 978-0-470-90040-6。出版社目录列22章。
 
-**当前状态：工作稿，未验收。** 2012年原著直接可读范围目前为第1章印刷pp.5–18；第2–22章尚未取得可核验正文。下列候选Skill结合作者公开的2002、2006、2007、2008、2009年原始论文/章节建立，均明确标为draft，不得视为已完成整本书蒸馏。
+**当前状态：工作稿，未验收。** 2012年原著直接可读范围目前为第1章印刷pp.5–18；第2–22章尚未取得可核验正文。下列候选Skill结合作者公开的2002、2007、2008、2009年原始论文/章节建立，均明确标为draft，不得视为已完成整本书蒸馏。
 
 | 序号 | Skill ID | 名称 | 当前主要依据 |
 |---:|---|---|---|
@@ -74,7 +74,7 @@
 | 3 | merrill-prior-experience-activation | 先备经验激活与认知结构搭桥 | Merrill 2002；2012第1章 |
 | 4 | merrill-demonstration-outcome-alignment | 演示形式与学习结果类型匹配 | Merrill 2002；2009章；2012第1章 |
 | 5 | merrill-application-feedback-coaching-fade | 应用练习、反馈与指导渐退 | Merrill 2002；2009章；2012第1章 |
-| 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；Merrill & Gilbert 2008 |
+| 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；Merrill & Gilbert 2008；Merrill 2009 |
 | 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002；2007 |
 | 8 | merrill-component-knowledge-skill-analysis | 整体任务的成分知识与技能分析 | Merrill 2007；2009 |
 | 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2009；2012第1章 |
