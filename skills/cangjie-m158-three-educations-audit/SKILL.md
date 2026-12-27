@@ -4,7 +4,7 @@ description: |
   当你发现一个人接收到的多方信号互相矛盾（家庭说一套、学校做一套、同伴信一套），导致人格扭曲或执行走样，想做一致性审计时使用。语言信号：「说的一套做的一套」「言行不一」「到底听谁的」「制度和文化打架」。适用于家庭教育、组织制度与文化诊断、教育方案协调性审查；不适用于单一信号源或信号本身无冲突的场景。英文触发：three educations / consistency audit / mixed signals / institutional alignment.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 4.2核心概念「自然的教育/人为的教育/事物的教育」；4.3案例2；4.4应用启示「一致性审计」；9.2思维模型「三教育协调模型」
+source_chapter: 原著锚点：Livre I开篇关于自然、人的教育与事物的教育三种来源及其协调关系。三渠道一致性审计表与组织迁移模型为本Skill建构。
 tags: [consistency, three-educations, alignment, diagnosis, values-audit]
 related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-audit, cangjie-m158-negative-education, cangjie-m158-consequence-feedback-loop]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-a
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 「只有使三种教育协调一致的教育，才是好的教育。」【原文】
+> 卢梭认为自然的教育、人的教育与事物的教育应尽可能协调一致。【原著观点概括，非逐字引文】
 
 — 据解析文本「4.2 核心概念·三种教育」与「4.4 应用启示·一致性审计」【原文】，锚点：4.2三种教育、4.3案例2、4.4一致性审计、9.2三教育协调模型
 
