@@ -97,7 +97,8 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 4. Merrill, M. D., & Gilbert, C. G. (2008). “Effective Peer Interaction in a Problem-centered Instructional Strategy.” *Distance Education*, 29(2), 199–207. 作者网站公开11页PDF。覆盖以任务序列组织同伴协作、结构化同伴互动与评价。
 5. Merrill, M. D. (2009). “Finding e3 (Effective, Efficient and Engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 作者网站公开17页PDF。覆盖课程评价表、教学事件摘要、演示/应用质量量规、组件技能分析、同伴互动及多媒体原则。
 6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
-7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。\n8. Merrill, M. D. (2006). “Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies.” In Elen & Clark (Eds.), *Handling Complexity in Learning Environments: Theory and Research*, pp.265–281. 作者网站公开27页PDF。覆盖复杂任务整体表现测量、三种表现分级方案、教学策略层级假设及激活/结构/反思/创造/公开表现的增量假设。
+7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。
+8. Merrill, M. D. (2006). “Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies.” In Elen & Clark (Eds.), *Handling Complexity in Learning Environments: Theory and Research*, pp.265–281. 作者网站公开27页PDF。覆盖复杂任务整体表现测量、三种表现分级方案、教学策略层级假设及激活/结构/反思/创造/公开表现的增量假设。
 
 这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
 
@@ -112,7 +113,8 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf>
 - Merrill 2009, *Finding e3 Instruction*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
 - Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
-- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>\n- Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*（Elen & Clark编，pp.265–281）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf>
+- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>
+- Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*（Elen & Clark编，pp.265–281）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf>
 - Wiley章节教学资源入口（登录保护）：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
 
 ## 5. 初步方法单元（候选，不是最终清单）
