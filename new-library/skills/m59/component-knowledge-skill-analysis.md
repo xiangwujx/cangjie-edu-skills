@@ -51,7 +51,7 @@ quality_checks:
 
 # B — Boundaries
 
-原著明示：Merrill 2007将成分知识分为information-about、parts-of、kinds-of、how-to、what-happens五类，并区分一般信息与具体表征；其知识对象分析包含整体任务结果、子任务、产物、定义属性、排序属性、步骤和执行示范。2009年E3文章再次给出成分分析程序。操作化扩展：成分图谱和追溯检查。
+原著明示：Merrill 2007b将成分知识分为information-about、parts-of、kinds-of、how-to、what-happens五类，并区分一般信息与具体表征；整体任务的知识对象主要由kinds-of和how-to成分构成，包括最终产物、子任务、子任务产物、定义属性、排序属性、步骤和执行示范。2007a综合稿和2009年E3文章再次支持成分分析与教学事件匹配。操作化扩展：成分图谱和追溯检查。
 边界：分析粒度需足以支持示范和应用，不应无限拆分成无法在真实任务中使用的微技能。
 
 ## 原著依据与证据边界
