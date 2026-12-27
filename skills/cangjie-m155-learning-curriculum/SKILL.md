@@ -2,7 +2,8 @@
 name: cangjie-m155-learning-curriculum
 description: |
   当你要设计课程或培养路径，纠结"按抽象知识点切片讲"还是"围绕真实实践流程让学习者自然进阶"时使用。语言信号：「课程怎么排」「按知识点还是按项目」「学完就不会用」「教学课程和学习课程」。适用于课程设计、实训体系、入职培养、项目制学习；不适用于基础知识必须系统先行讲授的数学/物理基础理论场景。英文触发：learning curriculum / teaching curriculum / learning trajectory / project-based / authentic practice.
-source_book: 《情境学习：合法的边缘性参与》 莱夫、温格
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第4章「合法的边缘性参与」；三（四）模型四：学习课程/学习轨迹模型；二（二）核心立论；五（一）框架4；六（二）核心概念表
 tags: [learning-curriculum, learning-trajectory, curriculum-design, authentic-practice, project-based]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-situated-learning-lens, cangjie-m155-apprenticeship-five-steps]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 # 学习课程 vs 教学课程：让课程沿真实实践的轨迹展开
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**原著底本为Lave与Wenger 1991年 *Situated Learning: Legitimate Peripheral Participation*。中文译本2004年题名《情景学习：合法的边缘性参与》。本书五章结构以剑桥大学出版社正式目录为准。引号中的中文表述多为转述或蒸馏者归纳，不得当作原著逐字引文。尤其须区分：1991年原著中的“实践共同体”讨论，与Wenger 1998年对实践共同体三维度（相互投入、共同事业、共享技艺库）的后续系统阐述；后者不能无标注地倒置为1991年原著的原始模型。
 
 > 「真实的'学习课程'（实践中的参与轨迹）优于人为的'教学课程'（抽象知识安排），整体实践优于碎片知识。」【转述·推断，第4章】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
 ### 案例 1：裁缝学徒的完整实践轨迹（三（一）书中案例）
 - **问题**：裁缝课程该按知识点拆讲还是按实践展开？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 - 无真实实践流程可依托的纯理论学习。
 - 时间紧、只需掌握少量事实的任务。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把课程等同于知识点切片的排序，忽略观念与任务的组织方式。
 - 认为真实实践完全取代正式教学——作者并未否定一切教学价值。
 - 只用知识点测验评价，忽略真实实践能力。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 对基础概念系统讲授的价值评估不足，立场偏激进。
 - 对正式学校教育分析薄弱，操作化指导较少。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章、三（四）模型四、二（二）核心立论、五（一）框架4、六（一）（二）多处佐证）／V2 ✓（可外推到课程设计、项目制学习、入职培养等书中未明说场景）／V3 ✓（"真实学习课程优于人为教学课程"为反直觉判断）
-- **来源文件**：莱夫+温格《情境学习：合法的边缘性参与》.md
+- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
 - **蒸馏时间**：2026-12-18
