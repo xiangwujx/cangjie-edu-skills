@@ -1671,3 +1671,20 @@ YES24韩国电子书页面确认ISBN 9781118235027、EPUB DRM、出版日期2012
 - Designing Interactive Instructional Templates YouTube播放列表：https://www.youtube.com/playlist?list=PLU3pSABcfKnrjl-4FVU9ndLTn0HvPoUkL
 
 **状态：**增加作者本人辅助材料的可用性边界与后续核验路径；未取得新正文或课程作业材料，2012原著正文覆盖率不变。
+
+
+## 4BY. 第3章概念成分教学的二手线索与作者2015视频定位（2026-12-27）
+
+本轮检索到Thomas H. (2019)对Merrill First Principles中conceptual/kinds-of component skill的专题说明。文章给出以下细节线索：概念类名、区分属性定义、正例/反例；示范中使用matched examples；应用要求识别未见过的新实例和反例，并逐步增加区分难度；文章还引用Merrill 2015年Lesson 8“Matched Example Instructional Template”视频（YouTube视频ID 0kUx1WormJ4）。
+
+证据归属必须严格区分：
+- Thomas H.文章是2019年学习设计者的二手解释，不能作为Merrill 2012第3章正文证据；其中“至少三个例子”等具体规则应回到作者原文/视频核验，不能直接写成2012年原著要求。
+- Merrill 2015 Lesson 8是作者本人后续视频材料，属于作者配套教学/扩展；它可以帮助核验matched example模板如何实施，但不能倒推为2012年原书文字。
+- 该线索与现有component-knowledge-skill-analysis、demonstration-outcome-alignment及application-feedback-coaching-fade相关，暂不新增Skill。后续取得2012第3章正文时，重点核验概念定义/区分属性、matched example与non-example、未见实例应用是否由作者明确提出，以及它们在五类内容中的适用边界。
+
+来源：
+- Thomas H. (2019), “Conceptual knowledge in Merrill’s First Principles of Instruction”: https://mybrainisopen.net/conceptual-knowledge
+- Merrill (2015), Lesson 8 “Matched Example” Instructional Template: https://www.youtube.com/watch?v=0kUx1WormJ4
+- Merrill本人视频频道：https://www.youtube.com/@mdavidMerrill
+
+**状态：**仅增加第3章内容类型方法的检索线索，没有取得2012第3章正文或2015视频转录；章节覆盖率不变。
