@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_identity_and_claim_boundary_only
 claim_status: book_context_plus_analyst_operationalization
 tags: [ikeya-yuji, child-development, neuroscience, parenting, evidence-check]
-related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-individual-development-variation, cangjie-m120-neuroscience-claim-audit]
+related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-individual-development-variation, cangjie-m120-repetition-and-prediction-hypothesis]
 ---
 
 # 育儿脑科学主张审查：区分研究证据、作者解释与个案观察
@@ -36,12 +36,12 @@ related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-indi
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 准确摘录待审查主张。
-2. 2. 找到作者引用的原始研究。
-3. 3. 识别研究对象、样本和方法。
-4. 4. 区分相关、因果和机制推测。
-5. 5. 检查研究结论是否适用于儿童真实养育场景。
-6. 6. 将结论标为证据较强、有限、推测或无法核验。
+1. 准确摘录待审查主张。
+2. 找到作者引用的原始研究。
+3. 识别研究对象、样本和方法。
+4. 区分相关、因果和机制推测。
+5. 检查研究结论是否适用于儿童真实养育场景。
+6. 将结论标为证据较强、有限、推测或无法核验。
 
 **完成标准：** 能区分观察事实、发展假设、证据强度、风险边界和回应方案。
 
