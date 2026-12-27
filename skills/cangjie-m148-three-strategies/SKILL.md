@@ -3,7 +3,7 @@ name: cangjie-m148-three-strategies
 description: |
   当你在困境中反复"再努力一点"却无进展，或需要判断该改变自己、改变环境还是换掉环境时使用。语言信号：「该不该换赛道」「已经很努力了还是不行」「适应还是改变规则」「要不要退出」。适用于基层项目推进、职业与团队困境诊断、个人重大选择；不适用于把"换环境"当逃避合理化的场合，也不把三策略当成性格类型。英文触发：adapt shape select / contextual intelligence / should I leave / situational diagnosis / practical intelligence.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 第2章情境（适应／塑造／选择）；第9章社会与实用智力；第三节「模型二：三策略」与迁移二
+source_chapter: 原著锚点：第2章「The Context of Intelligence」；第9章社会与实用智力相关讨论。解析材料锚点：第三节三策略模型及迁移示例。
 tags: [contextual, adaptation, shaping, selection, decision]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-demo, cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit]
 ---
@@ -32,7 +32,9 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
 ### 案例 1：基层项目困境诊断（第三节 迁移二，分析者重建）
 - **问题**：项目推进受阻，团队习惯性反应是"再加把劲"。
@@ -97,14 +99,14 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 - 问题本质是能力与步骤缺陷（用 `cangjie-m148-component-diagnosis`）。
 - 环境标准本身涉及公平与权力问题，非个人策略可解决。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"适应"当顺从，要求个体单方面迁就。
 - 三策略本身是理论分类，不自动构成可量化的决策算法；若将其用于具体决策，必须补充情境标准、证据与结果指标。
 - 把条件性描述误写成“适应优于塑造优于选择”的普遍固定顺序。
 - 把换环境当逃避合理化，缺少资源、时机、替代方案证据。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 情境亚理论几乎不可操作，是全书最弱的一环（第二节论证强度分布、第五节审计）。
 - "相关环境由谁定"是隐藏前提：被试自定则无法比较，研究者定则回到主流标准（第七节）。
