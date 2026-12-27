@@ -36,7 +36,7 @@ source_coverage：bibliographic_and_partial_preview_with_selected_original_artic
 
 m85已完成内部逻辑验收：前两项Skill accepted。dilemma-interview和stage-diagnosis-lens迁移至m86；just-community迁移到后续实践来源；plus-one-dialogue转共享/外部来源；moral-critical-four降为共享工具。
 
-source_coverage：bibliographic_and_partial_preview。
+source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。
 验收范围：internal_coherence_only。
 最终报告：m85-final-acceptance-2026-12-27.md。
 
