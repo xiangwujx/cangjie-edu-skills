@@ -2,7 +2,8 @@
 name: cangjie-m163-blueprint-table
 description: |
   当你要出一份试卷、设计一套评测题、或规划任何"目标×内容"的覆盖分配，想避免"讲到哪考到哪"的随意性时使用。语言信号：「怎么出题」「考点怎么分布」「题量和分值怎么定」「先画蓝图」。适用于命题、测验规划、考核方案设计、内容矩阵规划；不适用于探索性、边做边改的任务。英文触发：test blueprint / table of specifications / two-way chart / item allocation.
-source_book: 《教育测量与评价》 诺曼·爱德华·格朗兰德
+source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
+source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
 source_chapter: 第三节 全书思维框架（F3规划框架）；第四节 关键核心概念（双向细目表）；第五节 五步可复用流程②画蓝图；第六节 金句3
 tags: [blueprint, table-of-specifications, planning, coverage, allocation]
 related_skills: [cangjie-m163-behavioral-objective, cangjie-m163-item-type-match, cangjie-m163-assessment-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m163-behavioral-objective, cangjie-m163-item-type-match
 
 # 双向细目表：先画蓝图，再动手出题
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与术语规则：**本轮以Gronlund 1985年第五版 *Measurement and Evaluation in Teaching* 为主要参照。1981年第四版与1990年第六版（后者与Robert L. Linn合著）不可混为同一版本。Gronlund 1970年关于课堂教学行为目标的文章、1973年标准参照测验著作是独立出版物，只有在明确标注时才作为补充来源，不自动视为本书章节。解析文本中的F1—F9、五步闭环、质量三件套等可能是蒸馏者归纳，不等同原著目录或原表。
 
 > 「命题先作测验计划表；以目标×内容交叉分配题量与分数……防止'讲到哪考到哪'的随意性。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m163-behavioral-objective, cangjie-m163-item-type-match
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Gronlund第五版中的测量评价论述、作者其他年份的独立著作/论文、后续测量学发展，以及本Skill构造的跨场景应用必须分别标明。不得将后续效度理论或外部文章倒置为1985年教材原文。
 
 ### 案例 1：按"内容单元×目标层级"分配题型（测验规划单元 / 第四节）
 - **问题**：一份课堂测验该考哪些内容、各考到什么层级、用何种题型？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m163-behavioral-objective, cangjie-m163-item-type-match
 - 只需几道题的小测，画蓝图成本大于收益。
 - 纯事实记忆的随堂抽查。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - "讲到哪考到哪"的随意命题——蓝图缺失。
 - 把细目表当形式主义 filler——它是防随意的最低防线，不是走过场。
 - 蓝图再精，目标错了全卷南辕北辙。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 蓝图只担保目标与内容的匹配，不担保目标本身正当（阿普尔"谁的知识"之问）。
 - 目标达成模式的结构性缺口：蓝图无法处理非预期结果（斯克里文目标游离评价）。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m163-behavioral-objective, cangjie-m163-item-type-match
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（F3规划框架、第四节双向细目表概念表、第五节流程②、第六节金句3多处佐证）／V2 ✓（可外推到写作提纲、考核方案、项目矩阵等书中未明说场景）／V3 ✓（"蓝图通过前不动笔""蓝图不担保目标正当"为反直觉判断）
-- **来源文件**：诺曼·爱德华·格朗兰德《教育测量与评价》.md
+- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
+- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
 - **蒸馏时间**：2026-12-18
