@@ -1,5 +1,5 @@
 ---
-name: m116-curriculum-issues-analysis
+name: cangjie-m116-curriculum-issues-analysis
 description: 对课程基本问题进行概念澄清、维度比较和价值冲突分析。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
