@@ -1,7 +1,7 @@
 ---
 name: kohlberg-public-school-justice-education-boundary-analysis
 source_book: Lawrence Kohlberg, The Philosophy of Moral Development: Moral Stages and the Idea of Justice (1981)
-source_chapter: Chapter 8, Moral and Religious Education and the Public Schools: A Developmental View, pp. 294–306
+source_chapter: Chapter 8, Moral and Religious Education and the Public Schools: A Developmental View, pp. 294–310
 original_publication: "Moral and Religious Education and the Public Schools: A Developmental View", in Religion and Public Education (1967), pp. 164–183
 related_earlier_text: "Moral Education in the Schools: A Developmental View", The School Review 74(1) (1966), pp. 1–30
 status: provisional_source_limited
