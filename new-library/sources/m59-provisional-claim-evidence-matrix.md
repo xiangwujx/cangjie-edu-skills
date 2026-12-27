@@ -358,3 +358,13 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 | Adding Assessment Capabilities to PowerPoint | 451 | 未取得 | 目录标题及索引确认涉及PowerPoint assessment capabilities | 功能实现方式、操作步骤、输入输出、运行环境和兼容性未知 |
 
 不将该附录直接归入学习者复杂任务表现评价或第18章设计评价；取得正文后再判断其是独立工具Skill还是评价Skill的技术附件。
+
+
+## 第12–13章目标设定与问题原型索引线索
+
+| 章节 | 索引词项 | 可能的方法单元 | 现有候选边界 | 状态 |
+|---|---|---|---|---|
+| 第12章 Designing Functional Prototypes（p.273） | Identify Content Goal and Learner Population；Designing Functional Prototypes | 内容目标/学习者群体确定；功能原型构建 | Pebble负责宏观设计层级，不等于原型构建程序 | 仅索引线索，正文未取得 |
+| 第13章 Design a Problem Prototype（p.299） | Acquire a Sample of Problem Portrayals；Furniture Sales；Design a Problem Prototype | 问题表征样本收集、比较和问题原型构建 | Whole-task Skill负责任务规格，未覆盖样本选择和原型构建规则 | 仅索引线索，正文未取得 |
+
+不得从这些词项推断步骤、样本数量、典型性标准或停止条件。
