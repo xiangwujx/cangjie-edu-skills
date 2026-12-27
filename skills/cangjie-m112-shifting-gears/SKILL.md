@@ -2,8 +2,8 @@
 name: cangjie-m112-shifting-gears
 description: |
   当你发出我信息后对方立刻防御、顶撞或沉默，对话从理解滑向对抗，想及时切换到倾听、降温后再回来时使用。语言信号：「我一说他就炸」「越说越僵怎么收场」「刚才不该那么说」。适用于表达受阻、对抗升温、同一对话里双方窗口来回切换；不适用于对方冷静顺畅接受的场合，也不是迂回施压的技巧。英文触发：shifting gears / switch from expressing to listening / defuse conflict / de-escalate / repair the conversation.
-source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
-source_chapter: 四.2核心概念精释◆换挡；三 第五环立界；六 第四步换挡校准；二.2理论革新
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised edition (Harmony, 2000, ISBN 9780609806937, 384 pp.). Foundational first edition: P.E.T., Parent Effectiveness Training: The Tested New Way to Raise Responsible Children (P.H. Wyden, 1970, 338 pp.). The 2015 Chinese edition《P.E.T.父母效能训练：让亲子沟通如此高效而简单》（琼林译，中国发展出版社，ISBN 9787517703822）has a 16-chapter contents list matching the 2000 revision; its copyright-page base edition is not independently inspected. The 2019 50th Anniversary edition is a later separate revision. The 2000 book describes the interactional sequence in which an I-Message gives the child a problem and the parent then responds with Active Listening. Gordon Training International’s later account says this shift came to be called “Shifting Gears”; distinguish the behavior described in the book from the later named training label.
+source_chapter: 2000 revised edition, Chapter 7 “Putting I-Messages to Work” (pp.138–159) for the I-Message and the child’s defensive response; Chapters 3–4 (pp.36–105) for Active Listening. The label “Shifting Gears” is explained in later Gordon Training International material; it is not a standalone chapter title in the 2000 book.
 tags: [shifting-gears, de-escalation, repair, listening, dynamic]
 related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-m112-behavior-window]
 ---
