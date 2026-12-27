@@ -4,7 +4,7 @@ description: |
   当你要设计培训、课程或考核，想确认"这个能力到底在哪个真实场景里用"、避免用试卷格式冒充真实能力时使用。语言信号：「考过就等于会用了吧」「培训完怎么还是不会干」「考核怎么设计」「学的东西用不上」。适用于企业培训、课程设计、证书考核、技能评估的重构；不适用于纯理论推导或在格式本身就是目标的抽象训练场合。英文触发：situation audit / authentic context / training transfer / real-world task / performance assessment.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第8节"情境审计"；第5节"五步可复用流程·第一步场景定位"；第1节"问题意识"；第2节核心立论其一
+source_chapter: 原著锚点：第3章「Life after school」中的Adult Math Project；第5章「Inside the supermarket outdoors and from the veranda」；第6章「Through the supermarket」对购物算术活动的分析。
 tags: [situation-audit, authentic-context, training-design, assessment, ethnography]
 related_skills: [cangjie-m162-transfer-cooling, cangjie-m162-equivalence-check, cangjie-m162-distributed-cognition, cangjie-m162-problem-deconstruction]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-transfer-cooling, cangjie-m162-equivalence-check, 
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「情境审计：该技能在哪个真实场景被使用？培训目标=场景而非格式。」【转述·推断】
 
