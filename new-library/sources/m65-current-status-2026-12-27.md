@@ -32,3 +32,14 @@ Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kid
 - 知识主权与专业知识/外部知识的使用。
 
 补齐标准R/I/A1/A2/E/B结构、产出、停止条件和来源边界。原著全文未读的限制必须明确保留。
+
+
+## 最终结项（2026-12-27）
+
+现有7项m65 Skill已在new-library/skills/m65/完成标准化重写并标记accepted；验收范围internal_coherence_only，原著覆盖partial_2025_publisher_summary_only。
+
+全量复验：7个文件、7个唯一ID、六段结构7/7、产出7/7、停止条件7/7、证据边界7/7，异常0。
+
+全书连续正文未读取；所有执行流程均标记为旧候选的本库操作化，不冒充Stupple原文方法。对儿童自主、成人责任、退出权、规则副作用、稀缺效应、自愿行为和双赢解题的边界已完成修订。
+
+最终记录：m65-final-acceptance-2026-12-27.md。m65结束，下一本进入m66。
