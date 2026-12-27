@@ -13,7 +13,6 @@ description: |
   当学生成绩差异被归因于个人能力时，检查不同群体接触重要知识、课程资源和高质量教学的机会。
 source_chapters:
   - "Chapter 5, Access to Knowledge"
-claim_status: provisional_source_limited
 
 # 知识可及性与课程公平审计
 
