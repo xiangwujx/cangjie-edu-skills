@@ -4,7 +4,7 @@ description: |
   当你想快速看懂一个课堂/会议/组织场景的结构——谁在、谁被看见、谁说了算——而不要停留在表面流程时使用。语言信号：「这个场合到底怎么回事」「谁说了算」「注意力怎么分配」「用人类学的眼睛看」。适用于课堂观察、会议设计、组织诊断、平台/家庭场景分析；不适用于需深挖学科内容或纯量化测量的场景。英文触发：crowds praise power / three-feature scan / classroom ethnography / attention allocation / organizational diagnosis.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 全书题眼；F1人群框架／F2表扬框架／F3权力框架；3.全书思维框架；8.认知迁移体系·模型1三特征扫描
+source_chapter: 原著主题锚点：全书，尤其第1章「The Daily Grind」对人群、表扬与权力的讨论。三特征扫描是解析者对全书观察维度的提炼。
 tags: [crowds-praise-power, three-feature-scan, ethnography, attention, organizational-diagnosis]
 related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-praise-economy, cangjie-m156-power-attention-lens, cangjie-m156-classroom-observation-five-steps]
 ---
@@ -23,9 +23,9 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-praise-e
 
 ## I — 方法论骨架 (Interpretation)
 
-三特征扫描是杰克逊给观察者的第一套概念工具：任何课堂/组织场域都可从三个维度切入——**人群**（学生始终处于群体中，共享稀缺的一位成人，注意是稀缺资源）、**表扬**（教师以评价为通货，学生的自尊被"市场化"管理）、**权力**（教师拥有合法权威，指令—许可—禁止是基本语法）。三个词构成一个极简而高覆盖的概念三角，分别对应场景的物质、经济与政治维度。
+三特征扫描是杰克逊给观察者的第一套概念工具：任何课堂/组织场域都可从三个维度切入——**人群**（学生始终处于群体中，共享稀缺的一位成人，注意是稀缺资源）、**表扬**（教师以评价为通货，学生的自尊被"市场化"管理）、**权力**（教师拥有合法权威，指令—许可—禁止是基本语法）。本Skill将三项特征组织成一个观察三角，并分别从群体结构、评价分配和权威关系三个角度展开；“物质、经济、政治维度”是分析者的解释框架，不是杰克逊原文中的固定分类。
 
-它对抗的是"课堂只是课程容器"的假设——把课堂（乃至任何组织场景）看作中立的教学空间，忽略其社会结构。作者的判断是：课堂首先是一个社会世界，其次才是教学场所。
+它对抗的是"课堂只是课程容器"的假设——把课堂（乃至任何组织场景）看作中立的教学空间，忽略其社会结构。本Skill将杰克逊对课堂社会结构的强调概括为：课堂既是教学场所，也是由群体关系、评价与权威组织起来的社会世界。
 
 可迁移性：三特征扫描可用于任何组织场景（会议、家庭、平台）——谁被看见（人群）、谁被认可（表扬）、谁做决定（权力）。但要注意边界：这是基于小学课堂观察的场域偏向，外推须谨慎；且它描述的是"结构是什么"，不解释"为什么"，也不涵盖学科内容差异。
 
