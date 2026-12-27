@@ -22,7 +22,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
 
 珀金斯提出“业余专家”（expert amateur）作为普及教育的重要目标：让非专业人士也能对重要领域形成足够的理解，参与判断并处理真实问题，同时知道何时需要专业帮助。它不贬低学术专家，也不主张以通才取代专业深度。典型能力是提出好问题、动用全局框架、跨情境迁移。
 
-解析稿将“未来智慧”整理为好奇心、判断力、自主学习和责任感四项素养；这是一种操作化归纳，是否为作者原文明确列出的固定四分法，须回到译本核验。以未来智慧视角看教育，就是引导学生积极、广泛、有远见地追寻有意义的学习——为未来而学，为未知而教。
+《Future Wise》第一章明确提出面向未知的教育应培养好奇心（curiosity）、启迪/开明（enlightenment）、赋能/能动性（empowerment）与责任感（responsibility）。本Skill将其转译为好奇心、判断力、自主能动性和责任感，属于操作化表达；不能把中文四词当作作者原文的固定术语。
 
 它对抗两种偏差：一是相关性差距——过于关注学业成就，忽略学校所学与真实生活的鸿沟；二是了解性知识取代知识内涵、专业知识取代软知识（沟通、合作、判断力）、迟钝的层级结构取代灵活的网状结构。
 
@@ -61,7 +61,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
 - 「培养什么样的人 / 为什么要学这个」
 - 「目标是什么 / 通才还是专家」
 - 「学了却不会生活 / 相关性在哪」
-- 英文：future wise / expert amateur / four literacies / whole-person goals
+- 英文：future wise / expert amateur / curiosity / enlightenment / empowerment / responsibility
 
 ### 与相邻 skill 的区分
 
@@ -73,7 +73,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
 
 ## E — 可执行步骤 (Execution)
 
-1. **列四素养目标**：把好奇心、智慧、自主性、责任感写成可检视的课程目标。
+1. **列四项育人方向**：以原著的curiosity、enlightenment、empowerment、responsibility为参照，转译为好奇心、启迪/判断、赋能/自主能动性、责任感。
    - 完成标准：四素养都有对应表述。
 2. **设业余专家规格**：明确全局理解 + 跨情境应用 + 知道何时求助三项能力。
    - 完成标准：人才规格不是"学得深"而是"能应对真实问题"。
@@ -82,7 +82,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
    - 判停条件：若全局理解缺乏局部精通地基，先补深度再谈全局（Q3）。
 4. **保深度地基**：为每项全局能力确认有相应的局部精通支撑。
    - 完成标准：全局目标与深度训练一一对应。
-5. **四问复盘**：用未来智慧四问（好奇/智慧/自主/责任）审视目标是否兑现。
+5. **四项复盘**：用好奇、启迪/判断、赋能/自主能动性、责任四个方向审视目标是否兑现；中文词汇可随教育阶段调整，但应保留原著概念边界。
    - 完成标准：四问均有检视结论。
 
 ---
@@ -91,7 +91,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
 
 ### 不要在以下情况使用此 skill
 
-- 专项技能认证、需要尖深专业训练的场景（那是学院派的任务）。
+- 不能用“业余专家”取代专业深度，也不能以通识教育为由贬低必要的专项训练；本Skill用于校准通识教育目标，不替代专业能力标准。
 - 扫盲与底线教育阶段。
 - 只需掌握单一操作的短期培训。
 
