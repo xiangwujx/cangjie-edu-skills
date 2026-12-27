@@ -618,3 +618,20 @@ Edward L. Deci with Richard Flaste, *Why We Do What We Do: The Dynamics of Perso
 - 交叉审计：sources/m124-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m124-current-status-2026-12-27.md
 - 最终验收：sources/m124-final-acceptance-2026-12-27.md
+
+
+## m125《蒙台梭利教学法》
+
+Maria Montessori, *Il metodo della pedagogia scientifica applicato all'educazione infantile nelle Case dei Bambini*（1909年意大利语初版）。
+
+- 新库Skill：skills/m125/（12项）。
+- 来源状态：1909年E1完整文本可通过2000年校勘版读取；1913、1926、1935、1950年版本变体已用于版本边界审查。
+- 旧版七项全部复核：删除敏感期时机和环境错配的1909年归属；重写儿童尺度环境、材料反馈、自我修正、教师介入和读写方法。
+- 关键纠错：1909年有实心圆柱材料的自我修正机制，但后续版本才将“控制错误”扩展为正式标题；正常化、敏感期段落和“有准备的环境”扩展不得倒置到1909年；“第三位教师”不是蒙台梭利原著概念。
+- 当前验收：1909年原著文本级验收完成；页码均为2000年校勘版页码。
+- 来源审计：sources/m125-montessori-1909-source-audit-2026-12-27.md
+- 旧候选审计：sources/m125-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m125-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m125-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m125-current-status-2026-12-27.md
+- 最终验收：sources/m125-final-acceptance-2026-12-27.md
