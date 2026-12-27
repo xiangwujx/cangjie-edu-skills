@@ -20,7 +20,7 @@ related_skills: [cangjie-m123-autonomy-supportive-context-design, cangjie-m123-i
 
 自我决定理论的基本心理需要框架包括自主（autonomy）、胜任（competence）和关系（relatedness）。Deci与Flaste的1995年著作重点讨论自主性、胜任感和社会环境；三需要的完整理论框架应同时参照Deci与Ryan的其他学术著作，不能把全部三需要模型只归于这一本通俗著作。
 
-原著定位：Chapter 3 — The Need for Personal Autonomy；Chapter 5 — Engaging the World with a Sense of Competence。Relatedness作为完整三需要框架需参照外部SDT文献。
+原著定位：Chapter 3 — The Need for Personal Autonomy；Chapter 5 — Engaging the World with a Sense of Competence。Relatedness作为完整三需要框架需参照外部SDT文献：Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist, 55*(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68。
 
 ## I — 方法论原则
 
