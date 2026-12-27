@@ -116,3 +116,9 @@ Corrected:
 - The residual sentence claiming this Skill itself reduces coaching support was removed; coaching fade remains owned by application-feedback-coaching-fade.
 
 The handoff contract was updated to reflect the same input/output order. GitHub writes succeeded.
+
+## Merrill 2009 E3 table-number cross-check
+
+Re-read the original author PDF and checked the table headings against the evaluation procedure. The article's introduction and actual table titles establish: Table 1 = Course Evaluation Form; Table 2 = Instructional Event Summary; Table 3 = Demonstration Quality Rubric; Table 4 = Application Quality Rubric.
+
+The procedure's step 4 contains an internal author-text typo (“Tables 4 and 5”), but the very next sentence identifies demonstration as Table 3 and application as Table 4. The candidate e3-course-critique-audit correctly uses Tables 3 and 4 and needs no edit. Recorded in m59-2009-e3-table-number-crosscheck-2026-12-27.md. This is 2009 source validation, not 2012 Chapter 10 coverage.
