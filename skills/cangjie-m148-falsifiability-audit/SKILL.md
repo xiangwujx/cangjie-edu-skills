@@ -2,7 +2,7 @@
 name: cangjie-m148-falsifiability-audit
 description: |
   当面对一个"听起来很有道理却无法被判错"的理论、定义或产品主张，或要检验"重新定义X"是否只是换名词时使用。语言信号：「怎么说都对」「无法反驳」「循环论证」「三面合一到底怎么合」「是不是换个说法而已」。适用于评审定义型理论、识别循环定义、审计测验/产品承诺；不适用于已经可明确证伪的具体命题，也不为否定而否定。英文触发：falsifiability / circular definition / unfalsifiable / definitional audit / ad hoc explanation.
-source_book: 《超越智商》 罗伯特·J.斯腾伯格（中译《超越IQ：人类智力的三元理论》）
+source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 第七节「理性批判：先把斯腾伯格放到最强位置／六路反驳／逐条评断」；第五节「框架与论证审计：三个隐藏前提」；第12—13章整合
 tags: [falsifiability, circularity, critical-audit, definition, theory-evaluation]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m148-tacit-knowledge-demo]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 
 # 可证伪性审计：识破"怎么说都对"的循环定义
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
 > 「聪明就是适应得好，适应得好就是聪明。」「难以被判错的理论，也难被确证。」【转述·推断】
 
@@ -121,6 +123,8 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第七节最强版本／六路反驳表7-1／逐条评断／表7-2、第五节三隐藏前提、第12—13章整合多处佐证）／V2 ✓（可外推到理论评审、测验评估、识别循环论证等书中未明说场景）／V3 ✓（"难以被判错也难被确证""降格使用而非弃用"为反直觉判断）
-- **来源文件**：罗伯特·J.斯腾伯格《超越智商》LY.md
+- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
+- **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
