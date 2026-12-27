@@ -2,7 +2,8 @@
 name: cangjie-m162-equivalence-check
 description: |
   当你要比较两组的表现、声称"A场景的成绩说明B场景的能力"、或要把跨情境数据当作同一能力的证据时使用。语言信号：「这两个题目是一样的吧」「成绩差说明他不行」「同一道题换个说法就不会」「凭这个能对比吗」。适用于测评研究、跨文化比较、A/B测试、培训前后测、数据审计；不适用于已证明等价或本就不打算比较的场景。英文触发：task equivalence / comparability / measurement validity / cross-cultural comparison / same task fallacy.
-source_book: 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
+source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
 source_chapter: 第8节"等价性检查"；第5节"第三步·等价性质疑"；第3节"论证结构审计"与F2；第5节"真问题二"
 tags: [equivalence, measurement, validity, comparison, audit]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, cangjie-m162-dual-scenario-training, cangjie-m162-problem-deconstruction]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 
 # 等价性检查：宣称"同一任务"之前先证明它
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「等价性检查：宣称'同一任务'前证明两情境困难结构等价。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：超市数据 vs 试卷题目的等价性争议（第3节论证结构审计）
 - **问题**：超市计算与试卷题目被当作"同一数学问题"，这个前提成立吗？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 - 本就不打算比较，只是描述单一场景。
 - 时间极紧、需要快速决策且比较风险可控时。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"同一能力在不同情境"想当然地当作同一任务——测量者的建构（F2、第7节方法论同盟质疑）。
 - 若任务不可等价比较，"日常优于学校"的数据也只是另一种建构（第5节真问题二）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 等价性问题在本书未被消化，同盟批评被悬置（第7节适用短板）。
 - 努内斯互补论表明"优劣排序"需额外论证，本书对立叙事偏强（第7节）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第8节等价性检查、第5节第三步、第3节F2与论证结构审计、第5节真问题二多处佐证）／V2 ✓（可外推到A/B测试、跨文化比较、前后测审计等书中未明说场景）／V3 ✓（"'同一任务'是测量者建构"为反直觉判据）
-- **来源文件**：让·莱夫《实践中的认知》Y.md
+- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
+- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
 - **蒸馏时间**：2026-12-18
