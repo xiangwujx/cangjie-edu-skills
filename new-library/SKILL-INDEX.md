@@ -595,3 +595,30 @@ Bloomsbury Academic，英语第三版，2022年；精装ISBN 9781350145542，平
 - 当前状态：`sources/m103-current-status-2026-12-27.md`
 - 最终验收：`sources/m103-final-acceptance-2026-12-27.md`
 
+
+## m104 — Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman & Peter Reimann (eds.), *International Handbook of the Learning Sciences* (2018)
+
+Routledge，英语原著，51章，多作者国际手册，分为学习科学基础、学习环境设计、研究/评估/分析方法三个部分。
+
+**当前状态：内部逻辑验收完成（来源受限）。** 新库建立11项Skill，全部通过内部逻辑与职责边界复核，全部保持provisional_source_limited。已核出版社授权预览、完整目录、章节作者和页码；未取得相关章节连续正文，不宣称全书全文蒸馏完成。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | air-epistemic-audit.md | 认识目标、标准与可靠过程 | provisional_source_limited |
+| 2 | multilevel-explanation-audit.md | 多层解释审查 | provisional_source_limited |
+| 3 | learning-evidence-inference-audit.md | 学习证据与推断边界 | provisional_source_limited |
+| 4 | learning-sciences-integrated-workflow.md | 学习科学整合工作流 | provisional_source_limited |
+| 5 | design-based-research.md | 设计型研究DBR | provisional_source_limited |
+| 6 | design-based-implementation-research.md | 设计型实施研究DBIR | provisional_source_limited |
+| 7 | participatory-design-learning-sciences.md | 学习科学参与式设计 | provisional_source_limited |
+| 8 | instructional-guidance-allocation-audit.md | 教学指导配置审查 | provisional_source_limited |
+| 9 | collaborative-regulation-analysis.md | 协作学习调节分析 | provisional_source_limited |
+| 10 | group-awareness-tool-design.md | 群体意识工具设计 | provisional_source_limited |
+| 11 | mobile-cscl-design.md | 移动协作学习设计 | provisional_source_limited |
+
+- 来源审计：`sources/m104-fischer-international-handbook-source-audit-2026-12-27.md`
+- 旧Skill审计：`sources/m104-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m104-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m104-current-status-2026-12-27.md`
+- 最终验收：`sources/m104-final-acceptance-2026-12-27.md`
+
