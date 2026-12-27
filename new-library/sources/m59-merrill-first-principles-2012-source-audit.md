@@ -1766,3 +1766,23 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 **评价对象边界：**必须区分（1）学习者对课程目标的掌握/学习表现评价；（2）学生对课程教学质量的TALQ体验评价；（3）教师/设计者在设计阶段对功能原型的形成性评价与修订；（4）现有课程的E3诊断。第18章标题“Design Assessment and Evaluation”及Google Books索引词“Teaching and Learning Quality Scales”尚不足以确定该章具体讨论了哪些评价对象、量表或程序；不能把Frick等人的TALQ直接当作第18章的原文方法，也不能与第10章现有课程诊断、或第12/17章原型形成性评价合并。
 
 来源：Frick et al. (2010)期刊正式论文PDF https://tedfrick.me/siggs/etrd/ETRD2010ImprovingCourseEvaluations.pdf；本轮核验其摘要、研究问题、方法、量表构成、样本与结果部分。
+
+
+## Google Books目标书Selected pages元数据再核验（2026-12-27，续审）
+
+本轮再次检索Google Books目标书的HTML文本记录，确认其Selected pages/Contents区域还列出若干疑似表格/内容标题：
+- “Content for WhatHappens Component Skill Interview”
+- “Prescribed Instructional Events for Whole Problem Application”
+- “Coached Problem Application Using Structural Framework”
+- “Acquire a Sample of Problem Portrayals”
+- “Design Strategies for Component Skills”
+- “WhatHappens Instructional Strategy Experiential”
+- “Furniture Sales”
+- “Identify Content Goal and Learner Population”
+- “Finalize the Functional Prototype”
+
+这些项目有助于把后续原文检索定位到第6、13、15、17章及其案例/表格，但Google Books当前返回的只是Selected pages/Contents元数据，未显示对应正文、完整表格、印刷页码或上下文。不能据此推定某一标题必然是表格标题，也不能复原其步骤、字段、事件次序或判定规则。尤其“Content for WhatHappens Component Skill Interview”提示第15章可能含有成分技能信息采集内容；“Prescribed Instructional Events for Whole Problem Application”和“Coached Problem Application Using Structural Framework”提示第6章存在整题应用事件与教练式应用材料，但这些仍只是定位线索。
+
+本轮重新打开Google Books HTML预览入口仍无法通过当前访问方式读取连续正文；Wiley官方产品页可确认目标书目录、索引和第1章摘录的公开入口，但未获得第2章以后可读PDF。故2012年原著直接覆盖范围不变，第6、13、15、17章相关方法缺口继续保留。不得将作者2009/2018年独立文本或Cook 2019应用案例替代目标书章节。
+
+来源：Google Books目标书记录 https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C；Wiley官方产品页 https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406。
