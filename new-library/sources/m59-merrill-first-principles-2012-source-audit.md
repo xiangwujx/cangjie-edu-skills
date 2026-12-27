@@ -1736,3 +1736,22 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 因此第6章覆盖状态不变：正文未取得。Doid/Doex、整题应用事件和结构框架教练式应用继续列为高优先级待核验缺口；不得以2018年作者后续章节或Cook 2019对2013修订版的操作化替代2012年原文。15项候选继续保持draft。
 
 可复核入口：Wiley Instructor Companion Site目录 https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407；第6章页面 https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82890&itemId=0470900407；Google Books目标书记录 https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C。
+
+
+## Google Books 2012目标书内部标题线索再核验（2026-12-27）
+
+本轮Google Books目标书记录再次出现以下Selected pages/Contents内部标题或检索词：
+- Chapter 6：Prescribed Instructional Events for Whole Problem Application；Coached Problem Application Using Structural Framework；Problem-solving event procedure。
+- Chapter 13：Acquire a Sample of Problem Portrayals。
+- Chapter 15：Component Skill Checklists；Checklist for Component Skills in Photograph Composition。
+- Chapter 18：Conditions；Teaching and Learning Quality Scales。
+
+这些是2012目标书的索引/预览元数据，不是章节正文。它们只用于定位章节内容与后续检索，不得据此声称已读到相关方法步骤、清单条目或评价量规。
+
+### Merrill 2009作者章节全文的独立交叉核验
+
+重新读取Merrill本人2009年章节 *First Principles of Instruction*（收录于Reigeluth & Carr-Chellman编，*Instructional-Design Theories and Models*, Vol. III, Chapter 3）。正文明确区分三类可迁移技能：kinds-of（概念分类）、how-to（程序执行）、what-happens（过程后果预测/故障条件诊断）；以Tell/Ask表达信息，以Show/Do呈现实例与应用，并要求信息和实例与技能类型匹配。章节还详述概念正反例与匹配例、程序步骤示范及后果、过程条件和后果示范、反馈、教练逐步撤除、整体任务由简到繁、结构—指导—教练—反思深层循环、反思/同伴批评/个人使用/公开展示等。
+
+此章节是Merrill本人2009年独立文本，能作为作者理论发展和候选方法逻辑的交叉依据；不能视为2012年图书章节，也不能填入2012年source_chapters。2012年第6章、13章、15章、18章正文缺口仍然存在。
+
+检索入口：Google Books目标书 https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C；Merrill 2009章节全文 https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf。
