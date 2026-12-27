@@ -2,7 +2,8 @@
 name: cangjie-m159-clinical-probe
 description: |
   当你想看见一个人（孩子、学生、受访者）"怎么想"，而不是只得到"正确答案"时，用半结构化追问让思维在语言中显形。语言信号：「问了也白问」「他只说答案不说理由」「怎么看出他怎么想的」「顺着问下去」。适用于访谈、诊断性提问、课堂教学、需求挖掘、用户研究；不适用于标准化测验或只需收集确定事实的场合。英文触发：clinical method / clinical interview / probing questions / follow-up why / think aloud.
-source_book: 《儿童的语言和思维》 让·皮亚杰
+source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
+source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 0.2写作背景「临床法（谈话法）」；4.2「临床法（Clinical Method）」；六「第五步·临床追问（Probe）」；9.1「临床追问术」；7.2核心短句
 tags: [clinical-method, probing, interview, diagnosis, thinking]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, cangjie-m159-decentering-drill, cangjie-m159-nine-step-listening-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 
 # 临床追问术：问问题不是为了答案，而是为了看见思维
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「问儿童问题不是为了得到正确答案，而是为了看见思维的结构与裂缝。」【原文·短句】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著实验依据与案例化演示 (Past Application)
+
+> **案例归属规则：**皮亚杰在Maison des Petits等场域开展或记录的观察、原著中的访谈片段、后续维果茨基等人的理论回应，以及本Skill构造的教学/沟通工具必须分别标明。不能将后续理论解释倒置为皮亚杰原著结论。
 
 ### 案例 1：幼儿之家的逐句记录（0.2 / 2.1）
 - **问题**：1920年代之前，人们对儿童思维方式知之甚少，儿童语言被当作成人语言的残缺版。
@@ -94,12 +99,12 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 - 时间极短、对方不愿深谈的场景——追问需要信任与耐心。
 - 只想要一个明确结论、不需要过程信息的决策点。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把追问变成诱导——提问本身塑造回答，让研究者"听见自己想听的"（Q3、Q7）。
 - 把儿童当"缩小的大人"，用成人逻辑框架解读其原话。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 临床法依赖研究者诠释，语料解释效度是百年争论焦点，需与统计互证（4.2）。
 - 提问永远无法完全逃离"测不准"——思维研究者无大全视角。
@@ -119,6 +124,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（0.2、2.1、4.2临床法、六第五步、9.1、7.2多处佐证）／V2 ✓（可外推到用户访谈、需求挖掘、诊断性教学等书中未明说场景）／V3 ✓（"问问题不为答案而为看见思维结构"为反直觉判据）
-- **来源文件**：让·皮亚杰《儿童的语言和思维》Y.md
+- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
+- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
 - **蒸馏时间**：2026-12-18
