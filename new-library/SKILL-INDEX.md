@@ -406,3 +406,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m93-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m93-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m93-final-acceptance-2026-12-27.md`
+
+
+## m94 — Pinar, Reynolds, Slattery & Taubman, *Understanding Curriculum* (1995)
+
+完成旧Skill来源归属与职责审计。新建Skill 0项accepted；discourse-positioning、hundred-year-checkup、reconceptualization-rewrite保留待正文；conversation-facilitation迁移至Pinar 2004年后作品；currere-four-step链接m93原始方法；relevance-crisis-test、winner-history-audit降为共享工具。全书正文未读取。
+
+- 来源审计：`sources/m94-pinar-understanding-curriculum-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m94-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m94-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m94-final-acceptance-2026-12-27.md`
