@@ -1481,3 +1481,22 @@ Gardner (2011)博士论文的USU机构记录和摘要确认：研究将学生随
 - 东京都立图书馆服务说明：https://www.tokyoapp.metro.tokyo.lg.jp/faq?id=2014
 
 **证据边界：**本节确认的是合法馆藏及申请路径，不代表已借到图书或取得任何章节正文。2012年目标书第6章、第12–19章、第20–22章及附录正文覆盖状态不变；m59继续保持进行中、未验收。
+
+
+## 4BP. Doid/Doex后续版本术语的层级与表格一致性复核（2026-12-27）
+
+本轮重新定位Cook (2019)博士论文印刷pp.70–74（该研究明确以Merrill 2013修订版为依据），对既有4BH记录作精确限定：
+
+1. **问题解决事件分析五步**（Cook印刷p.70）：选择典型问题表征；识别结果/后果；识别导致后果的条件；识别导致各条件的步骤；识别每一步可能出现的问题。该程序在Cook论文中明确归于Merrill (2013, p.53)，不能写成已核实的2012版第6章原文。
+2. **Doid**：Cook印刷p.74的定义框将其概括为“identify an instance”。表格按成分事件层级进一步列出Doid-S（识别步骤实例）和Doid-C（识别条件实例）。
+3. **Doex**：同一p.74定义框概括为“predict the consequences”；但Table 7实际区分了不同层级和后缀：
+   - 成分事件层级的Doex-S：执行某个步骤的实例；
+   - 整体问题层级的Doex-Q：根据条件预测整体问题实例的后果；
+   - 整体问题层级的Doex-C：对未预期后果诊断有问题的条件或步骤；
+   - 整体问题层级的Doex-S：执行整体问题的全部步骤。
+4. **表格存在内部标记不一致**：Table 7在Doex分区下仍出现“Doid-C”标签；因此不可把该表视为完全无误的规范符号表。Doex通用定义与Doex-S执行步骤之间也存在表述层级差异，必须保留“通用定义—具体后缀操作—表格标签”三个层次，不应把Doex简单统一翻译为“预测后果”。
+5. **教学事件编排**：Cook论文显示先示范整体问题的后果、条件和步骤，再逐项教授问题解决事件；每个事件安排条件/步骤的Tell与Show、Doid识别以及Doex应用；最后回到整体问题，安排Doex-Q、Doex-C、Doex-S。此为后续版本案例的可核对操作化，不证明2012年版完全采用相同术语或顺序。
+
+**对m59的修正要求：**原4BH中“Doex=预测后果”只保留为Cook论文定义框中的概括，不得把它当作所有Doex子项的共同动作定义；Doex-S须区分成分步骤执行和整体问题完整执行两个层级。第6章2012年原文仍未取得，Doid/Doex不得映射为2012原著已证实的方法。此处只修正后续版本对照的精度，不改变2012正文覆盖状态。
+
+来源：Cook, M. J. (2019). *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*. Indiana University dissertation, printed pp.70–74, Table 7 and definition box. https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/0d6e0764-3e15-406c-a936-9b98366eebd2/content
