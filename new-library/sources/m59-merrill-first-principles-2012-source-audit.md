@@ -206,3 +206,28 @@ Merrill 2009, “Finding e3 (effective, efficient and engaging) Instruction” �
 - Merrill 2007, “A Task-Centered Instructional Strategy” 的作者PDF首页/页眉明确标注 *Journal of Research on Technology in Education*, 40(1), Fall 2007, pp.5–22；作者当前网站publication列表及部分早期引文列作pp.33–50。两种页码不一致，本项目以期刊PDF正式页眉和期刊卷期页码为准，工作稿统一采用pp.5–22。
 - 该文直接支持任务输入—目标—解决过程—可接受表现标准、完整任务递进、五类成分知识、知识对象分析、Tell/Show/Ask/Do教学策略，以及任务中心策略作为真实任务情境中的结构化直接教学。
 - 2009年作者章节另提出structure–guidance–coaching–reflection循环。该循环目前列为**待核对候选方法单元**：需要在2012年目标书第2、8、16章等相关章节正文中确认其是否形成独立、可执行的设计程序；未取得原文前不新增正式Skill、不归入2012年书。
+
+
+## 4G. 2012年电子版ISBN与Google Books目录线索
+
+### 同一作品的电子版标识
+
+- Google Books及大学图书馆目录为该书列出电子版ISBN：9781118235027（EPUB）、9781118221198（PDF）、9781118259580（MOBI）；YES24将9781118235027列为2012-10-06发行的DRM EPUB，标注50.42MB。它们是同一书名的数字格式/渠道标识，可作为合法馆藏检索入口，但尚未取得可读取的文件。
+- YES24当前商品页标记为“절판”（停售/绝版），没有可直接读取的免费样章或正文。
+- 2020年 *First Principles of Instruction, Revised Edition* 为独立修订版，ISBN 9780997075557、267页；本轮不得用它替代2012年第一版。
+
+### Google Books有限预览显示的新增候选方法线索
+
+Selected pages/Contents中出现下列具体标题或词项：
+- *Content for WhatHappens Component Skill Interview*
+- *Prescribed Instructional Events for Whole-Problem Application*
+- *Coached Problem Application Using Structural Framework*
+- *Identify Content Goal and Learner Population*
+- *Acquire a Sample of Problem Portrayals*
+- *Design a Problem Prototype*
+- *Design a Problem Progression*
+- *Design Strategies for Component Skills*
+- *Design Structural Framework and Peer-interaction Strategy*
+- *Teaching and Learning Quality Scales*
+
+这些线索提示当前11项工作稿并非全书最终方法单元清单。后续取得原著正文后，必须逐章判断这些项目是独立方法、章节子程序、案例材料还是评价工具；在此之前只登记为待核验候选，不新增正式Skill、不推断具体步骤。
