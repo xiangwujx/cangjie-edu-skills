@@ -4,7 +4,7 @@ description: |
   当你需要记住一串有顺序的清单、演讲要点、知识点索引或术语，而工作记忆"装不下"时使用。语言信号：「记不住顺序」「清单太长背不下来」「演讲总忘词」「怎么记住一堆要点」。适用于演讲提纲、清单记忆、知识点索引、考试名词顺序；不适用于需要深层理解的复杂概念（宫殿记"术"不记"道"）。英文触发：memory palace / method of loci / spatial memory / memorize a list / loci technique。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第10章「大脑虽小，空间无限」；4.2「记忆宫殿」；第六节记忆宫殿；七.1论点／2.2理论革新
+source_chapter: 第10章「Enhancing Your Memory」（pp. 155–167）；记忆宫殿为该章记忆策略之一。
 tags: [memory-palace, method-of-loci, spatial-memory, memorization, mnemonic]
 related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangjie-m153-illusion-of-competence]
 ---
