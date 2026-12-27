@@ -1,0 +1,101 @@
+---
+record_id: m59-source-audit
+book_id: m59
+status: in_progress
+author: M. David Merrill
+title: First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction
+edition: First edition
+publisher: Pfeiffer / John Wiley & Sons
+publication_date: 2012-10
+isbn: 978-0-470-90040-6
+language: English
+book_extent: 528 pages (publisher listing); catalog records also describe xxii, 494 numbered pages plus preliminaries
+---
+
+# m59 原著来源与覆盖审计
+
+## 1. 书目身份
+
+目标原著为 M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6。Wiley将其列为2012年、528页；馆藏目录记录为英语、第一版，书目页数xxii, 494页。不同平台页数统计口径不同，不据此推断版本差异。
+
+## 2. 2012年原著正文实际可读范围
+
+- Wiley出版社公开章节摘录：第1章 *What Are the Problems with Instruction?*，印刷页码5–18，全文可读。
+- Wiley官方目录：全书22章及章节起始页可核对。
+- Wiley Instructor Companion Site：逐章列出教学资源入口；章节资源页面显示“Password Protected Assets”，不能公开读取其教学大纲和启发式程序文件。
+- Utah State University Digital Commons的作者著作记录确认作者、出版社、出版年及著作简介，但页面本身未提供可读取的全书正文。
+- Google Books提供书目和有限预览，不构成全书正文。
+
+因此，当前对2012年书本身的直接正文覆盖为：第1章完整公开摘录（印刷pp.5–18）；其余章节目前只有目录、索引/预览线索或受限教学资源，不能标记为已阅读。
+
+## 3. 目录结构（按出版社目录）
+
+### Part I — Identifying E3 Instruction
+1. What Are the Problems with Instruction? p.5
+2. First Principles of Instruction p.19
+3. Instructional Content p.47
+4. Instructional Interaction p.69
+5. Instructional Strategies p.87
+6. Instructional Strategies for Problem Solving p.121
+7. Problem-Centered Instructional Strategy p.149
+8. Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction p.171
+9. Multimedia Implementation of Instructional Strategies p.191
+10. Critiquing Instructional Strategies in Existing Instruction p.219
+
+### Part II — Designing E3 Instruction
+11. A Pebble-in-the-Pond Model for Instructional Design p.249
+12. Designing Functional Prototypes p.273
+13. Design a Problem Prototype p.299
+14. Design a Problem Progression p.315
+15. Design Strategies for Component Skills p.325
+16. Design Structural Framework and Peer-interaction Strategy Enhancements p.339
+17. Finalize the Functional Prototype p.353
+18. Design Assessment and Evaluation p.369
+19. The Pebble-in-the-Pond Instructional Design Checklist p.381
+
+### Part III — Support for First Principles of Instruction
+20. Indirect Support for First Principles of Instruction p.395
+21. Direct Research Support for First Principles of Instruction p.417
+22. First Principles of Instruction and the Future p.437
+
+Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
+
+## 4. 可公开取得的作者原始文本（独立作品，不冒充2012年图书章节）
+
+1. Merrill, M. D. (2002). “First Principles of Instruction.” *Educational Technology Research and Development*, 50(3), 43–59. 作者网站公开17页PDF。覆盖五项原则、四阶段循环、推论、演示与应用的内容匹配、反馈、指导逐步撤除、变式任务、整合与迁移。
+2. Merrill, M. D. (2002). “A Pebble-in-the-Pond Model for Instructional Design.” *Performance Improvement*, 41(7), 39–44. 作者网站公开6页PDF。覆盖以整体任务为起点、任务递进、成分知识/技能、教学策略、界面设计的扩展涟漪。
+3. Merrill, M. D. (2007). “A Task-Centered Instructional Strategy.” *Journal of Research on Technology in Education*, 40(1), 33–50. 作者网站公开18页PDF。覆盖真实任务规格、任务序列、成分分析、知识对象、信息与实例表征、tell/show/ask/do策略。
+4. Merrill, M. D., & Gilbert, C. G. (2008). “Effective Peer Interaction in a Problem-centered Instructional Strategy.” *Distance Education*, 29(2), 199–207. 作者网站公开11页PDF。覆盖以任务序列组织同伴协作、结构化同伴互动与评价。
+5. Merrill, M. D. (2009). “Finding e3 (Effective, Efficient and Engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 作者网站公开17页PDF。覆盖课程评价表、教学事件摘要、演示/应用质量量规、组件技能分析、同伴互动及多媒体原则。
+6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
+
+这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
+
+## 5. 初步方法单元（候选，不是最终清单）
+
+- 以真实整体任务组织教学；
+- 任务复杂度递进；
+- 激活已有经验与组织结构；
+- 按知识/技能类型匹配演示；
+- 按目标类型匹配应用、反馈与渐退指导；
+- 将学习整合到真实生活并支持迁移；
+- 知识与技能成分分析；
+- Pebble-in-the-Pond内容优先设计；
+- 课程E3评价与教学诊断；
+- 结构化同伴协作与同伴批评；
+- 多媒体与教学目标/注意资源匹配。
+
+候选项可能合并、拆分或删除，须以2012年全书实际正文为最终依据。
+
+## 6. 不得越过的证据边界
+
+- 不将2002、2006、2007、2008、2009年作者论文的页码伪写为2012年图书页码。
+- 不将2012年图书目录标题当作章节论证内容。
+- 不将作者早期五项原则与2012年书中的表述自动视为逐字相同；须比较修订和术语变化。
+- 2009年E3评分公式在作者文中明确是“untested procedure”；不得写成经验证的通用测量尺度。
+- 作者对多媒体、学习机制和教学策略的论断需保留其时代与研究语境，不能直接提升为当代无条件定律。
+- 只有在2012年正文覆盖、方法单元复核、Skills定稿、证据矩阵和索引齐备后，m59才可验收。
+
+## 7. 当前状态
+
+**进行中，不得计入完成书数。** 已完成书目确认、2012年第一章原文核验、作者原始文本交叉搜集和候选方法单元梳理。尚缺2012年图书第2–22章正文的可核验文本，故当前Skills只能标为工作稿。
