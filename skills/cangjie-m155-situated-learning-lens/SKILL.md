@@ -2,7 +2,8 @@
 name: cangjie-m155-situated-learning-lens
 description: |
   当你要诊断"学了一堆却不会用""培训考高分但工作做不来"，或想判断一个学习方案是否只是灌输抽象知识时使用。语言信号：「学了不会用」「考试会做工作不会」「知识太抽象」「怎么让学习能迁移」。适用于培训效果诊断、课程设计评审、解释学校与工作的落差；不适用于纯事实记忆或本就需要抽象符号训练的场景。英文触发：situated learning / transfer of learning / situated cognition / knowing-in-practice / abstract knowledge critique.
-source_book: 《情境学习：合法的边缘性参与》 莱夫、温格
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第2章「实践、人与社会世界」；二（一）哲学级定调；六（一）核心论点；七（一）理论局限；七（五）常见误读
 tags: [situated-learning, transfer, context, abstract-knowledge, diagnosis]
 related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-learning-curriculum, cangjie-m155-ethnographic-case-abstraction]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 # 情境学习透镜：诊断"学了不会用"的知识迁移问题
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**原著底本为Lave与Wenger 1991年 *Situated Learning: Legitimate Peripheral Participation*。中文译本2004年题名《情景学习：合法的边缘性参与》。本书五章结构以剑桥大学出版社正式目录为准。引号中的中文表述多为转述或蒸馏者归纳，不得当作原著逐字引文。尤其须区分：1991年原著中的“实践共同体”讨论，与Wenger 1998年对实践共同体三维度（相互投入、共同事业、共享技艺库）的后续系统阐述；后者不能无标注地倒置为1991年原著的原始模型。
 
 > 「知识内嵌于产生它的情境与实践活动之中，脱离情境的知识难以迁移。」【转述·推断，第2章】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
 ### 案例 1：学校抽象学习难以迁移（一（二）制度/个人压力；四（二））
 - **问题**：为什么学校里学得好的人在真实工作中用不出来？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 - 本就需要抽象符号训练的数学、逻辑基础学习。
 - 无法接触真实情境、只能纸笔学习的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 误读为"正式教学无用，只需在实践中自然学会"——作者反对的是脱离情境的灌输。
 - 把迁移失败归因于个体而非学习环境设计。
 - 认为只要放进共同体就自然学会。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 对个体认知机制（认知负荷、记忆）讨论不足，不能单独解释"学得快/慢"。
 - 对正式课堂学习分析薄弱，需与认知理论学习对照。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2章、六（一）核心论点、一（二）时代症候、七（一）（三）（五）多处佐证）／V2 ✓（可外推到培训诊断、课程评审等书中未明说场景）／V3 ✓（"学不会用的根源是情境断裂而非个体能力"为反直觉判断）
-- **来源文件**：莱夫+温格《情境学习：合法的边缘性参与》.md
+- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
 - **蒸馏时间**：2026-12-18
