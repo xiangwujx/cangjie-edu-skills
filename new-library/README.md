@@ -5,7 +5,7 @@
 ## 当前重建进度
 
 - 已完成：m58 — Jerome S. Bruner, *The Process of Education*（1960）
-- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）；原著第1章可读，已建立11项工作稿，尚未验收。
+- 当前进行中：m59 — M. David Merrill, *First Principles of Instruction*（2012）；已取得第1章印刷pp.5–18公开正文，建立11项工作稿并完成第一轮格式与指令专项修订；第2–22章正文仍未取得，尚未验收。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
@@ -14,7 +14,7 @@
 
 
 2026-12-27补充审计：已核查Wiley Instructor Companion Site的逐章配套资源入口，确认其提供“Syllabus and Outlines of Heuristic Procedures”，但需教师注册/登录，正文不可读取；Google Books有限预览仅显示Selected pages标题与词项，不能替代原著章节正文。m59仍为进行中。
-## 目录
+2026-12-27 m59补充审计：已核查Wiley Instructor Companion Site的逐章配套资源入口，确认其提供“Syllabus and Outlines of Heuristic Procedures”，但需教师注册/登录，正文不可读取；Google Books有限预览仅显示Selected pages标题与词项，不能替代原著章节正文。11份工作稿中的字面换行符问题已全部修复，重复的通用Instructions已改为各方法单元专属规则。m59仍为进行中。\n\n## 目录
 
 - sources/m58-final-acceptance.md：m58《教育过程》最终验收记录
 - sources/m59-merrill-first-principles-2012-source-audit.md：m59原著来源范围与覆盖审计
