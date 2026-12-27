@@ -97,7 +97,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 4. Merrill, M. D., & Gilbert, C. G. (2008). “Effective Peer Interaction in a Problem-centered Instructional Strategy.” *Distance Education*, 29(2), 199–207. 作者网站公开11页PDF。覆盖以任务序列组织同伴协作、结构化同伴互动与评价。
 5. Merrill, M. D. (2009). “Finding e3 (Effective, Efficient and Engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 作者网站公开17页PDF。覆盖课程评价表、教学事件摘要、演示/应用质量量规、组件技能分析、同伴互动及多媒体原则。
 6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
-7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。
+7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。\n8. Merrill, M. D. (2006). “Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies.” In Elen & Clark (Eds.), *Handling Complexity in Learning Environments: Theory and Research*, pp.265–281. 作者网站公开27页PDF。覆盖复杂任务整体表现测量、三种表现分级方案、教学策略层级假设及激活/结构/反思/创造/公开表现的增量假设。
 
 这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
 
@@ -112,7 +112,7 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf>
 - Merrill 2009, *Finding e3 Instruction*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
 - Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
-- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>
+- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>\n- Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*（Elen & Clark编，pp.265–281）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf>
 - Wiley章节教学资源入口（登录保护）：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
 
 ## 5. 初步方法单元（候选，不是最终清单）
@@ -292,3 +292,18 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 以上是公开网页索引检索结果，不能证明所有馆藏均不存在；但目前没有找到可直接借阅的日本公共电子馆藏。日本CiNii Books仍只确认东海大学和立命馆大学两处纸本馆藏线索。
 
 参考：日本公共图书馆电子图书馆实施名录（2026-01-01）：<https://aebs.or.jp/archives/001/202601/Electronic_library_service_implementation_Library_20260101.pdf>
+
+
+## 4K. 2006年复杂任务表现分级论文的直接文本复核
+
+已取得并直接复核Merrill的作者原始论文 *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*，收录于Elen & Clark编 *Handling Complexity in Learning Environments: Theory and Research*，正式出版页码pp.265–281。作者网站列表将其标为2006b，PDF首页标为Merrill 2006a；为避免字母后缀歧义，项目引用统一使用完整题名、编者书名和正式页码。
+
+该文的核心贡献：
+- 明确要求用整体复杂任务表现衡量学习，不能只测孤立问题、单个步骤或零散成分。
+- 提出三种复杂任务表现分级方案：①建立由易到难的整体任务序列，以学习者能够独立且合格完成的最高任务级别计分；②当任务本身难以降阶时，保持同一复杂任务，通过逐级增加教练提示来测量所需帮助量；③对可嵌套的任务，按学习者能够完成的任务阶段计分。
+- 明确指出任务递进和表现等级量规需要反复经验校准；复杂任务分级并非简单计数操作步骤。
+- 提出信息-only、加入示范、加入带纠正反馈的应用、再加入任务中心策略的0—3级策略假设，并提出指导、相关媒体、渐退教练、激活、结构、反思、创造和公开表现等增量假设。
+- 作者明确承认：虽然不少单项原则有独立实验研究支持，但当时尚未找到支持这些原则相互关系的整合研究体系；该文提出的是供后续研究检验的假设框架，不是已经验证的通用等级量表。
+- 该文引用NETg课程比较和网站原则实施度分析，但作者也指出网站实施度研究不能证明实施程度导致学习表现差异；应用这些研究时必须区分作者转述的研究结果与因果证据。
+
+**对m59的影响：**新增“复杂任务表现分级评估设计”候选方法单元；同时强化任务递进、应用/教练渐退和E3评价工作稿中的整体任务测量与证据等级要求。该2006年论文仍是2012年图书以外的独立作者文本，不增加2012年目标书正文覆盖。
