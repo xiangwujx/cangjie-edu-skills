@@ -26,8 +26,10 @@ source_coverage：bibliographic_and_partial_toc。全书正文未读取，JSTOR�
 - relevance-crisis-test：降为全库共享理论—实践相关性审查工具。
 - winner-history-audit：降为全库共享史学叙事审查工具。
 
-## 下一步
+## 验收结论
 
-1. 在不绕过付费限制的前提下，检查是否存在合法可得的章节正文/作者公开稿。
-2. 若仍无全文，按已核书目和目录完成内部逻辑验收，保留三个候选为pending_source，不虚构Skill步骤。
-3. 更新索引和报告后进入m95。
+m94已完成旧Skill来源归属和职责审计；新建Skill 0项accepted。三项候选保留待原文，四项迁移或共享化。JSTOR正文需登录/订阅，本轮不再追查付费全文。
+
+source_coverage：bibliographic_and_partial_toc。
+验收范围：internal_coherence_only（仅旧Skill归属/职责审计）。
+最终报告：m94-final-acceptance-2026-12-27.md。
