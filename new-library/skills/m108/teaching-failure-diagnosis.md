@@ -5,7 +5,7 @@ description: |
 source_book: 《礼记·学记》
 source_paragraph: 7
 source_coverage: full_classical_chinese_text_cross_checked_against_ctext
-status: provisional_source_limited
+status: source_text_verified_interpretation_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 claim_status: classical_text_critique_plus_operational_extension
