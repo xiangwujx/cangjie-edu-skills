@@ -81,3 +81,8 @@
 2026-12-27再次直接打开Wiley Instructor Companion Site的目录及第2章页面。目录确实为22章逐章提供“Syllabus and Outlines of Heuristic Procedures”资源入口；点击资源后跳转到Wiley Instructor Verification登录页，明确要求教师登录。第2章页面也显示“Password Protected Assets”。因此，该配套资源目前只能确认存在，不能读取其正文，也不能把它算作原著章节正文。
 
 此外，本轮搜索发现一篇开放获取的教学设计学位论文，包含“Design a Problem Prototype”等章节标题和Merrill方法的应用实例。它属于研究者的应用案例/二手材料，不是Merrill 2012年原著；本轮不以其补写原著步骤，只保留为未来发现术语与案例的检索线索。
+
+
+## 八、阶段性证据矩阵
+
+已新增 `sources/m59-provisional-claim-evidence-matrix.md`，对14项候选Skill分别列出2012年目标书可核验直接证据、作者其他年份的独立原始文本、蒸馏者操作化扩展及未覆盖章节。该文件明确标为阶段性矩阵，不能替代全书22章的最终Claim–Evidence Matrix。
