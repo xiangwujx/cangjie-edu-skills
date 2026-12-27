@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2007, JRTE 40(1), pp.38–43; Merrill 2009, Finding e3, pp.12–13."
+  - "Merrill 2007, JRTE 40(1), pp.5–22; Merrill 2009, Finding e3, pp.12–13."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
