@@ -567,3 +567,20 @@ Carolyn Edwards、Lella Gandini、George Forman编，*The Hundred Languages of C
 - 交叉审计：sources/m120-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m120-current-status-2026-12-27.md
 - 阶段验收：sources/m120-final-acceptance-2026-12-27.md
+
+
+## m122《童年与社会》
+
+Erik H. Erikson, *Childhood and Society*（1963年修订增补第二版）。
+
+- 新库Skill：skills/m122/（8项）。
+- 中文参照版本：世界图书出版公司2018年版，高丹妮、李妮译；目录与1963年第二版结构相符。
+- 来源状态：英文书目和Preview Only入口已核；未取得完整英语原著正文。
+- 旧版七项全部重写，新增渐成原则；撤销四问模型作者归属，纠正区域/模式/形式的简化映射。
+- 当前验收仅限可得材料范围，不宣称全文原文核验完成。
+- 来源审计：sources/m122-childhood-and-society-source-audit-2026-12-27.md
+- 旧候选审计：sources/m122-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m122-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m122-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m122-current-status-2026-12-27.md
+- 阶段验收：sources/m122-final-acceptance-2026-12-27.md
