@@ -4,7 +4,7 @@ description: |
   当你或学生"看书都懂、合书就忘"、"重读划线很多却考不好"，或想检验是否真的掌握而非只是熟悉时使用。语言信号：「看懂了但做不出」「看书都会考试不会」「划了重点还是没记住」「我以为我会了」。适用于备考自测、听课后复盘、读文档后验证、纠正学习假象；不适用于尚未读懂的初学阶段（先理解后回想）。英文触发：illusion of competence / retrieval practice / test yourself / closure book recall / fluency heuristic。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第4章「组块构建与避免能力错觉」；第17章「参加考试」；1.2立论三（错觉批判论）；4.2「能力错觉」；4.2「回想测试」；七.1论点四
+source_chapter: 第4章「Chunking and Avoiding Illusions of Competence」（pp. 51–82）；第17章「Test Taking」（pp. 238–251）；第4章为主要出处，第17章为考试情境补充。
 tags: [illusion-of-competence, retrieval, self-testing, recall, metacognition]
 related_skills: [cangjie-m153-chunking, cangjie-m153-dual-mode-switch, cangjie-m153-metaphor-hook, cangjie-m153-sleep-consolidation]
 ---
@@ -15,9 +15,9 @@ related_skills: [cangjie-m153-chunking, cangjie-m153-dual-mode-switch, cangjie-m
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
-> 「反复阅读造成能力错觉；合书回想才是检验。」【解析文本所载短句，原著逐字核验未完成】
+> 反复阅读可能增强熟悉感，却不足以证明能够独立提取；合书回想可暴露掌握缺口。【本Skill概括，不是原著逐字引文】
 
-— 据解析文本「7.2 核心短句」与「4.2 全书核心概念精释◆能力错觉／◆回想测试」【原文·短句】，锚点：第4章、第17章、1.2立论三、七.1论点四、2.3能力错觉探测器
+— 原著定位：Chapter 4, pp. 51–82；Chapter 17, pp. 238–251。当前可确认章节标题与页码；引号内原短句未能在原著中逐字定位，已改为本Skill概括，不作为直接引文。
 
 ---
 
