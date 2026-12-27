@@ -1131,3 +1131,16 @@ Merrill 2009年作者原始论文 *Finding e3 Instruction* 的“Principles for 
 对照结果：现有Skill已覆盖可从2009作者原始论文确认的主要评价程序，暂未发现需要新增独立候选的缺项。仍需保持评价对象边界：课程产品质量审查不等于学习者能力测验，也不等于设计阶段原型形成性评价。
 
 限制：2009年论文是独立发表文本，不能替代2012年第10章。第10章是否增加了不同的评价程序、案例分析方法或改进建议编排，仍待目标书正文核验。
+
+
+## 4AW. 第11章Pebble-in-the-Pond模型：早期作者原文交叉核验
+
+2012年目录确认第11章 *A Pebble-in-the-Pond Model for Instructional Design* 起始于印刷p.249；本轮未取得第11章连续正文。
+
+重新核对Merrill 2002年作者原始论文 *A Pebble-in-the-Pond Model for Instructional Design*（Performance Improvement, 41(7), pp.39–44；作者官网/USC托管PDF）。原文将模型描述为从整体问题/任务出发，依次扩展到任务递进、成分知识技能、教学策略、界面设计和教学材料制作。作者强调该模型主要是设计模型，未在图示中展开前端分析、实施和评价，但这些仍是完整开发过程所必需的活动。作者同时强调设计流程不能只有步骤，还需要规定每一步应达到的质量标准。
+
+现有 `pebble-in-pond-content-first-design` 已覆盖内容优先的层级顺序、前序任务对后续设计的约束、界面与材料制作的区分，以及模型不替代完整需求分析/实施/评价流程的边界。2012年目标书目录又明确另列第12章功能原型、第17章原型最终化、第18章评价与评估、第19章设计检查表；这些后续主题不能从2002年模型的简略说明中推断具体程序。
+
+审计判断：早期作者原文支持现有宏观设计层级，没有发现需新增独立Skill的证据；2012年第11章正文仍未取得，故 `source_chapters` 继续为空，不标记第11章覆盖。后续优先取得第12、17、18、19章正文，检验原型构建、最终化、评价和ID Checklist是否构成新的独立方法单元。
+
+来源：Merrill (2002), *A Pebble-in-the-Pond Model for Instructional Design*, Performance Improvement, 41(7), pp.39–44; author-hosted/USC PDF https://itgs.ict.usc.edu/papers/MerrillPebblePI.pdf。
