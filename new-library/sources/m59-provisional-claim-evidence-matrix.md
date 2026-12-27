@@ -231,3 +231,14 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 8. **评价对象分层**：E3课程产品审查、学习者复杂任务表现评价分开。
 
 当前复核未发现完全重复、必须合并的候选；相邻Skill间存在输入输出依赖，但其决策对象不同。具体职责边界见候选质量审计文档“三十三”。
+
+
+
+## 第5–6章证据矩阵补充
+
+| 2012目标书章节 | 直接正文状态 | 可交叉核验的作者原始文本 | 现有候选覆盖 | 审计判断 |
+|---|---|---|---|---|
+| 第5章 Instructional Strategies（p.87） | 未取得连续正文 | Merrill 2007b Table 2（期刊p.13）、Figure 8（p.16）、Table 3（p.17）；Merrill 2009 E3质量量规 | Tell/Show/Ask/Do、示范、应用、问题中心成分序列等 | 2007b支持“成分特定的跨任务教学时序”补强；不构成2012第5章已覆盖 |
+| 第6章 Instructional Strategies for Problem Solving（p.121） | 未取得连续正文 | 2012 iBook第2章概念图仅显示概念关系；Merrill 2007b是相关但不同的任务中心论文 | 15项候选有相关模块，但没有可据原文确认的第6章专属方法 | 可能缺漏，证据不足；不新增Skill、不宣称覆盖 |
+
+第6章概念图所示“教学策略→问题解决策略→问题中心策略”及Peer Interaction、Structural Frameworks、Media Implementation仅作为待核验线索，不能转写成第6章的具体程序。
