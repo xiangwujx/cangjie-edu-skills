@@ -47,6 +47,7 @@
 - 已完成：m98 — André Giordan《学习的本质》（*Apprendre!*，1998年法语首版）。8项Skill全部通过内部逻辑复核，其中7项accepted、1项provisional_source_limited；明确变构模型早于1998年形成，作者官网一手理论论文不冒充目标书正文。1998年全书连续正文未取得，来源限制保留。最终记录：sources/m98-final-acceptance-2026-12-27.md。
 - 已完成：m99 — William E. Doll Jr.《后现代课程观》（*A Post-Modern Perspective on Curriculum*，1993年英语原著）。新库建立7项Skill，全部通过内部逻辑与职责边界验收，全部保持provisional_source_limited；4R补齐Richness维度，纠正Relations、Rigor和Tyler原理归属，旧track-to-conversation移出目标书范围。1993年原著连续正文未取得，不宣称原著内容级验收。最终记录：sources/m99-final-acceptance-2026-12-27.md。
 - 已完成：m100 — Neil Selwyn《教育与技术：关键议题与争论》（*Education and Technology: Key Issues and Debates*，第三版，2022）。7项Skill全部完成内部逻辑验收；2项基于出版社授权预览中的第1章原文，在限定范围内accepted；5项保持provisional_source_limited。纠正旧“四层技术定义”为三方面框架，补充学习产品/过程区分，明确六层情境模型，并将作者2004、2009年独立论文与目标书分开记录。第三版全书连续正文未取得，不宣称全文核验。最终记录：sources/m100-final-acceptance-2026-12-27.md。
+- 已完成：m101 — Renée Baillargeon、Susan Carey《核心认知及其超越：物理知识与数量知识的获得》（2012）。纠正书目身份：这是Sabina M. Pauen主编论文集 *Early Childhood Development and Later Outcome* 第3章（pp.33–65），不是独立专著。完整英文原文已核验，7项Skill全部accepted；修正PR/OT/OR系统、核心原则、解释性学习、事件类别时差、数量双系统和Quinian bootstrapping。最终记录：sources/m101-final-acceptance-2026-12-27.md。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
