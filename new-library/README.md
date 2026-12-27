@@ -635,3 +635,20 @@ Maria Montessori, *Il metodo della pedagogia scientifica applicato all'educazion
 - 交叉审计：sources/m125-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m125-current-status-2026-12-27.md
 - 最终验收：sources/m125-final-acceptance-2026-12-27.md
+
+
+## m126《培养人性》
+
+Martha C. Nussbaum, *Cultivating Humanity: A Classical Defense of Reform in Liberal Education*（Harvard University Press，1997）。
+
+- 新库Skill：skills/m126/（11项）。
+- 来源状态：provisional_source_limited；JSTOR章节目录和有限预览、Google Books目录与有限检索、ERIC摘要可得；未取得连续完整英文正文。
+- 旧版七项全部审查；修正能力方法混同、同心圆归属、叙事想象力因果夸大和本库自创流程的作者归属。
+- 核心三项：critical self-examination、world citizenship、narrative imagination；自评表、课程设计步骤和协调器均标记为本库操作化。
+- 当前验收：现有材料范围内内部验收完成，不宣称全书逐段原文核验完成。
+- 来源审计：sources/m126-nussbaum-cultivating-humanity-source-audit-2026-12-27.md
+- 旧候选审计：sources/m126-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m126-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m126-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m126-current-status-2026-12-27.md
+- 阶段验收：sources/m126-final-acceptance-2026-12-27.md
