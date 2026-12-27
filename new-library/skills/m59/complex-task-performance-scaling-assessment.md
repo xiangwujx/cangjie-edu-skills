@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
+  - "Merrill, M. D. (2006a). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies. In J. Elen & R. E. Clark (Eds.), Handling Complexity in Learning Environments: Theory and Research, pp.265–281. Author-hosted full text: https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/scaled_instructional_strategies.pdf (whole-task performance scaling: printed pp.3–7; separate instructional-strategy scaling hypotheses: pp.8–16)."
   - "Merrill 2007b, JRTE 40(1), pp.10–11."
   - "Merrill 2009, Educational Technology, 49(3), pp.15–26."
 quality_checks:
@@ -15,7 +15,7 @@ quality_checks:
   - "三种分级方案按任务结构选择，不机械套用"
   - "评分标准反映可接受的整体任务质量"
   - "区分表现测量方案与教学策略层级假设"
-  - "明确2012年目标书第18章正文尚未取得"
+  - "明确2012年目标书第2章§2.5和第18章正文尚未取得"
 ---
 
 # R — Role
@@ -66,6 +66,6 @@ quality_checks:
 
 - 直接来源为Merrill 2006年英文原始章节，正式出版页码pp.265–281。
 - 2007b任务中心论文的任务递进要求和2009年E3课程评价用于交叉核验。
-- 本Skill暂不映射到2012年具体章节，source_chapters留空。
+- 本Skill暂不映射到2012年具体章节，source_chapters留空。第2章§2.5目录标题“Evaluating Complex Problem Solving”仅说明主题相关，正文尚未取得，不能据标题认定本Skill覆盖该节。
 - 待取得2012年书第18、21章正文后，核对作者是否给出不同的评价步骤、量规或研究证据。
 - 本文件为工作稿，不得标记为定稿。
