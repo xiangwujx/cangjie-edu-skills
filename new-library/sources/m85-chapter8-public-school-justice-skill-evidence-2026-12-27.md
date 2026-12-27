@@ -2,7 +2,7 @@
 
 ## 目标章节
 
-Lawrence Kohlberg, “Moral and Religious Education and the Public Schools: A Developmental View,” *The Philosophy of Moral Development: Moral Stages and the Idea of Justice* (1981), Chapter 8, pp. 294–306。
+Lawrence Kohlberg, “Moral and Religious Education and the Public Schools: A Developmental View,” *The Philosophy of Moral Development: Moral Stages and the Idea of Justice* (1981), Chapter 8, pp. 294–310。
 
 早期文本：Kohlberg, “Moral and Religious Education and the Public Schools: A Developmental View,” in Theodore Sizer (ed.), *Religion and Public Education* (Boston: Houghton Mifflin, 1967), pp.164–183。另有相关早期论文“Moral Education in the Schools: A Developmental View,” *The School Review* 74(1) (1966), pp.1–30。两篇相关文本不能未经逐页比对视为同文。
 
@@ -10,12 +10,12 @@ Lawrence Kohlberg, “Moral and Religious Education and the Public Schools: A De
 
 Kohlberg在1984年《The Psychology of Moral Development》卷首回顾第一卷第八章时明确说明：他主张在公立学校教授正义，并不侵犯儿童自由，也不违反政教分离原则。作者指出本章回应美国最高法院Schempp判决及其关于公立学校是否可以开展道德教育的争议，并提出发展性正义教育观。
 
-这属于作者本人对该章论点的直接回顾，但不能替代1981年第二章连续正文。
+这属于作者本人对该章论点的直接回顾，但不能替代1981年第八章连续正文。
 
 ## 书目与版本证据
 
 1. 1981年卷集目录确认第八章正式题名。
-2. Dandelon目录PDF确认第八章起始页294，第九章起始页311，因此第八章为pp.294–310（此处以目录分部起始页计算；应在取得实体页后复核章末页）。
+2. Dandelon目录PDF确认第八章起始页294，第九章起始页311，因此第八章页码范围为pp.294–310，与第九章起始页311相衔接。
 3. 1967年原始出版书目确认该文收入Theodore Sizer编 *Religion and Public Education*，pp.164–183。
 4. 1966年相关论文“Moral Education in the Schools: A Developmental View”刊于*The School Review* 74(1), pp.1–30；不与1967年章节混同。
 
@@ -48,3 +48,11 @@ source_coverage：author_preface_summary_plus_bibliographic_evidence。
 - 1966年相关论文正式出版记录：https://www.journals.uchicago.edu/doi/abs/10.1086/442759
 - 1967年章节书目与页码佐证：https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119171492.wecad328
 
+
+
+## 本轮补充检索记录（2026-12-27）
+
+- 再次检索1967年 *Religion and Public Education* 中的Kohlberg章节，确认书目与页码pp.164–183；未取得该章节连续原文。
+- 1966年 *The School Review* 论文“Moral Education in the Schools: A Developmental View”与1967年书章题名相近、主题相关，但不能未经逐页校勘视为同一文本。
+- 1984年Kohlberg本人卷首对第八章的回顾仍是目前关于章节论点的直接作者证据；它可以支持候选主题，但不能替代原章。
+- 本轮没有找到可公开核验的1981年第八章或1967年书章全文，故状态不变：provisional_source_limited。
