@@ -1,0 +1,25 @@
+# m77 — Knud Illeris《How We Learn》（2007）
+
+- 作者：Knud Illeris
+- 原著语言：英语
+- 第一版：Routledge，2007
+- 第二版：Routledge，2017
+- 书目和文本基准：../../sources/m77-illeris-how-we-learn-source-audit-2026-12-27.md
+
+## 当前状态
+
+审计进行中。第一版连续正文未读取；第二版仅取得局部预览。source_coverage为bibliographic_and_partial_text。
+
+## 七项新库工作稿
+
+- barrier-conditions-audit.md：学习障碍与抵抗条件审查
+- experiential-cycle-fit.md：经验学习循环适配审查
+- learning-type-fit.md：学习类型与目标适配
+- whole-view-design-orchestrator.md：全视角学习设计综合协调器
+- learning-outcome-evidence-audit.md：学习结果与非学习证据审查
+- tacit-embodied-learning-design.md：默会与具身学习条件设计
+- learning-dimensions-diagnostic.md：学习三维条件诊断
+
+## 审计重点
+
+严格区分Illeris理论、Kolb经验学习圈、Polanyi默会知识和本库迁移模型；不将九步闭环归为作者原著；不使用未经证实的统计数字或固定量表。
