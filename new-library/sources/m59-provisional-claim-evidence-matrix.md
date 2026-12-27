@@ -292,3 +292,12 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 第10章 Critiquing Instructional Strategies in Existing Instruction（p.219） | 未取得连续正文 | Merrill 2009 *Finding e3 Instruction*, Tables 1–4及相应操作说明 | `e3-course-critique-audit` | 现有候选覆盖2009年可核验的课程评价表、事件摘要表、示范/应用量规和未验证计分限制；未发现需新增的独立方法，但2012第10章仍未验收 |
 
 注意：2009年作者原文的计分公式明确是未检验的建议程序。整体问题表现应单独评价；课程产品质量、学习者能力和设计阶段原型评价不得混为一谈。
+
+
+## 第11章Pebble模型交叉证据补充
+
+| 2012目标书章节 | 直接正文状态 | 作者原始交叉文本 | 候选处理 | 审计判断 |
+|---|---|---|---|---|
+| 第11章 A Pebble-in-the-Pond Model for Instructional Design（p.249） | 未取得连续正文 | Merrill 2002, *A Pebble-in-the-Pond Model for Instructional Design*, pp.39–44；Merrill 2005作者稿 | `pebble-in-pond-content-first-design`，source_chapters保持空 | 早期原文支持整体任务→任务递进→成分分析→教学策略→界面→材料制作的设计层级；同时明确前端分析、实施、评价仍为完整流程所必需。不能据此替代2012第11章正文 |
+
+第12、17、18、19章在2012年目录中另列功能原型、原型最终化、评价与评估、Pebble设计检查表；其具体程序仍须逐章正文核验，不从2002模型补写。
