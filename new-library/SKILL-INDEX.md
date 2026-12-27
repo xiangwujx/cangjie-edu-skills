@@ -296,3 +296,5 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 
 - 阶段验收：`sources/m81-stage-acceptance-2026-12-27.md`
 - 旧Skill交叉审计：`sources/m81-legacy-skill-cross-audit-2026-12-27.md`
+
+- 最终验收：`sources/m82-final-acceptance-2026-12-27.md`
