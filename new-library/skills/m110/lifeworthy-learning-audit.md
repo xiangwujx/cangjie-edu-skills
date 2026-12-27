@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: available_source_scope_only
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [perkins, future-wise, curriculum, lifeworthy-learning]
-related_skills: [cangjie-m110-lifeworthy-learning-audit, cangjie-m110-lifeworthy-curriculum-four-quests]
+related_skills: [cangjie-m110-lifeworthy-curriculum-four-quests, cangjie-m110-curriculum-scope-six-beyonds]
 ---
 
 # 生活价值审查：判断知识是否值得长期学习
@@ -36,12 +36,12 @@ Perkins以lifeworthy描述“可能在学习者未来生活中具有意义的学
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 列出待审查知识及其学习深度要求。
-2. 2. 判断其在未来生活中可能出现的频率。
-3. 3. 判断出现时的重要程度。
-4. 4. 分析它能否帮助理解多个生活领域、形成判断或指导行动。
-5. 5. 检查知识是否有机会在后续学习和生活中被调用。
-6. 6. 决定保留、调整深度、改变教学载体或补充应用情境。
+1. 列出待审查知识及其学习深度要求。
+2. 判断其在未来生活中可能出现的频率。
+3. 判断出现时的重要程度。
+4. 分析它能否帮助理解多个生活领域、形成判断或指导行动。
+5. 检查知识是否有机会在后续学习和生活中被调用。
+6. 决定保留、调整深度、改变教学载体或补充应用情境。
 
 **完成标准：** 能说明内容选择或课程决策的依据、优先级和适用边界。
 
