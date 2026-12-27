@@ -53,6 +53,11 @@
 - sources/m64-skill-handoff-contracts-2026-12-27.md：m64七项Skill交接契约
 - sources/m64-final-acceptance-2026-12-27.md：m64最终验收记录
 - sources/m65-stupple-sovereign-child-2025-source-audit.md：m65原著书目与文本范围基准
+- sources/m65-current-status-2026-12-27.md：m65当前进度与续接基准
+- sources/m65-legacy-candidate-audit-2026-12-27.md：m65旧候选逻辑与安全边界审计
+- sources/m65-skill-handoff-contracts-2026-12-27.md：m65七项Skill交接契约
+- sources/m65-final-acceptance-2026-12-27.md：m65最终验收记录
+- sources/m66-giroux-teachers-as-intellectuals-source-audit.md：m66原著书目与文本范围基准
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
