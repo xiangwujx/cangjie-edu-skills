@@ -9,6 +9,7 @@ claim_status: mixed
 source_refs:
   - "Merrill, M. D. (2007a). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, Journal of Research on Technology in Education, 40(1), pp.5–22; Table 2 journal p.13, Figure 8 journal p.16, Table 3 journal p.17, worked course example journal pp.17–18."
+  - "Full-text PDF: https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf (independent 2007 article; not the 2012 book)."
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
   - "Merrill, M. D. (2002). First Principles of Instruction, ETR&D 50(3), pp.43–59."
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
