@@ -4,7 +4,7 @@ description: |
   当学生"会做题却不会用"、技能教学停留在零散步骤，或你想设计一门"学了就能用"的课程时使用。语言信号：「会做题不会用」「惰性知识」「只教零件」「什么时候用」「学了用不上」。适用于技能教学、课程设计、 transferring 到真实场景、避免碎片化教学；不适用于纯理论理解类内容（无适用条件可练）。英文触发：mastery learning / component skills / integration practice / conditional knowledge / inert knowledge。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第四章（原理四）；第二节原理四分条；第五节论点四／核心概念表「成分技能与条件性知识」／金句表第四章（A级）；第四节五步流程②织
+source_chapter: 第四章（原理四；章首页91，正文91—120）；第二节原理四分条；第五节论点四／核心概念表「成分技能与条件性知识」／第四节五步流程（蒸馏材料）
 tags: [mastery, component-skills, integration, conditional-knowledge, inert-knowledge]
 related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-self-regulated-handover]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 > 「（为了精熟水平）学生必须获得相关成分技能，通过练习整合这些技能，并且知道何时运用所学的技能。」【原文】
 
-— 据解析文本「第五节 原文金句·第四章」与「第二节 原理四」【原文】，锚点：第四章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点四、核心概念表「成分技能与条件性知识」、第四节五步②织
+— 原著定位：Introduction, p. 5（原理四总述）；Chapter 4, pp. 91–120。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；英文原理句可据原著Introduction核查。
 
 ---
 
