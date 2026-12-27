@@ -3,7 +3,7 @@ name: cangjie-m106-spacing-schedule
 description: |
   当你"考前集中突击、考完就忘"、想安排复习节奏，或纠结"多久复习一次、什么时候再练"时使用。语言信号：「临时抱佛脚」「考完就忘」「多久复习一次」「要不要每天刷题」「集中突击有用吗」。适用于备考排程、长期技能保持、培训后回访、自学计划；不适用于明天就考的紧急冲刺或竞赛倒计时场景。英文触发：spaced practice / spacing effect / distributed practice / forgetting curve / review schedule.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_chapter: 4.2「间隔练习（Spaced Practice）」；第3章「后刻意练习时代的到来」；六「科学学习九步闭环」第四步·间隔排程；9.1「间隔节拍器」
+source_chapter: 第3章 “Mix Up Your Practice”（pp.46–66），主要涉及 spacing practice。解析稿内部定位：4.2间隔练习、六·九步闭环第四步、9.1间隔节拍器等。
 tags: [spacing, forgetting-curve, review-schedule, distributed-practice, retention]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-interleaving-variation, cangjie-m106-science-learning-loop, cangjie-m106-desirable-difficulties]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-interleaving-vari
 
 ## I — 方法论骨架 (Interpretation)
 
-间隔排程把复习从"凭感觉"变成"按节拍"。机制是间隔效应（spacing effect）：在"快要遗忘时"重新提取，间隔后的提取可能增强保持；其作用机制涉及多种记忆与巩固过程，不能简单说每次提取都重启同一巩固过程；集中练习产生的"暂时优势"当下好看却迅速蒸发，间隔练习产生"习惯优势"当下平庸却历久弥坚。
+间隔排程把复习从"凭感觉"变成"按节拍"。机制是间隔效应（spacing effect）：学习后留出适当时间，再重新提取；间隔练习可能改善长期保持，但合适间隔取决于材料、学习者表现与目标保持时长；其作用机制涉及多种记忆与巩固过程，不能简单说每次提取都重启同一巩固过程；集中练习产生的"暂时优势"当下好看却迅速蒸发，间隔练习产生"习惯优势"当下平庸却历久弥坚。
 
 它对抗的是"集中突击"——大脑对不费力的重复毫无兴趣，临时抱佛脚只换来短期的流畅错觉。“1天/3天/1周/1月”是解析稿给出的示例排程，不应归为作者通用处方；固定百分比间隔不是本书提出的普遍规则，也不能作为跨任务的最优间隔定律；间隔应根据材料、保持目标和实际提取表现调整。
 
