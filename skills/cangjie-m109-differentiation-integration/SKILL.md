@@ -1,7 +1,7 @@
 ---
 name: cangjie-m109-differentiation-integration
 description: |
-  当你要编排一门课程、一次培训或一篇演讲的结构，纠结"先讲什么后讲什么"以及"怎么把新旧知识连起来"时使用。语言信号：「先讲什么后讲什么」「知识怎么排序」「怎么把新旧知识连起来」「演讲结构怎么搭」。适用于课程设计、知识体系搭建、培训体系设计、演讲结构；不适用于纯事实清单罗列或需要频繁跳跃的探索式学习。英文触发：progressive differentiation / integrative reconciliation / curriculum sequencing / top-down teaching.
+  当你要编排一门课程、一次培训或一篇演讲的结构，纠结"先讲什么后讲什么"以及"怎么把新旧知识连起来"时使用。语言信号：「先讲什么后讲什么」「知识怎么排序」「怎么把新旧知识连起来」「演讲结构怎么搭」。适用于课程设计、知识体系搭建、培训体系设计、演讲结构；纯事实清单缺少可组织的层级时，适用价值有限；开放探索任务中不应把层级组织当作唯一顺序。英文触发：progressive differentiation / integrative reconciliation / curriculum sequencing / top-down teaching.
 source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
 source_chapter: Chapter 3 (pp.83–126) for progressive differentiation in the assimilation process (around p.103); Chapter 4 “Cognitive Structure and Transfer” (pp.127–174), especially progressive differentiation (around pp.153–155) and integrative reconciliation (around pp.156–157); Chapter 9 “Instructional Materials” (pp.320–362) for later instructional applications.
 tags: [differentiation, integration, curriculum, sequencing, knowledge-structure]
