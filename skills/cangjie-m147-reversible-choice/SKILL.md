@@ -3,6 +3,7 @@ name: cangjie-m147-reversible-choice
 description: |
   当你面对青少年或年轻人的重大选择（选科、专业、职业方向），纠结"该压担子还是该保护"，或发现高能力的人因一次挫败就放弃时使用。语言信号：「他明明很聪明却做不好长期决定」「要不要现在就定死方向」「一次失败就放弃了」「高动力弱转向」。适用于青少年课程与生涯制度、团队新人培养、重大决策设计；不适用于预测具体个体行为，也不能替代对家庭、文化与精神健康处境的理解。英文触发：high horsepower poor steering / adolescent decision making / reversible choices / structured decision support.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
+source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 source_chapter: 3.4「高动力、弱转向——把青少年理解为能力与调节的不同步」；2.4「'高动力、弱转向'模型」；执行摘要第14、18页；第2章第45—49页；结论与展望第154页
 tags: [adolescence, decision-support, reversibility, self-regulation, challenge]
 related_skills: [cangjie-m147-plasticity-window, cangjie-m147-learning-ecology, cangjie-m147-blackbox-layering, cangjie-m147-inquiry-five-step]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m147-plasticity-window, cangjie-m147-learning-ecology, 
 
 # 高动力、弱转向：用可逆选择替代一次性定型
 
-## R — 原文 (Reading)
+## R — 原著依据与蒸馏转述（Reading）
+
+> **来源与引文规则：**本Skill以OECD 2007年正式英文版为原著底本。除明确标注为英文原文直译的短语外，引号中的中文句子均为概括、转述或蒸馏者建模，不得作为OECD逐字引文。诸如“五层”“五步”“学习生态”“可逆选择”等操作框架，须区分原著提供的理论依据与本Skill据此构造的工具。2002年《Towards a New Learning Science》是该项目第一阶段报告，与本书2007年第二阶段总结报告不是同一版本。
 
 > 「我们用'高动力、弱转向'来概括情绪尚未成熟与高认知潜力并存的状态。」【原文·直译】
 > 「课程和生涯制度应采用'高挑战＋可逆选择＋情绪支持'。」【转述·推断】
@@ -122,6 +125,7 @@ related_skills: [cangjie-m147-plasticity-window, cangjie-m147-learning-ecology, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.4模型四、2.4应用、执行摘要第14/18页、第2章第45—49页、结论第154页、金句逐字核验多处佐证）／V2 ✓（可外推到团队新人培养、生涯制度设计等书中未明说场景）／V3 ✓（"高动力弱转向"把聪明与决策不稳并置、"可塑性＝制度可逆性"为反直觉判断）
-- **来源文件**：经济合作与发展组织《理解脑：新的学习科学的诞生》.md
+- **验收状态**：V1 已核对（以OECD 2007官方英文全文及对应页码核对核心观点；本Skill自建的操作框架不冒充原著原样模型）；V2 待真实场景测试（尚无完整的真实输入、执行记录、输出与复测）；V3 待反例检验（尚未完成系统的反例和失效条件测试）。
+- **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
+- **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
