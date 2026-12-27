@@ -4,7 +4,7 @@ description: |
   当你把"能力"全归到个人头脑、想弄清某个能力到底依赖哪些外部工具与他人、或要重新设计工具与协作时使用。语言信号：「全靠他自己会才行吗」「换个工具就不会了」「是不是人不行」「能不能让他用计算器/查资料」。适用于工具设计、协作流程、能力评估、培训环境设计；不适用于只想测纯脑内记忆或刻意训练无工具能力的场合。英文触发：distributed cognition / extended mind / tools and artifacts / cognition in the wild / scaffolding artifacts.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第3节F7"分布认知"；第2节核心立论其七；第6节论点6与金句⑥；第8节"情境审计"中的分布要素
+source_chapter: 原著锚点：第1章「Introduction: psychology and anthropology I」明确提出认知活动可“distributed – stretched over, not divided among – mind, body, activity and culturally organized settings”；第5—7章进一步讨论超市活动与实践组织。Hutchins 1995是后续分布式认知理论的重要系统发展。
 tags: [distributed-cognition, artifacts, tools, extended-mind, affordance]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, cangjie-m162-problem-deconstruction, cangjie-m162-transfer-cooling]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, c
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「认知分布在人、器物、活动与关系之间。」【转述·推断】
 
