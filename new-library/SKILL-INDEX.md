@@ -1189,3 +1189,29 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m128-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m128-current-status-2026-12-27.md
 - 阶段验收：sources/m128-final-acceptance-2026-12-27.md
+
+
+## m129 — Jane Nelsen, *Positive Discipline* (1981 first edition)
+
+**当前状态：provisional_source_limited。** 1981年初版连续正文未取得；1985、1987和2011年后续版本及官方培训资料仅作辅助。初版副标题直接支持自律、责任、合作和问题解决四项目标。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [positive-discipline-outcomes-design.md](skills/m129/positive-discipline-outcomes-design.md) | 正面管教目标设计 |
+| 2 | [democratic-approach-mutual-respect.md](skills/m129/democratic-approach-mutual-respect.md) | 民主式互动与相互尊重 |
+| 3 | [mistaken-goals-belief-decoder.md](skills/m129/mistaken-goals-belief-decoder.md) | 错误目标与行为信念解码 |
+| 4 | [natural-logical-consequences.md](skills/m129/natural-logical-consequences.md) | 自然后果与逻辑后果 |
+| 5 | [encouragement-over-praise.md](skills/m129/encouragement-over-praise.md) | 鼓励优先于评价性表扬 |
+| 6 | [kind-and-firm-practice.md](skills/m129/kind-and-firm-practice.md) | 温和而坚定的实践 |
+| 7 | [class-family-meeting-problem-solving.md](skills/m129/class-family-meeting-problem-solving.md) | 班级与家庭会议的问题解决 |
+| 8 | [connection-before-correction.md](skills/m129/connection-before-correction.md) | 先连接，再纠正 |
+| 9 | [solution-follow-through-3r1h.md](skills/m129/solution-follow-through-3r1h.md) | 解决方案的3Rs与H检验 |
+| 10 | [mistakes-as-learning-repair.md](skills/m129/mistakes-as-learning-repair.md) | 把错误转为学习与修复 |
+| 11 | [positive-discipline-coordinator.md](skills/m129/positive-discipline-coordinator.md) | 正面管教协调器 |
+
+- 来源审计：sources/m129-nelsen-positive-discipline-source-audit-2026-12-27.md
+- 旧候选审计：sources/m129-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m129-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m129-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m129-current-status-2026-12-27.md
+- 阶段验收：sources/m129-final-acceptance-2026-12-27.md
