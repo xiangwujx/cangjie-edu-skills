@@ -2,7 +2,7 @@
 name: cangjie-m148-component-diagnosis
 description: |
   当一个人做事失败、你想知道"到底坏在哪一步"而不是笼统说"能力不行"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三层成分当成三种固定能力类型。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.
-source_book: 《超越智商》 罗伯特·J.斯腾伯格（中译《超越IQ：人类智力的三元理论》）
+source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 第4章成分（元成分、操作成分、知识获得成分）；第5—8章流体与晶体能力实验；第三节「认知迁移建构」模型一与迁移一/三
 tags: [components, metacomponents, diagnosis, task-analysis, learning]
 related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe, cangjie-m148-novelty-automatization, cangjie-m148-tacit-knowledge-demo]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 # 三层成分诊断：把"不行"定位到定问题、做步骤还是学新知
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
 > 「这次失败坏在哪一层？是没定清问题（元成分）、算错了（操作成分），还是没有可比照的先例（知识获得）？」【转述·推断】
 
@@ -121,6 +123,8 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章成分、第5—8章实验、第三节模型一与问句一、迁移一/三、表3-1多处佐证）／V2 ✓（可外推到写作辅导、检查表设计、解题教学等书中未明说场景）／V3 ✓（"没话说是没编码而非文笔差""过度监控挤占资源"为反直觉判断）
-- **来源文件**：罗伯特·J.斯腾伯格《超越智商》LY.md
+- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
+- **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
