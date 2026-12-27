@@ -519,3 +519,19 @@ Jerome S. Bruner, *The Culture of Education*（1996英语原著）。
 - 交叉审计：sources/m118-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m118-current-status-2026-12-27.md
 - 阶段验收：sources/m118-final-acceptance-2026-12-27.md
+
+
+## m119《追求理解的教学设计》
+
+Grant Wiggins、Jay McTighe，*Understanding by Design, Expanded Second Edition*（ASCD，2005）。
+
+- 新库Skill：skills/m119/（11项）。
+- 来源状态：完整英语正文副本已取得并逐项定位；ASCD官方书目核验版本信息。正文PDF由第三方托管，已记录。
+- 旧版六项全部重写，新增GRASPS、设计标准、评价效度、迭代设计入口和理解迁移五项。
+- 关键纠错：设计逻辑与实际过程区分；WHERETO新增T/O；基本问题不等于一律无解；GRASPS在2005年第二版原文中出现。
+- 来源审计：sources/m119-understanding-by-design-2005-source-audit-2026-12-27.md
+- 旧候选审计：sources/m119-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m119-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m119-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m119-current-status-2026-12-27.md
+- 最终验收：sources/m119-final-acceptance-2026-12-27.md
