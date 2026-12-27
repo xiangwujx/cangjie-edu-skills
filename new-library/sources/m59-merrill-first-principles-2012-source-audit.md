@@ -599,3 +599,8 @@ Selected pages/Contents中出现下列具体标题或词项：
 - ERIC书目记录：<https://eric.ed.gov/?id=EJ657802>
 
 页码说明：作者论文PDF页脚显示Performance Improvement Vol.41 No.7，印刷pp.39–44；Wiley DOI元数据将期刊页码列为pp.41–46。引用时应注明采用的具体版本/分页体系，不能混用。
+
+
+## 4X. 用户资料库原著文件检索
+
+本轮另以书名 *First Principles of Instruction*、作者M. David Merrill及纸本/电子版ISBN（9780470900406、9781118235027）检索用户资料库，未发现标题匹配的2012年原著电子文件。该结果仅表示当前可检索资料库中未命中，不代表用户没有其他本地副本或外部授权访问权限。
