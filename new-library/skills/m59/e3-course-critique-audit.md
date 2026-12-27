@@ -10,6 +10,7 @@ source_refs:
   - "Merrill 2009, *Educational Technology*, 49(3), pp.15–26; 2012 book, Chapter 1, printed pp.5–18."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill 2007b, JRTE 40(1), pp.18–20 (course-trial and evidence limitations)."
+  - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
