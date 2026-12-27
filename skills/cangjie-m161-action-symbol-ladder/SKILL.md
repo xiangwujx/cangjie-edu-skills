@@ -4,7 +4,7 @@ description: |
   当你或对方"道理都懂就是不会"、面对抽象概念卡住、或要把抽象知识退回可操作层面重新上手时使用。语言信号：「道理都懂就是不会」「太抽象了理解不了」「退回从头做一遍」「怎么从具体到抽象」。适用于数学与逻辑教学、抽象概念讲解、职场带教、自学破解难题；不适用于对方已稳固掌握运算、需直接进行符号推演的场合。英文触发：action representation symbol / concrete to abstract / enactive iconic symbolic / concrete manipulatives / scaffold abstraction.
 source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
 source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 六.第七步"符号提升（Abstract）"；9.1"动作—表象—符号阶梯"；4.2"运算"；六.第五步"供给活动（Operate）"
+source_chapter: 原著锚点：第二部分第2章「Education Principles and Psychological Data」中关于儿童心理发展、动作与认知结构的讨论。动作—表象—符号三表征模式来自Bruner，不是本书原著章节内容；本Skill作跨理论整合。
 tags: [abstraction-ladder, manipulatives, representation, symbol, scaffolding]
 related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-structure-diagnosis]
 ---
