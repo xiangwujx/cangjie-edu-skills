@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 > 「要想成为自主学习者，学生必须学会评估任务的要求，评价自己的知识和技能，设计自己的学习方法，监控自己的学习进步，并根据需要调整自己的学习策略。」【中文译文表达；英文原理句可定位于原著Introduction, p. 6；中文译本逐字措辞及页码待核】
 
+> **Original principle (English, 2010 ed., Introduction, p. 6):** “To become self-directed learners, students must learn to monitor and adjust their approaches to learning.”
+
 — 原著定位：Introduction, p. 6（原理七总述）；Chapter 7, pp. 188–216；Appendix F, pp. 251–254。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；「移交循环」是蒸馏者模型。
 
 ---
