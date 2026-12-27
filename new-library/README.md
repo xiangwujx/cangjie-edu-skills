@@ -6,7 +6,8 @@
 
 - 已完成：m58 — Jerome S. Bruner, *The Process of Education*（1960）
 - 已完成：m59 — M. David Merrill, *First Principles of Instruction*（2012）。按用户调整后的标准，以现有15项Skill内部逻辑自洽、职责边界、输入输出与执行交接为结项依据；15项均已accepted。2012年目标书直接可读范围仍为第1章印刷pp.5–18和第2章p.39、p.50两个间断片段；第3–22章连续正文未取得。此限制已写入每项Skill及最终验收记录。本次结项不宣称完成22章原文覆盖，且不再追查不可得章节。最终记录：sources/m59-final-acceptance-2026-12-27.md。
-- 当前进行中：m60 — R. Keith Sawyer（主编）, *The Cambridge Handbook of the Learning Sciences*, Second Edition（2014）。以英语第二版为目标文本；原著书目、36章结构及现有旧Skill对照正在建立。
+- 已完成：m60 — R. Keith Sawyer（主编）, *The Cambridge Handbook of the Learning Sciences*, Second Edition（2014）。旧版7项候选已整理为7项标准化Skill，全部按内部逻辑自洽标准验收。直接读取原著为Sawyer前言pp. xix–xxiii；第1–36章正文未读取，限制已明确记录，不再追查无结果入口。最终记录：sources/m60-final-acceptance-2026-12-27.md。
+- 当前进行中：m61 — R. Keith Sawyer（主编）, *The Cambridge Handbook of the Learning Sciences*, Third Edition（2022）。与m60第二版分开处理，先确认第三版版本信息、目录结构及旧版候选映射。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
@@ -28,6 +29,9 @@
 - sources/m60-legacy-candidate-audit-2026-12-27.md：旧版7项m60 Skills的章节映射与归属风险审计
 - sources/m60-current-status-2026-12-27.md：m60当前进度与续接基准
 - sources/m60-preface-source-analysis-2026-12-27.md：2014年第二版前言原文分析
+- sources/m60-skill-handoff-contracts-2026-12-27.md：m60七项Skill交接契约
+- sources/m60-final-acceptance-2026-12-27.md：m60最终验收记录
+- sources/m61-sawyer-handbook-2022-source-audit.md：m61第三版原著书目与文本范围基准
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
