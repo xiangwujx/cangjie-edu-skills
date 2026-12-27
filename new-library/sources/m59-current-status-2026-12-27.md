@@ -1096,3 +1096,8 @@ CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central�
 - Application Table 2页码修正：819cfe462a2da898cead682e37cc0d9e020a5a43
 
 上述书目核对未增加2012目标书正文覆盖率；所有15项候选仍为draft。
+
+
+## 2026-12-27续审：2009年编辑文集章节的引文消歧
+
+发现3项候选将Merrill 2009年独立章节简称为“First Principles chapter, pp.41–56”，可能与2012年目标书第3章混淆。已在demonstration、application、prior-experience三项候选中改为完整书目信息：该文为Reigeluth与Carr-Chellman编《Instructional-Design Theories and Models: Building a Common Knowledge Base》第III卷中的独立章节，pp.41–56，明确注明不是2012年目标书第3章。提交：f3cebc0381b91205b6d8cdadabd0a4bfa78a681f、1f0ee4c795876dd8a45313ac69439cbdddd96a94、4a783c6c5fdab15c594862181be44b8661ea255a。
