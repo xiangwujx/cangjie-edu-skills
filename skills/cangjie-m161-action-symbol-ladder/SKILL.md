@@ -2,7 +2,8 @@
 name: cangjie-m161-action-symbol-ladder
 description: |
   当你或对方"道理都懂就是不会"、面对抽象概念卡住、或要把抽象知识退回可操作层面重新上手时使用。语言信号：「道理都懂就是不会」「太抽象了理解不了」「退回从头做一遍」「怎么从具体到抽象」。适用于数学与逻辑教学、抽象概念讲解、职场带教、自学破解难题；不适用于对方已稳固掌握运算、需直接进行符号推演的场合。英文触发：action representation symbol / concrete to abstract / enactive iconic symbolic / concrete manipulatives / scaffold abstraction.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
+source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
+source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
 source_chapter: 六.第七步"符号提升（Abstract）"；9.1"动作—表象—符号阶梯"；4.2"运算"；六.第五步"供给活动（Operate）"
 tags: [abstraction-ladder, manipulatives, representation, symbol, scaffolding]
 related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-structure-diagnosis]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 
 # 动作—表象—符号阶梯：把抽象退回操作层再逐级上升
 
-## R — 来源摘录（解析稿转述，非逐字原文）
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「第七步·符号提升（Abstract）：待运算结构稳固后，再引入语言与符号的概括，完成『动作—表象—符号』的上升。」【解析稿整理；原著页码待核】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
 ### 示例 1：分数概念的动作—表象—符号上升（蒸馏者构造示例）
 - **问题**：学生背下 1/2 > 1/3 的符号结论，却没有运算支撑。
@@ -89,12 +94,12 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 - 纯约定性符号（字母命名、单位规定），无操作可退。
 - 时间极紧、只需交付结论的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 跳过操作层直接讲符号——抽象符号运算并非人人自动达成，需教育条件支持（4.2）。
 - 停留于图像——直观只提供图像，须上升到运算与符号（论点五）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 具体运算"离不开实物操作"的论断在虚拟/数字操作环境中需当代实证补充（8.2）。
 - 阶梯模型偏向数理逻辑领域，向情感、社会性学习迁移需谨慎。
@@ -114,6 +119,8 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.第七步、9.1阶梯、4.2运算、2.5范式意义多处佐证）／V2 ✓（可外推到概念讲解、职场带教、自学突破等书中未明说场景）／V3 ✓（"道理都懂就是不会"须退回操作层为反直觉路径）
-- **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
+- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
+- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
 - **蒸馏时间**：2026-12-18
