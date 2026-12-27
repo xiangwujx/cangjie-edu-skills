@@ -279,3 +279,5 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 旧候选审计：`sources/m80-legacy-candidate-audit-2026-12-27.md`
 - 候选扩展：`sources/m80-method-candidate-expansion-2026-12-27.md`
 - 交叉审计：`sources/m80-core-skill-cross-audit-2026-12-27.md`
+
+- 最终验收：`sources/m80-final-acceptance-2026-12-27.md`
