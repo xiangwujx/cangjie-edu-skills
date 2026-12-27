@@ -2,7 +2,8 @@
 name: cangjie-m157-proteus-choice
 description: |
   当你面对一项通用技术/工具（尤其是计算机、AI、编程环境），要决定把它塑造成"灌输/操练的载体"还是"让使用者主动建构的材料"时使用。语言信号：「这个工具到底该用来做什么」「是让孩子被动用还是主动做」「别又变成电子课本」。适用于教育科技选型、课程与产品设计、引入新工具的路线抉择；不适用于工具能力单一、无塑造空间的场合。英文触发：Proteus of machines / tool shaping choice / construction vs drill / who teaches whom.
-source_book: 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert）
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
 source_chapter: 第一章「计算机文化」；第2节F1普罗透斯命题；第6节金句①；第4节核心概念表「普罗透斯命题」
 tags: [proteus, technology-choice, constructionism, cai-critique, design-decision]
 related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit, cangjie-m157-microworld-design, cangjie-m157-debugging-culture]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 # 普罗透斯抉择：同一工具，塑成课本还是建构材料
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 「计算机是机器中的普罗透斯。」教育中的核心抉择是把它塑造成什么：电子课本（CAI 操练）还是儿童思维的建构材料（编程环境）。【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
 ### 案例 1：电子课本 vs 建构材料的抉择（第一章·计算机文化章）
 - **问题**：1980 年前后 Apple II 进入学校，行为主义的 CAI 操练软件正占领机房，被当作"更高效的教科书"。
@@ -93,12 +98,12 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 - 目标就是高效传递固定内容且无建构诉求（如安全操作规程培训）。
 - 纯采购比价、技术参数评估，不涉及教育方向抉择。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 设备决定论：以为买了计算机教育就自动改善。
 - 把 CAI 借尸还魂：打着建构旗号做操练（第8节应用⑤）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 塑造方向由社会决定——派珀特的乐观低估了制度惯性（塞尔温、波斯曼的批判）。
 - 1980 年的硬件参照已陈旧；生成式 AI 使"孩子教计算机"命题被根本改写（第7节时代边界）。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章、F1、第6节金句①、第4节概念表、第8节对读一多锚佐证）／V2 ✓（可外推到 AI 选型、产品设计等书中未明说的当代场景）／V3 ✓（"价值不在传递而在塑造""CAI 是对普罗透斯的驯化"为反直觉判断）
-- **来源文件**：西蒙·派珀特《头脑风暴》Y.md
+- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
+- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
 - **蒸馏时间**：2026-12-18
