@@ -12,6 +12,7 @@ source_refs:
   - "Merrill, M. D. (2009). Finding e3 Instruction, Educational Technology 49(3), pp.15–26; Table 7 on journal p.25 (author PDF pagination p.11)."
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
+  - "Merrill, M. D. (2018). Using the First Principles of Instruction to Make Instruction Effective, Efficient, and Engaging, chapter 21 in Foundations of Learning and Instructional Design Technology (author’s later synthesis; not the 2012 book text). https://pressbooks.pub/lidtfoundations/chapter/using-the-first-principles-of-instruction-to-make-instruction-effective-efficient-and-engaging/"
 quality_checks:
   - "区分信息陈述、实例示范、提问检查与真实任务应用"
   - "五类成分知识与Tell/Show/Ask/Do事件匹配"
@@ -54,12 +55,12 @@ quality_checks:
 7. 设计Ask：要求学习者回忆对应信息，如定义、部件名称、步骤、条件或结果；记录错误并提供纠正反馈。
 8. 设计Do：对kinds-of要求分类新例；对how-to要求执行程序；对what-happens要求预测后果或找出缺失/错误条件。整体任务另设置Do，要求学习者整合必要成分完成新任务。
 9. 将组件层Tell/Show/Ask/Do事件嵌入整体任务序列，检查是否在后续任务中要求学习者真正应用。
-10. 对照学习目标检查Ask与Do：若目标是执行任务或解决问题，必须有Do表现证据，不能只用问答测验代替。
+10. 对照学习目标检查Ask与Do：若目标是执行任务或解决问题，必须有Do表现证据，不能只用问答测验代替。可参考Merrill 2018作者后续章节对DOidentify（识别新实例/步骤/结果）与DOexecute（执行程序）的区分，但需先确认目标内容类型；该后续术语不作为2012年原文用语的直接证据。
 产出：目标—成分—互动事件矩阵、每项成分的规定教学事件包、Tell材料、Show示范、Ask回忆检查、Do应用任务、反馈与评价规则。
 
 # B — Boundaries
 
-原著明示：Merrill 2009年E3论文Table 7按五类成分知识分别配置Tell/Show/Ask/Do：information-about与parts-of仅列Tell/Ask；kinds-of列Tell/Ask/Show/Do；how-to列步骤与程序示范/执行；what-happens列条件—结果信息、过程示范、预测后果或诊断条件。该表脚注明确说明策略表改编自Merrill 1999、2001年材料。Merrill 2007b任务中心论文将这些互动事件嵌入整体任务和成分技能教学；2009年E3文章另提供互动事件摘要和质量量规。
+原著明示：Merrill 2009年E3论文Table 7按五类成分知识分别配置Tell/Show/Ask/Do：information-about与parts-of仅列Tell/Ask；kinds-of列Tell/Ask/Show/Do；how-to列步骤与程序示范/执行；what-happens列条件—结果信息、过程示范、预测后果或诊断条件。该表脚注明确说明策略表改编自Merrill 1999、2001年材料。Merrill 2007b任务中心论文将这些互动事件嵌入整体任务和成分技能教学；2009年E3文章另提供互动事件摘要和质量量规。Merrill 2018作者章节另提供以主题为行、Tell/Ask/Show/Do为列的课程修订矩阵，并区分DOidentify与DOexecute；该材料是后续作者综合文本，不能冒充2012年第4章原文。
 
 操作化扩展：本Skill将作者分散在任务中心策略、E3课程审查和知识成分分类中的互动事件整合成设计矩阵和成分级规定教学事件包。
 
