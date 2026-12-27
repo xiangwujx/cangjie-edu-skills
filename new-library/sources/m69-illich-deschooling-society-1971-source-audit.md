@@ -96,3 +96,12 @@ https://s3.amazonaws.com/arena-attachments/74898/Ivan_Illich-Deschooling_Society
 6. **学习网络四类资源**：Chapter 6 lines 517–538提出things、models、peers、elders四类学习资源，并明确列出四种网络：Reference Services to Educational Objects、Skill Exchanges、Peer-Matching、Reference Services to Educators-at-Large。作者同时说明四类渠道“可能三类也够”，因此四项是其具体展开的方案结构，不是所有学习场景都必须完整配置的硬性清单。
 7. **学习网络不是自动有效的技术平台**：Chapter 6 lines 528–538强调从学习者想接触什么人和事物出发，并指出网络需要行政、技术、尤其法律安排；访问物品与接触人的条件不同，后者还需要对方同意。Skill设计应保留权利、隐私、资源可及和治理问题。
 8. **Epimethean主题不是反技术**：Chapter 7 lines 701–702和765–795把Promethean/Epimethean作为神话意象，强调希望、人与人、照料和有限性；同时明确Epimethean人与Promethean兄弟合作使用火与工具。不能把Epimethean解读为拒绝技术或反理性。
+
+
+## 9. 最终验收范围
+
+1971年完整英文文本副本已读取，七项m69 Skill已按原文概念和章节结构完成验收。第三方托管副本的初版扫描身份未认证，限制保留。
+
+旧版radical-monopoly-test已修正为学校制度垄断审计：1971年全文无“radical monopoly”术语；正式概念需另引1973年Tools for Conviviality。
+
+最终验收见m69-final-acceptance-2026-12-27.md；交接契约见m69-skill-handoff-contracts-2026-12-27.md。
