@@ -41,7 +41,8 @@
 - 已完成：m92 — William Stixrud、Ned Johnson《自驱型成长》（2018年英语原著）。2项Skill通过官方样章第1章范围内的内部逻辑验收；其余候选待原文。最终记录：sources/m92-final-acceptance-2026-12-27.md。
 - 已完成：m93 — William F. Pinar《自传、政治与性别》（1994年英语论文集）。2项Skill通过内部逻辑验收；1975年currere原文全文已核。最终记录：sources/m93-final-acceptance-2026-12-27.md。
 - 已完成：m94 — Pinar、Reynolds、Slattery、Taubman《理解课程》（1995年英语原著）。完成旧Skill来源归属审计；因全书正文不可得，新Skill 0项accepted，三项候选待核。最终记录：sources/m94-final-acceptance-2026-12-27.md。
-- 当前下一本：m95 — 《人是如何学习的：大脑、心理、经验及学校》，核对英文原著版本、三位编者及各章作者。
+- 已完成：m95 — NRC《人是如何学习的：大脑、心理、经验及学校》（2000年Expanded Edition）。11项Skill通过已核原文范围内的内部逻辑验收。最终记录：sources/m95-final-acceptance-2026-12-27.md。
+- 当前下一本：m96 — Anthony T. Kronman《教育的终结》，核对英文原著正式书名、出版版本和正文来源。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
