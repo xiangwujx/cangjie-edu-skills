@@ -2,7 +2,8 @@
 name: cangjie-m150-prerequisite-tree
 description: |
   当你要把一个复杂技能/目标拆成先决技能链、找出学生断点、决定先教什么时使用。语言信号：「先教什么后教什么」「学生卡在哪一步」「技能之间的先决关系」「教学分析怎么做」。适用于课程排序、任务分析、补缺教学；不适用于创造性技能与综合素养难分解的场景，也不把层级当发展顺序铁律。英文触发：learning hierarchy / prerequisite skills / task analysis / enabling skills.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 分析篇（需求评估、教学分析——学习层级、学习者分析）；核心立论③；第4节概念表"学习层级"；第8节模型2"层级分析"
 tags: [learning-hierarchy, prerequisite, task-analysis, sequencing, remediation]
 related_skills: [cangjie-m150-five-outcomes, cangjie-m150-performance-objective, cangjie-m150-addie-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-performance-objective,
 
 # 先决技能树：把复杂技能拆成可教的先决链
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「学习层级：复杂技能以简单先决技能为基石——教学分析即绘制先决关系树。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-performance-objective,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：先决技能树的绘制（分析篇，〔书中案例〕）
 - **问题**：复杂技能如何分解成可教的顺序？
@@ -93,12 +98,12 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-performance-objective,
 - 创造性技能、综合素养、价值判断等难分解的能力。
 - 存在"整体先学"有效路径的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把层级当发展顺序铁律——层级是任务逻辑，非心理必然（第8节模型2）。
 - 还原论：分解过细产生碎片化、"永远在补基础"（第3节最脆弱一环）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 学习层级分析还原论的风险——创造性技能与综合素养难分解（第3节）。
 - 层级经验支持不均，存在"整体先于部分"的学习反例（第8节模型2）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m150-five-outcomes, cangjie-m150-performance-objective,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（分析篇、核心立论③、第4节概念表、第8节模型2、第1节背景多处佐证）／V2 ✓（可外推到课程排序、职业资格体系等场景）／V3 ✓（"层级是任务逻辑非心理必然""还原论风险"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
