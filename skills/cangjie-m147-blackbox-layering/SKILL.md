@@ -3,6 +3,7 @@ name: cangjie-m147-blackbox-layering
 description: |
   当你面对"某种教学法有效/无效"的争论，只想得结论却说不清为何有效、或把脑区名词当作效果证明时使用。语言信号：「它到底为什么有效」「看起来差不多其实机制不同」「别只看平均分」「_score提高就说明学会了吗」。适用于课程诊断、产品评估、政策论证、把"不会"拆成可检验问题；不适用于需要立刻给出单一操作指令的紧急场合，也不把机制描述当成效果证明。英文触发：black box / mechanism vs outcome / level of analysis / multiple mechanisms same outcome.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
+source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 source_chapter: 3.1「黑箱分层——从'有没有效果'追问'为何有效'」；2.2「把学习研究从结果相关推进到多层机制」；导言第21—22页；第7章第132—143页
 tags: [mechanism, diagnosis, evidence-layers, black-box, transfer]
 related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-step, cangjie-m147-neuronal-recycling, cangjie-m147-learning-ecology]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-ste
 
 # 黑箱分层：把"有没有效果"改写成"在哪一层、为何有效"
 
-## R — 原文 (Reading)
+## R — 原著依据与蒸馏转述（Reading）
+
+> **来源与引文规则：**本Skill以OECD 2007年正式英文版为原著底本。除明确标注为英文原文直译的短语外，引号中的中文句子均为概括、转述或蒸馏者建模，不得作为OECD逐字引文。诸如“五层”“五步”“学习生态”“可逆选择”等操作框架，须区分原著提供的理论依据与本Skill据此构造的工具。2002年《Towards a New Learning Science》是该项目第一阶段报告，与本书2007年第二阶段总结报告不是同一版本。
 
 > 「任何学习问题都可分成五层：神经机制、认知过程、可观察行为、情境任务、制度目标。低层数据可以约束高层解释，却不能自动决定高层行动；高层问题也应反过来规定低层研究需要测什么。」【转述·推断】
 
@@ -121,6 +124,7 @@ related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-ste
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.1黑箱分层、2.2多层问题链、导言第21—22页、第7章第132—143页、第4/5章机制分析多处佐证）／V2 ✓（可外推到课程诊断、产品评估、政策论证等书中未明说场景）／V3 ✓（"同样结果可由不同机制产生""机制描述不能独立推出教学处方"为反直觉判断）
-- **来源文件**：经济合作与发展组织《理解脑：新的学习科学的诞生》.md
+- **验收状态**：V1 已核对（以OECD 2007官方英文全文及对应页码核对核心观点；本Skill自建的操作框架不冒充原著原样模型）；V2 待真实场景测试（尚无完整的真实输入、执行记录、输出与复测）；V3 待反例检验（尚未完成系统的反例和失效条件测试）。
+- **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
+- **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
