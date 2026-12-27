@@ -2,8 +2,8 @@
 name: cangjie-m109-five-step-lesson-loop
 description: |
   当你要完整设计一堂课、一次培训或任一知识传递过程，希望从诊断到落地形成闭环而非凭经验拼凑时使用。语言信号：「怎么设计一节课」「备课流程」「教案怎么审查」「培训怎么安排」。适用于备课、企业内训、研学课程设计；不适用于动作技能与态度养成、学前儿童直接应用。英文触发：lesson design / instructional design / teaching loop / five-step planning.
-source_book: David P. Ausubel, Joseph D. Novak and Helen Hanesian, Educational Psychology: A Cognitive View, 2nd ed. (Holt, Rinehart and Winston, 1978); first edition appeared in 1968 under Ausubel alone. Chinese translation:《教育心理学：认知观点》，佘星南、宋钧译，邵瑞珍、皮连生校，人民教育出版社（1994年版线索；具体印次与ISBN待所用本版权页核验）
-source_chapter: 六「解决问题逻辑：五步闭环」；6.1案例1「从奥斯威戈到概念图学校」与案例2「组织者滥用标本」；9.3「教师层：五步闭环备课」
+source_book: David P. Ausubel, Educational Psychology: A Cognitive View (Holt, Rinehart and Winston, 1968 first edition, 685 pp., ISBN 0030696402 / 9780030696404). The 1978 second edition by Ausubel, Novak and Hanesian is a distinct later edition and is not the source text for this audit. Chinese translation 《教育心理学：认知观点》 has a 1994 edition lead, but the translation's source edition and copyright-page details are not yet verified.
+source_chapter: Distiller synthesis, not an Ausubel-authored five-step lesson procedure. It draws mainly on Chapter 1 “The Role and Scope of Educational Psychology” (pp.1–36), Chapters 2–4 (pp.37–174), Chapter 8 “Practice” (pp.273–319), and Chapter 9 “Instructional Materials” (pp.320–362).
 tags: [instructional-design, five-step, lesson-planning, teaching-loop, meaning-learning]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-assimilation-typing, cangjie-m109-advance-organizer, cangjie-m109-differentiation-integration]
 ---
