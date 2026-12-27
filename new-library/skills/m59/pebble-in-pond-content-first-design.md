@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, Performance Improvement 41(7), pp.39–44; Merrill 2007b, JRTE 40(1), pp.7–8."
+  - "Merrill, M. D. (2002). A pebble-in-the-pond model for instructional design. Performance Improvement, 41(7), pp.41–46. DOI: 10.1002/pfi.4140410709; Merrill 2007b, JRTE 40(1), pp.7–8."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill, M. D. (2005). Converting e3-learning to e3-learning: An Alternative Instructional Design Method, draft dated August 6, 2005, pp.28–30 (author text; earlier model description)."
 
