@@ -267,3 +267,12 @@ m59仍未验收，15项候选仍为draft。
 已补强 `structured-peer-interaction`，增加反peer-telling边界、建设性批评和阶段衔接要求。`structural-framework-design` 仍依据Merrill 2009作者章节的结构—指导—教练—反思循环；不得误归为2012年第8章已核验正文。两项候选职责不同，不合并、不新增。
 
 m59仍未验收；第8章不能标记为2012目标书正文覆盖。
+
+
+## 23. 第9章多媒体实施审计
+
+2012年第9章正文尚未取得。Merrill 2009年E3论文“Principles for e3 Multimedia”列出文字与图形配合、图文邻近、旁白解释图形/动画、避免文字与旁白重复、避免无关声音和非必要媒体等规则；论文脚注明确将这些规则归于Clark & Mayer (2003)及Mayer (2001)。
+
+已补强 `multimedia-instructional-fit`，将五组规则纳入逐项检查，并明确Merrill的贡献是将外部原则纳入示范质量审查，不把其归为Merrill原创。该Skill的source_chapters仍为[1,2]，未映射第9章。2012第9章具体媒体实施方法仍待正文核验。
+
+m59仍未验收，15项候选未增加。
