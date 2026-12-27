@@ -852,3 +852,25 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m114-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m114-current-status-2026-12-27.md
 - 阶段验收：sources/m114-final-acceptance-2026-12-27.md
+
+
+## m115 — 齋藤孝, 『ドラッカーから村上春樹まで 偉人たちのブレイクスルー勉強術』 (2010)
+
+**当前状态：来源受限；7项Skill依据日文原著书目、出版社简介、试读入口和旧候选重建。** 目标版本为文藝春秋2010年版，248页。官方试读为图片页面，未取得连续可检索日文正文；人物案例细节保持待核。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [learning-fit-diagnosis.md](skills/m115/learning-fit-diagnosis.md) | 学习方式适配诊断 |
+| 2 | [mismatch-attribution.md](skills/m115/mismatch-attribution.md) | 学习失效归因重审 |
+| 3 | [trial-match-learning.md](skills/m115/trial-match-learning.md) | 试配式学习 |
+| 4 | [focused-isolation-practice.md](skills/m115/focused-isolation-practice.md) | 隔离专注练习 |
+| 5 | [naming-method.md](skills/m115/naming-method.md) | 命名与标记 |
+| 6 | [learning-output-loop.md](skills/m115/learning-output-loop.md) | 学习输出循环 |
+| 7 | [learning-need-vs-preference-check.md](skills/m115/learning-need-vs-preference-check.md) | 学习需求核验 |
+
+- 来源审计：sources/m115-saito-breakthrough-study-source-audit-2026-12-27.md
+- 旧候选审计：sources/m115-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m115-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m115-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m115-current-status-2026-12-27.md
+- 阶段验收：sources/m115-final-acceptance-2026-12-27.md
