@@ -2,8 +2,8 @@
 name: cangjie-m110-future-wise-lens
 description: |
   当你要设定课程或人才培养的高阶目标，纠结"培养什么样的人""通才还是专家""为什么要学这个"时使用。语言信号：「培养什么样的人」「为什么要学这个」「目标是什么」「通才还是专家」。适用于培养目标设定、课程体系顶层设计、自我学习方向反思；不适用于专项技能认证的深度训练。英文触发：future wise / expert amateur / four literacies / whole-person goals.
-source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041
-source_chapter: 1.2「立论二·未来智慧论、立论三·业余专家论」；4.2「未来智慧（Future Wise）」「业余专家（Expert Amateur）」；4.1「第一章：相关性差距」；9.1「未来智慧四问」
+source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014 first edition, ISBN 9781118844083). Chinese translation 《为未知而教，为未来而学》（浙江人民出版社，2015；译本底本与版权页尚未独立核验）.
+source_chapter: Future Wise Chapter 1 “Lifeworthy Learning” (pp.7–26), Chapter 2 “Learning Agendas” (pp.27–48; “expert amateur” is cited at p.38 in a 2015 review, original page not independently inspected), Chapter 5 “Lifeready Learning” (pp.97–122), and Chapter 9 “Big Know-How” (pp.203–222). The “four traits” list in the Skill is an operationalization, not an author-defined fixed taxonomy.
 tags: [future-wise, expert-amateur, four-literacies, relevance-gap, goal-setting]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-handover, cangjie-m110-future-wise-nine-steps]
 ---
