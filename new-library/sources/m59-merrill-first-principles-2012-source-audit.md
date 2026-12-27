@@ -1902,3 +1902,31 @@ Merrill, M. D. (2009). “Finding e3 (effective, efficient and engaging) Instruc
 **覆盖率不变：**2012年目标书第1章完整公开摘录；第2章仅p.39、p.50间断片段；第3–22章连续正文未取得。15项候选仍全部draft。此次修订只纠正一项候选的来源映射，不代表第2章验收通过。
 
 来源：Utah State University, *First Principles of Instruction – iBook Textbook Creative Project*, 项目PDF印刷页9（显示目标书印刷p.39）及页6–7（第2章目录导航）；Wiley目标书官方书目页。
+
+
+## 2026-12-27续审：parts-of部件知识的教学事件配置存在跨年份变化
+
+本轮将Merrill三份作者英文原始文本逐段对照，发现parts-of（整体中的组成部分）在不同年份的示范/应用规定并不完全一致：
+
+1. **Merrill 2002, ETR&D 50(3), Application Corollary（期刊pp.47–49）**：明确列出parts-of practice为“locate, and name or describe each part”。该文示范原则的通用例举没有单独列parts-of Show，但应用原则明确包含部件定位练习。
+2. **Merrill 2006, “Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies”**：Table 1将parts-of的一般信息列为name+description、portrayal列为location、application列为find location；即早期scaled-strategy版本明确给出部件位置表征及定位应用。
+3. **Merrill 2009, “First Principles of Instruction”作者章节（Instructional Design Theories and Models, Vol. III）**：明确指出命名特定物体及其部件不属于generalizable skill；示范原则重点适用于kinds-of、how-to、what-happens三类generalizable skill。该文本与2006年把parts-of位置纳入portrayal/application的处理形成版本差异。
+4. **Merrill 2009, “Finding e3 Instruction”作者论文（Educational Technology 49(3), Table 6/7）**：仍保留五类成分知识分类；Table 6将parts-of的具体表征列为部件位置，但Table 7对parts-of只列Tell/Ask，Show/Do留空。这里应区分“内容可包含何种信息/表征”与“该版本规定哪些教学互动事件”。
+5. **Merrill 2012目标书**：当前可见第2章p.39在“Consistent application for kinds-of...”处截断；未取得该段续页及第3章连续正文。因此无法确认2012版最终沿用早期部件定位应用，还是采用2009年E3 Table 7的较窄事件配置。
+
+### 方法学判断
+
+- 五类内容分类（information-about、parts-of、kinds-of、how-to、what-happens）与三类可迁移技能（kinds-of、how-to、what-happens）属于不同分类层级，不能因2009作者章节重点讨论三类可迁移技能，就从五类内容分析中删除parts-of。
+- 不能把2006年parts-of的Location portrayal/Find Location application无标记地移植到2009 Table 7；也不能把2009 Table 7的空栏追溯为Merrill一贯否定部件定位演示/应用。
+- 对2012目标书保持未决，不根据被截断的p.39或目录推断最终规则。
+
+### GitHub候选修订
+
+据此修订以下5项m59候选，全部保持draft：
+- `demonstration-outcome-alignment.md`：增加2006 Location portrayal与2009 Table 7 Show空栏的年份区分。
+- `application-feedback-coaching-fade.md`：增加2002/2006 parts-of定位练习与2009 Table 7无独立Do之间的版本差异，并明确2012 p.39不足以判定。
+- `tell-show-ask-do-instructional-interactions.md`：将2009 Table 7作为该表对应版本的事件映射，同时标记早期文本的部件定位规则。
+- `component-knowledge-skill-analysis.md`：区分五类内容分类与三类可迁移技能，并记录parts-of规则演变。
+- `e3-course-critique-audit.md`：加入按来源年份选择部件定位审查标准的约束，避免混用评分依据。
+
+上述修订只纠正作者文本版本差异和候选Skill边界，不构成2012目标书第2、3章正文覆盖。原著直接覆盖率不变。
