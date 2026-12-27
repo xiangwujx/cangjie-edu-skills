@@ -96,7 +96,8 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 3. Merrill, M. D. (2007). “A Task-Centered Instructional Strategy.” *Journal of Research on Technology in Education*, 40(1), 5–22. Published-version pagination verified against the journal PDF. 已取得公开期刊PDF（正式刊页码5–22）。覆盖真实任务规格、任务序列、成分分析、知识对象、信息与实例表征、tell/show/ask/do策略。
 4. Merrill, M. D., & Gilbert, C. G. (2008). “Effective Peer Interaction in a Problem-centered Instructional Strategy.” *Distance Education*, 29(2), 199–207. 作者网站公开11页PDF。覆盖以任务序列组织同伴协作、结构化同伴互动与评价。
 5. Merrill, M. D. (2009). “Finding e3 (Effective, Efficient and Engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 作者网站公开17页PDF。覆盖课程评价表、教学事件摘要、演示/应用质量量规、组件技能分析、同伴互动及多媒体原则。
-6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。\n7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。
+6. Merrill, M. D. (2009). “First Principles of Instruction.” In Reigeluth & Carr-Chellman (Eds.), *Instructional-Design Theories and Models*, Vol. III, Chapter 3. 作者网站公开26页PDF；正式出版页码为pp.41–56。覆盖五项原则、三类可迁移技能（kinds-of/how-to/what-happens）、信息与实例、指导、应用和反馈等。
+7. Merrill, M. D. (2007). “First Principles of Instruction: A Synthesis.” In Reiser & Dempsey (Eds.), *Trends and Issues in Instructional Design and Technology*, 2nd ed., pp.62–71. 作者网站公开PDF。覆盖五项原则的修订表述、五类成分知识、示范/应用匹配、实施维度（导航、学习者控制、协作、个性化）及structure–guidance–coaching–reflection深层循环。
 
 这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
 
@@ -110,7 +111,8 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 - Merrill 2007, *A Task-Centered Instructional Strategy*正式期刊PDF（pp.5–22）：<https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf>
 - Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf>
 - Merrill 2009, *Finding e3 Instruction*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
-- Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>\n- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>
+- Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
+- Merrill 2007, *First Principles of Instruction: A Synthesis*（Reiser & Dempsey编，pp.62–71）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplessynthesis.pdf>
 - Wiley章节教学资源入口（登录保护）：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
 
 ## 5. 初步方法单元（候选，不是最终清单）
