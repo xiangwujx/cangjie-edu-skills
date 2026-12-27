@@ -4,7 +4,7 @@ description: |
   当你想弄清一个课堂/会议/流程里"有多少时间是在等待、被打断"，或想诊断低效与疲惫的时间根源时使用。语言信号：「时间都花哪了」「一直在等」「打断太多」「等待有没有意义」。适用于课堂时间分析、会议效率诊断、儿童时间审计、流程优化；不适用于需考察内容质量而非时间结构的场景。英文触发：waiting audit / time structure / classroom time / interruption / delayed learning.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 时间结构章【推断】；F1人群框架③等待是常态；6.核心论点3；8.认知迁移体系·模型2等待审计；8.应用③家长应用
+source_chapter: 原著主题锚点：第1章「The Daily Grind」中的课堂时间、等待与人群结构。原著没有独立的“时间结构章”；等待审计模型是解析者据相关论述构造。
 tags: [waiting-audit, time-structure, interruption, classroom-time, patience]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-classroom-observation-five-steps, cangjie-m156-praise-economy]
 ---
@@ -23,11 +23,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ## I — 方法论骨架 (Interpretation)
 
-等待审计把"等待"从一个被忽略的背景，变成可观察、可量化的分析对象：在人群结构中，一位成人对应多个学生，注意是稀缺资源，因此等待成为课堂的常态。模型2提出一个朴素而有力的问题——"你的对象花了多少时间等待？"
+等待审计把"等待"从一个被忽略的背景，变成可观察、可量化的分析对象：在多人课堂中，教师注意与发言机会有限，学生可能需要等待轮到自己；等待的频率与性质受班级规模、教学组织、任务结构和教师安排影响，并非仅由人群数量决定。模型2提出一个朴素而有力的问题——"你的对象花了多少时间等待？"
 
-它对抗的是"课堂时间都在有效学习"的错觉，也提醒"等待并非全恶"：等待中也在学习节奏、耐心与在人群中自处——这正衔接隐性课程。作者的判断是：等待的不可避免源于课堂的人群结构，是分析课堂生活不可跳过的一环。
+它对抗的是"课堂时间都在有效学习"的错觉，也提醒"等待并非全恶"：等待中也在学习节奏、耐心与在人群中自处——这正衔接隐性课程。杰克逊把等待作为课堂日常的重要组成部分来观察；等待并非完全不可避免，其持续时间和教育意义可受课堂组织方式影响。
 
-可迁移性：会议审计（多少人在等谁发言）、家长应用（孩子在家等待与被打断的总量）、流程优化（瓶颈处的等待）。边界：等待审计聚焦时间结构，不评价内容质量；数字时代的注意力竞争已改写等待的性质，是作者的时代的盲点。
+可迁移性：会议审计（多少人在等谁发言）、家长应用（孩子在家等待与被打断的总量）、流程优化（瓶颈处的等待）。边界：等待审计聚焦时间结构，不评价内容质量；数字媒介与平台化学习改变了等待和注意分配的条件，这是对原著的当代迁移问题，不应归为作者当时未能预见的原著内部论证缺陷。
 
 ---
 
