@@ -147,3 +147,8 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 功能原型/教学产品形成性评价 | 暂无 | Cook 2019应用案例Table 8提供线索；Wiley第18章资源受密码保护 | 识别数据来源、开展形成性评价、修订原型是待核验方向，不能据二手案例定稿 |
 
 注意：学习者练习中的纠正性反馈与教练渐退属于教学互动；学习者反思、创造和公开展示属于整合活动；它们均不自动等于设计者对原型/教学产品开展的形成性评价。
+
+
+## 第19章两种E3清单的用途区分（待原文核验）
+
+官方书目介绍区分e3 Course Critique Checklist（用于评价既有教学产品）与e3 ID Checklist（配套Pebble设计模型、指导设计与开发新教学产品）。前者由 `e3-course-critique-audit` 暂时承担；后者待第19章正文核验是否构成独立检查程序或Pebble设计Skill的验收子程序。当前没有清单正文，不补写条目、评分或验收规则。
