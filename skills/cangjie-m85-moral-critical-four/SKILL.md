@@ -15,7 +15,7 @@ related_skills: [cangjie-m85-ought-from-is, cangjie-m85-reversibility-test, cang
 
 本 Skill 是蒸馏者将四种外部理论资源组合而成的补充审查工具，不是柯尔伯格在《道德教育的哲学》中提出的原文方法，也没有证据表明四位作者曾共同构成一个统一的批判体系。
 
-四条来源线索分别为：Carol Gilligan, *In a Different Voice* (1982)，提出关怀视角并批评道德发展研究中的性别化偏向；Jürgen Habermas, *Moral Consciousness and Communicative Action* (1983)，以话语伦理和交往论证说明规范主张如何获得主体间辩护；James R. Rest 等，*Postconventional Moral Thinking: A Neo-Kohlbergian Approach* (1999)，批评并修正柯尔伯格理论与测量框架，不能概括成“放弃阶段6”；Thomas Lickona, *Educating for Character* (1991)，强调品格、习惯、道德共同体和学校实践，可作为认知判断取向的补充，不宜简单标记为直接反对柯尔伯格。
+四条来源线索分别为：Carol Gilligan, *In a Different Voice* (1982)，提出关怀视角并批评道德发展研究中的性别化偏向；Jürgen Habermas, *Moralbewußtsein und kommunikatives Handeln* (1983; English translation: *Moral Consciousness and Communicative Action*)，以话语伦理和交往论证说明规范主张如何获得主体间辩护；James R. Rest 等，*Postconventional Moral Thinking: A Neo-Kohlbergian Approach* (1999)，批评并修正柯尔伯格理论与测量框架，不能概括成“放弃阶段6”；Thomas Lickona, *Educating for Character* (1991)，强调品格、习惯、道德共同体和学校实践，可作为认知判断取向的补充，不宜简单标记为直接反对柯尔伯格。
 
 ---
 
