@@ -1,0 +1,42 @@
+# m59 阶段性 Claim–Evidence Matrix（非最终版）
+
+目标书：M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*，Pfeiffer / Wiley，2012，ISBN 978-0-470-90040-6。  
+审计日期：2026-12-27。  
+状态：**阶段性矩阵；不得作为全书覆盖或最终验收证据。**
+
+## 证据等级
+
+- **A — 目标书直接证据**：2012年目标版可核验正文，必须记录印刷页码。
+- **B — 作者独立原始文本**：Merrill本人其他年份论文/章节，能够交叉核验理论，但不能替代2012年目标书。
+- **C — 操作化扩展**：本项目将原理转为步骤、表格或检查项；必须明确标识为蒸馏者扩展。
+- **缺口**：目标书相关章节正文未取得，尚不能确认2012年版的完整表述、方法步骤或变化。
+
+## 14项候选 Skill 证据矩阵
+
+| Skill ID | 2012目标书直接证据（A） | 作者独立原始文本（B） | 操作化扩展/限制（C及缺口） |
+|---|---|---|---|
+| merrill-problem-centered-whole-task-design | Chapter 1, pp.17–18：课程/模块应帮助学习者获得解决真实问题所需技能。 | Merrill 2002, ETR&D 50(3), pp.43–59；Merrill 2007b, JRTE 40(1), pp.9–10；Merrill 2002, *A Pebble-in-the-Pond*, pp.39–44。 | 任务规格书字段、输入/产物/过程/标准为操作化。Chapter 7正文缺失，不能声称完整复现2012年任务中心策略。 |
+| merrill-task-progression-complexity-design | Chapter 1仅确认课程目标应指向真实问题表现，未给出任务递进程序。 | Merrill 2002, *A Pebble-in-the-Pond*, pp.39–44；Merrill 2007b, JRTE 40(1), pp.10–11。 | 复杂度矩阵与停止条件为操作化。Chapter 14正文缺失。 |
+| merrill-prior-experience-activation | Chapter 1, pp.13–14：无关主题会激活与目标无关的心智模型并增加认知负荷。 | Merrill 2002, ETR&D 50(3), pp.45–47；Merrill 2007, *First Principles: A Synthesis*, pp.62–71；Merrill 2009, *First Principles* chapter, pp.41–56。 | 经验地图与经验缺口表为操作化。Chapter 2正文缺失，需核对2012版对激活的完整定义和步骤。 |
+| merrill-demonstration-outcome-alignment | Chapter 1, pp.9–11：批评只有Tell、缺少实例和示范。 | Merrill 2002, ETR&D 50(3), pp.47–48；Merrill 2007 synthesis, pp.62–71；Merrill 2009 chapter, pp.41–56。 | 五类知识—示范匹配表为操作化。Chapter 3、5正文缺失。 |
+| merrill-application-feedback-coaching-fade | Chapter 1, pp.11–15：记忆题不能替代真实/模拟应用；过度指导会妨碍独立表现。 | Merrill 2002, ETR&D 50(3), pp.48–49；Merrill 2007 synthesis, pp.62–71；Merrill 2009 chapter, pp.41–56；Merrill 2007b, p.15。 | 练习序列、反馈规则和渐退表为操作化。Chapter 5、6正文缺失。 |
+| merrill-integration-transfer-public-performance | Chapter 1未直接展开整合/迁移程序。 | Merrill 2002, ETR&D 50(3), pp.49–50；Merrill 2007 synthesis, pp.62–71；Merrill 2009 chapter, pp.41–56；Merrill & Gilbert 2008, pp.199–207。 | 迁移证据记录表为操作化。Chapter 2及相关章节正文缺失。 |
+| merrill-pebble-in-pond-content-first-design | Chapter 1仅确立真实问题导向，未说明Pebble模型流程。 | Merrill 2002, *A Pebble-in-the-Pond Model for Instructional Design*, *Performance Improvement*, 41(7), pp.39–44；Merrill 2007b, pp.5–22。 | 功能原型和迭代检查点暂属操作化；Chapter 11、12、19正文缺失。 |
+| merrill-component-knowledge-skill-analysis | Chapter 1未直接给出五类成分知识分析流程。 | Merrill 2007b, JRTE 40(1), pp.12–14；Merrill 2007 synthesis, pp.62–71；Merrill 2009 E3, pp.15–26。 | 成分图谱与追溯检查为操作化。Chapter 3、6、15正文缺失。 |
+| merrill-e3-course-critique-audit | Chapter 1, pp.8–18：常见教学错误、课程诊断问题；pp.17–18明确提出识别和改进/设计E3教学。 | Merrill 2009, *Finding e3 Instruction*, *Educational Technology*, 49(3), pp.15–26；Merrill 2007 synthesis, pp.62–71。 | 审查工作流为操作化。2009年E3评分公式属作者建议且未检验；Chapter 10、18、19正文缺失。 |
+| merrill-structured-peer-interaction | Chapter 1, pp.15–16：学习者互动需受引导并强化有效教学策略。 | Merrill & Gilbert 2008, *Distance Education*, 29(2), pp.199–207；Merrill 2007 synthesis, pp.62–71。 | 四阶段互动表为对2008年独立论文的操作化整理。Chapter 8、16正文缺失；协作不是每种任务的必需条件。 |
+| merrill-multimedia-instructional-fit | Chapter 1, pp.13–16：无关主题与媒体呈现可能增加认知负担/注意竞争。 | Merrill 2002, ETR&D 50(3), pp.47–48；Merrill 2007 synthesis, pp.62–71；Merrill 2009 E3, pp.15–26。 | 媒体—教学功能映射为操作化；不可把单一案例扩大成任何情境下的绝对禁令。Chapter 9正文缺失。 |
+| merrill-problem-centered-component-in-context-sequence | Chapter 1, pp.17–18只确立真实问题目标，未直接给出整体—成分教学序列。 | Merrill 2007 synthesis, pp.62–71；Merrill 2007b, JRTE 40(1), pp.16–18；Merrill 2009 chapter, pp.41–56。 | 八步流程为跨文本操作化整理。Chapter 6、7正文缺失；须核对2012年术语和结构是否有变化。 |
+| merrill-tell-show-ask-do-instructional-interactions | Chapter 1, pp.9–13直接涉及Tell/Show和Ask/Do的差异，但未完整呈现四类互动体系及五类内容映射。 | Merrill 2007b, JRTE 40(1), p.15 (Table 2)；Merrill 2007 synthesis, pp.62–71；Merrill 2009 E3, pp.15–26。 | 四类事件—五类知识映射表为跨文本操作化整理。Chapter 4正文缺失。 |
+| merrill-complex-task-performance-scaling-assessment | Chapter 1未提供复杂任务表现分级量规。 | Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*, pp.265–281；Merrill 2007b, pp.10–11；Merrill 2009 E3, pp.15–26。 | 三种分级方案转成选择流程属操作化。2006论文中的策略等级是hypotheses，非标准化量表；Chapter 18、21正文缺失。 |
+
+## 本矩阵当前可以证明什么
+
+1. 14项候选Skill均可追溯到作者公开的英文原始文本；其中部分有2012年第一章直接证据，其他部分依赖作者更早的独立论文/章节。
+2. 2012年第一章已覆盖的证据只用于支持相应边界和原则，不据此推导未公开章节的完整程序。
+3. 作者不同时期文本存在术语、表述和结构演变，不能默认2002、2006、2007、2008、2009与2012版本完全相同。
+4. 当前证据尚不能证明2012年书第2–22章已被覆盖，也不能证明14项已穷尽全书的独立方法单元。
+
+## 后续必须补齐
+
+取得2012年目标版第2–22章正文后，逐章新增证据行/页码，比较作者早期文本与2012版的变化；新增、拆分、合并或删除候选Skill均须留下证据理由。尤其核验第12、13、17、18、19、20、21、22章，目前作者其他公开文本无法完整替代这些章节。只有完整章节证据矩阵、14项及新增候选Skill定稿、索引一致性和最终验收记录全部完成后，m59才可标记为完成。
