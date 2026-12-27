@@ -3,12 +3,13 @@
 ## 1. 目标版本
 
 - 作者：Edward L. Deci；Richard Flaste参与写作/叙述整理。
-- 原书名：*Why We Do What We Do: Understanding Self-Motivation*。
+- 原书名：*Why We Do What We Do: The Dynamics of Personal Autonomy*。
 - 出版社：G. P. Putnam's Sons，1995。
 - 原著语言：英语。
 - 篇幅：约230页。
 - ISBN：0393038101（书目记录）。
 - 目标版本：1995年英文版，不以中文译本的拆分章节编号替代原版章节。
+- 题名区分：1995年G. P. Putnam's Sons初版副标题为“The Dynamics of Personal Autonomy”；1996年Penguin平装版副标题为“Understanding Self-Motivation”。两者不可混写。
 
 书目与目录：
 - Indiana University图书馆目录：https://iucat.iu.edu/iub/3198907
@@ -72,7 +73,7 @@
 
 1. “动机九步模型”未在原著中核实，改为本库四阶段协调器。
 2. “自主支持五步”未核实为作者固定流程，改为本库操作化。
-3. “六种人生愿望”归属Kasser与Ryan 1993/1996研究，标为外部扩展。
+3. 人生目标内容归属Kasser与Ryan 1993/1996研究；1996年研究摘要包含四类内在目标和三类外在目标，旧Skill的六项简化清单遗漏身体健康，已修正。
 4. “外部—内摄—认同—整合”完整连续体需参照后续SDT研究，不能全部归于1995年原书。
 5. 1999年奖励元分析晚于1995年原书，必须区分时间和证据来源。
 6. “自主、胜任、关系”三需要框架来自更广泛SDT理论；原书重点章节为自主和胜任，关系需要的完整论证应补充外部来源。
