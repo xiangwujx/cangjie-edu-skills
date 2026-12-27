@@ -1,0 +1,38 @@
+# m98当前审计状态（2026-12-27）
+
+## 目标作品
+
+André Giordan, *Apprendre!*，Belin，1998年首版，254页。2015年中文译本《学习的本质》，杭零译，华东师范大学出版社。
+
+## 已完成
+
+1. 核对法文1998年首版、2016年第二版和2015年中文译本书目。
+2. 确认中文译本原作名为*Apprendre!*，出版早于2016年法文第二版，故应以1998年版作为底本核验对象。
+3. 核对中文译本16章目录。
+4. 读取作者官网公开论文*Le modèle allostérique et les théories contemporaines*法语全文相关部分，核验变构模型、概念系统、认知失衡、真实对峙、教学环境、知识动员和元认知。
+5. 读取旧版七项m98 Skill全文，发现其章节编号多来自旧解析文件，并有把解析者流程归为作者方法的情况。
+
+## 当前来源覆盖
+
+source_coverage：partial_text（1998年书目和目录已核；作者官网变构模型论文全文已读；1998年书本身未取得连续正文）。
+
+## 旧七项初步处理
+
+- allosteric-learning-lens：保留并重建为allosteric-learning-model；避免把比喻当成神经/生化机制。
+- cognitive-conflict-design：重建为relevant-disequilibrium-and-confrontation-design；包含学习者—现实、学习者—同伴、学习者—信息多种对峙。
+- cross-context-mobilization：重建为knowledge-mobilization-and-operationalization；强调检验新知识的操作性与边界。
+- meaning-forging：重建为meaning-making-through-questioning；删除五步固定流程。
+- prior-conception-diagnosis：重建为conception-system-diagnosis；准确使用概念系统组成。
+- questioning-culture：重建为questioning-culture-development；作为学校/文化层面的学习环境方向。
+- social-confrontation：合并进relevant-disequilibrium-and-confrontation-design；作为真实对峙的一种形式，不单独保留。
+
+## 新增候选
+
+- didactic-environment-design（作者官网论文第3.4节）
+- epistemic-reflection-and-metacognition（“savoir sur le savoir”）
+
+## 下一步
+
+1. 重建旧六项独立功能，合并社会对峙。
+2. 新增教学环境设计和认识活动反思两项Skill。
+3. 完成交叉审计与内部逻辑验收。
