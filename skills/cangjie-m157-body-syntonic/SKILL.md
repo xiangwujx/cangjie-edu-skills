@@ -9,7 +9,7 @@ tags: [body-syntonic, turtle-geometry, embodied-learning, analogy, abstract-conc
 related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit]
 ---
 
-# 身体同构：为抽象概念造一个"用身体就能懂"的类比物
+# 身体同构（body-syntonic）：让抽象对象与学习者的身体经验建立联系
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 ## I — 方法论骨架 (Interpretation)
 
-派珀特批评某些数学教学过度依赖形式符号，使学习者难以把数学对象与熟悉经验联系起来；这不是对抽象数学困难的唯一解释。海龟几何做的是反过来——让儿童指挥屏幕上的海龟"前进、转向"，在画正方形、多边形和螺旋的过程中亲手"做"出欧氏几何。海龟的动作是"身体同构的"（body-syntonic）：儿童用自己的身体经验（转身、迈步）去理解海龟的运动，抽象命题第一次有了身体。
+派珀特批评某些数学教学过度依赖形式符号，使学习者难以把数学对象与熟悉经验联系起来；这不是对抽象数学困难的唯一解释。海龟几何做的是反过来——让儿童指挥屏幕上的海龟"前进、转向"，在画正方形、多边形和螺旋的过程中亲手"做"出欧氏几何。海龟的运动可以与儿童熟悉的身体经验相联系（body-syntonic）：例如用转身、迈步来理解海龟的转向和前进。这里的“身体同构”是经验相契合的意思，不是数学意义上的同构；它提供理解入口，不代表抽象命题因此自动被掌握。
 
 原著以body-syntonic描述学习者将海龟运动与自身身体经验联系起来的理解方式，并讨论学习者如何把计算机对象纳入个人经验。将后者概括为“自我同构”是本Skill的解释性整理，不应与body-syntonic混成一个原著正式双通道模型。
 
@@ -97,7 +97,7 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 - 纯事实记忆（背单词、记年代、记人名），无身体结构可对应。
 - 语言符号本身的学习（阅读、写作），身体类比反而绕远。
-- 高度抽象且无空间/运动/过程映射的概念（如纯逻辑公理），强行具身会失真。
+- 与身体经验没有可靠映射的概念（如某些纯形式定义），强行具身会失真。
 
 ### 常见误用与失效模式（本Skill归纳）
 
