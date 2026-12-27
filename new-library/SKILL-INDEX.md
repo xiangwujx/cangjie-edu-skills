@@ -69,17 +69,17 @@
 
 | 序号 | Skill ID | 名称 | 当前主要依据 |
 |---:|---|---|---|
-| 1 | merrill-problem-centered-whole-task-design | 真实整体任务导向的教学设计 | Merrill 2002；2007 |
-| 2 | merrill-task-progression-complexity-design | 整体任务递进与复杂度控制 | Merrill 2002；2007 |
-| 3 | merrill-prior-experience-activation | 先备经验激活与认知结构搭桥 | Merrill 2002；2012第1章 |
-| 4 | merrill-demonstration-outcome-alignment | 演示形式与学习结果类型匹配 | Merrill 2002；2009章；2012第1章 |
-| 5 | merrill-application-feedback-coaching-fade | 应用练习、反馈与指导渐退 | Merrill 2002；2009章；2012第1章 |
-| 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；Merrill & Gilbert 2008；Merrill 2009 |
-| 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002；2007 |
-| 8 | merrill-component-knowledge-skill-analysis | 整体任务的成分知识与技能分析 | Merrill 2007；2009 |
-| 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2009；2012第1章 |
-| 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill & Gilbert 2008；Merrill 2009 |
-| 11 | merrill-multimedia-instructional-fit | 多媒体与教学功能匹配审查 | Merrill 2002；2009；2012第1章 |
+| 1 | merrill-problem-centered-whole-task-design | 真实整体任务导向的教学设计 | Merrill 2002；2007a综合稿；2007b任务中心论文 |
+| 2 | merrill-task-progression-complexity-design | 整体任务递进与复杂度控制 | Merrill 2002；2007a综合稿；2007b任务中心论文 |
+| 3 | merrill-prior-experience-activation | 先备经验激活与认知结构搭桥 | Merrill 2002；2007a综合稿；2012第1章 |
+| 4 | merrill-demonstration-outcome-alignment | 演示形式与学习结果类型匹配 | Merrill 2002；2007a综合稿；2009章；2012第1章 |
+| 5 | merrill-application-feedback-coaching-fade | 应用练习、反馈与指导渐退 | Merrill 2002；2007a综合稿；2009章；2012第1章 |
+| 6 | merrill-integration-transfer-public-performance | 知识整合、迁移与公开表现 | Merrill 2002；2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
+| 7 | merrill-pebble-in-pond-content-first-design | Pebble-in-the-Pond内容优先教学设计 | Merrill 2002；2007a综合稿；2007b任务中心论文 |
+| 8 | merrill-component-knowledge-skill-analysis | 整体任务的成分知识与技能分析 | Merrill 2007a综合稿；2007b任务中心论文；2009 |
+| 9 | merrill-e3-course-critique-audit | E3课程诊断与教学质量审查 | Merrill 2007a综合稿；2009；2012第1章 |
+| 10 | merrill-structured-peer-interaction | 围绕任务序列的结构化同伴互动 | Merrill 2007a综合稿；Merrill & Gilbert 2008；Merrill 2009 |
+| 11 | merrill-multimedia-instructional-fit | 多媒体与教学功能匹配审查 | Merrill 2002；2007a综合稿；2009；2012第1章 |
 
 补充：Google Books有限预览还显示“问题原型设计”“问题表征样本获取”“整体问题应用教学事件”“结构框架指导下的教练式应用”“教学与学习质量量表”等候选标题；当前11项不构成全书最终清单。必须取得对应2012年章节正文后，判断它们是否为独立方法单元。
 
