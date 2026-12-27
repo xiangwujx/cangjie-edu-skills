@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_text_claim_check_and_internal_logic
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wiggins, mctighe, understanding-by-design, backward-design, curriculum-design]
-related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-essential-question-design]
+related_skills: [cangjie-m119-big-idea-content-prioritization, cangjie-m119-essential-question-design, cangjie-m119-ubd-design-standards-audit]
 ---
 
 # 逆向设计三阶段：先定结果，再定证据，最后设计学习
@@ -36,12 +36,12 @@ Wiggins与McTighe提出三个设计阶段：Stage 1确定预期结果；Stage 2�
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 确定预期结果，包括理解、知识和技能。
-2. 2. 明确学生需要迁移到何种新情境。
-3. 3. 设计可接受的证据和表现任务。
-4. 4. 补充测验、观察、作品和自评等其他证据。
-5. 5. 规划学习经验、教学和反馈。
-6. 6. 检查三阶段是否一致并迭代修订。
+1. 确定预期结果，包括理解、知识和技能。
+2. 明确学生需要迁移到何种新情境。
+3. 设计可接受的证据和表现任务。
+4. 补充测验、观察、作品和自评等其他证据。
+5. 规划学习经验、教学和反馈。
+6. 检查三阶段是否一致并迭代修订。
 
 **完成标准：** 能指出目标、证据、学习计划或评价质量的依据，并说明设计如何支持理解和迁移。
 
