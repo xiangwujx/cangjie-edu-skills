@@ -2,7 +2,8 @@
 name: cangjie-m163-evaluation-formula
 description: |
   当你看到一份成绩、排名或评估数据，想分清"事实描述"与"价值判断"、避免"唯分数/唯数据"谬误时使用。语言信号：「分数说明什么」「唯分数有什么问题」「数据自己会说话吗」「评价和打分有什么不一样」。适用于成绩报告、绩效考核、述职评审、政策诊断；不适用于危急时刻需先行动后补记的场合。英文触发：measurement vs evaluation / value judgment / description and judgment / grading vs evaluation.
-source_book: 《教育测量与评价》 诺曼·爱德华·格朗兰德
+source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
+source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
 source_chapter: 第二节 总纲与学术坐标；第六节 核心观点与金句（评价公式，A级逐字核验）；第三节 F1角色框架、F9判断收束框架；第五节 真问题一
 tags: [evaluation, measurement, value-judgment, description, assessment]
 related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cangjie-m163-behavioral-objective]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 # 评价公式：把"描述事实"与"判断价值"分开走
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与术语规则：**本轮以Gronlund 1985年第五版 *Measurement and Evaluation in Teaching* 为主要参照。1981年第四版与1990年第六版（后者与Robert L. Linn合著）不可混为同一版本。Gronlund 1970年关于课堂教学行为目标的文章、1973年标准参照测验著作是独立出版物，只有在明确标注时才作为补充来源，不自动视为本书章节。解析文本中的F1—F9、五步闭环、质量三件套等可能是蒸馏者归纳，不等同原著目录或原表。
 
 > 「评价＝测量（量的记述）＋价值判断；评价＝非测量（质的记述）＋价值判断。」【原文·逐字核验A级】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Gronlund第五版中的测量评价论述、作者其他年份的独立著作/论文、后续测量学发展，以及本Skill构造的跨场景应用必须分别标明。不得将后续效度理论或外部文章倒置为1985年教材原文。
 
 ### 案例 1："32分"的意义（第1章 / 第四节核心概念表）
 - **问题**：一个学生得了32分，这个数字本身说明什么？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 - 纯粹的事实查询（如查一个数值），无需价值判断。
 - 标准另有法定或权威规定、无需自行判断的合规性核对。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"测量与评价无差别"当论据——公式恰恰是为划清界限，测量必要而不充分。
 - 只给制度开处方、不给判断工具箱——格朗兰德自己也承认判断环节技术缺位。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 默认教育目标可陈述且大体正当，目标本身的价值不进入评价视野。
 - 对评价的社会功能（选拔、分层、文凭通胀）几乎不设问。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节公式论、第六节金句表A级逐字核验、F1/F9框架、第五节真问题一多处佐证）／V2 ✓（可外推到绩效考核、评审、政策诊断等书中未明说的场景）／V3 ✓（"数据不说话、人才说话，一切评价的尊严与危险都在价值判断"为反直觉判断）
-- **来源文件**：诺曼·爱德华·格朗兰德《教育测量与评价》.md
+- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
+- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
 - **蒸馏时间**：2026-12-18
