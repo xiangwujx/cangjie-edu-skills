@@ -63,3 +63,11 @@ m85当前新库Skill文件共5项，其中3项既有Skill通过内部逻辑验�
 当前证据覆盖：author_preface_summary_plus_bibliographic_evidence。已建立候选Skill并完成内部设计审查；1981年章节和1967年章节连续正文均未取得，故状态为provisional_source_limited，不标记accepted。完整证据记录见m85-chapter8-public-school-justice-skill-evidence-2026-12-27.md。
 
 m85当前新库Skill文件共6项，其中3项既有Skill通过内部逻辑验收，3项为第2、6、8章来源受限候选；全书创建与最终交叉验收仍在进行中。
+
+## 第9章Skill创建进展（2026-12-27继续）
+
+新增合著候选：religious-thinking-beyond-justice-analysis.md。Kohlberg本人1984年卷首回顾第一卷第九章时说明，该章由他与Clark Power共同探讨道德阶段与宗教思考的关系，并提出宗教取向阶段假设，以回应第六阶段尚未解决的问题。Zygon正式出版者确认两位作者、1981年9月出版、16卷3期、pp.203–259及DOI。1984年Kohlberg后续理论说明将“软性第七阶段”与硬结构正义阶段区分。
+
+当前证据覆盖：author_preface_summary_plus_publication_metadata_and_partial_secondary_evidence。已建立候选Skill并完成内部设计审查；1981年卷集章节和期刊全文连续正文尚未取得，故状态为provisional_source_limited，不标记accepted。作者归属保留Kohlberg与Clark Power共同署名。完整证据记录见m85-chapter9-religious-thinking-skill-evidence-2026-12-27.md。
+
+m85当前新库Skill文件共7项，其中3项既有Skill通过内部逻辑验收，4项为第2、6、8、9章来源受限候选；全书创建与最终交叉验收仍在进行中。
