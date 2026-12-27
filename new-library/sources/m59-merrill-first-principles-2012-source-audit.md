@@ -1786,3 +1786,34 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 本轮重新打开Google Books HTML预览入口仍无法通过当前访问方式读取连续正文；Wiley官方产品页可确认目标书目录、索引和第1章摘录的公开入口，但未获得第2章以后可读PDF。故2012年原著直接覆盖范围不变，第6、13、15、17章相关方法缺口继续保留。不得将作者2009/2018年独立文本或Cook 2019应用案例替代目标书章节。
 
 来源：Google Books目标书记录 https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C；Wiley官方产品页 https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406。
+
+
+## Pebble-in-the-Pond作者原始论文全文复核与候选职责边界（2026-12-27，续审）
+
+本轮重新通读Merrill本人2002年论文“A Pebble-in-the-Pond Model for Instructional Design”，Performance Improvement, 41(7), pp.39–44（作者公开PDF）。该文是2012年目标书第11章Pebble-in-the-Pond模型的重要前期作者原始文本，但出版时间早于目标书，不能替代2012年第11章，更不能证明2012年第12、17、18、19章的具体流程与检查项。
+
+### 1. 2002年论文中可直接确认的方法结构
+
+- **模型性质**：Pebble-in-the-Pond是内容优先的教学设计模型，是传统ISD的内容中心修正，不是对完整ISD全过程的替代。作者明确指出，前端分析、实施和评价仍是必要活动，只是未画入该模型的五个设计涟漪。
+- **五个设计涟漪**：①指定一个典型整体问题/任务；②设计逐渐增加难度或复杂度的问题序列；③识别完成序列中每个任务所需的成分知识与技能；④确定围绕这些成分和整体任务组织教学的策略；⑤界面设计，将内容与教学策略适配到交付系统和教学架构；之后进入材料/情境制作。
+- **整体问题规格**：问题必须完整描述，而非只写主题或抽象目标；至少明确学习者得到的输入、解决后形成的输出/目标，以及把输入转换为输出所需的完整步骤。作者以Excel工作表为例，并展示具体操作步骤及错误诊断。
+- **问题递进规格**：每个问题都应完整描述输入、输出和解决步骤；递进可通过难度、复杂度或所需成分知识/技能数量增加；若序列未覆盖教学目标要求的知识技能，应增加或修改问题，直到序列覆盖目标。
+- **成分分析**：识别每个整体任务所需的全部知识成分；作者列出information、parts、kinds、how-to、what-happens等类型；内容优先意味着相关信息与表征也要明确指定。
+- **教学策略**：将Tell、Ask、Show、Do四种互动方式与知识成分结合；Tell用于信息成分，Show用于表征成分；Ask可检查信息记忆，但单纯回忆通常不足；Do要求学习者对表征成分实际操作/应用。策略还要规定成分呈现顺序，以及示范和应用阶段的指导、教练。
+- **问题—成分交替序列**：先呈现第一个整体问题，教学其所需成分，再回到整体问题示范如何应用；呈现第二个问题，学习者先尝试已有能力能完成的部分，再教新增成分并示范其在第二个问题中的应用；随后继续增加问题和新成分，逐步减少指导；最后用新任务检验能否独立完成。
+- **研究报告边界**：该文报告Excel情境课程的三组比较及任务表现、完成时间和满意度差异；研究样本为自愿参与的NETg客户。论文作者将其作为模型应用证据，但不能脱离研究设计直接推广为对所有学科、学习者和教学条件均成立的普遍因果结论。
+
+### 2. 对15项候选Skill的审计判断
+
+本轮通过GitHub目录API确认new-library/skills/m59/下确有15个Markdown候选文件，并逐一读取15项文件的front matter、来源映射和结尾证据边界。未发现文件缺失。当前主要职责划分有合理性，但以下关系必须在后续验收中继续检查：
+
+- problem-centered-whole-task-design只负责整体任务的定义与规格；task-progression-complexity-design只负责序列覆盖和复杂度递进；component-knowledge-skill-analysis只负责每个任务所需成分识别；problem-centered-component-in-context-sequence负责把成分教学重新嵌入整体问题序列。2002论文支持这四个决策层次可区分，但后两项与pebble-in-pond-content-first-design存在跨层引用，必须避免重复规定同一套流程。
+- pebble-in-pond-content-first-design应保留宏观阶段编排、内容优先原则和模型边界，不应吞并问题规格、任务递进、成分分析、教学事件的细部操作；也不能把五个涟漪误写成完整项目生命周期。2002论文明确排除前端分析、实施、评价的模型图示范围。
+- tell-show-ask-do-instructional-interactions负责互动方式与内容成分匹配；demonstration-outcome-alignment负责示范的内容类型/学习结果匹配；application-feedback-coaching-fade负责应用表现、反馈和教练渐退。三者有相邻接口，但决策问题不同，应在最终矩阵中明确输入/输出关系。
+- 2002论文确实给出整体问题、递进、成分分析、策略和界面设计的前期作者原始文本依据；它没有提供2012年第11章扩展模型、功能原型、设计评价或e3 ID Checklist的具体检查项，不能填补第12、17、18、19章缺口。
+
+### 3. 证据状态
+
+本轮确认了2002作者原始论文全文可读，并补强上述方法单元的来源和边界；没有取得2012年目标书第3—22章的新正文。因此2012原著直接覆盖率不变，15项候选仍为draft，不得final或替换旧生产Skills。
+
+来源：Merrill, M. D. (2002). “A Pebble-in-the-Pond Model for Instructional Design.” Performance Improvement, 41(7), 39–44. Author-hosted full text: https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/08/pebble_in_the_pond.pdf 。本轮复核文本页码：模型性质/五阶段约pp.39–40；问题规格及递进约pp.40–41；成分分析和教学策略约pp.41–42；策略序列及研究报告约pp.42–44。
