@@ -38,3 +38,10 @@
 - 1934年编者序不是作者正文；编者对维果茨基的政治评价和理论概括不得归为作者。
 - 1935年论文《Развитие житейских и научных понятий в школьном возрасте》与1934年书第6章主题相近但出版文本不同，不混为一体。
 - “脚手架”及九步闭环属于后续理论/本库操作化，不冒充1934年原著方法。
+
+
+## 本轮验收后的状态
+
+**7项核心Skill已建立并通过内部逻辑交叉审计：** unit-analysis-of-speech-thinking、concept-formation-experiment、concept-development-diagnostic、private-speech-function、word-meaning-development、thought-word-process-analysis、affect-intellect-dynamics。
+
+**待第6章正文核验的2项候选：** scientific-everyday-concept-development、zpd-developmental-assessment。未核验前不创建为accepted Skill。
