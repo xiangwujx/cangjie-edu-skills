@@ -2,9 +2,9 @@
 name: cangjie-m158-negative-education
 description: |
   当你面对一个尚未成熟的学习者/新成员/新习惯，想克制住"赶紧教、赶紧灌输、赶紧纠正"的冲动，改用"先不做什么"来保护其内在成长时使用。语言信号：「先别教太多」「别拔苗助长」「要不要晚一点」「少即是多」「不做什么」。适用于育儿、早教反思、自我教育、写作与投资的减法决策；不适用于需要即时技能传递或存在发展障碍需结构化干预的场景。英文触发：negative education / unschooling / do nothing first / wait for readiness / subtraction principle.
-source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
-source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 原著锚点：Livre I（教育原则与导师角色）；Livre II（儿童早期发展与消极教育实践）。否定清单和STEP2程序为解析者操作化。
+source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译本：《爱弥儿：论教育》（李平沤译）
+source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
+source_chapter: Livre I关于教育原则与导师角色；Livre II关于儿童早期发展、感官经验与消极教育实践。否定清单、阶段闸门和STEP流程为解析者操作化。
 tags: [negative-education, subtraction, readiness, non-intervention, developmental-order]
 related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-loop, cangjie-m158-pollution-source-diagnosis, cangjie-m158-capacity-desire-ratio]
 ---
@@ -27,7 +27,7 @@ related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-l
 
 本Skill把消极教育转译为“先明确不应过早做什么”的检查清单；这是一种方案审查工具，不是卢梭提出的普遍决策公理。配合"公理+否定清单"的立论反推——先确立不可让渡的第一原理，再列出禁止事项。这与现代"默认最小干预"的保守原则相通。
 
-它对抗的是"拔苗助长"：在能力与经验尚不足时，过早抽象说教可能造成机械服从或误解；但适时的安全指导、语言支持和基本知识仍然必要。卢梭的处方是"问题不在于教他各种学问，而在于培养他爱好学问的兴趣"——兴趣成熟是学习的前提，而非结果。
+它对抗的是"拔苗助长"：在能力与经验尚不足时，过早抽象说教可能造成机械服从或误解；但适时的安全指导、语言支持和基本知识仍然必要。卢梭强调培养学习兴趣与求知意愿；这可视为重要教育目标，但不应概括为兴趣成熟是所有学习发生的必要前提。兴趣、指导、练习与知识积累可能相互促进。
 
 消极教育主要对应卢梭对儿童早期阶段的安排，但书中的年龄界限是其历史性发展分期，不应直接作为现代儿童发展的硬性阶段诊断。另一个边界是“消极≠不干预”：当儿童有明确的安全、健康或发展支持需要时，不能以等待成熟为由延误必要的帮助与专业评估。
 
@@ -43,12 +43,12 @@ related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-l
 - **问题**：理性沉睡期如何学习？
 - **方法论的使用**：导师安排种豆经验，让爱弥儿通过种植、遭遇他人劳动权利与解释过程理解财产；破窗情节则展示自然后果。五要素流程是本Skill归纳，不是原著明列步骤。
 - **结论**：在儿童尚不能理解抽象说教时，感官经验与事物关系是重要教育途径；不能据此说儿童期只有感官、无需成人指导。
-- **结果**：成为"做中学"250 年前的最小完整单元。
+- **结果**：原著情节展示感官经验、事物关系与导师安排如何参与儿童学习；“最小完整单元”是本Skill的结构化概括。
 
 ### 案例 2：早期学术训练的风险审查（现代应用问题，非卢梭原著案例）
 - **问题**：提前学术训练是否有益？
 - **方法论的使用**：提出需要检验的问题：某项训练是否超出儿童当前经验与理解准备？是否产生短期成绩提升却增加压力或削弱兴趣？这些结果必须依据具体研究，不能从卢梭理论直接推出。
-- **结论**：提前植入的知识以损伤内驱力为代价，恰证"植入的恶习比无知更难根除"。
+- **结论**：过早或不适切的教学可能造成压力、机械记忆或兴趣下降；是否发生及其程度须由具体学习者与研究证据判断。
 - **结果**：形成一个需要实证检验的风险问题，不将未经标注的研究结论当作卢梭理论的验证。
 
 ---
@@ -82,7 +82,7 @@ related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-l
 1. **立第一原理**：写下这件事上不可让渡的原则（如"保护兴趣先于灌输知识"）。
    - 完成标准：原则一句话表述清晰。
 2. **列否定清单**：列出"绝不做什么"的 3—5 条禁止事项。
-   - 完成标准：清单具体可执行（如"12 岁前不灌输道德说教"）。
+   - 完成标准：清单具体可执行（如“避免在儿童尚无相应经验时进行抽象、脱离情境的道德训诫”）；不将卢梭的年龄分期直接变成现代统一禁令。
 3. **判定期限**：明确消极阶段何时结束、何时必须转积极教育。
    - 完成标准：有明确的转轨条件，避免把阶段性当永恒。
    - 判停条件：若对象存在发展障碍信号，立即转专业干预，不适用本 skill。
@@ -109,7 +109,7 @@ related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-l
 
 ### 理论局限与待核问题（评析者判断）
 
-- "12 岁前不读书"在信息即生存技能的今天不可行——原则永恒，参数须重写（8.2）。
+- 卢梭关于延后书本学习的年龄安排属于其历史性教育方案；现代儿童的阅读、信息素养与安全需求不同，不能将“原则永恒”当作已证结论。
 - 对贫困家庭、多子女家庭、普及教育无回应，实质是"奢侈品教育学"（8.1）。
 
 ### 容易混淆的邻近方法论
@@ -127,7 +127,13 @@ related_skills: [cangjie-m158-window-timing, cangjie-m158-consequence-feedback-l
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
-- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
+- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/ GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
+- **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
+- **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
+- **五卷结构**：Livre I，婴儿与早期教育；Livre II，儿童期（约2—12岁）；Livre III，力量与实用理性发展（约12—15岁）；Livre IV，理性与情感发展（约15—20岁）；Livre V，苏菲、婚姻与进入社会（约20—25岁）。年龄标示是卢梭文本中的教育分期，不是现代发展诊断标准。
+- **理论归属规则**：消极教育、自然/人/事物三种教育、自然后果与发展阶段来自原著；能力—欲望公式、五步流程、内外归因模型、窗口期闸门、三教育一致性审计、双书签法及现代组织/财务迁移均为蒸馏者建模，不得倒置为卢梭原样提出的技术程序。
+- **文本核验限制**：法文原文与目录有公开数字化入口；本轮完成书目和主要卷次锚点核验，但没有逐页检查所有段落。引用中文译文时须区分译文转述与法文原文直引。
+- **书目核对来源**：法国国家图书馆（BnF）1762年初版记录；UQAM《Émile ou De l'éducation》法文目录与电子版；Flammarion 2009版书目；中文译本图书馆目录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
