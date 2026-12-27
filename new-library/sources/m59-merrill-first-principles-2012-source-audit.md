@@ -786,3 +786,19 @@ Cook (2019)博士论文的Table 8将Pebble模型第六阶段概括为“Design A
 - 论文的形成性研究方法还引用Reigeluth & Frick、Dick & Carey等来源，不能全部归于Merrill。
 
 因此，Cook论文可以支持“形成性评价应以数据反馈指导原型修订”这一待核验方向，但不能为2012年第18章提供完整的原著程序或固定样本标准。
+
+
+
+## 4AG. Pebble模型早期作者文本与2012年设计章节的边界校正
+
+本轮取得并读取Merrill作者署名的2005年稿件 *Converting e3-learning to e3-learning: An Alternative Instructional Design Method*（稿件页首标注2005-08-06，后拟收入Carliner & Shank编著）。该稿第28–30页说明早期Pebble设计层级：选择整体真实任务、建立同类任务递进、进行成分分析、确定整体与成分教学策略、设计教学界面/导航/管理，最后制作课程。2002年原始论文和2005年稿均可用于确认早期内容优先设计结构，但不能替代2012年目标书。
+
+2012年目录明确另列：
+- 第12章 *Designing Functional Prototypes*；
+- 第17章 *Finalize the Functional Prototype*；
+- 第18章 *Design Assessment and Evaluation*；
+- 第19章 *The Pebble-in-the-Pond Instructional Design Checklist*。
+
+因此，必须纠正旧Skill中“功能原型是本库项目化扩展”及“评价属于模型未展开活动”的笼统表述。2012年目标书确实将这些列为独立设计主题；只是具体定义、执行步骤、评价数据和检查表条目尚未取得正文。旧模型的界面设计/课程制作不能直接等同于2012年功能原型设计与最终化；旧模型未展开评价也不能作为排除2012年第18章的理由。
+
+已更新 `pebble-in-pond-content-first-design.md`：保留早期模型可由作者原始文本支持的设计层级；将2012年第12、17、18、19章设为必须核验的后续环节；未取得正文前不补写其步骤、不声称覆盖完成。
