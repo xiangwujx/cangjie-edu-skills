@@ -5,7 +5,9 @@ source_chapter: Chapter 8, Moral and Religious Education and the Public Schools:
 original_publication: "Moral and Religious Education and the Public Schools: A Developmental View", in Religion and Public Education (1967), pp. 164–183
 related_earlier_text: "Moral Education in the Schools: A Developmental View", The School Review 74(1) (1966), pp. 1–30
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_bibliographic_evidence
 ---
 
