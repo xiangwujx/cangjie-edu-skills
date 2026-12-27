@@ -2,8 +2,8 @@
 id: lengrand1970-learn-to-learn
 name: 持续学习能力目标设计
 skill_type: learning-design
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
