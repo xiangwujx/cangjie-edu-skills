@@ -45,6 +45,7 @@
 - 已完成：m96 — Anthony T. Kronman《教育的终结》（2007年英语原著）。完成旧Skill来源归属审计；因正文不可得，新Skill 0项accepted。最终记录：sources/m96-final-acceptance-2026-12-27.md。
 - 已完成：m97 — Anders Ericsson、Robert Pool《Peak》（2016年英语原著）。7项Skill依据底层原始研究通过内部逻辑验收；3F候选待英语原文。最终记录：sources/m97-final-acceptance-2026-12-27.md。
 - 已完成：m98 — André Giordan《学习的本质》（*Apprendre!*，1998年法语首版）。8项Skill全部通过内部逻辑复核，其中7项accepted、1项provisional_source_limited；明确变构模型早于1998年形成，作者官网一手理论论文不冒充目标书正文。1998年全书连续正文未取得，来源限制保留。最终记录：sources/m98-final-acceptance-2026-12-27.md。
+- 已完成：m99 — William E. Doll Jr.《后现代课程观》（*A Post-Modern Perspective on Curriculum*，1993年英语原著）。新库建立7项Skill，全部通过内部逻辑与职责边界验收，全部保持provisional_source_limited；4R补齐Richness维度，纠正Relations、Rigor和Tyler原理归属，旧track-to-conversation移出目标书范围。1993年原著连续正文未取得，不宣称原著内容级验收。最终记录：sources/m99-final-acceptance-2026-12-27.md。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
