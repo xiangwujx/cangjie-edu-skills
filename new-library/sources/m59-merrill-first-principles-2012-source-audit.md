@@ -1054,6 +1054,8 @@ Merrill 2007b任务中心论文可核验整体任务、任务递进、成分分�
 
 另检索到Mary Jane Cook 2019年博士论文 *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*。论文在方法实例中使用“problem-solving event analysis”，将一个问题分析为结果（consequence）、导致结果的条件（conditions）、导致条件的步骤（steps），并为这些要素设计Tell/Show及Doid/Doex等教学事件；其表格给出Doid/Doex的操作示例。论文明确大量引用Merrill 2013年修订版（如pp.53、145、262、340等），并非2012年目标书第6章原文。因此，该论文只能作为后续核对的作者理论应用实例，不能作为2012年目标书的直接证据，也不能把研究者自行制作的事件表当作Merrill原版模板。
 
+Cook论文书目信息：Mary Jane Cook, *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*, PhD dissertation, Indiana University, March 2019；Table 7“Problem Solving Event Table”及Doid/Doex说明见论文印刷pp.71–75附近。全文：https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/0d6e0764-3e15-406c-a936-9b98366eebd2/content。该论文正文明确引用Merrill 2013修订版（例如pp.53、145、262、340），因此只作独立应用研究和检索线索。
+
 本轮由此确认一个比前轮更具体的“可能缺漏”：
 - 现有`component-knowledge-skill-analysis`负责整体任务的共同步骤、产物、属性、子步骤及五类成分知识分类；
 - 可能另有“问题解决事件分析”方法，围绕结果—条件—步骤建立结构，并进一步为条件识别、步骤执行和整体问题应用规定事件；
