@@ -1075,3 +1075,24 @@ CiNii记录仍显示日本两所大学馆藏：Tokai University Library Central�
 提交：037e5a295d000e84482cd40bac1b7c99f77ad960、1f4726ea593ecfdb76319aa14e3ab27e8b7f8c6b。
 
 再次逐文件读取15项候选，复验仍全部通过：15文件、15唯一ID、15项draft、六段结构15/15、产出15/15、停止条件15/15、证据边界15/15，异常0。
+
+
+## 2026-12-27续审：原著来源书目信息与页码核对
+
+新增书目审计文件：`m59-bibliography-source-audit-2026-12-27.md`。
+
+发现并修正两类具体引文错误：
+- 3项Skill此前将Merrill 2002年Pebble论文写为Performance Improvement 41(7), pp.39–44。Wiley确认正式题名为“A Pebble-in-the-Pond Model for Instructional Design”，页码41–46，DOI 10.1002/pfi.4140410709。已修正pebble、whole-task、task-progression三项候选。
+- 3项Skill此前将Merrill 2007b Table 2写为JRTE p.15；原始PDF显示Table 2位于印刷期刊p.13。已修正Tell/Show/Ask/Do、demonstration、application三项候选。
+
+另记录2007b文章页码元数据差异：作者个人出版物页列pp.33–50，但期刊出版商页面、ERIC和文章PDF首页均列pp.5–22。采用出版商/ERIC及PDF印刷页码，不把该差异误判为不同版本。
+
+提交：
+- Pebble引用修正：d814b9e6fddfa45cc327b3ee9f5c00d411fdee44
+- Whole-task引用修正：bff1a91dc6074c8114e51426f337a0448d9be59b
+- Task progression引用修正：e1487a93e8339e8d0ef3231af8c1fe765bec7412
+- Tell/Show/Ask/Do Table 2页码修正：47f6257005036eeee72c3ba0d42235cc9cabdc01
+- Demonstration Table 2页码修正：7b0f874eb88c4632a3391a6d559ad89e4f9a2e0b
+- Application Table 2页码修正：819cfe462a2da898cead682e37cc0d9e020a5a43
+
+上述书目核对未增加2012目标书正文覆盖率；所有15项候选仍为draft。
