@@ -155,3 +155,8 @@
 2026-12-27附录工具线索
 
 另将第451页起的“Adding Assessment Capabilities to PowerPoint”附录登记为独立工具方法待核验项。当前只有目录标题和索引线索，没有操作正文，不新增Skill。
+
+
+2026-12-27第12–13章问题原型线索
+
+Google Books索引出现“Identify Content Goal and Learner Population”“Acquire a Sample of Problem Portrayals”“Furniture Sales”等词项，提示第12–13章可能包含目标/学习者界定、问题样本收集与问题原型构建方法。当前仅为索引线索，正文未取得，不新增Skill、不推断流程。
