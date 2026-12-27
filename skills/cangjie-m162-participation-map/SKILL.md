@@ -2,7 +2,8 @@
 name: cangjie-m162-participation-map
 description: |
   当你要带新人、设计学徒制或团队融入，想让学习者真正进入实践共同体、而不是只积累知识时使用。语言信号：「新人怎么带」「怎么让他真正融入团队」「什么时候让他上手」「学徒该怎么安排」。适用于师徒制、团队融入、组织学习、课程中的实践环节设计；不适用于共同体缺位且无法搭建的情境，也不用于只需要传递信息的纯讲授。英文触发：legitimate peripheral participation / LPP / community of practice / apprenticeship / onboarding.
-source_book: 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
+source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
 source_chapter: 第8节"参与图谱"；第5节"第二步·参与图谱"；第3节F6"学习即参与变化"；第6节金句②
 tags: [LPP, community-of-practice, apprenticeship, onboarding, identity]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognition, cangjie-m162-dual-scenario-training, cangjie-m162-transfer-cooling]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 # 参与图谱：学习是从边缘走向中心的参与变化
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「参与图谱：学习者的边缘—中心轨迹：谁提问、谁上手、谁被信任。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：利比里亚裁缝的学徒制（第4节 单元表）
 - **问题**：裁缝的分数与度量运算能力从何而来？
@@ -92,12 +97,12 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 - 只需传递信息的纯讲授场景，参与设计成本高。
 - 需要快速上手一次性任务、无长期成长目标时。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"学习即参与"误读为"不用教学"——LPP描述的是学徒制机制，不是反教学宣言（第7节纠偏）。
 - 忽略权力维度：Contu 与 Willmott（2003）批评 LPP 的权力盲区与浪漫化（第7节）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - LPP 概念在本书仅为雏形，1991年才定型，需与姊妹篇合观（第3节）。
 - 参与变化的微观机制不明——参与如何改变个体技能尚未说清（第7节适用短板）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第8节参与图谱、第5节第二步、第3节F6、第6节金句②多处佐证）／V2 ✓（可外推到师徒制、团队融入、组织学习等书中未明说场景）／V3 ✓（"学习是参与变化而非表征积累"为反直觉判断）
-- **来源文件**：让·莱夫《实践中的认知》Y.md
+- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
+- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
 - **蒸馏时间**：2026-12-18
