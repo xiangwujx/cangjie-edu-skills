@@ -38,3 +38,14 @@ Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanaly
 - 语言自我与前语言经验是否被错误处理成简单的二元断裂。
 
 补齐R/I/A1/A2/E/B结构、产出、停止条件和证据边界后验收。原著覆盖限制必须明确保留。
+
+
+## 最终结项（2026-12-27）
+
+按用户指令，以现有7项Skill内部逻辑自洽、概念边界、输入输出和交接完整性作为结项标准。7项均已在new-library/skills/m62/完成标准化重写并标记accepted；验收范围internal_coherence_only。
+
+全量复验：7个文件、7个唯一ID、六段结构7/7、产出7/7、停止条件7/7、证据边界7/7，异常0。6项为1985年原著主题候选但正文未验证；recognition-conditions-audit明确为分析者扩展。
+
+1985年原著连续正文未读取；Wellcome Collection全文入口需PEP-Web/OpenAthens登录，Library未找到原著文件。此限制明确保留，不再追查无结果入口。
+
+最终记录：m62-final-acceptance-2026-12-27.md。m62结束，下一本进入m63《连通主义学习理论》。
