@@ -728,3 +728,11 @@ Selected pages/Contents中出现下列具体标题或词项：
 - `e3-course-critique-audit`：对现有课程做整体诊断，Level 0–3仅作描述性分类，不把它当成学习者表现量表。
 
 上述职责边界来自各候选文件当前定义，尚待2012年目标书第2、6–8、18章正文进一步核验。当前不增加Skill，也不因名称相近而合并。
+
+## 4AD. 功能原型章节的外部检索线索（仅作检索辅助）
+
+本轮检索第12章“Designing Functional Prototypes”时，找到Thomas H于2019年发表的Pebble模型说明文章。该文将功能原型描述为可运行/可体验的教学设计产物，能让设计者和学习者看到教学活动、评估互动与界面；原型通过学习者形成性评价和迭代修订完善，随后用于最终制作、实施和总结性评价。文章还概述了问题、问题递进、成分技能、策略增强、界面及评价等设计环节。
+
+**证据限制：**该文是二手说明，不是Merrill 2012年书第12、17章原文；其中对“功能原型”的定义、阶段数量和操作步骤不能直接写成Merrill原著原句或2012版正式流程。当前只将其作为后续核验第12章“原型构成/功能”、第17章“最终化/界面/缺失项检查”和第18章“形成性评价/修订”的检索线索，不据此新增或定稿Skill。
+
+来源：Thomas H. (2019), *Pebble-in-the-pond Instructional Design model in Merrill’s First Principles of Instruction*，<https://mybrainisopen.net/pebble-instructional-design-model>。
