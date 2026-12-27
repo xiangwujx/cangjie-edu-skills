@@ -1,6 +1,7 @@
 ---
 id: sato2000-non-evaluative-peer-observation
 name: 形成性同伴观察与事实议课
+skill_type: facilitation
 status: draft
 acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
@@ -37,3 +38,7 @@ source_coverage: bibliographic_and_partial_toc
 ## 来源边界
 
 当前日文原著连续正文未读取。本文件是基于旧版候选进行的本库操作化工作稿；其中的记录字段、执行顺序和停止条件不作为佐藤学原文的直接引述或固定规程。
+
+## 职责交接边界
+
+本Skill规定形成性同伴观察的协作程序；课堂关系观察提供观察焦点，倾听协议可用于议课对话，自我观察日志仍由个人自愿使用。
