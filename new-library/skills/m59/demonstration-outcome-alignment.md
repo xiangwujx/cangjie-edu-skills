@@ -46,7 +46,7 @@ quality_checks:
 # E — Execution
 
 1. 接收已完成的目标类型分类和事件适用性判断；若输入未说明目标类型，退回成分分析/互动事件Skill补齐，不在本Skill重新执行完整分类。
-2. 对information-about，遵循事件映射，不设计独立Show；确保Tell信息准确、清楚。
+2. 对information-about，遵循事件映射，不设计独立Show；Tell信息的编制不属于本Skill。
 3. 对parts-of，遵循2009年Table 7不配置独立Show的规定；若任务确需位置图示，标注为辅助表征/设计者扩展，不把它写成该表规定的Show事件。
 4. 对kinds-of，先说明定义属性，再展示多个正例、反例和相近类别的对照。
 5. 对how-to，展示完整任务和程序步骤，标出关键决策、操作及其结果；复杂程序可提供多次示范。
