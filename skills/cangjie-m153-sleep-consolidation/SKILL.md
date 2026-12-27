@@ -4,7 +4,7 @@ description: |
   当你靠熬夜突击学习却第二天全忘、纠结"再学一小时还是睡觉"，或想让白天所学真正沉淀为长期记忆时使用。语言信号：「熬夜突击」「学了就忘」「睡一觉是不是就忘了」「要不要通宵」「睡前回顾」。适用于备考作息安排、技能巩固、知识归档、反驳"熬夜=努力"；不适用于以熬夜换取临时一次性应试的短时策略（本 skill 反对该做法）。英文触发：sleep consolidation / memory consolidation / hippocampus / sleep on it / don't cram。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第10—11章「记忆力」；2.2理论革新「为睡觉正名」；九.1「睡眠记账制」；七.1论点七；8.2时代边界
+source_chapter: 前言「Foreword」pp. xv–xvi（Terrence J. Sejnowski关于睡前专注与睡后洞见的说明；属于前言作者观点，不是Oakley正文）；第2章为专注/发散模式背景；第10—11章为记忆主题背景。Oakley正文中有关睡眠与记忆巩固的具体段落仍待完整原著定位。
 tags: [sleep, memory-consolidation, hippocampus, sleep-on-it, retention]
 related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m153-procrastination-four-buttons, cangjie-m153-illusion-of-competence]
 ---
@@ -15,9 +15,9 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 > **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
-> 「睡眠有助于巩固白天形成的记忆。」【本Skill概括；“免费学习软件”为比喻性表达】
+> 睡眠与学习后的记忆加工有关；本Skill将睡眠安排纳入学习计划，但不把前言作者的论述冒充为Oakley正文的直接引文。【本Skill概括】
 
-— 据解析文本「7.2 核心短句」与「2.2 理论革新·为睡觉正名」【本Skill概括，非原著逐字引文】，锚点：第10—11章、2.2睡眠正名、九.1睡眠记账制、七.1论点七、8.2时代边界
+— 原著可定位材料：Terrence J. Sejnowski前言，pp. xv–xvi，提到睡前集中思考后可能出现睡后洞见；该段是前言作者文字，不能归为Oakley正文。Oakley正文关于睡眠与记忆巩固的具体页码尚未取得，当前不作直接引文或章节归属。
 
 ---
 
