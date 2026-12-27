@@ -1144,3 +1144,32 @@ Merrill 2009年作者原始论文 *Finding e3 Instruction* 的“Principles for 
 审计判断：早期作者原文支持现有宏观设计层级，没有发现需新增独立Skill的证据；2012年第11章正文仍未取得，故 `source_chapters` 继续为空，不标记第11章覆盖。后续优先取得第12、17、18、19章正文，检验原型构建、最终化、评价和ID Checklist是否构成新的独立方法单元。
 
 来源：Merrill (2002), *A Pebble-in-the-Pond Model for Instructional Design*, Performance Improvement, 41(7), pp.39–44; author-hosted/USC PDF https://itgs.ict.usc.edu/papers/MerrillPebblePI.pdf。
+
+
+## 4AX. 第12–19章设计部分：逐章可得性与方法缺口复核
+
+本轮逐项检查2012年目标书第12–19章的公开获取状态，并核对出版社教师配套站、Google Books目录/索引及作者后续应用案例。目标书目录确认各章标题和页码；Wiley Instructor Companion Site逐章页面将第12、18、19章配套资源标记为“Password Protected Assets”，并要求注册教师账号；第12–19章的“Heuristic Procedures”均链接至教师登录页面。未发现可公开读取的连续正文或公开启发式程序。Google Books仅提供内容词项/选页标题，不提供这些章节的连续正文。Cook (2019)论文是对Merrill 2013修订版的情境化应用，不能代替2012目标书章节。
+
+| 章节 | 2012目录起始页 | 本轮可核验内容 | 审计状态 |
+|---|---:|---|---|
+| 12 Designing Functional Prototypes | 273 | 仅目录标题；Wiley章节页显示密码保护；Google Books索引出现“Designing Functional Prototypes” | 正文未取得；不推断原型构建步骤 |
+| 13 Design a Problem Prototype | 299 | 仅目录标题；Google Books选页/索引出现“Acquire a Sample of Problem Portrayals”等词项 | 只能确认存在问题表征样本主题，具体取样标准、格式、决策程序未知 |
+| 14 Design a Problem Progression | 315 | 仅目录标题；与既有任务递进Skill有主题重合，但未取得该章正文 | 不将早期Merrill 2002/2007文本直接等同本章；待核验是否有独立设计流程 |
+| 15 Design Strategies for Component Skills | 325 | 仅目录标题；Google Books显示相关词项 | 与成分分析、Tell/Show/Ask/Do候选相关，但章节的具体策略生成步骤未知 |
+| 16 Design Structural Framework and Peer-interaction Strategy Enhancements | 339 | 仅目录标题 | 与结构框架和同伴互动两个候选主题对应；具体设计顺序、模板和质量标准未知 |
+| 17 Finalize the Functional Prototype | 353 | 仅目录标题；Wiley章节页显示密码保护 | Cook (2019)对2013修订版的应用案例不作为2012原文；不得据此推导2012定稿验收规则 |
+| 18 Design Assessment and Evaluation | 369 | 仅目录标题；Wiley章节页显示密码保护 | 现有学习者表现评价、课程产品审查不能自动覆盖设计阶段评价；原型形成性评价方法仍是待核验缺口 |
+| 19 The Pebble-in-the-Pond Instructional Design Checklist | 381 | 仅目录标题；Wiley章节页显示密码保护；大学书目说明该e3 ID Checklist用于设计和开发教学产品 | 可确认工具用途，不知道具体检查项、顺序、判定标准、评分或通过阈值 |
+
+**重要区分：**出版社书目说明明确区分e3 Course Critique Checklist（审查既有产品）与e3 ID Checklist（指导设计和开发新产品）。前者属于现有e3-course-critique-audit的评价对象；后者属于设计过程质量控制，暂放在Pebble设计流程的待核验环节。两者不能合并为同一清单。
+
+**当前方法缺口：**
+1. 功能原型从内容规格转化为可运行原型的步骤与完成标准；
+2. 问题表征样本的选择、比较与原型构建方法；
+3. 问题递进如何转化为可供原型测试的序列；
+4. 组件技能策略、结构框架和同伴互动增强如何纳入功能原型；
+5. 原型最终化的完整性、界面和交互验收标准；
+6. 设计阶段Assessment/Evaluation的对象、数据、程序、迭代决策；
+7. e3 ID Checklist的具体检查项与判定规则。
+
+这些均登记为“2012原著正文待核验”，不因候选Skill或外部案例存在而标记已覆盖。
