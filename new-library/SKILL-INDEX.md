@@ -471,3 +471,28 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 当前状态：`sources/m98-current-status-2026-12-27.md`
 - 最终验收：`sources/m98-final-acceptance-2026-12-27.md`
 
+
+## m99 — William E. Doll Jr., *A Post-Modern Perspective on Curriculum* (1993)
+
+1993年英语原著，Teachers College Press，New York；精装ISBN 0-8077-3217-6，平装ISBN 0-8077-3447-0，馆藏记录215页。目录含七章，4R章节“The Four R's—An Alternate to the Tyler Rationale”位于pp.174–183，Tyler相关讨论见pp.30–31及pp.52–55。
+
+**当前状态：内部逻辑验收完成（来源受限）。** 新库建立7项Skill，全部通过内部逻辑、输入输出、执行步骤、停止条件、职责边界和质量清单复核；全部保持`provisional_source_limited`。1993年原著连续正文未取得，现有证据为书目、目录、出版者简介及学术文献对4R章节的二手引述，不宣称原著内容级验收。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | four-r-audit.md | 4R课程整体审查 | provisional_source_limited |
+| 2 | richness-design.md | 丰富性设计 | provisional_source_limited |
+| 3 | recursion-design.md | 回归性设计 | provisional_source_limited |
+| 4 | relation-weaving.md | 教学关系与文化关系编织 | provisional_source_limited |
+| 5 | rigor-anchor.md | 不确定性中的解释严谨性 | provisional_source_limited |
+| 6 | self-organization-boundary.md | 开放系统课程边界条件（本库综合） | provisional_source_limited |
+| 7 | tyler-rationale-critique.md | Tyler原理与Doll批评的比较审查 | provisional_source_limited |
+
+旧版`track-to-conversation`移出m99，列入Doll后续作品待核队列；旧根目录Skill保持原状。
+
+- 来源审计：`sources/m99-doll-postmodern-curriculum-source-audit-2026-12-27.md`
+- 旧Skill审计：`sources/m99-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m99-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m99-current-status-2026-12-27.md`
+- 最终验收：`sources/m99-final-acceptance-2026-12-27.md`
+
