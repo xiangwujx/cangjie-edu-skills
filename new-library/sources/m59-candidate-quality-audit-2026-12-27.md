@@ -109,3 +109,12 @@ USU iBook项目展示的Chapter 2目录显示2.4“First Principles of Instructi
 - README明确记载14项候选，并正确标注Chapter 2只有间断片段。
 
 以上文件数量与索引一致。该检查只证明当前文件结构和管理记录一致，不证明全书方法单元已经穷尽或原著覆盖完成。
+
+
+## 十一、结构框架候选Skill新增与数量修正
+
+进一步回读Merrill 2009年原始章节中的“Supporting Structure and Structure-Guidance-Coaching-Reflection Cycle”，并与2012年目录第8章“Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction”对照后，发现此前14项清单缺少独立处理支持性结构/心智模型的候选项。
+
+已新增 `skills/m59/structural-framework-design.md`，暂定名“复杂任务的支持性结构与心智模型设计”，状态为draft。其详细步骤依据Merrill 2009年原始章节；2012年第8章目前只有目录标题线索，没有正文，因此该候选不能被视为已从2012年目标书核验。它与“成分知识技能分析”的区别在于：前者组织学习者如何理解和调用成分间关系，后者识别任务所需教的成分知识与技能。
+
+当前候选数由14项修正为15项。上一节“14/14文件”记录是新增该候选前的阶段性检查；新增后需重新完成目录/矩阵一致性检查。另有第2章提出的三个待核验方向，仍不计入正式候选数量。
