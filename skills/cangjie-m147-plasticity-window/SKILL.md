@@ -3,6 +3,7 @@ name: cangjie-m147-plasticity-window
 description: |
   当你或他人被"三岁定终身""初二学英语来不及了""三十五岁转行太晚"这类年龄宿命论困住，或纠结"越早越好还是永远不晚"时使用。语言信号：「现在学还来得及吗」「是不是已经错过关键期」「年龄太大了」「越早越好吗」。适用于语言学习、职业转型、老年教育、课程与生涯制度设计；不适用于特殊临床障碍或极早期剥夺的个案判断，也不承诺任何年龄以同等成本达到任何水平。英文触发：critical period / sensitive period / plasticity / too late to learn / age and learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
+source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 source_chapter: 3.2「可塑性×敏感期×任务类型——从年龄宿命到条件配置」；2.4「把'何时学'改写为任务、阶段与条件的组合问题」；第2章第42—55页；第4章第85—88页；第6章第110—113页
 tags: [plasticity, sensitive-period, lifespan, task-specific, age]
 related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-neuronal-recycling]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering,
 
 # 可塑性×敏感期×任务：把"太晚了"改写成条件配置
 
-## R — 原文 (Reading)
+## R — 原著依据与蒸馏转述（Reading）
+
+> **来源与引文规则：**本Skill以OECD 2007年正式英文版为原著底本。除明确标注为英文原文直译的短语外，引号中的中文句子均为概括、转述或蒸馏者建模，不得作为OECD逐字引文。诸如“五层”“五步”“学习生态”“可逆选择”等操作框架，须区分原著提供的理论依据与本Skill据此构造的工具。2002年《Towards a New Learning Science》是该项目第一阶段报告，与本书2007年第二阶段总结报告不是同一版本。
 
 > 「真正的问题不是笼统的'越早越好'或'永远不晚'，而是：哪一种能力，在哪一发展阶段，在何种环境与训练条件下，以何种成本和路径学习最有效。」【转述·推断】
 
@@ -121,6 +124,7 @@ related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.2、2.4、第2章第42—55页、第4章第85页、第6章第112页、6.1第二/八条多处佐证）／V2 ✓（可外推到职业转型、老年教育、生涯制度设计等书中未明说场景）／V3 ✓（"年龄是变量不是判决""迄今未发现人类学习关键期"为反直觉判断）
-- **来源文件**：经济合作与发展组织《理解脑：新的学习科学的诞生》.md
+- **验收状态**：V1 已核对（以OECD 2007官方英文全文及对应页码核对核心观点；本Skill自建的操作框架不冒充原著原样模型）；V2 待真实场景测试（尚无完整的真实输入、执行记录、输出与复测）；V3 待反例检验（尚未完成系统的反例和失效条件测试）。
+- **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
+- **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
