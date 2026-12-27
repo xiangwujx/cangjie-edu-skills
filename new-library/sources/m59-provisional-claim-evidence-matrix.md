@@ -95,3 +95,27 @@ iBook项目展示的目录截图显示Chapter 2包含“First Principles of Inst
 8. **理论未来与边界**（第22章）：只在作者提出可执行的研究设计或理论检验方法时考虑独立Skill。
 
 以上是由2012年目录与当前15项候选对照产生的审计问题，不是对未读章节内容的推断。只有取得对应正文后才能决定新增、合并或删除。
+
+
+## 新发现的Google Books索引词项（检索线索，不构成正文证据）
+
+Google Books的Selected pages/Common terms中出现以下词项：
+- Identify Content Goal and Learner Population
+- Acquire a Sample of Problem Portrayals
+- Prescribed Instructional Events for Whole-Problem Application
+- Coached Problem Application Using Structural Framework
+- Content for WhatHappens Component SkillInterview
+- Component Skill Checklists
+- Teaching and Learning Quality Scales
+- Design Assessment and Evaluation
+- Finalize the Functional Prototype
+
+这些词项将后续正文检索重点细化为：
+1. 内容目标与学习者群体识别是否构成Pebble模型的独立输入分析步骤；
+2. 问题表征样本获取是否构成问题原型设计的独立方法；
+3. 整体问题应用的规定教学事件是否与现有Tell/Show/Ask/Do或application-feedback Skill重叠；
+4. WhatHappens成分技能访谈和Component Skill Checklists是否需要单独建模；
+5. Teaching and Learning Quality Scales与E3课程审查、学习者复杂任务表现评价的关系；
+6. 功能原型最终化与评价修订是否构成独立闭环。
+
+Google Books仅提供索引词项/有限预览元数据，不提供这些方法的完整步骤和上下文；上述项目均为待核验，不计入正式Skill。
