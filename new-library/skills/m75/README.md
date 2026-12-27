@@ -20,6 +20,20 @@
 - multi-channel-supply：多场域学习机会设计
 - dialogic-closure：对话式复盘与开放修订（本库迁移工具）
 
+## 新库七项工作稿
+
+- challenge-inventory.md：终身教育挑战诊断
+- four-forces-audit.md：终身教育变革力量审查
+- stock-flow-reframe.md：持续发展价值尺度审查
+- integration-principle.md：终身教育制度整合审查
+- learn-to-learn.md：持续学习能力目标设计
+- multi-channel-supply.md：多场域学习机会设计
+- dialogic-closure.md：对话式复盘与开放修订
+
+当前状态：7项均为draft，尚未accepted。
+
+交接契约：../../sources/m75-skill-handoff-contracts-2026-12-27.md
+
 ## 审计重点
 
 严格区分1970年原著、1985/1988年中译本、中文解析文件自设模型及新库操作化。不得将知识半衰期、存量—流量、六七条暗线等未核验术语直接归为朗格朗原文。
