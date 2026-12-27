@@ -2,8 +2,8 @@
 id: illeris2007-tacit-embodied-learning-design
 name: 默会与具身学习条件设计
 skill_type: learning-design
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
 ---
 # R — Role
