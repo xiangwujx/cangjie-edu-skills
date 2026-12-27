@@ -4,7 +4,7 @@ description: |
   当一个孩子/学习者对某学科（尤其数学）恐惧、学不进去，你想找到他特有的"理解引擎"和恐惧来源，而非泛泛鼓励或使用统一教法时使用。语言信号：「他就是怕数学」「怎么教都不开窍」「找到他的兴趣点」「恐惧是怎么来的」。适用于一对一辅导、亲子教育、学习困难诊断；不适用于群体标准化教学或知识本身无个人联结必要的场景。英文触发：gear model / personal model / math anxiety / find their gear.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 齿轮篇与数学恐惧章；第2节F6数学恐惧/F7齿轮模型；第5节五步流程第五步·数学恐惧诊断；第6节金句②⑥
+source_chapter: 原著锚点：序言「The Gears of My Childhood」；第2章「Mathophobia: The Fear of Learning」；第3章「Turtle Geometry: A Mathematics Made for Learning」。齿轮故事是Papert的自传性例证；通用诊断流程为本Skill建构。
 tags: [gear-model, math-anxiety, personalization, diagnosis, interest]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-proteus-choice, cangjie-m157-inversion-principle]
 ---
@@ -23,13 +23,13 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 ## I — 方法论骨架 (Interpretation)
 
-派珀特把自己的数学热爱追溯到童年对齿轮的痴迷——差速齿轮让他第一次把抽象的运动关系变成可触摸、可摆弄的具体模型。由此提炼出"齿轮模型"：真正的理解源于个人化的具体模型，教育应为每个孩子找到他的"齿轮"，即与观念产生私人联结的媒介。
+派珀特把自己的数学热爱追溯到童年对齿轮的痴迷——差速齿轮让他第一次把抽象的运动关系变成可触摸、可摆弄的具体模型。本Skill把Papert的齿轮自传故事提炼为“个人化具体模型”启发：学习者可能借助与自身兴趣、经验相关的对象理解抽象概念。不能把“每个人都有一个固定齿轮”当作普遍心理规律或标准化诊断工具。
 
-与齿轮模型配套的是"数学恐惧诊断"：学校制造了异化学习，把数学从可触摸的思想变成无意义的符号操练；恐惧不是儿童天性，而是教学的产物——来自操练、抽象先行或羞辱。处方是让儿童在无课程压力的环境中"学会大量数学"，并找到自己的齿轮。
+与齿轮模型配套的是"数学恐惧诊断"：Papert批评学校中的某些数学教学方式会加剧数学恐惧，例如机械操练、过早抽象和羞辱性评价。教学可能是数学恐惧的重要来源之一，但数学焦虑也可能受到先备经验、社会期待、个体差异等因素影响，不能断言恐惧完全由教学制造。
 
 机制是"观察—寻源—联结"：先看学习者自发摆弄什么（那是理解模型的种子），再诊断恐惧具体来自哪个教学环节，最后把目标概念联结到他的私人齿轮上。它对抗的是"统一教法 + 能力决定论"——把学不会归咎于天赋，忽略了个体的具体模型与教学致病的可能。
 
-派珀特诚实地标注了边界：齿轮模型依赖传记，可移植性存疑——你无法给别人复制你自己的齿轮。它是一对一辅导与亲子教育的工具，不是标准化课堂方案；且处方依赖"无课程压力环境"的可得性。
+本Skill的边界是：齿轮故事来自Papert个人传记，不能直接复制为他人的标准方案；需要通过观察与对话寻找学习者自己的兴趣联结。它是一对一辅导与亲子教育的工具，不是标准化课堂方案；且处方依赖"无课程压力环境"的可得性。
 
 ---
 
