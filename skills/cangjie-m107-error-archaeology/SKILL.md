@@ -2,8 +2,8 @@
 name: cangjie-m107-error-archaeology
 description: |
   当学生、用户、同事反复犯同一个"错误"，你想知道他到底怎么想，而不是只把答案改对时使用。语言信号：「这题讲了还是错」「他为什么这么想」「这个错误背后是什么逻辑」「别急着改，先看看他怎么想的」。适用于错题诊断、用户可用性测试、谈判与对手建模、辅导与亲子沟通；不适用于生死攸关需先止损的操作错误。英文触发：error archaeology / misconception as fossil / diagnostic error / reconstruct internal logic.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第四节「五步可复用流程」①察（错误考古）；第三节框架四结论b；第十章；第四节核心论点四「错误不是缺口，是作品」；第七节跨场景模型「错误考古」；第七节实操②「错误周报」
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第10章 “To Encourage Students’ Conceptual Constructing”（pp.176–192），重点为“The Need to Infer Students’ Thinking”（p.186）与“Help Rather than Instruction”（p.188）；第3章同化、顺应与平衡化（pp.62–68）提供理论背景；第9章数概念模型（pp.160–175）提供学科案例。“错误考古/化石”是蒸馏者隐喻。
 tags: [error, diagnosis, misconception, archaeology, modeling]
 related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-construct-five-steps, cangjie-m107-construct-audit, cangjie-m107-productive-disequilibrium]
 ---
@@ -24,7 +24,7 @@ related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-construct-five-
 
 错误考古把"错误"从需要抹掉的污点，改写成需要解读的化石：它是对方用自己图式建构出的、在其经验内部自洽的产物。教学技术因此从"纠错"变成"考古"——先判断错误类型与可能原因，再决定是否需要重建概念。
 
-机制是"由果溯因"：先冻结纠正冲动，完整记录错误出现在何处；再 reconstructed 其内部逻辑，追问"在什么前提下这个答案是对的"；最后把这份逻辑当作对方概念系统的地图，设计下一步干预。它对抗的是"标准答案一到，错误就消失"的幻觉——旧建构没被读懂，就会在新题里复发。
+机制是"由果溯因"：先冻结纠正冲动，完整记录错误出现在何处；再重建其内部逻辑，追问"在什么前提下这个答案是对的"；最后把这份逻辑当作对方概念系统的地图，设计下一步干预。它对抗的是"标准答案一到，错误就消失"的幻觉——旧建构没被读懂，就会在新题里复发。
 
 作者判断：部分持续性错误反映学习者的既有图式；单次错误不必然代表一套自洽理论，读懂它就读懂了那个学生正在运转的概念系统。【转述·推断】这一技术可迁移到用户研究（用户错误可提供界面理解与任务模型的线索，但也可能是偶发操作或系统缺陷）、谈判（对手的"不合理"行为有其模型）、组织复盘（事故是系统逻辑的显影）。
 
@@ -80,7 +80,7 @@ related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-construct-five-
 2. **定位断裂处**：标记错误出现的具体环节，而非笼统判为"不会"。
    - 完成标准：能指出是哪一步、哪种情境触发。
    - 判停条件：若涉及人身安全或重大损失，先止损，考古延后。
-3. **重建内部逻辑**：写出"在什么前提下，这个答案是合理的"三条假设。
+3. **重建内部逻辑**：提出"在什么前提下，这个答案可能是合理的"解释，并同时列出疏忽、信息不足、任务歧义等替代原因。
    - 完成标准：至少有一条能让第三方点头"原来他是这么想的"。
 4. **画概念地图**：把假设整理成对方的图式（他如何看这类问题）。
    - 完成标准：产出一幅可复述的"对方世界观"简图。
