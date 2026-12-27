@@ -3,9 +3,11 @@ name: cangjie-m116-curriculum-content-orientations
 description: 分析课程内容的不同取向及其对知识、学习者和课程组织的影响。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
-source_edition: 1996初版；2020第二版
+source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第二编第五章第一节“课程内容的三种取向”
 source_chapter_status: 目录核验；分类细节待原文核验
+source_page_anchor_1996: "第五章第一节：p.106"
+source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: outline-grounded-provisional
 ---
 
