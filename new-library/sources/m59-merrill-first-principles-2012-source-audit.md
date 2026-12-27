@@ -141,3 +141,16 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 ## 7. 当前状态
 
 **进行中，不得计入完成书数。** 已完成书目确认、2012年第一章原文核验、作者原始文本交叉搜集和候选方法单元梳理。尚缺2012年图书第2–22章正文的可核验文本，故当前Skills只能标为工作稿。
+
+## 4B. 本轮新增的出版社配套资源与预览核验（2026-12-27）
+
+1. Wiley Instructor Companion Site 的目录页逐章列出资源入口；已打开的第9章页面明确显示资源受密码保护，并提供名为 **“Syllabus and Outlines of Heuristic Procedures”** 的配套文件入口。该入口跳转到 Wiley 教师注册/登录资源服务，当前未能读取文件正文。由此可确认：出版社确实提供逐章教学大纲与启发式程序资源，但不能据此声称已取得其内容。
+2. Google Books 对2012年版显示有限预览，并列出若干“Selected pages”标题/词项，包括 *Design a Problem Prototype*、*Designing Functional Prototypes*、*Finalize the Functional Prototype*、*Design Assessment and Evaluation*、*Direct Research Support for First Principles of Instruction*、*Teaching and Learning Quality Scales*、*Component Skill Checklists* 等。这些可用于确定后续核验线索，但目前显示的是页面标题和词项索引，不是章节连续正文，不能作为第2–22章已读证据。
+3. 进一步检索到的学位论文、期刊论文和教学设计案例可能引用或复述Merrill的设计流程，但均属二手/应用研究材料；除非直接引用并可定位到作者原文，否则只可用于发现线索，不可替代2012年原著。
+
+新增核验入口：
+- Wiley Instructor Companion Site目录及逐章资源：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
+- Wiley第9章配套资源页（显示Password Protected Assets及登录入口）：<https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82893&itemId=0470900407>
+- Google Books 2012年版有限预览及Selected pages词项：<https://books.google.com/books?id=6PQBV4LUMF0C>
+
+**本轮判断不变：**新增入口提高了章节线索的可见度，但没有增加可核验的2012年图书连续正文页码。第2–22章仍未达到原著覆盖要求，m59保持进行中。
