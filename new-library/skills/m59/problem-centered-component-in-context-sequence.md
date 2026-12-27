@@ -11,6 +11,7 @@ source_refs:
   - "Merrill, M. D. (2007b). A Task-Centered Instructional Strategy, JRTE 40(1), pp.16–18."
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
   - "Merrill, M. D. (2002). First Principles of Instruction, ETR&D 50(3), pp.43–59."
+  - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
   - "以整体任务表现作为教学序列的组织中心"
   - "成分教学与整体任务之间存在可追溯关系"
