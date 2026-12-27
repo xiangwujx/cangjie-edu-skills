@@ -14,7 +14,8 @@
 
 
 2026-12-27补充审计：已核查Wiley Instructor Companion Site的逐章配套资源入口，确认其提供“Syllabus and Outlines of Heuristic Procedures”，但需教师注册/登录，正文不可读取；Google Books有限预览仅显示Selected pages标题与词项，不能替代原著章节正文。此外，已发现日本CiNii Books列有东海大学与立命馆大学两处纸本馆藏，OverDrive列有2012年电子书发行记录，清华大学教育部外国教材中心也有该ISBN的电子教材馆藏记录；目前均未取得可读取的全文。已直接复核Merrill 2009年理论章节，并据此修订同伴互动、任务中心边界等工作稿；仍不能替代2012年目标书正文。m59仍为进行中。
-2026-12-27 m59补充审计：已核查Wiley Instructor Companion Site的逐章配套资源入口，确认其提供“Syllabus and Outlines of Heuristic Procedures”，但需教师注册/登录，正文不可读取；Google Books有限预览仅显示Selected pages标题与词项，不能替代原著章节正文。11份工作稿中的字面换行符问题已全部修复，重复的通用Instructions已改为各方法单元专属规则。m59仍为进行中。\n\n## 目录
+
+## 目录
 
 - sources/m58-final-acceptance.md：m58《教育过程》最终验收记录
 - sources/m59-merrill-first-principles-2012-source-audit.md：m59原著来源范围与覆盖审计
