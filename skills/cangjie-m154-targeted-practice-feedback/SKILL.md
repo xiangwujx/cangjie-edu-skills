@@ -2,7 +2,8 @@
 name: cangjie-m154-targeted-practice-feedback
 description: |
   当学生练了很多却没进步、你给了大量反馈却只是分数和"不错/不行"，或想让练习与反馈真正提升学习质量时使用。语言信号：「题海战术没用」「批改了还是错」「练习要对靶」「反馈要给信息」「怎么给有效反馈」。适用于作业批改、练习设计、考核反馈、教练指导、绩效点评；不适用于高风险考核中需先稳情绪的场合。英文触发：targeted practice / effective feedback / feedback intervention / deliberate practice / gap information。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第五章（原理五）；第二节原理五分条；第五节论点五／核心概念表「目标导向练习」「针对性反馈」；第四节五步流程④练馈；第六节具名对手（Roediger检索练习）；第七节「对靶练馈」模型
 tags: [practice, feedback, retrieval-practice, gap-feedback, deliberate-practice]
 related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-mapping, cangjie-m154-self-regulated-handover, cangjie-m154-motivation-three-plug]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 # 对靶练馈：练习是射箭，反馈是报环数
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「目标导向的练习加上针对性反馈才能提升学习质量——练习不是重复而是朝向明确目标的演练，反馈不是分数而是缩小当前水平与目标水平差距的信息。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1："批改了还是错"的反馈诊断（第五节论点五／消化二问）
 - **问题**：教师给了大量反馈，学生行为却没改变。
@@ -93,13 +98,13 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 - 反馈过多时——反馈过多即成干扰，先给信息再给分数。
 - 纯机械性重复任务——无目标可对准，练馈价值低。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 题海战术——无目标的重复是原地踏步。
 - 满纸红叉——判决式反馈是秋后算账，不给改进信息。
 - 反馈越多越好——反馈过多反成干扰（核心概念表边界界定）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 原理五表述在2010年后被检索练习研究部分改写，今日引用须加"检索优于重复"边界（第六节、第三节）。
 - 学习分析与教育数据挖掘可部分自动化反馈，书中未及展开（第六节时代边界）。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第五章、第二节原理五、第五节论点五与核心概念表、第四节五步④练馈、第六节Roediger对手、第七节对靶练馈多处佐证）／V2 ✓（可外推到教练指导、绩效点评、作业批改等书中未逐一展开的场景）／V3 ✓（"练习是射箭反馈是报环数""检索优于重复"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
