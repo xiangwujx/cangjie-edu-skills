@@ -435,3 +435,18 @@ Sever (2014)书评进一步概述第6章：作者将单项技能相关教学策�
 | 事件组织结构 | 示范整体问题→教授单个问题事件→Doid/Doex→整体问题应用 | 2012第6章是否使用同样层级、顺序和事件标签？ |
 
 以上均来自Cook (2019)对Merrill (2013)修订版的应用，不能映射为2012第6章已覆盖。
+
+
+第12–18章后续版本设计实例对照
+
+| Cook 2019（基于Merrill 2013）章节 | 对应2012目标书主题 | 后续版本案例所示方法 | 2012审计状态 |
+|---|---|---|---|
+| Design a Problem Prototype, pp.62–67 | 第12–13章 | 内容目标/学习者群体、整体问题、示范原型、应用问题 | 后续版本线索，2012正文未取得 |
+| Progression of Problems, pp.68–69 | 第14章 | 按复杂度、难度或组件技能数量递进，收集问题表征 | 后续版本线索，2012正文未取得 |
+| Component Analysis, pp.69–75 | 第15章 | 五类成分分析；结果—条件—步骤问题事件分析 | 后续版本线索，2012正文未取得 |
+| Functional Prototype, pp.75–80 | 第12、17章 | PowerPoint master slides、action buttons、演示/知识/应用页面 | 后续版本线索，2012正文未取得 |
+| Enhancing Strategies, p.80 | 第16章 | 嵌入指导、反馈、教练；同伴互动依场景决定 | 后续版本线索，2012正文未取得 |
+| Finalize the Functional Prototype, pp.82–83 | 第17章 | 检查缺失组件、完成界面/导航/布局/指令及媒体规格 | 后续版本线索，2012正文未取得 |
+| 四轮design-redesign研究 | 第18章 | 设计日志、交互观察、真实用户反应、知识测验 | 研究者方法，不得归为Merrill 2012固定评价程序 |
+
+来源：Cook (2019), *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*, Indiana University dissertation. 该论文引用Merrill (2013)修订版，不能替代2012原著。
