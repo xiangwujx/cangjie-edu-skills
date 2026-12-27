@@ -848,3 +848,15 @@ John Locke, *Some Thoughts Concerning Education*（伦敦A. and J. Churchill，1
 - 历史边界：不照搬原著健康处方和体罚主张；阶级、性别与宗教假设作为历史内容审查。
 - 10项Skill均通过六段结构、quality_checks、related_skills检查。
 - 结项记录：sources/m143-final-acceptance-2026-12-28.md
+
+
+## m144《葛笃德如何教育她的子女》
+
+Johann Heinrich Pestalozzi, *Wie Gertrud ihre Kinder lehrt*（Bern/Zürich：Heinrich Gessner，1801年德文初版，390页）。
+
+- 新库Skill：skills/m144/（12项）。
+- 原著来源：ETH-Bibliothek Zürich馆藏Rar 6482，DOI 10.3931/e-rara-25467；官方提供1801年原版影像和全文OCR，14封信均已审阅结构并抽查核心内容。
+- 版本边界：另一个Pestalozzi网站在正文前附加1820年序言并现代化拼写，本次未将其混入1801年原版。
+- 旧库7项Skill已读取；五步循环、head-heart-hand、ruins-test等不是本版原著明确命名的方法，已标注为仓库操作化或后期概括。原著明确提出Zahl、Form、Sprache三种基础教学手段。
+- 12项Skill均通过六段结构、quality_checks、related_skills检查。
+- 结项记录：sources/m144-final-acceptance-2026-12-28.md
