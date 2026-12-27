@@ -4,7 +4,10 @@ title: 多媒体与教学功能匹配审查
 domain: education
 source_book: m59
 source_chapters: [1, 2]
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.47–48; Merrill 2009, Finding e3, pp.15–16; 2012 book, Chapter 1, printed pp.14–16."
