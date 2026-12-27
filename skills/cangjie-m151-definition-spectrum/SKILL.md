@@ -2,7 +2,8 @@
 name: cangjie-m151-definition-spectrum
 description: |
   当一场争论其实在"各说各的课程"——有人把课程当教材、有人当计划、有人当学生实际经历——你想先厘清"我们到底在谈什么"时使用。语言信号：「课程不就是教材吗」「你说的课程是什么意思」「我们根本没在同一个频道」「先定义再吵」。适用于方案评审、课程审议、教研对话、概念澄清；不适用于只需交付具体教案或执行既定流程的场合，也不把它当成文字游戏。英文触发：definition spectrum / what do you mean by curriculum / planned vs lived curriculum / hidden curriculum.
-source_book: 《课程：基础、原理和问题》 艾伦·奥恩斯坦、弗朗西斯·亨金斯
+source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
+source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第一章「课程领域」定义谱系；第六节表6-1「十二个关键概念」；表6-3「五个常见误用」；第十节表10-1「四问模板」
 tags: [definition, curriculum, stance, hidden-curriculum, concept-clarification]
 related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-
 
 # 定义谱系透镜：先定取向，再谈定义
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮原著核验以Pearson第七版 *Curriculum: Foundations, Principles, and Issues*（2016/2017）正式目录为章节参照；中文第五版《课程：基础、原理和问题》（江苏教育出版社，2013）为辅助版本，二者逐章对应关系尚未独立核对。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作作者逐字引文。解析文本中的“第X节”“表X”“M1—M4”“J1—J9”等内部编号不是原著章节或原著表号。
 
 > 「课程没有唯一正确定义，只有取向之别。」「课程既是计划，也是经验；只看一面，就会漏掉另一半。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著研究、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表号、模型编号和迁移案例不得冒充原著原表或原著实证案例。
 
 ### 案例 1：四种课程定义谱系（第一章）
 - **问题**：课程研究长期陷在"课程到底是什么"的名词争夺，无法积累共识。
@@ -92,13 +97,13 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-
 - 只需执行既定教案、走审批流程的场合。
 - 时间极紧、必须立刻给出单一操作指令时。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"课程"当"教材"，把改革简化为换课本。
 - 把"隐性课程"当"潜规则"，漏掉未明言的规范传递。
 - 把"范围"当"数量"，用多寡代替边界与取舍。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 并列四种定义却不裁决，容易被批评为相对主义、回避立场（第七节 J1 反诘）。
 - 定义谱系的四种划分来自课程领域，迁移到别的领域需重新构造谱系。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章定义谱系、表6-1、表6-3、表10-1 多处锚定）／V2 ✓（可外推到质量/公平/学习等多义词争议，书中未逐一明说）／V3 ✓（"定义无对错、只有取向之别"为反直觉判断，非共识常识）
-- **来源文件**：艾伦·奥恩斯坦《课程：基础、原理和问题》LY.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对Pearson第七版书目信息、作者及正式目录，确认当前章节锚点与目录主题基本对应；尚未取得可逐页复核的完整原著正文或LY.md，具体段落与页码待核）；V2 未独立测试（尚无真实课程设计输入、执行记录、实施反馈与复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Allan C. Ornstein & Francis P. Hunkins, *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017.
+- **中文版本**：《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译；中英文版次对应关系尚未逐章核验。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；表号、J编号、模型名称均按解析文本内部编号处理。
 - **蒸馏时间**：2026-12-18
