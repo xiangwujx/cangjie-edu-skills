@@ -7,7 +7,8 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2007, JRTE 40(1), pp.5–22; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."- "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2007, JRTE 40(1), pp.5–22; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
+  - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
 
 quality_checks:
   - "方法目标与学习产出类型明确"
