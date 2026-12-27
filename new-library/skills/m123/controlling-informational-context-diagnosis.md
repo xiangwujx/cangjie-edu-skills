@@ -2,7 +2,7 @@
 name: cangjie-m123-controlling-informational-context-diagnosis
 description: |
   奖励、评价、反馈或规则看似支持表现，却可能使参与者感到受控时使用。
-source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: Understanding Self-Motivation (1995)
+source_book: Edward L. Deci with Richard Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995; G. P. Putnam's Sons)
 source_chapter: Chapters 2, 4 and 10 — Rewards, motivation and autonomy
 source_pages: "Chapter-level anchor; exact pagination to be checked against full text"
 source_coverage: 1995_english_bibliographic_record_and_table_of_contents_plus_preview
@@ -47,7 +47,7 @@ related_skills: [cangjie-m123-autonomy-supportive-context-design, cangjie-m123-i
 
 ## B — 边界与误用风险
 
-控制性/信息性不是奖励物品的固定属性；情境、语言和参与者体验会改变其作用。
+控制性/信息性不是奖励物品的固定属性；情境、语言和参与者体验会改变其作用。提供能力信息可以支持胜任感，但不能据此直接推断参与者已产生内在动机；还要检查其自主体验。
 
 - 本Skill将理论转化为诊断流程，属于本库操作化。
 - 不把某一种奖励形式简单判为必然有害。
