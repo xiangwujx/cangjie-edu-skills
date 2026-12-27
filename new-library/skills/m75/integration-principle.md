@@ -2,8 +2,8 @@
 id: lengrand1970-integration-principle
 name: 终身教育制度整合审查
 skill_type: institutional-design
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
