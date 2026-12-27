@@ -51,3 +51,6 @@ iBook项目展示的目录截图显示Chapter 2包含“First Principles of Inst
 3. 示范中的注意聚焦指导及指导推论。
 
 目前只有目录和两个间断页面片段，不能判断其独立性；暂不新增正式Skill。
+
+
+4. 教学策略质量等级/Teaching and Learning Quality Scales：Merrill 2009年作者原始章节含“A Scale for Rating Instructional Strategies”，2012年Google Books索引也出现“Teaching and Learning Quality Scales”；须与E3课程诊断及复杂任务表现评价比较评价对象和指标，尚不计入正式Skill。
