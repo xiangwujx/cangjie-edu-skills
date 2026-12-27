@@ -969,3 +969,27 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m119-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m119-current-status-2026-12-27.md
 - 最终验收：sources/m119-final-acceptance-2026-12-27.md
+
+
+## m120 — 池谷裕二『パパは脳研究者 子どもを育てる脳科学』（2017）
+
+**当前状态：来源受限；9项Skill依据日文原著书目、出版社简介和年龄目录重建。** 原书记录作者女儿0–4岁成长，兼具个人育儿记录和脑科学科普；未取得连续可检索日文正文。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [developmental-context-reframing.md](skills/m120/developmental-context-reframing.md) | 发展情境重释 |
+| 2 | [individual-development-variation.md](skills/m120/individual-development-variation.md) | 发展差异校准 |
+| 3 | [month-by-month-development-observation.md](skills/m120/month-by-month-development-observation.md) | 月龄观察记录 |
+| 4 | [repetition-and-prediction-hypothesis.md](skills/m120/repetition-and-prediction-hypothesis.md) | 重复行为观察 |
+| 5 | [routine-consistency-not-three-times.md](skills/m120/routine-consistency-not-three-times.md) | 稳定例程设计 |
+| 6 | [specific-feedback-not-label-praise.md](skills/m120/specific-feedback-not-label-praise.md) | 具体反馈 |
+| 7 | [bounded-patience-and-boundaries.md](skills/m120/bounded-patience-and-boundaries.md) | 有边界的耐心 |
+| 8 | [neuroscience-claim-audit.md](skills/m120/neuroscience-claim-audit.md) | 育儿脑科学主张审查 |
+| 9 | [parenting-concern-response-coordinator.md](skills/m120/parenting-concern-response-coordinator.md) | 育儿困扰响应协调器 |
+
+- 来源审计：sources/m120-ikeya-parenting-neuroscience-source-audit-2026-12-27.md
+- 旧候选审计：sources/m120-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m120-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m120-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m120-current-status-2026-12-27.md
+- 阶段验收：sources/m120-final-acceptance-2026-12-27.md
