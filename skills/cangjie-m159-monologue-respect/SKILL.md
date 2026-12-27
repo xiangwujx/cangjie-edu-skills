@@ -3,7 +3,7 @@ name: cangjie-m159-monologue-respect
 description: |
   当你看到孩子或成人自言自语、大声思维、各说各话，本能想去制止、纠正"你怎么不跟别人说话"时，用这条尊重律判断该不该介入。语言信号：「不许自言自语」「别一个人嘟囔」「自言自语是不是有问题」「安静下来」。适用于幼儿教育、课堂纪律、自我学习出声思考、对"不许说话"纪律的反思；不适用于以规则秩序为硬约束或真正需要即时纠错的场合。英文触发：private speech / self-talk / monologue as thinking / don't stop self-talk / egocentric speech.
 source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923; revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
+source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
 source_chapter: 原著锚点：第1章儿童言语功能观察；第2章儿童自我中心思维；第4章儿童两种思维类型。自言自语作为自我调节工具的解释须与维果茨基后续理论区分。
 tags: [egocentric-speech, monologue, respect, self-talk, non-intervention]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop, cangjie-m159-decentering-drill]
