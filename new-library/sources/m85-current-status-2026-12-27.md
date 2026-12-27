@@ -26,9 +26,15 @@ source_coverage：bibliographic_and_partial_preview。1981年原书全文未读�
 - reversibility-test：对应第5章/1973论文及1979文本，保留并重写为规范性可逆性论证分析。
 - stage-diagnosis-lens：完整阶段诊断和评分协议主要属于其他原始研究/Essay Vol.2，迁移到m86候选，不在m85重复。
 
-## 验收结论
+## Skill创建进展（2026-12-27继续）
 
-m85已完成内部逻辑验收：2项新建Skill accepted。dilemma-interview和stage-diagnosis-lens迁移至m86；just-community迁移到后续实践来源；plus-one-dialogue转共享/外部来源；moral-critical-four降为共享工具。
+新增第1章Skill：`value-education-anti-indoctrination.md`，依据1971年原始论文《Indoctrination Versus Relativity in Value Education》连续文本及1981年卷集目录页码pp.6–28。核心区分为描述性价值差异与规范性价值相对主义；审查社会化、模糊价值口号、美德清单、价值澄清的边界。执行流程标记为本库操作化扩展。
+
+当前新库m85共3项Skill：`is-ought-normative-bridge-audit`、`justice-reversibility-principle-analysis`、`value-education-anti-indoctrination`。创建工作继续进行中，尚未完成全书方法单元扫描与最终交叉验收。
+
+## 原有两项Skill状态
+
+m85已完成内部逻辑验收：前两项Skill accepted。dilemma-interview和stage-diagnosis-lens迁移至m86；just-community迁移到后续实践来源；plus-one-dialogue转共享/外部来源；moral-critical-four降为共享工具。
 
 source_coverage：bibliographic_and_partial_preview。
 验收范围：internal_coherence_only。
