@@ -1164,3 +1164,28 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m127-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m127-current-status-2026-12-27.md
 - 阶段验收：sources/m127-final-acceptance-2026-12-27.md
+
+
+## m128 — Piero Ferrucci, *I bambini ci insegnano* (1997)
+
+**当前状态：provisional_source_limited。** 原著意大利语完整正文未取得；作者官方网站短篇节选和1999年书评可得。原题直译为“孩子教给我们”，本书中心视角是成人从亲子关系中学习和改变。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [adult-self-observation.md](skills/m128/adult-self-observation.md) | 成人自我观察 |
+| 2 | [parenthood-as-growth-opportunity.md](skills/m128/parenthood-as-growth-opportunity.md) | 将养育理解为成长机会 |
+| 3 | [truth-and-honesty-dialogue.md](skills/m128/truth-and-honesty-dialogue.md) | 真实与诚实的亲子对话 |
+| 4 | [trust-building-in-relationship.md](skills/m128/trust-building-in-relationship.md) | 亲子关系中的信任建立 |
+| 5 | [patience-in-child-development.md](skills/m128/patience-in-child-development.md) | 儿童发展中的耐心 |
+| 6 | [will-and-boundary-practice.md](skills/m128/will-and-boundary-practice.md) | 意愿与边界实践 |
+| 7 | [love-as-attentive-presence.md](skills/m128/love-as-attentive-presence.md) | 爱作为有回应的陪伴 |
+| 8 | [mutual-learning-reflection-archive.md](skills/m128/mutual-learning-reflection-archive.md) | 亲子共同学习档案 |
+| 9 | [family-dialogue-circle.md](skills/m128/family-dialogue-circle.md) | 家庭对话圈 |
+| 10 | [ferrucci-parenting-coordinator.md](skills/m128/ferrucci-parenting-coordinator.md) | 费鲁奇亲子关系协调器 |
+
+- 来源审计：sources/m128-ferrucci-i-bambini-ci-insegnano-source-audit-2026-12-27.md
+- 旧候选审计：sources/m128-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m128-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m128-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m128-current-status-2026-12-27.md
+- 阶段验收：sources/m128-final-acceptance-2026-12-27.md
