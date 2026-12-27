@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_identity_and_claim_boundary_only
 claim_status: book_context_plus_analyst_operationalization
 tags: [ikeya-yuji, child-development, neuroscience, parenting, evidence-check]
-related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-individual-development-variation, cangjie-m120-neuroscience-claim-audit]
+related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-month-by-month-development-observation, cangjie-m120-neuroscience-claim-audit]
 ---
 
 # 发展差异校准：用范围和持续观察替代单点比较
@@ -36,12 +36,12 @@ related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-indi
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确担心的具体能力。
-2. 2. 记录当前表现和变化趋势。
-3. 3. 对照权威发育里程碑范围，而非单一平均值。
-4. 4. 检查是否出现能力倒退或多个领域持续困难。
-5. 5. 有疑虑时咨询专业人员。
-6. 6. 避免用同龄比较替代个体观察。
+1. 明确担心的具体能力。
+2. 记录当前表现和变化趋势。
+3. 对照权威发育里程碑范围，而非单一平均值。
+4. 检查是否出现能力倒退或多个领域持续困难。
+5. 有疑虑时咨询专业人员。
+6. 避免用同龄比较替代个体观察。
 
 **完成标准：** 能区分观察事实、发展假设、证据强度、风险边界和回应方案。
 
