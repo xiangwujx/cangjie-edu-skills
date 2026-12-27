@@ -38,8 +38,12 @@ Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Id
 - Google Books提供1981年版书目、部分目录和snippet view；可见Part One目录和关键词，但无完整连续正文。
 - University College Cork馆藏记录提供完整10章目录、章节作者信息和页码。
 - Dandelon目录PDF提供完整目录和各章页码。
-- 第4章1971年原始论文的出版信息及DOI可确认；ScienceDirect提供书目和目录，但正文需购买/授权访问。
-- 第5章1973年论文的出版信息可确认；1981卷集与1973原始论文的具体文本差异仍需逐页核对。
+- 第1章1971年“Indoctrination Versus Relativity in Value Education”原始论文连续文本已取得并用于Skill蒸馏。
+- 第3章Kohlberg与Mayer 1972年“Development as the Aim of Education”原始论文正式出版者摘要和书目元数据已取得；连续全文尚未取得。
+- 第4章1971年“From Is to Ought”原始论文出版信息及DOI可确认；正文需购买/授权访问，1981年章节连续正文未取得。
+- 第5章1973年“Claim to Moral Adequacy”论文出版信息可确认；1981卷集与1973原始论文的具体文本差异仍需逐页核对。
+- 第7章Kohlberg与Elfenbein 1975年“Development of Moral Judgments Concerning Capital Punishment”原始合著论文正式出版者摘要和书目元数据已取得；连续全文尚未取得。
+- 第9章Kohlberg与Power 1981年Zygon论文正式出版者元数据已取得；全文页面显示暂不可用。
 - 本轮未读取1981年全书连续正文；source_coverage为bibliographic_and_partial_preview。
 
 ## 旧Skill风险
@@ -59,4 +63,4 @@ Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Id
 - 1971年“From Is to Ought”原始出版：https://www.sciencedirect.com/book/9780124986404/cognitive-development-and-epistemology
 - 1973年“Claim to Moral Adequacy”原始论文DOI：https://doi.org/10.2307/2025030
 
-source_coverage：bibliographic_and_partial_preview。
+source_coverage：bibliographic_and_partial_preview_with_selected_original_articles。
