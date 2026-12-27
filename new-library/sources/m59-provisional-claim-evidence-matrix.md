@@ -215,3 +215,19 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 **解释限制：**Table 6中的parts-of具体表征“部件相对于整体的位置”不自动等于Table 7中的Show/Do教学事件。信息/表征分类与教学事件配置是两个层次。整体任务Do仍可能整合parts-of等必要成分，但不能将其误写为parts-of自身有独立Do策略。
 
 **整体任务成分分析另为一轴：**共同步骤→产物/活动→定义属性→排序属性→生成产物的子步骤→示范情境→信息资源（Merrill 2009, Figure 1, journal pp.26）。它不是五类学习结果分类的同义词。
+
+
+
+## 15项候选Skill职责矩阵（方法对象层）
+
+职责边界按六个不同决策层组织：
+1. **宏观设计架构**：Pebble-in-the-Pond。
+2. **整体任务定义与规格**：problem-centered whole task design。
+3. **任务序列与复杂度递进**：task progression complexity design。
+4. **任务成分识别与分类**：component knowledge/skill analysis。
+5. **教学序列编排**：problem-centered component-in-context sequence。
+6. **成分层互动事件选择与实施质量**：Tell—Show—Ask—Do、demonstration、application、multimedia、structure、activation。
+7. **学习整合和同伴活动**：integration/transfer与structured peer interaction。
+8. **评价对象分层**：E3课程产品审查、学习者复杂任务表现评价分开。
+
+当前复核未发现完全重复、必须合并的候选；相邻Skill间存在输入输出依赖，但其决策对象不同。具体职责边界见候选质量审计文档“三十三”。
