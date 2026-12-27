@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_text_claim_check_and_internal_logic
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wiggins, mctighe, understanding-by-design, backward-design, curriculum-design]
-related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-essential-question-design]
+related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-essential-question-design, cangjie-m119-understanding-as-transfer]
 ---
 
 # 大概念与内容优先级：用三层嵌套圈筛选课程内容
@@ -36,11 +36,11 @@ related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-ide
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 列出所有候选内容和技能。
-2. 2. 找出学科核心且具有解释力、迁移力的大概念。
-3. 3. 确定学生必须掌握并能运用的知识技能。
-4. 4. 将背景性内容放入“值得熟悉”层。
-5. 5. 检查内圈是否真正体现学科核心，而非只是大主题或基础术语。
+1. 列出所有候选内容和技能。
+2. 找出学科核心且具有解释力、迁移力的大概念。
+3. 确定学生必须掌握并能运用的知识技能。
+4. 将背景性内容放入“值得熟悉”层。
+5. 检查内圈是否真正体现学科核心，而非只是大主题或基础术语。
 
 **完成标准：** 能指出目标、证据、学习计划或评价质量的依据，并说明设计如何支持理解和迁移。
 
