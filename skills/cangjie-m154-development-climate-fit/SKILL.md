@@ -2,7 +2,8 @@
 name: cangjie-m154-development-climate-fit
 description: |
   当同样的教学行为对不同学生效果迥异、课堂气氛影响学习，或你想诊断"是不是场域不对"时使用。语言信号：「同一招对不同人效果不同」「课堂气氛」「学生发展到哪个阶段」「文化差异」「氛围不对」。适用于差异化教学、课堂气氛经营、跨文化/多元辅导、判断教学行为的适配性；不适用于把结构性不公平简单归因为个体差异的场合（须警惕个体化）。英文触发：developmental level / classroom climate / social emotional climate / cultural position / differential teaching。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第六章（原理六）；第二节原理六分条；第六节具名对手（社会文化批评）；第七节模型对读与核心概念表；第五节论点
 tags: [developmental-level, classroom-climate, social-emotional, cultural-position, differentiation]
 related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 # 发展×气氛适配：同一行为，对不同学生意义不同
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「学生的发展水平与课程的社会、情感、智力气氛相互作用，共同影响学习：同一教学行为对不同发展水平、不同文化位置的学生意义不同。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1：社会文化批评对原理六的追问（第六节具名对手）
 - **问题**：教师把"气氛"与"发展水平"当作可调节的教学变量。
@@ -94,13 +99,13 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 - 高度情感化或关系性危机中——先联结后诊断。
 - 只需统一传达、无差异化空间的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 一套教法包打天下——忽略同一行为对不同学生的意义差异。
 - 把气氛与水平当作教师单方可调的变量——忽略课堂文化由师生共同生成。
 - 心理学化处理把结构问题个体化——这是本书未展开的裂缝。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 默认美国精英大学情境，大班、资源匮乏、文化多元场景覆盖薄（第六节前提审计）。
 - 案例以研究型大学为原型，向中小学与资源匮乏环境转译需读者自行完成。
@@ -121,6 +126,8 @@ related_skills: [cangjie-m154-motivation-three-plug, cangjie-m154-prior-knowledg
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第六章、第二节原理六、第六节社会文化批评、第五节论点、第七节迁移模型表多处佐证）／V2 ✓（可外推到团队管理、跨文化辅导、多元辅导等书中未逐一展开的场景）／V3 ✓（"同一行为对不同学生意义不同""结构问题被个体化"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
