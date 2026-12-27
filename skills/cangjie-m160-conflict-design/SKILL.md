@@ -2,7 +2,7 @@
 name: cangjie-m160-conflict-design
 description: |
   当你想让别人（或自己）真正理解一个概念、改变一个错误观念，而"讲清楚、多重复"都无效时，用受控的认知冲突制造不平衡再重建。语言信号：「讲了还是不懂」「记住了但不会用」「怎么让他真正明白」「直接告诉没用」。适用于概念教学、纠错、科普、培训、说服；不适用于纯技能流程训练或对方承载力不足、会引发系统失衡的场合。英文触发：cognitive conflict / controlled disequilibrium / conservation task / counter-example / misconception repair.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座（1968年10月）关于知识形成、认知活动与结构协调的论述；守恒实验为Piaget更广泛发展心理学研究中的例证，不能仅凭本书书目将所有实验细节归入本讲座。解析文本4.1、4.4等编号为内部锚点。
 tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
 related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
