@@ -2,7 +2,7 @@
 name: cangjie-m160-genetic-audit
 description: |
   当你评估一个信念/概念/判断"靠不靠谱"、想追问它的来源而非只问它对不对时使用。语言信号：「这到底怎么来的」「你怎么知道的」「这个结论可靠吗」「怎么形成的」。适用于知识管理、自我认知审计、团队判断审查、概念溯源；不适用于需要即时行动或来源无关紧要的场合。英文触发：genetic epistemology / genetic audit / how did this arise / origin tracing / construct vs given.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座对发生认识论研究对象、方法及科学知识形成的整体阐述。个人知识来源审计是本Skill的现代迁移，不是原著规定的审计程序。
 tags: [genetic, origin-tracing, epistemology, belief-audit, construction]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesis-loop, cangjie-m160-equilibration-engine, cangjie-m160-convergence-decision]
