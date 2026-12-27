@@ -622,3 +622,31 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 当前状态：`sources/m104-current-status-2026-12-27.md`
 - 最终验收：`sources/m104-final-acceptance-2026-12-27.md`
 
+
+
+## m106 — Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel, *Make It Stick: The Science of Successful Learning* (2014)
+
+**当前状态：内部逻辑验收完成（来源受限）。** 新库建立13项Skill，全部通过内部逻辑、职责边界和交接审查；全部保持provisional_source_limited。已核出版社书目、完整目录、章节页码和作者合作资源逐章摘要；未取得第1–8章连续正文，不宣称全书原文蒸馏完成。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | retrieval-practice.md | 检索练习 | provisional_source_limited |
+| 2 | spacing-practice.md | 间隔练习 | provisional_source_limited |
+| 3 | interleaving-practice.md | 穿插练习 | provisional_source_limited |
+| 4 | varied-practice.md | 变式练习 | provisional_source_limited |
+| 5 | desirable-difficulties.md | 合意困难校准 | provisional_source_limited |
+| 6 | elaboration.md | 细化学习 | provisional_source_limited |
+| 7 | generation-before-instruction.md | 先生成再学习 | provisional_source_limited |
+| 8 | fluency-calibration.md | 流畅性与掌握判断校准 | provisional_source_limited |
+| 9 | learning-style-claim-audit.md | 学习风格匹配主张审查 | provisional_source_limited |
+| 10 | ability-development-audit.md | 能力发展审查 | provisional_source_limited |
+| 11 | reflection-practice.md | 反思练习 | provisional_source_limited |
+| 12 | mnemonic-cue-design.md | 助记线索设计 | provisional_source_limited |
+| 13 | science-learning-loop.md | 跨章节学习策略协调器（本库综合） | provisional_source_limited |
+
+- 来源审计：sources/m106-make-it-stick-source-audit-2026-12-27.md
+- 旧候选审计：sources/m106-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m106-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m106-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m106-current-status-2026-12-27.md
+- 最终验收：sources/m106-final-acceptance-2026-12-27.md
