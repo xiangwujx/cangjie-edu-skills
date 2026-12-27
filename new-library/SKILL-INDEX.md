@@ -338,3 +338,13 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 旧候选审计：`sources/m86-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m86-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m86-final-acceptance-2026-12-27.md`
+
+
+## m87 — Karl Jaspers, *Was ist Erziehung? Ein Lesebuch* (1977)
+
+Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill依据Jaspers《Die Idee der Universität》（1923）原文通过内部逻辑验收：education-type-analysis、socratic-maieutic-dialogue、authority-freedom-analysis。Bildung部分待原文映射。
+
+- 来源审计：`sources/m87-jaspers-was-ist-erziehung-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m87-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m87-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m87-final-acceptance-2026-12-27.md`
