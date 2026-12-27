@@ -1,5 +1,5 @@
 ---
-name: m116-content-organization-principles
+name: cangjie-m116-content-organization-principles
 description: 审查课程内容的组织原则、结构关系、顺序与课程类型。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
