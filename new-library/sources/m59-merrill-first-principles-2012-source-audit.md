@@ -1755,3 +1755,14 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 此章节是Merrill本人2009年独立文本，能作为作者理论发展和候选方法逻辑的交叉依据；不能视为2012年图书章节，也不能填入2012年source_chapters。2012年第6章、13章、15章、18章正文缺口仍然存在。
 
 检索入口：Google Books目标书 https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C；Merrill 2009章节全文 https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf。
+
+
+## TALQ研究原文再核验及评价对象边界（2026-12-27）
+
+重新读取Frick, Chadha, Watson & Zlatkovska (2010), “Improving course evaluations to improve instruction and complex learning in higher education,” *Educational Technology Research and Development*, 58, 115–136, DOI 10.1007/s11423-009-9131-z。论文样本为一所美国中西部大学12门课程的464名学生、8名教师；学生填写40项TALQ问卷，项目随机混排，包含五项First Principles、Academic Learning Time (ALT)、学习进步、满意度和课程/教师总体质量；课程结束约一个月后，教师依据课堂表现、作业、项目、考试、论文等独立评价学生对课程目标的掌握程度。该教师掌握评价不是TALQ问卷本身的一部分。
+
+论文报告：当学生同时认为课程实施了First Principles且自身经历了较高ALT时，教师独立评价为高掌握的可能性约为既无First Principles亦无ALT情形的5倍；低掌握可能性约低26倍。研究使用观察性问卷、相关分析、APT及模型分析，不能据此作因果推断，也不能证明单独实施First Principles就产生该效果。研究对象是课程教学质量与学生掌握之间的关联。
+
+**评价对象边界：**必须区分（1）学习者对课程目标的掌握/学习表现评价；（2）学生对课程教学质量的TALQ体验评价；（3）教师/设计者在设计阶段对功能原型的形成性评价与修订；（4）现有课程的E3诊断。第18章标题“Design Assessment and Evaluation”及Google Books索引词“Teaching and Learning Quality Scales”尚不足以确定该章具体讨论了哪些评价对象、量表或程序；不能把Frick等人的TALQ直接当作第18章的原文方法，也不能与第10章现有课程诊断、或第12/17章原型形成性评价合并。
+
+来源：Frick et al. (2010)期刊正式论文PDF https://tedfrick.me/siggs/etrd/ETRD2010ImprovingCourseEvaluations.pdf；本轮核验其摘要、研究问题、方法、量表构成、样本与结果部分。
