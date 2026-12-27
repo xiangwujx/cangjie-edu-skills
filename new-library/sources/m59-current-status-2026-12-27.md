@@ -829,3 +829,16 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 本轮也对照读取了GitHub中component-knowledge-skill-analysis、tell-show-ask-do-instructional-interactions、e3-course-critique-audit三项候选：现有核心映射与2009作者论文基本一致；特别要保留Table 6与Table 7的parts-of差异，不能把部件位置的portrayal自动推导为独立Show/Do；整体任务拆解轴与五类成分分类轴必须分开。未发现需要立即新增Skill的证据。
 
 2014书评与2009作者论文相互支持第3—6章高层职责，但两者都不能替代2012目标书第3—6章正文。第6章整题问题解决事件处方及结构框架支持下的教练式应用顺序仍缺目标书直接证据。2012原著直接覆盖率不变；15项候选全部draft。下一步继续留在m59，追查目标书正文及作者配套资料。
+
+
+## 2026-12-27续审：第2章p.39教学策略层级证据复核
+
+重新读取USU公开的iBook项目PDF，逐行核验目标书印刷p.39的作者内容片段。该页明确：Level 0为information-only；在Level 0基础上增加适当示范可提升学习；Level 2是在information plus demonstration上增加application；回忆刚讲过的信息或仅做记忆性选择题不等于应用；应用要求学习者使用技能完成具体问题。该页还提供Guidance与Multimedia的部分说明。第2章目录导航可见2.4策略层级、2.5复杂问题解决评价、2.6急救示范课程等节名。
+
+据此修订 `new-library/skills/m59/e3-course-critique-audit.md`，把来源章节映射改为[1,2]并增加p.39的精确证据限制；未把该页当作完整第2章。第2章p.50急救开场情境仍只作为激活原则的间断案例片段。第2.5和2.6正文仍未取得。
+
+本轮GitHub写回：
+- E3候选修订提交：dada4bbd5e151bc7c42d5bbb3ac73d9243c37540
+- 原著来源审计补充提交：a69c65af095cd312796fcd38fdcf04bbf46ab86f
+
+直接覆盖范围不变：第1章完整摘录；第2章p.39、p.50两个间断片段；第3–22章连续正文未取得。15项候选仍全部draft，m59不验收、不进入m60。
