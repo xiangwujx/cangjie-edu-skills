@@ -26,8 +26,10 @@ source_coverage：partial_text。两卷法语全文可得；本轮已核验核�
 - socialization-lens：“方法化社会化”定义主要来自Durkheim其他论文/《Éducation et sociologie》，迁移到对应作品，不归m90。
 - teleology-four-critiques：四路批判来自后世理论家，降为全库共享历史叙事审计工具。
 
-## 下一步
+## 验收结论
 
-1. 以Durkheim原文重建历史社会学教育分析、教育制度比较、教师教育学文化和课程对象整合。
-2. 明确Halbwachs导言与Durkheim课程正文的作者归属。
-3. 完成交叉审计与内部逻辑验收。
+m90已完成内部逻辑验收：5项Skill accepted。已区分Durkheim课程正文与Halbwachs导言，纠正耶稣会/大学的两极误读，并迁移socialization-lens至对应作品。
+
+source_coverage：partial_text（两卷全文可得，核心章节已核）。
+验收范围：internal_coherence_only。
+最终报告：m90-final-acceptance-2026-12-27.md。
