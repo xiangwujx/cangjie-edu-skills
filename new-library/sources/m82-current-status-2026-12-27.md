@@ -34,3 +34,5 @@ source_coverage：bibliographic_and_partial_text。已读取1978年编辑序；�
 m82六项Skill通过内部逻辑验收，source_coverage为bibliographic_and_partial_text。1978年编辑版第1–4章的原始文本身份仍有争议；本轮不以其作为accepted Skill的唯一来源。
 
 重大补充：第1–4章的1930年“Tool and Symbol”源稿可能为Vygotsky与Luria共同稿；1984年俄文版本存在英文回译争议，不能作为可靠的原始俄文底本。
+
+最终验收报告：m82-final-acceptance-2026-12-27.md。六项Skill accepted；验收范围internal_coherence_only。
