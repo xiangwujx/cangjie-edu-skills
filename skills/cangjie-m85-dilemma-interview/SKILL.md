@@ -2,8 +2,8 @@
 name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
-source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 本书卷一目录未列出“两难访谈方法”专章；理论背景须结合 Kohlberg 的道德判断研究、后续访谈与评分手册核验。
+source_book: Anne Colby & Lawrence Kohlberg, The Measurement of Moral Judgment, Vol. I: Theoretical Foundations and Research Validation; Vol. II: Standard Issue Scoring Manual (1987)
+source_chapter: Vol. I 理论基础与研究验证；Vol. II 标准议题评分手册。m85《道德教育的哲学》卷一仅提供哲学背景，不是本访谈工具的完整方法来源。
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue, cangjie-m85-reversibility-test]
 ---
@@ -74,14 +74,14 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue
 
 1. **构造义务冲突**：写一个"两种正当义务相撞"的两难，避免善恶脸谱化。
    - 完成标准：故事里没有一个明显的"坏人"。
-2. **三句追问**：依次问"该不该""为什么""理由反过来/换你你同意吗"。
-   - 完成标准：拿到可复述的理由，而非只有结论。
-3. **结构归类**：把每条理由归入怕罚/交换/关系/秩序/契约/原则某类。
-   - 完成标准：能区分"同答异理"的两种理由。
-4. **取主导结构**：跨情境有多条理由时，取反复出现的主导结构。
-   - 完成标准：给出一个（内部使用的）结构判断。
-   - 判停条件：若理由混乱无法归类，标"混合"而非强行定级。
-5. **守边界**：说明两难判断不等于日常行为，结果不用于人格评价。
+2. **确认理解并提出判断问题**：确认受访者理解故事，再提出规范性问题（例如“主角应该怎么做”），避免只收集事实描述。
+   - 完成标准：受访者理解两难，给出明确的规范判断。
+3. **深入追问理由**：围绕其判断追问理由、概念含义与相关议题；立场互换可作为补充追问，不是每次访谈都必须使用的固定句式。
+   - 完成标准：取得足够具体、可分析的理由材料。
+4. **初步分析理由结构**：可用六阶段理论理解理由差异，但六个简化标签只用于教学性初筛，不等于标准评分。
+   - 完成标准：区分答案内容与论证理由，不因选择“该偷”或“不该偷”直接定阶段。
+5. **正式评分与守边界**：需要正式阶段分数时，使用标准化访谈、转录材料和评分手册，由受训评分者依规则编码；不得用本简化流程替代。
+   - 完成标准：未接受评分训练时，只报告理由特征，不报告正式阶段分数。
    - 完成标准：明确生态效度与标签化两条边界。
 
 ---
@@ -121,5 +121,5 @@ related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue
 
 - **来源验收**：部分通过。两难故事与理由结构分析有柯尔伯格研究传统支持；本书卷一的具体章节依据未建立。
 - **方法归属**：三句追问、五步访谈流程为蒸馏者操作化，不作为作者原文程序。
-- **待核项目**：访谈提问、评分维度及评分者训练须以原始研究和标准评分手册核验。
+- **来源核验**：Colby & Kohlberg 1987 两卷书目、用途与标准评分手册已核实；逐项执行仍须使用手册全文。
 - **蒸馏时间**：2026-12-18；本次来源整改：2026-12-27
