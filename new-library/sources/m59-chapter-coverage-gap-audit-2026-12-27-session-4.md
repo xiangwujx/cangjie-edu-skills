@@ -44,3 +44,14 @@ The 2009 paper's Figure 2 describes a problem/task-centered sequence: show a new
 ## 4. Status
 
 All 15 candidates remain draft. This is a coverage-gap finding, not an instruction to expand the candidate count immediately. m59 remains open; do not proceed to m60.
+
+
+## 2026-12-27续审：作者提供的第2章概念图进一步确认层级缺口
+
+Utah State University iBook项目PDF第6页展示由Merrill提供内容的目标书第2章概念图。图示关系为：
+- Content + Interaction → Instructional Strategies
+- Instructional Strategies → Problem Solving Strategies
+- Problem Solving Strategies → Problem-Centered Strategy
+- Peer Interaction、Structural Frameworks、Media Implementation作为增强项连接到问题解决策略层；Course Critique Checklist另列。
+
+该图直接支持Chapter 5和Chapter 6属于两个不同的策略层级：前者组合内容与互动形成教学策略，后者把教学策略整合为问题解决策略；Chapter 7再进入问题中心策略。图示是结构证据，不是第5、6章的操作程序证据。当前15项候选中尚无候选能以2012年正文证明完整承担这两个章节的程序职责，因此缺口继续保留，不以图示自行补写方法，也不急于增加Skill。
