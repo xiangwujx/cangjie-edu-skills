@@ -16,6 +16,7 @@
 5. `political-ideology-moral-development-analysis.md` — 政治意识形态与道德发展结构分析（第6章候选；依据作者1984年回顾和书目/二手证据，尚缺章节连续正文，状态 provisional_source_limited）。
 6. `public-school-justice-education-boundary-analysis.md` — 公立学校正义教育的权利与制度边界分析（第8章候选；依据作者1984年回顾及1966/1967年书目证据，尚缺连续正文，状态 provisional_source_limited）。
 7. `religious-thinking-beyond-justice-analysis.md` — 道德发展与宗教思考的边界分析（第9章候选；Kohlberg与Clark Power合著，依据作者1984年回顾和Zygon正式出版元数据，尚缺连续正文，状态 provisional_source_limited）。
+8. `tragedy-justice-limits-analysis.md` — 悲剧经验与正义理论边界分析（第10章候选；依据作者1984年回顾和书目证据，尚缺连续正文，状态 provisional_source_limited）。
 
 ## 旧版七项处理
 
@@ -27,7 +28,7 @@
 
 ## 当前创建状态
 
-m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8章已建立1项来源受限候选；第9章已建立1项合著来源受限候选；第10章继续按原始论文和可得正文判断是否存在独立可迁移的方法单元。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
+m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8章已建立1项来源受限候选；第9章已建立1项合著来源受限候选；第10章已建立1项来源受限候选，尚未原著内容级验收。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
 
 ## 来源限制
 
@@ -48,3 +49,5 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 - 第8章候选Skill证据：`../../sources/m85-chapter8-public-school-justice-skill-evidence-2026-12-27.md`
 
 - 第9章候选Skill证据：`../../sources/m85-chapter9-religious-thinking-skill-evidence-2026-12-27.md`
+
+- 第10章候选Skill证据：`../../sources/m85-chapter10-tragedy-skill-evidence-2026-12-27.md`
