@@ -3,9 +3,11 @@ name: cangjie-m116-curriculum-futures-inquiry
 description: 从社会变化与未来挑战出发，分析课程研究问题及课程变革方向。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
-source_edition: 1996初版；2020第二版
+source_edition: 1996年初版（页码锚点）；2020年第二版（目录交叉核验，正文页码未核）
 source_chapter: 第四编第十三章
 source_chapter_status: 目录核验；未来挑战与研究议题的具体论证待逐段核验
+source_page_anchor_1996: "第十三章p.313；第一至三节p.313、323、328"
+source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: outline-grounded-provisional
 related_skills: [cangjie-m116-curriculum-issues-analysis, cangjie-m116-curriculum-theory-construction, cangjie-m116-course-analysis-five-step]
 ---
