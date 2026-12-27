@@ -186,3 +186,11 @@ Wiley配套站确认第20章“Indirect Support”和第21章“Direct Research 
 ## 15. Merrill 2006复杂任务评价原始章节全文核验
 
 本轮从Merrill作者官网出版物目录打开2006年作者托管PDF，核验正式出版章节pp.265–281。印刷pp.3–7（作者PDF页码）明确支持复杂任务整体表现评价及三种分级程序：任务递进、逐步增加教练量、单一嵌套任务阶段；作者要求通过经验试测确认分级有效。印刷pp.8–16讨论另一尺度——教学策略Level 0–3及其假设性增益关系。两种尺度必须分离。2012年目标书第2章§2.5只有目录标题，正文未取得；候选Skill仍保持source_chapters为空，不冒称覆盖。
+
+
+
+## 16. 第3–6章交叉证据路线登记
+
+2012年目录确认第3章Instructional Content（p.47）、第4章Instructional Interaction（p.69）、第5章Instructional Strategies（p.87）、第6章Instructional Strategies for Problem Solving（p.121）；四章连续正文均未取得。
+
+可用作者其他年份原始文本作交叉核验：2009年E3论文pp.4–5的互动事件摘要、pp.5–8的示范/应用质量量规、pp.9–11的五类成分知识和Tell/Show/Ask/Do策略；Merrill 2007b任务中心论文与2006复杂任务研究可核验任务中心和复杂任务部分。上述材料不能代替2012年章节。相关候选的source_chapters暂保持空值，待目标书正文核验后再填。
