@@ -2,7 +2,8 @@
 name: cangjie-m153-dual-mode-switch
 description: |
   当你死磕一个问题越想越僵、卡壳半天没有进展，或想让创意与顿悟自然浮现时使用。语言信号：「想不出来怎么办」「卡住了」「越想越死」「先放一放」「睡一觉再说」「散步时突然有灵感」。适用于解题、写作、设计、调试代码等需要创造性突破的场合；不适用于需要连续深耕的机械性执行任务，也不把发散当成摸鱼的借口。英文触发：focused vs diffuse mode / incubate / take a break / aha moment / default mode network。
-source_book: 《学习之道》 芭芭拉·奥克利
+source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
+source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第3章「学习即创造」；1.2立论一（双模式论）；4.2「专注模式与发散模式」；七.1论点二；2.4爱迪生钢珠案例
 tags: [focused-mode, diffuse-mode, incubation, insight, creativity]
 related_skills: [cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangjie-m153-procrastination-four-buttons, cangjie-m153-illusion-of-competence]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangji
 
 # 双模式切换：卡壳是切换信号，不是能力判决
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
 > 「专注模式与发散模式互相抑制，创造力诞生于两者的切换处。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangji
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**作者的个人经历、原著举例、相关研究与本Skill构造的练习示例必须分别标明。方法归纳、流行学习技巧与原著的具体论证不能混写；若案例来自解析文本而非原著，须明确标出。
 
 ### 案例 1：爱迪生的钢珠打盹法（第3章／2.4）
 - **问题**：创造性难题在清醒的专注中久攻不下。
@@ -93,13 +98,13 @@ related_skills: [cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangji
 - 需要连续机械执行的流程性工作（如批量数据录入）。
 - 严格限时、不容许停顿的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"发散"当摸鱼——没有专注期深度植入，发散无从加工。
 - 卡壳就切换到手机刷短视频——看似放松，实则消耗默认模式网络的整合资源（时代边界补充）。
 - 只发散不回专注——灵感闪现后不验证，顿悟停留在空中楼阁。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - "切换产生顿悟"的因果链书中主要靠轶事（爱迪生钢珠）支撑，机制描述强于机制证据。
 - 成书于2014年，未预见智能手机与算法流成为最大的"发散模式劫持者"。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangji
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第3章、1.2立论一、4.2、七.1论点二、2.4爱迪生案例多处佐证）／V2 ✓（可外推到写作、设计、编程调试等书中未逐一展开的创造性场景）／V3 ✓（"卡壳是切换信号而非加码信号""太勤奋也是病"为反直觉判据）
-- **来源文件**：芭芭拉·奥克利《学习之道》.md
+- **验收状态**：V1 部分核对（已核对2014年英文原著书目信息、2016年中文译本目录及可查原著节选；当前尚未取得可逐页复核的完整英文原著/LY.md，具体引文与页码仍待核）；V2 未独立测试（尚无真实学习任务输入、执行记录和延迟测验）；V3 未系统检验（尚未完成反例、个体差异与失效条件测试）。
+- **原著底本**：Barbara A. Oakley, *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*, Tarcher/Penguin, 2014.
+- **中文版本**：《学习之道》，机械工业出版社，2016，教育无边界字幕组译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；中文译本章节与原著英文版的逐页对应仍待核。
 - **蒸馏时间**：2026-12-18
