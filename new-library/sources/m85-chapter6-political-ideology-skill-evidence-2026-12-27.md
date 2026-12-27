@@ -45,3 +45,14 @@ source_coverage：author_preface_summary_plus_bibliographic_and_secondary_eviden
 - 1977/1981版本关系及1981页码的参考文献佐证：https://www.cambridge.org/core/journals/world-politics/article/abs/moral-development-and-political-change/421932257EFCDA5F2982418993EE57D8
 - 1980年版本书目：https://philpapers.org/s/Lawrence%20Kohlberg
 
+
+
+## 1977年首次发表信息复核
+
+本轮再次核对 *World Politics* 学术论文脚注，明确记载Kohlberg该文1981年版本（pp.231–242）“First published in Proceedings of the Annenberg Conference on the Future of the West”（Los Angeles: University of Southern California, Center for the Study of the American Experience, 1977）。这比仅凭1984年作者回顾推定写作年份更强，确认1977年会议论文集是应优先寻找的先行文本来源。
+
+但当前仍未取得该会议论文集或1980年 *Moral Development and Politics* 中该文的连续正文。书目关系已明确，正文论证结构仍不可据二手材料验收。1981年章节及先行文本均保持未完成原著内容级核验。
+
+来源：
+- *World Politics*, “Moral Development and Political Change”，脚注20：https://www.cambridge.org/core/journals/world-politics/article/abs/moral-development-and-political-change/421932257EFCDA5F2982418993EE57D8
+- PhilPapers书目记录（1980年收录版本）：https://philpapers.org/s/Lawrence%20Kohlberg
