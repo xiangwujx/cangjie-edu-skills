@@ -1,0 +1,109 @@
+# m59 当前状态与续接基准（2026-12-27）
+
+## 1. 当前结论
+
+目标书：M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, Pfeiffer / John Wiley & Sons, 2012，第一版。
+
+**状态：进行中，禁止计入完成书数。**
+
+本文件是后续对话的权威续接摘要。若本文件与旧审计记录中的历史数字或阶段性判断冲突，以本文件的“当前状态”为准；旧记录保留审计轨迹，不作为当前进度依据。
+
+## 2. 2012年目标书原文覆盖
+
+| 章节 | 起始页 | 当前原文状态 |
+|---:|---:|---|
+| 1 What Are the Problems with Instruction? | 5 | Wiley公开摘录完整可读，已逐段核验pp.5–18 |
+| 2 First Principles of Instruction | 19 | 仅取得作者提供iBook项目的p.39、p.50两个间断片段；连续正文未取得 |
+| 3 Instructional Content | 47 | 未取得正文 |
+| 4 Instructional Interaction | 69 | 未取得正文 |
+| 5 Instructional Strategies | 87 | 未取得正文 |
+| 6 Instructional Strategies for Problem Solving | 121 | 未取得正文 |
+| 7 Problem-Centered Instructional Strategy | 149 | 未取得正文 |
+| 8 Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction | 171 | 未取得正文 |
+| 9 Multimedia Implementation of Instructional Strategies | 191 | 未取得正文 |
+| 10 Critiquing Instructional Strategies in Existing Instruction | 219 | 未取得正文 |
+| 11 A Pebble-in-the-Pond Model for Instructional Design | 249 | 未取得正文 |
+| 12 Designing Functional Prototypes | 273 | 未取得正文 |
+| 13 Design a Problem Prototype | 299 | 未取得正文 |
+| 14 Design a Problem Progression | 315 | 未取得正文 |
+| 15 Design Strategies for Component Skills | 325 | 未取得正文 |
+| 16 Design Structural Framework and Peer-interaction Strategy Enhancements | 339 | 未取得正文 |
+| 17 Finalize the Functional Prototype | 353 | 未取得正文 |
+| 18 Design Assessment and Evaluation | 369 | 未取得正文 |
+| 19 The Pebble-in-the-Pond Instructional Design Checklist | 381 | 未取得正文 |
+| 20 Indirect Support for First Principles of Instruction | 395 | 未取得正文 |
+| 21 Direct Research Support for First Principles of Instruction | 417 | 未取得正文 |
+| 22 First Principles of Instruction and the Future | 437 | 未取得正文 |
+
+目录层已核验22章标题和起始页；目录覆盖不等于正文覆盖。第2章两个页面不能代表完整章节，第3–22章目前均未取得目标书正文。
+
+## 3. 当前15项候选Skill
+
+全部位于 `new-library/skills/m59/`，状态均为 `draft`：
+
+1. `application-feedback-coaching-fade.md`
+2. `complex-task-performance-scaling-assessment.md`
+3. `component-knowledge-skill-analysis.md`
+4. `demonstration-outcome-alignment.md`
+5. `e3-course-critique-audit.md`
+6. `integration-transfer-public-performance.md`
+7. `multimedia-instructional-fit.md`
+8. `pebble-in-pond-content-first-design.md`
+9. `prior-experience-activation.md`
+10. `problem-centered-component-in-context-sequence.md`
+11. `problem-centered-whole-task-design.md`
+12. `structural-framework-design.md`
+13. `structured-peer-interaction.md`
+14. `task-progression-complexity-design.md`
+15. `tell-show-ask-do-instructional-interactions.md`
+
+目录、`SKILL-INDEX.md`和阶段性证据矩阵目前均为15项。已完成结构检查；这只证明文件结构完整，不代表原著方法已穷尽或Skill已定稿。
+
+## 4. 三项待核验方法方向（不计入15项）
+
+1. **Merrill教学策略Level 0–3及适用条件**：2009年作者章节已有假设性描述，仍需取得2006年 *Levels of Instructional Strategy* 原文，并核对2012年第2、5、6章。需与E3课程审查和复杂任务表现评价区分。
+2. **复杂问题解决表现评价**：核对2012年第2章相关评价程序是否超出现有2006年复杂任务表现分级Skill，避免重复或漏项。
+3. **示范中的注意聚焦指导及guidance corollary**：核验其是否构成独立方法，还是示范/结构框架Skill的子程序。
+
+Frick等人2010年的TALQ（Teaching and Learning Quality）是外部学生课程评价问卷，不是Merrill原创Skill；仅作为第20–21章可能引用的研究证据和测量工具核查，不计入候选数量。
+
+## 5. 已取得的作者原始交叉文本
+
+这些材料有助于确认Merrill理论的演变和细化，但**不能替代2012年目标书正文**：
+
+- Merrill 2002, *First Principles of Instruction*, ETR&D 50(3), pp.43–59。
+- Merrill 2002, *A Pebble-in-the-Pond Model for Instructional Design*, Performance Improvement 41(7), pp.39–44。
+- Merrill 2006, *Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies*, pp.265–281。
+- Merrill 2007a, *First Principles of Instruction: A Synthesis*, pp.62–71。
+- Merrill 2007b, *A Task-Centered Instructional Strategy*, JRTE 40(1), pp.33–50。
+- Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-Centered Instructional Strategy*, Distance Education 29(2), pp.199–207。
+- Merrill 2009, *First Principles of Instruction*, in *Instructional Design Theories and Models*, Vol. III, official pp.41–56。
+- Merrill 2009, *Finding e3 Instruction*, Educational Technology 49(3), pp.15–26。
+- Frick et al. 2010, *Theory-Based Evaluation of Instruction*, pp.57–78（外部研究工具TALQ）。
+
+本轮已据Merrill 2002 Pebble原文区分界面设计、教学材料制作与功能原型；据2009 E3论文补强课程审查、成分分析、示范、应用、同伴互动；据2009章节核实Level 0–3及结构—指导—教练—反思循环。
+
+## 6. 来源排除与访问限制
+
+- SciSpace误标为2012图书的17页PDF，实际是Merrill 2002年ETR&D论文，已排除。
+- Wiley公开资源目前包括目录、索引和Chapter 1摘录；未发现第2–22章公开下载。
+- Wiley Instructor Companion Site有逐章启发式程序提纲，但要求教师登录，未绕过权限。
+- Google Books仅提供目录、索引词项和有限预览，不提供连续正文。
+- 用户资料库按书名和ISBN检索未命中目标书文件。
+- CiNii Books确认东海大学中央图书馆有目标书纸本馆藏（资料ID 02871975，NCID BB26893809）；学外个人不能直接申请，需通过公共图书馆或大学图书馆事先联系，确认馆际借阅/复制可能性。馆际服务能否提供整本或章节复制，须由图书馆依版权规则确认。
+
+## 7. 后续执行顺序
+
+1. 继续查找合法可读的2012年第一版原文；优先通过馆际互借/馆际复制询问东海大学馆藏。
+2. 一旦取得正文，按印刷页码逐章读取，先补第2章连续正文，再推进第3–10章，随后第11–19章，最后第20–22章。
+3. 每章建立Claim–Evidence记录，逐项对照现有15项候选，判断新增、拆分、合并、改写或删除。
+4. 优先核验第12章功能原型设计、第17章功能原型最终化、第18章评价与评估、第19章正式检查表。
+5. 完成22章正文覆盖后，重做全书方法单元穷尽审计、候选Skill职责边界审计、来源页码核验、索引/矩阵一致性检查。
+6. 所有Skill完成复核并满足单本完成标准后，才将m59标记为完成，之后才进入m60。
+
+## 8. 相关审计文件
+
+- `sources/m59-merrill-first-principles-2012-source-audit.md`：版本、原文获取、22章目录、来源证据与限制的详细记录。
+- `sources/m59-provisional-claim-evidence-matrix.md`：15项候选及章节缺口的阶段性证据矩阵。
+- `sources/m59-candidate-quality-audit-2026-12-27.md`：15项候选的职责边界、重复性、质量与修订记录。
+- `README.md`：新库总进度和单本完成标准。
