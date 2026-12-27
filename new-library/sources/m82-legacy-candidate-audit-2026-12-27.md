@@ -42,3 +42,7 @@
 - mediation-boundary-guard、symbol-ladder-design：待1930年俄文源稿核验。
 - internalization-two-stage、unit-double-stimulation：重点追踪1930年稿与《高等心理机能发展史》俄文来源。
 - zpd-calibration：追踪1935年俄文源文本。
+
+## 文本学补充
+
+第1–4章的1930年“Tool and Symbol”源稿不能简单视为已确认的维果茨基单独俄文原稿。Yasnitsky研究指出可能存在Vygotsky与Luria共同稿、英文打字稿、多人翻译及1984年俄文回译等问题。凡基于第1–4章的Skill均须标注source_authorship_uncertain；不能仅凭1984年俄文版声称已核原文。
