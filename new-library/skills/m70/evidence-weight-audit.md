@@ -3,7 +3,7 @@ id: spelke-evidence-weight-audit
 name: 核心知识证据承重审计
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
-source_coverage: full_2000_article_plus_2007_article_and_2022_abstracts
+source_coverage: partial_2000_2007_articles_plus_2022_abstracts
 method_provenance: critical_evidence_framework
 reviewed_on: 2026-12-27
 ---
