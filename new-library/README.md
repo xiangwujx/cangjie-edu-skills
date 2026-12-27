@@ -25,6 +25,8 @@
 - sources/m59-candidate-quality-audit-2026-12-27.md：m59候选Skill质量与职责边界审计
 - sources/m59-final-acceptance-2026-12-27.md：m59最终验收记录（内部逻辑自洽范围，原著覆盖限制明确保留）
 - sources/m60-sawyer-handbook-2014-source-audit.md：m60第二版原著书目与文本范围基准
+- sources/m60-legacy-candidate-audit-2026-12-27.md：旧版7项m60 Skills的章节映射与归属风险审计
+- sources/m60-current-status-2026-12-27.md：m60当前进度与续接基准
 
 
 - FRAMEWORK.md：新库蒸馏与质量标准
