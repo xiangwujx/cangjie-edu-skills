@@ -1,5 +1,5 @@
 ---
-name: m116-curriculum-goal-orientation
+name: cangjie-m116-curriculum-goal-orientation
 description: 分析课程目标的不同取向及其价值预设、知识观与教育目的关系。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
