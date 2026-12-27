@@ -38,3 +38,16 @@
 - 候选扩展图：`../../sources/m80-method-candidate-expansion-2026-12-27.md`
 
 Skill数量不设上限，按独立决策功能和原文证据决定。
+
+
+## 已建立的核心Skill（7项）
+
+1. `unit-analysis-of-speech-thinking.md` — 思维与言语的单位分析法。
+2. `concept-formation-experiment.md` — 概念形成的实验研究设计。
+3. `concept-development-diagnostic.md` — 概念发展结构诊断。
+4. `private-speech-function.md` — 自我中心言语的功能与发展诊断。
+5. `word-meaning-development.md` — 词义发展分析。
+6. `thought-word-process-analysis.md` — 思维—词语动态过程分析。
+7. `affect-intellect-dynamics.md` — 情感—智力动态关系分析。
+
+七项采用统一R/I/A1/A2/E/B结构，补齐输入、适用条件、执行步骤、产出、停止条件和职责交接。验收范围为internal_coherence_only。
