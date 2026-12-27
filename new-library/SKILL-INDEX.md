@@ -416,3 +416,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m94-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m94-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m94-final-acceptance-2026-12-27.md`
+
+
+## m95 — National Research Council, *How People Learn: Expanded Edition* (2000)
+
+11项Skill通过已核原文范围内的内部逻辑验收：expert-knowledge-organization、conditionalized-knowledge、prior-knowledge-elicitation、metacognitive-self-regulation、transfer-design-and-assessment、four-perspective-learning-environment-design、effective-teaching-pedagogical-content-knowledge、teacher-learning-professional-community、technology-supported-learning-design、research-practice-reciprocal-bridge、integrated-evidence-teaching-orchestrator（本库综合）。
+
+- 来源审计：`sources/m95-how-people-learn-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m95-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m95-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m95-final-acceptance-2026-12-27.md`
