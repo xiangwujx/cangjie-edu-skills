@@ -2,8 +2,8 @@
 name: cangjie-m108-four-faults-remedy
 description: |
   当学习者出现"学得多却浅、学得少却自限、容易分心、遇难就停"等偏失，你想诊断其心而非只补知识时使用。语言信号：「他不是不会，是学偏了」「怎么因材施教」「知其心是什么意思」「同一个方法为什么对他没用」。适用于个别辅导、学习诊断、分层教学、团队能力建设；不适用于无先前信息的粗略分组或纯知识查漏。英文触发：four learning faults / diagnose the learner / educate according to aptitude / know the heart / remedial teaching.
-source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_chapter: 四失段；经文5；第2节核心立论⑧；第3节F5善喻框架；第4节概念表「长善救失」；第5节真问题三；第8节模型4
+source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
+source_chapter: “学者有四失”段：“或失则多，或失则寡，或失则易，或失则止”；郑玄注明确分别解释为才少者失于多、才多者失于寡、好问而不识者失于易、好思而不问者失于止；孔颖达疏进一步解释多寡与才识、易与轻忽妙道、止与不肯咨问的关系。
 tags: [diagnosis, four-faults, remediation, aptitudes, individualized]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-yushi-sunmo, cangjie-m108-question-bell-rhythm, cangjie-m108-five-step-reading-audit]
 ---
