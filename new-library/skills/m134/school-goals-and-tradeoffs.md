@@ -13,7 +13,6 @@ description: |
   当学校同时承担学术、社会、个人发展等多重任务时，澄清目标结构与冲突。
 source_chapters:
   - "Chapter 2, We Want It All"
-claim_status: provisional_source_limited
 
 # 学校目标与教育价值权衡
 
