@@ -2,7 +2,8 @@
 name: cangjie-m150-media-fit
 description: |
   当你要为教学选择媒体/工具/技术，纠结"用视频还是PPT还是实操"时使用。语言信号：「用什么媒体教效果好」「要不要做视频/用AI工具」「技术能不能提升学习」「媒体选择怎么定」。适用于教学媒体与方法选择、技术选型决策；不适用于无明确教学任务的纯工具尝鲜，也不把媒体当成能自动改善学习的万能药。英文触发：media selection / instructional media / Clark Kozma debate / media vs method / technology in learning.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 媒体篇（媒体选择的条件框架）；核心立论⑧；第4节概念表/核心观点6；第7节克拉克-科兹马媒体之争
 tags: [media-selection, instructional-method, technology, decision-framework, clark-debate]
 related_skills: [cangjie-m150-nine-events-engine, cangjie-m150-addie-loop, cangjie-m150-formative-iteration]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-nine-events-engine, cangjie-m150-addie-loop, cangj
 
 # 媒体适配框架：媒体服务于教学事件，而非相反
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「媒体选择的实用框架：媒体服务于事件而非相反（克拉克之箭在弦上）。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m150-nine-events-engine, cangjie-m150-addie-loop, cangj
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：事件—媒体的匹配矩阵（媒体篇，〔书中案例〕）
 - **问题**：面对多种媒体，如何决定用什么？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m150-nine-events-engine, cangjie-m150-addie-loop, cangj
 - 无明确教学任务的纯工具尝鲜或技术采购。
 - 仅需口头告知的简单教学，媒体适配成本过高。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 媒体万能论——以为技术自动改善学习；克拉克"媒体永远不会影响学习"是极端反拨。
 - 媒体服务于事件而非相反——先选技术再倒推教学是本末倒置。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 成书于多媒体与生成式 AI 之前，对媒体的认知互动性估计不足（第7节时代边界）。
 - 克拉克-科兹马之争（1983/1991）本书未能裁决，媒体中立性假设存疑。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m150-nine-events-engine, cangjie-m150-addie-loop, cangj
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（媒体篇、核心立论⑧、第4节概念表、第6节观点6、第7节媒体之争多处佐证）／V2 ✓（可外推到教育技术选型、产品评估等场景）／V3 ✓（"媒体服务于事件而非相反""媒体中立存疑"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
