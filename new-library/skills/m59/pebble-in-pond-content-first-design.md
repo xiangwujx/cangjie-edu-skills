@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, Performance Improvement 41(7), pp.39–44; Merrill 2007, JRTE 40(1), pp.5–22."
+  - "Merrill 2002, Performance Improvement 41(7), pp.39–44; Merrill 2007b, JRTE 40(1), pp.7–8."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
 
 quality_checks:
