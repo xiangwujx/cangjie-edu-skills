@@ -1,6 +1,7 @@
 ---
 id: sato2000-indicator-validity-audit
 name: 学习活动指标效度审查
+skill_type: diagnostic
 status: draft
 acceptance_scope: internal_logic_pending
 source_coverage: bibliographic_and_partial_toc
@@ -36,3 +37,7 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 “主体性神话”是本书候选主题；当前仅有书目和部分目录证据。此流程为本库操作化，日文原文待核验。
+
+## 职责交接边界
+
+本Skill负责检验指标与目标构念的对应关系；课堂关系观察负责记录互动过程，二者可互相提供证据，但不替代彼此。
