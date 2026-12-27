@@ -4,7 +4,7 @@ description: |
   当你想分析"谁真正拥有权威、注意被分给谁、指令—许可—禁止如何运作"，或想理解课堂/组织中的权力如何体现在日常注意分配上时合用。语言信号：「谁说了算」「注意都给谁了」「权力怎么体现」「服从与许可」。适用于课堂权力分析、会议主导权诊断、组织微观政治观察；不适用于需宏观制度分析或纯内容教学的场景。英文触发：power in classrooms / attention allocation / authority / micro-politics / command-obedience.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 权力章；F3权力框架；4.核心概念表·权力；8.认知迁移体系·模型4权力的时间观；8.应用②会议设计
+source_chapter: 原著主题锚点：第1章「The Daily Grind」中的权力与课堂秩序讨论；第4章「Teachers' Views」及第5章相关反思。注意分配是本Skill提出的观察切面，不是原著将权力完整定义为注意分配。
 tags: [power, attention-allocation, authority, micro-politics, classroom-order]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-four-critical-lens]
 ---
@@ -23,9 +23,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 ## I — 方法论骨架 (Interpretation)
 
-权力透镜把抽象的"权威"落实为可观察的日常：教师拥有合法权威，指令—许可—禁止是课堂的基本语法，服从被日常化。模型4更进一步指出一个反直觉的观察角度——课堂中的权力体现为**注意分配**：谁获得教师的注意，谁就处在权力结构的有利位置。
+本Skill把权力分析落实为可观察的课堂互动：教师拥有制度性权威，指令、许可与禁止构成课堂秩序的一部分。注意分配可作为观察权力关系的一个切面，但权力还涉及规则制定、资源控制、发言资格、评价与惩罚，不能被简化为“谁得到教师注意谁就有利”。
 
-它对抗的是"权力只在规章和职位里"的宏观视角，提示权力在每一句话、每一次点名、每一次许可中被重新 enact。这与后来梅汉的互动分析、阿普尔的政治化解读形成对话：秩序不是背景而是每分钟被协商的成就，注意的分配从来带着政治含义。
+它对抗的是"权力只在规章和职位里"的宏观视角，提示权力会在日常互动、点名、许可与规则执行中表现出来；这些互动是权力关系的可观察表现，不是权力的全部。这与后来梅汉的互动分析、阿普尔的政治化解读形成对话：秩序不是背景而是每分钟被协商的成就，注意的分配从来带着政治含义。
 
 可迁移性：会议设计（谁被看见、谁做决定）、组织微观政治观察、课堂权力分析。边界：本透镜关注"权力如何运作"，不替你裁决权力是否正当；且杰克逊的抵抗面向缺席（威利斯补充），需配合批判视角。
 
@@ -99,7 +99,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-praise-economy, c
 
 ### 常见误用与失效模式（本Skill归纳）
 
-- 把权力只当职位与规章，忽略日常的注意分配。
+- 把权力只当职位与规章，忽略日常互动与注意分配。
+- 把教师注意力分配直接等同于完整的权力结构。
 - 把秩序当背景，忽略其被每分钟重新协商。
 
 ### 理论局限与待核问题（评析者判断）
