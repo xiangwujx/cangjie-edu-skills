@@ -4,7 +4,7 @@ description: |
   当你要评估一款教育产品/一门课程/一个工具值不值得用，想知道它到底传递了什么观念、这些观念是否可被学习者触及，而不只是看功能清单时使用。语言信号：「它到底教了什么」「只是练技能吧」「值不值得引进」「有没有思维含量」。适用于教育科技选型、课程审计、内容设计评审；不适用于纯功能验收或性能评估。英文触发：powerful ideas / ideas audit / intellectual value / transferable concepts.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
 source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 强大观念章【转述·推断：章题】；第2节F3强大观念；第5节五步流程第三步·强大观念审计；第8节认知迁移体系表
+source_chapter: 原著锚点：第5章「Microworlds: Incubators for Knowledge」；第6章「Powerful Ideas in Mid-Size Bites」。强大观念为Papert原著概念；产品/课程审计链为本Skill构建。
 tags: [powerful-ideas, audit, curriculum-review, transfer, tool-evaluation]
 related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
 ---
@@ -23,11 +23,11 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-派珀特所谓"强大观念"（powerful ideas），是指那些一旦掌握就能重组学习者思维方式的核心观念——程序、递归、调试、有限与无限等。它们过去只属于成人专家，微世界使儿童亦可触及。关键不在于软件功能多寡，而在于它是否让这些观念变得"可触摸"。
+派珀特所谓"强大观念"（powerful ideas），是指那些一旦掌握就能重组学习者思维方式的核心观念——程序、递归、调试、有限与无限等。Papert认为编程和微世界可以让儿童接触程序、递归、调试、有限与无限等有解释力的观念。某些观念过去常被视为专家领域，但不应断言它们“只属于成人专家”；可及性取决于表征、经验、支架与学习者发展。
 
-审计动作是一个追问链：**这个工具/课程携带了什么强大观念？它可及吗？** 可及性指观念被具体化、可操作、能被学习者用自己的语言说出。若一个产品只训练按键与流程，不携带任何可迁移观念，那它就是在卖操练。
+审计动作是一个追问链：**这个工具/课程携带了什么强大观念？它可及吗？** 可及性指观念被具体化、可操作、能被学习者用自己的语言说出。若产品只训练按键与流程，且未帮助学习者理解其背后的概念关系，其教育价值可能受限；但技能练习本身也可能有必要，不能仅凭产品不显性呈现“强大观念”就判定无价值。
 
-它对抗的是"功能清单式评估"——比功能多少、比内容量、比界面漂亮。派珀特把评估标准的方向整个掉转：看它是否让专家级观念进入学习者的心智，这才是教育价值的核心。
+它对抗的是"功能清单式评估"——比功能多少、比内容量、比界面漂亮。本Skill把“强大观念是否可及”作为教育产品审计的重要维度之一；它不应成为唯一评价标准，还需结合学习目标、可用性、公平性、教师支持与学习成效。
 
 审计也必须与批判同行：派珀特承认"思维迁移"环节证据薄弱（皮亚与库尔兰 1984）。所以本 skill 的诚实版本不仅问"携带什么观念"，还要问"可及性是否有证据支持"，避免把愿景当成已实现的效果。这一技术可迁移到任何内容/工具评审——把"它教什么技能"改问"它传递什么可重组思维的观念"。
 
