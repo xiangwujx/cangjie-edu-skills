@@ -2,8 +2,8 @@
 id: freire1968-liberation-practice-orchestrator
 name: 解放教育实践协调框架
 skill_type: orchestration
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
