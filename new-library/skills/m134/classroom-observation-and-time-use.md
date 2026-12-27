@@ -13,7 +13,6 @@ description: |
   当教学改革只看教案、课程标准或考试结果时，直接检查课堂实际发生的学习活动。
 source_chapters:
   - "Chapter 4, Inside Classrooms"
-claim_status: provisional_source_limited
 
 # 课堂过程观察与学习时间审计
 
