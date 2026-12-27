@@ -456,7 +456,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 
 ### 新增待核验方向
 
-**Merrill教学策略层级（Levels of Instructional Strategy）**：作者2006年独立论文及2009年章节提出从信息呈现到示范、应用、任务中心策略的递进层级；作者明确把层级与复杂任务表现的关系作为假设，仍需取得2006论文全文并与2012年第2、5、6章正文核对。不得把它与E3课程评价Rubric或复杂任务表现分级评估混为一谈。当前不新增正式Skill。
+**Merrill教学策略层级（Levels of Instructional Strategy）**：2009年作者章节已足以确认从信息呈现到示范、应用、任务中心策略的Level 0–3递进及其假设性质；后续只需在取得2012年第2、5、6章正文时核对是否有补充或调整，不再单独追索2006年同名论文全文。不得把它与E3课程评价Rubric或复杂任务表现分级评估混为一谈。当前不新增正式Skill。
 
 可复核作者入口：
 - 作者出版物目录：<https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/>
@@ -678,7 +678,7 @@ Selected pages/Contents中出现下列具体标题或词项：
 
 ### 三种易混淆对象的区分
 
-1. **Merrill Levels of Instructional Strategy**：作者提出的0–3教学策略递进模型；2006年另有同名论文 *Levels of Instructional Strategy*，全文仍待取得。
+1. **Merrill Levels of Instructional Strategy**：作者提出的0–3教学策略递进模型；2006年另有同名独立论文；当前不单独追索，2009年作者章节已提供本轮所需的层级结构。
 2. **Merrill 2009 E3 Course Evaluation Rubric**：作者的课程诊断工具，按组件技能逐项审查Tell/Show/Ask/Do、示范、应用、反馈、指导、教练、结构、同伴互动和整体任务；另有作者声明未检验的0–10加权计分建议。
 3. **Frick et al. (2010) TALQ**：由Frick等人开发的学生课程评价问卷，测量ALT、学习进步、真实任务、激活、示范、应用、整合、满意度等学生自评构念；它不是Merrill的量表，也不是Merrill原创Skill。
 
