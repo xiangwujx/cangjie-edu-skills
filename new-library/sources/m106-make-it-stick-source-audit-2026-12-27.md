@@ -33,7 +33,7 @@ Peter C. Brown, Henry L. Roediger III, and Mark A. McDaniel, *Make It Stick: The
 
 1. Harvard University Press / De Gruyter Brill官方书目页确认作者、题名、英语、2014年出版、ISBN、章节目录和章节页码。
 2. 官方书目页公开提供Frontmatter与Contents下载；本轮未取得第1–8章连续正文。
-3. Retrieval Practice作者合作资源页逐章概述了第1–8章主题；该页面可辅助确认章节主题，但不是原著章节全文。
+3. Retrieval Practice作者合作研究者提供的辅助资源页逐章概述了第1–8章主题；该页面可辅助确认章节主题，但不是原著章节全文。
 4. Wabash Center等机构的书目记录可辅助核对版本、ISBN与目录。
 5. 章节连续正文、完整注释和逐项研究论证未取得；本轮不宣称完成2014年原著全文核验。
 6. 不使用非授权扫描站点的全文镜像作为原著证据。二手摘要仅作候选发现和章节定位线索。
@@ -53,18 +53,18 @@ source_coverage：publisher_bibliography_and_toc_plus_author_resource_chapter_su
 
 | Skill | 章节映射 | 当前证据等级 |
 |---|---|---|
-| retrieval-practice | 第2章 | 章节主题及作者合作资源摘要；相关原始研究元数据 |
-| spacing-practice | 第3章 | 章节主题及作者合作资源摘要 |
-| interleaving-practice | 第3章 | 章节主题及作者合作资源摘要 |
-| varied-practice | 第3章 | 章节主题及作者合作资源摘要；与穿插练习需分开 |
-| desirable-difficulties | 第4章；关联第2–3章 | 章节主题及作者合作资源摘要；术语来源另有Bjork研究传统 |
-| elaboration | 第4、8章 | 作者合作资源与学术综述对策略定义的概述 |
-| generation-before-instruction | 第4、8章 | 作者合作资源与学术综述对策略定义的概述 |
-| fluency-calibration | 第5、8章 | 章节主题及作者合作资源摘要 |
-| learning-style-claim-audit | 第6章 | 章节主题及作者合作资源摘要 |
-| ability-development-audit | 第7章 | 章节主题及作者合作资源摘要 |
-| mnemonic-cue-design | 第7、8章 | 作者合作资源与学术综述所列策略 |
-| reflection-practice | 第8章 | 作者合作资源与学术综述所列策略 |
+| retrieval-practice | 第2章 | 章节主题及作者合作研究者提供的辅助资源摘要；相关原始研究元数据 |
+| spacing-practice | 第3章 | 章节主题及作者合作研究者提供的辅助资源摘要 |
+| interleaving-practice | 第3章 | 章节主题及作者合作研究者提供的辅助资源摘要 |
+| varied-practice | 第3章 | 章节主题及作者合作研究者提供的辅助资源摘要；与穿插练习需分开 |
+| desirable-difficulties | 第4章；关联第2–3章 | 章节主题及作者合作研究者提供的辅助资源摘要；术语来源另有Bjork研究传统 |
+| elaboration | 第4、8章 | 作者合作研究者提供的辅助资源与学术综述对策略定义的概述 |
+| generation-before-instruction | 第4、8章 | 作者合作研究者提供的辅助资源与学术综述对策略定义的概述 |
+| fluency-calibration | 第5、8章 | 章节主题及作者合作研究者提供的辅助资源摘要 |
+| learning-style-claim-audit | 第6章 | 章节主题及作者合作研究者提供的辅助资源摘要 |
+| ability-development-audit | 第7章 | 章节主题及作者合作研究者提供的辅助资源摘要 |
+| mnemonic-cue-design | 第7、8章 | 作者合作研究者提供的辅助资源与学术综述所列策略 |
+| reflection-practice | 第8章 | 作者合作研究者提供的辅助资源与学术综述所列策略 |
 | science-learning-loop | 第1–8章 | 本库跨章节综合，非作者命名方法 |
 
 ## 六、需保留的证据限制
@@ -77,7 +77,7 @@ source_coverage：publisher_bibliography_and_toc_plus_author_resource_chapter_su
 ## 七、核验来源
 
 - Harvard University Press / De Gruyter Brill官方书目、作者信息、目录与可公开前置材料：https://www.degruyterbrill.com/document/doi/10.4159/9780674419377/html
-- Retrieval Practice作者合作资源页（逐章主题摘要）：https://www.retrievalpractice.org/make-it-stick
+- Retrieval Practice作者合作研究者提供的辅助资源页（逐章主题摘要）：https://www.retrievalpractice.org/make-it-stick
 - Wabash Center书目与目录记录：https://wabashcenter.wabash.edu/resources/scholarship/make-it-stick-the-science-of-successful-learning
 - National Diet Library Japan书目记录：https://ndlsearch.ndl.go.jp/books/R100000001-I13111352014995
 - Weinstein, Y., Madan, C. R., & Sumeracki, M. A. (2018). “Teaching the science of learning.” *Cognitive Research: Principles and Implications*, 3, 2. https://doi.org/10.1186/s41235-017-0087-y
@@ -85,4 +85,4 @@ source_coverage：publisher_bibliography_and_toc_plus_author_resource_chapter_su
 
 ## 最终来源判定
 
-目标书目与章节结构已确认；章节主题有出版社和作者合作资源辅助定位；原著连续正文未取得。当前source_coverage为publisher_bibliography_and_toc_plus_author_resource_chapter_summaries，所有Skill均保持provisional_source_limited。
+目标书目与章节结构已确认；章节主题有出版社和作者合作研究者提供的辅助资源辅助定位；原著连续正文未取得。当前source_coverage为publisher_bibliography_and_toc_plus_author_resource_chapter_summaries，所有Skill均保持provisional_source_limited。
