@@ -173,3 +173,14 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | Chapter 2, §2.5 | 目录明确有“Evaluating Complex Problem Solving” | `complex-task-performance-scaling-assessment`为待核验关联 | 仅有标题；尚未取得正文评价维度、等级和程序 |
 
 第2章目录还列出§2.4“First Principles of Instruction and Levels of Instructional Strategy”与§2.6“Demonstration Course – First Aid”。不可仅凭标题推断其完整结论。
+
+
+
+## 复杂任务表现分级与教学策略层级：双重尺度区分
+
+| 尺度 | 评价/描述对象 | 主要依据 | 不可混淆之处 |
+|---|---|---|---|
+| Performance scaling | 学习者完成复杂整体任务的能力水平 | Merrill 2006a，印刷pp.3–7 | 三种测量程序不是教学策略Level 0–3 |
+| Instructional strategy scaling | 教学策略落实首要原则的层级及其假设性增益 | Merrill 2006a，印刷pp.8–16 | Level 0–3不是学习者能力等级，也不是已验证的标准化量表 |
+
+2012年目标书第2章§2.5标题为“Evaluating Complex Problem Solving”，仅能确认主题相关；在取得该节正文前，现有复杂任务表现Skill不得映射为已覆盖第2章§2.5。
