@@ -258,3 +258,12 @@ Google Books目标书内容索引出现“Prescribed Instructional Events for Wh
 现有 `problem-centered-component-in-context-sequence` 已补入该循环的显式检查步骤；`problem-centered-whole-task-design`已保留策略边界。当前无证据要求新增第7章专属Skill。以上仅为作者其他年份原始文本交叉核验，不能标记2012第7章正文覆盖。
 
 m59仍未验收，15项候选仍为draft。
+
+
+## 22. 第8章结构框架与学习者互动审计
+
+2012年第8章正文尚未取得。Merrill & Gilbert 2008作者原始稿提供交叉证据：同伴互动应嵌入真实问题递进；四阶段形式为peer-sharing、peer-discussion/peer-demonstration、peer-collaboration、peer-critique/问题扩展；纯peer-telling通常较弱，结构化问题、工作样例和评价量规为互动提供方向；批评应附改进建议，阶段活动可自然衔接和重叠。
+
+已补强 `structured-peer-interaction`，增加反peer-telling边界、建设性批评和阶段衔接要求。`structural-framework-design` 仍依据Merrill 2009作者章节的结构—指导—教练—反思循环；不得误归为2012年第8章已核验正文。两项候选职责不同，不合并、不新增。
+
+m59仍未验收；第8章不能标记为2012目标书正文覆盖。
