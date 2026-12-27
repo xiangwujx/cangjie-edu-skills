@@ -3,7 +3,7 @@ name: cangjie-m156-three-feature-scan
 description: |
   当你想快速看懂一个课堂/会议/组织场景的结构——谁在、谁被看见、谁说了算——而不要停留在表面流程时使用。语言信号：「这个场合到底怎么回事」「谁说了算」「注意力怎么分配」「用人类学的眼睛看」。适用于课堂观察、会议设计、组织诊断、平台/家庭场景分析；不适用于需深挖学科内容或纯量化测量的场景。英文触发：crowds praise power / three-feature scan / classroom ethnography / attention allocation / organizational diagnosis.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：全书，尤其第1章「The Daily Grind」对人群、表扬与权力的讨论。三特征扫描是解析者对全书观察维度的提炼。
 tags: [crowds-praise-power, three-feature-scan, ethnography, attention, organizational-diagnosis]
 related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-praise-economy, cangjie-m156-power-attention-lens, cangjie-m156-classroom-observation-five-steps]
@@ -23,11 +23,11 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-praise-e
 
 ## I — 方法论骨架 (Interpretation)
 
-三特征扫描是杰克逊给观察者的第一套概念工具：任何课堂/组织场域都可从三个维度切入——**人群**（学生始终处于群体中，共享稀缺的一位成人，注意是稀缺资源）、**表扬**（教师以评价为通货，学生的自尊被"市场化"管理）、**权力**（教师拥有合法权威，指令—许可—禁止是基本语法）。本Skill将三项特征组织成一个观察三角，并分别从群体结构、评价分配和权威关系三个角度展开；“物质、经济、政治维度”是分析者的解释框架，不是杰克逊原文中的固定分类。
+本Skill从Jackson第1章对课堂生活的分析中提炼出三项观察维度——**人群**（群体规模、拥挤与共同使用教师注意的条件）、**表扬**（评价与认可的形式及分布）、**权力**（教师权威、规则、许可与禁止）。三项组合成的“扫描框架”是蒸馏者整理，不是作者明确命名的标准模型；并非所有课堂都只有一位成人或具有相同的人群结构。
 
 它对抗的是"课堂只是课程容器"的假设——把课堂（乃至任何组织场景）看作中立的教学空间，忽略其社会结构。本Skill将杰克逊对课堂社会结构的强调概括为：课堂既是教学场所，也是由群体关系、评价与权威组织起来的社会世界。
 
-可迁移性：三特征扫描可用于任何组织场景（会议、家庭、平台）——谁被看见（人群）、谁被认可（表扬）、谁做决定（权力）。但要注意边界：这是基于小学课堂观察的场域偏向，外推须谨慎；且它描述的是"结构是什么"，不解释"为什么"，也不涵盖学科内容差异。
+可迁移性：在课堂中可优先从三个维度切入；迁移到会议、家庭或平台时，须重新定义人群、评价与权力的具体形式，并检验这些维度是否仍有解释力。但要注意边界：这是基于小学课堂观察的场域偏向，外推须谨慎；且它描述的是"结构是什么"，不解释"为什么"，也不涵盖学科内容差异。
 
 ---
 
@@ -45,7 +45,7 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-praise-e
 - **问题**：课堂权威如何日常运作？
 - **方法论的使用**：用"权力"维度观察指令、许可与禁止的微观互动。
 - **结论**：权力是课堂的基本语法，权威被日常化。
-- **结果**：与人群、表扬共同构成课堂研究的持久概念三角。
+- **结果**：将课堂权威与互动纳入三维观察清单；“概念三角”是蒸馏者整理，不是原著术语。
 
 ---
 
@@ -122,8 +122,11 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-praise-e
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
