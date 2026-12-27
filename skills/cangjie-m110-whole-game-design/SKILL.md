@@ -2,8 +2,8 @@
 name: cangjie-m110-whole-game-design
 description: |
   当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；不适用于要素必须先行打底的零基础阶段。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
-source_book: David N. Perkins, Future Wise (Jossey-Bass, 2014, ISBN 9781118844083); 中文译本《为未知而教，为未来而学》，杨彦捷译，浙江人民出版社2015年，ISBN 9787213068041. Cross-reference: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009, ISBN 9780470277373); its seven principles are not a sequel to Future Wise
-source_chapter: 4.2「全局游戏（The Whole Game）」；4.2「要素病与理解病（Elementitis and Aboutitis）」；六「第二步·全局游戏选择」；9.1「全局游戏设计器」
+source_book: Primary source: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009 first edition, ISBN 9780470384527, 252 pp.; 2010 paperback ISBN 9780470633717 is a later format, not a different conceptual source). This Skill is a cross-book companion within the m110 set; the “whole game” principle belongs to Making Learning Whole 2009, not Future Wise 2014.
+source_chapter: Making Learning Whole Chapter 1 “Play the Whole Game” (pp.25–52), with the introduction “A Whole New Ball Game” (pp.1–24) as context. The three design criteria (real goal, visible process, improvable result) are distiller operationalizations, not an author-listed three-part test.
 tags: [whole-game, elementitis, whole-task, threshold-experience, authentic-task]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
 ---
