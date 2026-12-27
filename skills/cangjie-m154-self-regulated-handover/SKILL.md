@@ -2,7 +2,8 @@
 name: cangjie-m154-self-regulated-handover
 description: |
   当你想让学生从"被教"走向"自学"、考后只会难过不会归因，或想设计"扶上马再松手"的自我诊断机制时使用。语言信号：「怎么让他自己学」「考完就忘了」「不会复盘」「自主学习」「考试反思表」。适用于考后复盘、培养自主学习、元认知训练、家长/管理者逐步放权；不适用于新手早期与危机情境（此时不放手）。英文触发：self-regulated learning / exam wrapper / metacognition / scaffold fading / evaluate monitor adjust。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第七章（原理七）；第二节原理七分条（B级）；第五节论点六／金句表第七章；第四节五步流程⑤放；附录F「考试反思表」；第七节「移交循环」模型／对读三（SRL）
 tags: [self-regulated-learning, exam-wrapper, metacognition, scaffold-fading, autonomy]
 related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-motivation-three-plug, cangjie-m154-development-climate-fit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 # 移交循环：自主不是放任，是把诊断钥匙交到学生手里
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「要想成为自主学习者，学生必须学会评估任务的要求，评价自己的知识和技能，设计自己的学习方法，监控自己的学习进步，并根据需要调整自己的学习策略。」【原文】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1：考试反思表 exam wrapper（附录F／第五节核心概念表）
 - **问题**：考后教师讲解，学生下次仍犯同类错误。
@@ -97,13 +102,13 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 - 一次性、无复盘的短期接触——工具价值在使用频率，一次填表无用。
 - 需要教师直接给答案的紧急场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把自主当放任——不教循环技能就撒手。
 - 一次填表就以为完成了移交——逐考成习方见效。
 - 教师永久包办——诊断权不移交，学生永远学不会自学。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 原理七为B级转引（豆瓣读记转引，逐字待核），中译者自承"边学习边翻译可能存在疏漏"（合规说明）。
 - 第8章元应用是义理重构，非逐字原文；MOOC 与在线学习的"自我调节悬崖"书中未及展开（第六节时代边界）。
@@ -123,6 +128,8 @@ related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-kno
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第七章原理句B级转引、第五节论点六与金句表、第四节五步⑤放、附录F考试反思表、第七节移交循环与对读三多处佐证）／V2 ✓（可外推到家长放权、管理者授权、元认知训练等书中未逐一展开的场景）／V3 ✓（"自主不是放任是移交""支架渐撤"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
