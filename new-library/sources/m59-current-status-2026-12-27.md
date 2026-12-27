@@ -780,3 +780,12 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 对候选Skill的审计提示：第6章的整题应用事件处方仍缺2012正文；第13章需核验问题表征样本的采集与选择；第15章需核验组件技能访谈/检查表；第18章需核验评价条件与量表。当前不据索引新建Skill，不把2009章节内容标注为2012 source_chapters。15项候选继续draft。
 
 来源：Google Books 2012目标书Selected pages/Contents与Common terms；Merrill 2009作者章节全文。详见对应网页来源及原著来源审计记录。
+
+
+## 63. 第18章评价证据对象边界补核（2026-12-27）
+
+读取Frick, Chadha, Watson & Zlatkovska (2010)正式期刊论文全文（*Educational Technology Research and Development*, 58, 115–136, DOI 10.1007/s11423-009-9131-z）。研究样本为一所美国中西部大学12门课程、8名教师、464名学生。学生填写40项TALQ问卷，项目随机混排，覆盖五项First Principles、学术学习时间（ALT）、学习进步、满意度和课程/教师总体质量；课程结束约一个月后，教师根据学生课堂表现、作业、项目、考试和论文等独立评价其课程目标掌握程度。教师掌握评价不是TALQ问卷本身的一部分。
+
+研究报告：学生同时认可First Principles实施且认可较高ALT时，教师独立评为高掌握的可能性约为两者均不被认可时的5倍，低掌握可能性约低26倍。此为观察性研究与关联结果，不能据此作因果推断，也不能证明单独实施First Principles的因果效应。
+
+必须区分四类评价对象：①学习者对课程目标的掌握/表现评价；②学生对课程教学质量的TALQ体验评价；③设计阶段对功能原型的形成性评价和修订；④现有课程的E3诊断。Google Books将“Teaching and Learning Quality Scales”列为目标书内部检索词，但目前无法确定其所在章节和具体上下文；第18章“Design Assessment and Evaluation”正文仍未取得。因此不得将TALQ直接视为第18章原文方法，也不得与第10章课程诊断或第12/17章原型评价混并。详见原著来源审计新增TALQ段落。
