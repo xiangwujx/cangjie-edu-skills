@@ -237,3 +237,11 @@ Wiley配套站确认第20章“Indirect Support”和第21章“Direct Research 
 第6章：2012正文未取得。2012 iBook第2章概念图仅提供“教学策略→问题解决策略→问题中心策略”的关系线索，并把同伴互动、结构框架、多媒体实施列为相关模块。该图不能替代第6章正文。15项候选与这些模块存在覆盖关系，但是否存在独立的问题解决策略诊断、选择或教授程序仍无法确认。登记为“可能缺漏，证据不足”；不新增Skill，不标记覆盖。
 
 m59继续保持未验收。
+
+
+
+## 20. 第6章问题解决事件分析：缺漏线索升级
+
+Google Books目标书内容索引出现“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Doid”“Doex”“Problem-Solving Event”等词项。Cook 2019博士论文基于Merrill 2013修订版，提供结果—条件—步骤分析及Doid/Doex教学事件的领域操作化实例。
+
+这使第6章潜在缺漏更具体：可能存在“问题解决事件分析与整题应用事件编排”方法单元，现有15项候选尚未证明覆盖。由于2012年第6章正文未取得，当前只登记线索，不新增Skill、不标记覆盖。待正文核验后再决定与component analysis/application Skill的边界。
