@@ -741,3 +741,23 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m109-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m109-current-status-2026-12-27.md
 - 最终验收：sources/m109-final-acceptance-2026-12-27.md
+
+
+## m110 — David Perkins, *Future Wise: Educating Our Children for a Changing World* (2014)
+
+**当前状态：来源受限；5项Skill仅覆盖引言、第一章和第二章部分文本。** 目标版本为Jossey-Bass/Wiley 2014第一版，288页。引言和第一章可由出版社样章/高校存档样章核验；第二章仅有第三方片段；第3–10章尚无连续原文。不得把当前结果称为全书核验完成。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [lifeworthy-learning-audit.md](skills/m110/lifeworthy-learning-audit.md) | 生活价值审查 |
+| 2 | [curriculum-scope-six-beyonds.md](skills/m110/curriculum-scope-six-beyonds.md) | 课程范围六个超越 |
+| 3 | [learning-agenda-balance.md](skills/m110/learning-agenda-balance.md) | 学习议程平衡 |
+| 4 | [acquaintance-knowledge-triage.md](skills/m110/acquaintance-knowledge-triage.md) | 熟悉性知识分层 |
+| 5 | [lifeworthy-curriculum-four-quests.md](skills/m110/lifeworthy-curriculum-four-quests.md) | 生活价值课程四项任务 |
+
+- 来源审计：sources/m110-future-wise-source-audit-2026-12-27.md
+- 旧候选审计：sources/m110-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m110-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m110-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m110-current-status-2026-12-27.md
+- 阶段验收：sources/m110-final-acceptance-2026-12-27.md
