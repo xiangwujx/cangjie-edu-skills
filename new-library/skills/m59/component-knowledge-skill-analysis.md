@@ -4,7 +4,10 @@ title: 整体任务的成分知识与技能分析
 domain: education
 source_book: m59
 source_chapters: []
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill 2007, JRTE 40(1), pp.5–22; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
