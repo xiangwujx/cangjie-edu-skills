@@ -12,6 +12,8 @@
 - 当前蒸馏：已建立 28 个新 Skill 文件。数量由原著中可独立识别的方法单元决定，不设固定数量，也不以旧 Skills 数量为目标。
 - 当前状态：28项Skill均已完成内容与结构复核；第6章教学机器内容新增的第28项已完成单项验收。全书六章覆盖、原著归属和印刷页码、28项方法边界、交叉引用、索引与证据矩阵一致性均已检查通过。本书已验收完成。
 
+
+2026-12-27补充审计：已核查Wiley Instructor Companion Site的逐章配套资源入口，确认其提供“Syllabus and Outlines of Heuristic Procedures”，但需教师注册/登录，正文不可读取；Google Books有限预览仅显示Selected pages标题与词项，不能替代原著章节正文。m59仍为进行中。
 ## 目录
 
 - sources/m58-final-acceptance.md：m58《教育过程》最终验收记录
