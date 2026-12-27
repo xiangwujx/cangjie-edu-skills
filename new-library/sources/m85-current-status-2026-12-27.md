@@ -47,3 +47,11 @@ source_coverage：bibliographic_and_partial_preview。
 当前证据覆盖：author_preface_summary_plus_partial_secondary_citations。已建立候选Skill并完成内部设计审查，但1981年第二章和1970年章节连续正文均未取得，故状态为provisional_source_limited，不标记accepted。Skill执行步骤和评价标准属于本库操作化扩展，不冒充作者原文固定程序。完整证据记录见m85-chapter2-socratic-dialogue-skill-evidence-2026-12-27.md。
 
 m85当前新库Skill文件共4项，其中3项为既有内部验收项，1项为第2章来源受限候选；全书创建与最终交叉验收仍在进行中。
+
+## 第6章Skill创建进展（2026-12-27继续）
+
+新增候选：political-ideology-moral-development-analysis.md。Kohlberg本人1984年卷首将第六章概括为：对自由主义或进步主义政治哲学作结构分析，提出社会层面的道德演化论述，并把Rawls第六阶段正义概念置于当代问题背景中。1981年目录确认本章页码为pp.231–242；1977年会议论文与1980年收入Moral Development and Politics的相关版本已由书目资料定位，但未逐字校勘。
+
+当前证据覆盖：author_preface_summary_plus_bibliographic_and_secondary_evidence。已建立候选Skill并完成内部设计审查；1981年章节和1977/1980年相关文本连续正文均未取得，故状态为provisional_source_limited，不标记accepted。三层分析结构和执行步骤属于本库操作化扩展。完整证据记录见m85-chapter6-political-ideology-skill-evidence-2026-12-27.md。
+
+m85当前新库Skill文件共5项，其中3项既有Skill通过内部逻辑验收，2项为第2、6章来源受限候选；全书创建与最终交叉验收仍在进行中。
