@@ -29,9 +29,10 @@ source_coverage：bibliographic_and_partial_toc。
 - 四项新增候选待正文核验：embodied-care-context、acceptability-and-inclusion、learning-to-care-development、caring-policy-development。
 - attentive-love-practice暂并入caring-relation；homelessness-response暂并入place-lens。
 
-## 下一步
+## 验收结论
 
-1. 六项核心Skill和两项摘要级候选Skill已建立统一结构，进入交叉验收。
-2. 对四项待核验候选检查独立决策功能；若无法取得正文，保留为候选，不虚构作者方法。
-3. 完成核心Skill交叉审查与内部逻辑验收。
-4. 仅按internal_coherence_only验收；不得宣称完成原著内容级蒸馏。
+m78内部逻辑验收完成：8/8项Skill accepted。六项核心Skill通过职责交叉审查；两项新增摘要级候选Skill分别基于出版社简介中的伤害比例原则、教育课程主张进行本库操作化。四项其他候选保留，不强行拆分。
+
+验收范围：internal_coherence_only。
+source_coverage：bibliographic_and_partial_toc。
+最终报告：m78-final-acceptance-2026-12-27.md。原著连续正文未读取，不宣称完成原著内容级蒸馏。
