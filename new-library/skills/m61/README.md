@@ -11,9 +11,7 @@
 
 ## 当前状态
 
-已确认第三版版本信息、33章目录、章节作者和章节起始页；已读取Sawyer主编前言中有关第三版修订、读者对象和编辑结构的说明。
-
-旧版仓库已有7项m61 Skills，正在按内部逻辑自洽标准复核。旧文件中的“3.1、3.2、3.5、4.2、4.7”等属于中文解析文档内部编号，不是英文原著章节编号。第三版与第二版章节结构不同，必须使用本版官方目录。
+第三版版本信息、33章目录、章节作者和章节起始页已确认；Sawyer主编前言已读取。旧版7项m61 Skills已整理为7项标准化Skill，全部按内部逻辑自洽标准验收并标记accepted。旧文件中的“3.1、3.2、3.5、4.2、4.7”等属于中文解析文档内部编号，不是英文原著章节编号。第三版与第二版章节结构不同，必须使用本版官方目录。
 
 ## 旧版候选
 
@@ -24,3 +22,14 @@
 - knowledge-building-version
 - metacognition-calibration
 - scaffolding-fading
+
+
+## 结项说明
+
+- 7项Skill，7个唯一ID；
+- 7/7具备R/I/A1/A2/E/B结构、明确产出、停止条件和原著证据边界；
+- 全部状态accepted；
+- acceptance_scope为internal_coherence_only；
+- source_coverage为partial_2022_frontmatter_only。
+
+本次结项不代表2022年第三版33章正文已完成阅读。各Skill保留候选章节和证据限制；前言与目录不替代章节作者正文。详细记录见../../sources/m61-final-acceptance-2026-12-27.md。
