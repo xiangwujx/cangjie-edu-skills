@@ -886,7 +886,7 @@ Frick et al. (2010)研究为观察性关联证据，不构成First Principles单
 
 ## 2026-12-27续审：任务递进worked example处方复核通过
 
-复读Merrill 2007b *A Task-Centered Instructional Strategy* 后，确认 `task-progression-complexity-design.md` 要求递进中的每个单元均为完整任务worked example、不得只是大任务中的一个步骤、应为具体portrayal而非单纯文字描述，均有作者直接原文支持（印刷pp.36–37）。该候选在此点无需修订。此项仅确认2007b来源准确，不代表2012目标书相应章节已覆盖。
+复读Merrill 2007b *A Task-Centered Instructional Strategy* 后，确认 `task-progression-complexity-design.md` 要求递进中的每个单元均为完整任务worked example、不得只是大任务中的一个步骤、应为具体portrayal而非单纯文字描述，均有作者直接原文支持（期刊印刷pp.7–8；原作者个人网页另列pp.33–50，属分页元数据差异）。该候选在此点无需修订。此项仅确认2007b来源准确，不代表2012目标书相应章节已覆盖。
 
 
 ## 2026-12-27续审：整体任务四层表现结构复核通过
