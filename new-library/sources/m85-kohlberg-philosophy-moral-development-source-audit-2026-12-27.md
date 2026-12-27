@@ -1,0 +1,62 @@
+# m85原著书目与文本范围审计（2026-12-27）
+
+## 目标作品
+
+Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*. San Francisco: Harper & Row, 1981.
+
+- 原著语言：英语。
+- 1981年第一版，Harper & Row，441页。
+- ISBN：0-06-064760-4 / 978-0-06-064760-5。
+- 系列：*Essays on Moral Development*, Volume 1。
+- 书目中的中文简称“《道德教育的哲学》”不够准确；本书正式英文题名应译为《道德发展的哲学：道德阶段与正义观念》。
+- 本书是论文/章节汇编，包含Kohlberg本人和其他作者的章节，不是所有章节均由Kohlberg独著。
+
+## 正式目录与作者归属
+
+| 章节 | 标题 | 页码 | 作者/归属 |
+|---:|---|---:|---|
+| 1 | Indoctrination Versus Relativity in Value Education | 6 | Lawrence Kohlberg |
+| 2 | Education for Justice: A Modern Statement of the Socratic View | 29 | Lawrence Kohlberg |
+| 3 | Development as the Aim of Education: The Dewey View | 49 | Rochelle Mayer（与Kohlberg卷集并列，不是Kohlberg独著） |
+| 4 | From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development | 101 | Lawrence Kohlberg |
+| 5 | Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment | 190 | Lawrence Kohlberg |
+| 6 | The Future of Liberalism as the Dominant Ideology of the Western World | 231 | Lawrence Kohlberg |
+| 7 | Capital Punishment, Moral Development, and the Constitution | 243 | Donald Elfenbein（与Kohlberg相关编集，非Kohlberg独著） |
+| 8 | Moral and Religious Education and the Public Schools: A Developmental View | 294 | Lawrence Kohlberg |
+| 9 | Moral Development, Religious Thinking, and the Question of a Seventh Stage | 311 | Clark Power（与Kohlberg共同署名） |
+| 10 | Moral Development and the Theory of Tragedy | 373 | 需按原书题名页/章节署名进一步确认 |
+
+## 原始论文与文本来源边界
+
+- 第4章“From Is to Ought”先发表于Theodore Mischel编 *Cognitive Development and Epistemology*（Academic Press, 1971），pp.151–235；1981年卷集为重印/收入版本。应优先核对1971年原始出版文本。
+- 第5章“Justice as Reversibility”与Kohlberg 1973年《The Claim to Moral Adequacy of a Highest Stage of Moral Judgment》（*The Journal of Philosophy* 70(18), pp.630–646）及1979年“Justice as Reversibility”章节存在文本关系；须区分三份文本，不将其视为同一篇无变化文章。
+- 第1、2、6、8、10章需进一步追溯是否为首次发表文本或重编论文；不能仅凭1981年卷集日期断定初次写作时间。
+- 第3章作者为Rochelle Mayer；第7章为Donald Elfenbein；第9章与Clark Power共同署名。不可将这些章节内容全部归为Kohlberg本人主张。
+
+## 文本可得范围
+
+- Google Books提供1981年版书目、部分目录和snippet view；可见Part One目录和关键词，但无完整连续正文。
+- University College Cork馆藏记录提供完整10章目录、章节作者信息和页码。
+- Dandelon目录PDF提供完整目录和各章页码。
+- 第4章1971年原始论文的出版信息及DOI可确认；ScienceDirect提供书目和目录，但正文需购买/授权访问。
+- 第5章1973年论文的出版信息可确认；1981卷集与1973原始论文的具体文本差异仍需逐页核对。
+- 本轮未读取1981年全书连续正文；source_coverage为bibliographic_and_partial_preview。
+
+## 旧Skill风险
+
+- 两难访谈与阶段评分的完整程序主要源自Kohlberg早期博士论文及后续道德判断访谈研究，不应仅凭本卷集题名就全部归于本书。
+- “公正团体”方法主要见Kohlberg后续学校实践研究/论文，不应仅凭本书第8章标题就认定为本书完整模型。
+- “+1规则”与Blatt/Kohlberg道德讨论研究有关，需回到对应原始研究，不应当作本卷集的固定五步流程。
+- “关怀—话语—实证—品格四路批判”是解析者整合，不是Kohlberg提出的四批判模型。
+- 第4章是对自然主义谬误及发展心理学规范论证的辩护/分析，不能简单说成Kohlberg“自认犯谬误”。
+- 第5章的“可逆性”是关于最高阶段道德判断充分性的规范性论证，不等于简单的立场互换小测验。
+
+## 来源链接
+
+- Google Books 1981版书目与目录：https://books.google.com/books?id=Deh-AAAAMAAJ
+- University College Cork完整目录/章节作者：https://library.ucc.ie/record=b1079144
+- Dandelon完整目录PDF：https://external.dandelon.com/download/attachments/dandelon/ids/CH00115EF8E43B4A75057C12580730041503E.pdf
+- 1971年“From Is to Ought”原始出版：https://www.sciencedirect.com/book/9780124986404/cognitive-development-and-epistemology
+- 1973年“Claim to Moral Adequacy”原始论文DOI：https://doi.org/10.2307/2025030
+
+source_coverage：bibliographic_and_partial_preview。
