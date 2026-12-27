@@ -9,8 +9,8 @@ This document defines the responsibility boundaries and input/output contracts a
 Problem-centered whole-task design
 → Task progression and complexity design
 → Component knowledge/skill analysis
-→ Problem-centered component-in-context sequence
 → Tell-Show-Ask-Do event mapping
+→ Problem-centered component-in-context sequence
 → Demonstration outcome alignment (Show) and Application-feedback-coaching-fade (Do)
 → Structural framework, peer interaction and multimedia enhancements
 → Integration, transfer and public performance
@@ -27,7 +27,7 @@ Prior-experience activation = cross-cutting activation method used before/within
 | problem-centered-whole-task-design | Target whole-task specification and observable success criteria | Learning goal, learner/work context | Whole-task specification to task progression and component analysis | Task complexity sequence; component decomposition; prototype finalization |
 | task-progression-complexity-design | Task family, complete task samples, complexity dimensions, variation, ordering and coverage | Whole-task specification | Fixed task sequence to component analysis, problem-centered sequence and assessment | Component teaching timing; Tell/Show/Do schedule; feedback/coaching procedure |
 | component-knowledge-skill-analysis | Common steps, artifacts, defining/ordering attributes, subprocedures, content-type classification and resource mapping | Whole-task specification and fixed task sequence | Component map, artifact/attribute/procedure inventory, required demonstration targets | Selecting or ordering the task sequence; writing demonstration scripts; full event mapping |
-| problem-centered-component-in-context-sequence | Timing of component instruction across the fixed task sequence; when to introduce, repeat Show, move to Do, supplement, and return to whole-task performance | Whole-task specification, fixed task sequence, component map | Task–component–event timing matrix | Designing task complexity/order; repeating component analysis; defining Show/Do quality in detail |
+| problem-centered-component-in-context-sequence | Timing of component instruction across the fixed task sequence; when to introduce, repeat Show, move to Do, supplement, and return to whole-task performance | Whole-task specification, fixed task sequence, component map, Tell/Show/Ask/Do event applicability map | Task–component–event timing matrix and support-needs record | Designing task complexity/order; repeating component analysis; defining event applicability or Show/Do quality in detail; independently fading coaching |
 | tell-show-ask-do-instructional-interactions | Definitions and applicability matrix for Tell/Show/Ask/Do across five component types | Component map and content-type labels | Event applicability map | Designing the complete instructional strategy package; detailed Show or Do implementation; problem-solving strategy integration |
 | demonstration-outcome-alignment | Design of Show for relevant outcomes: examples, non-examples, procedures, process portrayals, behavioral modeling | Event map, component map, structural framework where available | Demonstration script, example/portrayal set, demonstration evidence | Rebuilding the event matrix; designing media system; designing Do practice |
 | application-feedback-coaching-fade | Do tasks, intrinsic/corrective feedback, coaching and fading | Event map, component map, task sequence, performance criteria | Application sequence, feedback rules, coaching/fading record, independent performance evidence | Rebuilding the five-type event matrix; course-level scoring |
