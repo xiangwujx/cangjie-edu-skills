@@ -872,3 +872,9 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 已确认目标书存在OverDrive电子书馆藏条目（电子书ISBN 9781118221198）；条目支持按城市/邮编/图书馆查询，但尚未确认具体可借馆藏。CiNii记录显示纸本ISBN 9780470900406在Tokai University Library Central和Ritsumeikan University Main Library有馆藏。Wiley官方页面目前公开目录、索引和第1章PDF；未找到第2章及后续章节连续正文。USU Faculty Monographs只提供书目记录，不提供全文。
 
 因此完整原著的合法获取渠道已进一步明确，但本轮仍未获得完整文本。该访问状态不改变原著覆盖率与Skill验收结论。
+
+
+## 2026-12-27续审：整合阶段公开展示的操作化边界
+
+复核Merrill 2002、2009年原始文本后，修订 `integration-transfer-public-performance.md`：原著要求反思、个人化创造与公开展示，并说明学习者感知自己已获得真实技能后通常愿意向重要他人展示；“公开展示前先检查基本独立表现”现明确标注为设计者的风险控制扩展，不再归为原著硬性步骤。候选仍为draft。
+相关提交：0930fc9af81b1b00b23d7f1f4c6b37446c65d861
