@@ -496,3 +496,26 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 当前状态：`sources/m99-current-status-2026-12-27.md`
 - 最终验收：`sources/m99-final-acceptance-2026-12-27.md`
 
+
+## m100 — Neil Selwyn, *Education and Technology: Key Issues and Debates* (3rd ed., 2022)
+
+Bloomsbury Academic，英语第三版，2022年；精装ISBN 9781350145542，平装ISBN 9781350145559，ePDF ISBN 9781350145535，232页。八章：教育与技术的定义；技术与教育变迁；教育技术简史；技术与学习；技术与教育机构；技术与教师；人工智能与教育自动化；教育与技术的未来。
+
+**当前状态：内部逻辑验收完成（来源部分可核、部分受限）。** 新库建立7项Skill，全部通过内部逻辑和职责边界复核；2项基于出版社授权预览中的第1章原文，在限定范围内accepted，5项provisional_source_limited。第三版全书连续正文未取得，不宣称全文核验。作者2004、2009年独立论文作为补充来源，不冒充第三版正文。
+
+| 序号 | Skill文件 | 核心功能 | 状态 |
+|---:|---|---|---|
+| 1 | technology-three-aspect-definition.md | 器物、实践与情境三方面界定 | accepted（限定第1章） |
+| 2 | learning-product-process-distinction.md | 学习作为产品与过程的区分 | accepted（限定第1章） |
+| 3 | six-level-context-audit.md | 教育技术六层情境审查 | provisional_source_limited |
+| 4 | historical-promise-comparison.md | 教育技术历史承诺比较 | provisional_source_limited |
+| 5 | digital-native-myth-debunk.md | 数字原住民神话审查 | provisional_source_limited |
+| 6 | digital-divide-beyond-access.md | 接入之外的数字鸿沟 | provisional_source_limited |
+| 7 | edtech-political-economy-audit.md | 教育技术政治经济审查 | provisional_source_limited |
+
+- 来源审计：`sources/m100-selwyn-education-and-technology-source-audit-2026-12-27.md`
+- 旧Skill审计：`sources/m100-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m100-core-skill-cross-audit-2026-12-27.md`
+- 当前状态：`sources/m100-current-status-2026-12-27.md`
+- 最终验收：`sources/m100-final-acceptance-2026-12-27.md`
+
