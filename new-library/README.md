@@ -36,7 +36,8 @@
 - 已完成：m87 — Karl Jaspers《什么是教育？读本》（1977年德文选编本，Hermann Horn编选）。3项Skill依据Jaspers《大学理念》（1923）原文通过内部逻辑验收；其余选文来源待进一步追溯。最终记录：sources/m87-final-acceptance-2026-12-27.md。
 - 已完成：m88 — Donald O. Hebb《行为的组织》（1949年英语原著）。8项Skill通过已读原文范围内的内部逻辑验收；扫描文本可读至约p.174，第8章后半及第9–11章未读。最终记录：sources/m88-final-acceptance-2026-12-27.md。
 - 已完成：m89 — D. W. Winnicott《孩子、家庭与外部世界》（1964年英语合集）。2项Skill通过已读原文范围内的内部逻辑验收；正文仅读取约pp.1–10，其他旧Skill迁移至对应原始论文。最终记录：sources/m89-final-acceptance-2026-12-27.md。
-- 当前下一本：m90 — Émile Durkheim《教育思想的演进》，先核对法文原著书名和版本。
+- 已完成：m90 — Émile Durkheim《法国教育思想的演进》（1904–1905年课程，1938年法语两卷本）。5项Skill通过内部逻辑验收；已区分Halbwachs导言与Durkheim正文。最终记录：sources/m90-final-acceptance-2026-12-27.md。
+- 当前下一本：m91 — 扬·阿摩司·夸美纽斯《大教学论》，先核对拉丁文原著正式书名和版本。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
