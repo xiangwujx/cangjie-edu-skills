@@ -39,7 +39,8 @@
 - 已完成：m90 — Émile Durkheim《法国教育思想的演进》（1904–1905年课程，1938年法语两卷本）。5项Skill通过内部逻辑验收；已区分Halbwachs导言与Durkheim正文。最终记录：sources/m90-final-acceptance-2026-12-27.md。
 - 已完成：m91 — Comenius《大教学论》（1657年拉丁文原著）。8项Skill通过内部逻辑验收；已核验题名页、导言和第13–17、26–32章相关原文。最终记录：sources/m91-final-acceptance-2026-12-27.md。
 - 已完成：m92 — William Stixrud、Ned Johnson《自驱型成长》（2018年英语原著）。2项Skill通过官方样章第1章范围内的内部逻辑验收；其余候选待原文。最终记录：sources/m92-final-acceptance-2026-12-27.md。
-- 当前下一本：m93 — William F. Pinar《自传、政治与性别：1972—1992课程理论论文集》，先核对英文原著正式书名、编者/作者和论文原始发表年份。
+- 已完成：m93 — William F. Pinar《自传、政治与性别》（1994年英语论文集）。2项Skill通过内部逻辑验收；1975年currere原文全文已核。最终记录：sources/m93-final-acceptance-2026-12-27.md。
+- 当前下一本：m94 — William F. Pinar等《理解课程：历史与当代课程话语研究导论》，核对英文原著版次、四位作者贡献及目录。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
