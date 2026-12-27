@@ -56,3 +56,8 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 
 - 第3章候选Skill证据：`../../sources/m85-chapter3-developmental-philosophic-aims-evidence-2026-12-27.md`
 - 第7章候选Skill证据：`../../sources/m85-chapter7-capital-punishment-skill-evidence-2026-12-27.md`
+
+
+## 第10章1973年先行文本补证
+
+Kohlberg 1984年本人著作目录（pp.712–713）及1975年 *Current Bibliography* 均确认其1973年书章“Moral Psychology and the Study of Tragedy”，收入Weintraub与Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*。该书章与1981年第10章题名不同；连续正文、页码及文本关系尚未核验，因此第10章候选仍为provisional_source_limited，不标记accepted。
