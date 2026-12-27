@@ -350,3 +350,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m87-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m87-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m87-final-acceptance-2026-12-27.md`
+
+
+## m88 — Donald O. Hebb, *The Organization of Behavior* (1949)
+
+1949年英语原著，John Wiley & Sons，约335页。8项Skill通过已读原文范围内的内部逻辑验收：neuropsychological-bridge-analysis、field-equipotentiality-analysis、cell-assembly-formation、hebbian-synaptic-postulate、reverberatory-structural-memory-hypothesis、phase-sequence-attention-model、perceptual-learning-development、learning-capacity-development。原文扫描可读至约p.174；第8章后半及第9–11章未读。
+
+- 来源审计：`sources/m88-hebb-organization-behavior-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m88-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m88-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m88-final-acceptance-2026-12-27.md`
