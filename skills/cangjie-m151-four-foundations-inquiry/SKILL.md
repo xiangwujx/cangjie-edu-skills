@@ -2,7 +2,8 @@
 name: cangjie-m151-four-foundations-inquiry
 description: |
   当你拿到一份课程/培训/制度方案，想知道它"凭什么是这样"、哪一维理由被忽略时使用。语言信号：「这份方案的依据是什么」「为什么这样安排」「谁的利益被代表了」「哪一维没考虑到」。适用于方案审议、标准审读、政策分析、教材评估；不适用于纯粹执行细节或技术排错。英文触发：four foundations / philosophical historical psychological social bases / whose knowledge / reveal blind spots.
-source_book: 《课程：基础、原理和问题》 艾伦·奥恩斯坦、弗朗西斯·亨金斯
+source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
+source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第二至五章「四类基础」（哲学/历史/心理/社会）；第三节 M1「四基础」模型与操作化；表2-1 论2—论5；表3-2 课程标准审读
 tags: [four-foundations, inquiry, blind-spots, whose-knowledge, audit]
 related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-eleme
 
 # 四基础追问：用四维理由照亮方案盲区
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮原著核验以Pearson第七版 *Curriculum: Foundations, Principles, and Issues*（2016/2017）正式目录为章节参照；中文第五版《课程：基础、原理和问题》（江苏教育出版社，2013）为辅助版本，二者逐章对应关系尚未独立核对。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作作者逐字引文。解析文本中的“第X节”“表X”“M1—M4”“J1—J9”等内部编号不是原著章节或原著表号。
 
 > 「拿到一份课程方案，依次问四句——它假设什么知识最有价值？它继承了哪些做法？它假设人如何学？它代表谁的利益？四问不必都有答案，但缺一问就说明方案有盲区。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-eleme
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著研究、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表号、模型编号和迁移案例不得冒充原著原表或原著实证案例。
 
 ### 案例 1：课程标准审读（表3-2）
 - **问题**：课程标准被当成中立技术文件，审读无从下手。
@@ -92,13 +97,13 @@ related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-eleme
 - 方案已由更高权威锁定、只待执行的场合。
 - 需要快速给出单一答案的紧急决策。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把四维当清单逐项打勾，不回答"哪一维在本案中决定"。
 - 把冲突论当"社会基础"一节平铺，把"谁受益"去锋。
 - 以美国案例为默认，跨文化解释力不足。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 四基础各章停在介绍流派，深度有限；工具价值在"入口"不在"结论"。
 - 隐藏前提"基础是可分的四维"，而真实设计是四维同时起作用（第五节）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-eleme
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二至五章、M1、表2-1、表3-2 多处锚定）／V2 ✓（可外推到制度/产品规则审读，书中仅以课程为例）／V3 ✓（"技术中立"是幻觉、方案是价值选择，为反直觉判断）
-- **来源文件**：艾伦·奥恩斯坦《课程：基础、原理和问题》LY.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对Pearson第七版书目信息、作者及正式目录，确认当前章节锚点与目录主题基本对应；尚未取得可逐页复核的完整原著正文或LY.md，具体段落与页码待核）；V2 未独立测试（尚无真实课程设计输入、执行记录、实施反馈与复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Allan C. Ornstein & Francis P. Hunkins, *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017.
+- **中文版本**：《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译；中英文版次对应关系尚未逐章核验。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；表号、J编号、模型名称均按解析文本内部编号处理。
 - **蒸馏时间**：2026-12-18
