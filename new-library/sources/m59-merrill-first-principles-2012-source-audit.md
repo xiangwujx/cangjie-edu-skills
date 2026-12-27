@@ -1114,3 +1114,20 @@ Merrill 2009年作者原始论文 *Finding e3 Instruction* 的“Principles for 
 候选 `multimedia-instructional-fit` 已补入五组检查项，并明确外部理论来源归属；仍保持 `source_chapters: [1, 2]`，不映射到第9章。第9章正文取得后再核对是否有媒体选择、实施、交互、导航、同步或其他设计程序需要补充。
 
 来源：Merrill (2009), *Finding e3 Instruction*, author-hosted PDF, pp.14–15; Clark & Mayer (2003), *E-Learning and the Science of Instruction*; Mayer (2001), *Multimedia Learning*.
+
+
+## 4AV. 第10章课程教学策略批判：候选Skill覆盖复核
+
+2012年目录确认第10章 *Critiquing Instructional Strategies in Existing Instruction* 起始于印刷p.219；本轮仍未取得该章连续正文。
+
+将现有 `e3-course-critique-audit` 与Merrill 2009年作者原始论文 *Finding e3 Instruction* 逐项对照。候选已覆盖：
+1. 课程评价表（Table 1）：按组件技能分类，逐项记录示范和应用质量，并单列整体问题；
+2. 教学事件摘要表（Table 2）：逐事件记录Tell/Ask/Show/Do、多媒体、反馈、指导、教练、结构、同伴互动、内容类型和评论；
+3. 示范质量量规（Table 3）：按成分类型检查Tell、Show、媒体、指导、实例数量和结构支持；
+4. 应用质量量规（Table 4）：按成分类型检查Ask、Do、反馈、教练渐退、任务递进和同伴互动；
+5. 对整体任务单独评价，不以成分技能分数替代整体问题评价；
+6. 对作者提出的0–10评分和加权公式明确标注为未检验建议，不当作已验证量表。
+
+对照结果：现有Skill已覆盖可从2009作者原始论文确认的主要评价程序，暂未发现需要新增独立候选的缺项。仍需保持评价对象边界：课程产品质量审查不等于学习者能力测验，也不等于设计阶段原型形成性评价。
+
+限制：2009年论文是独立发表文本，不能替代2012年第10章。第10章是否增加了不同的评价程序、案例分析方法或改进建议编排，仍待目标书正文核验。
