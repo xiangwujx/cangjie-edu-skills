@@ -3,7 +3,7 @@ name: cangjie-m160-schema-governance
 description: |
   当你"学不动/吸收不了"新知识、想诊断是同化还是顺应不足、或想规划一轮深度学习要改造哪些旧观念时使用。语言信号：「学不进去」「听了就忘」「旧观念死活不改」「该更新认知了」。适用于学习规划、知识管理、认知更新、个人成长复盘；不适用于无需改造既有结构的纯增量记背。英文触发：schema / assimilation / accommodation / unlearn / cognitive restructuring.
 source_book: 《发生认识论原理》 让·皮亚杰
-source_chapter: 2.2核心立论④；3.3机制框架（图式/同化/顺应）；5.2核心概念表「图式/同化/平衡化」；7.1模型五（图式治理模型）；7.2⑤图式治理→学习规划；7.4「图式讣告」
+source_chapter: 原著锚点：四场Woodbridge讲座中关于生物适应、认知图式、同化与顺应的讨论；具体讲座映射与页码待原文复核。图式讣告和学习周期治理是本Skill建构。
 tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -39,14 +39,14 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 ### 案例 1：学习的上限由图式改造能力设定（3.3 / 5.2）
 - **问题**：为什么"学不动"——是内容太难还是方法不对？
 - **方法论的使用**：区分同化（既有图式吸收对象）与顺应（对象改造图式），把"学不动"重新诊断为"顺应成本被低估"。
-- **结论**：新知识的吸收速度以既有图式的改造能力为上限。
+- **结论**：已有图式会影响新经验的理解与整合；图式变化需要结合具体任务和学习表现判断，不提出普遍的“吸收速度上限公式”。
 - **结果**：把模糊的学习焦虑，转成可定位的图式改造问题。
 
 ### 案例 2：图式讣告（7.4 落地清单）
 - **问题**：旧观念嘴上放弃了，实际仍以防御形式存续。
-- **方法论的使用**：每次深度学习后，为被杀死的旧观念写一篇百字讣告。
+- **方法论的使用**：学习复盘时记录哪些旧解释得到保留、修正或放弃；“图式讣告”是本Skill的反思练习，不是Piaget原著工具。
 - **结论**：承认死亡是防止复活的仪式。
-- **结果**：把抽象顺应变成有仪式感的知识管理动作。
+- **结果**：把同化与顺应转化为个人知识管理中的反思提示；不把比喻仪式当作认知变化的证据。
 
 ---
 
