@@ -4,7 +4,7 @@ description: |
   当你在纠结"教实用技能还是教抽象规则""学校格式和真实实践二选一"、想让学习者既能解题又能实战时使用。语言信号：「学这个有用吗」「考试和实操哪个重要」「要不要教正规做法」「两种教法选哪个」。适用于数学教育、技能培训、课程设计中的格式与实践平衡；不适用于两种格式已明确互补且都已覆盖的场景。英文触发：dual-scenario training / street math vs school math / complementary practices / situated + abstract / authentic task design.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
 source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 第8节"双场景训练"；第5节"第四步·双场景练习"；第7节"纠偏·努内斯互补修正"；第5节"真问题二"
+source_chapter: 原著锚点：第2章「Missionaries and cannibals (indoors)」与第3章「Life after school」讨论实验任务、学校课程和日常活动中的学习迁移；第5—6章分析超市算术实践。双场景训练方案为本Skill迁移。
 tags: [dual-scenario, street-math, complementary, curriculum, practice]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-transfer-cooling, cangjie-m162-participation-map]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Hutchins 1995系统使用的“分布式认知”、Lave与Wenger 1991的“合法的边缘性参与”、Wenger 1998的实践共同体三维框架，均不能无标注地倒置为本书1988年的原始模型。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
+> **版本与概念边界：**原著为Jean Lave 1988年 *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*，Cambridge University Press。本书讨论日常活动中的数学实践、学校知识与情境化认知。须区分原著的“认知在实践中形成”论点与后续理论术语：Lave在第1章已用“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的“合法的边缘性参与”及Wenger 1998的实践共同体三维框架则属于后续理论发展。解析文本中的双场景训练、等价性检查、迁移降温和参与图谱均为蒸馏者建构。
 
 > 「双场景训练：学校格式与实践格式交替——互补而非对立。」【转述·推断】
 
