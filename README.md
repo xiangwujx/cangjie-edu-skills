@@ -1,6 +1,6 @@
 # 仓颉 Skill 库 · 教育学
 
-> 129 本教育学经典名著，每本蒸馏 7 个可迁移的实用 Skill，共 **903 个**。
+> 129 本教育学经典名著。Skill 数量按每本原著中可独立迁移的方法单元确定，不设每本固定数量上限。
 > 遵循仓颉 RIA++ 蒸馏范式，与本地数学/统计仓颉 Skill 库（m01–m57）同构。
 
 - 方法论框架：见 `FRAMEWORK.md`（能力分层与工作线）
@@ -9,7 +9,7 @@
 ## 规模
 
 - 书籍：129 本（编号段 m58–m186，每段对应一本书）
-- Skill：903 个（每本严格 7 个）
+- Skill：旧版目录统计为 903 个；新库重蒸馏后数量持续变化，903 仅作历史基线，不作为质量验收指标。
 - 蒸馏日期：2026-12-18（末本 m186 补入于 2026-12-22，本索引 2026-12-23 校数）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
@@ -19,7 +19,7 @@
 
 ## 书目索引
 
-| 编号 | 书名 / 作者 | 7 个 Skill |
+| 编号 | 书名 / 作者 | 已识别的 Skill |
 |---|---|---|
 | m58 | 《教育过程》 杰罗姆·西摩·布鲁纳 | m58-four-principles-audit, m58-guided-discovery, m58-honest-translation, m58-intuition-guard, m58-spiral-curriculum, m58-structure-lens, m58-structure-teaching-loop |
 | m59 | 《首要教学原理》 M. 戴维·梅里尔 | m59-activation-interface, m59-demonstration, m59-five-question-audit, m59-guided-fading, m59-integration-transfer, m59-problem-centered, m59-ripple-design |
