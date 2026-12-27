@@ -9,7 +9,7 @@ tags: [memory-palace, method-of-loci, spatial-memory, memorization, mnemonic]
 related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangjie-m153-illusion-of-competence]
 ---
 
-# 记忆宫殿：用空间记忆绕开工作记忆的4槽瓶颈
+# 记忆宫殿：用空间线索组织和提取长期记忆
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153
 
 ## I — 方法论骨架 (Interpretation)
 
-记忆宫殿是古老的定位记忆术（method of loci）的认知科学版：利用人脑超强的空间记忆能力，把待记信息放置在熟悉空间的特定位置，回忆时"走一遍"空间即可逐项取回。它绕开了工作记忆只有约4个槽位的瓶颈，调用长期记忆近乎无限的容量。
+记忆宫殿是古老的定位记忆术（method of loci）：把待记信息与熟悉空间中的特定位置建立联结，回忆时按路线提取。它利用空间线索帮助编码和检索长期记忆，并不真正绕开工作记忆，也不意味着长期记忆容量无限。
 
 机制是把"抽象、无序、易忘的条目"绑定到"具体、有序、稳固的空间位置"——空间本身提供了顺序与索引，回忆变成一次心理漫步。这解释了为何它特别适合清单、演讲提纲、知识点索引这类"有序条目"任务。
 
@@ -40,7 +40,7 @@ related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153
 ### 案例 1：第10章"大脑虽小，空间无限"的记忆术（第10章／4.2）
 - **问题**：工作记忆约4槽，待记清单远超容量。
 - **方法论的使用**：把待记信息放置在熟悉空间的特定位置，回忆即"走一遍"空间。
-- **结论**：空间记忆的超强能力可绕开工作记忆瓶颈，调用长期记忆的近乎无限容量。
+- **结论**：空间线索可为信息提供组织结构和检索路径；记忆宫殿有助于记忆条目，但不能代替理解、练习和长期复习。
 - **结果**：长清单得以按顺序稳定记住。
 
 ### 案例 2：演讲五块的记忆索引（第六节九步闭环案例·应用推断）
