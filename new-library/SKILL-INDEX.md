@@ -1016,3 +1016,26 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m121-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m121-current-status-2026-12-27.md
 - 阶段验收：sources/m121-final-acceptance-2026-12-27.md
+
+
+## m122 — Erik H. Erikson, *Childhood and Society* (2nd ed., 1963)
+
+**当前状态：来源受限；8项Skill依据1963年第二版英文书目/预览及2018年中文译本目录重建。** 英文原著全文未取得；中文目录与1963年版章节结构相符。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [psychosocial-crisis-reframe.md](skills/m122/psychosocial-crisis-reframe.md) | 心理社会危机重释 |
+| 2 | [epigenetic-development-principle.md](skills/m122/epigenetic-development-principle.md) | 渐成原则 |
+| 3 | [eight-stage-psychosocial-map.md](skills/m122/eight-stage-psychosocial-map.md) | 心理社会八阶段 |
+| 4 | [psychosexual-zones-modes-modalities.md](skills/m122/psychosexual-zones-modes-modalities.md) | 区域、模式与形式 |
+| 5 | [historical-relativity-case-reading.md](skills/m122/historical-relativity-case-reading.md) | 病史的相关性与相对性 |
+| 6 | [cultural-childrearing-configuration-analysis.md](skills/m122/cultural-childrearing-configuration-analysis.md) | 文化—养育配置比较 |
+| 7 | [identity-development-and-role-confusion.md](skills/m122/identity-development-and-role-confusion.md) | 同一性发展 |
+| 8 | [case-analysis-four-question-coordinator.md](skills/m122/case-analysis-four-question-coordinator.md) | 发展案例四问 |
+
+- 来源审计：sources/m122-childhood-and-society-source-audit-2026-12-27.md
+- 旧候选审计：sources/m122-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m122-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m122-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m122-current-status-2026-12-27.md
+- 阶段验收：sources/m122-final-acceptance-2026-12-27.md
