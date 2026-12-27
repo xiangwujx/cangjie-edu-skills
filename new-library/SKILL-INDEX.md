@@ -298,3 +298,13 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 旧Skill交叉审计：`sources/m81-legacy-skill-cross-audit-2026-12-27.md`
 
 - 最终验收：`sources/m82-final-acceptance-2026-12-27.md`
+
+
+## m83 — Gareth B. Matthews, *Philosophy and the Young Child* (1980)
+
+原著语言：英语。Harvard University Press，1980年初版，115页。2项新建Skill通过内部逻辑验收：philosophical-puzzlement-recognition、collaborative-philosophical-inquiry。旧版五六岁窗口撤销作者方法归属；其他旧Skill合并、待核或降为共享工具。source_coverage为bibliographic_and_partial_preview。
+
+- 来源审计：`sources/m83-matthews-philosophy-young-child-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m83-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m83-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m83-final-acceptance-2026-12-27.md`
