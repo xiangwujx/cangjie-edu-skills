@@ -2,9 +2,9 @@
 name: cangjie-m157-body-syntonic
 description: |
   当你要教一个抽象概念（几何、物理、数学、系统原理），学生能背定义却无法真正理解，你想设计一个"用身体/直觉就能上手"的类比物时使用。语言信号：「太抽象听不懂」「能不能做个能动手的」「用身体来理解」「讲不明白这个概念」。适用于概念教学、教具与交互设计、把抽象规则变成可操作的具身界面；不适用于纯事实记忆或语言符号本身的学习。英文触发：body-syntonic / turtle geometry / embodied learning / make math tangible.
-source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
-source_chapter: 原著锚点：第3章「Turtle Geometry: A Mathematics Made for Learning」；第5章「Microworlds: Incubators for Knowledge」。身体同构（body-syntonic）为原著概念；本Skill的具身类比设计问句为应用迁移。
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 第3章「Turtle Geometry: A Mathematics Made for Learning」（1993年第二版，起始p.55）为核心；第5章「Microworlds: Incubators for Knowledge」（p.120）为环境设计背景。body-syntonic为原著概念；本Skill的具身类比设计问句与流程为应用迁移。
 tags: [body-syntonic, turtle-geometry, embodied-learning, analogy, abstract-concepts]
 related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit]
 ---
@@ -27,7 +27,7 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 原著以body-syntonic描述学习者将海龟运动与自身身体经验联系起来的理解方式，并讨论学习者如何把计算机对象纳入个人经验。将后者概括为“自我同构”是本Skill的解释性整理，不应与body-syntonic混成一个原著正式双通道模型。
 
-机制是"为抽象概念设计一个具身类比物，让学生用身体而非语言去理解它"。它对抗的是"用语言包裹抽象"的符号表征教学——那种教学把理解推迟到学生已经具备相应的抽象能力之后，形成先有鸡还是先有蛋的死结。
+本Skill将body-syntonic转化为一个设计问题：能否让学习者借助自身动作经验预测、操作和解释一个对象？具身经验可以成为理解入口，但不能替代符号表达、概念定义和形式推理。也不能把所有抽象概念都强行映射到身体动作。
 
 本Skill将这一概念转成可迁移的设计问句：抽象概念教学能否设计与学习者经验相连的操作对象？这是一种设计启发，不适用于所有抽象知识，也不能以具身类比替代符号推理。可用领域远超数学，凡有空间、运动、结构、过程可身体化的概念皆可。
 
@@ -40,7 +40,7 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 ### 案例 1：海龟画正方形、多边形与螺旋（海龟几何章）
 - **问题**：欧氏几何对儿童过于抽象，符号定义难以内化。
 - **方法论的使用**：让儿童指挥海龟前进与转向，用自己的转身、迈步经验去预测和控制海龟轨迹，在操作中做出几何。
-- **结论**：数学可以被"做成"适合学习的形态——先操作后概念。
+- **结论**：海龟几何提供了由操作经验进入几何关系的一种路径；不能据此推出所有数学学习都必须先操作后概念。
 - **结果**：抽象几何获得了可操作的身体经验入口；教师仍可通过提问、示范和支架帮助学习者把操作经验与几何关系连接起来。
 
 ### 案例 2：为最难概念设计海龟式具身活动（第12节行动指引① / 第8节应用①）
@@ -80,10 +80,10 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 1. **定位抽象内核**：写出学生最难理解的那个概念或关系（一句话）。
    - 完成标准：能用一句话说清"抽象在哪里"。
 2. **寻找身体对应**：问"这个概念对应身体什么动作/经验"（转身、迈步、平衡、拉扯）。
-   - 完成标准：找到至少一个可执行、可感知的身体动作与之对应。
+   - 完成标准：找到一个可执行的身体经验，并明确它与目标概念的对应关系及不对应之处。
    - 判停条件：若找不到身体对应，考虑换成视觉/触觉类比，或判断该概念不适合具身法。
 3. **设计类比物**：造出一个"身体同构"的对象或活动（海龟、手势、模型、角色扮演）。
-   - 完成标准：学习者仅凭身体直觉即可预测其行为，无需先学定义。
+   - 完成标准：学习者能利用身体经验提出预测，并在操作、讨论和符号化后解释概念关系；不要求仅凭直觉完成理解。
 4. **先操作后命名**：让学生先操作并观察规律，再由他自己的话给规律命名。
    - 完成标准：学生的命名中体现因果与结构，而非术语复述。
 5. **检验理解**：变换任务（画新图形、解新情境），看学生能否迁移身体经验。
@@ -124,8 +124,12 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
-- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
-- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
+- **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
+- **1993年第二版目录与页码**：前言“The Gears of My Childhood”（pp. xviii–xx）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
+- **理论归属规则**：body-syntonic、microworld、powerful ideas、Proteus of machines等为Papert原著概念；各Skill中的五步法、三条件、诊断流程、评审清单、制度化“错误病历”等为蒸馏者的应用建模，不得倒置为Papert原样提出的程序。
+- **文本核验限制**：MIT Media Lab公开的1993年第二版文本可作为英文原文核验入口；本轮没有逐页核完所有案例与每一处引文。未核实的具体历史项目、案例效果和译文逐字措辞不得标为原文事实。
+- **书目核对来源**：MIT Media Lab原著页面及目录；Basic Books/Hachette官方2020版书目；中文译本图书馆目录与书目记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
