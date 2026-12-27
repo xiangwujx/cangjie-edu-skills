@@ -197,3 +197,21 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 第6章 Instructional Strategies for Problem Solving | 121 | Merrill 2007b任务中心论文；Merrill 2006复杂任务研究 | 整体任务、任务递进、复杂任务候选 | 只有目录标题；不得推定2012章完整方法 |
 
 说明：上述对应关系只是检索和交叉核验路线，不构成2012年目标书章节内容的直接证据。
+
+
+
+## 五类成分知识与四种教学事件的精确映射（Merrill 2009）
+
+| 成分类型 | Table 6：信息/表征 | Table 7：Tell | Table 7：Ask | Table 7：Show | Table 7：Do |
+|---|---|---|---|---|---|
+| information-about | 事实、关联、限定；表征NA | 呈现事实/信息 | 回忆事实/信息 | 无独立事件 | 无独立事件 |
+| parts-of | 名称、描述；部件相对整体的位置 | 呈现名称/位置 | 回忆名称/位置 | 无独立事件 | 无独立事件 |
+| kinds-of | 定义属性；正例/反例 | 呈现定义 | 回忆定义 | 展示正例/反例 | 分类实例 |
+| how-to | 步骤、顺序；程序执行实例 | 呈现步骤/顺序 | 回忆步骤/顺序 | 示范任务 | 执行任务 |
+| what-happens | 条件、结果；过程实例 | 呈现条件—结果 | 回忆条件—结果 | 示范过程 | 预测后果/找出条件 |
+
+来源：Merrill 2009, *Finding e3*, Table 6（期刊p.24）、Table 7（期刊p.25）。
+
+**解释限制：**Table 6中的parts-of具体表征“部件相对于整体的位置”不自动等于Table 7中的Show/Do教学事件。信息/表征分类与教学事件配置是两个层次。整体任务Do仍可能整合parts-of等必要成分，但不能将其误写为parts-of自身有独立Do策略。
+
+**整体任务成分分析另为一轴：**共同步骤→产物/活动→定义属性→排序属性→生成产物的子步骤→示范情境→信息资源（Merrill 2009, Figure 1, journal pp.26）。它不是五类学习结果分类的同义词。
