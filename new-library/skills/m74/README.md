@@ -10,7 +10,7 @@
 
 ## 当前状态
 
-启动审计。旧版七项Skill仅作为逻辑候选，不能直接视为原著已验证方法。原著连续正文当前不可得，source_coverage为bibliographic_and_partial_toc。
+**当前状态：七项Skill已完成内部逻辑验收。** 原著连续正文当前不可得，source_coverage为bibliographic_and_partial_toc；验收不等于原著内容级蒸馏。
 
 ## 七项候选
 
@@ -32,9 +32,15 @@
 - definition-waypoint.md：定义演化与学科前提审查
 - tech-intervention-loop.md：教育技术介入协调闭环
 
-当前状态：7项均为draft，尚未accepted。
+当前状态：7项均为accepted，验收范围为internal_coherence_only；结构为六项专项技能加一项协调器。
 
 交接契约：../../sources/m74-skill-handoff-contracts-2026-12-27.md
+
+## 最终验收
+
+七项均具备统一R/I/A1/A2/E/B结构、输入、适用条件、执行步骤、产出、停止条件、职责交接和来源边界。时间倒置、二次解析章节标签、外部研究归属和绝对化因果判断均已修订。
+
+最终记录：../../sources/m74-final-acceptance-2026-12-27.md
 
 ## 审计重点
 
