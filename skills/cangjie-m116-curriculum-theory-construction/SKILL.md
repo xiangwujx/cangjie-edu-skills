@@ -1,5 +1,5 @@
 ---
-name: m116-curriculum-theory-construction
+name: cangjie-m116-curriculum-theory-construction
 description: 分析课程理论的历史脉络、构建方式及其与教学理论的关系。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
