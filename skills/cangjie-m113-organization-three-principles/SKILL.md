@@ -2,8 +2,8 @@
 name: cangjie-m113-organization-three-principles
 description: |
   当你手上一堆选好的经验/知识点，需要排成有递进、有呼应的结构，而不是平铺罗列时使用。语言信号：「内容怎么排序」「先讲什么后讲什么」「知识点太散」「怎么前后呼应」。适用于课程/教材结构审计、单元序列设计、培训日程编排；不适用于内容无需排序的单次活动或只需清单罗列的场合。英文触发：continuity / sequence / integration / curriculum organization / scope and sequence.
-source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
-source_chapter: 第三章「如何有效组织这些教育经验」；核心立论⑥⑦；认知迁移体系·模型4三性组织
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; originally circulated as Syllabus for Education 360, 128 pp.). The 2013 University of Chicago Press reprint adds a foreword by Peter S. Hlebowitsh (ISBN 9780226086507 / 9780226086644). The 2014 Chinese bilingual edition《课程与教学的基本原理》（ISBN 9787501994564）contains the five-chapter structure and an English text section; its exact copyright-page base printing has not been independently inspected. Page numbers are omitted here because 1949, 2013, and bilingual reprint pagination differs.
+source_chapter: 1949 original, Chapter 3 “How Can Learning Experiences Be Organized for Effective Instruction?”—especially “Criteria for Effective Organization,” “Elements to Be Organized,” “Organizing Principles,” “The Organizing Structure,” and “Planning a Unit.” The three principles are continuity, sequence, and integration.
 tags: [organization, continuity, sequence, integration, curriculum-structure]
 related_skills: [cangjie-m113-experience-not-content, cangjie-m113-four-questions-loop, cangjie-m113-evaluation-as-contrast]
 ---
