@@ -4,7 +4,7 @@ description: |
   当你想提前灌输超纲内容、或纠结"该等一等还是现在就教"、担心拔苗助长时使用。语言信号：「能不能提前教」「这么小能学会吗」「教了那么多怎么没用」「要不要等他长大点」。适用于课程难度定档、超前训练评估、教学时机决策、教材编排；不适用于成熟结构已具备、只需正常练习巩固的场合，也不作为消极等待的借口。英文触发：maturity vs training / readiness / teach ahead of development / pacing instruction / stage matching.
 source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
 source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 4.2"认知成熟与训练（Maturity vs. Training）"；六.第三步"阶段匹配（Match）"；7.1论点六；2.2"认知成熟与训练"命题
+source_chapter: 原著锚点：第一部分第2章「Advances in Child and Adolescent Psychology」；第二部分第2章「Education Principles and Psychological Data」关于成熟、经验与教学的关系。阶段匹配流程为本Skill的教学迁移。
 tags: [readiness, stage-matching, pacing, over-acceleration, timing]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attribution, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle]
 ---
