@@ -2,8 +2,8 @@
 id: illeris2007-learning-outcome-evidence-audit
 name: 学习结果与非学习证据审查
 skill_type: evaluation
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
 ---
 # R — Role
