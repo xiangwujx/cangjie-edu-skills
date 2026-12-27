@@ -588,6 +588,8 @@ Erik H. Erikson, *Childhood and Society*（1963年修订增补第二版）。
 
 ## m123《内在动机：自主掌控人生的力量》
 
+- 1995年英文初版题名：*Why We Do What We Do: The Dynamics of Personal Autonomy*；1996年Penguin平装版副标题为*Understanding Self-Motivation*。
+
 Edward L. Deci with Richard Flaste, *Why We Do What We Do: Understanding Self-Motivation*（1995）。
 
 - 新库Skill：skills/m123/（8项）。
