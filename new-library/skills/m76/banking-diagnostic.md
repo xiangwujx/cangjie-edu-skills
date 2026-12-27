@@ -2,8 +2,8 @@
 id: freire1968-banking-diagnostic
 name: 银行式教育关系诊断
 skill_type: diagnostic
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
