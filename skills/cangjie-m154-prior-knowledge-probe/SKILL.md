@@ -4,7 +4,7 @@ description: |
   当你准备讲新课、做培训，却担心"讲了很多学生还是不会"，或想知道"学生到底带着什么旧观念来"时使用。语言信号：「我都讲过了还是不会」「学生已经有错误理解」「学生不是白纸」「先摸个底」「前概念」。适用于备课开场、教学诊断、培训前测、纠正错误前概念；不适用于创造性破冰或头脑风暴开场（过早探测会锚定思维）。英文触发：prior knowledge / prior conceptions / diagnostic pre-assessment / what students already know / misconceptions。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第一章（原理一）；第二节原理一分条；第四节五步流程①探；第五节论点一／核心概念表「先前知识／前概念」；第七节「先探后教」模型
+source_chapter: 第一章（原理一；章首页10，正文10—39）；第二节原理一分条；第四节五步流程①探；第五节论点一／核心概念表「先前知识／前概念」；第七节「先探后教」模型（蒸馏材料）
 tags: [prior-knowledge, misconception, diagnostic-assessment, pre-assessment, teaching]
 related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-feedback, cangjie-m154-development-climate-fit, cangjie-m154-self-regulated-handover]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-structure-mapping, cangjie-m154-targeted-practice-
 
 > 「学生的已有知识会促进或阻碍学习：准确而激活的先备知识是学习的支点，错误的前概念则是静默的破坏者；教学必须先探明学生'已经在那里'的东西。」【转述·推断】
 
-— 据解析文本「第二节 核心立论·原理一」与「第五节 论点一」【转述·推断】，锚点：第一章（A级）、第四节五步流程①探、核心概念表「先前知识／前概念」、第七节「先探后教」模型
+— 原著定位：Introduction, p. 4（原理一总述）；Chapter 1, pp. 10–39。引号内为本Skill的综合转述，不是原著逐字引文；「先探后教」是蒸馏者操作模型。
 
 ---
 
