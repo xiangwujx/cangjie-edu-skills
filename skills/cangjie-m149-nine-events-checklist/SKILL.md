@@ -2,15 +2,18 @@
 name: cangjie-m149-nine-events-checklist
 description: |
   当你备一节课/设计一次培训，想知道环节该怎么排、有没有漏掉关键环节时使用。语言信号：「一节课分几个环节」「是不是该先引起注意再讲」「九步教学法怎么套」「讲了没人听怎么办」。适用于结构良好知识技能的备课自检、培训流程设计；不适用于探究式/项目式课堂，也不把九事件当成"每课必满的好课标准"。英文触发：nine events of instruction / instructional events / lesson sequence / Gagné Briggs events.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 三.认知迁移建构模型四"九大教学事件"；表13论点七；二.总纲表3论点七；七.理性批判〔纠偏〕误读一；四.解析本书方法论第六种"规程化"
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著锚点：第四版第12章「A Theory of Instruction」及表12.1，包含九项教学事件与相应内部学习过程。解析材料锚点：第三节九大教学事件模型、表13及第四节规程化分析。
 tags: [instructional-events, lesson-design, checklist, learning-stages, sequence]
 related_skills: [cangjie-m149-condition-matrix, cangjie-m149-transfer-test, cangjie-m149-five-step-design]
 ---
 
 # 九大教学事件自检：把环节对齐学习阶段，而非凑满流程
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「事件对应学习阶段（注意—习得—储存—提取—迁移），错位则加工不进入……九事件是通用骨架，不是每课必满。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-condition-matrix, cangjie-m149-transfer-test, cang
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：研学课的九事件排布（三.（三）场景二，解析文本迁移演示）
 - **问题**：一次科技研学课"设计公平分组规则"该如何排环节？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m149-condition-matrix, cangjie-m149-transfer-test, cang
 - 探究式、项目式、讨论式课堂——强行九步会压住好奇与自主。
 - 只需一次性告知结论的极短场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 仪式化：把"外部条件的通用骨架"当"质量评价表"，九步齐全≠学习发生（七.纠偏误读一）。
 - 空事件：脱离真实任务的先行呈现，事件再齐全也只是科目包装（解析文本引梅瑞尔批判）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 九事件主要出自《教学设计原理》体系，在《学习的条件》初版中并无九步；解析文本已做归属澄清。
 - 对动机与情感维度着墨薄，ARCS 等模型另需补位。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m149-condition-matrix, cangjie-m149-transfer-test, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（三.模型四、表13论点七、二.表3论点七、七.纠偏误读一、四.规程化多处佐证）／V2 ✓（可外推到备课自检、培训流程设计等场景）／V3 ✓（"缺环比满环更值得关注""九步齐全≠好课"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
