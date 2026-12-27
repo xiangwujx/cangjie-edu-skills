@@ -948,3 +948,32 @@ Google Books记录确认目标书书目和预览入口，但当前研究路径�
 Google Books目标书记录的“Selected pages / Common terms and phrases”返回若干词条，包括“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Design a Problem Prototype”“Acquire a Sample of Problem Portrayals”“Design Strategies for Component Skills”等。它们可作为索引/章节术语线索，帮助定位可能的正文结构；当前返回结果没有这些标题对应的连续正文段落，因此不作为程序性证据，也不提升目标书正文覆盖率。
 
 本轮再次尝试按Google Books检索目标书Chapter 5/6具体标题与术语，仍未取得可读取正文。Wiley页面公开内容仍限目录、索引和Chapter 1摘录；USU iBook项目PDF直接提供第2章概念图、p.39和p.50间断页面。第3–22章连续正文仍未取得。
+
+
+## 2026-12-27续审：第三轮职责边界与停止条件修订
+
+新增4项实际修订：
+- `prior-experience-activation.md` 与 `structured-peer-interaction.md`：区分激活内容/经验相关性判断与同伴分享的组织机制。
+- `structural-framework-design.md`：区分成分分析产出的设计者任务图与供学习者使用的支持性结构。
+- `complex-task-performance-scaling-assessment.md`：区分教学任务递进与测评任务分级，避免测评调整反向改变教学序列。
+- `complex-task-performance-scaling-assessment.md`、`problem-centered-component-in-context-sequence.md`、`structural-framework-design.md`、`tell-show-ask-do-instructional-interactions.md`：补充明确停止条件，防止无效延长或机械填满所有教学事件。
+
+以上4项职责边界修订及4项停止条件补充均已成功写回。新增提交：
+- prior experience: d5b2d17e11b925e32468676f1ead0ea020a1124e
+- peer interaction: 2352788d1ceb77edb0b2595c1873dda086ba3739
+- structural framework: 70314d3a8dd749d2604cd903dc7b6a5c450ef7a2
+- complex-task scaling: 612ffc00259d31752807c831f18375b263b6a628
+- complex-task stop condition: 79f1ddda0764e5d8c67c3ac21f78f0b5bbfe0221
+- problem-centered sequence stop condition: 46da23010fe98a1226e600882dd1d17935cb5553
+- structural framework stop condition: ab8bf643ffbab7f53742f6db613ca05f67b354ee
+- interaction events stop condition: 1ab9698b1ac16bd37a46a877981d3eb9ff412522
+
+## 2026-12-27续审：候选文件质量检查项复验
+
+对15个候选文件重新检查：
+- 15个文件、15个唯一ID；
+- 15项全部保持draft；
+- R/I/A1/A2/E/B六段结构完整15/15；
+- 每项均有明确产出15/15；
+- “原著依据与证据边界”段落完整15/15；
+- 显式停止条件仍有4项未完成补齐，分别为complex-task scaling、problem-centered component sequence、structural framework、Tell/Show/Ask/Do；上述4项已在本轮补齐，待下一次全量复验确认。
