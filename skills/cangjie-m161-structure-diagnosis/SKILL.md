@@ -4,7 +4,7 @@ description: |
   当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：structure diagnosis / cognitive water level / conservation probe / reversibility test / stage check.
 source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
 source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 六.第一步"结构诊断（Diagnose）"；2.3"阶段诊断镜"；9.1"阶段水位诊断器"；4.2"认知发展四阶段"
+source_chapter: 原著锚点：第一部分第2章「Advances in Child and Adolescent Psychology」；第二部分第2章「Education Principles and Psychological Data」。守恒、可逆性与观点采择是相关发展研究中的任务线索；三探针组合为本Skill建构。
 tags: [diagnosis, conservation, reversibility, stage, prerequisite]
 related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-training-match, cangjie-m161-image-vs-operation, cangjie-m161-action-symbol-ladder]
 ---
