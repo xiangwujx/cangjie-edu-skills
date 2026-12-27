@@ -2,7 +2,8 @@
 name: cangjie-m161-four-factor-attribution
 description: |
   当你面对成长/学习瓶颈，想弄清"为什么不会"、避免把一切都归咎于"不努力"或"没天赋"时使用。语言信号：「他到底是没开窍还是没练」「是不是天赋不行」「资料给够了怎么还不会」「问题出在哪一环」。适用于学习困难归因、团队能力诊断、自我瓶颈分析、培训复盘；不适用于需要立即给出操作步骤的纯执行场景。英文触发：four-factor attribution / nature vs nurture / growth bottleneck / maturity experience equilibration / root cause of learning failure.
-source_book: 《教育科学与儿童心理学》 让·皮亚杰
+source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
+source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
 source_chapter: 六.第二步"机理归因（Explain）"；4.2"四因素发展模型"；9.1"四因素归因盘"；1.2立论三
 tags: [attribution, four-factors, equilibration, bottleneck, root-cause]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-reinvention-principle]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-trainin
 
 # 四因素归因盘：把"不会"拆成三种不同病因
 
-## R — 来源摘录（解析稿归纳，非逐字原文）
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「第二步·机理归因（Explain）：追问'不会'的性质——是结构未熟（发展问题）、经验缺失（材料问题），还是图式错误（建构问题）？三种'不会'处方完全不同。」【解析稿整理；原著页码待核】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-trainin
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
 ### 示例 1：分数教学中的图式归因（蒸馏者构造示例）
 - **问题**：学生判断"1/3 比 1/2 大，因为 3 比 2 大"，学不会分数比较。
@@ -92,12 +97,12 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-trainin
 - 问题完全在外部资源或制度层面（如没有教材、班级规模过大），不在学习者发展机制内。
 - 对方需要的是情绪支持而非归因分析时。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 单一因素决定论：把一切归于天赋或归于教育——教育因果力永远是"有条件的因果力"。
 - 把教育视为"从外部塑造"的力量，忽略必须经由儿童主动建构。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 低估社会文化作用：维果茨基批评其忽视语言与文化的脚手架功能（8.1）。
 - 平衡化作为内部自我调节难以直接观测，操作化一直是后续研究难点（4.2）。
@@ -117,6 +122,8 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-trainin
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.第二步、4.2四因素、9.1四因素归因盘、1.2立论三多处佐证）／V2 ✓（可外推到团队能力诊断、自我瓶颈复盘等书中未明说场景）／V3 ✓（"教育是有条件的因果力""三种不会处方不同"为反直觉判断）
-- **来源文件**：让·皮亚杰《教育科学与儿童心理学》.md
+- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
+- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
 - **蒸馏时间**：2026-12-18
