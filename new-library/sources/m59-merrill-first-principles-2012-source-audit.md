@@ -995,3 +995,16 @@ information-about的portrayal在Table 6明确为NA，因此候选Skill不应自�
 Table 7脚注明确说明该策略表改编自Merrill 1999、2001年材料。因此，不能将该表说成2009年首次提出，也不能未经核验将其直接归入2012年目标书正文。2009年作者论文是直接可查证的公开呈现来源。
 
 作者原始论文：https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf
+
+
+
+## 4AP. 第3、4章原著正文获取路径复核（无新增连续正文）
+
+本轮再次核对出版社与大学馆藏书目入口：
+- Wiley出版社目标书页面公开提供“Read an Excerpt”、目录、索引和Chapter 1 PDF入口；目前未发现第3章或第4章公开下载入口。
+- Utah State University Digital Commons的2012年书目记录确认作者、出版社、出版年份和书籍说明，但页面没有公开可下载的完整正文。
+- OverDrive条目确认ISBN 9780470900406电子书馆藏/借阅入口，但当前公开页面未提供可直接读取的第3、4章正文。
+
+因此，本轮没有取得2012年目标书第3章（p.47起）或第4章（p.69起）的连续原文。Merrill 2009年作者原始E3论文仅作独立年份的理论交叉核验，不计入2012年目标书章节覆盖。相关候选的 `source_chapters` 继续留空；不得据目录相似或作者理论一致提前标记章节完成。
+
+本次检索未改变“2012年目标书可读正文：第1章完整摘录 + 第2章两个间断片段”的证据边界。
