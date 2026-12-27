@@ -53,3 +53,8 @@ Bibliographic corrections are written back to the three affected candidate files
 - The author publications page lists Merrill 2007b as JRTE 40(1), pp.33–50, but the article's own PDF first page, the Taylor & Francis journal page and ERIC all identify pp.5–22. Use the article PDF/publisher/ERIC pagination. Specific printed locations confirmed from the PDF: Table 2 p.13, Figure 8 p.16, Table 3 p.17.
 - Merrill 2002's four performance levels (problem/task/operation/action) occur on ETR&D printed p.46, not p.45; the audit record has been corrected.
 - Merrill 2009's *Finding e3 Instruction* author PDF confirms Table 2 on article p.19, Table 3 on p.20, Table 4 on p.21, Table 6 on p.24, and Table 7 on p.25 when using the journal pagination 15–26. This is consistent with the current candidate references.
+
+
+## 2007b task-progression pinpoint citation correction
+
+The complete-task/worked-example rule is in Merrill 2007b's task-progression discussion on journal pp.7–8; the operational four-step task-progression procedure continues on p.9. Earlier audit notes that cited pp.36–37 used the alternative pagination shown on the author's publication page (pp.33–50), not the journal/PDF pagination. These have been corrected to journal pp.7–9 (and pp.7–8 for the worked-example rule). This is a pagination discrepancy only, not evidence of a different text.
