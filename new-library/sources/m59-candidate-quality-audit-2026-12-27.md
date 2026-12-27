@@ -216,3 +216,14 @@ Wiley官方产品页与独立书商目录交叉确认了2012年版22章的完整
 - **应用与指导渐退**：加入Ask/Do区分、反馈、教练撤除、多样任务和同伴互动的质量审查标准。
 
 该轮修订加强了2009年作者原始文本的可追溯性和候选Skill的可执行性。所有15项候选仍为draft；2012年第3–10、15–19章正文仍未取得，不能据此提高2012年目标书覆盖率。
+
+
+## 十八、教学策略层级与TALQ归属纠正
+
+本轮对Merrill 2009年章节原始PDF和Frick等人2010年研究章节作了区分核验：
+
+- Merrill本人提出Level 0–3：信息呈现；增加一致示范；再增加一致应用、反馈和渐退教练；最后采用整体任务递进的任务中心策略。作者明确将复杂任务表现随层级递增写作假设，不能当作已验证量表。
+- 2009年章节第2页的“A Scale for Rating Instructional Strategies”位于Editors’ Foreword，署名CMR & ACC；不能直接归为Merrill本人提出的独立量表。
+- Google Books索引中的“TALQ Scales”指Frick等人开发的Teaching and Learning Quality学生课程评价问卷（2010），其测量对象是学生对学业学习时间、学习进步、真实任务、激活、示范、应用、整合、满意度等的自评；不属于Merrill原创方法。
+
+因此，原先“教学策略质量等级/Teaching and Learning Quality Scales”存在名称和归属混淆。已将待核验方法方向统一修正为“Merrill教学策略层级（Levels of Instructional Strategy）”，并把TALQ作为第20–21章可能涉及的外部研究工具单独核验。TALQ不计入正式候选Skill数量。
