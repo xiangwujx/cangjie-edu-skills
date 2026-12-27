@@ -27,6 +27,12 @@
 
 七项全部重写，新增三育整合设计。撤销“各能力达到极致”“成长阶段重发达/成熟阶段重调和”“美育为最高枢纽”“康德三大批判直接移植”等未经原文支持的说法。五步流程和每日审美实践明确标为本库操作化。
 
+## 本轮复核修正（2026-12-27）
+
+- 全库交叉引用检查发现三项旧名称残留：complete-person-audit、development-harmony-balance、know-feel-will-diagnosis曾引用不存在的`cangjie-m124-integrated-education-design`。
+- 已统一修正为`cangjie-m124-integrated-three-education-design`。
+- 回读8项Skill，六段结构、quality_checks和related_skills引用全部通过静态检查，无断链。
+
 ## 验收状态
 
 原文文本层面核验完成；八项Skill通过结构、输入输出、边界和职责交接审查。思想来源仍需结合外部学术考证，不将可能影响写成确定结论。
