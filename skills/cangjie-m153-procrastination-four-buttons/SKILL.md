@@ -2,7 +2,8 @@
 name: cangjie-m153-procrastination-four-buttons
 description: |
   当你明知该做却迟迟不动、总想"等状态好了再开始"，或反复自责"我就是拖延的人"时使用。语言信号：「不想开始」「等会儿再做」「我就是爱拖」「明早再说」「一坐下就拿起手机」。适用于启动困难、建立学习/工作习惯、戒掉手机分心、备考启动；不适用于伴随焦虑或抑郁的病理性拖延（需专业支持）。英文触发：procrastination / habit loop / pomodoro / cue routine reward / just start 25 minutes。
-source_book: 《学习之道》 芭芭拉·奥克利
+source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
+source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第5—6章「预防拖延／小恶魔」；第9章「与拖延症较劲」；1.2立论四（拖延管理论）；4.2「拖延的习惯僵尸」；4.2「番茄工作法」；七.1论点五
 tags: [procrastination, habit-loop, pomodoro, cue-routine-reward, activation]
 related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m153-illusion-of-competence, cangjie-m153-sleep-consolidation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 # 拖延四按钮：不是自责，是逐项改造习惯僵尸
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为Barbara Oakley 2014年原著 *A Mind for Numbers*，中文《学习之道》（机械工业出版社，2016）。不要与Barbara Oakley、Terrence Sejnowski等人的MOOC课程 *Learning How to Learn* 或后续同名书混为一谈。本卡中文引号多为解析转述或方法归纳；只有能在原著中定位的英文/中文版本句子才可标为直接引文。解析者自拟的“按钮”“流程”“四槽”等模型须与作者论述区分。
 
 > 「拖延不是懒惰，是习惯僵尸——信号、惯式、奖励、信念，每一环都可以改造。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**作者的个人经历、原著举例、相关研究与本Skill构造的练习示例必须分别标明。方法归纳、流行学习技巧与原著的具体论证不能混写；若案例来自解析文本而非原著，须明确标出。
 
 ### 案例 1：习惯僵尸四环节的家庭版干预（2.2理论革新／4.2）
 - **问题**：学习者一坐下就分心，陷入"信号→惯式→奖励→信念"的自动回路。
@@ -94,13 +99,13 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 - 需要长时段深度心流的创造性工作——25分钟可能过碎，宜改50/10或90分钟块。
 - 纯粹的放松休息——不要用番茄钟绑架 legit 的休息。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 用自责代替干预——"四环节都没改好是我的错"会诱导更深的自我否定。
 - 把25分钟当铁律——原则（小承诺＋规律休息）重于时长，灵活调整。
 - 只拆惯式不改信号——环境中的触发源仍在，旧回路会反复接管。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 拖延章节的自助边界模糊，对慢性拖延可能诱导自责（8.1）。
 - 成书于2014年，智能手机与算法流成为最大的"惯式劫持者"，书中干预需补"休息不刷手机"一条。
@@ -120,6 +125,8 @@ related_skills: [cangjie-m153-dual-mode-switch, cangjie-m153-chunking, cangjie-m
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5—6章、第9章、1.2立论四、4.2拖延的习惯僵尸／番茄工作法、七.1论点五、7.2短句多处佐证）／V2 ✓（可外推到写作、备考、职场启动困难等书中未逐一展开的场景）／V3 ✓（"拖延是习惯僵尸非人格缺陷""武器不是自责而是改造按钮"为反直觉判据）
-- **来源文件**：芭芭拉·奥克利《学习之道》.md
+- **验收状态**：V1 部分核对（已核对2014年英文原著书目信息、2016年中文译本目录及可查原著节选；当前尚未取得可逐页复核的完整英文原著/LY.md，具体引文与页码仍待核）；V2 未独立测试（尚无真实学习任务输入、执行记录和延迟测验）；V3 未系统检验（尚未完成反例、个体差异与失效条件测试）。
+- **原著底本**：Barbara A. Oakley, *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*, Tarcher/Penguin, 2014.
+- **中文版本**：《学习之道》，机械工业出版社，2016，教育无边界字幕组译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；中文译本章节与原著英文版的逐页对应仍待核。
 - **蒸馏时间**：2026-12-18
