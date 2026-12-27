@@ -1884,3 +1884,21 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 
 ### 证据来源
 Merrill, M. D. (2009). “Finding e3 (effective, efficient and engaging) Instruction.” *Educational Technology*, 49(3), 15–26. 本轮逐表复核的作者论文网页文本：含摘要/评价流程、Tables 1–4、Table 6/7、Figure 1/2及相关解释段落。该来源是2009作者原文，不计入2012目标书直接章节覆盖率。
+
+
+## 2026-12-27续审：第2章教学策略层级片段与E3候选映射修正
+
+重新读取犹他州立大学公开的 *First Principles of Instruction – iBook Textbook Creative Project* PDF。该项目文件明确说明其教材内容和图示由M. David Merrill提供，展示的是2012年教材iBook页面。可直接核验的第2章印刷p.39片段包含：
+- “APPLICATION (LEVEL 2)”：Level 2是在information plus demonstration策略上增加application；
+- 若把Level 0 information-only策略修订，加入适当demonstration可带来学习增益；
+- 同页说明单纯回忆讲授内容或标记为练习的选择题不构成有效应用，应用要求学习者使用技能完成具体问题；
+- Guidance片段说明，指导可帮助学习者把一般信息及其具体应用联系到既有技能或知识结构；适当指导增强示范学习效果；
+- Multimedia片段指出，多媒体应实施规定的教学事件与功能，单纯装饰性或吸引注意的媒体可能分散学习者注意。
+
+该页只呈现部分内容，不能复原完整Level 0–3层级说明或第2章全部原则。根据这一直接片段，修订了 `new-library/skills/m59/e3-course-critique-audit.md`：将 `source_chapters` 从[1]改为[1,2]，增加第2章p.39的明确来源引用，并严格限定p.39只支持Level 0、加入示范、Level 2加入应用这几项可见主张；Level 3完整定义仍依据作者其他年份原始文本，不冒充2012页39已覆盖。
+
+另核对同一iBook项目文件的章节导航，确认第2章目录至少列出2.4 “First Principles of Instruction and Levels of Instructional Strategy”、2.5 “Evaluating Complex Problem Solving”、2.6 “Demonstration Course – First Aid”，其后为Summary、Principles、Application和Coming Next。目录信息只用于章节定位；2.5评价程序与2.6完整案例仍未获得连续正文。
+
+**覆盖率不变：**2012年目标书第1章完整公开摘录；第2章仅p.39、p.50间断片段；第3–22章连续正文未取得。15项候选仍全部draft。此次修订只纠正一项候选的来源映射，不代表第2章验收通过。
+
+来源：Utah State University, *First Principles of Instruction – iBook Textbook Creative Project*, 项目PDF印刷页9（显示目标书印刷p.39）及页6–7（第2章目录导航）；Wiley目标书官方书目页。
