@@ -1,7 +1,7 @@
 ---
 name: cangjie-m85-plus-one-dialogue
 description: |
-  当你想说服别人、推动对方道德认知升级，却发现"讲太深听不懂、讲太浅没触动"时，用"只高一级"的论证去撬动对方，而非灌输最高道理。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
+  当你想推动道德讨论深入，却发现论证跨度过大、对方难以理解时，使用下一阶段论证，并配合认知冲突与开放对话，而非直接灌输最高阶段的道理。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
 source_book: Moshe M. Blatt & Lawrence Kohlberg, “The Effects of Classroom Moral Discussion upon Children's Level of Moral Judgment” (Journal of Moral Education, 4(2), 1975, pp. 129–161); Lawrence Kohlberg, “Moral Education for a Society in Moral Transition” (Educational Leadership, Oct. 1975, pp. 46–54)
 source_chapter: 期刊论文原始研究；m85《道德教育的哲学》卷一目录未列出“+1讨论规则”专章。
 source_status: Blatt & Kohlberg 1975 论文书目与摘要已核实；Kohlberg 1975 年同期文章全文可核，明确列出“下一阶段推理、认知冲突、开放对话”三项条件。不能把它简化为每个个体固定加一级的算法。
@@ -9,11 +9,11 @@ tags: [plus-one, dialogue, scaffolding, moral-education, persuasion]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview, cangjie-m85-just-community]
 ---
 
-# +1 规则对话：只讲"高一级"的道理，让讨论成为助产士
+# +1 规则对话：引入下一阶段论证，配合认知冲突与开放讨论
 
 ## R — 来源与归属 (Provenance)
 
-Blatt 与 Kohlberg 1975 年的课堂道德讨论研究是本 Skill 的主要原始依据。研究摘要报告了课堂道德问题讨论后实验组道德判断水平相对提高的结果。将“比当前推理水平高一级的论证”作为教学策略，有同期研究与后续实践文献支持；但“最优跨度必然恰好为一级”“跳过两级必然无效”等绝对表述不能仅凭该实验摘要推出。
+本 Skill 的直接理论依据包括 Kohlberg 1975 年全文文章 “Moral Education for a Society in Moral Transition”，其中明确提出下一阶段推理、认知冲突与开放对话三项发展条件；Blatt 与 Kohlberg 1975 年的课堂道德讨论研究提供相关实验依据。将“比当前推理水平高一级的论证”作为教学策略，有同期研究与后续实践文献支持；但“最优跨度必然恰好为一级”“跳过两级必然无效”等绝对表述不能仅凭该实验摘要推出。
 
 ---
 
@@ -33,13 +33,13 @@ Blatt 与 Kohlberg 1975 年的课堂道德讨论研究是本 Skill 的主要原�
 
 ### 案例 1：Blatt 与 Kohlberg 的课堂道德讨论研究（1975）
 - **问题**：如何在课堂上推进学生的道德判断，又不变成灌输？
-- **方法论的使用**：呈现高于学生现有阶段一级的论证，组织讨论而非由教师裁判。
+- **方法论的使用**：教师先支持并澄清高于班级较低阶段的论证；当学生理解后，再逐步引入更高水平论证，并通过认知冲突与开放对话推进讨论。
 - **结论**：柯尔伯格 1975 年综述所引的课堂项目报告显示，实验班约四分之一至二分之一学生上移一个阶段，对照班基本未变；这一结果受样本、教师引导和项目条件限制，不能推成普遍效果。
 - **结果**：支持“下一阶段论证＋认知冲突＋开放对话”的组合条件；不是单一 +1 变量的独立因果证明。
 
 ### 案例 2：亲子沟通中的分层论证（蒸馏者迁移应用，非原始实验案例）
 - **问题**：孩子犯错时，家长讲大道理无效。
-- **方法论的使用**：先判断孩子阶段，再用高一级的论证对话，避免跨度过大的说教；具体跨度应根据对方理解和讨论反馈调整。
+- **方法论的使用**：先听取孩子的理由，估计其当前理解，再选择可理解但有挑战的论证；不进行正式阶段定级。
 - **结论**：适度引入高于当前理解水平的论证可能有助于推动思考；具体跨度须根据理解情况调整。
 - **结果**：家长与教师可用的一套"沟通阶梯"，把抽象的阶段论落成日常对话。
 
@@ -88,7 +88,7 @@ Blatt 与 Kohlberg 1975 年的课堂道德讨论研究是本 Skill 的主要原�
 
 ### 不要在以下情况使用此 skill
 
-- 对方完全零基础、无可竞争理由的新知灌输——没有"现有阶段"可加一。
+- 对方尚未理解问题或缺少基本概念时，应先补足事实和概念，不急于引入阶段性论证。
 - 时间极紧、只需一次性告知结论的场合。
 - 紧急安全裁决——没有讨论空间。
 
