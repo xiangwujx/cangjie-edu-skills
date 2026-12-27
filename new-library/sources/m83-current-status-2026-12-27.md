@@ -26,9 +26,10 @@ source_coverage：bibliographic_and_partial_preview。1980年原著完整连续�
 - underestimation-alert：降为共享的评价偏差审查工具；作者批评Piaget不等于提出“低估警报”模型。
 - wonder-archive：降为共享的提问记录工具；原著未见固定档案流程。
 
-## 下一步
+## 验收结论
 
-1. 按9章目录检查旧Skill内容是否真实对应原著。
-2. 只从原著明确支持的“哲学困惑识别”和“共同探究”提炼方法。
-3. 对文本对读、故事/幻想的教学迁移保持来源边界。
-4. 完成交叉审计与内部逻辑验收，不将预览不足包装成全文蒸馏。
+m83已完成内部逻辑验收：2项新建Skill accepted。旧版five-six-window撤销作者方法归属；invitation-detector并入困惑识别；playmate-cultivation与probe-over-answer合并为共同探究；text-juxtaposition待核；underestimation-alert与wonder-archive降为共享工具。
+
+source_coverage：bibliographic_and_partial_preview。
+验收范围：internal_coherence_only。
+最终报告：m83-final-acceptance-2026-12-27.md。
