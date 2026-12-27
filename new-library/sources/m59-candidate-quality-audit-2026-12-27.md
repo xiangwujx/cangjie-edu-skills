@@ -614,3 +614,14 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 处理：将访谈/信息采集和组件技能检查表登记为第15章可能的方法单元；不依据索引词项推断具体问题、表格字段、步骤或评分规则；不新增Skill。取得2012年第15章正文及其表格/附录后，再决定将它们并入现有成分分析Skill还是拆为独立工具/方法Skill。
 
 当前 Skill 已在边界段明确标记此缺口，source_chapters继续为空。
+
+
+## 四十七、PowerPoint评价附录的独立工具边界
+
+2012年目标书目录在第22章后另列Appendix *Adding Assessment Capabilities to PowerPoint*，起始p.451。Wiley目录、Google Books索引和其他书目均确认该附录存在，但未取得附录连续正文或可运行文件。
+
+索引/目录只能确认它涉及PowerPoint中的assessment capabilities；不能推断其是宏、VBA、表单、测验按钮、数据汇总还是其他实现方式。也不能据此把附录直接归入现有复杂任务表现分级Skill或第18章设计评价Skill。
+
+处理：将附录列为独立的工具/技术方法待核验项。若取得正文，应审查其目标、运行环境、所需输入、执行步骤、输出、版本兼容性和安全限制，再决定是否形成独立技术Skill或作为评价Skill的工具附件。当前不新增Skill。
+
+该附录尚未取得正文，不计为现有15项候选覆盖。
