@@ -17,6 +17,8 @@
 6. `public-school-justice-education-boundary-analysis.md` — 公立学校正义教育的权利与制度边界分析（第8章候选；依据作者1984年回顾及1966/1967年书目证据，尚缺连续正文，状态 provisional_source_limited）。
 7. `religious-thinking-beyond-justice-analysis.md` — 道德发展与宗教思考的边界分析（第9章候选；Kohlberg与Clark Power合著，依据作者1984年回顾和Zygon正式出版元数据，尚缺连续正文，状态 provisional_source_limited）。
 8. `tragedy-justice-limits-analysis.md` — 悲剧经验与正义理论边界分析（第10章候选；依据作者1984年回顾和书目证据，尚缺连续正文，状态 provisional_source_limited）。
+9. `developmental-philosophic-aims-analysis.md` — 发展性—哲学性教育目标分析（第3章候选；Kohlberg与Rochelle Mayer合著，依据作者1984年回顾及1972年原始论文摘要，尚缺连续正文，状态 provisional_source_limited）。
+10. `capital-punishment-constitutional-moral-analysis.md` — 发展心理学、正义论证与宪法审查的结合分析（第7章候选；Kohlberg与Donald Elfenbein合著，依据作者1984年回顾及1975年原始论文摘要，尚缺连续正文，状态 provisional_source_limited）。
 
 ## 旧版七项处理
 
@@ -28,7 +30,7 @@
 
 ## 当前创建状态
 
-m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8章已建立1项来源受限候选；第9章已建立1项合著来源受限候选；第10章已建立1项来源受限候选，尚未原著内容级验收。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
+m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立1项来源受限候选，尚未原著内容级验收；第6章已建立1项来源受限候选，尚未原著内容级验收；第8章已建立1项来源受限候选；第9章已建立1项合著来源受限候选；第10章已建立1项来源受限候选，尚未原著内容级验收；第3、7章也各建立1项合著来源受限候选。数量不设上限，不为凑数拆分概念，也不把其他作者章节归为Kohlberg。
 
 ## 来源限制
 
@@ -51,3 +53,6 @@ m85 Skill 创建继续进行中。第1章已新增独立Skill；第2章已建立
 - 第9章候选Skill证据：`../../sources/m85-chapter9-religious-thinking-skill-evidence-2026-12-27.md`
 
 - 第10章候选Skill证据：`../../sources/m85-chapter10-tragedy-skill-evidence-2026-12-27.md`
+
+- 第3章候选Skill证据：`../../sources/m85-chapter3-developmental-philosophic-aims-evidence-2026-12-27.md`
+- 第7章候选Skill证据：`../../sources/m85-chapter7-capital-punishment-skill-evidence-2026-12-27.md`
