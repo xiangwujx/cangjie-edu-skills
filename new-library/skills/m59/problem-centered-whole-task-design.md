@@ -8,7 +8,7 @@ status: draft
 claim_status: mixed
 source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.43–59; Merrill 2007b, JRTE 40(1), pp.9–10."
-  - "Merrill 2002, Performance Improvement 41(7), pp.39–44; Merrill 2007, JRTE 40(1), pp.5–22."
+  - "Merrill, M. D. (2002). A pebble-in-the-pond model for instructional design. Performance Improvement, 41(7), pp.41–46. DOI: 10.1002/pfi.4140410709; Merrill 2007, JRTE 40(1), pp.5–22."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill 2012, Chapter 1, printed pp.17–18 (problem-centered course/module purpose)."
 
