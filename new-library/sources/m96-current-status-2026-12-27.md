@@ -26,8 +26,10 @@ source_coverage：bibliographic_and_partial_toc。全书正文未读取。
 - meaning-window-alert：保留候选，待第1章正文。
 - triple-expulsion-diagnosis：保留候选，待第3–5章正文；“业—胆—场”是解析者构造。
 
-## 下一步
+## 验收结论
 
-1. 在不绕过付费限制的前提下，完成目录层级和旧Skill职责审计。
-2. 由于正文不可得，不新建accepted作者方法；候选保留pending_source。
-3. 更新索引和报告后进入m97。
+m96已完成旧Skill来源归属和职责审计；新建Skill 0项accepted。三项候选保留待原文，两个个人反思工具标记为本库综合，两个公共叙事审查工具降为共享工具。
+
+source_coverage：bibliographic_and_partial_toc。
+验收范围：internal_coherence_only（仅旧Skill归属/职责审计）。
+最终报告：m96-final-acceptance-2026-12-27.md。
