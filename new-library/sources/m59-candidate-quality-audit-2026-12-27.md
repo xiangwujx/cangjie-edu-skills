@@ -537,3 +537,21 @@ Merrill & Gilbert 2008作者原始稿支持现有 `structured-peer-interaction` 
 Merrill 2002作者原始论文支持 `pebble-in-pond-content-first-design` 的宏观层级：整体任务/问题→任务递进→成分知识技能→教学策略→界面设计→教学材料制作。作者明确说明该模型主要处理设计层级，前端分析、实施和评价虽未画入模型，但仍是完整开发过程所必需。模型质量不只取决于是否按顺序执行步骤，还取决于每一步是否有明确质量规格。
 
 现有候选已保留上述层级与边界，未发现新增Skill必要。2012第11章正文未取得，source_chapters仍为空；第12、17、18、19章的功能原型、最终化、评价和设计检查表不能从早期模型文本中推断。
+
+
+## 四十一、第12–19章设计流程缺漏与现有候选边界
+
+本轮确认第12–19章正文仍未取得，Wiley教师配套站相应章节资源为密码保护；Google Books只提供目录、索引词项和有限选页标题。不得把Cook (2019)对2013修订版的领域应用作为2012目标书原文。
+
+当前15项候选覆盖若干输入/设计主题，但不能证明覆盖以下设计过程方法：功能原型构建；问题表征样本选择与问题原型制作；任务递进的原型化；组件技能策略生成；结构框架和同伴互动的设计集成；原型最终化验收；设计阶段Assessment/Evaluation；e3 ID Checklist的实际检查程序。
+
+职责边界：
+- problem-centered-whole-task-design负责整体任务规格；
+- task-progression-complexity-design负责任务复杂度与序列；
+- component-knowledge-skill-analysis负责成分识别和知识对象分析；
+- structural-framework-design与structured-peer-interaction分别负责两类增强策略；
+- pebble-in-pond-content-first-design负责宏观设计层级；
+- e3-course-critique-audit负责既有课程产品质量审查；
+- complex-task-performance-scaling-assessment负责学习者整体任务表现分级。
+
+这些职责不能替代原型开发、原型最终化、设计阶段评价和ID Checklist。当前将后四类列为明确待核验缺口，不新增Skill、不宣称已覆盖。只有取得2012年相关章节原文后，才能判断应扩展现有候选还是新增独立Skill。
