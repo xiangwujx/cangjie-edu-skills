@@ -29,7 +29,7 @@ quality_checks:
 # I — Instructions
 
 - 先将目标归入information-about、parts-of、kinds-of、how-to、what-happens五类成分知识，并另行识别是否属于行为表现。
-- information-about通常以准确陈述和回忆为主；只有当学习者需要识别具体实体时，才补充相应实例表征。
+- information-about以事实、关联和限定信息的陈述与回忆为主；Merrill 2009年Table 6将其具体表征列为NA，因此本Skill不为该类成分预设Show/Do。
 - parts-of需要呈现部件名称、描述及其相对于特定整体的位置，并检查学习者能否回忆名称/位置。Merrill 2009年Table 7没有为parts-of列出独立Show事件；位置图示可作为辅助表征，但不能据此声称作者要求进行标准Show演示。
 - kinds-of需要定义、正例、反例和关键属性；how-to需要完整程序与操作示范；what-happens需要过程、条件、事件变化和结果的可视化表征。
 - 行为表现用可观察的行为示范或角色建模。
@@ -46,8 +46,8 @@ quality_checks:
 # E — Execution
 
 1. 将目标归入五类成分知识，并另识别行为表现目标。
-2. 对information-about，呈现准确描述；若目标要求识别具体实体，再补充代表性实例。
-3. 对parts-of，在整体情境中呈现部件名称、描述、位置及其与整体的关系。
+2. 对information-about，呈现准确事实、关联和限定信息，并检查学习者能否回忆；不为其预设独立Show/Do。
+3. 对parts-of，呈现部件名称、描述及其相对于特定整体的位置，并检查学习者能否回忆；Table 7未为该类成分列出独立Show/Do。位置图示若有必要，可作为辅助表征，并明确标注为设计者扩展。
 4. 对kinds-of，先说明定义属性，再展示多个正例、反例和相近类别的对照。
 5. 对how-to，展示完整任务和程序步骤，标出关键决策、操作及其结果；复杂程序可提供多次示范。
 6. 对what-happens，用叙述与视觉表征结合呈现条件、事件序列、因果变化和结果。
