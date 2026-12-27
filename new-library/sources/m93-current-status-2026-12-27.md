@@ -26,9 +26,10 @@ source_coverage：partial_text。1975年currere原文全文已读；1978年recon
 - steelman-then-refute：通用论证工具，不是Pinar方法，降为共享工具。
 - transfer-boundary-audit：通用迁移审计工具，不是Pinar方法，降为共享工具。
 
-## 下一步
+## 验收结论
 
-1. 重建currere四阶段自我探究方法。
-2. 重建reconceptualization领域运动分析。
-3. 对性别文本分析候选，若无原文则保留待核，不虚构作者流程。
-4. 完成交叉审计与内部逻辑验收。
+m93已完成内部逻辑验收：2项Skill accepted。性别文本分析候选保留待核；其他旧Skill按来源降为共享工具。
+
+source_coverage：partial_text（1975年原始论文全文已读；1978年部分文本可得）。
+验收范围：internal_coherence_only。
+最终报告：m93-final-acceptance-2026-12-27.md。
