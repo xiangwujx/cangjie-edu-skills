@@ -1,7 +1,7 @@
 ---
 name: cangjie-m110-future-wise-lens
 description: |
-  当你要设定课程或人才培养的高阶目标，纠结"培养什么样的人""通才还是专家""为什么要学这个"时使用。语言信号：「培养什么样的人」「为什么要学这个」「目标是什么」「通才还是专家」。适用于培养目标设定、课程体系顶层设计、自我学习方向反思；不适用于专项技能认证的深度训练。英文触发：future wise / expert amateur / four literacies / whole-person goals.
+  当你要设定课程或人才培养的高阶目标，纠结“培养什么样的人”“通才还是专家”“为什么要学这个”时使用。语言信号：「培养什么样的人」「为什么要学这个」「目标是什么」「通才还是专家」。适用于培养目标设定、课程体系顶层设计、自我学习方向反思；不替代专项技能训练与专业深度标准。英文触发：future wise / expert amateur / lifeworthy / lifeready / curiosity / empowerment.
 source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014 first edition, ISBN 9781118844083). Chinese translation 《为未知而教，为未来而学》（浙江人民出版社，2015；译本底本与版权页尚未独立核验）.
 source_chapter: Future Wise Chapter 1 “Lifeworthy Learning” (pp.7–26), Chapter 2 “Learning Agendas” (pp.27–48; “expert amateur” is cited at p.38 in a 2015 review, original page not independently inspected), Chapter 5 “Lifeready Learning” (pp.97–122), and Chapter 9 “Big Know-How” (pp.203–222). The “four traits” list in the Skill is an operationalization, not an author-defined fixed taxonomy.
 tags: [future-wise, expert-amateur, four-literacies, relevance-gap, goal-setting]
@@ -20,7 +20,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
 
 ## I — 方法论骨架 (Interpretation)
 
-珀金斯提出“业余专家”（expert amateur）作为普及教育的重要目标：让非专业人士也能对重要领域形成足够的理解，参与判断并处理真实问题，同时知道何时需要专业帮助。它不贬低学术专家，也不主张以通才取代专业深度。典型能力是提出好问题、动用全局框架、跨情境迁移。
+珀金斯提出“业余专家”（expert amateur）作为普及教育的重要目标：让非专业人士也能对重要领域形成足够的理解，参与判断并处理真实问题，同时知道何时需要专业帮助。第一章还提出面向未知的教育应培养好奇心（curiosity）、启迪/开明（enlightenment）、赋能/能动性（empowerment）与责任感（responsibility）。本Skill将这些方向转译为课程目标；它不贬低学术专家，也不主张以通才取代专业深度。
 
 《Future Wise》第一章明确提出面向未知的教育应培养好奇心（curiosity）、启迪/开明（enlightenment）、赋能/能动性（empowerment）与责任感（responsibility）。本Skill将其转译为好奇心、判断力、自主能动性和责任感，属于操作化表达；不能把中文四词当作作者原文的固定术语。
 
@@ -120,6 +120,6 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-hand
 
 ## 审计信息
 
-- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（1.2立论二/三、4.2未来智慧与业余专家、4.1相关性差距、9.1四问多处佐证）／V2 ✓（可外推到培养目标设定、自我学习方向校准等书中9.2所列场景）／V3 ✓（"业余专家不贬低深度""全局若无局部精通只是高级了解性知识"为反直觉判断）
+- **三重验证**：V1 部分核验（Future Wise 2014初版书目/目录与第1章Wiley官方节选已核；“expert amateur”页码仅由2015年书评指向p.38，原页未独立取得；原始解析MD未定位）／V2 ✓（可外推到培养目标设定、自我学习方向校准等场景）／V3 ✓（“业余专家不贬低深度”“通识培养不取代专业训练”作为边界判断）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
