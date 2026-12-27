@@ -13,7 +13,6 @@ description: |
   当学校正式课程目标与学生实际形成的价值、行为和身份认同不一致时，分析学校传递的隐性信息。
 source_chapters:
   - "Chapter 7, What Schools and Classrooms Teach"
-claim_status: provisional_source_limited
 
 # 显性课程与隐性课程审计
 
