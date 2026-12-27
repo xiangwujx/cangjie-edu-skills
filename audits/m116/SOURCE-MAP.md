@@ -138,7 +138,7 @@
 - 第十一、十二、十三章分别对应 curriculum-theory-construction、curriculum-issues-analysis、curriculum-futures-inquiry。
 - paradigm-positioning 暂作为跨章比较工具，不指定单一原著章节；course-analysis-five-step 是本库综合流程。
 
-## 六、来源与核验入口
+## 七、来源与核验入口
 
 1. 教育科学出版社官方出版页面（2020年第二版、ISBN、出版时间及完整目录）：https://www.esph.com.cn/tszy/xszz/jyll/e0f9d00087464892be02b2502ccbc9a5.htm
 2. 中国高校图书馆馆藏记录（第二版、出版年、ISBN、页数）：https://opac.uibe.edu.cn/opac/book/935793d1006fc6c9a2fe93b8d8218fd1
@@ -146,10 +146,37 @@
 4. 1996版书目记录：https://book.douban.com/subject/1256600/
 
 
+## 六、十八项 Skill 的1996版页码定位总表
+
+以下均为1996年初版目录转录所列的起始页码，仅用于该版定位。2020年第二版正文页码尚未核实。
+
+| Skill | 1996版目录锚点 | 说明 |
+|---|---|---|
+| definition-awareness | 绪论p.1；第一节p.2；第二节p.10 | 课程定义与课程理论概述 |
+| three-foundation-audit | 第一章p.26；第二章p.43；第三章p.59 | 心理学、社会学、哲学三章 |
+| alignment-chain | 第四章p.83；第五章p.106；第六章p.128；第七章p.149 | 本库跨章综合工具，不是原著已确认的统一链条方法 |
+| curriculum-goal-orientation | 第四章第一节p.83 | 课程目标的三种取向 |
+| curriculum-goal-determination | 第四章第二至四节p.90、98、103 | 目标层级、目标依据、确定目标的一种模式 |
+| curriculum-content-orientations | 第五章第一节p.106 | 课程内容的三种取向 |
+| content-selection-criteria | 第五章第二节p.110 | 课程内容选择的准则 |
+| content-organization-principles | 第五章第三、四节p.114、119 | 内容组织原则、课程类型与结构 |
+| implementation-orientation | 第六章p.128；第一至四节p.128、134、138、145 | 实施定义/取向、变革、教学、影响因素 |
+| evaluation-mode | 第七章p.149；第一至三节p.149、154、163 | 评价取向、评价模式、评价过程 |
+| process-inquiry-model | 第八章p.172；第一至四节p.173、177、180、186 | 过程模式 |
+| practical-inquiry-model | 第九章p.192；第一至四节p.192、194、198、206 | 实践模式与集体审议 |
+| critical-inquiry-model | 第十章p.209；第一至四节p.209、221、228、232 | 批判模式 |
+| paradigm-positioning | 第八至十一章p.172、192、209、240 | 跨章节比较工具；施良方1994论文为平行一手来源 |
+| curriculum-theory-construction | 第十一章p.240；第一至三节p.240、251、258 | 课程理论构建及其与教学理论的关系 |
+| curriculum-issues-analysis | 第十二章p.265；第一至七节p.265、273、279、283、297、302、305 | 七个课程基本问题 |
+| curriculum-futures-inquiry | 第十三章p.313；第一至三节p.313、323、328 | 未来挑战、课程研究、未来课程问题 |
+| course-analysis-five-step | 无单一章节页码 | 本库综合统筹流程，不对应原著固定步骤 |
+
+页码来源为1996年初版目录转录，详见本文件第五部分来源链接。任何 Skill 的正文结论、原著方法步骤和直接引文，仍须回到对应版本正文核验。
+
 ### 1994年作者本人论文（课程探究范式平行一手来源）
 
 施良方：《西方课程探究范式探析》，《华东师范大学学报（教育科学版）》1994年第12卷第3期，27—33页，DOI：10.16382/j.cnki.1000-5560.1994.03.005。官方期刊页及PDF可核对全文。该文用于核验课程探究范式的理论来源、过程模式、实践范式、批判范式及作者评价；不得替代《课程理论》第八至十章正文。
 
-## 七、当前限制
+## 八、当前限制
 
 本文件建立了可追溯的正式目录映射，并单独保存1996版页码线索。当前尚未取得2020年第二版的可逐页核对正文，因此不将1996版页码转移至第二版，也不据目录标题宣称已完成任何具体方法的原文蒸馏。用户另行整理的版本溯源记录若含第二版页码，应以该记录及实物正文复核后更新本表。
