@@ -23,7 +23,7 @@ Skill不设七项上限。按独立决策功能计数，不按章节数机械拆
 | school-social-change-response-audit | 第1章 Shallow Educational Response to Deep Social Change | 检查学校改革是否回应家庭结构、工作、居住、文化和技术等深层社会变化，避免碎片式补丁 | 与care-education-four不同：前者是系统诊断，后者是关怀教学方法 | 目录候选，待正文 |
 | beyond-disciplines-curriculum-design | 第3章 Beyond the Disciplines | 以关怀主题重新审视传统学科边界和课程组织 | 与第5章课程连续性、第12章实施方法相邻，须防止重复 | 目录候选，待正文；第5章提供交叉支持但不替代第3章 |
 | responsive-school-model-design | 第4章 An Alternative Vision | 构建兼顾学生差异、传统与进步教育优点的回应型学校系统 | 与第1章诊断不同：此项输出系统愿景和结构设计 | 目录候选，待正文 |
-| care-continuity-audit | 第5章 Caring and Continuity | 检查关怀关系是否在时间、人员、年级和课程中保持连续 | 与m78制度条件审查相邻，但聚焦学校关怀的时间连续性 | 第5章连续正文已读；独立框架得到直接支持 |
+| care-continuity-audit | 第5章 Caring and Continuity | 检查关怀关系是否在时间、人员、年级和课程中保持连续 | 与m78制度条件审查相邻，但聚焦学校关怀的时间连续性 | 已建立Skill；第5章连续正文支持 |
 | self-care-boundary-design | 第6章 Caring for Self | 判断自我关怀与关怀他人的关系，避免把关怀者自我牺牲化 | 与m79 motivational-displacement的边界相邻；若有独立输入/产出则单列 | 目录候选，待正文 |
 | inner-circle-care-practice | 第7章 Caring in the Inner Circle | 分析家庭、亲密关系和近距离共同体中的关怀责任与关系条件 | 与care-education-four不同：对象领域而非教学流程 | 目录候选，待正文 |
 | distant-others-care-extension | 第8章 Caring for Strangers and Distant Others | 处理对陌生人、远方者的关怀可能性及其限制 | 与伦理关怀召回相邻，但聚焦关系距离与可回应性 | 目录候选，待正文 |
@@ -32,8 +32,8 @@ Skill不设七项上限。按独立决策功能计数，不按章节数机械拆
 | care-for-ideas | 第11章 Caring for Ideas | 分析对观念、知识和学术活动的关怀，避免知识只作为竞争或工具 | 旧Skill未覆盖 | 目录候选，待正文 |
 | caring-curriculum-implementation | 第12章 Getting Started in Schools | 将关怀教育转化为学校目标、课程规划、教师准备和评价 | 与care-education-four相邻；前者为学校系统实施，后者声称是课堂/关系教学方法 | 第12章连续正文已读；六项实施主张和三个子系统得到直接支持 |
 
-| care-program-evaluation | 第12章 Getting Started in Schools（Evaluation） | 以学生自评、同伴评价、社区专业人士评价和“学到了什么”审查学习成果 | 与整体实施Skill相邻；若产出独立评价证据则单列 | 第12章连续正文已读；独立评价对象和方法有直接支持 |
-| care-centered-curriculum-design | 第5章 Caring and Continuity；第12章 | 组织关怀主题与学科课程、学生兴趣和能力发展之间的课程结构 | 与连续性审计不同：设计课程内容和结构 | 第5、12章正文支持；独立设计功能已出现 |
+| care-program-evaluation | 第12章 Getting Started in Schools（Evaluation） | 以学生自评、同伴评价、社区专业人士评价和“学到了什么”审查学习成果 | 与整体实施Skill相邻；独立产出学习证据和缺口优先级 | 已建立Skill；第12章连续正文支持 |
+| care-centered-curriculum-design | 第5章 Caring and Continuity；第12章 | 组织关怀主题与学科课程、学生兴趣和能力发展之间的课程结构 | 与连续性审计不同：设计课程内容和结构 | 已建立Skill；第5、12章连续正文支持 |
 
 ## 三、初步结构判断
 
