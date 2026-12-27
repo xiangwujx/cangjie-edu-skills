@@ -3,7 +3,7 @@ name: cangjie-m156-hidden-curriculum-awareness
 description: |
   当你想知道一个环境（学校、公司、家庭）除了明面上的目标，还在暗中教会成员什么——等待、服从、竞争、自处——或想解释"学生学到的远不止课程表"时使用。语言信号：「学校到底教了什么」「课程之外的东西」「潜移默化」「隐性课程」。适用于教育评价、组织文化诊断、改革方案批判、家长反思；不适用于只关心显性课程内容传递的场景。英文触发：hidden curriculum / implicit learning / unintended learning / school culture / what schools really teach.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：第1章「The Daily Grind」及第2章「Students' Feelings about School」；第5章「The Need for New Perspectives」涉及新的研究视角。隐性课程不是原著独立章节标题。
 tags: [hidden-curriculum, implicit-learning, school-culture, unintended-consequences, critical-awareness]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-lens, cangjie-m156-waiting-audit, cangjie-m156-classroom-observation-five-steps]
@@ -23,11 +23,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 ## I — 方法论骨架 (Interpretation)
 
-隐性课程指正式课程之外的习得——等待、被打断、竞争注意、服从权威、在人群中自处。杰克逊的核心洞见是：学校最深的教育不在课程表里，而在这套日常结构所传递的"关于世界与自我的深层教训"中。它是对"课堂是按课程表传授知识的中立场所"这一假设的直接挑战。
+隐性课程可用于分析正式课程目标之外，学生在学校日常制度、互动与评价中可能习得的规范、期待和行为方式。Jackson的研究揭示课堂日常会产生深远的教育后果；但不能把所有非正式经验都自动认定为隐性课程，也不能将研究者的解释直接当成学生已经内化的事实。
 
-它对抗的是"只评估显性课程目标达成度"的评价盲区。本Skill将杰克逊关于课堂日常的分析归纳为：人群、表扬和权力所构成的日常结构，也会影响学生如何等待、竞争注意、回应权威和理解自我。“学校教的一切课程都会遗忘，而生活教的一切终身有效”属于解析文本的修辞性概括，未作为原著逐字引文核验。
+它对抗的是"只评估显性课程目标达成度"的评价盲区。本Skill将Jackson对课堂人群、评价、权威及学生体验的分析，可帮助研究者提出有关等待、注意分配、服从与自我理解的假设；这些假设须通过重复观察、学生声音及反例检验。“学校教的一切课程都会遗忘，而生活教的一切终身有效”属于解析文本的修辞性概括，未作为原著逐字引文核验。
 
-可迁移性：任何环境都在教课程之外的东西——组织会议教"谁说话算数"，家庭教"如何等待与争取注意"。但使用它要保持"分析的空间"：杰克逊的中性描述被阿普尔政治化（表扬与权力的分配再生产阶级关系），被威利斯补充（学生也会抵抗而非只是适应）。既不要把隐性课程当阴谋论，也不要当中性无涉。
+可迁移性：任何环境都在教课程之外的东西——组织会议教"谁说话算数"，家庭教"如何等待与争取注意"。但使用它要保持"分析的空间"：可将Apple的政治经济分析、Willis的学生能动性研究作为外部理论参照；二者不是对Jackson原著的简单续写，也不意味着课堂日常只有再生产或抵抗两种结果。既不要把隐性课程当阴谋论，也不要当中性无涉。
 
 ---
 
@@ -38,13 +38,13 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 ### 案例 1：等待与中断中的学习（4.核心概念表·隐性课程章）
 - **问题**：正式课程之外，学生在课堂上还学到了什么？
 - **方法论的使用**：观察"等待与中断"，识别其中隐含的教训——延迟、忍耐、在人群中自处。
-- **结论**：等待本身就是一种隐性课程。
+- **结论**：反复出现且被学生解释、习得的等待安排，可能传递有关时间、资格与服从的隐性规范；等待本身不自动等于隐性课程。
 - **结果**：把"时间结构"纳入教育内容的理解。
 
 ### 案例 2：适应作为真正的课程（6.核心论点5；学生章）
 - **问题**：学生真正修完的"学分"是什么？
 - **方法论的使用**：观察学生如何在人群—表扬—权力中学会安排自己、寻求认可、服从权威。
-- **结论**：学会在人群中自处、在权威下安排自己是真正的课程。
+- **结论**：课堂日常可能使学生形成关于群体、评价和权威的经验性理解；“真正的课程”是解析者强调的表达，不是对显性课程的替代定义。
 - **结果**：确立"学校首先是社会世界"的主旨。
 
 ---
@@ -79,8 +79,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
    - 完成标准：列出可核对的显性目标。
 2. **观察日常结构**：记录等待、中断、注意竞争、服从等反复出现的场景。
    - 完成标准：有具体、可观察的日常场景记录。
-3. **提炼隐性教训**：从场景中归纳"关于世界与自我"的深层信息。
-   - 完成标准：用一句话说出环境暗中教了什么。
+3. **提出隐性课程假设**：说明某种反复出现的制度安排可能传递什么规范，并记录支持与反对证据。
+   - 完成标准：将事实、研究者解释和学生自述分栏，不把推测写成既成学习结果。
    - 判停条件：若只是情绪化指责而非可观察教训，回到第2步。
 4. **区分适应与抵抗**：判断成员是适应、顺从还是抵抗这些教训。
    - 完成标准：给出至少两种可能的应对方式。
@@ -99,7 +99,7 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 ### 常见误用与失效模式（本Skill归纳）
 
-- 误读为"隐性课程是杰克逊发明的"——概念因本书流行而非首创。
+- 误读为"隐性课程由Jackson首创"——本书推动该概念进入教育研究的广泛讨论，但不宜把概念首创权归于Jackson。
 - 把隐性课程读成纯粹的适应，忽略抵抗（威利斯）。
 - 把中性描述误当作价值中立，忽略其意识形态性（阿普尔）。
 
@@ -123,8 +123,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
