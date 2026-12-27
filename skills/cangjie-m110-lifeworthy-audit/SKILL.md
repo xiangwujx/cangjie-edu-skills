@@ -1,7 +1,7 @@
 ---
 name: cangjie-m110-lifeworthy-audit
 description: |
-  当你要决定"教什么、学什么"，怀疑某些内容只是"以防万一"囤积的知识、学生付出大量时间却几乎用不上时使用。语言信号：「学这个有什么用」「什么时候用得上」「该不该教这个」「课程值不值得」。适用于课程设计、研学项目筛选、家长选课、自我学习取舍；不适用于扫盲与基础普及的底线场景、审美德行等不可计算价值。英文触发：lifeworthy / relevance audit / opportunity cost / what's worth teaching.
+  当你要决定“教什么、学什么”，怀疑某些内容只是“以防万一”囤积的知识、学生付出大量时间却几乎用不上时使用。语言信号：「学这个有什么用」「什么时候用得上」「该不该教这个」「课程值不值得」。适用于课程设计、研学项目筛选、家长选课、自我学习取舍；不得用本Skill否定基础读写、基本数理能力和审美德行等底线价值。英文触发：lifeworthy / relevance audit / opportunity cost / what’s worth teaching.
 source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014 first edition, ISBN 9781118844083). Chinese translation 《为未知而教，为未来而学》（浙江人民出版社，2015；译本底本与版权页尚未独立核验）.
 source_chapter: Future Wise Chapter 1 “Lifeworthy Learning” (pp.7–26), especially the “Try This” audience exercise on quadratic equations (pp.12–17), the “six beyonds,” and the four quests in “Reimagining Education” (p.25); Chapter 2 “Learning Agendas” (pp.27–48) and Chapter 10 “Knowledge on the Way to Wisdom” (pp.223–250) provide wider context. The three-part value classification and audit table are distiller operationalizations.
 tags: [lifeworthy, audit, opportunity-cost, relevance, curriculum]
@@ -14,7 +14,7 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-perf
 
 > 「生活价值审计表：何时用得上？有无更真实的载体？核心素养能否在真实问题中达成？——课程的三问筛子。」【解析稿归纳，非逐字引文】
 
-— 据解析文本「9.1 六个终身可用思维模型」与「4.2 生活价值审计」【原文】，锚点：2.4二次方程听证会、六第一步、4.2生活价值审计
+— 据解析文本「9.1 六个终身可用思维模型」与「4.2 生活价值审计」【转述·推断】，锚点：Future Wise第1章“Try This”二次方程式练习、六第一步、生活价值审计
 
 ---
 
@@ -120,6 +120,6 @@ related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-perf
 
 ## 审计信息
 
-- **三重验证**：V1 待核（原始蒸馏MD未在Library或仓库定位，当前无法对中文译本逐页复核；需以所用版本重新核对页码与案例）（2.4二次方程听证会、4.2生活价值审计、六第一步、9.1审计表多处佐证）／V2 ✓（可外推到研学筛选、家长选课、自我学习取舍等9.2所列场景）／V3 ✓（"审计的产出是换乘表而非删除表"“课程审计应考察多种生活价值，不只看直接使用频率”作为反直觉判断）
+- **三重验证**：V1 部分核验（Future Wise 2014初版书目/目录与第1章Wiley官方节选已核；二次方程式为“Try This”读者练习而非听证会或校友统计；原始解析MD未定位）／V2 ✓（可外推到研学筛选、家长选课、自我学习取舍等场景）／V3 ✓（审计输出为换乘表而非删除表；不得以短期使用率否定基础能力与概念/文化价值）
 - **来源文件**：戴维·珀金斯《为未知而教，为未来而学》.md
 - **蒸馏时间**：2026-12-18
