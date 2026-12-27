@@ -1062,3 +1062,24 @@ Cook论文书目信息：Mary Jane Cook, *Designing Motivational Interviewing In
 - 现有`application-feedback-coaching-fade`主要负责一般应用、反馈和教练渐退，尚不能证明覆盖Doid/Doex层级的整题应用程序。
 
 此缺漏必须由2012年第6章正文确认后，才能决定是否补强现有Skill或新增独立Skill。当前不新增候选、不把该方法标记为已覆盖。
+
+
+## 4AS. 第6章索引线索复核与第7章任务中心教学循环交叉审计
+
+### 第6章：索引线索的证据边界
+
+本轮重新打开Google Books目标书页面，确认其“Common terms and phrases”中列有Doid、Doex、Problem-Solving Event、Prescribed Instructional Events、Whole Problem等词项；Selected pages还列出“Prescribed Instructional Events for Whole Problem Application”和“Coached Problem Application Using Structural Framework”。这些信息提高了第6章存在专门问题解决事件编排内容的可能性，但仍然只是内容索引/选页标题，不含可读正文。无法据此确认Doid、Doex的定义、先后顺序、对象层级或具体教学处方。
+
+当前处理：保留“问题解决事件分析及整题应用事件编排”为未验证缺漏；不从Cook (2019)论文反推2012版原文，不新增Skill，不将其并入一般应用Skill。取得目标书第6章正文前，相关方法状态仍为未知。
+
+### 第7章：任务中心教学策略的交叉核验
+
+2012年目录确认第7章 *Problem-Centered Instructional Strategy* 起始于印刷p.149；本轮仍未取得该章连续正文。可交叉核验的作者原始文本Merrill (2009), *First Principles of Instruction*, 官方印刷pp.53–55，明确区分：
+- task-centered strategy：在真实整体任务情境中实施直接教学，结合成分讲授、示范、应用和指导；
+- weakly guided problem-based learning：把复杂问题交给小组，主要依赖学习者自行搜索资源、探索解决方案和相互学习。Merrill指出两者不能等同。
+
+该文还给出任务中心教学循环：先示范一个整体任务；教授完成它所需的成分技能；展示成分如何共同用于完成整体任务；再引入略复杂的新任务，要求学习者应用已学技能并补充新成分；再次展示整体应用。该循环逐轮重复，学习者承担更多任务，指导和教练逐步减少，直至独立完成后续任务。
+
+审计判断：现有 `problem-centered-component-in-context-sequence` 已覆盖该循环的主要结构，本轮补入明确的循环核对步骤和2009原文页码；`problem-centered-whole-task-design` 已保留任务中心教学与弱指导PBL的边界。当前没有足够证据要求为第7章另增Skill。但2012年第7章仍未被原文覆盖，以上不能标记为该章已完成。
+
+来源：Merrill (2009), *First Principles of Instruction*, official pp.53–55, author-hosted PDF; https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf。
