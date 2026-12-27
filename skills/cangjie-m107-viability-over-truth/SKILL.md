@@ -2,8 +2,8 @@
 name: cangjie-m107-viability-over-truth
 description: |
   当你在争论一个观点或方案"对不对""是否符合标准答案"，或面对一堆相互冲突的主张需要可操作的取舍标准时使用。语言信号：「别争对错了，到底管不管用」「这个说法站得住吗」「怎么判断哪套方案更好」「别问真不真，问灵不灵」。适用于方案评审、教学评价、信息甄别、产品决策；不适用于合规、医疗、安全等必须以专业标准与循证为准的场景。英文触发：viability over truth / what works / pragmatic test / survival value / key and lock.
-source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995; Routledge reprint 2013)
-source_chapter: 第二章；第八章；第三节框架一结论c；第二节理论革新「钥匙与锁」；第五节原文金句「应该用‘生存力’来代替‘真理’一词」；第七节跨场景模型「生存力优先」
+source_book: Ernst von Glasersfeld, Radical Constructivism: A Way of Knowing and Learning (Falmer Press, 1995, ISBN 0-7507-0387-3; Routledge reprint 2013, ISBN 9780203454220)
+source_chapter: 第1章 “Growing up Constructivist: Languages and Thoughtful People”（pp.1–23），其中“生存力取代传统真理概念”的表述见作者相关原文引述（约pp.14–15，须以完整底本逐页复核）；第3章“Experience and Reality”（pp.73–74）为相关认识论背景。第二节“钥匙与锁”等为解析稿内部组织，不是原著章节编号。
 tags: [viability, truth, evaluation, pragmatism, decision-criteria]
 related_skills: [cangjie-m107-construct-audit, cangjie-m107-error-archaeology, cangjie-m107-construct-five-steps, cangjie-m107-second-order-observation]
 ---
@@ -16,7 +16,7 @@ related_skills: [cangjie-m107-construct-audit, cangjie-m107-error-archaeology, c
 
 > 「应该用‘生存力’来代替‘真理’一词。」【原文】
 
-— 据解析文本「第五节 原文金句」与「第二章、第八章」【原文·A级金句】，锚点：第二章、第八章、第三节框架一结论c、第二节理论革新「钥匙与锁」
+— 据解析稿“原文金句”摘录；本轮可将核心命题定位到第1章约pp.14–15，准确页码仍待完整底本复核。解析稿“第二节钥匙与锁”等为内部结构，不是原著章节编号。
 
 ---
 
