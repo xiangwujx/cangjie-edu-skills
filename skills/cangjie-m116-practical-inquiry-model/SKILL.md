@@ -1,5 +1,5 @@
 ---
-name: m116-practical-inquiry-model
+name: cangjie-m116-practical-inquiry-model
 description: 通过集体审议处理课程实践中的具体问题与价值冲突。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
