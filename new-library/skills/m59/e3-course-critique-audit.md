@@ -4,7 +4,10 @@ title: E3课程诊断与教学质量审查
 domain: education
 source_book: m59
 source_chapters: [1, 2]
-status: draft
+status: accepted
+acceptance_scope: internal_coherence_only
+source_coverage: partial_2012_target_text
+reviewed_on: 2026-12-27
 claim_status: mixed
 source_refs:
   - "Merrill 2009, *Educational Technology*, 49(3), pp.15–26; 2012 book, Chapter 1, printed pp.5–18."
