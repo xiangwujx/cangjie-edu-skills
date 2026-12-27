@@ -25,9 +25,10 @@ source_coverage：bibliographic_and_partial_text（官方样章第1章部分正�
 - nuts-stressors：以第1章重建，明确NUTS来源于Sonia Lupien，作者为引用者。
 - stress-control-lens：以第1章重建为压力与控制感分析，保留成人安全边界。
 
-## 下一步
+## 验收结论
 
-1. 重建NUTS压力源识别与压力控制感分析两项Skill。
-2. 对家长顾问、决策边界和恢复时间候选，继续寻找官方原文片段；若无可得正文，适度收束。
-3. 将自我决定理论和Bowen概念按真实来源迁移或降级。
-4. 完成交叉审计和内部逻辑验收。
+m92已完成已读原文范围内的内部逻辑验收：2项Skill accepted。其余候选因连续正文不可得而保留待核；外部理论归属已纠正。
+
+source_coverage：bibliographic_and_partial_text（官方样章第1章部分正文）。
+验收范围：internal_coherence_only。
+最终报告：m92-final-acceptance-2026-12-27.md。
