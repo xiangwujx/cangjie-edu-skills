@@ -438,3 +438,28 @@ Selected pages/Contents中出现下列具体标题或词项：
 ## 4P. 当前候选清单数量更新
 
 截至本轮，m59已有15项draft候选Skill。第15项为 `merrill-structural-framework-design`，依据Merrill 2009年“Supporting Structure and Structure-Guidance-Coaching-Reflection Cycle”原始章节建立，并以2012年第8章标题作为待核验线索。2012年第8章正文尚未取得，因此该项仍为跨文本候选，不能宣称已由2012年原著正文确认。
+
+
+## 4Q. Merrill 2009年章节的作者官网原始PDF复核
+
+本轮不再依赖Studocu转载文本，直接从Merrill作者个人网站的First Principles出版物页面进入作者上传的2009年章节PDF：
+
+- 官方目录页列明该文为Merrill 2009年发表于Reigeluth与Carr编 *Instructional Design Theories and Models: Building a Common Knowledge Base* 第三卷的章节。
+- 作者上传PDF完整呈现该章，正式出版页码为pp.41–56。其内容直接支持当前若干候选Skill：
+  - 示范原则：按kinds-of、how-to、what-happens类型匹配示范；指导将一般信息/组织结构联系到具体实例；媒体需与内容相关。
+  - 应用原则：按知识类型设计应用，并区分intrinsic/corrective feedback、coaching及逐步撤除。
+  - 任务中心原则：明确区别于弱指导的问题本位学习；真实任务中仍需直接教学、示范和指导；采用简单到复杂的整体任务序列。
+  - 激活原则：激活相关经验、分享经验，并调用/建立组织新知识的结构。
+  - 整合原则：反思、讨论/辩护、同伴批评、创造个人用法和公开展示。
+  - 支持性结构：结构帮助学习者组织相互关联的技能并形成适当心智模型；结构—指导—教练—反思构成更深层循环，作者指出该循环仍值得进一步研究。
+- 该章第2页还列出“Scale for Rating Instructional Strategies”，提出随着增加示范、应用、任务中心、激活、整合原则，教学质量会提高。这与2012年Google Books索引中“Teaching and Learning Quality Scales”形成待核验关联。
+
+### 新增待核验方向
+
+**教学策略质量等级/Teaching and Learning Quality Scales**：现有E3课程诊断Skill含课程质量审查，但尚不能确认其是否完整覆盖2012年书中的质量等级工具。必须取得2012年相关章节，比较“按原则数量评级”的尺度、e3课程审查清单和复杂任务表现分级评价三者的评价对象、指标、计算方式及证据基础，再决定合并或单列。当前不新增正式Skill。
+
+可复核作者入口：
+- 作者出版物目录：<https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/>
+- 2009年章节原始PDF：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
+
+以上是作者2009年独立章节，不是2012年目标书正文；可用于交叉核验理论发展，不可替代2012年全书。
