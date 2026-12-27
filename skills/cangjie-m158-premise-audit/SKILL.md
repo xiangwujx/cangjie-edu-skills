@@ -2,9 +2,9 @@
 name: cangjie-m158-premise-audit
 description: |
   当你要采纳一套教育/管理方法论、经典理论或宏大方案，想检查"它依赖的前提现实中是否真能满足"，并防止原则被误用时使用。语言信号：「这套方法能用吗」「前提成立吗」「别人用怎么失败了」「会不会被用歪」。适用于经典理论的批判性继承、方案可行性评估、识别误用通道；不适用于前提已验证、只需执行的场景。英文触发：premise audit / enabling conditions / misuse channel / critical inheritance / ideal type.
-source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
-source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 原著锚点：Livre I—V整体教育实验，尤其Livre I的导师与教育环境设定；卢梭个人将子女送育婴院的事实来自其自传材料，不是《爱弥儿》内部案例。导师悖论与前提可满足性审查为评析者建构。
+source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译本：《爱弥儿：论教育》（李平沤译）
+source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
+source_chapter: Livre I—V整体教育实验，尤其Livre I的导师与教育环境设定；卢梭个人将子女送育婴院的事实来自《忏悔录》等传记材料，不是《爱弥儿》内部案例。导师悖论与前提可满足性审查为评析者建构。
 tags: [premise-audit, feasibility, misuse, critical-inheritance, ideal-type]
 related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit, cangjie-m158-capacity-desire-ratio, cangjie-m158-negative-education]
 ---
@@ -25,9 +25,9 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 
 卢梭在《忏悔录》中承认自己将五名孩子送入育婴院；这一生平事实与《爱弥儿》的理想教育方案形成尖锐张力。它值得纳入作者责任与理论实践关系的审查，但不能单凭这一事实就判定《爱弥儿》方案逻辑失败，也不能无证据声称历史上的实施尝试“几近全败”。本Skill据此提出前提可满足性审查，属于批判性迁移。任何方案落地前，必须审查它依赖的资源、角色、时间是否真实具备，不具备就缩小方案而非硬推。
 
-一个关键可行性问题是导师角色：导师需要高度理解儿童、安排环境并控制不利影响，同时又要避免把自身意志变成显性压迫。这一“导师悖论”是评析者对方案的批判性概括。爱弥儿作为孤儿、拥有高度集中的私人教育资源，也使该方案具有理想实验性质，现实可复制性有限。
+一个关键可行性问题是导师角色：导师需要高度理解儿童、安排环境并控制不利影响，同时又要避免把自身意志变成显性压迫。这一“导师悖论”是评析者对方案的批判性概括。艾弥儿作为虚构教育实验中的孤儿，由私人导师长期集中安排教育；这一设定具有理想实验性质，现实可复制性有限。
 
-第二层是"误用通道分析"：不只问理论对错，更问理论最容易被谁、在什么条件下、以何种方式误用。消极教育被教条化为"不干预"、对发展障碍早期信号视而不见、错过黄金干预期——就是概念操作化缺失 → 执行者惰性获得理论豁免 → 伤害被合理化的通道。
+第二层是"误用通道分析"：不只问理论对错，更问理论最容易被谁、在什么条件下、以何种方式误用。消极教育被教条化为"不干预"、对发展障碍早期信号视而不见、延误必要支持或专业评估——可能形成“概念操作化缺失→执行者以等待为由不作为→需要未获回应”的误用通道。
 
 配套的继承工具是"双书签法"（8.7）：每接受一条原则，同时标注其失效条件，防止原则教条化。它对抗的是"把经典当操作手册"的误用——文本的规范性力量远大于其可操作性。
 
@@ -128,7 +128,13 @@ related_skills: [cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-edu
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
-- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
+- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/ GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
+- **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
+- **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
+- **五卷结构**：Livre I，婴儿与早期教育；Livre II，儿童期（约2—12岁）；Livre III，力量与实用理性发展（约12—15岁）；Livre IV，理性与情感发展（约15—20岁）；Livre V，苏菲、婚姻与进入社会（约20—25岁）。年龄标示是卢梭文本中的教育分期，不是现代发展诊断标准。
+- **理论归属规则**：消极教育、自然/人/事物三种教育、自然后果与发展阶段来自原著；能力—欲望公式、五步流程、内外归因模型、窗口期闸门、三教育一致性审计、双书签法及现代组织/财务迁移均为蒸馏者建模，不得倒置为卢梭原样提出的技术程序。
+- **文本核验限制**：法文原文与目录有公开数字化入口；本轮完成书目和主要卷次锚点核验，但没有逐页检查所有段落。引用中文译文时须区分译文转述与法文原文直引。
+- **书目核对来源**：法国国家图书馆（BnF）1762年初版记录；UQAM《Émile ou De l'éducation》法文目录与电子版；Flammarion 2009版书目；中文译本图书馆目录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
