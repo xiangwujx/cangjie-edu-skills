@@ -343,3 +343,14 @@ m59仍未验收。
 - Mendenhall 2012：15名设计者、49个在线模块的项目实施案例，主要说明项目约束如何影响原则落实，不是学习成效因果研究。
 
 因此，修正前轮外部评论的过度概括：不能说First Principles领域完全没有同行评审实证研究；更准确的是存在同行评审观察性关联研究，但现有材料不足以证明五项原则整体的独立因果效应。2012年第21章正文仍未取得，研究清单和作者结论待原文核验。
+
+
+## 31. 第15章组件技能访谈与检查表线索
+
+Google Books 2012目标书内容索引新增“Content for WhatHappens Component Skill Interview”“Component Skill Checklists”“Checklist for Component Skills in Photograph Composition”等词项。
+
+现有 component-knowledge-skill-analysis 能处理整体任务分解、产物、属性、步骤和五类成分分类，但尚未证明覆盖领域专家访谈、WhatHappens成分信息采集、组件技能检查表制作与应用。
+
+处理：将访谈/信息采集和组件技能检查表登记为第15章可能的方法单元；不依据索引词项推断具体问题、表格字段、步骤或评分规则；不新增Skill。取得2012年第15章正文及其表格/附录后，再决定将它们并入现有成分分析Skill还是拆为独立工具/方法Skill。
+
+m59仍未验收。
