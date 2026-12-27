@@ -10,6 +10,7 @@ source_refs:
   - "Merrill 2002, ETR&D 50(3), pp.46–48; Merrill 2009, First Principles chapter, pp.41–56."
   - "Merrill 2012, Chapter 1, printed pp.9–11."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
+  - "Merrill 2007b, JRTE 40(1), pp.14–15 (Table 2)."
 
 quality_checks:
   - "方法目标与学习产出类型明确"
