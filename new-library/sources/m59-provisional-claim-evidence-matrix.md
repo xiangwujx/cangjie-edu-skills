@@ -161,3 +161,15 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 章节主题 | 现有候选 | 可确认内容 | 未取得/不得推定 |
 |---|---|---|---|
 | 第19章 Pebble-in-the-Pond Instructional Design Checklist | `pebble-in-pond-content-first-design`（暂作内嵌质量控制层） | 官方书目说明确认e3 ID Checklist与Pebble设计模型配套，用于指导新教学产品设计与开发；与第10章用于评价既有产品的e3 Course Critique Checklist不同 | 检查维度、项目顺序、评分方式、通过阈值、与第12–18章的逐项映射均未取得；当前不新增独立Skill |
+
+
+
+## 第2章新取得的原著片段：直接证据边界
+
+| 目标书位置 | 可直接核验的内容 | 现有候选关联 | 证据限制 |
+|---|---|---|---|
+| Chapter 2, p.39 | Guidance连接一般信息、具体应用与先前知识结构；多媒体应落实教学事件；Level 2在信息+示范基础上加入具体问题应用 | `demonstration-outcome-alignment`、`multimedia-instructional-fit`、`application-feedback-coaching-fade` | 仅单页摘录；不代表第2章或第5、9章全文 |
+| Chapter 2, p.50 | 急救开场情境旨在唤起相关经验和已有心智模型 | `prior-experience-activation` | 案例说明，不构成所有课程必须使用模拟的普遍规则 |
+| Chapter 2, §2.5 | 目录明确有“Evaluating Complex Problem Solving” | `complex-task-performance-scaling-assessment`为待核验关联 | 仅有标题；尚未取得正文评价维度、等级和程序 |
+
+第2章目录还列出§2.4“First Principles of Instruction and Levels of Instructional Strategy”与§2.6“Demonstration Course – First Aid”。不可仅凭标题推断其完整结论。
