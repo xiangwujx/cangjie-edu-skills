@@ -3,9 +3,11 @@ name: cangjie-m116-practical-inquiry-model
 description: 通过集体审议处理课程实践中的具体问题与价值冲突。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
-source_edition: 1996初版；2020第二版
+source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第三编第九章
 source_chapter_status: 目录核验；原文审议程序与案例待逐段核验
+source_page_anchor_1996: "第九章：p.192；第一至四节：p.192、194、198、206"
+source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: outline-grounded-provisional
 ---
 
