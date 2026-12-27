@@ -1244,3 +1244,29 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m130-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m130-current-status-2026-12-27.md
 - 阶段验收：sources/m130-final-acceptance-2026-12-27.md
+
+
+## m131 — Joseph S. Renzulli, *The Enrichment Triad Model* (1977)
+
+**当前状态：provisional_source_limited。** 1977年原书全文未取得；ERIC提供1977年论文摘要，Google Books提供书目和部分目录，UConn提供后续官方说明。后续材料不替代1977年原版。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [defensible-program-design.md](skills/m131/defensible-program-design.md) | 充实项目可辩护性设计 |
+| 2 | [type-i-exploratory-experience-design.md](skills/m131/type-i-exploratory-experience-design.md) | Type I一般探索活动设计 |
+| 3 | [type-ii-process-training-design.md](skills/m131/type-ii-process-training-design.md) | Type II过程技能训练设计 |
+| 4 | [type-iii-real-problem-investigation.md](skills/m131/type-iii-real-problem-investigation.md) | Type III真实问题探究 |
+| 5 | [type-iii-authentic-product-audience.md](skills/m131/type-iii-authentic-product-audience.md) | Type III真实产品与受众设计 |
+| 6 | [type-iii-investigation-design.md](skills/m131/type-iii-investigation-design.md) | Type III探究项目设计 |
+| 7 | [triad-architecture-not-funnel.md](skills/m131/triad-architecture-not-funnel.md) | 三元结构：不是单向漏斗 |
+| 8 | [type-iii-authenticity-audit.md](skills/m131/type-iii-authenticity-audit.md) | Type III真实性审计 |
+| 9 | [program-outcome-evidence-audit.md](skills/m131/program-outcome-evidence-audit.md) | 充实项目结果证据审计 |
+| 10 | [triad-vs-three-ring-boundary-audit.md](skills/m131/triad-vs-three-ring-boundary-audit.md) | 三元模型与三环资优观边界审计 |
+| 11 | [enrichment-triad-coordinator.md](skills/m131/enrichment-triad-coordinator.md) | 充实三元模型协调器 |
+
+- 来源审计：sources/m131-renzulli-enrichment-triad-source-audit-2026-12-27.md
+- 旧候选审计：sources/m131-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m131-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m131-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m131-current-status-2026-12-27.md
+- 阶段验收：sources/m131-final-acceptance-2026-12-27.md
