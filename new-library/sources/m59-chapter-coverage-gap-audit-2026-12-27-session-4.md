@@ -1,0 +1,46 @@
+# m59 chapter coverage gap audit — 2026-12-27 session 4
+
+## 1. Author-source cross-check: Merrill 2009 *Finding e3 Instruction*
+
+Read the author-hosted PDF in full, especially pp.3–15. The paper itself provides:
+- Course evaluation procedure and tables 1–4 (printed pp.3–7).
+- First-principle summary and explicit links between principles and rubric columns (pp.8–9).
+- Five component-skill categories and Table 6 information/portrayal mapping (pp.9–10).
+- Table 7 Tell/Ask/Show/Do event mapping (p.10).
+- The distinction between general information and specific portrayals, and definitions of Tell/Show/Ask/Do (pp.10–11).
+- Whole-task component analysis (Figure 1; pp.11–12).
+- A problem/task-centered strategy sequence (Figure 2; pp.12–13).
+- Peer interaction sequence (Figure 3; pp.13–14).
+- Multimedia principles attributed to Clark & Mayer (2003) and Mayer (2001), not claimed as Merrill's original principles (pp.14–15).
+
+This is an author-authored 2009 paper and can validate those specific 2009 claims. It does not count as direct reading of 2012 Chapters 3–10.
+
+## 2. Coverage gap: Chapters 5 and 6
+
+The 2014 secondary book review assigns:
+- Chapter 5, *Instructional Strategies*: combine instructional content and interaction into coherent prescribed sets of instructional events.
+- Chapter 6, *Instructional Strategies for Problem Solving*: integrate strategies for individual skills into an overall problem-solving strategy.
+- Chapter 7, *Problem-Centered Instructional Strategy*: organize learning around problem progressions and apply Tell-Show-Do through the stages.
+
+Current candidate set has clear candidates for component content, interaction grammar, demonstration, application/feedback, problem-centered progression, and task design. However, no candidate has yet been shown to own Chapter 5's **composition of a coherent instructional strategy from content + interaction**, or Chapter 6's **integration of component strategies into a complete problem-solving strategy** as a distinct procedure.
+
+The 2009 paper's Figure 2 describes a problem/task-centered sequence: show a new whole task; present and demonstrate components needed for that task; show another whole task; apply prior components; present/demonstrate additional components; repeat the apply-present-demonstrate cycle. This provides author-source evidence for one problem-centered strategy procedure, but it is not enough to establish the exact Chapter 5 and Chapter 6 procedures in the 2012 book.
+
+### Required decision
+- Do not silently assign both Chapter 5 and Chapter 6 to `problem-centered-component-in-context-sequence.md`.
+- Keep Chapter 5 strategy composition and Chapter 6 problem-solving strategy integration as explicit **uncovered/uncertain responsibilities** until 2012 chapter text is obtained.
+- When the 2012 text becomes available, decide whether to add one or two Skills, or extend an existing Skill only if the procedure genuinely matches and does not duplicate Chapter 7.
+- Do not create new Skills based solely on the 2014 review.
+
+## 3. Reaffirmed separation
+
+- Chapter 3 content taxonomy: `component-knowledge-skill-analysis.md`.
+- Chapter 4 interaction event grammar: `tell-show-ask-do-instructional-interactions.md`, with separate Show and Do implementation Skills.
+- Chapter 5 content-plus-interaction strategy composition: currently not clearly owned.
+- Chapter 6 integration of component strategies for problem solving: currently not clearly owned.
+- Chapter 7 whole-task/problem progression strategy: `problem-centered-component-in-context-sequence.md` is the closest candidate, subject to primary-text confirmation.
+- Chapter 10 course critique: `e3-course-critique-audit.md` should remain an evaluator/orchestrator, not duplicate implementation procedures.
+
+## 4. Status
+
+All 15 candidates remain draft. This is a coverage-gap finding, not an instruction to expand the candidate count immediately. m59 remains open; do not proceed to m60.
