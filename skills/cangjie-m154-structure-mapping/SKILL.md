@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 > 「学生组织知识的方式会影响其学习方式和知识运用。」【中文译文表达；英文原理句可定位于原著Introduction, p. 4；中文译本逐字措辞及页码待核】
 
+> **Original principle (English, 2010 ed., Introduction, p. 4):** “How students organize knowledge influences how they learn and apply what they know.”
+
 — 原著定位：Introduction, p. 4（原理二总述）；Chapter 2, pp. 40–65。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；「织网优先」是蒸馏者操作模型。
 
 ---
