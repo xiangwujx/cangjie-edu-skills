@@ -878,3 +878,41 @@ Wiley Instructor Companion Site的目录确认：
 ## 4AK. 第22章未来展望：仅有目录信息
 
 第22章起始页437，目录标题为 *First Principles of Instruction and the Future*。目前没有取得正文或可验证的章节摘要。不能仅凭标题推断作者提出了何种未来研究议程、理论修订方向或具体操作程序。暂不新增Skill；待正文取得后，只有出现可迁移的研究设计、理论检验或设计原则修订程序时才评估是否蒸馏。若章节主要为展望性讨论，则作为理论背景记录，不强行转成Skill。
+
+
+## 4AL. 新取得的2012年作者内容片段：第2章pp.39、50及目录结构
+
+本轮重新检查Utah State University的 *First Principles of Instruction - iBook Textbook Creative Project*。PDF首页说明，教材内容和图表材料由本书作者M. David Merrill提供；页脚标注©2012 Wiley、Content Dr. David M. Merrill。它是展示iBook成品的项目文档，不是2012年纸本书第2章的连续全文。因此只将可辨识的作者内容片段作为目标书内容的直接摘录证据，不将该PDF当成完整章节。
+
+**可核验的第2章目录结构：**
+- 2.1 Quick Look
+- 2.2 Key Words
+- 2.3 Introduction
+- 2.4 First Principles of Instruction and Levels of Instructional Strategy
+- 2.5 Evaluating Complex Problem Solving
+- 2.6 Demonstration Course – First Aid
+- 2.7 Summary
+- 2.8 Principles
+- 2.9 Application
+- 2.10 Coming Next
+
+**原著片段A：印刷页码p.39（PDF第9页）：**
+- Guidance为学习者提供方向，使其把一般信息与具体应用联系起来，并联系先前获得的技能或知识结构；恰当指导增强示范学习效果。
+- Multimedia应实施预定教学事件；若仅为吸引注意或装饰，可能分散注意、妨碍学习。
+- Level 2策略是在信息+示范基础上增加应用；应用要求学习者运用技能解决具体问题，并在多种问题中练习。记住信息或回答回忆题不等于应用。
+- 该页明确说示范原则在第5、9章进一步展开。
+以上仅为p.39的可读段落，后续句子/段落未完整显示，不据此补写完整分类或阈值。
+
+**原著片段B：印刷页码p.50（PDF第11页）：**
+- 急救课程以交互情境作为开场；
+- 作者提出检查情境是否帮助学习者回忆亲历的急救情境、理解课程价值、激活相关经验和已有心智模型；
+- 作者注释说明，设计意图是借常见事故场景唤起学习者可能已有的最低限度急救经验。
+这支持“情境可用于激活先前经验/心智模型”的具体案例，但不能推定所有课程都必须使用开场模拟。
+
+**结构性意义与边界：**
+1. 第2章2.4把首要教学原理与教学策略层级相连；2.5专门讨论复杂问题解决的评价；2.6以急救课程作示范案例。
+2. 现有 `complex-task-performance-scaling-assessment` 可与2.5建立待核验关联，但其直接程序仍以Merrill 2006原始论文为来源；在未取得2.5正文前，不得声称它完整覆盖第2章的复杂问题解决评价。
+3. 第2章p.39的指导、多媒体和Level 2应用片段可用于交叉检查相关候选，但不能据单页扩写成完整的2012年教学策略分类。
+4. 本PDF其他页主要展示iBook界面和教学材料制作，不得误当成目标书正文。
+
+来源：Utah State University *First Principles of Instruction - iBook Textbook Creative Project*，PDF印刷页码pp.39、50及目录截图/页面；文件说明作者提供教材内容和图表材料，页脚©2012 Wiley、Content Dr. David M. Merrill。
