@@ -882,3 +882,8 @@ Frick et al. (2010)研究为观察性关联证据，不构成First Principles单
 ## 2026-12-27续审：整合阶段公开展示前提的来源边界
 
 复核Merrill 2002、2009年作者原文后，确认作者要求学习者反思、创造个人化用法并公开展示新技能；2009年章节说明学习者感知自己已获得真实问题解决技能后，通常愿意向重要他人展示。但作者没有规定统一的“先通过独立表现门槛，再公开展示”程序。已修订 `integration-transfer-public-performance.md`：把公开展示前检查技能准备度明确标记为设计者的操作化风险控制，不再写成Merrill原著规定。该候选保持draft。
+
+
+## 2026-12-27续审：任务递进worked example处方复核通过
+
+复读Merrill 2007b *A Task-Centered Instructional Strategy* 后，确认 `task-progression-complexity-design.md` 要求递进中的每个单元均为完整任务worked example、不得只是大任务中的一个步骤、应为具体portrayal而非单纯文字描述，均有作者直接原文支持（印刷pp.36–37）。该候选在此点无需修订。此项仅确认2007b来源准确，不代表2012目标书相应章节已覆盖。
