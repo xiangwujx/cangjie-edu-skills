@@ -103,3 +103,16 @@
 ## 本轮来源状态补充
 
 第10章的1973年先行文本现已由Kohlberg本人1984年著作目录（pp.712–713）及1975年 *Current Bibliography* 两项书目记录确认： “Moral Psychology and the Study of Tragedy”，收入Weintraub与Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*。这增强了第10章候选的来源基础，但尚未取得该书章正文、页码或与1981年章节的文本校勘，故不改变其provisional_source_limited状态。第6章1977年Annenberg会议论文集来源已由 *World Politics* 脚注确认，但连续正文仍缺；第8章1967年书章与1981年卷集章节连续正文仍未取得。
+
+## 最终内部逻辑复核（2026-12-27）
+
+在不再追查无结果的连续原文入口后，按用户最新结项规则，对10项Skill再次检查：
+
+- 10项均具备明确问题对象、输入、适用条件、执行步骤、产出、停止条件和理论/证据边界。
+- 10项均有独立职责；没有必须合并的完全重复项。
+- 7项来源受限候选均设置 `internal_review: passed` 和 `acceptance_scope: internal_coherence_only`；其 `status` 继续保持 `provisional_source_limited`。
+- 第7章仍为候选：其经验—规范—宪法三层输出具有潜在独立性，但连续正文未取得，无法确认是否只是第4、5章的案例套用；因此不计入accepted。
+- 第8章与第1章、第2章与第3章、第9章与第10章的职责边界均保留。
+- 本轮不把书目、摘要或作者回顾升级为原著全文证据。
+
+**交叉审计结论：内部逻辑与职责边界复核通过；原著内容级验收仍受来源限制。m85可按“内部逻辑验收完成（来源受限）”结项。**
