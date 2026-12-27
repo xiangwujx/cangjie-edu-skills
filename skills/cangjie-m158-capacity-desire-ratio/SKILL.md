@@ -4,7 +4,7 @@ description: |
   当你想判断一个人/组织是否"自由"或是否会陷入困境，或要做年度审计、财务与职业规划、欲望管理决策时使用。语言信号：「为什么越有能力越焦虑」「欲望跑太快」「财务自由的标准」「该做加法还是减法」。适用于个人理财与职业、组织扩张决策、欲望消费管理；不适用于能力与欲望关系明确的简单场景。英文触发：capacity-desire ratio / freedom formula / desire management / FIRE / enough.
 source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
 source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
-source_chapter: 2.3认知贡献「节制需要是自由的真正条件」；7.1核心论点5；7.3核心论点5的跨层级验证；9.2思维模型「欲望-能力不等式」
+source_chapter: 原著锚点：Livre II（儿童的需要、依赖与自由）；Livre IV相关讨论涉及社会关系与道德自由。能力—欲望不等式、FIRE与组织扩张模型均为现代分析迁移，不是原著公式。
 tags: [freedom, desire-management, ratio, audit, sufficiency]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-audit]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
-> 节制需要是自由的真正条件；自由 = 能力 ≥ 欲望。教育必须通过节制需要维持这个不等式——这是贯穿五卷的红线。【原文·要点】
+> 卢梭强调自由与可实现需要之间的关系，认为真正自由的人只欲求自己能够实现的事。【原著观点概括；“能力≥欲望”是本Skill的公式化表达】
 
 — 据解析文本「2.3 认知贡献」「7.1 核心论点5」「9.2 欲望-能力不等式」【原文·要点】，锚点：2.3节制需要、7.1论点5、7.3、9.2
 
