@@ -2,7 +2,8 @@
 name: cangjie-m157-microworld-design
 description: |
   当你要设计一个供人自由探索的学习环境/沙盒/课件，想让学习者像科学家一样先操作后概念、无需教师先讲规则就能发现规律时使用。语言信号：「让他自己探索」「做个沙盒」「试错能重来」「别一上来就讲规则」。适用于教育软件、模拟沙盒、课程环境设计、产品原型；不适用于需要系统传授既定结论或规则不可探索的场景。英文触发：microworld / sandbox learning / rule-explorable / exploration before instruction.
-source_book: 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert）
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
 source_chapter: 微世界章【转述·推断：章题】；第2节F5微世界；第5节五步流程第二步·微世界三条件；第8节认知迁移体系表
 tags: [microworld, sandbox, exploration, environment-design, learning-by-doing]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, 
 
 # 微世界设计：规则可探索、错误可回退、观念可触摸
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 微世界的三条件：规则可探索、错误可回退、观念可触摸——自建或选用沙盒。【原文·要点】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, 
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
 ### 案例 1：巴西项目中的儿童编程实验（第4节配套案例）
 - **问题**：发展中国家能否先行，让儿童在微世界中做数学？
@@ -96,12 +101,12 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, 
 - 规则本身不可探索或错误代价不可逆（如医疗、安全关键操作）。
 - 需要系统覆盖学科知识体系，仅有沙盒不够。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把微世界当操练软件——伪探索、真刷题。
 - 低估教师工作——误以为"无课程"等于"无教学"（第7节纠偏二）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 系统学科知识的覆盖天花板，本书以乐观代论证。
 - 制度惯性（评价体系、师资、课时）抵抗力远超预期，规模化瓶颈不在计算机（真问题三）。
@@ -121,6 +126,8 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-powerful-ideas-audit, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（微世界章、F5、第5节第二步、第8节表、真问题三多锚佐证）／V2 ✓（可外推到教育软件、模拟沙盒、产品原型等场景）／V3 ✓（"先操作后概念""教师让位于环境设计"为反直觉判断）
-- **来源文件**：西蒙·派珀特《头脑风暴》Y.md
+- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
+- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
 - **蒸馏时间**：2026-12-18
