@@ -25,3 +25,8 @@ The seven existing m62 Skills are being standardized and checked for internal co
 - micro-analysis
 - recognition-conditions-audit
 - rig-interaction-format
+
+
+## 结项状态
+
+m62已结束。7项Skill全部accepted，验收范围internal_coherence_only。原著连续正文未读取，限制保留；6项为原著主题候选，1项为分析者扩展。详细记录见../../sources/m62-final-acceptance-2026-12-27.md。
