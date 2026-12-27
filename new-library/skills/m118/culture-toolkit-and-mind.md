@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: chapter_structure_and_selected_claims
 claim_status: author_chapter_themes_plus_analyst_operationalization
 tags: [bruner, culture-of-education, cultural-psychology, curriculum, narrative]
-related_skills: [cangjie-m118-culture-toolkit-and-mind, cangjie-m118-folk-pedagogy-model-diagnosis, cangjie-m118-present-past-possible-curriculum]
+related_skills: [cangjie-m118-folk-pedagogy-model-diagnosis, cangjie-m118-educational-aims-four-perspectives, cangjie-m118-other-minds-understanding]
 ---
 
 # 文化工具箱透镜：审查文化如何塑造心智与意义
@@ -36,11 +36,11 @@ Bruner在第一章提出文化心理学视角：文化为人提供共享的符�
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确课程所处的文化语境。
-2. 2. 识别课程提供的语言、叙事、符号和实践工具。
-3. 3. 分析学习者如何借助这些工具理解对象。
-4. 4. 检查课程是否允许学习者参与和重构文化意义。
-5. 5. 标记被忽略的群体、工具和解释视角。
+1. 明确课程所处的文化语境。
+2. 识别课程提供的语言、叙事、符号和实践工具。
+3. 分析学习者如何借助这些工具理解对象。
+4. 检查课程是否允许学习者参与和重构文化意义。
+5. 标记被忽略的群体、工具和解释视角。
 
 **完成标准：** 能说明课程设计调用了哪些Bruner主题、采用了何种学习证据，以及哪些步骤属于本库整合。
 
