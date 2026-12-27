@@ -2,7 +2,7 @@
 name: cangjie-m123-psychological-needs-support-audit
 description: |
   设计学习、工作或家庭环境时，需要判断是否支持自主、胜任和关系需要时使用。
-source_book: Deci and Ryan self-determination theory; contextualized by Deci with Flaste, Why We Do What We Do (1995)
+source_book: Deci and Ryan self-determination theory; contextualized by Deci with Flaste, Why We Do What We Do: The Dynamics of Personal Autonomy (1995)
 source_chapter: Chapters 3, 5 and broader self-determination theory
 source_pages: "Chapter-level anchor; relatedness framework requires external SDT sources"
 source_coverage: 1995_book_bibliographic_record_and_toc_plus_later_sdt_framework
