@@ -1008,3 +1008,33 @@ Table 7脚注明确说明该策略表改编自Merrill 1999、2001年材料。因
 因此，本轮没有取得2012年目标书第3章（p.47起）或第4章（p.69起）的连续原文。Merrill 2009年作者原始E3论文仅作独立年份的理论交叉核验，不计入2012年目标书章节覆盖。相关候选的 `source_chapters` 继续留空；不得据目录相似或作者理论一致提前标记章节完成。
 
 本次检索未改变“2012年目标书可读正文：第1章完整摘录 + 第2章两个间断片段”的证据边界。
+
+
+
+## 4AQ. 第5章教学策略与第6章问题解决策略：作者其他年份原始文本交叉核验
+
+### 第5章 Instructional Strategies（2012年起始页87）
+
+未取得2012年目标书第5章连续正文。可用于交叉核验的作者原始文本包括：
+- Merrill 2007b, *A Task-Centered Instructional Strategy*, JRTE 40(1), pp.5–22：
+  - Table 2（期刊p.13）按五类学习结果配置Tell/Show/Ask/Do；
+  - Figure 8（期刊p.16）给出整体任务—成分教学序列；
+  - Table 3（期刊p.17）显示不同成分在任务序列中的Tell/Show/Do时序可以不同；
+  - 期刊pp.17–18指出，复杂成分可能需要在整体任务序列之外补充额外示范或应用。
+- Merrill 2009年 *Finding e3 Instruction*：提供课程评价表、互动事件摘要、示范和应用质量量规；可核验教学策略质量检查维度。
+- Merrill 2007a综合稿：总结五项首要原则及相应检查问题。
+
+本轮将2007b Table 3所呈现的“成分特定教学时序”补入 `problem-centered-component-in-context-sequence`：每个成分独立确定首次出现、Tell、Show、重复Show、首次Do和额外练习；不得把Table 3的示例矩阵当成普遍固定序列。
+
+以上是作者其他年份原始文本，不是2012年第5章正文；候选Skill不因此映射为2012第5章已覆盖。
+
+### 第6章 Instructional Strategies for Problem Solving（2012年起始页121）
+
+目前未取得2012年第6章连续正文，也未找到可核验的章节大纲或原文段落。2012年iBook项目PDF第2章概念图（项目PDF印刷页6，PDF文本行138–153）显示“Instructional Strategies → Problem Solving Strategies → Problem-Centered Strategy”的概念关系，并把Peer Interaction、Structural Frameworks、Media Implementation列为Problem Solving Strategies相关组成。该图是第2章概念导航，不是第6章正文，不能据此推断第6章具体问题解决策略、分类、程序或适用条件。
+
+Merrill 2007b任务中心论文可核验整体任务、任务递进、成分分析和任务中心教学策略；但它不能自动等同于2012年第6章“Instructional Strategies for Problem Solving”。现有15项候选覆盖了整体任务、任务递进、成分分析、任务中心序列、互动事件、结构框架、同伴互动、多媒体和复杂任务表现评价；然而是否存在独立的问题解决策略诊断/选择/教授方法，必须待第6章正文核验后决定。当前登记为“可能缺漏，证据不足”，不新增Skill、不标记覆盖。
+
+原始来源：
+- Merrill 2007b全文（作者/期刊原文转载副本）：https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf
+- Merrill作者官网出版物列表：https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/
+- 2012 iBook项目PDF：https://cehs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf
