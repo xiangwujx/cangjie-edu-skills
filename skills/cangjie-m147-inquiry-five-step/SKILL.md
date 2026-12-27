@@ -3,6 +3,7 @@ name: cangjie-m147-inquiry-five-step
 description: |
   当你要把一个模糊的教学主张、培训口号或研究问题改造成可检验、可停止、能反馈修正的试点项目时使用。语言信号：「这个说法怎么验证」「做个试点怎么设计」「怎么知道真的有效」「失败了怎么判断是方法错还是执行错」。适用于校本小研究、培训采购试点、个人学习实验、教育科技产品验证；不适用于只想要一次性答案的场合，也不替代伦理与隐私审查。英文触发：ask evidence interpret test return / design-based research / falsifiable hypothesis / pilot experiment / practice-research loop.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
+source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 source_chapter: 4.3「五步可复用流程：'问—证—释—试—返'闭环」；4.4「流程示范：把'脑科学记忆训练'改写为可检验项目」；第7章第140—143页
 tags: [inquiry-loop, falsifiable, pilot, evidence, bidirectional-translation]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-learning-ecology, cangjie-m147-neuronal-recycling]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 
 # 问—证—释—试—返：把口号改造成可检验闭环
 
-## R — 原文 (Reading)
+## R — 原著依据与蒸馏转述（Reading）
+
+> **来源与引文规则：**本Skill以OECD 2007年正式英文版为原著底本。除明确标注为英文原文直译的短语外，引号中的中文句子均为概括、转述或蒸馏者建模，不得作为OECD逐字引文。诸如“五层”“五步”“学习生态”“可逆选择”等操作框架，须区分原著提供的理论依据与本Skill据此构造的工具。2002年《Towards a New Learning Science》是该项目第一阶段报告，与本书2007年第二阶段总结报告不是同一版本。
 
 > 「机制名词必须转化为操作变量，操作变量必须对应行为指标，行为指标必须接受对照与复测，任何负面结果必须能反向修改机制解释。」【原文·短句】
 
@@ -121,6 +124,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.3五步闭环、4.4流程示范、第7章第140—143页、3.9三十天实验多处佐证）／V2 ✓（可外推到教师研究、培训采购、教育科技验证等书中未明说场景）／V3 ✓（"无效结果必须反向修改机制解释""闭环是下一轮问的起点"为反直觉判断）
-- **来源文件**：经济合作与发展组织《理解脑：新的学习科学的诞生》.md
+- **验收状态**：V1 已核对（以OECD 2007官方英文全文及对应页码核对核心观点；本Skill自建的操作框架不冒充原著原样模型）；V2 待真实场景测试（尚无完整的真实输入、执行记录、输出与复测）；V3 待反例检验（尚未完成系统的反例和失效条件测试）。
+- **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
+- **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
