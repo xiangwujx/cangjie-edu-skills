@@ -3,7 +3,8 @@ name: cangjie-m85-reversibility-test
 description: |
   当你要检验一条规则、一个决定或一项主张是否真的"公平/正义"，而不只是听起来冠冕堂皇时，用立场互换的程序做一次可逆性检验。语言信号：「这公平吗」「换个位置你同意吗」「凭什么对你例外」「justice 怎么论证」。适用于规则制定、政策评估、伦理审查、契约设计、日常争议裁决；不适用于需要照顾关怀与具体关系的情境（可逆性偏冷峻），也不把形式正义当道德全部。英文触发：reversibility test / role reversal / veil of ignorance / procedural justice / golden rule.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 原著第5章 “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment”；解析稿自设章节编号不作为原著章节依据\nsource_status: 章节标题与目录锚点已核实；可逆性转为通用规则审查属于蒸馏者操作化，尚需全文逐段核对。
+source_chapter: 原著第5章 “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment”；解析稿自设章节编号不作为原著章节依据
+source_status: 章节标题与目录锚点已核实；可逆性转为通用规则审查属于蒸馏者操作化，尚需全文逐段核对。
 tags: [reversibility, justice, role-reversal, rawls, procedural-fairness]
 related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
@@ -62,7 +63,7 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m85-dilemma-interview` 的区别：两难访谈是"听懂对方理由"的诊断技术，可逆性是"检验规则公正性"的判据。
-- 与 `cangjie-m85-moral-critical-four` 的区别：四路批判从关怀/话语/实证/品格四角度审计整套德育方案，可逆性只做"公正"这一个维度的形式检验。
+- 与 `cangjie-m85-moral-critical-four` 的区别：四维外部视角从关怀/交往/发展研究/品格四角度审查整套德育方案，可逆性只做"公正"这一个维度的形式检验。
 
 ---
 
@@ -110,7 +111,7 @@ related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens
 
 - composes-with: `cangjie-m85-dilemma-interview`（可逆性追问是访谈中的关键一环）
 - contrasts-with: `cangjie-m85-stage-diagnosis-lens`（诊断看推理结构，可逆性检验正义形式）
-- audited-by: `cangjie-m85-moral-critical-four`（四路批判审计可逆性的关怀盲点）
+- audited-by: `cangjie-m85-moral-critical-four`（四维外部视角补充审查可逆性方法的盲点）
 
 ## 审计信息
 
