@@ -860,3 +860,15 @@ Johann Heinrich Pestalozzi, *Wie Gertrud ihre Kinder lehrt*（Bern/Zürich：Hei
 - 旧库7项Skill已读取；五步循环、head-heart-hand、ruins-test等不是本版原著明确命名的方法，已标注为仓库操作化或后期概括。原著明确提出Zahl、Form、Sprache三种基础教学手段。
 - 12项Skill均通过六段结构、quality_checks、related_skills检查。
 - 结项记录：sources/m144-final-acceptance-2026-12-28.md
+
+
+## m145《情境认知与学习文化》
+
+John Seely Brown、Allan Collins、Paul Duguid, “Situated Cognition and the Culture of Learning.” *Educational Researcher*, 18(1), 32–42（1989），DOI 10.3102/0013189X018001032。
+
+- **书目类型纠正：**该文是期刊论文，不是专著。
+- 新库Skill：skills/m145/（9项）。
+- 原文来源：SAGE和ERIC核实正式书目信息；Paul Duguid的Berkeley作者页面提供完整文章转录。1988年IRL扩展报告与1989年正式发表论文分开处理。
+- 旧库7项Skill已读取；五步流程、12步指引是仓库二次开发，不是论文原文固定程序；多处旧R引文是转述或浓缩，不应标作逐字引文。
+- 9项Skill均通过六段结构、quality_checks、related_skills检查。
+- 结项记录：sources/m145-final-acceptance-2026-12-28.md
