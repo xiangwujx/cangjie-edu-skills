@@ -2,7 +2,8 @@
 name: cangjie-m151-seven-step-development
 description: |
   当你要从头做一个课程/单元/培训项目，想要一条"从需求到评估再回馈"的可交付闭环，且每步都有产物可查时使用。语言信号：「从零设计一个课程」「完整流程怎么走」「每个阶段要产出什么」「做完怎么改」。适用于课程开发、培训项目设计、教学设计全流程；不适用于只做单个环节或已锁定目标的微调。英文触发： curriculum development process / needs assessment / scope and sequence / formative summative / revision cycle.
-source_book: 《课程：基础、原理和问题》 艾伦·奥恩斯坦、弗朗西斯·亨金斯
+source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
+source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第四节「从需求到评估的闭环」七步程序与表4-1；继承泰勒原理；表0-2 SQ3R；第十节一页纸笔记
 tags: [development-process, needs-assessment, objectives, closed-loop, deliverable]
 related_skills: [cangjie-m151-design-six-elements, cangjie-m151-implementation-orientations, cangjie-m151-assessment-alignment]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m151-design-six-elements, cangjie-m151-implementation-o
 
 # 七步开发闭环：从需求到评估的可交付流程
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮原著核验以Pearson第七版 *Curriculum: Foundations, Principles, and Issues*（2016/2017）正式目录为章节参照；中文第五版《课程：基础、原理和问题》（江苏教育出版社，2013）为辅助版本，二者逐章对应关系尚未独立核对。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作作者逐字引文。解析文本中的“第X节”“表X”“M1—M4”“J1—J9”等内部编号不是原著章节或原著表号。
 
 > 「本书的方法可概括为'定需求—立目标—选内容—组顺序—定实施—做评估—回馈修订'。这一序列继承泰勒原理，但加入'取向自觉'：每一步都要说明'我在哪种取向里做'。」【原文·短句】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m151-design-six-elements, cangjie-m151-implementation-o
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著研究、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表号、模型编号和迁移案例不得冒充原著原表或原著实证案例。
 
 ### 案例 1：七步程序与判断标准（表4-1）
 - **问题**：课程开发如何变成可交付、可审查的流程。
@@ -96,13 +101,13 @@ related_skills: [cangjie-m151-design-six-elements, cangjie-m151-implementation-o
 - 只做单个环节（如只写评估）的局部任务。
 - 紧急、一次性、无迭代空间的交付。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 跳过需求与目标直接选内容，导致无法评估。
 - 七步程序假定目标可先定、内容可预选，处理不了生成性课程。
 - "回馈修订"无记录，闭环名存实亡。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 教材程序在统考与班额下可行性被高估（表5-3）。
 - 七步的"自足幻觉"——把课程当成可完全预设的流程（第五节/第七节）。
@@ -121,6 +126,8 @@ related_skills: [cangjie-m151-design-six-elements, cangjie-m151-implementation-o
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四节、表4-1、表0-2 多处锚定）／V2 ✓（可外推到培训项目、活动设计等书中未明说场景）／V3 ✓（"每步须有产物与取向自觉"区别于通用流程，为反直觉细化）
-- **来源文件**：艾伦·奥恩斯坦《课程：基础、原理和问题》LY.md（按解析文本）
+- **验收状态**：V1 部分核对（已核对Pearson第七版书目信息、作者及正式目录，确认当前章节锚点与目录主题基本对应；尚未取得可逐页复核的完整原著正文或LY.md，具体段落与页码待核）；V2 未独立测试（尚无真实课程设计输入、执行记录、实施反馈与复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Allan C. Ornstein & Francis P. Hunkins, *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017.
+- **中文版本**：《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译；中英文版次对应关系尚未逐章核验。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；表号、J编号、模型名称均按解析文本内部编号处理。
 - **蒸馏时间**：2026-12-18
