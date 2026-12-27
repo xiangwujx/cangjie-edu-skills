@@ -797,3 +797,8 @@ Wiley官方产品页列有Table of Contents PDF、Chapter 1 PDF、Index PDF三�
 - Frick et al. (2010) TALQ测量设计、结果与评价对象边界：原著来源审计提交 `89412abf57fbc8a522bbd38579f96fce34cebb8a`；候选质量审计提交 `b49942ade529120e6a203834f7dccdaf467bc160`；进度记录提交 `5de55d7000e7f53e274b11e111672115ee1b979c`。
 
 上述提交均只补充来源证据、章节定位和验收边界，没有改变2012原著正文覆盖状态；15项候选继续draft。
+
+
+## 2026-12-27续审：Google Books内部标题线索再核验
+
+本轮再次检索Google Books目标书HTML文本记录，Selected pages/Contents区域还列出“WhatHappens Component Skill Interview”“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Acquire a Sample of Problem Portrayals”“Design Strategies for Component Skills”“WhatHappens Instructional Strategy Experiential”“Furniture Sales”“Identify Content Goal and Learner Population”“Finalize the Functional Prototype”等内部标题/内容词项。它们可辅助定位第6、13、15、17章的原文检索重点，但仍只是预览元数据，不是正文、完整表格或方法步骤。再次尝试打开Google Books HTML预览入口失败；Wiley官方页只确认目录、索引及第1章公开摘录。原著直接覆盖范围不变；第6、13、15、17章缺口继续登记。15项候选仍全部draft，不因目录/索引线索提前定稿。
