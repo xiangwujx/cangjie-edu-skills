@@ -2,7 +2,7 @@
 name: cangjie-m160-five-step-genesis-loop
 description: |
   当你面对一个学习/教学/认知改造任务，想要一套从分类到有效性追认的端到端闭环——把学习从"信息搬运"改写为"结构改造"时使用。语言信号：「怎么才算真学会」「从零设计学习流程」「完整的建构步骤」「学完怎么验收」。适用于课程设计、深度学习规划、教学设计与自我学习验收；不适用于纯流程执行或只需现成结论的场合。英文触发：genetic learning loop / constructivism steps / structure transformation / learning validation.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座整体。五步生成闭环由解析者整合知识类型、认知结构、平衡化与有效性讨论而成，不是原著目录或Piaget正式流程。
 tags: [workflow, constructivism, genesis, validation, learning-design]
 related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governance, cangjie-m160-conflict-design, cangjie-m160-genetic-audit]
