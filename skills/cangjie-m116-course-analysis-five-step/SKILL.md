@@ -1,125 +1,73 @@
 ---
 name: cangjie-m116-course-analysis-five-step
 description: |
-  当你拿到一份课程文件/课改方案/培训设计，想用一套完整流程系统分析它、而不只看某一环节时使用。语言信号：「怎么系统分析一份课程方案」「从哪几个维度审」「这个教改方案靠不靠谱」「有没有一套分析框架」。适用于课程文件审查、教改评估、方案评审全流程；不适用于只需单点判断的场合，也不把流程当僵化清单。英文触发：curriculum analysis procedure / five-step framework / program review / curriculum evaluation framework.
+  统筹调用《课程理论》各专门 Skill，对课程文件、课程改革方案或课程研究问题开展系统分析。它是本库综合工作流，不是施良方原著直接提出的固定五步法。
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
-source_edition: 1996初版；2020第二版（逐字引文须注明具体版本）
-source_chapter_status: 旧蒸馏稿内部定位，待映射至正式目录；不得直接视为教材正式章节名
-source_chapter: 5.问题与操作化·五步可复用流程；8.认知迁移体系·实操方法论①课程分析②教改评估；2.总纲（三支柱与编制链）；12.终极一句话总括
-tags: [analysis-framework, curriculum, five-step, program-review, workflow]
-related_skills: [cangjie-m116-definition-awareness, cangjie-m116-three-foundation-audit, cangjie-m116-alignment-chain]
+source_edition: 1996初版；2020第二版
+source_chapter: 跨编综合转译；非原著单一章节
+source_chapter_status: 本库综合工作流，须与原著观点和外部理论区分
+evidence_status: synthesis-tool
+tags: [analysis-framework, curriculum, workflow, program-review]
+related_skills: [cangjie-m116-definition-awareness, cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-goal-orientation, cangjie-m116-curriculum-goal-determination, cangjie-m116-curriculum-content-orientations, cangjie-m116-content-selection-criteria, cangjie-m116-content-organization-principles, cangjie-m116-alignment-chain, cangjie-m116-implementation-orientation, cangjie-m116-evaluation-mode, cangjie-m116-process-inquiry-model, cangjie-m116-practical-inquiry-model, cangjie-m116-critical-inquiry-model, cangjie-m116-curriculum-theory-construction, cangjie-m116-curriculum-issues-analysis, cangjie-m116-curriculum-futures-inquiry, cangjie-m116-paradigm-positioning]
 ---
 
-# 五步课程分析程序：一份方案的系统体检
+# 全书课程分析统筹流程
 
-## R — 来源定位与证据说明 (Reading)
+## R — 来源与性质
 
-> 本 Skill 将教材涉及的课程定义、课程基础、编制过程、实施与评价、研究取向等内容整合为一套分析流程。【综合转译，非原文引语】
+本 Skill 是依据全书结构及本库专门 Skill 建立的统筹流程。它不属于施良方原著逐字提出的固定程序。各专门 Skill 的理论来源、作者归属和证据状态以各自文件为准。
 
-— 据解析文本「5. 五步可复用流程」与「8. 实操方法论①课程分析」【转述·推断】，锚点：5.五步流程、8.实操①课程分析、8.实操②教改评估、2.总纲三支柱
+## I — 方法论骨架
 
----
+将课程分析分成六个可回退的工作层：
+1. **概念与基础**：先明确课程定义，再审查心理学、社会学、哲学基础。
+2. **目标决策**：区分目标取向、目标层级、目标依据与目标确定程序。
+3. **内容决策**：区分内容取向、选择准则、组织原则和课程结构。
+4. **实施与评价**：检查课程实施过程、情境因素及评价取向/模式/过程。
+5. **探究方式**：根据研究问题分别调用过程模式、实践模式或批判模式；允许有理由地组合，但不得混为同一理论。
+6. **理论与前瞻**：分析课程理论构建、基本问题和未来研究议题。
 
-## I — 方法论骨架 (Interpretation)
+该流程不是刚性线性链。若目标依据改变，回到目标决策；若内容组织与学习者经验冲突，回到内容决策；若实施证据推翻原先假设，回到前序环节修订。
 
-以下五步是基于本书内容形成的工作流程，用于组织分析；除非版本原文明确给出相同程序，不应将其表述为作者原书逐字提出的固定“五步法”。流程可根据研究问题迭代、回退或并行执行：①定课程定义视角（科目/经验/计划/目标？）→②审三大基础（社会-哲学-心理的论证质量）→③走编制链条（目标-设计-实施-评价的一致性）→④选实施与评价取向（忠实/调适/创生；目标/CIPP/应答）→⑤定位范式（开发 vs 理解，含政治与文化维度）。
+## A1 — 适用分析对象
 
-机制是"先框架后细节"：用五步给方案做一次系统体检，每一步调用一个专门 skill。它对抗的是"只看局部就下结论"——单一环节的好看不能掩盖整体失配。
+可用于课程标准、校本课程方案、课程改革项目、课程评价方案、课程研究计划及课程理论争论。此处是本库的应用范围，不冒充原著案例。
 
-本流程的适用性来自各分析模块之间的逻辑衔接。将其用于课程文件、教改方案或校本课程审查时，应保留证据链，区分教材原有观点、研究者的综合解释和实际应用中的扩展。
+## A2 — 触发场景
 
-可迁移性：任何课程/培训/教育方案的评审——用五步走一遍，既不漏基础，也不漏取向与范式。
+- 需要完整审查一套课程方案；
+- 课程目标、内容、实施、评价之间出现结构性冲突；
+- 需要选择适合某项课程研究的问题路径；
+- 需要从课程方案上升到理论问题或制度问题。
 
----
+只需单点判断时，直接调用对应专门 Skill，不启动全流程。
 
-## A1 — 书中的应用 (Past Application)
+## E — 执行步骤
 
-### 案例 1：课程分析的五步实操（8·实操方法论①）
-- **问题**：如何用统一框架分析一份课程文件（课程标准/校本方案）？
-- **方法论的使用**：依次执行定义视角、三大基础、编制链条、取向选择、范式定位五步。
-- **结论**：五步给出方案的全景诊断。
-- **结果**：形成可复用的"课程分析程序"。
+1. **界定问题**：明确分析对象、课程层级、情境和需要作出的判断。
+2. **调用概念与基础模块**：definition-awareness、three-foundation-audit。
+3. **调用目标与内容模块**：按问题调用 goal-orientation、goal-determination、content-orientations、content-selection、content-organization。
+4. **调用实施评价模块**：implementation-orientation、evaluation-mode，并以 alignment-chain 检查各环节连贯性。
+5. **选择探究方式**：按问题调用 process-inquiry-model、practical-inquiry-model、critical-inquiry-model；如涉及研究范式，再调用 paradigm-positioning。
+6. **检查理论与未来问题**：必要时调用 curriculum-theory-construction、curriculum-issues-analysis、curriculum-futures-inquiry。
+7. **形成综合结论**：区分原著观点、外部理论、本库综合判断和应用推论；每个关键结论附证据与限制。
 
-### 案例 2：教改方案评估（8·实操方法论②）
-- **问题**：如何评估任何教改方案是否靠谱？
-- **方法论的使用**：走五步，重点核查"实施取向选对了吗？评价模式匹配吗？"
-- **结论**：系统分析比单点判断更能发现失配。
-- **结果**：五步程序成为教改评估的标准检查流程。
+**完成标准**：形成问题界定、调用记录、关键证据、各层判断、冲突及其处理、最终结论与未决事项。不得以“走完流程”替代实质证据。
 
----
+## B — 边界
 
-## A2 — 触发场景 (Future Trigger) ★
+- 不要求每个任务调用全部十八项 Skill。
+- 不把六层流程称为施良方提出的固定步骤。
+- 不把课程目标与内容分析简化为目标—活动—评价的单一对齐检查。
+- 不把过程、实践、批判三种探究模式混成同一分类下的三个任意选项；须保留各自理论基础、程序与批评。
+- 若原著正文证据尚未核验，明确标记，不得以目录标题或本库操作化流程替代原文。
+- 研究范式定位与具体探究方法是不同层次，不能相互替代。
 
-### 用户会在什么情境下需要这个 skill？
+## 相关 Skills
 
-1. 拿到一份课程/培训方案，想系统评审。
-2. 评估教改方案是否靠谱，需要完整框架。
-3. 做校本课程开发/课程标准审查。
-4. 想把本书多个工具串成一次完整分析。
-5. 评审中发现局部好看、整体存疑，需要体检。
-
-### 语言信号（出现这些就应激活）
-
-- 「怎么系统分析一份课程方案 / 从哪几个维度审」
-- 「这个教改方案靠不靠谱 / 有没有分析框架」
-- 「走一遍完整流程」
-- 英文：curriculum analysis procedure / five-step framework / program review
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m116-definition-awareness` 的区别：定义自觉是五步中的第一步，本 skill 是统筹全流程的编排器。
-- 与 `cangjie-m116-three-foundation-audit` 的区别：三基础审计是第二步，本 skill 串起全部五步。
-
----
-
-## E — 可执行步骤 (Execution)
-
-1. **第一步·定定义**：调用定义自觉，确定方案的课程定义视角。
-   - 完成标准：写出采用的定义并公示。
-2. **第二步·审基础**：调用三基础审计，评社会-哲学-心理论证质量。
-   - 完成标准：产出三基础审计表。
-3. **第三步·走链条**：调用编制一致性，核查目标-设计-实施-评价对齐。
-   - 完成标准：产出对齐核查表。
-4. **第四步·选取向**：调用实施三取向与评价多模式，判断取向与评价匹配。
-   - 完成标准：给出取向与评价模式判断。
-   - 判停条件：若某步已有专门结论且无变化，可跳过深挖，但需记录。
-5. **第五步·定位范式**：调用范式定位，判断开发 vs 理解及自主化方向。
-   - 完成标准：产出完整五步分析报告与总体结论。
-
----
-
-## B — 边界 (Boundary) ★
-
-### 不要在以下情况使用此 skill
-
-- 只需单点判断（如只问评价方式），走全流程是过度。
-- 时间极紧的方案初筛，五步太重。
-- 把流程当僵化清单逐项打勾，忽略整体判断。
-
-### 作者在书中警告的失败模式
-
-- 编制链条的线性想象——五步是启发性流程，不是机械程序（7·崔允漷批判）。
-- 教科书的中性姿态，批判维度自我设限（7.前提审计③）。
-
-### 作者的盲点 / 时代局限
-
-- 教材成于 1996 新课改前，是新课改"前史"而非"蓝本"（6.金句纠偏、7）。
-- 理论综述二手性，原创性不足（7.适用短板）。
-
-### 容易混淆的邻近方法论
-
-- 与"泰勒四问"不同：泰勒四问是编制作答顺序（目标-经验-组织-评价），本 skill 是分析审查流程（含基础、取向、范式），覆盖范围更广。
-
----
-
-## 相关 skills
-
-- part-of: `cangjie-m116-definition-awareness`（第一步被调用）
-- part-of: `cangjie-m116-three-foundation-audit`（第二步被调用）
-- part-of: `cangjie-m116-alignment-chain`（第三步被调用）
+按任务需要调用 frontmatter 中列出的专门 Skill；不做无差别全量调用。
 
 ## 审计信息
 
-- **审计状态**：已完成结构与理论归属初审；章节锚点目前属于待原著版本逐项核验的定位信息，不等同于逐页原文验证。不得将概括性转述当作直接引文。
-- **来源文件**：施良方《课程理论：课程的基础、原理与问题》.md
-- **蒸馏时间**：2026-12-18
+- 状态：统筹流程已按十八项职责重构；属于本库综合转译。
+- 原著核验：不适用单一章节逐字对应；各专门 Skill 的原文证据仍须分别核验。
