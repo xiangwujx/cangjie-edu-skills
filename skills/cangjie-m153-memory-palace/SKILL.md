@@ -4,7 +4,7 @@ description: |
   当你需要记住一串有顺序的清单、演讲要点、知识点索引或术语，而工作记忆"装不下"时使用。语言信号：「记不住顺序」「清单太长背不下来」「演讲总忘词」「怎么记住一堆要点」。适用于演讲提纲、清单记忆、知识点索引、考试名词顺序；不适用于需要深层理解的复杂概念（宫殿记"术"不记"道"）。英文触发：memory palace / method of loci / spatial memory / memorize a list / loci technique。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
-source_chapter: 第10章「Enhancing Your Memory」（pp. 155–167）；记忆宫殿为该章记忆策略之一。
+source_chapter: 第10章「Enhancing Your Memory」（pp. 155–167，记忆宫殿的主要出处）；第4章「Chunking and Avoiding Illusions of Competence」（pp. 51–82，工作记忆容量与组块背景）。
 tags: [memory-palace, method-of-loci, spatial-memory, memorization, mnemonic]
 related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153-sleep-consolidation, cangjie-m153-illusion-of-competence]
 ---
@@ -39,7 +39,7 @@ related_skills: [cangjie-m153-metaphor-hook, cangjie-m153-chunking, cangjie-m153
 
 > **案例归属规则：**作者的个人经历、原著举例、相关研究与本Skill构造的练习示例必须分别标明。方法归纳、流行学习技巧与原著的具体论证不能混写；若案例来自解析文本而非原著，须明确标出。
 
-### 案例 1：第10章记忆宫殿方法（原著方法的操作化整理）
+### 案例 1：第10章记忆宫殿方法（原著方法的操作化整理；四项工作记忆容量另据第4章）
 - **问题**：工作记忆约4槽，待记清单远超容量。
 - **方法论的使用**：把待记信息放置在熟悉空间的特定位置，回忆即"走一遍"空间。
 - **结论**：空间线索可为信息提供组织结构和检索路径；记忆宫殿有助于记忆条目，但不能代替理解、练习和长期复习。
