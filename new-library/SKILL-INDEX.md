@@ -874,3 +874,25 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m115-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m115-current-status-2026-12-27.md
 - 阶段验收：sources/m115-final-acceptance-2026-12-27.md
+
+
+## m116 — 施良方《课程理论：课程的基础、原理与问题》（1996）
+
+**当前状态：来源受限；7项Skill依据1996年版书目、2020年第二版官方结构说明和旧候选重建。** 目标版本为1996年中文第一版，337页；未取得完整正文。三基础结构有出版社官方说明支持；课程模式和外部理论归属已分层。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [three-foundation-audit.md](skills/m116/three-foundation-audit.md) | 课程三基础审查 |
+| 2 | [curriculum-definition-comparison.md](skills/m116/curriculum-definition-comparison.md) | 课程定义辨析 |
+| 3 | [curriculum-chain-consistency-audit.md](skills/m116/curriculum-chain-consistency-audit.md) | 课程编制链条审查 |
+| 4 | [curriculum-analysis-coordinator.md](skills/m116/curriculum-analysis-coordinator.md) | 课程方案五步分析 |
+| 5 | [curriculum-evaluation-model-selection.md](skills/m116/curriculum-evaluation-model-selection.md) | 课程评价模式比较 |
+| 6 | [curriculum-implementation-orientation.md](skills/m116/curriculum-implementation-orientation.md) | 课程实施取向辨析 |
+| 7 | [curriculum-paradigm-positioning.md](skills/m116/curriculum-paradigm-positioning.md) | 课程研究范式定位 |
+
+- 来源审计：sources/m116-shi-liangfang-curriculum-theory-source-audit-2026-12-27.md
+- 旧候选审计：sources/m116-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m116-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m116-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m116-current-status-2026-12-27.md
+- 阶段验收：sources/m116-final-acceptance-2026-12-27.md
