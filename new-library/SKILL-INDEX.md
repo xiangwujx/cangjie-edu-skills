@@ -308,3 +308,13 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 旧候选审计：`sources/m83-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m83-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m83-final-acceptance-2026-12-27.md`
+
+
+## m84 — Gareth B. Matthews, *The Philosophy of Childhood* (1994)
+
+原著语言：英语。Harvard University Press，1994年初版，136页。3项新建Skill通过内部逻辑验收：childhood-model-audit、child-rights-respect、childhood-amnesia-identity-analysis。儿童文学和儿童艺术保留待核。source_coverage为bibliographic_and_partial_preview。
+
+- 来源审计：`sources/m84-matthews-philosophy-childhood-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m84-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m84-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m84-final-acceptance-2026-12-27.md`
