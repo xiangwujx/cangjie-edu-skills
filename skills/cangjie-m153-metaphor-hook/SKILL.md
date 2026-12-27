@@ -1,7 +1,7 @@
 ---
 name: cangjie-m153-metaphor-hook
 description: |
-  当你要解释一个抽象难懂的概念、想让它被真正理解而非死记，或想检验自己是否真懂时使用。语言信号：「太抽象了听不懂」「怎么讲得通俗点」「打个比方」「费曼技巧」「讲给外行听」。适用于概念教学、科普、写作、技术分享、父子讲解；不适用于比喻会失真致误解的精确定义场合（如交流电处"电流=水流"失效）。英文触发：metaphor / analogy / Feynman technique / explain like I'm five / deep structure mapping。
+  当你要解释一个抽象难懂的概念、想让它被真正理解而非死记，或想检验自己是否真懂时使用。语言信号：「太抽象了听不懂」「怎么讲得通俗点」「打个比方」「讲给外行听」。适用于概念教学、科普、写作、技术分享、父子讲解；不适用于比喻会失真致误解的精确定义场合（如交流电处"电流=水流"失效）。英文触发：metaphor / analogy / Feynman technique / explain like I'm five / deep structure mapping。
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第11章「More Memory Tips」（pp. 168–182，比喻、类比等记忆策略为主要出处）；第14章「Developing the Mind’s Eye through Equation Poems」（pp. 201–212，作为数学表象与方程诗的辅助材料，不作为比喻方法的主要出处）。
@@ -43,9 +43,9 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-chunking, can
 - **结论**：比喻不只助记，更助理解，因为它映射的是深层结构。
 - **结果**：为抽象概念装上把手，打开"方程的诗歌"式的心灵之眼。
 
-### 案例 2：讲给妻子听的费曼输出（第六节九步闭环案例）
+### 案例 2：讲给妻子听的通俗解释测试（第六节九步闭环案例）
 - **问题**：工程师自以为技术概念已讲清楚。
-- **方法论的使用**：第六步把技术概念讲给妻子听，以她的"听不懂"作为自己没懂处的信号。
+- **方法论的使用**：第六步把技术概念讲给妻子听，以她的"听不懂"作为自己没懂处的信号。该做法与费曼技巧有相通之处，但本案例不据此将二者视为同一方法。
 - **结论**：讲不清处正是没懂处，比喻是理解的自我诊断工具。
 - **结果**：定位并补强理解盲点，最终脱稿完成演讲。
 
