@@ -3,6 +3,7 @@ name: cangjie-m147-neuronal-recycling
 description: |
   当你要学一门全新技能、设计迁移型课程，或把初学者当"空白容器"从零灌输时使用。语言信号：「这跟我以前会的完全不一样」「怎么找到旧知识的抓手」「零基础是不是只能从头来」「类比会不会学歪」。适用于外语、编程、跨学科课程、技能脚手架搭建；不适用于任意旧知识都当有效类比，类比只是脚手架，最终必须形成目标领域自身的辨别与操作能力。英文触发：neuronal recycling / transfer learning / scaffolding / reuse existing representations / cultural learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
+source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 source_chapter: 3.5「神经元再利用——文化学习不是从零建造，而是重组旧资源」；2.3「先天与后天不再是比例分配，而是生成关系」；第4章第86—93页；第5章第98—103页
 tags: [transfer, scaffolding, prior-knowledge, cultural-learning, analogy]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window, cangjie-m147-inquiry-five-step, cangjie-m147-reversible-choice]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 # 神经元再利用：新技能不是从零建造，而是重组旧资源
 
-## R — 原文 (Reading)
+## R — 原著依据与蒸馏转述（Reading）
+
+> **来源与引文规则：**本Skill以OECD 2007年正式英文版为原著底本。除明确标注为英文原文直译的短语外，引号中的中文句子均为概括、转述或蒸馏者建模，不得作为OECD逐字引文。诸如“五层”“五步”“学习生态”“可逆选择”等操作框架，须区分原著提供的理论依据与本Skill据此构造的工具。2002年《Towards a New Learning Science》是该项目第一阶段报告，与本书2007年第二阶段总结报告不是同一版本。
 
 > 「读写和数学等文化能力出现较晚，不可能完全依赖专门进化出的固定模块。学习通过调用、协调并定制既有神经资源，形成新的文化功能网络。」【转述·推断】
 
@@ -121,6 +124,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.5模型五、2.3生成关系、第4章第86—93页、第5章第98页及第98—103页多处佐证）／V2 ✓（可外推到编程教学、外语重音、跨学科课程等书中未明说场景）／V3 ✓（"文化学习不是从零建造""类比只是脚手架必须撤除"为反直觉判断）
-- **来源文件**：经济合作与发展组织《理解脑：新的学习科学的诞生》.md
+- **验收状态**：V1 已核对（以OECD 2007官方英文全文及对应页码核对核心观点；本Skill自建的操作框架不冒充原著原样模型）；V2 待真实场景测试（尚无完整的真实输入、执行记录、输出与复测）；V3 待反例检验（尚未完成系统的反例和失效条件测试）。
+- **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
+- **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
