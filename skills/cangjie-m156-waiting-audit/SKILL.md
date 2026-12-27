@@ -3,7 +3,7 @@ name: cangjie-m156-waiting-audit
 description: |
   当你想弄清一个课堂/会议/流程里"有多少时间是在等待、被打断"，或想诊断低效与疲惫的时间根源时使用。语言信号：「时间都花哪了」「一直在等」「打断太多」「等待有没有意义」。适用于课堂时间分析、会议效率诊断、儿童时间审计、流程优化；不适用于需考察内容质量而非时间结构的场景。英文触发：waiting audit / time structure / classroom time / interruption / delayed learning.
 source_book: 《课堂生活》 Philip W. Jackson
-source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
+source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：第1章「The Daily Grind」中的课堂时间、等待与人群结构。原著没有独立的“时间结构章”；等待审计模型是解析者据相关论述构造。
 tags: [waiting-audit, time-structure, interruption, classroom-time, patience]
 related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum-awareness, cangjie-m156-classroom-observation-five-steps, cangjie-m156-praise-economy]
@@ -25,7 +25,7 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 等待审计把"等待"从一个被忽略的背景，变成可观察、可量化的分析对象：在多人课堂中，教师注意与发言机会有限，学生可能需要等待轮到自己；等待的频率与性质受班级规模、教学组织、任务结构和教师安排影响，并非仅由人群数量决定。模型2提出一个朴素而有力的问题——"你的对象花了多少时间等待？"
 
-它对抗的是"课堂时间都在有效学习"的错觉，也提醒"等待并非全恶"：等待中也在学习节奏、耐心与在人群中自处——这正衔接隐性课程。杰克逊把等待作为课堂日常的重要组成部分来观察；等待并非完全不可避免，其持续时间和教育意义可受课堂组织方式影响。
+它对抗的是"课堂时间都在有效学习"的错觉。某些等待可能使学生体验时间安排、轮候规则或群体秩序；是否构成学习及其价值，须结合任务目的、学生解释和实际行为判断。杰克逊对课堂日常的分析可作为提出观察问题的起点，但不能将等待一概判为浪费或学习。
 
 可迁移性：会议审计（多少人在等谁发言）、家长应用（孩子在家等待与被打断的总量）、流程优化（瓶颈处的等待）。边界：等待审计聚焦时间结构，不评价内容质量；数字媒介与平台化学习改变了等待和注意分配的条件，这是对原著的当代迁移问题，不应归为作者当时未能预见的原著内部论证缺陷。
 
@@ -38,8 +38,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 ### 案例 1：解析者构造的课堂时间表审计（非原著独立章节或标准工具）
 - **问题**：一节课的时间究竟如何分配？
 - **方法论的使用**：用时间表分析记录课堂中的等待与中断。
-- **结论**：等待是课堂时间结构的常态而非例外。
-- **结果**：把"等待"确立为课堂观察的基本维度。
+- **结论**：该示例演示如何记录等待；等待是否常态及其比例须由具体观察数据确定。
+- **结果**：提供时间分配观察维度，不声称Jackson原著提出了标准化审计工具。
 
 ### 案例 2：等待审计向家庭场景的迁移示例（非原著实录）
 - **问题**：孩子在家的时间体验如何？
@@ -82,8 +82,8 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
    - 判停条件：若无法观察只能靠回忆，标注为粗估。
 3. **量化占比**：统计等待/打断占总时间的比例。
    - 完成标准：给出百分比与主要等待来源。
-4. **区分性质**：判断哪些等待有意义（节奏、耐心），哪些是浪费。
-   - 完成标准：形成"有效等待/无效等待"两栏。
+4. **区分等待类型**：分别标注思考时间、任务转换、轮候、协作、设备/管理延误与无任务空等。
+   - 完成标准：每类等待均说明观察依据；不要仅凭时长将等待判为有效或无效。
 5. **提出改进**：针对无效等待给出结构性调整建议。
    - 完成标准：产出具体到环节的改进清单。
 
@@ -100,12 +100,12 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 ### 常见误用与失效模式（本Skill归纳）
 
 - 误把"课堂时间都在有效学习"——等待是常态。
-- 误把等待全当浪费——等待中也在学习节奏与耐心。
+- 把等待一概解释为浪费，或一概美化为耐心训练；应按具体任务、学习者体验和行为后果分类。
 
 ### 理论局限与待核问题（评析者判断）
 
 - 基于小学课堂的时间观察，年级与文化单一。
-- 数字时代的注意力竞争改写等待性质，未预见。
+- 数字平台改变了等待、通知与注意分配的条件；这是当代迁移议题，不是对Jackson原著的历史性缺陷指控。
 
 ### 容易混淆的邻近方法论
 
@@ -122,8 +122,11 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1968年初版、1990年修订版、2021年中文译本书目信息及五章正式目录；尚未取得可逐页复核的完整原著正文/LY.md，具体论点页码与案例归属待核）；V2 未独立测试（尚无完整课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域与反例条件测试）。
-- **原著底本**：Philip W. Jackson, *Life in Classrooms*, revised ed., Teachers College Press, 1990; first published 1968.
-- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F4、五步程序和模型编号均按解析文本内部结构处理。
+- **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
+- **原著底本**：Philip W. Jackson, *Life in Classrooms*. New York: Holt, Rinehart and Winston, 1968（初版，177页）；1990年Teachers College Press再版，附新导论，183页，ISBN 9780807730348。1990版为再版/重印并增新导论，不应笼统称为全文修订版。
+- **中文版本**：《课堂生活》，北京师范大学出版社，2021，丁道勇译，ISBN 9787303263646。
+- **正式目录**：Chapter 1, “The Daily Grind”；Chapter 2, “Students’ Feelings about School”；Chapter 3, “Involvement and Withdrawal in the Classroom”；Chapter 4, “Teachers’ Views”；Chapter 5, “The Need for New Perspectives”。具体章节锚点以英文版目录为准；不把解析材料内部编号当作原著章节或页码。
+- **文本核验限制**：目前可核对书目、目录及部分公开预览/检索片段；未完成授权正式版本逐页核验。所有蒸馏者模型、操作步骤和迁移案例均须与Jackson原著论述区分。
+- **书目核对来源**：Google Books 1990版书目与目录；北京师范大学出版社图书书目及中文译本目录；日本国立情报学研究所与大学图书馆目录的1968版记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
