@@ -2,14 +2,14 @@
 name: cangjie-m159-monologue-respect
 description: |
   当你看到孩子或成人自言自语、大声思维、各说各话，本能想去制止、纠正"你怎么不跟别人说话"时，用这条尊重律判断该不该介入。语言信号：「不许自言自语」「别一个人嘟囔」「自言自语是不是有问题」「安静下来」。适用于幼儿教育、课堂纪律、自我学习出声思考、对"不许说话"纪律的反思；不适用于以规则秩序为硬约束或真正需要即时纠错的场合。英文触发：private speech / self-talk / monologue as thinking / don't stop self-talk / egocentric speech.
-source_book: 《儿童的语言和思维》 Jean Piaget（原著 *Le langage et la pensée chez l'enfant*）
-source_edition: original French first edition, Delachaux et Niestlé, 1923 (with contributions by A. Deslex, G. Guex, H. de Meyenburg, V. J. Piaget and L. Veihl; preface by E. Claparède); revised French 3rd ed., 1948 (adds a chapter; later French editions retain this text); English translation: *The Language and Thought of the Child*, 3rd ed., Routledge & Kegan Paul, 1959, translated by Marjorie and Ruth Gabain
-source_chapter: 原著锚点：第1章儿童言语功能观察；第2章儿童自我中心思维；第4章儿童两种思维类型。自言自语作为自我调节工具的解释须与维果茨基后续理论区分。
+source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
+source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
+source_chapter: 第I章儿童言语功能观察；第II章儿童自我中心思维；第IV章儿童两种思维类型。自言自语作为自我调节工具的解释须与维果茨基后续理论区分。
 tags: [egocentric-speech, monologue, respect, self-talk, non-intervention]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop, cangjie-m159-decentering-drill]
 ---
 
-# 独白尊重律：自言自语是思维的脚手架
+# 自我中心言语：理解其功能，不急于纠偏
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 - **问题**：孩子搭积木时自言自语"我搭了一列火车去巴黎"，旁人听不懂也不回应。
 - **方法论的使用**：先判断言语是否面向听者、是否承担交流功能；不因其非社会化就直接作病理或道德评价。
 - **结论**：这一片段可用于说明儿童言语可能尚未充分适应听者；“说出即是存在”是解析者的哲学化概括。
-- **结果**：为"儿童意识"正名——自我中心是必经花园，不是待铲除的杂草。
+- **结果**：提醒教育者不要仅凭独白形式就给儿童贴上缺陷标签；这不等于证明所有自言自语都是有效的自我调节。
 
 ### 案例 2：课堂纪律中的自言自语回应（本Skill的现代应用迁移）
 - **问题**：教师是否应仅凭学生自言自语就制止其发言？
@@ -102,11 +102,11 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 ### 常见误用与失效模式（本Skill归纳）
 
 - 把自我中心当病理或道德缺陷去铲除（1.2、4.2）。
-- 浪漫化自言自语、完全拒绝社会化引导——皮亚杰承认社会化规范最终要覆盖它。
+- 浪漫化自言自语或完全拒绝社会化引导；应观察言语功能，并逐步支持学习者适应听者与共同活动。
 
 ### 理论局限与待核问题（评析者判断）
 
-- 皮亚杰视自我中心言语为非社会性残余，维果茨基视为自我调节工具——当代共识是互补整合，非任一方全胜。
+- 皮亚杰与维果茨基对儿童自我中心言语/私人言语的解释不同；不宜用“当代共识已整合”抹平理论分歧，比较时应分别说明各自概念和证据。
 - AI 作为"永不误解、无立场"的陪练，可能让去中心化失去对象（Q6）。
 
 ### 容易混淆的邻近方法论
@@ -124,7 +124,13 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1923年法文初版、1948年第三版修订、1959年英文第三版书目信息及六章结构；当前尚未取得可逐页复核的完整法文/英文原著与Y.md，具体实验数据、引文和页码待核）；V2 未独立测试（尚无真实访谈、编码一致性与复述任务复测）；V3 未系统检验（尚未完成年龄、语言、文化与研究者诱导效应的反例测试）。
-- **原著底本**：Jean Piaget, *Le langage et la pensée chez l'enfant*, 1923; revised 3rd ed., 1948. English reference: *The Language and Thought of the Child*, 3rd ed., 1959, trans. Marjorie and Ruth Gabain.
-- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本内部“九步闭环”“尊重律”等均按蒸馏者命名处理。
+- **验收状态**：V1 原著书目信息、版本沿革、六章结构及主要概念锚点核对通过；具体案例与统计数据仅部分核对。已核对让·皮亚杰基金会的正式书目：法文初版1923年，法文第三版1948年修订增补；并核对1959年英文第三版的译者、出版信息和目录。中文译本核对为傅统先译、文化教育出版社1980年版。基金会提供法文文本及六章入口；本轮未逐页审计全部正文，也未取得可逐页复核的Y.md。V2 未独立测试（尚无多场景访谈记录、编码一致性与复测）；V3 未系统检验（尚未完成跨年龄、语言、文化及维果茨基等后续理论反例测试）。
+- **法文原著**：Jean Piaget, *Le langage et la pensée chez l'enfant*. Neuchâtel/Paris: Delachaux et Niestlé, 1923, first edition, 318 pp., with a preface by Édouard Claparède and named collaborators. 3rd French edition, revised and enlarged, 1948, 213 pp.
+- **英文参照版**：*The Language and Thought of the Child*, 3rd ed., revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, translated by Marjorie and Ruth Gabain, xxiv + 288 pp. 1959年英文第三版对应法文1948年修订增补文本；英文版初版实际早于此（1926），第二版1932年。
+- **中文译本**：《儿童的语言与思维》，皮亚杰著，傅统先译，文化教育出版社，1980年，322页。图书馆目录将该中文版本记录为从英文版翻译；不能默认其直接依据法文原版。
+- **六章结构**：Chapter I, “The Functions of Language of Two Six-Year-Old Children”；Chapter II, “The Language and Thought of the Child”；Chapter III, “The Language and Logic of the Child”；Chapter IV, “The Two Types of Thought in the Child”；Chapter V, “Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven”；Chapter VI, “The Questions of a Six-Year-Old Child”。章节锚点按1959年英文第三版；中文译本页码不直接对应。
+- **理论归属规则**：自我中心言语、社会化言语、儿童言语理解、临床方法及去中心化等概念应按皮亚杰原著语境解释；“私人言语”的自我调节功能主要关联维果茨基及后续研究，不得倒置为皮亚杰本书结论。九步闭环、临床追问术、观点采择练习、复述检验仪、独白尊重律等均为蒸馏者建构。
+- **文本核验限制**：让·皮亚杰基金会提供法文原文书目、目录和章节文本入口；本轮核对了版本沿革、六章标题及部分概念，但没有完成全书逐页审计。具体样本量、观察时长、百分比和中文逐字引文，须在可定位原文页码后才能作为确证。
+- **书目核对来源**：Fondation Jean Piaget正式书目；日本国立国会图书馆与NLM对1959年英文第三版的书目记录；日本国立国会图书馆与CiNii对1980年中文译本的馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
