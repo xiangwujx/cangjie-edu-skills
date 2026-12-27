@@ -3,7 +3,7 @@ name: cangjie-m106-science-learning-loop
 description: |
   当你"学了就忘、考了就崩"想从头搭一套完整学习流程、要设计备考/培训的整体方案，或想把检索、间隔、穿插等策略串成闭环时使用。语言信号：「学了就忘」「系统的学习方法」「完整备考计划」「怎么安排整个学习过程」「从零搭学习方案」。适用于备考、系统自学、培训课程设计、团队学习项目；不适用于单次快速查询或零散知识点记忆。英文触发：science of learning / learning loop / study system / learning workflow / deliberate learning cycle.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）
-source_chapter: 六「解决问题逻辑：可复用的完整思维解题闭环」蒸馏者整合的科学学习九步流程；三「全书思维框架」九环；8.1「写给大家的学习策略」；9.2「从书本到方法论的迁移路径」
+source_chapter: 蒸馏者综合框架，主要综合第2章 “To Learn, Retrieve”（pp.23–45）、第3章 “Mix Up Your Practice”（pp.46–66）、第4章 “Embrace Difficulties”（pp.67–101）、第5章 “Avoid Illusions of Knowing”（pp.102–130）及第8章学习建议；九步闭环不是作者提出的固定模型。
 tags: [learning-loop, study-system, workflow, nine-steps, exam-preparation]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule, cangjie-m106-interleaving-variation, cangjie-m106-fluency-calibration]
 ---
@@ -44,7 +44,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule,
 
 ### 案例 2：九步闭环的四场景迁移（蒸馏者迁移示例，非原著案例）
 - **问题**：这套流程如何迁移到不同人群？
-- **方法论的使用**：学生——所有重读时间替换为检索时间；职场——培训后24小时自测+一周后回测，浪费率腰斩；亲子——把"看书复习"改为"合书讲给爸妈听"；自我成长——以"教"为学的默认收尾。
+- **方法论的使用**：学生——所有重读时间替换为检索时间；职场——培训后安排即时与延迟自测，具体间隔和成效须通过实际数据检验；亲子——把"看书复习"改为"合书讲给爸妈听"；自我成长——以"教"为学的默认收尾。
 - **结论**：闭环是可跨场景复用的通用学习架构。
 - **结果**：形成四种待试用的迁移方案；不把它们视为已验证的普遍有效路径。
 
@@ -109,7 +109,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule,
 ### 蒸馏者评注与认知研究边界（非作者自述）
 
 - 不提供即时工具——需自行落地为卡片、日历、错题本（8.5，可与《学习之道》联用）。
-- 对零基础学习者起步不友好——检索与生成要求先备知识，完全陌生领域需先"跟随"再"提取"。
+- 零基础阶段须先完成初始编码、必要背景学习和示范，再逐步引入检索与生成；不应直接要求高难度独立提取。
 
 ### 容易混淆的邻近方法论
 
