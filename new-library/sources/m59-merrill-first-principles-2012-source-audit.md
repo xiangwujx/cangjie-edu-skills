@@ -395,3 +395,20 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 不得依据这两页推断指导原则、多媒体原则、应用原则或激活原则在2012年全书中的完整定义、全部推论或具体流程。
 
 可复核入口：<https://cehhs.usu.edu/itls/files/student-projects/ibook-textbook-creative-project.pdf>
+
+
+### Chapter 2可见小节结构与新增待核验方法单元
+
+同一iBook项目PDF的Chapter 2目录截图还显示：
+- 2.4 *First Principles of Instruction and Levels of Instructional Strategy*
+- 2.5 *Evaluating Complex Problem Solving*
+- 2.6 *Demonstration Course – First Aid*
+
+这提示Chapter 2除五项原则外，还包含教学策略层级和复杂问题解决评价内容。现有复杂任务表现分级Skill仅依据Merrill 2006年独立论文建立，必须与2012年第2章2.5节正文核对；第2章2.4节也可能包含尚未独立建模的“教学策略层级/原则累积”判断规则。另，p.39可见GUIDANCE段落及“guidance corollary”标题，提示指导可能形成独立的推论或方法单元。
+
+**待核验候选，不计入当前14项：**
+1. 教学策略层级及其适用条件；
+2. 复杂问题解决表现的评价方法（与现有merrill-complex-task-performance-scaling-assessment核对是否重复或需重构）；
+3. 示范中的注意聚焦指导（attention-focusing guidance）及指导推论。
+
+在取得更多2012年原文片段前，不新增正式Skill、不推断具体步骤，也不把目录标题或术语词项当作完整方法证据。
