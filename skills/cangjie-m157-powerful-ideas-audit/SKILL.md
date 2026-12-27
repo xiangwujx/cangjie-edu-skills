@@ -2,7 +2,8 @@
 name: cangjie-m157-powerful-ideas-audit
 description: |
   当你要评估一款教育产品/一门课程/一个工具值不值得用，想知道它到底传递了什么观念、这些观念是否可被学习者触及，而不只是看功能清单时使用。语言信号：「它到底教了什么」「只是练技能吧」「值不值得引进」「有没有思维含量」。适用于教育科技选型、课程审计、内容设计评审；不适用于纯功能验收或性能评估。英文触发：powerful ideas / ideas audit / intellectual value / transferable concepts.
-source_book: 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert）
+source_book: *Mindstorms: Children, Computers, and Powerful Ideas* Seymour Papert（中文书目暂用《头脑风暴：儿童、计算机与强大的观念》，正式中文译本信息尚未核实）
+source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744 (paperback); first edition: Basic Books, 1980, ISBN 9780465046274; revised reprint: Basic Books, 2020, ISBN 9781541675124 (with new foreword by Mitchel Resnick)
 source_chapter: 强大观念章【转述·推断：章题】；第2节F3强大观念；第5节五步流程第三步·强大观念审计；第8节认知迁移体系表
 tags: [powerful-ideas, audit, curriculum-review, transfer, tool-evaluation]
 related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 # 强大观念审计：这个工具到底携带了什么观念
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 强大观念——程序、递归、调试、有限与无限——这些观念在过去只属于成人专家，微世界使儿童亦可触及。【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Papert的自传性案例、LOGO/海龟几何原著论述、相关后续研究，以及本Skill构造的教育设计示例必须分别标明。原著提出的概念与本Skill设计的操作流程不可混写。
 
 ### 案例 1：强大观念可及化（第6节 核心论点3）
 - **问题**：专家级观念如何进入儿童心智？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 - 目标就是掌握固定操作流程（如软件操作培训）。
 - 内容本身无观念维度（如字库录入、数据整理）。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把功能清单当教育价值——在卖操练却自称赋能。
 - 把迁移承诺当已证事实（皮亚与库尔兰的证伪）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - "强大观念"清单带有派珀特的数学/编程偏好，其他领域的观念谱系未被系统给出。
 - 迁移证据薄弱：效果依赖教学法与环境，软件本身非充分条件。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（强大观念章、F3、第5节第三步、第8节表、第6节论点3多锚佐证）／V2 ✓（可外推到 AI 工具选型、内容设计评审等场景）／V3 ✓（"功能不是价值核心""观念可及性才是判据"为反直觉判断）
-- **来源文件**：西蒙·派珀特《头脑风暴》Y.md
+- **验收状态**：V1 部分核对（已核对1980年初版、1993年第二版、2020年修订重印版书目信息及八章正式目录；尚未取得可逐页复核的完整原著正文/解析Y.md，具体引文、代码示例与页码待核）；V2 未独立测试（尚无真实Logo/编程活动输入、学习者作品与迁移测验）；V3 未系统检验（尚未完成年龄、资源、教师支持与学科差异的反例测试）。
+- **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*, 2nd ed., Basic Books, 1993; first published 1980.
+- **2020修订重印版**：Basic Books, 2020，新增Mitchel Resnick序言。
+- **解析材料状态**：当前未取得可逐页复核的Y.md；“五步流程”“F1—F7”“三条件”等均按解析者内部建模处理，不得当作原著结构。
 - **蒸馏时间**：2026-12-18
