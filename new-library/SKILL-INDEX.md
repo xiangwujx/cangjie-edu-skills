@@ -426,3 +426,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m95-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m95-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m95-final-acceptance-2026-12-27.md`
+
+
+## m96 — Anthony T. Kronman, *Education's End* (2007)
+
+完成旧Skill来源归属与职责审计。新建Skill 0项accepted；great-conversation、meaning-window-alert、triple-expulsion-diagnosis保留待原文；inverted-pyramid-audit、meaning-inquiry-loop为本库综合；end-narrative-triage、golden-age-audit降为共享工具。全书正文未读取。
+
+- 来源审计：`sources/m96-kronman-educations-end-source-audit-2026-12-27.md`
+- 旧候选审计：`sources/m96-legacy-candidate-audit-2026-12-27.md`
+- 交叉审计：`sources/m96-core-skill-cross-audit-2026-12-27.md`
+- 最终验收：`sources/m96-final-acceptance-2026-12-27.md`
