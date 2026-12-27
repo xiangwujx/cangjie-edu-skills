@@ -925,3 +925,26 @@ Google Books记录确认目标书书目和预览入口，但当前研究路径�
 ## 当前状态
 
 15项候选总数不变，15个唯一ID，全部draft。6项职责去重修改已写回并复验。m59仍未验收；下一步继续查找合法可读的2012年原著正文，优先第3–7章，并围绕Chapter 5与Chapter 6的独立程序进行核验。不得进入m60。
+
+
+## 2026-12-27续审：第二轮职责去重
+
+继续比较其余候选的执行流程，新增4项实际修订：
+
+1. `prior-experience-activation.md`：保留先备经验识别与激活；同伴分享的分组、轮次及互评机制交由同伴互动Skill。
+2. `structured-peer-interaction.md`：只负责同伴分享、讨论、协作和互评机制；激活内容、示范质量、个人应用目标、整合学习目标分别交由相应专项Skill。将2009年论文中3–5人小组、互评2–3组标明为示例，不作为普遍固定人数。
+3. `structural-framework-design.md`：以整体任务规格和成分分析结果为输入，负责把设计者的任务关系转化为学习者可用的支持性结构；不重复拆解整体任务或设计先备经验激活活动。
+4. `complex-task-performance-scaling-assessment.md`：优先复用教学任务递进序列进行表现测量；如另建测评序列，必须标明它是测评样本，不得与教学递进混同。
+
+以上4项成功写回并重新读取，均保持draft。
+提交：
+- prior experience: d5b2d17e11b925e32468676f1ead0ea020a1124e
+- peer interaction: 2352788d1ceb77edb0b2595c1873dda086ba3739
+- structural framework: 70314d3a8dd749d2604cd903dc7b6a5c450ef7a2
+- complex-task assessment: 612ffc00259d31752807c831f18375b263b6a628
+
+## 2026-12-27续审：Google Books索引检索的证据边界
+
+Google Books目标书记录的“Selected pages / Common terms and phrases”返回若干词条，包括“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Design a Problem Prototype”“Acquire a Sample of Problem Portrayals”“Design Strategies for Component Skills”等。它们可作为索引/章节术语线索，帮助定位可能的正文结构；当前返回结果没有这些标题对应的连续正文段落，因此不作为程序性证据，也不提升目标书正文覆盖率。
+
+本轮再次尝试按Google Books检索目标书Chapter 5/6具体标题与术语，仍未取得可读取正文。Wiley页面公开内容仍限目录、索引和Chapter 1摘录；USU iBook项目PDF直接提供第2章概念图、p.39和p.50间断页面。第3–22章连续正文仍未取得。
