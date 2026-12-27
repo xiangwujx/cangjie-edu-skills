@@ -120,3 +120,11 @@ m85当前新库Skill文件共10项，其中3项既有Skill通过内部逻辑验�
 2. **第10章发现1973年正式相关文本**：Kohlberg 1984年本人著作目录列出1973年书章“Moral Psychology and the Study of Tragedy”，收入Stanley Weintraub与Philip Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*（Pennsylvania State University Press, 1973）。这修正了此前“未发现1973年独立正式出版文本”的判断。该书章与1981年第10章题名不同；尚未取得连续正文、页码或逐页比对，故不能声称两者为同一文本或确定修订关系。第10章Skill仍为provisional_source_limited，但原文追查目标已具体化为1973年书章。
 3. **第8章**：本轮重新检索1967年Sizer文集及1981年卷集章节，仍未找到可公开核验的连续正文。1967年书章（pp.164–183）、1966年相关论文（*The School Review* 74(1), pp.1–30）和1981年卷集第8章（pp.294–310）继续分别记录，不混为同一文本。第8章Skill保持provisional_source_limited。
 4. 本轮没有任何一项候选因书目发现而升级为原著内容级accepted；全书仍为10项Skill文件，3项内部逻辑验收，7项来源受限候选。
+
+## 第10章来源核验修正（2026-12-27）
+
+本轮取得两项独立书目证据：Kohlberg 1984年本人著作目录（pp.712–713）列出1973年书章“Moral Psychology and the Study of Tragedy”，收入Weintraub与Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*（Pennsylvania State University Press, 1973）；1975年 *Current Bibliography* 亦列出该书章条目。故1973年正式出版文本已确认，撤销此前“未发现可核验的1973年独立正式出版文本”的说法。
+
+该书章与1981年第10章“Moral Development and the Theory of Tragedy”题名不同。尚未取得1973年书章连续正文和页码，亦未逐页校勘两个文本，不能断言同文、重印或修订关系。第10章Skill仍为provisional_source_limited，来源证据增强但未达到内容级验收。
+
+本轮来源入口：Kohlberg 1984年作者书目（在线副本）https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html；1975年 *Current Bibliography* https://dostoevsky.org/wp-content/uploads/2020/09/Bulletin-1975-No.5.pdf。
