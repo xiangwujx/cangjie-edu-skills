@@ -2,7 +2,8 @@
 name: cangjie-m150-five-outcomes
 description: |
   当你面对教学内容/培训目标，想按"学到了哪类能力"来分类、并据此配不同教学条件时使用。语言信号：「这属于哪类学习结果」「为什么一法不能教所有目标」「态度技能知识怎么分开教」「目标分类学是什么」。适用于目标体检、分类配条件、课程目标体系搭建；不适用于只按学科/章节罗列内容，也不把分类边界模糊的素养强分一类。英文触发：five learning outcomes / taxonomy of learning outcomes / Gagné categories /智慧技能 intellectual skills.
-source_book: 《教学设计原理》 罗伯特·米尔斯·加涅
+source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
+source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 目标篇（五种学习结果与目标编写）；核心立论②；第4节关键概念表"五种学习结果"；第6节核心论点5；第8节模型4"条件匹配"
 tags: [taxonomy, learning-outcomes, conditions-matching, curriculum, classification]
 related_skills: [cangjie-m150-performance-objective, cangjie-m150-nine-events-engine, cangjie-m150-formative-iteration]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-nine-events-en
 
 # 五种学习结果分类：对症下药的分类透镜
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与作者规则：**本轮目标为2005年英文第五版 *Principles of Instructional Design*，四位作者为Robert M. Gagné、Walter W. Wager、Katharine C. Golas、John M. Keller；中文第五版由华东师范大学出版社于2007年出版。不得只把本书归于加涅一人。本卡引号中的中文句子均为概括、转述或解析者建模，不得作为逐字引文。解析材料中的“第X节”“核心立论”“模型X”等内部编号不是原著章节。
 
 > 「五种学习结果：智慧技能（辨别—概念—规则—问题解决）、认知策略、言语信息、动作技能、态度——每一类有特定的内部状态与外部条件。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-nine-events-en
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。解析文本中的表格编号和案例重建不得冒充原著原表或原著实证案例。
 
 ### 案例 1：智慧技能的层级目标（目标篇，〔书中案例〕）
 - **问题**：智慧技能含辨别到问题解决多级，如何分类编写目标？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-nine-events-en
 - 只按章节罗列内容、不涉及能力配条件的场合。
 - 复合素养目标无法拆分且不强行归类的探索期。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把学科当结果类型（第4节概念表边界：分类边界模糊）。
 - 把分类当教学现实，忽视混合结果的常态课堂（第8节模型4）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 分类边界模糊，核心素养等复合目标难归类（第4节）。
 - 态度与认知策略的条件和测量最弱，着墨有限（第7节适用短板）。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m150-performance-objective, cangjie-m150-nine-events-en
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（目标篇、核心立论②、第4节概念表、第6节论点5、第8节模型4多处佐证）／V2 ✓（可外推到目标体检、课程目标体系搭建等场景）／V3 ✓（"同一学科含多类结果，不能一法到底"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《教学设计原理》.md
+- **验收状态**：V1 部分核对（已核对第五版书目信息、作者及可查目录/出版信息；当前尚未取得可逐页复核的完整原著正文或LY.md，具体章节段落与页码待核）；V2 未独立测试（尚无真实教学设计任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, Walter W. Wager, Katharine C. Golas, & John M. Keller, *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005.
+- **中文版本**：《教学设计原理》（第五版），华东师范大学出版社，2007，王小明等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；不得把解析文本内部编号、表号和模型名称当作原著目录或原文。
 - **蒸馏时间**：2026-12-18
