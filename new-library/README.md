@@ -487,3 +487,19 @@ Louis E. Raths, Merrill Harmin, Sidney B. Simon, *Values and Teaching: Working w
 - 交叉审计：sources/m116-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m116-current-status-2026-12-27.md
 - 阶段验收：sources/m116-final-acceptance-2026-12-27.md
+
+
+## m117《教育目标分类学》
+
+- 新库Skill：skills/m117/（8项）。
+- 目标原著：Handbook I（1956认知领域）与Handbook II（1964情感领域）。
+- 版本纠错：1956卷为Bloom主编委员会成果；1964卷作者为Krathwohl、Bloom、Masia；动作技能分类由后续作者发展。
+- 来源状态：两卷书目和核心分类结构已核；ERIC二手资料提供分类概述；未取得两卷完整英语正文。
+- 旧版七项全部重写，新增动作技能领域归属审查；行为目标格式、对齐审查和层级分布均标记为后续/本库应用。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m117-bloom-taxonomy-original-source-audit-2026-12-27.md
+- 旧候选审计：sources/m117-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m117-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m117-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m117-current-status-2026-12-27.md
+- 阶段验收：sources/m117-final-acceptance-2026-12-27.md
