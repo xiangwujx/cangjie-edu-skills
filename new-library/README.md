@@ -825,3 +825,14 @@ John Dewey, *Experience and Education*（Macmillan / Kappa Delta Pi，1938年，
 - 旧库7项Skill已实际读取。自由阶梯、参与生秩序、经验—知识循环等是仓库操作化；内容/权力双标准是批判性补充。旧库章节锚点有错配：自由是第5章，社会控制第4章，教材组织第7章；新库已修正。
 - 8项Skill均通过六段结构、quality_checks、related_skills检查。
 - 结项记录：sources/m141-final-acceptance-2026-12-28.md
+
+
+## m142《道德教育原理》
+
+John Dewey, *Moral Principles in Education*（Houghton Mifflin Company，1909年原版，60页）。
+
+- 新库Skill：skills/m142/（7项，对应导言、五章和全书综合）。
+- 原著来源：Project Gutenberg eBook #25172完整英文转录；核对标题页、版权声明、导言、五章正文、提纲和结论。Open Library确认1909年版书目和页数。
+- 旧库7项Skill均已读取；其中habit-interest-reason是仓库解释模型，原著第五章更明确的品格结构为行动力量、判断力和情感回应能力。新库已作校正。
+- 7项Skill均通过六段结构、quality_checks、related_skills检查。
+- 结项记录：sources/m142-final-acceptance-2026-12-28.md
