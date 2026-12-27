@@ -1,7 +1,7 @@
 ---
 name: cangjie-m152-intervention-causal-probe
 description: |
-  当你只有相关数据、却想知道"A 是不是导致 B 的原因"，或想检验别人（孩子/用户/团队）到底懂不懂某个机制时使用。语言信号：「相关不等于因果」「怎么知道是谁导致的」「光看他复述没用」「让他动手改一个变量试试」。适用于因果推断、教学评估、产品实验、根因分析；不适用于无法干预的观察性场景或只需预测的场合。英文触发：causal learning / intervention / do-calculus intuition / blicket detector / correlation vs causation.
+  当你只有相关数据、却想知道"A 是不是导致 B 的原因"，或想检验别人（孩子/用户/团队）到底懂不懂某个机制时使用。语言信号：「相关不等于因果」「怎么知道是谁导致的」「光看他复述没用」「让他动手改一个变量试试」。适用于因果推断、教学评估、产品实验、根因分析；不适用于无法干预的观察性场景或只需预测的场合。英文触发：causal learning / intervention / blicket detector / correlation vs causation.
 source_book: 《宝宝也是哲学家》 Alison Gopnik
 source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: "因果"乐章 Gopnik, Glymour & Sobel 2004 因果学习；3.1 因果贝叶斯网模型；2.2 立论第2条；6.1 论点第2条；3.3 评估理解靠干预
@@ -112,7 +112,7 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 
 ### 容易混淆的邻近方法论
 
-- 与相关学习（statistical learning）不同：本 skill 强调干预信息不可由相关替代；与标准因果推断（RCM）相容但更贴近发展心理学证据。
+- 与相关学习（statistical learning）不同：本 skill 强调干预信息不可由相关替代；与结构因果模型等现代因果推断框架有可对话之处，但不应把书中的发展心理学实验直接等同于形式化因果模型。
 
 ---
 
