@@ -3,7 +3,7 @@ name: cangjie-m106-desirable-difficulties
 description: |
   当你想刻意给学习"增加难度"、判断某种吃力是"有效的困难"还是"无效的折磨"，或设计教学要制造合意的挑战时使用。语言信号：「学得太轻松没效果」「要不要故意加点难度」「跳一跳够得着」「怎么判断难度合不合适」「越费力记得越牢」。适用于教学设计、备考策略、培训挑战设计、自学难度调节；不适用于已有挫败感、基础薄弱或时间紧迫的场景。英文触发：desirable difficulties / desirable difficulty / productive struggle / effortful learning / desirable vs undesirable difficulty.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔（邓峰译，中信出版集团2018，ISBN 9787508694672；英文原著 Make It Stick, 2014）
-source_chapter: 2.2「理论革新·合意困难操作化框架」；4.2「合意困难（Desirable Difficulties）」；1.1「全书哲学级定调」；8.1「理论局限·剂量难题」
+source_chapter: 第4章 “Embrace Difficulties”（pp.67–101）；Bjork & Bjork 的相关研究为作者引用的理论来源，不等于作者原创概念。解析稿内部定位：4.2合意困难、六·九步闭环、9.1等。
 tags: [desirable-difficulties, effortful-learning, productive-struggle, difficulty-calibration, Bjork]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule, cangjie-m106-interleaving-variation, cangjie-m106-fluency-calibration]
 ---
@@ -22,13 +22,13 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule,
 
 ## I — 方法论骨架 (Interpretation)
 
-合意困难（desirable difficulties）是全书的统摄性原则：学习时人为设置的困难，短期降低表现、长期提升保持与迁移。Robert Bjork 的概念把"费力"从煎熬变成投资——适度困难可能有利于长期学习，但挫败感本身不是学习有效的证据。
+合意困难（desirable difficulties）是全书的统摄性原则：学习时人为设置的困难，短期降低表现、长期提升保持与迁移。Elizabeth Ligon Bjork 与 Robert A. Bjork 提出的“desirable difficulties”概念，把某些学习困难理解为可能改善长期保持的条件；本书介绍并应用这一研究传统。——适度困难可能有利于长期学习，但挫败感本身不是学习有效的证据。
 
 本卡将提取/生成、间隔和穿插等策略归入合意困难的常见实例；这是一种便于教学使用的归类，不是作者给出的封闭四类清单。机制是打断流畅性，迫使大脑更努力地构建意义。它对抗的是大脑的"最省力原则"——过度流畅可能掩盖掌握不足，但并非所有轻松学习都无效；有效学习取决于任务、先备知识、反馈与目标。
 
 合意困难是判别器而非单一技术：它回答"该不该难、难到什么程度"。核心边界是"合意"二字——过难退化为"不合意困难"，导致挫败放弃（第4章：别在无法克服的困难上浪费时间）；判断标准是"跳一跳够得着"。
 
-这一原则可迁移到教学设计、备考、培训挑战设计。但作者自认一个循环难题：合意性的判断依赖元认知，而元认知恰不可靠（Q1——谁来监督监督者？）；并且对"放弃点"的监测着墨不足，动机系统（信念、自主）的营养不在认知科学的射程内。
+这一原则可迁移到教学设计、备考、培训挑战设计。蒸馏者提出的限制性问题是：学习者对难度是否合意的判断也可能受熟悉感与即时表现误导，因此不能只凭主观感受决定难度。此处属于蒸馏者批评，不是作者自述或原著提出的“Q1”理论。
 
 ---
 
@@ -102,7 +102,7 @@ related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule,
 
 - 把"不合意困难"当合意——过难导致挫败放弃（4.2：别在无法克服的困难上浪费时间）。
 - 只加困难不给反馈——错误被巩固（生成效应边界）。
-- 用不可靠的元认知去判断合意性——循环难题（Q1：谁来监督监督者）。
+- 只凭主观费力感判断合意性；应结合独立表现、错误类型和反馈判断。
 
 ### 蒸馏者评注与认知研究边界（非作者自述）
 
