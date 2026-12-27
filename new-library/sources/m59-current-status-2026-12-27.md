@@ -580,3 +580,10 @@ m59仍未验收。
 该书评还称全书有十章，但Wiley正式目录列出22章，故书评只可作第1–10章的二手章节概述，不能用于证明第11–22章。已将该来源边界和目录矛盾追加记录到m59-merrill-first-principles-2012-source-audit.md的4BK节。
 
 当前工作状态不变：2012目标书第6章正文仍未取得；第12–19章及附录、第20–22章正文仍未取得。15项候选Skill文件数与唯一ID为15/15，六段RIA++结构齐全，但全部为draft，结构验收不等于内容验收。下一阶段继续优先获取第6章合法原文，并按第12–19章逐章对照现有15项候选，尤其核验功能原型、问题原型、组件技能访谈/检查表、原型最终化、设计阶段评价和e3 ID Checklist；严格区分e3 Course Critique Checklist与e3 ID Checklist。
+
+
+## 44. Merrill 2007任务中心论文复核
+
+已重新阅读全文Merrill (2007), *A Task-Centered Instructional Strategy*, *Journal of Research on Technology in Education*, 40(1), pp.5–22。该作者原始论文可支持完整任务规格、任务递进、成分分析、五类知识/技能及Tell/Show/Ask/Do任务策略；全文检索未发现Doid/Doex术语。因此它不能替代2012年第6章，也不能据此复原问题解决事件处方。相关证据边界已追加至m59-merrill-first-principles-2012-source-audit.md的4BL节。
+
+第6章正文获取状态仍未改变。现有15项候选可由2007论文交叉支持若干设计模块，但整体问题解决事件的组合规则仍缺原著依据。
