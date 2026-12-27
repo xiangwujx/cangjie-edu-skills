@@ -1,5 +1,5 @@
 ---
-name: m116-curriculum-futures-inquiry
+name: cangjie-m116-curriculum-futures-inquiry
 description: 从社会变化与未来挑战出发，分析课程研究问题及课程变革方向。
 source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
