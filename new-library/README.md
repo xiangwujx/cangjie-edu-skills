@@ -373,3 +373,19 @@ David P. Ausubel, *Educational Psychology: A Cognitive View*（1968英语原著�
 - 交叉审计：sources/m109-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m109-current-status-2026-12-27.md
 - 最终验收：sources/m109-final-acceptance-2026-12-27.md
+
+
+## m110《为未知而教，为未来而学》
+
+David Perkins, *Future Wise: Educating Our Children for a Changing World*（2014英语原著）。
+
+- 新库当前可核验Skill：skills/m110/（5项）。
+- 来源状态：引言、第一章样章可读；第二章部分文本可读；第3–10章无连续原文。
+- 旧版七项完成归属审查；“全局游戏/隐藏游戏”移出本书，“九步闭环”撤销作者模型归属。
+- 当前验收仅限可得文本范围，不宣称全书完成。
+- 来源审计：sources/m110-future-wise-source-audit-2026-12-27.md
+- 旧候选审计：sources/m110-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m110-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m110-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m110-current-status-2026-12-27.md
+- 阶段验收：sources/m110-final-acceptance-2026-12-27.md
