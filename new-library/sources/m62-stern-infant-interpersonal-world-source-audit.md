@@ -97,3 +97,12 @@ https://ci.nii.ac.jp/crid/1970304959908736519
 3. 修正四种自我感、核心自我四维、情感调谐、微观分析和RIGs之间的混淆。
 4. 补齐标准R/I/A1/A2/E/B结构、输入输出、停止条件和证据边界。
 5. 完成内部逻辑验收，标记原著覆盖限制，结项。
+
+
+## 7. 最终验收范围
+
+按用户指令，现有7项m62 Skills已在new-library/m62完成内部逻辑整理并标记accepted。交接关系见m62-skill-handoff-contracts-2026-12-27.md。
+
+原著正文覆盖仍未完成：当前只确认1985年初版书目、目录和馆藏信息；Wellcome Collection电子书入口需要PEP-Web/OpenAthens登录，Library搜索未找到原著文件。按用户指令不再追查无结果路径。
+
+本次验收仅证明7项Skill在概念边界、输入、执行、输出、停止条件和相互依赖上自洽。6项为原著主题候选但正文未验证；recognition-conditions-audit是分析者扩展，不属于Stern原著方法。最终记录见m62-final-acceptance-2026-12-27.md。
