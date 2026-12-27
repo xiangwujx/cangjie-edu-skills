@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, ETR&D 50(3), pp.49–50; Merrill 2009, First Principles chapter, pp.16–18."
+  - "Merrill 2002, ETR&D 50(3), pp.49–50; Merrill 2009, Chapter 3 in *Instructional-Design Theories and Models*, Vol. III, official publication pp.41–56; the author-posted PDF uses different internal pagination."
   - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, Finding e3, pp.13–14."
 quality_checks:
   - "方法目标与学习产出类型明确"
