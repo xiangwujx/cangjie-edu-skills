@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_structure_and_claim_boundary_only
 claim_status: author_textual_topics_plus_analyst_synthesis_and_literature_review
 tags: [shi-liangfang, curriculum-theory, curriculum-design, curriculum-research]
-related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-analysis-coordinator]
+related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-chain-consistency-audit]
 ---
 
 # 课程方案五步分析：从定义、基础到模式与问题
@@ -36,11 +36,11 @@ related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-de
 
 ## E — 执行步骤（本库操作化）
 
-1. 1. 明确课程定义和分析范围。
-2. 2. 审查心理学、社会学、哲学三基础。
-3. 3. 分析目标、内容、实施、评价等编制要素。
-4. 4. 识别方案采用的课程编制模式及其适配性。
-5. 5. 检查课程理论中的价值、权力、隐性课程和未来问题。
+1. 明确课程定义和分析范围。
+2. 审查心理学、社会学、哲学三基础。
+3. 分析目标、内容、实施、评价等编制要素。
+4. 识别方案采用的课程编制模式及其适配性。
+5. 检查课程理论中的价值、权力、隐性课程和未来问题。
 
 **完成标准：** 能指出所用课程理论视角、证据来源、关键判断及其适用边界。
 
