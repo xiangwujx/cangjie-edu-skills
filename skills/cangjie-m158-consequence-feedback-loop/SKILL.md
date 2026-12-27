@@ -2,7 +2,8 @@
 name: cangjie-m158-consequence-feedback-loop
 description: |
   当你想改变某个人的行为/习惯，却不想靠说教、训斥或直接纠正，而是想设计环境与因果链让客观后果自己"教"他时使用。语言信号：「别说他让他自己体会」「自然后果」「让他承担结果」「别急着纠正」。适用于育儿、团队管理、习惯养成、产品规则设计；不适用于后果不可控或涉及安全与伤害的场景。英文触发：natural consequences / feedback loop / design environment / let consequences teach.
-source_book: 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau）
+source_book: 《爱弥儿》（原著 *Émile, ou De l'éducation*）Jean-Jacques Rousseau
+source_edition: first published 1762, Amsterdam/Paris; original work is structured in five books (Livres I–V); use a critically established French text for quotations and a named Chinese translation only as comparison
 source_chapter: 六.STEP4以后果代替权威（机制设计）；3.1案例2「拆表案例的机制解剖」；6.1案例2「丰田安灯机制」；9.2思维模型「后果反馈环」
 tags: [natural-consequences, feedback-loop, environment-design, self-discovery, management]
 related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 # 后果反馈环：让客观后果代替权威去教
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
 > 不直接纠正行为，而是设计环境与因果链，让客观后果自己说话（拆表、说谎受挫、种豆）。【原文·要点】
 
@@ -32,7 +35,9 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**卢梭在原著中的虚构教育实验、其个人生平史实、解析者重建与本Skill构造的现代应用必须分别标明。艾弥儿是哲学教育实验中的虚构人物，不是历史个案；现代管理、金融、组织和家庭场景均为迁移，不是原著证据。
 
 ### 案例 1：拆表修表五要素（3.1 案例2）
 - **问题**：如何让儿童真正理解机械原理？
@@ -98,12 +103,12 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 - 行为人无法理解因果（年龄过小、认知受限）。
 - 需要即时纠正以免造成不可逆损失的场景。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 后果施教退化为冷漠——把"让他承担后果"变成对伤害责任的推卸。
 - 后果不可控时仍强推（第五问的检验）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 后果反馈环在复杂系统中条件难满足，本书未给出复杂情境的处理方案。
 - 导师悖论：设计后果仍需导师绝对掌控环境，权力不对等未被正视。
@@ -123,6 +128,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（六.STEP4、3.1、3.2、6.1、6.2、9.2 多锚佐证）／V2 ✓（可外推到团队管理、习惯养成、产品规则设计）／V3 ✓（"权威让位于后果""可解释性比挫折强度重要"为反直觉判断）
-- **来源文件**：让-雅克·卢梭《爱弥儿》Y.md
+- **验收状态**：V1 部分核对（已核对1762年法文原著书目信息、五卷结构及主要概念的原著归属；当前尚未取得可逐页复核的完整法文原著/LY.md，具体引文、译文与卷内页码待核）；V2 未独立测试（尚无真实育儿/教学情境、执行记录与长期结果）；V3 未系统检验（尚未完成历史语境、权力关系、个体差异与安全边界的反例测试）。
+- **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*, 1762, five books.
+- **解析材料状态**：当前未取得可逐页复核的Y.md；解析文本中的公式、STEP流程、模型和现代迁移场景须标记为蒸馏者建构，不得归为卢梭原文。
 - **蒸馏时间**：2026-12-18
