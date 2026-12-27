@@ -27,7 +27,8 @@
 - 已完成：m78 — Nel Noddings, *Starting at Home: Caring and Social Policy*（2002）。8项Skill内部逻辑验收完成；source_coverage为bibliographic_and_partial_toc，原著连续正文未读取。最终记录：sources/m78-final-acceptance-2026-12-27.md。
 - 已完成：m79 — Nel Noddings, *The Challenge to Care in Schools: An Alternative Approach to Education*（2005第二版）。4项新建Skill通过内部逻辑验收；直接正文覆盖第5章、第12章，其他章节限制保留。最终记录：sources/m79-final-acceptance-2026-12-27.md。
 - 已完成：m80 — 列夫·维果茨基《思维与语言》（1934年俄语原著）。7项核心Skill通过内部逻辑验收；第1–5章、第7章直接文本已读，第6章限制保留。最终记录：sources/m80-final-acceptance-2026-12-27.md。
-- 当前进行中：m81 — 列夫·维果茨基《教育心理学：简明教程》（1926年俄语原著）。已核对书目和19章目录，正在审计旧版七项Skill及独立方法候选。
+- 已完成：m81 — 列夫·维果茨基《教育心理学：简明教程》（1926年俄语原著）。旧版七项中4项降为共享工具，3项保留待原文核验；当前没有足够正文证据建立作者专属Skill。最终记录：sources/m81-stage-acceptance-2026-12-27.md。
+- 当前进行中：m82 — 列夫·维果茨基《社会中的心理》，需先确认原著文本来源、编辑版本和各篇文章的原始出处。
 - 原文语言：英语
 - 主版本：1960 年初版版权文本；当前可读扫描为 Vintage Books / Random House 重印本，版权页标明 Copyright 1960 by the President and Fellows of Harvard College，并注明经 Harvard University Press 安排重印。
 - 正文结构：六章。前言、索引不计作正文 Skill 章节。
