@@ -2,7 +2,7 @@
 name: cangjie-m160-knowledge-dichotomy
 description: |
   当你面对"学不会/教不会"、想搞清某类知识该用哪种学法（练变式还是做中学反思）、或想判断一个知识断言属于经验事实还是逻辑结构时使用。语言信号：「这该背还是该练」「学了很多却用不上」「这是事实还是规则」「两类知识混着教」。适用于学习方法设计、课程分类、知识管理、教学设计；不适用于无法区分主导成分的混合知识或只需统一处理流程的场合。英文触发：physical knowledge / logico-mathematical knowledge / knowledge dichotomy / learning by doing / variable practice.
-source_book: 《发生认识论原理》 让·皮亚杰
+source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
 source_chapter: 原著锚点：四场Woodbridge讲座关于经验知识与逻辑—数学知识、主体活动与知识形成的讨论；具体讲座映射与页码待原文复核。解析文本2.2、5.2为内部锚点。
 tags: [knowledge-types, dichotomy, learning-method, physical, logico-mathematical]
 related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-schema-governance, cangjie-m160-conflict-design]
