@@ -2,7 +2,8 @@
 name: cangjie-m155-ethnographic-case-abstraction
 description: |
   当你面对多个真实案例/田野观察，想从中提炼出可迁移的理论框架，或想验证一个教育/学习主张是否建立在真实场景而非空想时使用。语言信号：「几个案例怎么归纳」「从案例提炼模型」「实地观察怎么做」「这个理论有没有证据」。适用于质性研究、案例比较、教育民族志、从实践中提炼方法论；不适用于已有成熟量表需量化验证的场景。英文触发：ethnography / comparative case analysis / grounded abstraction / field observation / theory building from cases.
-source_book: 《情境学习：合法的边缘性参与》 莱夫、温格
+source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名亦作《情景学习：合法的边缘性参与》）
+source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 四（一）本书应用的研究方法；四（二）方法解决了哪些问题；四（三）问题-分析-解决链条；三（五）模型对读
 tags: [ethnography, case-comparison, theory-building, grounded-abstraction, qualitative-method]
 related_skills: [cangjie-m155-community-of-practice, cangjie-m155-situated-learning-lens, cangjie-m155-learning-curriculum, cangjie-m155-legitimate-peripheral-participation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-situated-learn
 
 # 民族志案例提炼法：从真实田野案例归纳可迁移框架
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**原著底本为Lave与Wenger 1991年 *Situated Learning: Legitimate Peripheral Participation*。中文译本2004年题名《情景学习：合法的边缘性参与》。本书五章结构以剑桥大学出版社正式目录为准。引号中的中文表述多为转述或蒸馏者归纳，不得当作原著逐字引文。尤其须区分：1991年原著中的“实践共同体”讨论，与Wenger 1998年对实践共同体三维度（相互投入、共同事业、共享技艺库）的后续系统阐述；后者不能无标注地倒置为1991年原著的原始模型。
 
 > 「基于利比里亚裁缝、尤卡坦助产士、美国海军引航员、超市肉铺学徒、戒酒者匿名会等真实工作场景的民族志观察，从具体案例提炼理论。」【转述·推断，四（一）】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-situated-learn
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著案例依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著讨论的既有民族志案例、作者自己的田野研究、解析者重建和本Skill构造的组织迁移示例必须区分。原著借用和比较既有案例，不等于作者亲自完成了这些田野研究。
 
 ### 案例 1：跨行业学徒制比较（四（一）（二））
 - **问题**：不同文化、行业的学徒如何学会？是否存在共性结构？
@@ -92,13 +97,13 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-situated-learn
 - 只有单一案例且无法补充（易过度概括）。
 - 时间极紧、只需快速决策的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 案例跨文化异质性大却直接外推为普遍理论。
 - 概念操作化程度低，难以转化为可检验的测量工具。
 - 只堆砌个案而不提炼共性结构。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 偏重理论建构，操作性指导较少。
 - 民族志方法样本小，代表性依赖案例选择。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-situated-learn
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（四（一）研究方法、四（二）（三）链条、五（二）推理引擎、三（五）模型对读多处佐证）／V2 ✓（可外推到质性研究、案例比较、报告撰写等书中未明说场景）／V3 ✓（"先呈现真实场景再归纳概念"的归纳法为反直觉于演绎式研究）
-- **来源文件**：莱夫+温格《情境学习：合法的边缘性参与》.md
+- **验收状态**：V1 部分核对（已核对Cambridge University Press 1991年原著书目信息、五章目录及官方章节摘要；当前尚未取得可逐页复核的完整原著正文/LY.md，具体引文、案例来源与页码待核）；V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系与边缘位置失效条件测试）。
+- **原著底本**：Jean Lave & Etienne Wenger, *Situated Learning: Legitimate Peripheral Participation*, Cambridge University Press, 1991.
+- **中文版本**：《情景学习：合法的边缘性参与》，华东师范大学出版社，2004，王文静译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本的“五步法”“模型一至四”等为蒸馏者整理，不得当作原著章节结构。
 - **蒸馏时间**：2026-12-18
