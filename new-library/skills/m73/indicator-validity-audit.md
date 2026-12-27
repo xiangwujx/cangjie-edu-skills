@@ -2,8 +2,8 @@
 id: sato2000-indicator-validity-audit
 name: 学习活动指标效度审查
 skill_type: diagnostic
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 ---
 # R — Role
