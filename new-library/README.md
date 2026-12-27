@@ -768,3 +768,15 @@ National Research Council, *How People Learn: Brain, Mind, Experience, and Schoo
 - 十项Skill均按章节锚定并明确标注操作化边界，不冒称全文蒸馏或原著逐字程序。
 - 内部验收：十项均采用 R/I/A1/A2/E/B 六段结构，包含 quality_checks、related_skills 和来源限制。
 - 结项记录：sources/m136-final-acceptance-2026-12-28.md
+
+
+## m137《普通教育学》
+
+Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet*（1806年德文初版）。
+
+- 新库Skill：skills/m137/（10项）。
+- 原著来源：ETH-Bibliothek e-rara馆藏1806年初版，482页，DOI 10.3931/e-rara-88018；取得原版纯文本OCR（2,342行），审读导论及三编核心区段。
+- 来源状态：原著全文OCR可读；Fraktur OCR存在识别误差，尚未完成全书逐字影像校勘。
+- 核心校正：区分Regierung、Unterricht、Zucht；保留原著四环节Klarheit、Association、System、Methode；不混淆后来的五段教学法；历史性宗教、权威和惩罚观点明确设置现代伦理边界。
+- 10项Skill均通过六段结构、quality_checks、related_skills及职责边界检查。
+- 结项记录：sources/m137-final-acceptance-2026-12-28.md
