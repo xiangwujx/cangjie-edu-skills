@@ -857,3 +857,10 @@ Frick et al. (2010)研究为观察性关联证据，不构成First Principles单
 职责复验结论：整体任务规格、任务递进、成分分析、整体任务—成分教学序列、Pebble宏观设计阶段可区分；Tell/Show/Ask/Do互动映射、示范质量、应用反馈与教练渐退也可区分。它们存在接口，但当前无需仅因相邻而合并。后续最终验收必须进一步检查输入/输出和流程步骤是否重复，以及2012年第3—7、11—19章正文是否对早期作者文本作出实质修订。
 
 **未解决项仍然存在：**2012年目标书第3—22章连续正文缺失；第12章功能原型形成、第13章问题原型、第15章WhatHappens访谈/组件技能检查表、第17章功能原型最终化、第18章原型评价与修订、第19章e3 ID Checklist仍未取得原文。2002论文不能填补这些缺口。15项候选不通过最终验收。
+
+
+## 2026-12-27续审：parts-of规则跨年份差异与候选Skill复验
+
+新增一项实质性版本边界问题：Merrill 2002年ETR&D论文的Application Corollary明确列出parts-of的locate/name/describe练习；2006年scaled-strategy论文Table 1将Location列为parts-of portrayal、Find Location列为application；2009年作者章节把一般化示范原则重点限定为kinds-of、how-to、what-happens；2009年E3论文仍保留五类内容分类，但Table 7对parts-of只列Tell/Ask，Show/Do留空。2012目标书第2章p.39相关应用段落截断在“Consistent application for kinds-of...”，第3章正文未取得，不能确认2012版最终规则。
+
+**复验结论：**五类内容分类与三类可迁移技能不可混为一谈；2006年定位表征/应用不能无标记移植到2009 Table 7，也不能把2009表格空栏说成作者所有年份的一贯规则。以下五项候选已补入年份标签和证据边界：demonstration-outcome-alignment、application-feedback-coaching-fade、tell-show-ask-do-instructional-interactions、component-knowledge-skill-analysis、e3-course-critique-audit。五项均保持draft；未新增第16项Skill，也未改变2012原著覆盖率。
