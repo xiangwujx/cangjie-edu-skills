@@ -206,3 +206,12 @@ AECT2005/2017定义、何克抗2007定义及哈蒂后续研究已明确归为后
 **当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，均具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。解析者自设术语、现代后设概念及跨场景迁移已与原著归属分开；跨Skill重复审查通过。
 
 **原著覆盖：bibliographic_and_partial_toc。** 1970年法文/英文连续正文及中文译本连续正文均未读取。本次验收不等于原著内容级蒸馏。最终记录见sources/m75-final-acceptance-2026-12-27.md。
+
+
+## m76 — Paulo Freire《Pedagogia do Oprimido》（1968原稿）
+
+原著语言：葡萄牙语。1968年葡萄牙语手稿；1970年Myra Bergman Ramos英译本《Pedagogy of the Oppressed》出版；葡萄牙语正式版随后出版。
+
+**当前状态：已验收（内部逻辑自洽范围）。** 七项全部accepted，具备统一R/I/A1/A2/E/B结构、输入输出、停止条件、职责交接和来源边界。跨Skill重复审查通过；“意识阶梯”“五条件”“解放九步”等未作为作者原著固定模型。
+
+**原著覆盖：bibliographic_and_partial_toc。** 葡萄牙语手稿及各语言版本连续正文未读取。本次验收不等于葡萄牙语原著内容级蒸馏。最终记录见sources/m76-final-acceptance-2026-12-27.md。
