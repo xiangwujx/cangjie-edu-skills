@@ -100,6 +100,19 @@ Appendix: Adding Assessment Capabilities to PowerPoint p.451; References p.469.
 
 这些文本是作者原始研究/章节，可用于交叉核验作者理论的演变与操作细节；它们不是2012年图书本身，不能替代该书第2–22章的逐章阅读。
 
+## 4A. 可复核入口
+
+- Wiley书目与目录：<https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406>
+- Wiley第1章公开摘录（2012年图书正文，印刷pp.5–18）：<https://catalogimages.wiley.com/images/db/pdf/9780470900406.excerpt.pdf>
+- 作者公开原始论文目录：<https://mdavidmerrill.wordpress.com/publications/first-principles-of-instruction/>
+- Merrill 2002, *First Principles of Instruction*全文：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/firstprinciplesbymerrill.pdf>
+- Merrill 2002, *A Pebble-in-the-Pond Model for Instructional Design*全文：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/08/pebble_in_the_pond.pdf>
+- Merrill 2007, *A Task-Centered Instructional Strategy*正式期刊PDF（pp.5–22）：<https://app.nova.edu/toolbox/instructionalproducts/edd8124/articles/2007-Merrill-A%20task-centered_Instructional_Strategy.pdf>
+- Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/peerinteractive-.pdf>
+- Merrill 2009, *Finding e3 Instruction*：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/04/finding_e3_instruction_edtechfinal.pdf>
+- Merrill 2009, *First Principles of Instruction*（Reigeluth & Carr-Chellman编，pp.41–56）：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
+- Wiley章节教学资源入口（登录保护）：<https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407>
+
 ## 5. 初步方法单元（候选，不是最终清单）
 
 - 以真实整体任务组织教学；
