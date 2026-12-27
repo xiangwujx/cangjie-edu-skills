@@ -379,3 +379,14 @@ Google Books 2012目标书内容索引新增“Content for WhatHappens Component
 | 5 Instructional Strategies（p.87） | 未取得 | 将教学内容和互动组合为规定教学事件集合 | Merrill 2007b Table 2/Table 3；Merrill 2009 E3事件摘要和质量量规 | 本轮补强成分级规定教学事件包；具体事件处方顺序待2012原文核验 |
 
 二手来源：Sever, N. S. (2014). Book Review: First Principles of Instruction. Contemporary Educational Technology, 5(4), 341–344. DOI/source PDF: https://cedtech.editorialpark.com/download/book-review-first-principles-of-instruction-identifying-and-designing-effective-efficient-and-6135.pdf。书评只作章节内容导航，不作为原著方法证据。
+
+
+第6章问题解决事件：二手书评补充
+
+Sever (2014)书评进一步概述第6章：作者将单项技能相关教学策略组合成整体问题解决策略，并通过prescription methodology说明一组用于解决问题的教学事件；书评提到individual and corporate levels。该信息与Google Books索引中的“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Doid”“Doex”相互呼应。
+
+因此，第6章潜在方法单元现在更明确为：以问题结构为基础，将结果、条件、步骤及相关成分技能映射为有序教学事件，并组织整题应用和结构框架支持下的教练式应用；书评提及的个体/组织层级也列为待核验范围。
+
+但书评未给出事件定义、Doid/Doex解释、具体顺序、输入输出或判断标准，不能用它来复原方法。现有15项候选仍无法证明覆盖这一整题问题解决事件编排程序；继续登记缺漏，不新增Skill，直到2012年第6章正文取得。
+
+来源：Sever (2014), pp.342–343。
