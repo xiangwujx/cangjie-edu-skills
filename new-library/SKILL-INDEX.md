@@ -919,3 +919,27 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m117-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m117-current-status-2026-12-27.md
 - 阶段验收：sources/m117-final-acceptance-2026-12-27.md
+
+
+## m118 — Jerome S. Bruner, *The Culture of Education* (1996)
+
+**当前状态：来源受限；9项Skill依据英语原著九章目录、出版社章节信息和可得预览建立。** 目标版本为Harvard University Press 1996年版，224页；未取得全书连续英语正文。旧版七项全部重写，新增教育四视角和理解他人心智。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [culture-toolkit-and-mind.md](skills/m118/culture-toolkit-and-mind.md) | 文化工具箱透镜 |
+| 2 | [educational-aims-four-perspectives.md](skills/m118/educational-aims-four-perspectives.md) | 教育的四个视角 |
+| 3 | [folk-pedagogy-model-diagnosis.md](skills/m118/folk-pedagogy-model-diagnosis.md) | 庶民教学观诊断 |
+| 4 | [sense-of-possibility-audit.md](skills/m118/sense-of-possibility-audit.md) | 可能性意识审查 |
+| 5 | [present-past-possible-curriculum.md](skills/m118/present-past-possible-curriculum.md) | 现在、过去与可能 |
+| 6 | [other-minds-understanding.md](skills/m118/other-minds-understanding.md) | 理解他人心智 |
+| 7 | [narrative-paradigmatic-modes.md](skills/m118/narrative-paradigmatic-modes.md) | 叙事与范式两种认知模式 |
+| 8 | [knowing-as-doing.md](skills/m118/knowing-as-doing.md) | 知即行 |
+| 9 | [culture-education-design-coordinator.md](skills/m118/culture-education-design-coordinator.md) | 文化教育设计协调器 |
+
+- 来源审计：sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md
+- 旧候选审计：sources/m118-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m118-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m118-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m118-current-status-2026-12-27.md
+- 阶段验收：sources/m118-final-acceptance-2026-12-27.md
