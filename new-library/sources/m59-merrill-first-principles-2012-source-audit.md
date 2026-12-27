@@ -703,3 +703,28 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 东海大学学外利用规则：<https://library.time.u-tokai.ac.jp/利用案内/学外利用者の方へ?lang=ja>
 - CiNii图书馆利用方式：<https://ge.nii.ac.jp/library/FA005802?l=ja>
 - 东海大学中央图书馆恢复开放公告：<https://library.time.u-tokai.ac.jp/利用案内/中央図書館休館関連>
+
+## 4AC. 教学策略层级原文定位及候选职责复核
+
+本轮直接打开并检索作者官网2009年章节PDF，定位到作者正文末尾的“Instructional Strategy Scaling”段落（PDF内页标记21–22）。
+
+核实结果：
+- Level 0：仅信息呈现，可能附回忆题。
+- Level 1：在信息呈现上加入一致的示范。
+- Level 2：在信息与示范上加入一致应用及纠正性反馈。
+- Level 3：进一步采用任务中心教学策略。
+- 激活会带来额外增益，尤其与结构—指导—教练—反思循环结合时；个人使用和公开展示也会带来额外增益。作者把这些关系明确称为假设，并指出仍需大量研究支持。
+
+特别区分：PDF前部Editors’ Foreword的“A Scale for Rating Instructional Strategies”由CMR & ACC署名，列示原则逐项加入的质量判断；它与Merrill正文末尾本人提出的Level 0–3策略递进假设不是同一段内容。审计时以作者正文的Level 0–3作为策略描述模型，不能把前言表述混作作者的正式量表。
+
+### 候选Skill职责边界复核
+
+本轮抽查六项候选，暂不合并：
+- `problem-centered-whole-task-design`：定义目标整体任务、输入/产物/过程/质量标准。
+- `task-progression-complexity-design`：设计完整任务由简到繁的任务家族和复杂度变化。
+- `problem-centered-component-in-context-sequence`：安排成分教学如何嵌入整体任务循环。
+- `complex-task-performance-scaling-assessment`：测量学习者能够独立完成的整体任务水平；不是教学策略层级本身。
+- `structural-framework-design`：构建支持任务组织的心智模型/结构，并贯穿指导、教练和反思。
+- `e3-course-critique-audit`：对现有课程做整体诊断，Level 0–3仅作描述性分类，不把它当成学习者表现量表。
+
+上述职责边界来自各候选文件当前定义，尚待2012年目标书第2、6–8、18章正文进一步核验。当前不增加Skill，也不因名称相近而合并。
