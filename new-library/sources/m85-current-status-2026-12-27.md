@@ -39,3 +39,11 @@ m85已完成内部逻辑验收：前两项Skill accepted。dilemma-interview和s
 source_coverage：bibliographic_and_partial_preview。
 验收范围：internal_coherence_only。
 最终报告：m85-final-acceptance-2026-12-27.md。
+
+## 第2章Skill创建进展（2026-12-27继续）
+
+新增候选：socratic-developmental-moral-dialogue.md。依据Kohlberg本人1984年对第一卷第二章的回顾，章节核心包括反思“德目袋”能否指导道德教育、以道德阶段重述苏格拉底德性统一于正义的观点，以及通过对话从学习者内部引出认识。1981年目录确认章节页码为pp.29–48；1970年早期相关文本题名为“Education for Justice: A Modern Statement of the Platonic View”，收入Moral Education: Five Lectures，pp.56–83。两版本不视为逐字相同。
+
+当前证据覆盖：author_preface_summary_plus_partial_secondary_citations。已建立候选Skill并完成内部设计审查，但1981年第二章和1970年章节连续正文均未取得，故状态为provisional_source_limited，不标记accepted。Skill执行步骤和评价标准属于本库操作化扩展，不冒充作者原文固定程序。完整证据记录见m85-chapter2-socratic-dialogue-skill-evidence-2026-12-27.md。
+
+m85当前新库Skill文件共4项，其中3项为既有内部验收项，1项为第2章来源受限候选；全书创建与最终交叉验收仍在进行中。
