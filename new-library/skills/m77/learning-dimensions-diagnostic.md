@@ -2,8 +2,8 @@
 id: illeris2007-learning-dimensions-diagnostic
 name: 学习三维条件诊断
 skill_type: diagnostic
-status: draft
-acceptance_scope: internal_logic_pending
+status: accepted
+acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
 ---
 # R — Role
