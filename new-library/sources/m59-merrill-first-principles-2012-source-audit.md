@@ -1725,3 +1725,14 @@ Merrill 2018描述了一个跨整体问题递进的教学序列：先展示首�
 **证据边界：**2018年章节直接由Merrill署名，属于作者原始文本，但出版年份晚于目标书；它能说明作者后续解释和术语发展，不能证明2012年目标书采用完全相同表述。第6章Doid/Doex问题仍未解决；15项候选继续draft。
 
 来源：https://pressbooks.pub/lidtfoundations/chapter/using-the-first-principles-of-instruction-to-make-instruction-effective-efficient-and-engaging/ （M. David Merrill, 2018, chapter 21）。
+
+
+## 2012年第6章原文访问路径复核（2026-12-27）
+
+再次核对Wiley Instructor Companion Site：第6章页面列出“Syllabus and Outlines of Heuristic Procedures”配套文件，但页面明确显示“Password Protected Assets”；点击文件跳转至Wiley Instructor Verification并要求教师登录。资源存在性已确认，正文未能读取。
+
+再次尝试Google Books目标书选页入口，以印刷p.121和第6章关键词定位。现有索引仍只提供目录、词项和选页标题；指定页及HTML预览入口无法通过当前公开访问方式读取。未取得新的2012年原著正文片段。
+
+因此第6章覆盖状态不变：正文未取得。Doid/Doex、整题应用事件和结构框架教练式应用继续列为高优先级待核验缺口；不得以2018年作者后续章节或Cook 2019对2013修订版的操作化替代2012年原文。15项候选继续保持draft。
+
+可复核入口：Wiley Instructor Companion Site目录 https://bcs.wiley.com/he-bcs/Books?action=contents&bcsId=7521&itemId=0470900407；第6章页面 https://bcs.wiley.com/he-bcs/Books?action=chapter&bcsId=7521&chapterId=82890&itemId=0470900407；Google Books目标书记录 https://books.google.com/books/about/First_Principles_of_Instruction.html?id=6PQBV4LUMF0C。
