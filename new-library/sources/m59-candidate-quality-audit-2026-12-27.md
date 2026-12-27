@@ -314,3 +314,20 @@ Wiley Companion Site显示第18章资源受密码保护，正文及配套启发�
 - 仍保留2002/2005早期模型与2012章节正文的证据隔离。
 
 本轮不增加Skill；先待取得2012年对应章节，再判断Pebble总流程是否需扩展、是否由独立专项Skill承担。
+
+
+
+## 二十五、区分两份E3清单：Course Critique与ID Checklist
+
+2012年目标书官方介绍明确区分：
+1. `e3 Course Critique Checklist`：评价现有教学产品；
+2. `e3 ID Checklist`：与Pebble-in-the-Pond模型配套，指导新教学产品设计与开发。
+
+目录对应第10章“Critiquing Instructional Strategies in Existing Instruction”和第19章“The Pebble-in-the-Pond Instructional Design Checklist”。二者功能方向不同，不应合并成一个课程审查工具。
+
+候选职责暂定：
+- `e3-course-critique-audit`：既有课程/教学产品质量审查；
+- `pebble-in-pond-content-first-design`：设计流程与内容优先的阶段依赖；
+- 第19章ID Checklist：待核验是否构成独立设计检查程序，或应作为Pebble设计Skill的验收清单/子程序。
+
+目前仅有官方介绍与目录信息，没有清单条目和正文上下文。不得根据标题或二手案例虚构检查项、评分标准或步骤。第10、19章正文取得后再作最终判断。
