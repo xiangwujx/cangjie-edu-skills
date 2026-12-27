@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-m
 
 > 「目标导向的练习加上针对性反馈才能提升学习质量——练习不是重复而是朝向明确目标的演练，反馈不是分数而是缩小当前水平与目标水平差距的信息。」【转述·推断】
 
+> **Original principle (English, 2010 ed., Introduction, p. 5):** “Goal-directed practice coupled with targeted feedback enhances the quality of students’ learning.”
+
 — 原著定位：Introduction, p. 5（原理五总述）；Chapter 5, pp. 121–152。引号内为本Skill的综合转述，不是原著逐字引文；检索练习等外部研究须与原著论述分开标注。
 
 ---
