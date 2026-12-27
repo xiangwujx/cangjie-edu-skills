@@ -160,3 +160,8 @@
 2026-12-27第12–13章问题原型线索
 
 Google Books索引出现“Identify Content Goal and Learner Population”“Acquire a Sample of Problem Portrayals”“Furniture Sales”等词项，提示第12–13章可能包含目标/学习者界定、问题样本收集与问题原型构建方法。当前仅为索引线索，正文未取得，不新增Skill、不推断流程。
+
+
+2026-12-27日本馆藏获取路径
+
+CiNii确认目标书ISBN 9780470900406在东海大学中央馆和立命馆大学总馆有纸本馆藏。可请所在公共图书馆/大学图书馆按ISBN发起馆际借阅或版权允许范围内的章节复制咨询；两馆均有事前确认/申请要求，不能保证整本复制。
