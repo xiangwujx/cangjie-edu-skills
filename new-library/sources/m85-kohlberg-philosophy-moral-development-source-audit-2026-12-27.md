@@ -17,21 +17,21 @@ Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Id
 |---:|---|---:|---|
 | 1 | Indoctrination Versus Relativity in Value Education | 6 | Lawrence Kohlberg |
 | 2 | Education for Justice: A Modern Statement of the Socratic View | 29 | Lawrence Kohlberg |
-| 3 | Development as the Aim of Education: The Dewey View | 49 | Rochelle Mayer（与Kohlberg卷集并列，不是Kohlberg独著） |
+| 3 | Development as the Aim of Education: The Dewey View | 49 | Lawrence Kohlberg与Rochelle Mayer合著 |
 | 4 | From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development | 101 | Lawrence Kohlberg |
 | 5 | Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment | 190 | Lawrence Kohlberg |
 | 6 | The Future of Liberalism as the Dominant Ideology of the Western World | 231 | Lawrence Kohlberg |
-| 7 | Capital Punishment, Moral Development, and the Constitution | 243 | Donald Elfenbein（与Kohlberg相关编集，非Kohlberg独著） |
+| 7 | Capital Punishment, Moral Development, and the Constitution | 243 | Lawrence Kohlberg与Donald Elfenbein合著 |
 | 8 | Moral and Religious Education and the Public Schools: A Developmental View | 294 | Lawrence Kohlberg |
-| 9 | Moral Development, Religious Thinking, and the Question of a Seventh Stage | 311 | Clark Power（与Kohlberg共同署名） |
-| 10 | Moral Development and the Theory of Tragedy | 373 | 需按原书题名页/章节署名进一步确认 |
+| 9 | Moral Development, Religious Thinking, and the Question of a Seventh Stage | 311 | Lawrence Kohlberg与Clark Power合著 |
+| 10 | Moral Development and the Theory of Tragedy | 373 | Lawrence Kohlberg（依1981年卷集作者署名和1984年作者自述） |
 
 ## 原始论文与文本来源边界
 
 - 第4章“From Is to Ought”先发表于Theodore Mischel编 *Cognitive Development and Epistemology*（Academic Press, 1971），pp.151–235；1981年卷集为重印/收入版本。应优先核对1971年原始出版文本。
 - 第5章“Justice as Reversibility”与Kohlberg 1973年《The Claim to Moral Adequacy of a Highest Stage of Moral Judgment》（*The Journal of Philosophy* 70(18), pp.630–646）及1979年“Justice as Reversibility”章节存在文本关系；须区分三份文本，不将其视为同一篇无变化文章。
 - 第1、2、6、8、10章需进一步追溯是否为首次发表文本或重编论文；不能仅凭1981年卷集日期断定初次写作时间。
-- 第3章作者为Rochelle Mayer；第7章为Donald Elfenbein；第9章与Clark Power共同署名。不可将这些章节内容全部归为Kohlberg本人主张。
+- 第3章由Kohlberg与Rochelle Mayer共同署名；第7章由Kohlberg与Donald Elfenbein共同署名；第9章由Kohlberg与Clark Power共同署名。不可将这些章节内容全部归为Kohlberg本人独著主张。
 
 ## 文本可得范围
 
