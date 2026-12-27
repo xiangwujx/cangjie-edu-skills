@@ -274,3 +274,12 @@ Cook, Mary Jane. (2019). *Designing Motivational Interviewing Instruction Employ
 | 第8章 Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction（p.171） | 未取得连续正文 | Merrill & Gilbert 2008, *Effective Peer Interaction in a Problem-centered Instructional Strategy*, pp.199–207；Merrill 2009 First Principles章节的structure–guidance–coaching–reflection讨论 | `structural-framework-design`、`structured-peer-interaction` | 交叉文本支持现有职责；不新增候选；不能标记2012第8章已覆盖 |
 
 2008年同伴互动论文明确四阶段互动形式：peer-sharing、peer-discussion/peer-demonstration、peer-collaboration、peer-critique；并强调真实问题提供互动目标与结构，纯peer-telling不应替代任务导向的讨论和协作。四阶段互动可自然衔接、重叠。以上为作者独立论文证据，不是2012年第8章正文。
+
+
+## 第9章多媒体实施交叉证据补充
+
+| 2012目标书章节 | 直接正文状态 | 作者原始交叉文本 | 现有候选处理 | 审计判断 |
+|---|---|---|---|---|
+| 第9章 Multimedia Implementation of Instructional Strategies（p.191） | 未取得连续正文 | Merrill 2009 *Finding e3 Instruction*, “Principles for e3 Multimedia”, author PDF pp.14–15；Clark & Mayer (2003)；Mayer (2001) | 补强 `multimedia-instructional-fit`，不映射2012第9章 | Merrill将外部多媒体规则纳入示范质量审查；规则来源须归于Clark/Mayer，不得称为Merrill原创；第9章具体方法仍未知 |
+
+交叉文本列出的规则包括文字与图形配合、图文邻近、旁白解释图形/动画、避免文字与旁白重复、避免无关声音和非必要媒体。Merrill 2009论文脚注明确将这些规则归于Clark & Mayer (2003)及Mayer (2001)。
