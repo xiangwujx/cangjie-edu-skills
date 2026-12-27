@@ -836,3 +836,15 @@ John Dewey, *Moral Principles in Education*（Houghton Mifflin Company，1909年
 - 旧库7项Skill均已读取；其中habit-interest-reason是仓库解释模型，原著第五章更明确的品格结构为行动力量、判断力和情感回应能力。新库已作校正。
 - 7项Skill均通过六段结构、quality_checks、related_skills检查。
 - 结项记录：sources/m142-final-acceptance-2026-12-28.md
+
+
+## m143《教育漫话》
+
+John Locke, *Some Thoughts Concerning Education*（伦敦A. and J. Churchill，1693年第一版）。
+
+- 新库Skill：skills/m143/（10项，对应十部分和附录主题）。
+- 原著来源：Wikisource链接的1693年第一版扫描本及全文转录；十部分均已打开检查。另有1693年第二次印本，本次不混用。
+- 旧库7项Skill已读取；blank-slate-diagnosis实为《人类理解论》的认识论内容，非本书方法；四级优先、七步循环、规则数量阈值等属于仓库操作化。新库明确分层。
+- 历史边界：不照搬原著健康处方和体罚主张；阶级、性别与宗教假设作为历史内容审查。
+- 10项Skill均通过六段结构、quality_checks、related_skills检查。
+- 结项记录：sources/m143-final-acceptance-2026-12-28.md
