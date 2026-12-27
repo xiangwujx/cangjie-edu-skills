@@ -428,3 +428,14 @@ CiNii图书馆服务页说明可来馆阅览，需电话或邮件事先确认资
 阶段判断：第3–5章主要方法单元已有候选Skill承接，暂未发现必须新增的独立Skill；但“规定教学事件包”的内部结构和具体处方顺序仍须2012年原文核验。不得因书评概述而将第3–5章标记为正文已覆盖。
 
 m59仍未验收。
+
+
+## 36. 第6章问题解决事件方法的二手核验
+
+Sever (2014)书评进一步概述第6章：作者将单项技能相关教学策略组合成整体问题解决策略，并通过prescription methodology说明一组用于解决问题的教学事件；书评提到individual and corporate levels。该信息与Google Books索引中的“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Doid”“Doex”相互呼应。
+
+因此，第6章潜在方法单元现在更明确为：以问题结构为基础，将结果、条件、步骤及相关成分技能映射为有序教学事件，并组织整题应用和结构框架支持下的教练式应用；书评提及的个体/组织层级也列为待核验范围。
+
+但书评未给出事件定义、Doid/Doex解释、具体顺序、输入输出或判断标准，不能用它来复原方法。现有15项候选仍无法证明覆盖这一整题问题解决事件编排程序；继续登记缺漏，不新增Skill，直到2012年第6章正文取得。
+
+m59仍未验收。
