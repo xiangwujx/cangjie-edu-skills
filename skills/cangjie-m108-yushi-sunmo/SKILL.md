@@ -2,7 +2,7 @@
 name: cangjie-m108-yushi-sunmo
 description: |
   当教学中出现"提前没防、错过时机、跳级硬灌、只靠单打独斗"的失败，你想诊断教之兴废与六废之戒时使用。语言信号：「现在讲是不是太早了」「错过这个点就难了」「学生跟不上是不是跳级了」「怎么让大家互相学」。适用于课程节奏设计、培训排期、教学诊断、团队带教；不适用于只问内容对错的审核场景。英文触发：timing and sequence / preventive teaching / teach at the right moment / peer observation / yushi sunmo.
-source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
+source_book: 《礼记·学记》（《礼记》第十八篇；篇章作者与成篇年代不可确指，成篇时间大致战国中期至西汉初期，旧题乐正克有争议。工作底本：清嘉庆二十年（1815）阮元校刻《十三经注疏》本《礼记注疏》卷三十六，郑玄注、孔颖达疏、陆德明音义；网络录文据1887年石印本）
 source_chapter: “大学之法：禁于未发之谓豫；当其可之谓时；不陵节而施之谓孙；相观而善之谓摩”及其后“此六者，教之所由废也”段。郑注将豫、时联系到年龄阶段；孔疏解释孙为依才施教、摩为推举能者发问而其他学习者观听，不能直接等同现代平等协作学习。
 tags: [timing, sequence, prevention, peer-learning, teaching-diagnosis]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-zangxiuxiyou-rhythm]
