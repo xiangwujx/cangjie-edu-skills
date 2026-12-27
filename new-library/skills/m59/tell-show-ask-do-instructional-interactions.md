@@ -11,6 +11,7 @@ source_refs:
   - "Merrill, M. D. (2007a). First Principles of Instruction: A Synthesis, pp.62–71."
   - "Merrill, M. D. (2009). Finding e3 Instruction, Educational Technology 49(3), pp.15–26."
   - "Merrill, M. D. (2009). First Principles of Instruction, Chapter 3, official pp.41–56."
+  - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
 quality_checks:
   - "区分信息陈述、实例示范、提问检查与真实任务应用"
   - "五类成分知识与Tell/Show/Ask/Do事件匹配"
