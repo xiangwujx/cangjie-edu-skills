@@ -992,3 +992,8 @@ Google Books目标书记录的“Selected pages / Common terms and phrases”返
 - 异常项：0。
 
 此项只验证文件结构和基本工作流完整性，不代表原著覆盖、方法有效性和跨Skill冲突已全部通过。Chapter 5/6正文缺口及2012年第3–22章未取得连续正文仍然存在。
+
+
+## 2026-12-27续审：第4章事件映射与第5章策略组合职责拆分
+
+进一步复核发现，`tell-show-ask-do-instructional-interactions.md`原有“规定教学事件包”步骤已包含事件衔接、指导、反馈/教练及整体任务应用，越过事件映射层，部分侵入Chapter 5的教学策略组合职责。已修订为只负责五类成分与Tell/Show/Ask/Do事件适用性映射；Show和Do的实施细节分别交给示范与应用Skill；完整Instructional Strategy组合及Problem Solving Strategy整合不在该Skill内。Chapter 5/6缺口因此更加明确。提交：5fb0819e689b17c36b6a1e4c1227748f7ec52d70。
