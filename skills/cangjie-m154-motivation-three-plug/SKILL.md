@@ -2,7 +2,8 @@
 name: cangjie-m154-motivation-three-plug
 description: |
   当学生或下属"不买账、不投入、没动力"，或你想诊断"动机为什么断电"时使用。语言信号：「学生不学」「没兴趣」「 Motivation 不足」「怎么调动积极性」「他根本不在乎」。适用于课堂激励、培训动员、团队管理、家长激发孩子；不适用于动机质量（自主vs受控）的深度诊断（本 skill 只管"量"的三要素）。英文触发：motivation / value relevance / expected success / supportive environment / expectancy value。
-source_book: 《聪明教学7原理》 苏珊·A·安布罗斯等
+source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
+source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第三章（原理三）；第二节原理三分条；第五节论点三／金句表第三章／核心概念表「动机三要素」；第四节五步流程③燃；第六节具名对手（SDT之辩）
 tags: [motivation, expectancy-value, value-relevance, supportive-environment, engagement]
 related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 # 动机三相插头：别骂机器懒，先查电源
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本、作者与适用范围：**原著底本为Ambrose等五位作者2010年第一版 *How Learning Works*，Richard E. Mayer撰写前言，并非共同作者。中文本为2012年《聪明教学7原理：基于学习科学的教学策略》。原书主要面向高校教师与高等教育教学场景；迁移到中小学、家庭教育、企业培训等场景时，须标注为应用迁移，不能当作原著直接验证的场景。本卡中文引号须区分可回查原文、转述与蒸馏者建模。
 
 > 「学生的动机决定、指引和维持他们的学习活动。」【原文】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著作者举例、原著教学案例、解析者重建和本Skill构造的迁移示例必须分别标明。原书主要面向高校教学；中小学、家庭、企业场景的迁移建议须单独标注，不得混写成原著实证结果。
 
 ### 案例 1：五步流程"燃"诀——查三根管子（第四节五步③燃）
 - **问题**：学生不投入、动机断电，教师无从下手。
@@ -94,13 +99,13 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 - 动机问题实为能力缺失或旧知断裂时——应先探旧知、补基础。
 - 高度情感化或关系性危机中——先联结后诊断。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 骂学生懒——把供电问题道德化为性格缺陷。
 - 以为三要素齐全动机就一定健康——忽略外部奖励对内在动机的侵蚀（SDT具名对手）。
 - 只修一脚——三脚缺一即断电，单点努力无效。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 三要素模型不管动机质量，SDT（在藏《内在动机》）补此缺口——本书自身列为具名对手。
 - 默认教师有权调节动机环境，标准化考试制度下这一调节权有限。
@@ -121,6 +126,8 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三章原理句A级双源核验、第五节金句表与论点三、核心概念表、第四节五步③燃、第六节SDT之辩多处佐证）／V2 ✓（可外推到培训动员、团队管理、家长激将等书中未逐一展开的场景）／V3 ✓（"别骂机器懒先查电源""三脚缺一即断电"为反直觉判据）
-- **来源文件**：苏珊·A·安布罗斯等《聪明教学7原理》.md
+- **验收状态**：V1 部分核对（已核对2010年英文第一版书目信息、五位作者、七项原理目录及部分可查原文引句；尚未取得完整可逐页复核的原著/LY.md，未核对的页码与段落不作V1通过）；V2 未独立测试（尚无真实课程设计输入、教学实施记录与学习者结果复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, & Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010.
+- **中文版本**：《聪明教学7原理：基于学习科学的教学策略》，华东师范大学出版社，2012，庞维国、徐晓波、杨星星等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；解析文本内部“第二节/第四节/第五节/第七节”等编号不是原著章节编号。
 - **蒸馏时间**：2026-12-18
