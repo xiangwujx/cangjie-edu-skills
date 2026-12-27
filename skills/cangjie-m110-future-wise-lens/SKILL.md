@@ -3,8 +3,8 @@ name: cangjie-m110-future-wise-lens
 description: |
   当你要设定课程或人才培养的高阶目标，纠结“培养什么样的人”“通才还是专家”“为什么要学这个”时使用。语言信号：「培养什么样的人」「为什么要学这个」「目标是什么」「通才还是专家」。适用于培养目标设定、课程体系顶层设计、自我学习方向反思；不替代专项技能训练与专业深度标准。英文触发：future wise / expert amateur / lifeworthy / lifeready / curiosity / empowerment.
 source_book: David N. Perkins, Future Wise: Educating Our Children for a Changing World (Jossey-Bass, 2014 first edition, ISBN 9781118844083). Chinese translation 《为未知而教，为未来而学》（浙江人民出版社，2015；译本底本与版权页尚未独立核验）.
-source_chapter: Future Wise Chapter 1 “Lifeworthy Learning” (pp.7–26), Chapter 2 “Learning Agendas” (pp.27–48; “expert amateur” is cited at p.38 in a 2015 review, original page not independently inspected), Chapter 5 “Lifeready Learning” (pp.97–122), and Chapter 9 “Big Know-How” (pp.203–222). The “four traits” list in the Skill is an operationalization, not an author-defined fixed taxonomy.
-tags: [future-wise, expert-amateur, four-literacies, relevance-gap, goal-setting]
+source_chapter: Future Wise Chapter 1 “Lifeworthy Learning” (pp.7–26), including the four directions curiosity, enlightenment, empowerment, and responsibility; Chapter 2 “Learning Agendas” (pp.27–48; “expert amateur” is cited at p.38 in a 2015 review, original page not independently inspected), Chapter 5 “Lifeready Learning” (pp.97–122), and Chapter 9 “Big Know-How” (pp.203–222). The Skill’s Chinese wording translates these directions for curriculum design; it does not posit a separate author-defined four-part taxonomy.
+tags: [future-wise, expert-amateur, lifeworthy, lifeready, relevance-gap, goal-setting]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-handover, cangjie-m110-future-wise-nine-steps]
 ---
 
