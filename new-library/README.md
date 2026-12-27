@@ -702,3 +702,21 @@ Jane Nelsen, *Positive Discipline: Teaching Children Self-Discipline, Responsibi
 - 交叉审计：sources/m129-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m129-current-status-2026-12-27.md
 - 阶段验收：sources/m129-final-acceptance-2026-12-27.md
+
+
+## m130《学习如何学习》
+
+Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*（Cambridge University Press，1984年英文版）。
+
+- 新库Skill：skills/m130/（14项）。
+- 原著共八章；来源状态：provisional_source_limited。Chapter 3有略作修改的公开摘录，Chapter 2及Chapter 4–8有章节摘要或有限预览，未取得完整连续正文。
+- 旧版七项全部审查；移除认知负荷预算的原著归属，区分Gowin五问与完整Vee，纠正概念图五步法和章节编号问题。
+- 新增课程规划、概念图评价、Vee评价、访谈评价和教育研究知识主张审计。
+- 14项Skill全部通过六段结构、quality_checks和related_skills静态检查。
+- 当前验收：现有材料范围内内部重建完成，不宣称1984年全文逐段核验。
+- 来源审计：sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md
+- 旧候选审计：sources/m130-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m130-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m130-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m130-current-status-2026-12-27.md
+- 阶段验收：sources/m130-final-acceptance-2026-12-27.md
