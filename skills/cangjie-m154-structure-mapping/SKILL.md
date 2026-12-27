@@ -4,7 +4,7 @@ description: |
   当你教一个复杂领域、学生记住了点却串不成网、想解释"专家和新手差在哪"时使用。语言信号：「知识点记了不会用」「给他地图别只添景点」「专家新手差距」「画概念图」「知识串不起来」。适用于课程设计、概念图绘制、显性化知识结构、帮助迁移；不适用于启蒙阶段过度结构化（会压灭兴趣）。英文触发：knowledge organization / expert novice / concept map / structure of knowledge / schema。
 source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, Marie K. Norman
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
-source_chapter: 第二章（原理二）；第二节原理二分条；第五节论点二／金句表第二章；第四节五步流程②织；第七节「织网优先」模型
+source_chapter: 第二章（原理二；章首页40，正文40—65）；第二节原理二分条；第五节论点二；第四节五步流程②织；第七节「织网优先」模型（蒸馏材料）
 tags: [knowledge-organization, expert-novice, concept-map, schema, structure]
 related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-conditions, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m154-prior-knowledge-probe, cangjie-m154-mastery-three-
 
 > 「学生组织知识的方式会影响其学习方式和知识运用。」【原文】
 
-— 据解析文本「第五节 原文金句·第二章」与「第二节 原理二」【原文】，锚点：第二章原理句（A级·豆瓣摘录与馆藏PDF双向一致）、第五节论点二、第四节五步②织、第七节织网优先
+— 原著定位：Introduction, p. 4（原理二总述）；Chapter 2, pp. 40–65。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；「织网优先」是蒸馏者操作模型。
 
 ---
 
