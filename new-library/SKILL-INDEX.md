@@ -896,3 +896,26 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m116-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m116-current-status-2026-12-27.md
 - 阶段验收：sources/m116-final-acceptance-2026-12-27.md
+
+
+## m117 — *Taxonomy of Educational Objectives* (1956/1964)
+
+**当前状态：来源受限；8项Skill依据两卷英语原著书目、Google Books/馆藏记录和ERIC分类概述重建。** Handbook I（1956）为Bloom主编委员会的认知领域卷；Handbook II（1964）作者为Krathwohl、Bloom、Masia，处理情感领域。动作技能分类来自后续作者，不能归为Bloom两卷原著。
+
+| 序号 | Skill文件 | 核心功能 |
+|---:|---|---|
+| 1 | [cognitive-taxonomy-1956.md](skills/m117/cognitive-taxonomy-1956.md) | 1956认知领域六类目标 |
+| 2 | [affective-domain-taxonomy-1964.md](skills/m117/affective-domain-taxonomy-1964.md) | 1964情感领域五级 |
+| 3 | [psychomotor-domain-attribution.md](skills/m117/psychomotor-domain-attribution.md) | 动作技能领域归属审查 |
+| 4 | [behavioral-objective-formulation.md](skills/m117/behavioral-objective-formulation.md) | 预期学生行为表述 |
+| 5 | [cognitive-task-level-diagnosis.md](skills/m117/cognitive-task-level-diagnosis.md) | 认知任务层级诊断 |
+| 6 | [objective-assessment-alignment-audit.md](skills/m117/objective-assessment-alignment-audit.md) | 目标—教学—评价一致性 |
+| 7 | [cognitive-level-distribution-audit.md](skills/m117/cognitive-level-distribution-audit.md) | 认知层级分布审查 |
+| 8 | [taxonomy-scope-and-limits.md](skills/m117/taxonomy-scope-and-limits.md) | 分类学使用边界 |
+
+- 来源审计：sources/m117-bloom-taxonomy-original-source-audit-2026-12-27.md
+- 旧候选审计：sources/m117-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m117-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m117-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m117-current-status-2026-12-27.md
+- 阶段验收：sources/m117-final-acceptance-2026-12-27.md
