@@ -7,7 +7,7 @@ source_chapters: []
 status: draft
 claim_status: mixed
 source_refs:
-  - "Merrill 2002, ETR&D 50(3), pp.43–59; Merrill 2007, JRTE 40(1), pp.5–22."
+  - "Merrill 2002, ETR&D 50(3), pp.43–59; Merrill 2007b, JRTE 40(1), pp.9–10."
   - "Merrill 2002, Performance Improvement 41(7), pp.39–44; Merrill 2007, JRTE 40(1), pp.5–22."
   - "Merrill, M. D. (2007). First Principles of Instruction: A Synthesis, pp.62–71."
 
