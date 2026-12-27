@@ -736,3 +736,20 @@ Selected pages/Contents中出现下列具体标题或词项：
 **证据限制：**该文是二手说明，不是Merrill 2012年书第12、17章原文；其中对“功能原型”的定义、阶段数量和操作步骤不能直接写成Merrill原著原句或2012版正式流程。当前只将其作为后续核验第12章“原型构成/功能”、第17章“最终化/界面/缺失项检查”和第18章“形成性评价/修订”的检索线索，不据此新增或定稿Skill。
 
 来源：Thomas H. (2019), *Pebble-in-the-pond Instructional Design model in Merrill’s First Principles of Instruction*，<https://mybrainisopen.net/pebble-instructional-design-model>。
+
+
+## 4AE. 功能原型与评价设计的开放获取应用案例（非原著证据）
+
+
+本轮找到Mary Jane Cook 2019年Indiana University博士论文 *Designing Motivational Interviewing Instruction Employing the First Principles of Instruction*，全文开放获取。该论文将Merrill的Pebble模型用于动机式访谈教学设计，含“Functional Prototype”“Finalize the Functional Prototype”以及四轮形成性评价/修订的具体案例（论文印刷pp.75–83、pp.81–82及Table 8）。
+
+该案例给出的结构性线索：
+- 前三个涟漪形成课程功能原型，包含问题序列中各整体问题及成分技能的示范/应用策略；
+- 第四个涟漪增加结构框架、指导、教练及可选同伴互动；
+- 第五个涟漪完成导航、学习者界面和补充材料；
+- 第六个涟漪识别数据来源、开展形成性评价并修订原型。
+- 案例还把“功能原型的形成”与“最终化/界面完善”分开处理，说明这两者不能直接合并成单一的“制作课件”步骤。
+
+**严格证据限制：**这是2019年学位论文中的应用案例，不是Merrill 2012年目标书正文。该论文多处引用Merrill (2013)，因此不能假定其引文页码、表述或具体流程与2012年第一版完全相同。它只能帮助提出第12、17、18章的核验问题、发现已有候选Skill的职责缺口，不能作为2012年原著的Claim–Evidence A级证据，也不能把论文作者的设计决策写成Merrill的原话。
+
+当前判断：第12章“功能原型形成”、第17章“原型最终化”和第18章“评价—修订”至少是三个需要分别核验的程序段。它们可能构成一个有先后关系的设计—完善—评价闭环，但是否需要独立Skill、是否有交叉或是否由一项总Skill统摄，必须等2012年原著正文核验后再决定。
