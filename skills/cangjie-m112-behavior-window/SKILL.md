@@ -2,8 +2,8 @@
 name: cangjie-m112-behavior-window
 description: |
   当对方来倾诉或冲突发生时，你不确定"该我倾听还是该我表达"，想先判断此刻是谁的问题再决定用什么沟通动作时使用。语言信号：「这是谁的问题」「我该安慰还是该说清楚」「一开口就帮倒忙」。适用于亲子、夫妻、职场沟通的入口判断；不适用于已明确该倾听或该表达的单一场景，也不替代后续具体技能。英文触发：behavior window / whose problem is this / problem ownership / who owns the problem / decide listen or express.
-source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised ed. (Harmony, 2000, ISBN 9780609806937); originally published in 1970. Chinese translation《P.E.T.父母效能训练：让亲子沟通如此高效而简单》，琼林译，中国发展出版社2015年，ISBN 9787517703822; the 2019 revised English edition and its later Chinese translations are separate editions
-source_chapter: 一.2核心立论·立论一；四.2核心概念精释◆行为窗口；三 第一环至第六环；六 第一步窗口定诊
+source_book: Thomas Gordon, Parent Effectiveness Training: The Proven Program for Raising Responsible Children, revised edition (Harmony, 2000, ISBN 9780609806937, 384 pp.). Foundational first edition: P.E.T., Parent Effectiveness Training: The Tested New Way to Raise Responsible Children (P.H. Wyden, 1970, 338 pp.). The 2015 Chinese edition《P.E.T.父母效能训练：让亲子沟通如此高效而简单》（琼林译，中国发展出版社，ISBN 9787517703822）has a 16-chapter contents list matching the 2000 revision; its copyright-page base edition is not independently inspected. The 2019 50th Anniversary edition is a later separate revision. The Behavior Window is Gordon’s model, first developed in early P.E.T. classes in the late 1960s; later Gordon Training International materials elaborate its use as a problem-ownership guide.
+source_chapter: 2000 revised edition, Chapter 2 “Parents Are Persons, Not Gods” (pp.13–35) for acceptance/nonacceptance and the Behavior Window; Chapter 3 “How to Listen So Kids Will Talk to You” (pp.36–70) and Chapter 9 “Inevitable Parent-Child Conflicts: Who Should Win?” (pp.170–186) for applying problem ownership and choosing the relevant skill. Internal parser stages are not author chapter numbers.
 tags: [diagnosis, problem-ownership, behavior-window, communication, routing]
 related_skills: [cangjie-m112-active-listening, cangjie-m112-i-message, cangjie-m112-shifting-gears]
 ---
