@@ -2,7 +2,8 @@
 name: cangjie-m163-behavioral-objective
 description: |
   当你要把空泛的课程/培训目标改写成可观察、可评价的具体学习结果时使用。语言信号：「目标太虚」「怎么知道学会了」「目标怎么写才可执行」「一般目标和具体目标」。适用于课程设计、教学目标撰写、培训大纲、OKR拆解；不适用于探索性、生成性目标无法事先规定的任务。英文触发：behavioral objectives / learning outcomes / general vs specific objectives / observable objectives.
-source_book: 《教育测量与评价》 诺曼·爱德华·格朗兰德
+source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
+source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
 source_chapter: 第二节 总纲与学术坐标（核心立论其六）；第四节 关键核心概念（行为目标格式）；第三节 F2目标框架；Gronlund 1970《为课堂教学陈述行为目标》
 tags: [objective, learning-outcomes, observable, curriculum, specificity]
 related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 
 # 行为目标双层陈述：既不全泛，也不碎成行为碎片
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与术语规则：**本轮以Gronlund 1985年第五版 *Measurement and Evaluation in Teaching* 为主要参照。1981年第四版与1990年第六版（后者与Robert L. Linn合著）不可混为同一版本。Gronlund 1970年关于课堂教学行为目标的文章、1973年标准参照测验著作是独立出版物，只有在明确标注时才作为补充来源，不自动视为本书章节。解析文本中的F1—F9、五步闭环、质量三件套等可能是蒸馏者归纳，不等同原著目录或原表。
 
 > 「课程目标须以一般目标（general objectives）加具体学习结果（specific learning outcomes）的双层格式陈述——既不流于空泛，也不碎成行为碎片。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**Gronlund第五版中的测量评价论述、作者其他年份的独立著作/论文、后续测量学发展，以及本Skill构造的跨场景应用必须分别标明。不得将后续效度理论或外部文章倒置为1985年教材原文。
 
 ### 案例 1：布卢姆认知目标分类的课堂落地（目标陈述单元 / 第四节）
 - **问题**：布卢姆分类学是理论框架，一线教师如何把它写成能评价的课堂目标？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 - 探索性任务需要边做边改目标。
 - 只需执行固定流程、无需判断"学会与否"的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 目标碎成行为碎片——只列可测小动作，丢失教育意义。
 - 目标流于空泛——"了解""掌握"无法评价。
 - 因测试便利而定目标——把教育目标让位于出题方便。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 可测量的目标未必是教育最重要的目标；情感、态度目标难以行为化。
 - 默认目标可预先陈述且大体正当，目标本身的价值不进入评价视野。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节立论其六、第四节行为目标格式表、F2目标框架、Gronlund 1970多处佐证）／V2 ✓（可外推到培训大纲、OKR、项目验收等书中未明说场景）／V3 ✓（"目标源自课程而非测试便利""既不空泛也不碎片"为反直觉判断）
-- **来源文件**：诺曼·爱德华·格朗兰德《教育测量与评价》.md
+- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
+- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
 - **蒸馏时间**：2026-12-18
