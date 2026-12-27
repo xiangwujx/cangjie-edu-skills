@@ -18,9 +18,9 @@
 ## 旧版候选
 
 - context-first-design
-- learning-target-alignment
+- deep-learning-target
 - design-based-iteration
-- evidence-appraisal
+- evidence-weighting
 - learning-design-loop
 - preconception-diagnosis
 - scaffolding-gradient
