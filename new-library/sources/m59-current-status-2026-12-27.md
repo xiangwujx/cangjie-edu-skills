@@ -687,3 +687,12 @@ Wiley Instructor Companion Site列出第1—22章和每章的“Syllabus and Out
 **本轮没有取得新增原著正文。**章节覆盖状态不变：第1章完整摘录；第2章仅p.39、p.50间断片段；第3–22章仍未取得连续正文。15项候选仍全部draft，不得final或替换旧生产Skill。
 
 原著来源审计档案本轮提交：b505a74a992b30780e0f2519cc8b5c7141d3ffed。
+
+
+## 54. Open Library / Internet Archive路径排查（2026-12-27）
+
+按ISBN检索到Open Library对应书目记录OL25376493M，但当前公开记录只提供书目元数据，没有显示可借阅电子版或BookReader正文入口。Open Library官方借阅说明明确，只有实际存在可借数字版本的条目才可借阅；不能把普通书目记录当成全文来源。
+
+本轮未取得原著正文，章节覆盖状态不变。OverDrive/Libby仍是目前确认存在该ISBN电子书记录的合法借阅检索路径，但具体馆藏和借阅权限尚未确认。详细记录见原著来源审计4BT。
+
+原著来源审计本轮提交：868a13e2cc18e35e9dc33b9e21222ae46ac8299c。
