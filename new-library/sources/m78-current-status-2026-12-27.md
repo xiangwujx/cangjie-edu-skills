@@ -11,7 +11,7 @@ Nel Noddings, *Starting at Home: Caring and Social Policy*, University of Califo
 3. 读取旧版七项m78 Skill全文，检查其原著归属、分析者模型、迁移边界、执行步骤和职责交接。
 4. 将concept-rebuttal从书籍专属候选降为全库共享工具。
 5. 确认六项书籍专属核心候选具有不同的主问题：关怀关系、需要定义权、制度条件、论证起点、处所归属、关系性自我。
-6. 根据第2、6、9、10、11、14章目录及出版社简介，新增六项待正文核验候选；不预设最终数量，不把章节标题直接写成方法流程。
+6. 根据第2、6、9、10、11、14章目录及出版社简介，扩展候选；其中伤害比例审查和教育课程审查已各自建立摘要级候选Skill，其余候选继续待正文核验。
 7. 建立候选扩展图和Skill职责交接合同，明确合并/拆分规则。
 
 ## 原著文本范围
@@ -22,14 +22,16 @@ source_coverage：bibliographic_and_partial_toc。
 
 ## 当前结构
 
+- 六项核心Skill：caring-relation、needs-distinction、home-conditions-audit、inversion-method、place-lens、relational-self。
+- 两项摘要级候选Skill：harm-care-proportionality、education-for-care-and-life；执行步骤是本库操作化，作者主张由出版社简介/目录支持，未读取相应章节正文。
 - 六项书籍专属核心候选：caring-relation、needs-distinction、home-conditions-audit、inversion-method、place-lens、relational-self。
 - 一项全库共享工具：concept-rebuttal，不计入m78专属Skill数量。
-- 六项新增候选待正文核验：harm-care-proportionality、embodied-care-context、acceptability-and-inclusion、learning-to-care-development、caring-policy-development、education-for-care-and-life。
+- 四项新增候选待正文核验：embodied-care-context、acceptability-and-inclusion、learning-to-care-development、caring-policy-development。
 - attentive-love-practice暂并入caring-relation；homelessness-response暂并入place-lens。
 
 ## 下一步
 
-1. 继续复核六项核心Skill，按统一R/I/A1/A2/E/B结构补齐输入、适用条件、产出、停止条件和职责交接。
-2. 对六项新增候选检查独立决策功能；若无法取得正文，保留为候选，不虚构作者方法。
+1. 六项核心Skill和两项摘要级候选Skill已建立统一结构，进入交叉验收。
+2. 对四项待核验候选检查独立决策功能；若无法取得正文，保留为候选，不虚构作者方法。
 3. 完成核心Skill交叉审查与内部逻辑验收。
 4. 仅按internal_coherence_only验收；不得宣称完成原著内容级蒸馏。
