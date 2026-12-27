@@ -107,3 +107,17 @@ Frick等人2010年的TALQ（Teaching and Learning Quality）是外部学生课�
 - `sources/m59-provisional-claim-evidence-matrix.md`：15项候选及章节缺口的阶段性证据矩阵。
 - `sources/m59-candidate-quality-audit-2026-12-27.md`：15项候选的职责边界、重复性、质量与修订记录。
 - `README.md`：新库总进度和单本完成标准。
+
+
+## 9. 本轮新增审计记录：功能原型与评价修订
+
+
+Wiley Instructor Companion Site确认各章配有“Syllabus and Outlines of Heuristic Procedures”，但第12章资源入口跳转至教师登录/密码保护页面，无法读取配套程序；因此不能算作目标书正文证据。
+
+另取得Cook (2019)博士论文开放全文，作为Merrill Pebble模型的应用案例。该论文把功能原型形成、结构/指导/教练增强、导航与界面最终化、形成性评价和修订分开描述。论文引用Merrill (2013)，故仅作为二手检索线索，不计入2012年目标书A级证据，不把案例作者的具体做法写成Merrill原著方法。
+
+本轮审计进一步明确：
+- 第12章：功能原型形成；
+- 第17章：原型最终化（导航、界面、补充材料等可能涉及）；
+- 第18章：评价设计、形成性数据收集和修订。
+三者之间存在设计顺序关系，但独立Skill边界尚未定，必须待目标书正文核验。当前15项候选中没有一项可以声称完整覆盖这三个程序。
