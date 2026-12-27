@@ -1,7 +1,7 @@
 ---
 name: cangjie-m110-whole-game-design
 description: |
-  当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；不适用于要素必须先行打底的零基础阶段。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
+  当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；学习者缺少必要要素时，可设计初级版完整任务并提供脚手架，不必把“全局游戏”推迟到所有要素学完之后。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
 source_book: Primary source: David N. Perkins, Making Learning Whole: How Seven Principles of Teaching Can Transform Education (Jossey-Bass, 2009 first edition, ISBN 9780470384527, 252 pp.; 2010 paperback ISBN 9780470633717 is a later format, not a different conceptual source). This Skill is a cross-book companion within the m110 set; the “whole game” principle belongs to Making Learning Whole 2009, not Future Wise 2014.
 source_chapter: Making Learning Whole Chapter 1 “Play the Whole Game” (pp.25–52), with the introduction “A Whole New Ball Game” (pp.1–24) as context. The three design criteria (real goal, visible process, improvable result) are distiller operationalizations, not an author-listed three-part test.
 tags: [whole-game, elementitis, whole-task, threshold-experience, authentic-task]
@@ -22,7 +22,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 珀金斯诊断出教育低效的两大病灶：要素病（elementitis）——只学孤立的音阶、单词、公式，不见全局游戏，学生疲惫而不明所以；理解病（aboutitis）——貌似懂了"关于"某事的知识，却无法在真实情境中操作。处方是全局游戏：先见森林，再见树木，先玩简化版的完整游戏，再拆解要素精进。
 
-好的全局游戏有三个特征：真实的目标、可见的过程、可改进的结果——写一封真正能寄出的信、做一次真正的小型调查、解一道真正的预算问题。它让学习有意义（知其所学为何）、让难点自然显形（哪一环卡住了）、让迁移有锚点（完整任务跨情境）。
+本Skill把全局游戏的设计要求归纳为三个检查维度：真实目标、可见过程、可改进结果。这是蒸馏者的操作化清单，不是珀金斯原著明列的固定三项标准。例子包括写一封真正能寄出的信、做一次小型调查、解决真实预算问题。完整任务让学习者看见所学为何、难点在哪里，并为迁移提供情境锚点。
 
 作者强调要素学习与全局游戏不是对立而是时序：他反对的是要素先行到底、全局永不到来，而非反对刻意练习（第三原则恰恰是解析难点再刻意练习）。设计的关键是门槛体验（刚刚够得着的挑战）与持续运转（游戏能玩下去）——太难则挫败，太易则无聊。
 
@@ -89,7 +89,7 @@ related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal
 
 ### 不要在以下情况使用此 skill
 
-- 零基础且必须要素先行打底的阶段——完全无要素储备时全局游戏可能挫败。
+- 学习者缺少必要先备知识时，不要直接给高复杂度的完整任务；先提供初级版全局任务、关键示范和必要要素支架。
 - 只需机械记忆的碎片任务。
 - 时间极短、只需掌握单一操作的场合。
 
