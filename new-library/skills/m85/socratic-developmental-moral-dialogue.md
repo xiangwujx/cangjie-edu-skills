@@ -4,7 +4,9 @@ source_book: Lawrence Kohlberg, The Philosophy of Moral Development: Moral Stage
 source_chapter: Chapter 2, Education for Justice: A Modern Statement of the Socratic View, pp. 29–48
 related_earlier_text: "Education for Justice: A Modern Statement of the Platonic View", in Moral Education: Five Lectures (1970), pp. 56–83
 status: provisional_source_limited
-acceptance_scope: internal_design_review_only
+internal_review: passed
+acceptance_scope: internal_coherence_only
+claim_status: author_summary_or_partial_source_plus_operational_extension
 source_coverage: author_preface_summary_plus_partial_secondary_citations
 ---
 
