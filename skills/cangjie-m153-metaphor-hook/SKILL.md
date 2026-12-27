@@ -5,7 +5,7 @@ description: |
 source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)*）
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第11章「More Memory Tips」（pp. 168–182，比喻、类比等记忆策略为主要出处）；第14章「Developing the Mind’s Eye through Equation Poems」（pp. 201–212，作为数学表象与方程诗的辅助材料，不作为比喻方法的主要出处）。
-tags: [metaphor, analogy, feynman-technique, understanding, explanation]
+tags: [metaphor, analogy, explanatory-analogy, understanding, explanation]
 related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-chunking, cangjie-m153-dual-mode-switch, cangjie-m153-memory-palace]
 ---
 
