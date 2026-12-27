@@ -19,10 +19,12 @@ related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangji
 ## R — 理论来源与职责
 
 六类人生愿望框架来自Kasser与Ryan关于内在/外在人生目标的研究，不是Deci与Flaste 1995年著作独创的六项清单。常见区分为：
-- 内在目标：自我接纳、亲密关系/归属、社区贡献；
-- 外在目标：财务成功、名望/社会认可、外貌形象。
+- 内在目标：自我接纳、亲密关系/归属、社区感/贡献、身体健康；
+- 外在目标：财务成功、社会认可/名望、外貌形象。
 
-相关原始研究包括Kasser与Ryan（1993）关于财务成功作为核心人生愿望的研究，以及Kasser与Ryan（1996）对内在和外在目标相关结果的进一步研究。
+注意：Kasser与Ryan（1996）的研究摘要明确包含四类内在目标内容和三类外在目标内容，共七个内容维度。不要将其压缩成固定的“六种愿望”清单。
+
+相关原始研究包括：Kasser, T., & Ryan, R. M. (1993). A dark side of the American dream: Correlates of financial success as a central life aspiration. *Journal of Personality and Social Psychology, 65*(2), 410–422. https://doi.org/10.1037/0022-3514.65.2.410；Kasser, T., & Ryan, R. M. (1996). Further examining the American dream: Differential correlates of intrinsic and extrinsic goals. *Personality and Social Psychology Bulletin, 22*(3), 280–287. https://doi.org/10.1177/0146167296223006。
 
 ## I — 方法论原则
 
