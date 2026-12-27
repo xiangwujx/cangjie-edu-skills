@@ -64,7 +64,7 @@ related_skills: [cangjie-m85-ought-from-is, cangjie-m85-reversibility-test, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m85-ought-from-is` 的区别：本 skill 是四视角的完整审计，从是到应该只查"实然—应然"一道跨越。
+- 与 `cangjie-m85-ought-from-is` 的区别：本 Skill 并列四种外部理论资源；从是到应该 Skill 专门审查"实然—应然"之间的推论。
 - 与 `cangjie-m85-reversibility-test` 的区别：可逆性检验聚焦正义判断的可逆性；本 Skill 则并列四种不同理论资源。
 
 ---
