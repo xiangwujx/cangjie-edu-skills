@@ -52,3 +52,16 @@ source_coverage：author_preface_summary_plus_bibliographic_and_secondary_eviden
 - 1981年卷集完整目录PDF：https://external.dandelon.com/download/attachments/dandelon/ids/CH00115EF8E43B4A75057C12580730041503E.pdf
 - Kohlberg 1984年卷二作者自述及第十章回顾：https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html
 
+
+
+## 1973年相关先行文本的新发现
+
+本轮核对Kohlberg 1984年卷末本人著作目录，发现其1973年书章“**Moral Psychology and the Study of Tragedy**”，收入Stanley Weintraub与Philip Young编 *Directions in Literary Criticism: Contemporary Approaches to Literature*（University Park: Pennsylvania State University Press, 1973）。这为第10章“*Moral Development and the Theory of Tragedy*”提供了一个可追踪的1973年相关先行文本，修正此前“尚未发现1973年独立正式出版文本”的表述。
+
+但两个题名不同，目前未取得该1973年书章连续正文，也未逐页比对其与1981年第10章的关系。因此只能确认存在同主题、同作者、同年份的正式出版文本，不能断言1981章是其逐字重印、修订版或完全相同文本。下一步原文核验应优先定位1973年书章，而非继续泛搜一个尚未证实的“未出版讲稿”。
+
+书目证据：Kohlberg 1984年卷末“Bibliography of Writings by Lawrence Kohlberg”列出该文；该书章收录文集的出版信息由Penn State University Press相关书目记录及图书馆目录佐证。当前仍未取得页码和连续正文。
+
+来源入口：
+- Kohlberg 1984年卷二作者书目：https://pdfcoffee.com/essays-on-moral-development-volume-ii-the-psychology-of-moral-development-the-nature-and-validity-of-moral-stages-1984-by-lawrence-kohlberg-pdf-free.html
+- 1973年文集书目记录：https://research.hrc.utexas.edu/JamesJoyceChecklist/browse_results.cfm?author=127643 （仅为同一文集出版信息的旁证，非Kohlberg篇目本身）
