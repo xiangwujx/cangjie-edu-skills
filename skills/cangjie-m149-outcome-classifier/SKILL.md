@@ -2,15 +2,18 @@
 name: cangjie-m149-outcome-classifier
 description: |
   当你面对一堆教学内容/培训目标，想判断"学生到底要学到什么类型的东西"、并据此决定用什么教法时使用。语言信号：「这一课到底要教什么」「为什么同一套讲法有的管用有的不管用」「语文就是讲读、数学就是解题吗」「目标写成理解掌握行不行」。适用于课程单元目标体检、培训需求分析、写可测量的教学目标；不适用于只按学科/章节罗列知识点，也不把"学科名"当"结果类型"。英文触发：learning outcomes taxonomy / types of learning / classify learning tasks / Gagné five outcomes.
-source_book: 《学习的条件》 罗伯特·米尔斯·加涅
-source_chapter: 二.总纲（一）全书核心立论表3论点二；三.认知迁移建构模型一"结果分类器"；表4"五类学习结果、层级位置与条件要点"；四.解析本书方法论（一）分类法
+source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
+source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
+source_chapter: 原著主题锚点：五类学习结果（言语信息、智力技能、认知策略、态度、动作技能）及其教学条件。解析材料锚点：第二节总纲、第三节结果分类器与表4；具体原著页码待逐页复核。
 tags: [taxonomy, learning-outcomes, objective-design, diagnosis, classification]
 related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix, cangjie-m149-transfer-test]
 ---
 
 # 结果分类器：先判"学的是哪类结果"，再谈怎么教
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与引文规则：**本轮目标为加涅1985年第四版 *The Conditions of Learning and Theory of Instruction*，中文本为1999年《学习的条件和教学论》。本卡引号中的中文句子均为概括、转述或解析者建模，不能当作加涅逐字引文。原著观点、解析文本内部编号及蒸馏者构造的工具必须区分；不得把解析文本中的“三.模型”“表X”“第四节”等编号写成原著章节。
 
 > 「不以学科内容分类，而以'所需能力的性质'分类；先定判别问句——'这是知道、会做、会学、愿做，还是会动'……类别一错，后面全错。」【转述·推断】
 
@@ -28,7 +31,9 @@ related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与案例化演示 (Past Application)
+
+> **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。未能核实来源的案例不得写成原著实证案例。
 
 ### 案例 1：表4的五类结果条件要点（表4）
 - **问题**：面对一个单元的多个目标，如何判断各需什么条件？
@@ -91,12 +96,12 @@ related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix,
 - 只想按学科/章节罗列知识点、不涉及能力诊断的场合。
 - 目标完全未知、还没有任何教学意图的早期 brainstorm。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把"学科"当"结果类型"（语文全归言语信息）——典型误用，分类错则条件全错。
 - 混淆"学习结果 vs 学习过程 vs 教学方法"，把九事件误当学习机制。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 真实单元多为混合结果，五类边界模糊，教材多回避"混合结果"的目标写法与评价规则。
 - 分类依据"能力性质"，对态度、认知策略这类难测结果的判别仍依赖教师经验。
@@ -115,6 +120,8 @@ related_skills: [cangjie-m149-learning-hierarchy, cangjie-m149-condition-matrix,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（二.总纲表3论点二、三.模型一结果分类器、表4五类结果、四.分类法多处佐证）／V2 ✓（可外推到培训需求分析、写可测目标等书中未明说场景）／V3 ✓（"按能力性质而非学科分类""类别一错后面全错"为反直觉判断）
-- **来源文件**：罗伯特·米尔斯·加涅《学习的条件》LY.md
+- **验收状态**：V1 部分核对（已核对1985年第四版书目信息及可查原著章节/目录依据；尚未取得可逐页复核的完整原著正文或LY.md，除已明确核对的内容外，具体页码与段落待核）；V2 未独立测试（尚无真实教学任务输入、执行记录、学习者表现及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **原著底本**：Robert M. Gagné, *The Conditions of Learning and Theory of Instruction*, 4th ed., Holt, Rinehart and Winston, 1985.
+- **中文版本**：加涅《学习的条件和教学论》，华东师范大学出版社，1999，皮连生等译。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；原著页码及具体段落不得依据解析文本内部编号补造。
 - **蒸馏时间**：2026-12-18
