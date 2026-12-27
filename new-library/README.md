@@ -455,3 +455,19 @@ Louis E. Raths, Merrill Harmin, Sidney B. Simon, *Values and Teaching: Working w
 - 交叉审计：sources/m114-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m114-current-status-2026-12-27.md
 - 阶段验收：sources/m114-final-acceptance-2026-12-27.md
+
+
+## m115《学会学习》
+
+齋藤孝，『ドラッカーから村上春樹まで 偉人たちのブレイクスルー勉強術』（2010日语原著）。
+
+- 新库Skill：skills/m115/（7项）。
+- 来源状态：出版社书目、简介和试读入口已核；试读为图片，未取得连续可检索日文正文。
+- 旧版七项全部重写；学习适配不固化为人格类型；人物案例细节待原文核验；输出循环和需求核验标记为本库综合。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m115-saito-breakthrough-study-source-audit-2026-12-27.md
+- 旧候选审计：sources/m115-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m115-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m115-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m115-current-status-2026-12-27.md
+- 阶段验收：sources/m115-final-acceptance-2026-12-27.md
