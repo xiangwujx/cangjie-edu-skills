@@ -480,3 +480,15 @@ Merrill 2002年作者原文已明确区分理论共同性与实证支持：该�
 **第6章缺漏风险：**2012年iBook第2章概念图显示“Instructional Strategies → Problem Solving Strategies → Problem-Centered Strategy”，并将同伴互动、结构框架、多媒体实施连接到问题解决策略。此为概念导航证据，不能证明第6章具体方法。现有15项候选覆盖相邻的整体任务、任务递进、成分教学、结构、同伴互动和媒体模块，但无法确认它们是否覆盖第6章独立的问题解决策略方法。
 
 **审计结论：**第5章不新增候选，先补强现有任务—成分教学序列Skill；第6章登记为“可能缺漏，证据不足”，不新增Skill。取得第6章正文前不得作最终覆盖判断。
+
+
+
+## 三十五、第6章可能存在独立的“问题解决事件分析”方法
+
+Google Books目标书内容索引显示“Prescribed Instructional Events for Whole Problem Application”“Coached Problem Application Using Structural Framework”“Doid”“Doex”“Problem-Solving Event”等词项。该信息只能证明这些词项出现在目标书的内容索引，不能代替第6章正文。
+
+Cook 2019博士论文提供了一个基于Merrill 2013修订版的领域实例：将问题分析为结果、条件、步骤，再为条件识别、步骤执行和整体问题应用安排Doid/Doex事件。该论文明确引用Merrill 2013，故仅作交叉核验和待查线索。
+
+**职责缺口初判：**现有成分分析Skill的核心对象是整体任务的共同步骤、产物、属性、子步骤及五类成分学习结果；一般应用Skill负责Do练习、反馈和教练渐退。两者目前没有明确覆盖“结果—条件—步骤”的问题解决事件结构及整题Doid/Doex事件编排。该方法可能构成独立方法单元，也可能是现有Skill需要补充的子流程。
+
+**处置：**暂不新增Skill、不修改15项数量。必须取得2012年第6章正文，确认Doid/Doex定义、事件结构、操作顺序、适用条件和与成分分析的关系后，再决定拆分或合并。
