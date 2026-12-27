@@ -46,3 +46,15 @@
 ## 文本学补充
 
 第1–4章的1930年“Tool and Symbol”源稿不能简单视为已确认的维果茨基单独俄文原稿。Yasnitsky研究指出可能存在Vygotsky与Luria共同稿、英文打字稿、多人翻译及1984年俄文回译等问题。凡基于第1–4章的Skill均须标注source_authorship_uncertain；不能仅凭1984年俄文版声称已核原文。
+
+## 最终Skill重建结果
+
+- internalization-two-stage：重建并以《高等心理机能发展史》俄文原文为据。
+- mediation-boundary-guard：符号/工具功能边界并入sign-mediated-self-regulation。
+- mediation-triangle：降为共享分析图式，不归为作者原始模型。
+- steelman-pairing-critique：降为共享论证工具。
+- symbol-ladder-design：并入written-language-prehistory。
+- unit-double-stimulation：重建为double-stimulation-method。
+- zpd-calibration：重建为zpd-developmental-assessment。
+
+另新增play-development-analysis与written-language-prehistory。最终六项Skill均有可追溯俄文来源。
