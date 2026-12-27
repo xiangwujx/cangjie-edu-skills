@@ -35,9 +35,10 @@ source_coverage：partial_text（1949年原版正文约p.1–174；不是全书�
 
 后3项需取得相应正文后再决定，不凭目录建立Skill。
 
-## 下一步
+## 验收结论
 
-1. 以1949原文重建前七项中有独立功能的Skill。
-2. 对第3章均势/场理论和第6章学习能力发展评估是否新增独立Skill。
-3. 对第8章之后未读章节保持待核，不假装全文审计。
-4. 完成交叉审计与内部逻辑验收。
+m88已完成已读原文范围内的内部逻辑验收：8项Skill accepted。旧七项中6项重建，falsifiability-audit降为共享工具；新增field-equipotentiality-analysis和learning-capacity-development。第8章后半及第9–11章未读，保持待核。
+
+source_coverage：partial_text（约p.1–174）。
+验收范围：internal_coherence_only。
+最终报告：m88-final-acceptance-2026-12-27.md。
