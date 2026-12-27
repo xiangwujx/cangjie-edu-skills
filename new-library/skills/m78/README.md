@@ -24,13 +24,14 @@
 
 ## 新增候选（待正文证据确认）
 
-- harm-care-proportionality：纠正措施的伤害比较与比例审查（第2、13章）。
 - embodied-care-context：身体处境与照护脆弱性分析（第6章）。
 - acceptability-and-inclusion：社会接纳与排斥机制分析（第9章）。
 - learning-to-care-development：关怀能力的学习与发展（第10章）。
 - caring-policy-development：关怀伦理转为公共政策的推理（第11章；可能并入inversion-method）。
-- education-for-care-and-life：教育如何准备家庭、职业和公民生活（第14章）。
 - attentive-love-practice暂并入caring-relation；homelessness-response暂并入place-lens，若正文证明具有独立决策功能再拆分。
+
+- harm-care-proportionality：纠正措施的伤害比例审查（出版社简介支持核心主张；正文未读）。
+- education-for-care-and-life：面向关怀与生活的教育课程审查（出版社简介及目录支持主题；正文未读）。
 
 ## 当前文件
 
@@ -52,4 +53,11 @@ Skill数量由独立决策功能决定，不设七项上限。若候选具有独
 5. `place-lens.md` — 家、处所与归属分析
 6. `relational-self.md` — 关系性自我分析
 
-六项均采用统一R/I/A1/A2/E/B结构，并写明来源限制、输入问题、执行产出、停止边界和职责交接。当前是内部标准化候选，尚未取得原著连续正文，不能标记为原著内容级验收。
+六项核心Skill均采用统一R/I/A1/A2/E/B结构；另两项摘要级候选Skill明确标注来源范围，并写明来源限制、输入问题、执行产出、停止边界和职责交接。当前是内部标准化候选，尚未取得原著连续正文，不能标记为原著内容级验收。
+
+## 新增的两项摘要级候选Skill
+
+7. `harm-care-proportionality.md` — 纠正措施的伤害比例审查
+8. `education-for-care-and-life.md` — 面向关怀与生活的教育课程审查
+
+两项有出版社简介/目录层面的主张支持，执行步骤属于本库操作化；不宣称已读取相应章节正文。
