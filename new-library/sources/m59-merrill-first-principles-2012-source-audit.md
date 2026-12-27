@@ -463,3 +463,57 @@ Selected pages/Contents中出现下列具体标题或词项：
 - 2009年章节原始PDF：<https://mdavidmerrill.wordpress.com/wp-content/uploads/2019/07/firstprinciplesreigeluthcarr-1.pdf>
 
 以上是作者2009年独立章节，不是2012年目标书正文；可用于交叉核验理论发展，不可替代2012年全书。
+
+
+## 4R. 误命中来源排除：SciSpace所谓“2012 Open Access Book”
+
+本轮检索发现SciSpace将一份题为 *First Principles of Instruction* 的PDF标记为“Open Access Book”，年份标为2012，容易误认为是本次目标书全文。已点击并读取其PDF首页、页眉与正文页脚，确认它实际是Merrill发表于 *Educational Technology Research and Development*, Vol. 50, No. 3 (2002), pp.43–59的论文 *First Principles of Instruction*，共17页；其摘要和五项原则与2002年论文完全对应。SciSpace页面的“Open Access Book”分类及2012日期属于元数据误标，不能用作2012年Pfeiffer图书的正文来源。
+
+复核证据：
+- PDF首页标明作者M. David Merrill，正文页眉为“ETR&D, Vol. 50, No. 3, 2002”，页脚印刷页码43–59。
+- 该论文提出五项首要教学原则及四个教学阶段，是2012年图书的理论前史之一，但不是2012年图书本身。
+- 因此，不得将该17页PDF记作已取得2012年全书，也不得据此把2012年章节覆盖率上调。
+
+可复核入口：<https://scispace.com/pdf/first-principles-of-instruction-55wbugvwji.pdf>
+
+## 4S. 2012年版完整目录与章节覆盖矩阵（书商目录交叉核验）
+
+本轮从Wiley官方产品页及独立书商目录交叉取得22章完整目录和印刷起始页。Wiley官方目录为首要书目信息，独立书商仅用于交叉核对页码。章节如下：
+
+| 部分 | 章 | 章节标题 | 印刷起始页 | 当前候选映射/缺口 |
+|---|---:|---|---:|---|
+| I 识别E3教学 | 1 | What Are the Problems with Instruction? | 5 | 已取得完整公开摘录；候选已据此修订 |
+| I | 2 | First Principles of Instruction | 19 | 仅取得p.39、p.50作者提供间断片段；待取得连续正文 |
+| I | 3 | Instructional Content | 47 | component-knowledge-skill-analysis部分覆盖；内容类型分类/内容结构规则待正文核验 |
+| I | 4 | Instructional Interaction | 69 | tell-show-ask-do部分覆盖；互动事件分类及组合程序待正文核验 |
+| I | 5 | Instructional Strategies | 87 | E3课程诊断、教学策略层级部分覆盖；策略选择/组合规则待正文核验 |
+| I | 6 | Instructional Strategies for Problem Solving | 121 | 整体任务、任务递进和问题中心序列部分覆盖；问题解决策略结构待正文核验 |
+| I | 7 | Problem-Centered Instructional Strategy | 149 | problem-centered-whole-task-design及component-in-context-sequence部分覆盖 |
+| I | 8 | Enhancing Instructional Strategies with Structural Frameworks and Learner Interaction | 171 | structural-framework-design及structured-peer-interaction部分覆盖；两项仍需本章正文核验 |
+| I | 9 | Multimedia Implementation of Instructional Strategies | 191 | multimedia-instructional-fit部分覆盖 |
+| I | 10 | Critiquing Instructional Strategies in Existing Instruction | 219 | e3-course-critique-audit部分覆盖；正式检查表与评分规则待正文核验 |
+| II 设计E3教学 | 11 | A Pebble-in-the-Pond Model for Instructional Design | 249 | pebble-in-pond-content-first-design部分覆盖 |
+| II | 12 | Designing Functional Prototypes | 273 | 当前15项中未见独立完整的功能原型设计程序，列为高优先级缺口 |
+| II | 13 | Design a Problem Prototype | 299 | problem-centered-whole-task-design部分覆盖；原型产物规范和检验方法待正文核验 |
+| II | 14 | Design a Problem Progression | 315 | task-progression-complexity-design部分覆盖 |
+| II | 15 | Design Strategies for Component Skills | 325 | component-knowledge-skill-analysis、demonstration-outcome-alignment及application-feedback-coaching-fade部分覆盖 |
+| II | 16 | Design Structural Framework and Peer-interaction Strategy Enhancements | 339 | structural-framework-design及structured-peer-interaction部分覆盖 |
+| II | 17 | Finalize the Functional Prototype | 353 | 当前15项中未见独立完整的原型整合、最终化和交付检查程序，列为高优先级缺口 |
+| II | 18 | Design Assessment and Evaluation | 369 | complex-task-performance-scaling-assessment及E3审查部分覆盖；测评蓝图、效度/评价程序待正文核验 |
+| II | 19 | The Pebble-in-the-Pond Instructional Design Checklist | 381 | pebble模型与E3审查部分覆盖；正式清单条目和使用程序待正文核验 |
+| III 支持与研究 | 20 | Indirect Support for First Principles of Instruction | 395 | 理论/模型间接支持的证据综合，不预设为独立操作Skill |
+| III | 21 | Direct Research Support for First Principles of Instruction | 417 | 直接研究证据综合，不预设为独立操作Skill；需核查研究设计、结果和作者结论 |
+| III | 22 | First Principles of Instruction and the Future | 437 | 未来研究议程与理论边界，不预设为独立操作Skill |
+
+### 当前覆盖判断
+
+1. 目录覆盖已完整：22章标题及起始页已核验；这不等于正文覆盖。
+2. 现有15项与多个章节有明确主题对应，但大部分仅由Merrill 2002、2007、2009年其他原始文本建立，或由目录标题推测其映射，不能据此标记2012年章节已审。
+3. 目前最明显的候选缺口是第12章“Designing Functional Prototypes”和第17章“Finalize the Functional Prototype”；第18章“Design Assessment and Evaluation”也可能超出现有单一评分Skill的范围。
+4. 第3–6章仍须从正文确认：内容类型与内容表示、互动事件、教学策略的分类/选择、问题解决策略的设计是否各自形成可独立执行的方法单元。
+5. 第20–22章主要承担理论证据和未来研究讨论，需判断是否应转化为“证据审查/理论边界”类Skill；不得为了章节一章一Skill而强行蒸馏。
+6. 当前15项数量仅是候选工作稿数量，不能视为全书方法单元的最终数量。
+
+目录来源：
+- Wiley官方产品页：<https://www.wiley.com/en-gb/shop/general-introductory-business-management/first-principles-of-instruction-p-9780470900406>
+- 独立书商目录交叉核对：<https://www.kriso.ee/first-principles-instruction-db-9780470900406.html>
