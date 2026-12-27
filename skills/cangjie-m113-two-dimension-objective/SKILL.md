@@ -2,8 +2,8 @@
 name: cangjie-m113-two-dimension-objective
 description: |
   当你写出的课程/培训目标含糊空泛（如"理解""掌握""培养素养"），无法据以检验是否达成时使用。语言信号：「目标怎么写」「怎么算达成」「理解到底算不算目标」「目标太虚了」。适用于课程目标表述、教学目标撰写、KPI/学习成果定义、评估标准设计；不适用于目标内容尚未筛选确定，或只需定性描述的场合。英文触发：behavioral objectives / two-dimension objective / observable behavior / behavioral objective taxonomy.
-source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; later editions include a 2013 foreword by Peter S. Hlebowitsh); Chinese bilingual edition《课程与教学的基本原理》，罗康、张阅译，中国轻工业出版社2014年，ISBN 9787501994564
-source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·二维目标表述；关键核心概念·二维目标表
+source_book: Ralph W. Tyler, Basic Principles of Curriculum and Instruction (University of Chicago Press, 1949; originally circulated as Syllabus for Education 360, 128 pp.). The 2013 University of Chicago Press reprint adds a foreword by Peter S. Hlebowitsh (ISBN 9780226086507 / 9780226086644). The 2014 Chinese bilingual edition《课程与教学的基本原理》（ISBN 9787501994564）contains the five-chapter structure and an English text section; its exact copyright-page base printing has not been independently inspected. Page numbers are omitted here because 1949, 2013, and bilingual reprint pagination differs.
+source_chapter: 1949 original, Chapter 1 “What Educational Purposes Should the School Seek to Attain?”—especially “Stating Objectives in a Form to Be Helpful in Selecting Learning Experiences and in Guiding Teaching.” Tyler discusses the behavioral and content aspects of objectives; the two-dimensional matrix in this Skill is a distiller visualization, not a separately titled Tyler model.
 tags: [objectives, behavioral, two-dimension, measurable, assessment]
 related_skills: [cangjie-m113-double-filter, cangjie-m113-evaluation-as-contrast, cangjie-m113-objective-three-sources]
 ---
