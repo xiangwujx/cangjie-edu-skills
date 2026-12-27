@@ -4,7 +4,7 @@ description: |
   当你评估一个"课堂改革/教育方案"，想识别它的盲区——谁的利益被再生产、学生是否抵抗、秩序如何被互动构成、学科内容是否被忽略——时使用。语言信号：「这个改革方案靠谱吗」「改革盲区」「是不是在再生产不平等」「学生真的买账吗」。适用于改革方案批判、政策评估、教育研究批判阅读；不适用于只需执行落地或纯技术性评审的场景。英文触发：critical lens / hidden curriculum politics / resistance / reform critique / educational critique.
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, revised edition, Teachers College Press, 1990, ISBN 9780807730348; original first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
-source_chapter: 7.理性批判反思（具名对手四人）；8.应用⑤批判使用；7.学术争议谱系；7.纠偏误读
+source_chapter: 原著锚点：第5章「The Need for New Perspectives」。阿普尔、威利斯、梅汉、斯蒂格勒等人的批评与补充属于后续学术回应，不是杰克逊原著中的四个批判步骤。
 tags: [critical-lens, reform-critique, resistance, political-analysis, hidden-curriculum]
 related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-attention-lens, cangjie-m156-three-feature-scan, cangjie-m156-classroom-observation-five-steps]
 ---
@@ -23,9 +23,9 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 ## I — 方法论骨架 (Interpretation)
 
-四批判透镜来自本书引发的四路修正，每一路都是一把批判刀：①**政治化**（阿普尔）——表扬与权力的分配再生产阶级关系，中性描述本身是意识形态；②**抵抗**（威利斯）——学生并非只会适应，也会以反讽、风格创造性抵抗；③**互动**（梅汉）——秩序不是背景而是每一分钟被重新协商的成就；④**学科**（TIMSS/斯蒂格勒）——课堂生活忽略学科文化差异，任何学科的课堂被描述成同一套人群-表扬-权力。
+四批判透镜是本Skill将杰克逊之后的几路学术回应整理成的评析工具，并非原著提出的四步框架：①**政治化**（阿普尔）——表扬与权力的分配再生产阶级关系，中性描述本身是意识形态；②**抵抗**（威利斯）——学生并非只会适应，也会以反讽、风格创造性抵抗；③**互动**（梅汉）——秩序不是背景而是每一分钟被重新协商的成就；④**学科**（TIMSS/斯蒂格勒）——课堂生活忽略学科文化差异，任何学科的课堂被描述成同一套人群-表扬-权力。
 
-它对抗的是"改革方案自带正确性、只需执行"的思维，也对抗对本书的两种误读——把隐性课程当中性无涉，或把"适应"当作唯一的学生反应。作者的遗产恰在于它开放了这些批判空间。
+它对抗的是“改革方案自带正确性、只需执行”的思维，也用于补充杰克逊原著的分析边界。阿普尔、威利斯、梅汉、斯蒂格勒等人的理论贡献各有来源与论证，不能统称为杰克逊本人提出的批判。
 
 可迁移性：评估任何课堂/组织改革时，用四把刀检查盲区。边界：四批判是"发现问题"的工具，不直接给出替代方案；且需避免过度政治化滑向阴谋论——阿普尔与杰克逊之间的"分析空间"才是关键。
 
