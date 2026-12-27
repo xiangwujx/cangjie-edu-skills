@@ -405,3 +405,20 @@ David Bessis, *Mathematica : une aventure au cœur de nous-mêmes*（2022法语�
 - 交叉审计：sources/m111-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m111-current-status-2026-12-27.md
 - 阶段验收：sources/m111-final-acceptance-2026-12-27.md
+
+
+## m112《P.E.T.父母效能训练》
+
+Thomas Gordon, *Parent Effectiveness Training: The Proven Program for Raising Responsible Children*（2000年英语修订版）。
+
+- 新库Skill：skills/m112/（10项）。
+- 版本判定：用户所用2015年中文版本版权信息指向2000年修订版；1970年初版、2019年更新版分开处理。
+- 来源状态：2000年版目录、书目和部分文本可得；GTI官方资料核验核心模型；未取得完整英语正文。
+- 旧版七项全部重写，新增环境调整、父母自我调整和权力审查。
+- 当前验收仅限可得材料范围，不宣称全文原著核验完成。
+- 来源审计：sources/m112-pet-2000-source-audit-2026-12-27.md
+- 旧候选审计：sources/m112-legacy-candidate-audit-2026-12-27.md
+- 主张—证据矩阵：sources/m112-claim-evidence-matrix-2026-12-27.md
+- 交叉审计：sources/m112-core-skill-cross-audit-2026-12-27.md
+- 当前状态：sources/m112-current-status-2026-12-27.md
+- 阶段验收：sources/m112-final-acceptance-2026-12-27.md
