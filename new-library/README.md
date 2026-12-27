@@ -780,3 +780,14 @@ Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abg
 - 核心校正：区分Regierung、Unterricht、Zucht；保留原著四环节Klarheit、Association、System、Methode；不混淆后来的五段教学法；历史性宗教、权威和惩罚观点明确设置现代伦理边界。
 - 10项Skill均通过六段结构、quality_checks、related_skills及职责边界检查。
 - 结项记录：sources/m137-final-acceptance-2026-12-28.md
+
+
+## m138《认知负荷理论》
+
+John Sweller、Paul Ayres、Slava Kalyuga, *Cognitive Load Theory*（Springer，2011年第一版，274页，DOI 10.1007/978-1-4419-8126-4）。
+
+- 新库Skill：skills/m138/（20项）。
+- 来源状态：完整PDF文本可得；已核对标题页、版权页、序言、目录，并审读认知架构、负荷测量、教学效应和总结的关键段落。本次为章节锚定的重点审读，不宣称逐页精读。
+- 理论校正：本版以内在负荷和外在负荷作为两种相加来源；germane resources不作为独立第三种负荷。教学效应须受元素交互性、先备知识和任务条件约束；集体工作记忆效应在原书中仍属新兴且证据有限。
+- 20项Skill均通过六段结构、quality_checks、related_skills和边界检查。
+- 结项记录：sources/m138-final-acceptance-2026-12-28.md
