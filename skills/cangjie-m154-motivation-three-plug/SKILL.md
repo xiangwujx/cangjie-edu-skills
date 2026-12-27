@@ -17,6 +17,8 @@ related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowle
 
 > 「学生的动机决定、指引和维持他们的学习活动。」【中文译文表达；英文原理句可定位于原著Introduction, p. 5；中文译本逐字措辞及页码待核】
 
+> **Original principle (English, 2010 ed., Introduction, p. 5):** “Students’ motivation determines, directs, and sustains what they do to learn.”
+
 — 原著定位：Introduction, p. 5（原理三总述）；Chapter 3, pp. 66–90，尤其 Figures 3.1–3.2（pp. 70、80）。引号内中文为译文表达，尚未逐字核对2012年中文译本页码；「三相插头」是蒸馏者模型。
 
 ---
