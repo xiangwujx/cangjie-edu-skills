@@ -1,6 +1,6 @@
 ---
 source_book: Sweller, Ayres, and Kalyuga, Cognitive Load Theory (Springer, 2011)
-source_edition: "First edition, English, 2011, DOI 10.1007/978-1-4419-8126-4; complete 274-page text inspected."
+source_edition: "First edition, English, 2011, DOI 10.1007/978-1-4419-8126-4; complete 274-page text accessible; targeted section review and chapter-aligned distillation completed, not page-by-page commentary."
 claim_status: accepted
 source_limitations:
   - "Biologically primary/secondary is the authors' evolutionary framework, not a simple diagnostic binary or a complete taxonomy of all learning."
