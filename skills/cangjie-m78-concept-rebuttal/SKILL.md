@@ -3,7 +3,8 @@ name: cangjie-m78-concept-rebuttal
 description: |
   当你要收紧一个模糊概念的定义、区分易混词、检验"好心/关怀"这类看似自明的判断，或想从成功案例外推出一条原则却担心跳跃时使用。语言信号：「这算不算X」「概念太模糊」「怎么区分这两个词」「找个反例」「能不能推广」。适用于概念澄清、定义审计、政策论证、争论中的定义收紧、方法论反思；不适用于需要经验数据或制度细节的实证研究。英文触发：conceptual distinction / counterexample / definition audit / analogy extrapolation / clarify terms.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第四节「解析本书方法论·概念区分＋反例＋类比外推」；第四节「五项技术动作」；第四节「三处方法论弱点与纠偏」；表4-1/表4-2
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第四节「解析本书方法论·概念区分＋反例＋类比外推」；第四节「五项技术动作」；第四节「三处方法论弱点与纠偏」；表4-1/表4-2（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [concept-audit, counterexample, distinction, extrapolation, methodology]
 related_skills: [cangjie-m78-needs-distinction, cangjie-m78-caring-relation, cangjie-m78-inversion-method, cangjie-m78-home-conditions-audit]
 ---
