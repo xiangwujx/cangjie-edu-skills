@@ -9,7 +9,7 @@ tags: [judgment, tentative-judgment, decision, standards, self-correction]
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-curiosity-graveyard-audit]
 ---
 
-# 判断力与暂定判断：坚定不骑墙，开放不教条
+# 判断力与暂定判断：基于理由形成可修订结论
 
 ## R — 原著依据 (Reading)
 
