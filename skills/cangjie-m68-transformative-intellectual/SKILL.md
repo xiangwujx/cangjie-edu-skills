@@ -6,7 +6,7 @@ source_book: 《批判教育学》 亨利·吉鲁
 source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
 source_chapter: 三.3论点2/论点5；三.3概念表（transformative intellectual）；四.1模型M3；五.3表6 S4；表7前提审计；《教师作为知识分子》（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [teacher-role, professional-judgment, deskilling, agency, intellectual]
-related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-educated-hope, cangjie-m66-transformative-intellectual]
+related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-educated-hope, cangjie-m66-transformative-intellectual, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership, cangjie-m72-collegial-fact-culture, cangjie-m134-reform-root-audit, cangjie-m134-simultaneous-renewal]
 ---
 
 # 转化性知识分子：在体制内重设"判断者"角色
