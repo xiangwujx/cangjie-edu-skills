@@ -120,7 +120,7 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 ## 相关 skills
 
-- part-of: `cangjie-m101-core-system-lens`（三段论中"初始库"的填法）
+- composes-with: `cangjie-m101-core-system-lens`（三段论中"初始库"的填法；本Skill统摄审计，核心系统透镜提供其中一项分析）
 - composes-with: `cangjie-m101-bootstrapping-bridge`（"学习机制"在数量域的填法）
 - composes-with: `cangjie-m101-dual-case-juxtaposition`（用双案例交付三段清单）
 - audited-by: `cangjie-m101-domain-split-design`（审计后决定教学分流）
