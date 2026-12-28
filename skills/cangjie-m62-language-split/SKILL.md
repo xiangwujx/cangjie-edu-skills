@@ -3,7 +3,8 @@ name: cangjie-m62-language-split
 description: |
   当一个人说"我知道，但我说不出来"，或你面对创痛、难以启齿的经验，想给"不可说的部分"一个形状而不是逼他说时使用。语言信号：「说不出来」「讲不清楚」「说出来就好了吗」「怎么面对说不出口的事」。适用于家庭叙事、创痛陪伴、咨询与助人、跨文化沟通；不适用于只需明确文字说明的场合，也不等于"延迟语言输入"。英文触发：language splits experience / unspeakable / words and ineffable / true self false self.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第二节「总纲与学术坐标」一「其六：语言的分裂」；第三节「认知迁移建构」模型五「语言的分层」与迁移五「家庭叙事与创痛」
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第二节“总纲与学术坐标”及第三节模型五、迁移五。1985年原著正式章节与正文内容尚未直接核验；“语言的分层”等标题为解析文件内部组织标签，不冒充原著章节。
 tags: [language-split, unspeakable, narrative, true-false-self, alternative-channel]
 related_skills: [cangjie-m62-four-selves-map, cangjie-m62-attunement, cangjie-m62-rig-interaction-format, cangjie-m62-micro-analysis]
 ---
