@@ -3,8 +3,8 @@ name: cangjie-m166-nine-step-loop
 description: |
   当你有一节"标准件"课要完整改造成思维课，或要系统推进课程开发/课堂改造/教师更新、需要一个可从头走到尾的操作流程时使用。语言信号：「一节标准件课怎么改」「思维课完整怎么做」「从备课到复盘的流程」「改造走不下去」。适用于一堂课的改造、教研流程设计、思维教育项目落地；不适用于只需单点技巧（只改一个提问）或纯知识传递目标。英文触发：nine-step loop / thinking lesson redesign / from checkup to culture / complete thinking-teaching workflow。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 全书第1—5章；主要参照第3章“思维课程的开发”（p.103）、第4章“思维课堂的构建”（p.159）与第5章“改变教师的思维”（p.209）。九步闭环是解析者整合流程，不是第三版原书明列的九步模型。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第1—5章整体。九步闭环是解析者整合流程，不是第三版原书明列的九步模型。
 tags: [nine-step, workflow, lesson-redesign, thinking-loop, implementation]
 related_skills: [cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-ignition-point, cangjie-m166-question-reframing, cangjie-m166-five-dimension-system]
 ---
