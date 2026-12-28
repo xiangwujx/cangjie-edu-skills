@@ -22,7 +22,7 @@
 - 已完成：m73 — 佐藤学《授業を変える・学校が変わる》（2000日文原著）。内部逻辑验收完成，原著连续正文未读取，限制保留。最终记录：sources/m73-final-acceptance-2026-12-27.md。
 - 已完成：m74 — 何克抗、李文光《教育技术学》（2002第一版）。内部逻辑验收完成，原著连续正文未取得，限制保留。最终记录：sources/m74-final-acceptance-2026-12-27.md。
 - 已完成：m75 — Paul Lengrand, *Introduction à l'éducation permanente*（1970法文原著）。内部逻辑验收完成，法文/英文连续正文未取得，限制保留。最终记录：sources/m75-final-acceptance-2026-12-27.md。
-- 2026-12-28结构与关联复核：M68—M75共8本书、56张Skill文件全部补齐claim_status与quality_checks，R/I/A1/A2/E/B结构56/56通过；8份职责交接契约复核通过。修正M68的axiom-audit跨书引用，修正M73—M75旧draft状态记录，补齐M67—M72的42条Skill索引链接，并补入M82、M89、M133—M145共15个缺失书目标题；清理M62、M64、M65过期重复状态条目。全库索引现为87/87一致。原著正文覆盖等级保持不变。详细记录：sources/m68-m75-structure-relation-audit-2026-12-28.md。
+- 2026-12-28结构与关联复核：M68—M75共8本书、56张Skill文件全部补齐claim_status与quality_checks，R/I/A1/A2/E/B结构56/56通过；8份职责交接契约复核通过。修正M68的axiom-audit跨书引用及M73—M75旧draft状态记录。全库索引复核完成：87个书目文件夹对应87个唯一索引标题，缺失/过期/重复均为0；M67—M72的42条Skill链接、M133—M145的152条README Skill链接均通过，M133的15条related_skills引用全部有效。各书原著正文覆盖等级保持不变。记录：sources/m68-m75-structure-relation-audit-2026-12-28.md；sources/new-library-index-reconciliation-2026-12-28.md。
 - 已完成：m76 — Paulo Freire, *Pedagogia do Oprimido*（1968葡萄牙语原稿）。内部逻辑验收完成，原稿及各语言版本连续正文未读取，限制保留。最终记录：sources/m76-final-acceptance-2026-12-27.md。
 - 已完成：m77 — Knud Illeris, *Læring*（1999/2006丹麦语原著）。7项Skill内部逻辑验收完成；2017年英语第二版预览部分可读，丹麦语正文未读取。最终记录：sources/m77-final-acceptance-2026-12-27.md。
 - 已完成：m78 — Nel Noddings, *Starting at Home: Caring and Social Policy*（2002）。8项Skill内部逻辑验收完成；source_coverage为bibliographic_and_partial_toc，原著连续正文未读取。最终记录：sources/m78-final-acceptance-2026-12-27.md。
