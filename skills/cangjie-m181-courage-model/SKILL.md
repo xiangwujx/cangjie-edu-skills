@@ -117,7 +117,7 @@ related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift,
 
 ## 审计信息
 
-- **验收状态**：V1 1948年初版、1958年修订版、作者署名、三部分结构及2023年中文译本书目信息核对通过；七项Skill的操作模型与临床案例仅部分核对。已核对Indiana University图书馆、CiNii Books、Google Books与Library of Congress档案中1948/1958版书目信息，并核对2023年中文译本版权信息。V2 未独立测试（父母自查与家庭互动流程为纸面迁移，非家庭实测）；V3 未系统检验（父母归因、恐惧—控制链、婚姻同盟及课题分离的跨文化适配未完成实证审查）。
+- **验收状态**：V1 1948年初版、1958年修订版、三部分结构及多种中文译本书目信息通过；全书逐页正文尚未取得，七项Skill中的操作模型按分析者迁移标注。V2合成家庭场景、V3概念性边界审查及跨Skill桌面交接测试已完成；真实家庭干预与效果验证未完成。
 - **原著底本**：Rudolf Dreikurs, *The Challenge of Parenthood*. New York: Duell, Sloan and Pearce, 1948, xvi + 334 pp., LCCN 48005711.
 - **修订版**：*The Challenge of Parenthood*, new and revised edition, Hawthorn Books, 1958, xviii + 334 pp., ISBN 0801511836. 本书与Dreikurs 1964年和Vicki Soltz合著的*Children: The Challenge*（M180）是相关但不同的著作，不能把两书内容和作者署名混为一谈。
 - **中文译本**：①《父母：挑战》，程雨凡译，天地出版社，2023，ISBN 9787545574852，428页；②《父母：挑战》，玉冰译，时代文艺出版社，2023，ISBN 9787538771114。不同中文版本页数存在差异，引用页码须注明译本。
