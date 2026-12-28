@@ -113,6 +113,13 @@ Lave在导论中明确提出，日常实践中的认知活动可延展于心智�
 
 ---
 
+
+## 外部研究参照
+
+- Hutchins, E. (1995). *Cognition in the Wild*. Cambridge, MA: The MIT Press. ISBN 9780262082310. DOI: https://doi.org/10.7551/mitpress/1881.001.0001.（分布式认知的后续系统研究，不是Lave 1988年原著。）
+- Lave, J., & Wenger, E. (1991). *Situated Learning: Legitimate Peripheral Participation*. Cambridge: Cambridge University Press. ISBN 9780521413084. DOI: https://doi.org/10.1017/CBO9780511815355.（LPP理论来源。）
+- Wenger, E. (1998). *Communities of Practice: Learning, Meaning, and Identity*. Cambridge: Cambridge University Press. DOI: https://doi.org/10.1017/CBO9780511803932.（实践共同体理论的后续发展。）
+
 ## 相关 skills
 
 - composes-with: `cangjie-m162-situation-audit`（审计场景时辨认分布要素）
