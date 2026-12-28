@@ -3,7 +3,8 @@ name: cangjie-m71-gradual-reform-path
 description: |
   当你想推动一场改革却不知从哪起步，或急于求成跳过共识阶段导致返工时使用。语言信号：「改革从哪开始」「为什么推不动」「要不要全校/全公司一起铺开」「怎么让改革持续」。适用于学校改革、组织变革、班级建设、社区项目的阶段规划；不适用于单点一次性任务或纯技术升级。英文触发：gradual reform / philosophy consensus first / culture change / reform stages / nine-step loop.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「渐进式改革路径」；1.2立论四（文化重塑论）；六「学习共同体建设九步闭环」；三.第八环闭环；九.1「渐进改革三段论」（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。该Skill的主题候选对应第二部理论与提言、第三部全球实践；九步闭环和三段论为本库综合。
 tags: [change-management, reform-stages, consensus-first, culture-change, sequencing]
 related_skills: [cangjie-m71-three-principles-lens, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership, cangjie-m71-exploratory-dialogue]
 ---
