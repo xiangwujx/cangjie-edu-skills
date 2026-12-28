@@ -3,7 +3,7 @@ name: cangjie-m71-exploratory-dialogue
 description: |
   当你想让"小组讨论"从分工拼装或优生讲给差生听，变成真正的互相倾听、共同建构意义、思维在语言中生长时使用。语言信号：「小组讨论没深度」「怎么让学生真的互相听」「讨论变成了对答案」「倾听为什么这么重要」。适用于探究式课堂、小组学习、读书会、研讨式培训；不适用于只需快速分工执行的任务或纯讲授传递。英文触发：exploratory dialogue / listening relationship / dialogic teaching / collaborative meaning-making.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「探索性对话」；2.2理论革新；六.三倾听起步；4.1第3、5章；七.2核心短句「从互相倾听关系到探究及协同」
+source_chapter: 4.2核心概念精释「探索性对话」；2.2理论革新；六.三倾听起步；4.1第3、5章；七.2核心短句「从互相倾听关系到探究及协同」（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
 tags: [dialogue, listening, meaning-making, collaborative-learning, deep-learning]
 related_skills: [cangjie-m71-shared-challenging-design, cangjie-m71-three-subsystems-lens, cangjie-m71-three-principles-lens, cangjie-m71-gradual-reform-path]
 ---
