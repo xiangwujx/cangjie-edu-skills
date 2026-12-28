@@ -42,7 +42,7 @@
 
 ## 四、当前验收状态
 
-7项标准化工作稿均已建立，状态draft。内部职责已初步拆分；仍需逐项检查步骤是否过度规定、输入输出是否闭合、停止条件是否充分，以及文件索引和来源边界是否一致。原著覆盖维持bibliographic_and_partial_toc，不得因内部逻辑整理而提升。
+7项Skill均已accepted，验收范围为internal_coherence_only；六项专项技能加一项协调器的分层关系已通过交叉审查。原著覆盖仍为bibliographic_and_partial_toc，日文连续正文未读取。2026-12-28按新库FRAMEWORK补入claim_status与quality_checks；本次结构复核不提升原著覆盖等级。
 
 
 ## 五、第二轮交叉审查后的层级划分
@@ -77,12 +77,14 @@
 ## 八、统一元数据复核
 
 七项统一使用：
-- status: draft（最终验收前）
-- acceptance_scope: internal_logic_pending
+- status: accepted
+- acceptance_scope: internal_coherence_only
 - source_coverage: bibliographic_and_partial_toc
 - 唯一稳定ID
 - skill_type标记专项类型或协调器类型
 - R/I/A1/A2/E/B主体结构
+- claim_status标记来源主张层级
+- quality_checks提供使用者自检条件
 - 明确产出、停止条件、职责交接边界和来源边界
 
 七项文件的操作步骤均标记为本库操作化，不冒充日文原著原句。原著覆盖等级不因内部审查而提升。
