@@ -3,8 +3,8 @@ name: cangjie-m103-action-before-verbal
 description: |
   当你在纠结"是先讲规则还是先让孩子动手试"，或发现讲规则学生当场会背但不会用、想让概念真正落地时使用。语言信号：「先讲还是先做」「背了规则不会用」「要不要让他自己动手」「讲完就忘」。适用于数学概念教学、操作先行课程、技能培训设计、纠正"重讲授轻操作"的课堂；不适用于已进入过渡期只需点睛的场合，也不适用于纯言语性学科。英文触发：action before words / hands-on / enactive learning / verbal rule / operational demonstration.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「言语训练与动作训练的效力差」；2.4案例（第4章连续量守恒言语训练程序）；六·第四步动作设计；7.1论点三（解析文件内部锚点，非原著正式章节）
+source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
+source_chapter:英文正式译本目录候选锚点：Chapter 4 “Verbal Training Procedure for Conservation of Continuous Quantities”（p.100）；法文原著正文未取得，不能据译本目录确认具体原文细节。旧Skill“动作普遍先于言语”与该章节主题不符；需改为言语训练效果分析并保持来源受限。旧解析文件F2/F3和流程为内部锚点。
 tags: [enactive, hands-on, verbal-rule, operation-first, demonstration]
 related_skills: [cangjie-m103-verbal-bubble-test, cangjie-m103-disequilibrium-design, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop]
 ---
