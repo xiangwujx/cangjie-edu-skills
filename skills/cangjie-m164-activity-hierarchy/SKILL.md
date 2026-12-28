@@ -1,15 +1,15 @@
 ---
 name: cangjie-m164-activity-hierarchy
 description: |
-  当你面对课程、学习计划或"该学什么"的争论，想按生活的真实价值给知识排优先级、而非按传统或时髦排列时使用。语言信号：「什么知识最有价值」「这门课到底该不该学」「课程怎么排优先级」「学这个有什么用」。适用于课程设计、学习规划、通识教育辩论、培训大纲取舍；不适用于已由法规/职业标准强制规定的课程。英文触发：what knowledge is of most worth / activity hierarchy / curriculum priorities / life-preparation.
+  当你面对课程、学习计划或"该学什么"的争论，想按生活的真实价值给知识排优先级、而非按传统或时髦排列时使用。语言信号：「什么知识最有价值」「这门课到底该不该学」「课程怎么排优先级」「学这个有什么用」。适用于课程设计、学习规划、通识教育辩论、培训大纲取舍；不适用于已由法规/职业标准强制规定的课程。英文触发：what knowledge is of most worth / life activities / curriculum priorities / life-preparation.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
-source_chapter: 第一篇“What Knowledge is of Most Worth?”，关于为完满生活作准备、五种生活活动与知识价值排序的论证。五类活动表的现代课程映射与量化是本Skill整理。
-tags: [curriculum, priorities, utility, life-activities, value-ranking]
+source_chapter: 第一篇“What Knowledge is of Most Worth?”，关于为完满生活作准备、五类生活活动及不同知识对这些活动的贡献。五类活动—知识需要矩阵是本Skill的操作化，不是原著中的活动等级表。
+tags: [curriculum, priorities, utility, life-activities, knowledge-needs]
 related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
 ---
 
-# 活动等级表：用生活价值给知识排座次
+# 五类生活活动与知识需要：用生活价值审视课程内容
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -23,13 +23,13 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 ## I — 方法论骨架 (Interpretation)
 
-斯宾塞用一个问题重写了课程论："如何生活？"既然教育是为完全生活作预备，那么知识的价值就该由它对生活活动的贡献来裁决。他按生活活动讨论知识需要：直接自我保全、间接自我保全（谋生）、养育子女、维持社会与政治关系、闲暇活动。科学知识为多类活动提供重要基础，尤其支持理解自然、生产与健康；不能将“谋生”等同于科学，也不能把五类活动简单理解为严格、普遍适用的单一价值等级。
+斯宾塞用“如何生活？”重写课程论：教育应为完整生活作准备。他列出五类主要生活活动——直接自我保全、间接自我保全（谋生）、养育子女、公民与社会关系、闲暇审美活动——并讨论不同知识对各类活动的贡献。五类活动是分析知识价值的维度，不是要求把生活活动本身排成严格等级；作者最终主张科学知识对五类活动均有重要价值。
 
-机制是“生活活动—知识需要”映射：先分析不同生活活动需要哪些知识，再讨论课程如何覆盖这些需要。活动排序本身包含Spencer的价值判断，不能当作客观中立的课程算法。它对抗的是"知识自为目的"的传统课程观——古典语言文法凭传统权威占据课程中心，却回答不了"这对生活何用"。
+机制是“五类活动—知识需要”映射：逐类分析生活活动所需知识，再比较各类知识对完整生活的贡献。斯宾塞并未要求先给五类活动排重要性名次；他明确指出，若科学能够服务所有活动，就无须先裁定各类活动谁更重要。此框架仍包含作者对“完整生活”与知识效用的价值判断，不能当作中立算法。
 
 关键判断：这是一种19世纪英国社会语境中的生活准备框架，包含性别、阶层和家庭角色预设；现代使用时必须重新审查“谁的生活”与“谁的知识需要”。阿普尔后来以"谁的知识最有价值？"完成釜底抽薪。阿诺德的警告同样有效：科学若无 sweetness and light（甜蜜与光明），赢下的只是半个人生。
 
-可迁移性：任何课程/学习取舍都可用它——先列生活活动，再映射知识，再排优先级。但必须与课程政治学审查 skill 配套使用，避免把预设当真理。
+可迁移性：课程取舍时可列出生活活动、映射知识需要、比较知识贡献，再形成课程判断；不得把原著的五类维度误当成普遍穷尽的生活分类，也不得把活动维度本身机械排序。需与课程政治学审查配套。
 
 ---
 
@@ -37,9 +37,9 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 > **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
-### 案例 1：古典课程的偶像批判（第一篇）
+### 案例 1：用五类生活活动检验课程知识（第一篇）
 - **问题**：古典语言文法何以长期占据课程中心？
-- **方法论的使用**：用活动等级表追问"这对五种生活活动有何贡献"，指出古典课程是"古典崇拜"的偶像迷信，回答不了生活效用问题。
+- **方法论的使用**：用五类生活活动检验传统课程的知识贡献，指出部分古典课程内容更多依赖社会声望与惯例，而未充分回应自我保全、谋生、养育、公民生活等知识需要。
 - **结论**：课程的合法性须由生活价值裁决，而非传统权威。
 - **结果**：Spencer据此主张科学应在课程中占重要位置；古典课程的传统优先权受到挑战，但不能据此说古典知识完全失去教育价值。
 
@@ -70,20 +70,20 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m164-science-priority` 的区别：本 skill 产出"活动→知识"的价值排序，科学优先 skill 处理排序后的加冕论证与古典批判。
+- 与 `cangjie-m164-science-priority` 的区别：本Skill建立五类生活活动—知识需要框架；科学优先Skill分析斯宾塞为何认为科学对各类活动均有重要价值。
 - 与 `cangjie-m164-curriculum-politics` 的区别：本 skill 给出排序，政治学审查 skill 追问"谁定义这个排序"。
 
 ---
 
 ## E — 可执行步骤 (Execution)
 
-1. **列活动等级**：写下你要服务的五类生活活动（可替换为你语境的版本）。
+1. **列生活活动维度**：写下本次课程分析所涉及的生活活动类别，可参考斯宾塞的五类，也可按当代语境修订。
    - 完成标准：活动清单覆盖自我保全、谋生、养育、公民、闲暇等基本领域。
-2. **映射知识领域**：为每类活动列出所需知识/技能。
+2. **映射知识需要**：为每类活动列出相关知识与能力需要。
    - 完成标准：每个活动至少有对应知识，无悬空。
-3. **裁决优先级**：按活动重要性给知识排座次，说明理由。
-   - 完成标准：排序有可辩护的依据，而非默认传统。
-   - 判停条件：若排序是"谁定义谋生优先"这类价值预设，转课程政治学审查 skill。
+3. **比较知识贡献**：判断不同知识对五类活动的支持程度、证据与局限；不先把五类活动本身排成高低等级。
+   - 完成标准：说明知识贡献的判断依据、适用人群与时间范围。
+   - 判停条件：若“完整生活”“谋生优先”等标准存在争议，转课程政治学审查。
 4. **检验心智训练主张**：对每一门被辩护的知识问"它真能训练心智吗，还是只是传统托词"。
    - 完成标准：训练主张有证据支撑。
 5. **配套政治学审查**：追问这个排序代表谁的生活、排除了谁。
@@ -96,7 +96,7 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 ### 不要在以下情况使用此 skill
 
 - 课程由法规、职业资格标准强制规定，无取舍空间。
-- 纯兴趣性、非工具性的学习（斯宾塞把闲暇留给艺术文学，不必强行排序）。
+- 只需自由探索个人兴趣、且不涉及课程资源取舍或知识价值比较的场合。
 - 只需执行既定教学，不涉及课程设计。
 
 ### 常见误用与失效模式（本Skill归纳）
@@ -107,7 +107,7 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 ### 理论局限与待核问题（评析者判断）
 
-- 等级表预设"谋生优先"，是维多利亚男性家长制的价值编码。
+- 五类活动及其知识需要反映19世纪英国的社会结构与家庭角色预设，需审查性别、阶层和时代局限。
 - 阿普尔"谁的知识最有价值"、阿诺德"sweetness and light"构成对它的永久反对派。
 - 科学的工具化风险：科学精神被中性化为"最有用"，忽略其文化维度。
 
