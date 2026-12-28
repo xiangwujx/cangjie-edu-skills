@@ -1288,3 +1288,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成触发路由、V2合成亲子场景、V3安全与伦理边界及跨Skill交接桌面测试。完整原著逐页核验、真实家庭干预与效果验证未完成。
 
 详情见 `audits/m180/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
+
+
+## 八十二、M181《The Challenge of Parenthood》版本与七项Skill审计
+
+**书目边界：**核对1948年初版（xvi, 334页）与1958年新修订版（xviii, 334页），并确认其为Dreikurs单独署名的《The Challenge of Parenthood》。明确与M180《Children: The Challenge》（1964年，Dreikurs与Vicki Soltz合著）是不同作品，不能因标题相近而合并。
+
+**结构核验：**1958年Google Books目录确认三部分：The Situation of the Parents（p.3）、The Situation of the Child（p.24）、The Efficient Methods（p.53）。多种中文译本已记录，直接英文底本尚未确认。
+
+**Skill修订：**七项R段概括性表述统一标为转述；恐惧清单、投射探测、父母同盟、课题分离等明确为Skill操作化，不冒称原著量表或固定程序。
+
+**测试：**已完成触发路由、V2合成家庭场景、V3概念性边界与跨Skill交接桌面测试。全书逐页正文核验、真实家庭干预与效果验证未完成。
+
+详情见 `audits/m181/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
