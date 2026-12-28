@@ -2,7 +2,8 @@
 name: cangjie-m164-interest-principle
 description: |
   当你设计教学或学习活动时，想用兴趣而非强制来驱动学习、处理"学生不愿学/一学就痛苦"的问题时使用。语言信号：「怎么让学生愿意学」「一上课就走神」「强制背诵有用吗」「兴趣是最好的老师」。适用于课堂教学设计、自学动力设计、培训 engagement、反填鸭教学；不适用于必须经历的枯燥基础训练阶段。英文触发：interest principle / pleasure and pain / intrinsic motivation / anti-rote learning.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第二篇《智育》；第2节 核心立论⑥（兴趣原则）；第3节 F4兴趣框架；第4节 对比锚"对极是强制教育"；第8节 模型4
 tags: [interest, motivation, pleasure, engagement, anti-rote]
 related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, cangjie-m164-activity-hierarchy]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, 
 
 # 兴趣原则：以快乐为燃料，反对填鸭强制
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「以快乐与兴趣为动力，反对强制与填鸭。」【转述·推断】心理以快乐—痛苦为基础，教学应让学习本身带来满足，而非靠外部强制维持。
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, 
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：反对强制与填鸭（第二篇《智育》/ 第4节）
 - **问题**：传统学校靠背诵与惩罚维持学习，效果如何？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, 
 - 安全/合规相关的强制学习（如安全规程）。
 - 兴趣被误当纵容、需建立纪律的场合。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 填鸭与体罚驱动——把学习变成痛苦苦役。
 - 兴趣主义无边——取消一切枯燥训练。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 兴趣主义的边界未精细刻画——枯燥基础训练的必要性如何处理，本书语焉不详。
 - 快乐—痛苦心理基础是朴素功利主义，未及当代内在动机理论（如德西）的精细区分。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二篇《智育》、第2节立论⑥、第3节F4、第4节对比锚、第8节模型4多处佐证）／V2 ✓（可外推到自学动力、培训engagement、产品设计等书中未明说场景）／V3 ✓（"强制难以持久、兴趣但不是纵容"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
