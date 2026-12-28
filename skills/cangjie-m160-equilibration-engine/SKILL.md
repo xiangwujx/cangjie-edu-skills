@@ -64,8 +64,8 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m160-conflict-design` 的区别：平衡化引擎是诊断透镜（系统靠什么动力升级），冲突设计是操作技术（主动制造受控不平衡）——一个解释，一个动手。
-- 与 `cangjie-m160-schema-governance` 的区别：图式治理聚焦图式本身的同化/顺应改造，平衡化聚焦改造背后的动力与更高整合——一个管单元，一个管引擎。
+- 与 `cangjie-m160-conflict-design` 的区别：平衡化引擎属于后续理论解释；冲突设计是反例教学迁移。两者都不能被标记为1970年讲座的原著方法。
+- 与 `cangjie-m160-schema-governance` 的区别：scheme治理聚焦可重复行动及其协调；平衡化引擎讨论后续理论中的结构调整机制。
 
 ---
 
