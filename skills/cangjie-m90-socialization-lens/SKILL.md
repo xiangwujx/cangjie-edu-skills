@@ -3,8 +3,8 @@ name: cangjie-m90-socialization-lens
 description: |
   当你评估一个教育方案、课程或学校制度，想追问"它到底要把人塑造成什么样、服务于什么社会目的"时使用。语言信号：「这教育到底为了什么」「它想培养什么样的人」「只是传授知识吗」「教育的本质是啥」。适用于教育政策评估、课程设计反思、比较教育制度、审视任何"培养人"的方案；不适用于纯知识技能教学的执行细节或无需价值追问的事务。英文触发：socialization lens / education as socialization / what is education for / social function of education.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第1节「作者·背景·问题意识」；第2节「总纲与学术坐标」核心立论①；第8节「认知迁移体系」模型1 社会化定义（解析文件内部锚点，非原著正式章节）
+source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
+source_chapter:非M90原著章节。旧Skill所用“方法化社会化”定义应追溯Durkheim *Éducation et sociologie*（1922年Alcan版）及相关教育学论文；不得从《L'évolution pédagogique en France》直接归属。M90仅为相关教育史背景，解析文件第1/2/8节为内部锚点。
 tags: [socialization, education-purpose, social-function, value-audit, durkheim]
 related_skills: [cangjie-m90-school-as-social-organ, cangjie-m90-educate-for-person, cangjie-m90-social-origin-of-ideas, cangjie-m90-five-step-genealogy]
 ---
