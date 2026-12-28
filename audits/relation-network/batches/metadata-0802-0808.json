@@ -1,0 +1,91 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 802,
+    "end": 808,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m171-evidence-convergence",
+      "related_skills": [
+        "cangjie-m171-eight-criteria-gate",
+        "cangjie-m171-definition-reset",
+        "cangjie-m171-combination-lens",
+        "cangjie-m171-self-critique-chapter"
+      ],
+      "blob_sha": "7a2e91e523d21d1f7834c723aefac8fe2ebcfa87"
+    },
+    {
+      "id": "cangjie-m171-multi-channel-design",
+      "related_skills": [
+        "cangjie-m171-combination-lens",
+        "cangjie-m171-cultural-activation",
+        "cangjie-m171-eight-criteria-gate",
+        "cangjie-m171-definition-reset"
+      ],
+      "blob_sha": "bfa2f6bb0b1c53da73a464f9edde02998ec29c5c"
+    },
+    {
+      "id": "cangjie-m171-self-critique-chapter",
+      "related_skills": [
+        "cangjie-m171-eight-criteria-gate",
+        "cangjie-m171-definition-reset",
+        "cangjie-m171-evidence-convergence",
+        "cangjie-m171-combination-lens"
+      ],
+      "blob_sha": "6838b2013fc1abff59f9ade9c661de4b44696ac6"
+    },
+    {
+      "id": "cangjie-m172-art-as-lab",
+      "related_skills": [
+        "cangjie-m172-u-curve-observation",
+        "cangjie-m172-symbol-system-analysis",
+        "cangjie-m172-novel-appropriate-test",
+        "cangjie-m172-zero-point-portfolio",
+        "cangjie-m173-three-domains-audit",
+        "cangjie-m174-scribble-observation-loop"
+      ],
+      "blob_sha": "990f4f77dea63d0b9dc4bf3b63fb1fe490c99885"
+    },
+    {
+      "id": "cangjie-m172-disciplined-intuition",
+      "related_skills": [
+        "cangjie-m172-symbol-system-analysis",
+        "cangjie-m172-art-as-lab",
+        "cangjie-m172-three-pillar-audit",
+        "cangjie-m172-novel-appropriate-test"
+      ],
+      "blob_sha": "56199a83bc7c9c3045e7da13f819690b670abdf5"
+    },
+    {
+      "id": "cangjie-m172-novel-appropriate-test",
+      "related_skills": [
+        "cangjie-m172-art-as-lab",
+        "cangjie-m172-symbol-system-analysis",
+        "cangjie-m172-three-pillar-audit",
+        "cangjie-m172-u-curve-observation"
+      ],
+      "blob_sha": "d85ff12882e39c9a8e72044b9f954ee904db1458"
+    },
+    {
+      "id": "cangjie-m172-symbol-system-analysis",
+      "related_skills": [
+        "cangjie-m172-three-pillar-audit",
+        "cangjie-m172-art-as-lab",
+        "cangjie-m172-u-curve-observation",
+        "cangjie-m172-disciplined-intuition"
+      ],
+      "blob_sha": "68110e770cf0a6a2abe4bdd1fd3c7e00b9b39fca"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
