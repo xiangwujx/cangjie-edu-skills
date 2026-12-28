@@ -81,8 +81,8 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
    - 完成标准：目标清晰可评；目标不清则停。
 2. **画蓝图**：作双向细目表，分配题量与分值。
    - 完成标准：蓝图审核通过再进入下一步。
-3. **配题型配证据**：按目标性质配客观题与构造题，重要目标至少两种证据。
-   - 完成标准：目标—题型映射完整无错配。
+3. **配题型与证据**：依据目标性质、评价用途和决策风险选择题型与证据；关键目标可配置互补证据，但不机械要求每个目标至少两类。
+   - 完成标准：目标—证据映射完整，且说明证据能支持何种解释。
 4. **检质量**：检查分数一致性（信度）、分数解释与用途的效度证据，以及项目表现（如难度、区分度）。
    - 完成标准：三类检查与评价用途匹配；没有数据时标明尚不能估计，不得以形式性勾选代替证据。
    - 判停条件：效度不足则回到第3步重配证据。
@@ -125,7 +125,7 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 ## 审计信息
 
-- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **验收状态**：V1 书目与公开目录信息核验完成；V2 桌面情境测试通过；V3 边界反例测试通过；七项Skill交叉调用及触发识别桌面测试通过。以上均为逻辑桌面测试，不代表原著全文逐页核验、实际测验信效度验证、真实学习者可用性测试或教学效果验证。
 - **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
 - **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
 - **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
@@ -133,4 +133,10 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 - **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
 - **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
 - **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **本轮审计记录**：
+  - [原著来源与方法逻辑审计](../../audits/m163/SOURCE-AND-LOGIC-AUDIT.md)
+  - [V2桌面情境测试](../../audits/m163/V2-DESK-SCENARIO-TEST.md)
+  - [V3边界与反例测试](../../audits/m163/V3-BOUNDARY-COUNTEREXAMPLE-TEST.md)
+  - [七项Skill交叉调用测试](../../audits/m163/CROSS-SKILL-INTEGRATION-TEST.md)
+  - [触发识别测试](../../audits/m163/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
