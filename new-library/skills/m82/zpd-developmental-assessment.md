@@ -47,7 +47,7 @@ claim_status: [original_explicit, operationalization]
 - “脚手架”是后续理论术语，不等同于原文ZPD概念。
 
 ## 职责交接
-符号中介与行为调节交给sign-mediated-self-regulation；概念学习情境需结合科学/日常概念研究，但不将其他论文无标记并入本篇。
+符号中介与行为调节交给sign-mediated-self-regulation；概念学习情境需结合科学/日常概念研究，但不将其他论文无标记并入本篇。发展制约与理论综合可关联M132认知发展诊断；儿童整体学习情境可关联M136儿童学习与发展情境。
 
 ## 验收
 1935年俄文来源直接支持；内部逻辑验收通过。
