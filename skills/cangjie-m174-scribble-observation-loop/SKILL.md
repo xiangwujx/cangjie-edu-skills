@@ -49,27 +49,24 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 需要对一幅儿童涂鸦做完整、克制的观察。
+2. 想把任务背景、形式描述、分类和儿童说明放进同一流程。
+3. 培训教师，统一儿童涂鸦的记录步骤。
+4. 想结合Gardner和Kellogg的框架观察作品。
+5. 需要将单次观察接入长期档案。
 
-1. 需要对一幅儿童涂鸦做完整、克制的解读。
-2. 面对"这画到底说明什么"的困惑，想要一套流程。
-3. 培训幼儿教师，想统一涂鸦解读方法。
-4. 想给孩子建立结构化的涂鸦观察记录。
-5. 需要向他人说明本Skill整合的儿童涂鸦观察流程。
+### 语言信号
+- 「怎么系统观察儿童画」
+- 「给我一套涂鸦观察流程」
+- 「如何把观察和档案连起来」
+- 英文：scribble observation loop / five-step drawing analysis / child drawing workflow
 
-### 语言信号（出现这些就应激活）
-
-- 「怎么完整看懂儿童画 / 从哪几步解读涂鸦」
-- 「给我一套观察流程 / 系统解读一遍」
-- 「涂鸦观察法 / 五步解读」
-- 英文：scribble observation loop / five-step drawing analysis / systematic interpretation
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m174-four-stage-observation` 的区别：四阶段只是本闭环的第一步，本 skill 覆盖完整五步。
-- 与 `cangjie-m174-double-immunity` 的区别：双重免疫是第三步，本 skill 负责调度全部步骤与顺序。
+### 与相邻Skill的区分
+- 与four-stage-observation：阶段观察只是流程中的可选分类步骤。
+- 与double-immunity：双重免疫是解释纪律，本Skill调度完整观察流程。
 
 ---
 
