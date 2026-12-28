@@ -3,7 +3,8 @@ name: cangjie-m101-core-system-lens
 description: |
   当你想知道一个人（尤其婴儿或新手）在未受教育前"天生带什么"来理解世界，或要判断某种直觉是不是先天核心时使用。语言信号：「婴儿天生懂什么」「这是本能还是学的」「他的直觉从哪来」「初始概念是什么」。适用于发展心理学分析、设计符合直觉的教学起点、识别朴素物理/数量直觉；不适用于社会文化完全塑造的能力或无先前结构的新任务。英文触发：core cognition / innate principles / initial representational repertoire / naive physics / violation-of-expectation.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
-source_chapter: 第一部分（巴亚尔容执笔）；2.2核心立论第3条；3.1物理推理核心系统模型；6.1核心论点3；6.2核心概念谱系「持续性原则」「核心认知」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部分及作者分工按现有材料保留，2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第一部分（巴亚尔容执笔）；2.2核心立论第3条；3.1物理推理核心系统模型；6.1核心论点3；6.2核心概念谱系「持续性原则」「核心认知」（其中2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部锚点；明确列出的原著部分与作者分工另行保留）
 tags: [core-cognition, innate-principles, naive-physics, initial-repertoire, violation-of-expectation]
 related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibration, cangjie-m101-dual-system-number, cangjie-m101-domain-split-design]
 ---
