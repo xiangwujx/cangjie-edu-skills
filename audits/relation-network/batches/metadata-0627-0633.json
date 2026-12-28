@@ -1,0 +1,91 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 627,
+    "end": 633,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m146-three-conditions-separation",
+      "related_skills": [
+        "cangjie-m146-reading-detachment",
+        "cangjie-m146-base-four-questions",
+        "cangjie-m146-secure-base-lens"
+      ],
+      "blob_sha": "88dcafb610b9804db0778246071219c67142a2f9"
+    },
+    {
+      "id": "cangjie-m147-blackbox-layering",
+      "related_skills": [
+        "cangjie-m147-neuromyth-detection",
+        "cangjie-m147-inquiry-five-step",
+        "cangjie-m147-neuronal-recycling",
+        "cangjie-m147-learning-ecology"
+      ],
+      "blob_sha": "cb95618bf72ceb691bdc7c0475636f07076cb0ad"
+    },
+    {
+      "id": "cangjie-m147-inquiry-five-step",
+      "related_skills": [
+        "cangjie-m147-blackbox-layering",
+        "cangjie-m147-neuromyth-detection",
+        "cangjie-m147-learning-ecology",
+        "cangjie-m147-neuronal-recycling",
+        "cangjie-m139-inquiry-loop",
+        "cangjie-m152-intervention-causal-probe",
+        "cangjie-m162-equivalence-check"
+      ],
+      "blob_sha": "f98047d79d7e3f10f9dce6bde5ce9679ae13d2eb"
+    },
+    {
+      "id": "cangjie-m147-learning-ecology",
+      "related_skills": [
+        "cangjie-m147-inquiry-five-step",
+        "cangjie-m147-blackbox-layering",
+        "cangjie-m147-neuromyth-detection",
+        "cangjie-m147-plasticity-window"
+      ],
+      "blob_sha": "280d8211d0a77474303bf7fdf1c7444eccb3e564"
+    },
+    {
+      "id": "cangjie-m147-neuromyth-detection",
+      "related_skills": [
+        "cangjie-m147-blackbox-layering",
+        "cangjie-m147-plasticity-window",
+        "cangjie-m147-inquiry-five-step",
+        "cangjie-m147-learning-ecology"
+      ],
+      "blob_sha": "62ac8b71c99f6a6abe2240f343646114e81ea5f3"
+    },
+    {
+      "id": "cangjie-m147-neuronal-recycling",
+      "related_skills": [
+        "cangjie-m147-blackbox-layering",
+        "cangjie-m147-plasticity-window",
+        "cangjie-m147-inquiry-five-step",
+        "cangjie-m147-reversible-choice"
+      ],
+      "blob_sha": "e93907b2e4eca69d4d28e35ee1f3eca3e4fb6108"
+    },
+    {
+      "id": "cangjie-m147-plasticity-window",
+      "related_skills": [
+        "cangjie-m147-reversible-choice",
+        "cangjie-m147-blackbox-layering",
+        "cangjie-m147-neuromyth-detection",
+        "cangjie-m147-neuronal-recycling"
+      ],
+      "blob_sha": "79dd17fe597675c7255dabd2da078d0602b8e0db"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
