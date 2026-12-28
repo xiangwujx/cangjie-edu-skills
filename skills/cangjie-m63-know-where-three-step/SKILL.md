@@ -115,6 +115,7 @@ related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m
 - contrasts-with: `cangjie-m63-pipeline-audit`（单点判真 vs 整管审计）
 - part-of: `cangjie-m63-decision-trace`（判真结果留痕供校准）
 
+- audited-by: `cangjie-m63-connectivism-boundary-guard`（检查know-where方法是否超出连通主义适用边界）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第三节模型三know-where三步、第三节四问、第四节动作三、表6-1多锚佐证）／V2 ✓（可外推到专家地图、研究综述、信息素养等场景）／V3 ✓（"知道在哪比知道是什么更耐用"为反直觉判断，常识重记忆）
