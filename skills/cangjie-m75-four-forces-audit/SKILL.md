@@ -6,7 +6,7 @@ source_book: 《终身教育引论》 保尔·朗格朗
 source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
 source_chapter: 第一部分之二「起作用的力量」（第31页）；第三节 F2力量框架；第二节 核心立论「四种力量论」；第五节「五步可复用流程」②盘点力量（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [force-field, resistance, change-management, stakeholders, advocacy]
-related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-principle, cangjie-m75-dialogic-closure]
+related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-principle, cangjie-m75-dialogic-closure, cangjie-m134-reform-root-audit, cangjie-m134-simultaneous-renewal, cangjie-m71-vision-leadership, cangjie-m133-five-step-legitimacy-loop]
 ---
 
 # 四种力量盘点：变革是阻力与推力的合奏
