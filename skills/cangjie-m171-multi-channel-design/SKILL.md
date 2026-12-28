@@ -61,10 +61,10 @@ Gardner明确反对把多元智能等同于学习风格。多通道设计不能�
 
 ### 语言信号（出现这些就应激活）
 
-- 「怎么让不同学生都能进来 / 只有一种通道」
+- 「重要内容如何通过多种表达与评价方式呈现 / 只有一种通道」
 - 「纸笔测验测不出真本事 / 考核方式太单一」
 - 「多几种讲法 / 换种方式表达」
-- 英文：multiple entry points / multi-channel teaching / alternative assessment / teach the same concept differently
+- 英文：pluralize teaching / multiple representations / alternative assessment / multiple modes of expression
 
 ### 与相邻 skill 的区分
 
