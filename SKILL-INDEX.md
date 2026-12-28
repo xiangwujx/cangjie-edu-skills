@@ -1,6 +1,6 @@
-# SKILL-INDEX · 教育学
+# SKILL-INDEX · 教育学库
 
-- 册数 **128**，skill 总数 **907**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
+- 册数 **128**，skill 总数 **908**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
 - 命名规则：`cangjie-<册号>-<语义 slug>`；册号与书名见下表，slug 与其册号见字母索引。
 
 ## 按册索引
@@ -25,7 +25,7 @@
 | m116 | 《课程理论：课程的基础、原理与问题》 施良方 | 18 | cangjie-m116-alignment-chain, cangjie-m116-course-analysis-five-step, cangjie-m116-definition-awareness, cangjie-m116-evaluation-mode, cangjie-m116-implementation-orientation, cangjie-m116-paradigm-positioning, cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-goal-orientation, cangjie-m116-curriculum-goal-determination, cangjie-m116-curriculum-content-orientations, cangjie-m116-content-selection-criteria, cangjie-m116-content-organization-principles, cangjie-m116-process-inquiry-model, cangjie-m116-practical-inquiry-model, cangjie-m116-critical-inquiry-model, cangjie-m116-curriculum-theory-construction, cangjie-m116-curriculum-issues-analysis, cangjie-m116-curriculum-futures-inquiry |
 | m117 | 《教育目标分类学》 本杰明·塞缪尔·布卢姆 | 7 | cangjie-m117-affective-internalization, cangjie-m117-alignment-audit, cangjie-m117-behavioral-objective, cangjie-m117-cognitive-ladder, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility, cangjie-m117-verb-level-diagnosis |
 | m118 | 《教育的文化》 杰罗姆·西摩·布鲁纳 | 7 | cangjie-m118-culture-nine-step-loop, cangjie-m118-culture-toolkit-lens, cangjie-m118-folk-pedagogy-diagnosis, cangjie-m118-knowing-by-doing, cangjie-m118-narrative-lens, cangjie-m118-possibility-audit, cangjie-m118-three-time-curriculum |
-| m119 | 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰 | 6 | cangjie-m119-backward-design, cangjie-m119-big-idea-filter, cangjie-m119-essential-questions, cangjie-m119-misconception-as-path, cangjie-m119-six-facets-audit, cangjie-m119-whereto-planning |
+| m119 | 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰 | 7 | cangjie-m119-backward-design, cangjie-m119-big-idea-filter, cangjie-m119-essential-questions, cangjie-m119-grasps-task-designer, cangjie-m119-misconception-as-path, cangjie-m119-six-facets-audit, cangjie-m119-whereto-planning |
 | m120 | 《育儿脑科学：大脑发育的秘密与科学养育法》 池谷裕二 | 7 | cangjie-m120-mechanism-translator, cangjie-m120-nine-step-anxiety-loop, cangjie-m120-predictive-engine, cangjie-m120-process-feedback, cangjie-m120-three-times-imprinting, cangjie-m120-time-limited-patience, cangjie-m120-variance-bandwidth |
 | m121 | 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编） | 7 | cangjie-m121-child-image-first, cangjie-m121-documentation-trace, cangjie-m121-emergent-project, cangjie-m121-following-leadership, cangjie-m121-hundred-languages-lens, cangjie-m121-listening-four-moves, cangjie-m121-third-teacher-space |
 | m122 | 《童年与社会》 爱利克·埃里克森 | 7 | cangjie-m122-configuration-comparison, cangjie-m122-crisis-reframe, cangjie-m122-eight-stage-map, cangjie-m122-history-relativity, cangjie-m122-identity-seam, cangjie-m122-read-situation-four-questions, cangjie-m122-zone-mode-form |
@@ -166,7 +166,7 @@ falsifiability-audit → m148；falsifiability-audit → m88；fear-diagnosis �
 
 ### G
 
-gauge-domain-audit → m84；gear-model → m157；genetic-audit → m160；goal-focus-audit → m134；golden-age-audit → m96；good-enough-care → m89；good-life-standard → m169；gowin-vee-dissection → m130；gradual-reform-path → m71；great-conversation → m96；growth-audit → m141；guided-discovery → m58；guided-fading → m59；guided-inquiry-boundary → m138
+gauge-domain-audit → m84；gear-model → m157；genetic-audit → m160；goal-focus-audit → m134；golden-age-audit → m96；good-enough-care → m89；good-life-standard → m169；gowin-vee-dissection → m130；gradual-reform-path → m71；grasps-task-designer → m119；great-conversation → m96；growth-audit → m141；guided-discovery → m58；guided-fading → m59；guided-inquiry-boundary → m138
 
 ### H
 
@@ -239,3 +239,4 @@ yushi-sunmo → m108
 ### Z
 
 zangxiuxiyou-rhythm → m108；zero-point-portfolio → m172；zone-mode-form → m122；zpd-calibration → m82；zpd-zone-locator → m80
+
