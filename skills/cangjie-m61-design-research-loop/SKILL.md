@@ -3,7 +3,8 @@ name: cangjie-m61-design-research-loop
 description: |
   当你做了一个教学/产品/培训改进，想知道它到底有没有效、为什么有效、对谁有效，并要把结论交给别人复用时使用。语言信号：「这个方案到底有没有用」「怎么证明有效」「为什么别人照做没效果」「下一轮改什么」。适用于课堂行动研究、教育产品迭代、培训项目评估、政策试点；不适用于一次性交付且不再迭代的项目或纯理论推演。英文触发：design-based research / intervention loop / evidence of effectiveness / iterative redesign.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 4.7「本书专属'问—设—证—释—改—返'六步闭环」；4.2「设计研究：在迭代中同时产出设计与理论」；第9章 Barab（pp.177–195）
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2022年第三版官方目录，章节正文未读取）：第9章 “Design-Based Research: A Methodological Toolkit for Engineering Change”，作者Sasha Barab。原字段中的4.2、4.7均为解析文件内部锚点；“问—设—证—释—改—返”六步闭环是本库跨章节综合，不是Sawyer原著或Barab第9章提出的原有固定流程。
 tags: [design-based-research, iteration, evidence, mechanism, scaling]
 related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-metacognition-calibration, cangjie-m61-knowledge-building-version]
 ---
@@ -124,6 +125,6 @@ related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loo
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.7六步闭环、4.2设计研究、第9章pp.177–195、4.2四份档案多处佐证）／V2 ✓（可外推到教育产品迭代、培训评估、政策试点等书中未明说场景）／V3 ✓（"终点不是有效/无效标签而是机制边界成本""区分理论/执行/测量三种失败"为反直觉判断）
+- **三重验证**：V1 ✓（4.7解析文件中的六步闭环（本库综合）、4.2设计研究、官方目录中的第9章候选映射、4.2解析文件内部锚点；章节正文未读取）／V2 ✓（可外推到教育产品迭代、培训评估、政策试点等书中未明说场景）／V3 ✓（"终点不是有效/无效标签而是机制边界成本""区分理论/执行/测量三种失败"为反直觉判断）
 - **来源文件**：R.基思·索耶《剑桥学习科学手册（第3版）》.md
 - **蒸馏时间**：2026-12-18
