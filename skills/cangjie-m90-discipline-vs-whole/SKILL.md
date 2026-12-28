@@ -3,7 +3,8 @@ name: cangjie-m90-discipline-vs-whole
 description: |
   当你要判断一个教育方案/学校文化偏"纪律规训"还是偏"全人成长"，或想在这两极之间找平衡时使用。语言信号：「管得太严还是太松」「要纪律还是要个性」「这学校是规训还是育人」「两种方法哪个对」。适用于德育方案评估、学校文化诊断、课程与管理制度设计、比较不同教育传统；不适用于纯粹的事务管理或两极都不适用的中性情境。英文触发：discipline vs whole person / strict vs holistic education / school culture /规训 vs 全人.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_chapter: 第2节「总纲与学术坐标」核心立论④；第3节「全书思维框架」F4 两极框架；第8节「认知迁移体系」模型4 纪律-全人张力
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第2节「总纲与学术坐标」核心立论④；第3节「全书思维框架」F4 两极框架；第8节「认知迁移体系」模型4 纪律-全人张力（解析文件内部锚点，非原著正式章节）
 tags: [discipline, whole-person, school-culture, tension, balance]
 related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-educate-for-person, cangjie-m90-teleology-four-critiques, cangjie-m90-socialization-lens]
 ---
