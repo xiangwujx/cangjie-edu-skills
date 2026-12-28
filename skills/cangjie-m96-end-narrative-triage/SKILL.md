@@ -117,6 +117,7 @@ related_skills: [cangjie-m96-golden-age-audit, cangjie-m96-triple-expulsion-diag
 - contrasts-with: `cangjie-m96-triple-expulsion-diagnosis`（文本鉴别 vs 组织诊断）
 - contrasts-with: `cangjie-m96-inverted-pyramid-audit`（公共文本 vs 个人生活）
 
+- contrasts-with: `cangjie-m96-great-conversation`（批判性文本鉴别与建设性经典对话的功能不同）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第八节实操方法论、第七节时代边界与具名对手表、第十二节总括多处佐证）／V2 ✓（可外推到公共论战阅读、评论写作、改革主张辨析）／V3 ✓（"诊断是职业、知识还是意义"三分法为反直觉判断）
