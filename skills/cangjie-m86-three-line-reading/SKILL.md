@@ -3,7 +3,8 @@ name: cangjie-m86-three-line-reading
 description: |
   当你读一套"阶段论/发展论/心理学理论"，发现它极易被读成一张排行榜或等级表，想保持三线并读、不把它简化时使用——结构线、证据线、哲学线同时跟进。语言信号：「别读成排行榜」「这理论怎么读」「结构证据价值分不清」「他在说事实还是主张」。适用于读理论原典、学术审计报告、德育/发展心理学文本；不适用于只需速览结论或纯应用手册。英文触发：three-line reading / structure evidence philosophy / avoid ranking table / read theory critically.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 阅读方法说明「五层认知进阶与SQ3R」；表2「五层认知进阶与本书阅读任务」；第9章「完成度自检」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 阅读方法说明「五层认知进阶与SQ3R」；表2「五层认知进阶与本书阅读任务」；第9章「完成度自检」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [reading-method, three-lines, critical-reading, theory, anti-ranking]
 related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, cangjie-m86-withdrawal-condition]
 ---
