@@ -3,8 +3,8 @@ name: cangjie-m166-knowledge-base-checkup
 description: |
   当你想知道一节课/一次培训到底是在教知识还是在教思维、学生是在复述答案还是在解决问题时使用。语言信号：「这节课上得很顺但好像没思维」「学生都在记笔记」「讲过了但没想过」「怎么判断思维有没有发生」。适用于听课评课、教学设计自检、培训效果复盘、识别"思维标准件"课堂；不适用于纯知识识记目标（如背单词）或只需传递事实的场合。英文触发：knowledge-based education checkup / standardized thinkers / thinking vs memorizing / thinking-free lesson。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 第2章“关于思维的研究及若干结论”（p.53）、第3章“思维课程的开发”（p.103）和第4章“思维课堂的构建”（p.159）。知识本位体检表为本Skill构造的课堂诊断工具。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第2章“关于思维的研究及若干结论”（pp.53–102）、第3章“思维课程的开发”（pp.103–158）和第4章“思维课堂的构建”（pp.159–208）。知识本位体检表为本Skill构造的课堂诊断工具。
 tags: [knowledge-critique, standardized-thinkers, thinking-detection, lesson-audit, diagnose]
 related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-thinking-ignition-point, cangjie-m166-question-reframing, cangjie-m166-five-dimension-system]
 ---
