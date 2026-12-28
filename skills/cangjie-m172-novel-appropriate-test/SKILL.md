@@ -2,8 +2,9 @@
 name: cangjie-m172-novel-appropriate-test
 description: |
   当你要评审一个创意/创新提案，纠结"这算不算真创新"，或想同时避免"陈词滥调"和"离谱空想"两个极端时使用。语言信号：「这算不算真创新」「太保守还是太离谱」「怎么评审创意方案」。适用于创新评审、头脑风暴筛选、创作自查、产品创意评估；不适用于纯执行类方案或只需合规检查的场合。英文触发：novel and appropriate / creativity criteria / creative evaluation / idea screening / Boden creativity.
-source_book: 《艺术、心灵与大脑》 霍华德·加德纳
-source_chapter: 第2节 核心立论其四；F4 创造力双标准；第4节 创造力单元；第5节 双标准自查；第6节 金句⑤；第7节 纠偏三／博登对手
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
+source_chapter: Part V “The Heights of Creativity”关于创造过程与作品评价的讨论；Part I “Masters”提供艺术家个案背景。新颖—适当双标准是本Skill的分析框架，不应未经核验称为Gardner在本书提出的正式评分模型。
 tags: [creativity, novel, appropriate, evaluation, idea-screening, boden]
 related_skills: [cangjie-m172-art-as-lab, cangjie-m172-symbol-system-analysis, cangjie-m172-three-pillar-audit, cangjie-m172-u-curve-observation]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m172-art-as-lab, cangjie-m172-symbol-system-analysis, c
 
 ## I — 方法论骨架 (Interpretation)
 
-创造力的双标准是全书第二件工具：一个解答要算创造，必须同时"新颖"（不常见）与"适当"（不离谱），二者缺一不可。加德纳用这条标准把创造从"新奇崇拜"和"守成主义"两极之间拉回来。
+本Skill将创造性成果的评价整理为“新颖性”与“适切性”两个观察维度；这是便于分析的双维框架，不应未经原文定位就称为Gardner提出的正式评分标准或充分必要条件。加德纳用这条标准把创造从"新奇崇拜"和"守成主义"两极之间拉回来。
 
 机制是"两票制"：新颖一票、适当一票，必须双票通过。新颖相对易判——是否打破常规；适当依赖领域共识——是否在所属领域成立、有价值。它对抗的是"为新而新"（只求怪异）和"正确但平庸"（只求稳妥）两种错觉。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m172-art-as-lab, cangjie-m172-symbol-system-analysis, c
 - **问题**：如何判断一件作品/解答是否创造？
 - **方法论的使用**：用新颖与适当两条标准分析艺术家个案的解答。
 - **结论**：双标准缺一不可，适当的判断依赖领域共识。
-- **结果**：构成创造力章的核心检验方法。
+- **结果**：作为本Skill的创意分析框架；具体作品是否创造，仍需结合领域标准与专家判断。
 
 ### 案例 2：双标准自查落为教学工具（第5节／第8节 实操）
 - **问题**：评审者如何用双标准评审创新提案？
@@ -118,6 +119,13 @@ related_skills: [cangjie-m172-art-as-lab, cangjie-m172-symbol-system-analysis, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4节创造力单元、第5节自查、第6节金句⑤、第7节纠偏三、第8节实操多处佐证，均【转述·推断】）／V2 ✓（可外推到提案评审、创作自查等书中未明说场景）／V3 ✓（"适当依赖共识即行会""教适当则压新颖"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术、心灵与大脑》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
+- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
+- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
+- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
+- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
+- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **审计日期**：2026-12-28
