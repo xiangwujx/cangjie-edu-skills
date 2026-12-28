@@ -3,6 +3,7 @@ name: cangjie-m127-joy-calibration
 description: |
   当你设计一节课、一个活动、一次会议或一段亲子时光，想判断它是否真的有效、而不是"上完了就算"时使用。语言信号：「孩子是熬到结束还是盼着明天」「怎么让活动有吸引力」「兴致最高时收尾」「上完都没感觉」。适用于课程与活动设计、团队会议、家庭教育、研学营设计；不适用于纯安全演练或必须完成的苦役式任务，也不把快乐等同放纵或轻松。英文触发：joy as signal / end at peak interest / look forward to tomorrow / delight calibration.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 2.2「理论革新·快乐学校范式」；4.2「快乐学校（The School of Joy）」；6「心灵教育九步闭环·第三步快乐设计」；9.1「快乐校准器」；7.2「核心短句·在兴致最高处结束」
 tags: [joy, engagement, activity-design, motivation, calibration]
 related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-five-education-lens, cangjie-m127-study-the-child]
