@@ -119,7 +119,7 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 
 ### 容易混淆的邻近方法论
 
-- 与皮亚杰阶段论不同：皮亚杰的阶段年龄绑定、不可逆，本 skill 的阶段循环、跨尺度、始终并存。
+- 与皮亚杰阶段论比较时，不简化为“年龄绑定与循环阶段”的二分；应分别比较阶段划分依据、发展机制、适用领域和证据。
 
 ---
 
@@ -127,7 +127,7 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 
 - composes-with: `cangjie-m167-freedom-discipline-calibration`（三阶段的放收切换）
 - part-of: `cangjie-m167-inert-ideas-audit`（阶段定位所需的过程证据）
-- composes-with: `cangjie-m167-living-ideas-link`（综合阶段用三重联结落地）
+- composes-with: `cangjie-m167-living-ideas-link`（综合阶段强调运用、检验与新组合）
 - contrasts-with: `cangjie-m167-few-but-deep`（一个管时间节律，一个管内容取舍）
 
 ## 审计信息
