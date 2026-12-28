@@ -3,7 +3,8 @@ name: cangjie-m84-mutual-liberation
 description: |
   当你设计教育、公益或帮助他人的方案，想检验它究竟是在解放对方还是单向占有，或想理解为什么"帮助孩子"也会反过来改变成人时使用。语言信号：「这到底是在帮谁」「是不是我们一厢情愿」「单向付出为什么累」「怎么让双方都成长」。适用于教育设计、亲子关系、公益/帮扶项目、导师制、组织赋能；不适用于纯单向的服务交付场景。英文触发：mutual liberation / who is being liberated / one-way help critique / reciprocal growth.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_chapter: 4.2「双向解放（Mutual Liberation）」；1.2「立论四·双向解放论」；6「第九步·双向记录Archive」；9.1「双向解放律」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 4.2「双向解放（Mutual Liberation）」；1.2「立论四·双向解放论」；6「第九步·双向记录Archive」；9.1「双向解放律」（解析文件内部锚点，非原著正式章节）
 tags: [mutual-liberation, reciprocity, education-ethics, reflexivity, relational]
 related_skills: [cangjie-m84-amnesia-return, cangjie-m84-rights-subject, cangjie-m84-no-standard-age]
 ---
