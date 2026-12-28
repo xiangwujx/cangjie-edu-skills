@@ -121,7 +121,7 @@ related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-transla
 - composes-with: `cangjie-m180-act-dont-talk`（退出战场的近邻技术）
 - composes-with: `cangjie-m180-mistaken-goals-translator`（读目的 + 划边界）
 - composes-with: `cangjie-m180-encouragement-refill`（退出后仍给予鼓励与关注）
-- related-to: `cangjie-m181-task-separation-home`（区分儿童冲突中的成人介入，与父母对学习和成长任务的长期代管）
+- related-to: `cangjie-m181-task-separation-home`（区分孩子个别关系/具体个人事务的介入边界，与父母对学习和成长任务的长期代管）
 
 ## 审计信息
 
