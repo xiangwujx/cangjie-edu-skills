@@ -1,15 +1,17 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part IX reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's Christian religious assumptions are historically situated; this Skill treats them as source content and does not prescribe a religion for learners."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-religious-education-and-fear-boundaries
 description: Analyse how religious ideas are introduced gradually while avoiding fear-based superstition and intimidation.
 source_chapters:
   - "Part IX"
-
+---
 # 宗教教育与恐惧边界
 ## R — Role
 审查价值和宗教观念的引入是否符合学习者理解能力，并避免以恐惧操控儿童。
