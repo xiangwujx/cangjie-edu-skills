@@ -3,7 +3,8 @@ name: cangjie-m117-verb-level-diagnosis
 description: |
   当你看到目标或题目里的"分析""理解"等动词，想判断它到底落在哪个认知层级、是否被动词标签误导时使用。语言信号：「这题真的在分析层吗」「写了分析就算高阶吗」「动词能不能当层级」「这条目标到底多难」。适用于判读单条目标/试题的实际认知需求、纠正动词标签化误用；不适用于整体分布统计或目标撰写本身。英文触发：verb-level diagnosis / cognitive level of a task / Bloom's verbs misuse / depth of processing.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第8节认知迁移体系·模型1「动词-层级诊断」与模型2「知识不等于低级」；第6节行为目标；第7节【纠偏】常见误读·动词标签化
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第8节认知迁移体系·模型1「动词-层级诊断」与模型2「知识不等于低级」；第6节行为目标；第7节【纠偏】常见误读·动词标签化（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [diagnosis, verb, cognitive-level, depth, misreading]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility]
 ---
