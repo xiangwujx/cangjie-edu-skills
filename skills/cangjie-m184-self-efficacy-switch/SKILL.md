@@ -6,7 +6,7 @@ source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Pers
 source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
 source_chapter: 第二版第4章“Social Cognitive Theory and Self-Regulated Learning”（Dale H. Schunk），关于自我效能、目标、策略与学习表现的关系。总开关是本Skill的比喻，不是原著术语。
 tags: [self-efficacy, belief, small-wins, goal-setting, motivation]
-related_skills: [cangjie-m184-attribution-retrain, cangjie-m184-three-cycle-model, cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosis]
+related_skills: [cangjie-m184-attribution-retrain, cangjie-m184-three-cycle-model, cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosis, cangjie-m92-intrinsic-motivation-three, cangjie-m123-three-needs-audit, cangjie-m154-motivation-three-plug]
 ---
 
 # 自我效能总开关：先信，后会
