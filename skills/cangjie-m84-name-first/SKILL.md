@@ -3,7 +3,8 @@ name: cangjie-m84-name-first
 description: |
   当孩子说了一句看似"胡思乱想""没意义"的话或做了奇怪的事，你需要先给它正名、判断它究竟属于哪类童年哲学文本，而不是急着纠正或敷衍时使用。语言信号：「这算不算胡思乱想」「孩子说怪话」「他问这个没意义吧」「先别急着否定」。适用于亲子对话、课堂提问处理、儿童行为解读、把童年现象当作哲学文本；不适用于单纯的行为管理与安全规训。英文触发：name it first / not mere nonsense / childhood philosophy / reframe the question.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_chapter: 6「童年哲学守护九步闭环·第一步正名Name」；9.1「正名优先律」；4.1「引言·开悟」；7.1论点七
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 6「童年哲学守护九步闭环·第一步正名Name」；9.1「正名优先律」；4.1「引言·开悟」；7.1论点七（解析文件内部锚点，非原著正式章节）
 tags: [naming, reframe, childhood-philosophy, validation, first-step]
 related_skills: [cangjie-m84-no-standard-age, cangjie-m84-gauge-domain-audit, cangjie-m84-amnesia-return]
 ---
