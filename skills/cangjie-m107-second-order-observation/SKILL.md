@@ -3,7 +3,8 @@ name: cangjie-m107-second-order-observation
 description: |
   当你在评估一个系统、团队或自己的判断，却发现"观察者本身也在系统里"，需要考虑自己如何参与了所见之事时使用。语言信号：「我看到的真的是这样吗」「是不是我的观察方式造成了这个结果」「旁观者视角靠不住」「我们都在系统里」。适用于复盘、组织诊断、研究设计、自我反思与 AI 输出评估；不适用于需要快速事实核定的简单场景。英文触发：second-order observation / observing the observer / black box method / reflexivity / observer effect.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_chapter: 第四节方法⑤控制论黑箱法；第三节（阿什比与冯·福斯特、二阶控制论「观察的观察」）；第七节模型6「二阶观察模型」；第五节论点六「他者也是建构」；第四节方法①自传民族志
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
+source_chapter: 第四节方法⑤控制论黑箱法；第三节（阿什比与冯·福斯特、二阶控制论「观察的观察」）；第七节模型6「二阶观察模型」；第五节论点六「他者也是建构」；第四节方法①自传民族志（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
 tags: [second-order, reflexivity, cybernetics, black-box, self-observation]
 related_skills: [cangjie-m107-construct-audit, cangjie-m107-viability-over-truth, cangjie-m107-error-archaeology, cangjie-m107-construct-five-steps]
 ---
