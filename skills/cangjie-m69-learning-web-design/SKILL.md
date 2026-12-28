@@ -3,6 +3,7 @@ name: cangjie-m69-learning-web-design
 description: |
   当你想为一个学习/成长需求设计支持，却只会"开一门课"，或想把资源连接成开放网络而非依赖单一机构供给时使用。语言信号：「除了上课还能怎么学」「找不到合适的学习资源」「有没有同伴/高手可以带」「不要只给我一门课」。适用于学习平台设计、社区教育、企业学习体系、知识共享组织；不适用于高风险专业系统训练或质量/认证/安全无底线的纯自发场景。英文触发：learning webs / four networks / skill exchange / peer matching / connect don't produce.
 source_book: 《去学校化社会》 伊万·伊利奇
+source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第六章「学习网络」；第三节「M3四网络模型」；表6-1「学习网络／同伴匹配／技能交换」；表6-2 判断J8（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [learning-networks, four-resources, peer-matching, skill-exchange, design]
 related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
