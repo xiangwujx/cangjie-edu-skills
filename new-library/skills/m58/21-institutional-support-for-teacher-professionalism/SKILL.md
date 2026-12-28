@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["6"]
 tags: [教师发展, 教师自主, 专业支持, 教师培训, 教育制度, 教学条件]
 claim_status: [原著明示, 文本概括, 操作化扩展]
+related_skills: [durkheim-pedagogical-culture-for-reform, sato-vision-leadership, sato-gradual-reform-path]
 ---
 
 # R — Role
