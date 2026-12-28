@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: supplementary_primary_article_summary_plus_operational_extension
 source_book_role: supplementary_author_work_not_yet_verified_in_target_edition
 tags: [digital-divide, access, use, outcomes, inequality]
-related_skills: [cangjie-m100-digital-native-myth-debunk, cangjie-m100-six-level-context-audit]
+related_skills: [cangjie-m100-digital-native-myth-debunk, cangjie-m100-six-level-context-audit, how-people-learn-technology-supported-learning-design, cangjie-m136-technology-affordance-evaluation]
 ---
 
 # 接入之外的数字鸿沟：从资源拥有到使用与结果
