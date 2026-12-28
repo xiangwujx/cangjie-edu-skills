@@ -5,7 +5,7 @@ description: |
 source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
 source_chapter: 1.2立论一（需要论）；4.2三种基本心理需要；9.1三需要温度计；六、动机保护九步闭环·第二步需要审计
 tags: [motivation, needs-audit, autonomy, competence, relatedness]
-related_skills: [cangjie-m123-soma-reward-test, cangjie-m123-autonomy-support-five, cangjie-m123-motivation-nine-step]
+related_skills: [cangjie-m123-soma-reward-test, cangjie-m123-autonomy-support-five, cangjie-m123-motivation-nine-step, cangjie-m92-intrinsic-motivation-three, cangjie-m154-motivation-three-plug, cangjie-m184-self-efficacy-switch, cangjie-m184-choice-conditions]
 ---
 
 # 三需要温度计：动机出问题，先查营养而不是查意志
