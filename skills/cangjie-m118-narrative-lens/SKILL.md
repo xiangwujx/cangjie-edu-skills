@@ -3,6 +3,7 @@ name: cangjie-m118-narrative-lens
 description: |
   当你要把一个"去叙事的定论"（定律、结论、知识点）讲活，或想理解自我/社会认同如何靠故事建构时使用。语言信号：「怎么把知识讲成故事」「结论背后的探究史」「范式模式和叙事模式」「我是谁的故事」。适用于科学教育叙事重构、定论课改造、自我叙事反思、社会理解教学；不适用于 needing 严格精确验证的场合（叙事不能替代概念严谨）。英文触发：narrative construal / narrative vs paradigm / narratives of science / story of inquiry.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
+source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
 source_chapter: 第6章「科学的叙事」；第7章「现实的叙事建构」；二、核心学术价值·2.4；四、关键核心概念·叙事建构现实/科学的叙事
 tags: [narrative, paradigm, science-story, identity, meaning]
 related_skills: [cangjie-m118-possibility-audit, cangjie-m118-three-time-curriculum, cangjie-m118-knowing-by-doing, cangjie-m118-culture-nine-step-loop]
