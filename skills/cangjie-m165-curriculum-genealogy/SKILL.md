@@ -30,6 +30,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 ---
 
 ## A1 — 书中的应用 (Past Application)
+> **案例归属说明：**以下案例用于展示方法的文本依据与应用方式；除明确标注为作者报告的具体案例者外，均为解析者重组或本Skill构造，不代表Apple原著中的实证案例。
+
 
 ### 案例 1：课程"正统"的取证（第四节表4-1／第五节三）
 - **问题**：当下被当作"基础""通识"的内容，看上去像自古如此。
