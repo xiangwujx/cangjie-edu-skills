@@ -2,8 +2,9 @@
 name: cangjie-m186-language-meaning-audit
 description: |
   当讨论陷入同词异义、抽象词含混、定义循环或术语压过实际观念时使用。语言信号：「我们说的是同一个意思吗」「这个词到底指什么」「定义越说越抽象」。适用于论文写作、跨学科沟通、概念教学、政策和组织讨论；不适用于只做语法纠错。英文触发：meaning of words / nominal essence / ambiguity / verbal dispute / definition audit.
-source_book: 《人类理解论》 约翰·洛克
-source_chapter: Book III, Chapters I–XI “Of Words or Language in General” through “Of the Remedies of the Foregoing Imperfection and Abuses”
+source_book: *An Essay Concerning Human Understanding* — John Locke；中文译本：《人类理解论》（胡景钊校勘全译本，2017；另有关文运译本）。
+source_edition: Original publication: London, 1690 (published late 1689); Locke revised the work across the 1694, 1695, 1700, and 1706 editions. Standard critical edition: Peter H. Nidditch (ed.), *An Essay Concerning Human Understanding*, Clarendon Press/Oxford University Press, 1975. Chinese critical translation: *论人类的认识*（亦题《人类理解论》）, 胡景钊译, 上海人民出版社, 2017, 804 pp., ISBN 9787208144194; based on Nidditch's critical edition and compares seven English editions. Earlier Chinese translation: *人类理解论*, 关文运译, 商务印书馆, 1959, 2 vols., ISBN 9787100011372; catalog record states it was translated from the 1902 George Bell collected-works edition.
+source_chapter: Book III, Chapters I–XI，关于词语作为观念符号、一般名称、抽象、实体名称、混合样态名称及语言滥用。
 tags: [language, definition, ambiguity, concepts, communication]
 related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-source-trace, cangjie-m186-inquiry-improvement-loop, cangjie-m186-innateness-premise-audit]
 ---
@@ -36,7 +37,7 @@ related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-sou
 - **问题**：人们使用复杂的道德名称，却未必拥有清楚一致的观念。
 - **方法论的使用**：洛克指出，儿童往往先学会混合样态和道德词语的声音，之后才通过解释和社会用法形成相应观念。
 - **结论**：道德词语尤其容易出现意义不确定。
-- **结果**：在争论「正义」「责任」等词时，先要求双方列出具体行为与判断标准。
+- **结果**：在争论“正义”“责任”等词时，先要求双方列出所指观念、具体行为与判断标准；词义澄清并不自动证明命题为真。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -98,6 +99,16 @@ related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-sou
 - contrasts-with: `cangjie-m186-knowledge-boundary-map`
 
 ## 审计信息
-- **三重验证**：V1 ✓（Book III, Chapters I–XI）／V2 ✓（论文写作、跨学科讨论、概念教学）／V3 ✓（同名不等于同义；定义清楚也不等于命题真实）
-- **来源文件**：约翰·洛克的《人类理解论》第二卷(1).epub
-- **蒸馏时间**：2026-12-22
+
+- **验收状态**：V1 1690年原著出版信息、四卷结构、各Skill的Book/Chapter定位及两种主要中文译本书目信息核对通过；个别案例的版本增补关系已标注。已核对Nidditch校勘本、2017年胡景钊校勘全译本馆藏记录及1959年关文运译本MARC信息。V2 未独立测试（教育理念审查、概念教学与研究设计迁移为纸面推演）；V3 未系统检验（先天结构、认知科学、现代语言哲学与科学知识边界未完成跨学科实证审查）。
+- **原著底本**：John Locke, *An Essay Concerning Human Understanding*. First published 1690 (issued late 1689); Locke revised the text through the 1694, 1695, 1700 and 1706 editions.
+- **校勘参照本**：Peter H. Nidditch (ed.), *An Essay Concerning Human Understanding*, Clarendon Press/Oxford University Press, 1975. 该版以1700年第四版为底本，并提供版本校勘，是现代研究的重要标准版本。
+- **中文校勘全译本**：《论人类的认识》（亦题《人类理解论》），胡景钊译，上海人民出版社，2017，804页，ISBN 9787208144194；据Nidditch校勘本翻译，并参考比较洛克该书七个英文版本。
+- **早期中文译本**：《人类理解论》，关文运译，商务印书馆，1959年，上下两册，ISBN 9787100011372。馆藏MARC记录注明该译本据1902年George Bell版《洛克哲学著作》第一卷译出；它与2017年校勘全译本的底本不同，页码与文字不能混用。
+- **文本结构**：全书四卷（Book I–IV）。Book I反驳先天观念与先天实践原则；Book II讨论观念来源与构成；Book III讨论语言与词语；Book IV讨论知识、概率、推理与错误同意。
+- **版本差异提示**：Book II, Chapter XXXIII “Of the Association of Ideas”在后期版本中增入（第四版1700年）；引用该章时须说明所据版本，不能假定1690年初版已包含该章。
+- **理论归属规则**：先天观念批判、感觉与反省、简单/复杂观念、观念联想、语言意义、知识等级与概率判断来自Locke原著；先天前提审计、经验来源追踪、观念构造图、联想错误审计、语言意义审计、知识边界图与探究改进闭环为本Skill操作化。
+- **历史语境边界**：原著使用的“idiots”等词汇属于17世纪历史语境，现代引用须注明其历史用语，避免将其转化为当代身份标签。Locke的经验论不等于否认一切先天认知结构，也不能直接替代现代发展心理学、遗传学或认知科学证据。
+- **文本核验限制**：已核对版本、Book/Chapter定位及两种中文译本底本差异；未逐页审计Nidditch校勘本与2017年译本全部正文。所有页码应按具体版本标注。
+- **书目核对来源**：Nidditch 1975校勘本；上海人民出版社2017年胡景钊译本记录；商务印书馆1959年关文运译本MARC记录；Cambridge University Press《剑桥洛克〈人类理解论〉指南》。
+- **审计日期**：2026-12-28
