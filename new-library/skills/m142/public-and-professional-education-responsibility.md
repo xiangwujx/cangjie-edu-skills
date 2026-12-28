@@ -1,15 +1,17 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "The public/expert division is Dewey's early twentieth-century institutional argument and should be critically reconsidered in current democratic governance."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-public-and-professional-education-responsibility
 description: Distinguish public authority over educational ends from professional expertise over technical means.
 source_chapters:
   - "Introduction, Education as a Public Business and Education as Expert Service"
-
+---
 # 教育公共责任与专业判断边界
 ## R — Role
 明确公众、教育专业人员和学校管理者在教育目标、方法和结果评价中的职责边界。
