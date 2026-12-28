@@ -17,6 +17,9 @@ related_skills:
   - cangjie-m128-love-as-attentive-presence
   - cangjie-m128-mutual-learning-reflection-archive
   - cangjie-m128-family-dialogue-circle
+  - cangjie-m112-parent-self-modification
+  - cangjie-m120-parenting-concern-response-coordinator
+  - cangjie-m129-class-family-meeting-problem-solving
 ---
 
 # 费鲁奇亲子关系协调器
