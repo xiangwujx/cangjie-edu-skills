@@ -3,7 +3,8 @@ name: cangjie-m117-level-distribution-audit
 description: |
   当你拿到一份课程文件、教学大纲或一整张试卷，想看它整体偏在哪个认知层次、是否"记忆层独大"时使用。语言信号：「这份大纲是不是太浅」「题目层级分布怎么样」「怎么发现目标偏记忆」「高阶目标够不够」。适用于课程文件体检、试卷整体分析、培训大纲结构诊断；不适用于评判单条目标写法或单题层级。英文触发：level distribution / cognitive load of curriculum / memory-level dominance / taxonomy audit.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第8节认知迁移体系·模型4「层级分布审计」；第5节问题与操作化·真问题二；第8节〔应用〕实操方法论·备课应用/考试审计
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第8节认知迁移体系·模型4「层级分布审计」；第5节问题与操作化·真问题二；第8节〔应用〕实操方法论·备课应用/考试审计（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [audit, distribution, curriculum, cognitive-level, balance]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-verb-level-diagnosis, cangjie-m117-alignment-audit, cangjie-m117-taxonomy-humility]
 ---
