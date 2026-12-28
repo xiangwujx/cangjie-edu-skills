@@ -3,8 +3,8 @@ name: cangjie-m106-science-learning-loop
 description: |
   当你"学了就忘、考了就崩"想从头搭一套完整学习流程、要设计备考/培训的整体方案，或想把检索、间隔、穿插等策略串成闭环时使用。语言信号：「学了就忘」「系统的学习方法」「完整备考计划」「怎么安排整个学习过程」「从零搭学习方案」。适用于备考、系统自学、培训课程设计、团队学习项目；不适用于单次快速查询或零散知识点记忆。英文触发：science of learning / learning loop / study system / learning workflow / deliberate learning cycle.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 六「解决问题逻辑：可复用的完整思维解题闭环」科学学习九步闭环；三「全书思维框架」九环；8.1「写给大家的学习策略」；9.2「从书本到方法论的迁移路径」（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick: The Science of Successful Learning*, The Belknap Press of Harvard University Press, Cambridge, MA, 2014 first edition, print ISBN 978-0-674-72901-8, eBook ISBN 978-0-674-41937-7, xi + 313 pages. Peter C. Brown is a writer; Roediger and McDaniel are cognitive psychologists. Source coverage: Harvard University Press/De Gruyter official bibliographic record, frontmatter and complete contents; author-collaborator resource page summarizes Chapters 1–8. No continuous chapter text was obtained, so all chapter mappings are topic-level only and all Skill procedures remain library operationalizations.
+source_chapter:跨章节综合：旧Skill九步科学学习闭环覆盖第1—8章，是本库整合Brown等人介绍的多种策略形成的工作流，不是作者命名模型。所有步骤和内部节次均为本库锚点；全书正文未取得。
 tags: [learning-loop, study-system, workflow, nine-steps, exam-preparation]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule, cangjie-m106-interleaving-variation, cangjie-m106-fluency-calibration]
 ---
