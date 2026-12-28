@@ -5,7 +5,7 @@ description: |
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
 source_chapter: 合规说明「纠偏」；6.3「原文金句·逐字核验」；7.5「纠偏·常见误读三则」；7.1「理论局限与时代边界」
 tags: [falsifiability, verification, misquote, myth-busting, rigor]
-related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construction, cangjie-m88-perceptual-learning-window, cangjie-m88-dual-trace-memory]
+related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construction, cangjie-m88-perceptual-learning-window, cangjie-m88-dual-trace-memory, cangjie-m148-falsifiability-audit]
 ---
 
 # 可证伪审计：区分原典精确表述与流行口号
