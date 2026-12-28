@@ -3,7 +3,8 @@ name: cangjie-m62-four-selves-map
 description: |
   当你面对一个孩子、学生或成人，不知道该用"讲道理""给身体接触"还是"共情"去回应，或想避免按月龄给孩子打分时使用。语言信号：「他到底处在哪个阶段」「按月龄是不是落后了」「我该用什么方式对他」「四层怎么区分」。适用于婴幼儿照护、教育诊断、咨询中的自我状态辨识、成人反刍；不适用于需要具体养育操作步骤或医学发育评估的场景。英文触发：four selves / layers not stages / emergent core subjective verbal self / where is the child.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第二节「总纲与学术坐标」二「四层自我感与四个关系领域」；第三节「认知迁移建构」模型一「四层地图」
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第二节“总纲与学术坐标”及第三节模型一。1985年原著正式章节与正文内容尚未直接核验；四种自我感的正式理论结构须以原著正文为准。
 tags: [four-selves, layers-not-stages, selfhood, developmental-map, attunement]
 related_skills: [cangjie-m62-core-self-four-pillars, cangjie-m62-attunement, cangjie-m62-language-split, cangjie-m62-micro-analysis]
 ---
