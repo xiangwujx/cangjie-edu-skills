@@ -3,8 +3,8 @@ name: cangjie-m87-authority-yielding
 description: |
   当你身为教师/管理者/家长，发现别人对你"绝对服从、言听计从"，或你想把权威从"服从"改造成"唤醒责任与敬畏"时使用。语言信号：「他们太听我的话了」「怎么避免崇拜式服从」「我是不是太权威了」「把权威还给真理」。适用于师生关系、团队领导、亲子教养、教练关系；不适用于需要明确权责与纪律的紧急指挥场景。英文触发：true authority / authority yielding / resist idolization / authority of truth.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
-source_chapter: 第10章「作为教育源泉的真正权威」；4.2「核心概念精释·真正的权威」；六.第五步「权威让渡」；论点四；五.Q5「权威悖论」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target work: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*, selected, arranged and introduced by Hermann Horn, R. Piper & Co., München, 1977 first edition, 388 pages. The 1981 Deutscher Taschenbuch Verlag (dtv 1617), 387-page edition is an authorized unchanged reprint of the 1977 copyright text; the 1992 Piper edition, 388 pages, is the second edition. The 1983 Chinese title 《甚么是教育》 translates Horn's edited reader, not an education monograph independently authored by Jaspers. Source coverage limit: 1992 edition contents/front matter and 1977/1981/1992 bibliographic records checked; relevant original passages from Jaspers, *Die Idee der Universität* (1923) were read; the 1946 revised edition was cross-checked separately. Other selections in Horn's reader have not all been traced to their original Jaspers works.
+source_chapter:直接原始来源：Karl Jaspers, *Die Idee der Universität*, 1923 first edition中关于Meistererziehung与Sokratische Erziehung的段落；1946年修订版与1923年文本须分开标注。该内容不是Horn 1977/1992读本中的“第10章”；读本只将Jaspers不同作品选编到“Erziehung”主题之下。旧解析文件的4.2、六.第五步和Q5均为内部锚点。
 tags: [authority, humility, responsibility, relation, socratic]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-maieutic-questioning, cangjie-m87-nine-step-loop, cangjie-m87-bildung-soaking]
 ---
