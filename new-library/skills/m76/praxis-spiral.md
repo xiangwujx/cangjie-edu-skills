@@ -2,6 +2,8 @@
 id: freire1968-praxis-reflection-action
 name: 实践反思迭代
 skill_type: iteration
+source_book: "Paulo Freire, Pedagogia do Oprimido (1968 Portuguese manuscript; later Portuguese edition used for bibliographic comparison)"
+source_chapters: "Chapters 1 and 4 (TOC-level thematic mapping; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
