@@ -23,11 +23,11 @@
 | M180 | 6 张 |
 | M181 | 7 张 |
 
-README 原有历史统计已更正为 128 册、906 张，并注明 M105 未登记；FRAMEWORK.md 的规模统计已同步。
+README 与 FRAMEWORK.md 的规模统计已同步为当前 128 册、907 张，并注明 M105 未登记。
 
-M119 的旧版 GRASPS Skill 已于 2026-12-25 被删除（提交说明：该Skill声称七要素却只定义六项）。根目录 catalog.json 与 SKILL-INDEX.md 曾残留该ID，导致登记数907、实际文件906。本轮已从catalog.json移除该无效ID，并按tools/mkindex2.py的生成逻辑重新生成SKILL-INDEX.md；全库路径复核后，906个登记文件全部存在，孤立文件为0。M119 的 new-library 是并行独立重建库，包含11项新格式Skill，不计入根目录 skills/**/SKILL.md 的906项统计。
+M119 的旧版 GRASPS Skill 已于 2026-12-25 被删除（提交说明：该Skill声称七要素却只定义六项）。当时曾出现catalog登记数907、实际文件906的短暂不一致，随后从catalog移除无效ID并重新生成索引；当时906个正式登记文件全部存在。此后M160新增第8项Skill，当前基线已更新为907。M119的new-library属于并行独立重建库，不计入根目录正式Skill统计。
 
-**范围说明：**本轮根目录整体验收以 `skills/**/SKILL.md`、`catalog.json` 和 `SKILL-INDEX.md` 为活动索引范围。`new-library/` 是并行独立重建库，当前有84个书目目录、749个新格式Skill文件，README标记47本已完成；它不并入根目录906项统计，也未在本轮修改。若后续要求将新库一并纳入验收，将作为独立索引体系处理，不与根目录编号和文件混算。
+**范围说明：**本轮根目录整体验收以 `skills/**/SKILL.md`、`catalog.json` 和 `SKILL-INDEX.md` 为活动索引范围。`new-library/` 是并行独立重建库，不并入根目录正式Skill统计；其自身索引、文件格式和验收状态应作为独立体系处理，不与根目录编号和文件混算。
 
 ## 二、M180 / M181 责任边界专项
 
@@ -1225,3 +1225,9 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成合成教学场景、触发路由和概念性反例审查。真实课堂干预与学习者表现验证尚未完成。
 
 详情见 `audits/m161/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
+
+
+### 续审：同slug跨书候选与元数据抽样
+
+- 从当前catalog完整计算，正式Skill中存在10组同slug跨书候选，恰与既有审计记录中的10组一致；未发现新增同slug组。已记录的职责区分包括支架渐隐、九步循环、认知学徒制、教师知识分子、理论理论、隐性课程、可证伪性、行为目标、教师退隐和连接优先。该结果仅说明同slug候选集合已穷尽，不替代不同slug之间的语义相似性审查。
+- 对M58、M76、M94、M113、M131、M149、M167、M186八个分布式书目各抽取首项Skill，检查name、description、source_book、source_chapter、tags、related_skills及R/I/A1/A2/E/B结构与审计信息。8/8样本均具备所检查字段与章节，name与目录ID一致。此为分布式抽样，不得表述为907项元数据全量通过。
