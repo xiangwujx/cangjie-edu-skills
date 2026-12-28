@@ -3,8 +3,8 @@ name: cangjie-m178-restructuring-tutoring
 description: |
   当你辅导别人解一道难题、对方卡住时，想避免直接给步骤、转而引导他自己重看问题结构时使用。语言信号：「我讲了他还是不会」「要不要直接告诉他答案」「怎么点拨而不代做」「辅导时怎么问」。适用于一对一辅导、教练、家长陪读、同事带教；不适用于对方已理解只需熟练练习，或时间紧必须直接给方案时。英文触发：restructuring tutoring / don't give the steps / help them re-see / scaffolding insight.
 source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
-source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
-source_chapter: 第1章“The Area of the Parallelogram”及第2章“The Bridge Problem”中的结构重组案例。“先帮助学习者重新看问题”是本Skill的辅导迁移，不是Wertheimer原著的标准教学程序。
+source_edition: Original edition: Harper & Brothers, New York, 1945, 224 pp., edited by Solomon E. Asch. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; the 1959 edition adds three chapters absent from the 1945 first edition: “The Bridge Problem,” “Plus Three, Minus Three,” and “The Square of a Binomial, Learning Arithmetic.” Later reprints include Harper & Row 1971 and the University of Chicago Press Phoenix edition 1982 (reprint of the enlarged edition). Springer/Birkhäuser 2020 reprints the 1945 first edition with a new introduction by Viktor Sarris; it is not the 1959 enlarged edition. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 1945年初版第1章“The Area of the Parallelogram”；1959增订版新增第2章“The Bridge Problem”也可作结构重组案例，但不在1945初版中。“先帮助学习者重新看问题”是本Skill的辅导迁移，不是Wertheimer原著的标准教学程序。
 tags: [tutoring, scaffolding, questioning, insight, restructuring]
 related_skills: [cangjie-m178-recentering, cangjie-m178-teach-structure-not-recipe, cangjie-m178-reproductive-vs-productive, cangjie-m178-aha-incubation]
 ---
@@ -74,8 +74,8 @@ related_skills: [cangjie-m178-recentering, cangjie-m178-teach-structure-not-reci
 1. **诊断卡点**：先确认对方是"没看见结构"而非"缺基础知识"。
    - 完成标准：判断卡点属于结构重组层面。
    - 判停条件：若属基础知识缺失，先补知识，不强行重构。
-2. **忍住不给步骤**：明确本轮不提供答案路径。
-   - 完成标准：辅导者全程不写出解法步骤。
+2. **暂缓直接给出完整步骤**：先用问题或表征变化检查学习者是否能自行重组。
+   - 完成标准：先给出结构性提示；若发现基础知识缺失、时间紧迫或任务有安全要求，则切换到明确讲解。
 3. **抛出重看之问**：问"这几块之间是什么关系？""如果换种方式排列会怎样？"
    - 完成标准：问题指向结构关系而非答案。
 4. **等待重组**：给对方时间与空间自己重排各部分（配合 `cangjie-m178-aha-incubation`）。
