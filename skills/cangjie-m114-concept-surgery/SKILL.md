@@ -3,7 +3,8 @@ name: cangjie-m114-concept-surgery
 description: |
   当一场争论卡在一个含混词上、大家各说各话无法判断，或想把一个抽象原则变成可操作标准时使用。语言信号：「这词到底什么意思」「各说各话争不清」「怎么把原则落地」「定义之争」。适用于概念澄清、争论梳理、制度/标准制定、把理念翻译成判据；不适用于争论焦点在事实数据而非概念定义，或只需执行既定标准的场合。英文触发：conceptual analysis / conceptual surgery / procedural definition / operational definition / definition dispute.
 source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: §5.1 一·概念手术、二·程序性定义；§3.2 定理式总结；§7.5 关键概念漏译说明（解析文件内部锚点，非原著正式章节）
 tags: [conceptual-analysis, procedural-definition, concept-surgery, operationalization, clarification]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifier-boundary, cangjie-m114-seven-criteria-test]
 ---
