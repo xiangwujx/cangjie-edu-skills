@@ -3,7 +3,8 @@ name: cangjie-m58-structure-teaching-loop
 description: |
   当你要完整设计一门课程、一个单元或一段教学，希望从提取结构到螺旋存档一步不漏时使用。语言信号：「怎么设计一堂课」「课程设计流程」「从零搭一个教学单元」「教学设计闭环」。适用于课程开发、单元设计、研学课程架构、培训设计；不适用于单次 casual 讲解或已有成熟教案的微调。英文触发：instructional design loop / curriculum design process / structure teaching / course architecture.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 六「结构教学设计九步闭环」；三.第七环三者耦合；九.2课程/研学/研修迁移路径
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著主题锚点：Chapter 2 “The Importance of Structure”及全书相关教学设计论述。原字段中的“六”“三.第七环”“九.2”均为解析文件内部锚点；九步闭环属于蒸馏者的操作化综合，不标作布鲁纳原著原有模型。
 tags: [instructional-design, curriculum, workflow, course-development, loop]
 related_skills: [cangjie-m58-structure-lens, cangjie-m58-honest-translation, cangjie-m58-guided-discovery, cangjie-m58-intuition-guard, cangjie-m58-four-principles-audit]
 ---
