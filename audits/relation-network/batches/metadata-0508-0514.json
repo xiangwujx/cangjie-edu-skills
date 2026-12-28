@@ -1,0 +1,83 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 508,
+    "end": 514,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m129-solution-focus-3r1h",
+      "related_skills": [
+        "cangjie-m129-mistaken-goal-decoder",
+        "cangjie-m129-repair-over-blame",
+        "cangjie-m129-democratic-meeting-ritual",
+        "cangjie-m180-natural-logical-consequences"
+      ],
+      "blob_sha": "07e16841d971beae79bc4d0bbd80fc3efd7a19c8"
+    },
+    {
+      "id": "cangjie-m130-cognitive-load-budget",
+      "related_skills": [
+        "cangjie-m130-tool-lineage-audit",
+        "cangjie-m130-concept-map-five-steps",
+        "cangjie-m130-teaching-learning-fallacy"
+      ],
+      "blob_sha": "880c6bf94fe12ab35cc1d811c24f264103a10f4f"
+    },
+    {
+      "id": "cangjie-m130-concept-map-five-steps",
+      "related_skills": [
+        "cangjie-m130-understanding-as-structure",
+        "cangjie-m130-metacognitive-revision",
+        "cangjie-m130-gowin-vee-dissection"
+      ],
+      "blob_sha": "26df8365c9ed7c0f609f8ac869f5d52affbbae32"
+    },
+    {
+      "id": "cangjie-m130-gowin-vee-dissection",
+      "related_skills": [
+        "cangjie-m130-concept-map-five-steps",
+        "cangjie-m130-metacognitive-revision",
+        "cangjie-m130-understanding-as-structure"
+      ],
+      "blob_sha": "4dfe6617b484aabae83edac49a13c9c951295cde"
+    },
+    {
+      "id": "cangjie-m130-metacognitive-revision",
+      "related_skills": [
+        "cangjie-m130-concept-map-five-steps",
+        "cangjie-m130-understanding-as-structure",
+        "cangjie-m130-gowin-vee-dissection"
+      ],
+      "blob_sha": "6e672326fd2dd5035be67cef976ca8421fe65bd8"
+    },
+    {
+      "id": "cangjie-m130-teaching-learning-fallacy",
+      "related_skills": [
+        "cangjie-m130-concept-map-five-steps",
+        "cangjie-m130-metacognitive-revision",
+        "cangjie-m130-cognitive-load-budget"
+      ],
+      "blob_sha": "1a2a39092765b5a698e66b3af2c33d748582352e"
+    },
+    {
+      "id": "cangjie-m130-tool-lineage-audit",
+      "related_skills": [
+        "cangjie-m130-concept-map-five-steps",
+        "cangjie-m130-cognitive-load-budget",
+        "cangjie-m130-understanding-as-structure"
+      ],
+      "blob_sha": "5e21b5d2151676c69eb37518c6561d9d316ddbcd"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
