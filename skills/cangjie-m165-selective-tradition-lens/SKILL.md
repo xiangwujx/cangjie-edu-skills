@@ -30,6 +30,8 @@ related_skills: [cangjie-m165-curriculum-genealogy, cangjie-m165-labeling-audit,
 ---
 
 ## A1 — 书中的应用 (Past Application)
+> **案例归属说明：**以下案例用于展示方法的文本依据与应用方式；除明确标注为作者报告的具体案例者外，均为解析者重组或本Skill构造，不代表Apple原著中的实证案例。
+
 
 ### 案例 1：研学课程设计的翻转（第三节·迁移一，分析者重建）
 - **问题**：研学最容易滑成"城市儿童来看乡村"，把乡村当"景观"而非"知识源"。
