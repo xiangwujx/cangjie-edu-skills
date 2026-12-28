@@ -6,7 +6,7 @@ source_book: 《数学觉醒》 戴维·贝西
 source_edition: David Bessis, *Mathematica : une aventure au cœur de nous-mêmes*, Éditions du Seuil, Paris, 2022-01, 361 pages (some catalogues record 368), print ISBN 978-2-02-149397-9, eBook ISBN 978-2-02-149398-6. French original is the target edition. English translation: *Mathematica: A Secret World of Intuition and Curiosity*, Yale University Press, 2024, translated by Kevin Frey, 330 pages; auxiliary only. Source coverage: French National Library and publisher records, complete 20-chapter contents, official French description, and APMEP professional review (2023) with specific quotations/paraphrases from Chapters 9, 11, 12 and 13; no continuous French chapter text or full-book searchable scan was obtained. All old internal section/model numbers are not original chapter references.
 source_chapter:无可确认的独立原著章节/作者方法锚点。当前法语材料不足以确认“写作即理解”为Bessis独立提出的模型；已合并为System 3中的可选外化校验工具，不再单列作者专属Skill。旧解析文件M6、三.1/3.2、四.3、六.1均为内部锚点。
 tags: [writing, clarification, feynman, expose-gaps, understanding]
-related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
+related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, cangjie-m111-child-pose, cangjie-m182-subject-experience-thinking, cangjie-m127-word-source-journey]
 ---
 
 # 写作即理解：把模糊直觉逼成句子，让缝隙现形
@@ -66,6 +66,7 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 
 - 与 `cangjie-m111-system3-loop` 的区别：写作是本 skill 的核心动作，系统3是包含写作在内的完整校正循环。
 - 与 `cangjie-m111-official-secret-lens` 的区别：透镜做诊断，写作是把知觉层外化、逼其清晰的执行手段。
+- 跨书路由：若问题是表达是否扎根于学习者自己的观察、操作、试错与修正经验，转M182主体经验思考；若问题是词语意义、情感色彩与语言启蒙顺序，转M127词语源头之旅。本Skill只处理以写作外化模糊理解、暴露逻辑缝隙，不判断经验是否属于主体，也不替代词汇教学。
 
 ---
 
@@ -113,6 +114,7 @@ related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, c
 - composes-with: `cangjie-m111-system3-loop`（承担逻辑审校环节）
 - composes-with: `cangjie-m111-official-secret-lens`（外化并检验知觉层）
 - contrasts-with: `cangjie-m111-child-pose`（问前提 vs 逼成句）
+- routes-to: `cangjie-m182-subject-experience-thinking`（检查表达是否扎根主体经验）、`cangjie-m127-word-source-journey`（处理词语意义与语言启蒙）
 
 ## 审计信息
 
