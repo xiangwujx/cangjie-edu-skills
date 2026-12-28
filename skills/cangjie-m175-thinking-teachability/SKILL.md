@@ -2,8 +2,9 @@
 name: cangjie-m175-thinking-teachability
 description: |
   当面对"学生有知识无思维""不会推理不会提问"，或有人断言"我/孩子天生不擅长思考"、想为思维训练正名时使用。语言信号：「有知识没思维」「他天生不会想」「思维能不能教」「只是没训练过」。适用于课程定位、思维教育立项论证、家长沟通、自我成长信念重建；不适用于只需传授具体知识点的登记性教学，也不把它当成思维速成承诺。英文触发：teachability of thinking / thinking can be taught / thinking as mental muscle / philosophy as gymnastics for the mind.
-source_book: 《教室里的哲学》 马修·李普曼
-source_chapter: 1.1全书哲学级定调；1.2核心立论·立论一；4.2思维可教精释；7.1论点一；7.2核心短句
+source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
+source_chapter: 1980年第二版Part I关于教育改革与哲学探究必要性的论述；Part III关于逻辑技能和道德判断的讨论。IAPC成立于1974年的机构史为外部背景。
 tags: [teachability, critical-thinking, mindset, curriculum, philosophy-for-children]
 related_skills: [cangjie-m175-educational-novel, cangjie-m175-community-of-inquiry, cangjie-m175-p4c-nine-step-loop, cangjie-m175-three-nature-checkup]
 ---
@@ -36,7 +37,7 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-community-of-inqui
 - **问题**：李普曼在哥伦比亚大学教逻辑学，发现大学生普遍思维贫乏，追问"我的学生在逻辑上出了什么问题？"
 - **方法论的使用**：把问题从"学生天赋差"重诊断为"思维训练的窗口已经错过——补救必须在童年完成"，因而辞去教职去开发儿童思维课程。
 - **结论**：问题不在学生，而在思维从未被当作独立对象来教。
-- **结果**：1969 年创立 IAPC，开发 P4C，此后四十年在五十多个国家落地。
+- **结果**：IAPC于1974年成立，推动P4C课程与教师培训发展；“五十多个国家”属于推广范围统计，须有对应年份和机构来源，不能作为本书案例结果。
 
 ### 案例 2：哈里发现三段论（2.4、2.2）
 - **问题**：五年级学生哈里思考"所有 A 都是 B，所有 B 都是 C，那么所有 A 都是 C 吗"时误打误撞"发现"逻辑。
@@ -116,6 +117,14 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-community-of-inqui
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.1定调、1.2立论一、7.1论点一、7.2短句、9.1多处佐证）／V2 ✓（可外推到成人自学、企业培训等书中未明说的场景）／V3 ✓（"儿童思维不比成人贫乏，只是未经训练"为反直觉判断）
-- **来源文件**：马修·李普曼《教室里的哲学》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
+- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
+- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
+- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
+- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
+- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
+- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
+- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **审计日期**：2026-12-28
