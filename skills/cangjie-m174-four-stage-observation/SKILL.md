@@ -6,7 +6,7 @@ source_book: *Artful Scribbles: The Significance of Children's Drawings* — How
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: Gardner, *Artful Scribbles* (1980), “First Scribbles” (ch.2)、“The Developmental Course of Scribbling” (ch.3)、“The Romance of Forms” (ch.4)、“Tadpoles as Things” (ch.5)及“The Reach toward Realism” (ch.8)。Kellogg, *Analyzing Children's Art* (1969)为独立细化分类来源。
 tags: [scribble-stages, form-development, observation, kellogg, child-drawing]
-related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-observation-loop, cangjie-m174-oscillation-permission]
+related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-observation-loop, cangjie-m174-oscillation-permission, cangjie-m172-u-curve-observation]
 ---
 
 # 涂鸦四阶段观察：先定位形态，再谈其他
@@ -80,7 +80,7 @@ Kellogg的第一阶段涉及基本涂鸦和放置模式；其完整分类还包�
 
 ### 与相邻Skill的区分
 - 与syntax-before-semantics：本Skill描述形态变化，后者检验形式与意义的先后关系。
-- 与oscillation-permission：本Skill提供描述框架，后者处理表现波动与表面回摆。
+- 与oscillation-permission：本Skill提供描述框架，后者处理表现波动与表面回摆。\n- 与M172 U形观察的区别：本Skill描述儿童绘画的形态类别；M172检验同一学习者的纵向表现是否呈现U形轨迹。类别描述不能证明U形，U形轨迹也不能反推固定阶段。
 
 ---
 
@@ -121,7 +121,7 @@ Kellogg的第一阶段涉及基本涂鸦和放置模式；其完整分类还包�
 
 - composes-with: `cangjie-m174-syntax-before-semantics`（定位后看句法先行）
 - part-of: `cangjie-m174-scribble-observation-loop`（观察法第一步）
-- audited-by: `cangjie-m174-oscillation-permission`（阶段非阶梯的提醒）
+- audited-by: `cangjie-m174-oscillation-permission`（阶段非阶梯的提醒）\n- contrasts-with: `cangjie-m172-u-curve-observation`（形态分类 vs 非线性纵向轨迹检验）
 
 ## 审计信息
 
