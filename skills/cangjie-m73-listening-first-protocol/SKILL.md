@@ -5,7 +5,7 @@ description: |
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
 source_chapter: 四.2概念二「倾听与被动的能动性」；六.STEP2静默重置；9.2模型二/模型三；附录工具二「倾听日志模板」
 tags: [listening, wait-time, paraphrase, dialogue-protocol, facilitation]
-related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-moist-classroom-lens, cangjie-m73-listening-journal-audit, cangjie-m73-relationship-rebuild-sevensteps]
+related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-moist-classroom-lens, cangjie-m73-listening-journal-audit, cangjie-m73-relationship-rebuild-sevensteps, cangjie-m72-listening-base, cangjie-m79-engrossment-listening, cangjie-m112-active-listening]
 ---
 
 # 倾听优先协议：把"听"从态度升级为技术
