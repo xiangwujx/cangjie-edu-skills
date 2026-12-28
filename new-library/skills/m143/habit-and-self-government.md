@@ -1,14 +1,16 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Parts I–II reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-habit-and-self-government
 description: Build self-command by establishing repeated practices that gradually become the learner's own habits.
 source_chapters:
   - "Part I, sections 10–17"
   - "Part II"
-
+---
 # 习惯养成与自我治理
 ## R — Role
 将教育目标从反复口头提醒转为稳定习惯和逐步形成的自我约束。
