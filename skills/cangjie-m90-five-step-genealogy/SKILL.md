@@ -3,8 +3,8 @@ name: cangjie-m90-five-step-genealogy
 description: |
   当你要完整分析一个教育制度/学校形态的历史演进，而不只是罗列年代时使用。语言信号：「这个制度怎么一步步变成今天这样」「梳理它的来龙去脉」「做个教育史分析」「它为什么会变成现在这样」。适用于教育史分析、制度演进研究、写综述或案例分析、理解某教育形态的当下成因；不适用于只需当下横断面描述或没有历史资料的情形。英文触发：educational genealogy / five-step historical analysis / institutional evolution / how did it become / history of education.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第5节「问题与操作化」本书专属五步可复用流程；第3节「全书思维框架」；第8节实操方法论① 教育史分析（解析文件内部锚点，非原著正式章节）
+source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
+source_chapter:原著范围：全书两部分共26讲的历史课程。Durkheim没有提出旧Skill所称固定“五步教育史分析程序”；五步谱系是解析者的结构化操作工具。旧解析文件第3/5/8节及五步流程均为内部锚点。
 tags: [genealogy, historical-analysis, institution, five-steps, education-history]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-social-origin-of-ideas, cangjie-m90-discipline-vs-whole, cangjie-m90-teleology-four-critiques]
 ---
