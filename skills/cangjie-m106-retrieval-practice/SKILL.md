@@ -3,7 +3,8 @@ name: cangjie-m106-retrieval-practice
 description: |
   当你或学生"重读了很多遍却记不住"、备考想用最有效的策略、想把测验从"评估终点"变成"学习手段"时使用。语言信号：「看了好几遍还是记不住」「要不要多做几套题」「考试前再读一遍」「合上书就忘了」「自测有用吗」。适用于备考、自学、培训后巩固、教学作业设计；不适用于完全未学过的内容或高风险淘汰性考试的直接应对。英文触发：retrieval practice / testing effect / self-testing / active recall / closed-book.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_chapter: 第2章「学习的本质：知识链与记忆结」；4.2「检索练习（Retrieval Practice）」；六「科学学习九步闭环」第三步·即时检索；9.1「检索优先律」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第2章「学习的本质：知识链与记忆结」；4.2「检索练习（Retrieval Practice）」；六「科学学习九步闭环」第三步·即时检索；9.1「检索优先律」（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [retrieval, testing-effect, self-testing, memory, active-recall]
 related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-fluency-calibration, cangjie-m106-science-learning-loop, cangjie-m106-desirable-difficulties]
 ---
