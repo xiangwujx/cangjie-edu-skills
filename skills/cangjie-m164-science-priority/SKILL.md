@@ -6,7 +6,7 @@ source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer�
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
 source_chapter: 第一篇「What Knowledge is of Most Worth?」：科学知识的实用价值、心智训练价值及古典课程批判。
 tags: [science, curriculum, formal-discipline, utility, classical-critique]
-related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
+related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
 ---
 
 # 科学加冕与形式训练批判：用效用为课程辩护
@@ -70,7 +70,7 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m164-activity-hierarchy` 的区别：活动等级表给排序框架，本 skill 处理排序顶端"科学"的加冕论证。
+- 与 `cangjie-m164-life-activity-matrix` 的区别：活动等级表给排序框架，本 skill 处理排序顶端"科学"的加冕论证。
 - 与 `cangjie-m164-curriculum-politics` 的区别：本 skill 做加冕，政治学 skill 追问加冕背后的权力。
 
 ---
@@ -120,7 +120,7 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 ## 相关 skills
 
-- composes-with: `cangjie-m164-activity-hierarchy`（提供排序上游）
+- composes-with: `cangjie-m164-life-activity-matrix`（提供排序上游）
 - audited-by: `cangjie-m164-curriculum-politics`（追问加冕的权力维度）
 - contrasts-with: `cangjie-m164-interest-principle`（学科价值 vs 学习动力）
 
