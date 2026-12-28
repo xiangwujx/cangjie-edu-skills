@@ -2,8 +2,9 @@
 name: cangjie-m165-crack-resistance
 description: |
   当你已经揭穿某套安排的不合理、却想从"批判"走向"建设"——在看似铁板一块的系统里找到偏离脚本的裂缝，并把另一种可能做出来时使用。语言信号：「批判完了然后呢」「系统这么大怎么改」「有没有别的做法」「被收编了怎么办」。适用于教育改革落地、组织微创新、反霸权实践设计、从批评转向替代方案；不适用于只需揭露问题、或系统完全无自主空间的纯命令场景。英文触发：resistance / counter-hegemonic practice / relative autonomy / cracks in reproduction。
-source_book: 《意识形态与课程》 迈克尔·W.阿普尔
-source_chapter: 第8章「超越意识形态再生产」；第二节立论其四"裂缝"；第四节动作五"找裂缝"；金句J10
+source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
+source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
+source_chapter: 第8章“Beyond Ideological Reproduction”。相对自主、反霸权实践与再生产的裂缝是本章讨论方向；“找裂缝—设计替代—扩大实践”的流程为蒸馏者建构。
 tags: [resistance, counter-hegemony, relative-autonomy, cracks, praxis]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curriculum-decode, cangjie-m165-technization-critique, cangjie-m165-steelman-counterexample]
 ---
@@ -20,9 +21,9 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 ## I — 方法论骨架 (Interpretation)
 
-裂缝与反霸权实践是阿普尔区别于结构决定论的关键。经济再生产论把学校说成资本主义的传送带，教师与学生毫无余地；阿普尔回应：再生产有裂缝，裂缝里长着反抗。它的机制是"相对自主"——学校不完全听命于经济，而有自身逻辑，因此存在教师自编材料、校本课程这类反霸权实践的空间。
+裂缝与反霸权实践是Apple对机械决定论的重要修正。学校并非经济结构的简单传送带，仍存在制度内部的相对自主与行动空间；但并非每个偏离规定的行为都是反抗，须分析行动者意图、意义、后果及其是否改变了支配关系。
 
-操作核心是第四节动作五"找裂缝"：观察日常实践在哪里偏离了文件宣告，把偏离之处指认为可干预点。金句把它说透——"揭穿不是终点；在裂缝里种下别的可能，才是。"（第8章，转述）命题网络把"反-1 再生产有裂缝"列为可检验性"中"、"反-2 批判可扩大裂缝"列为"低（规范性）"（第五节表5-2），说明这部分是方向而非保证。
+操作核心是本Skill构造的“找裂缝”流程：观察日常实践与正式规定的差异，再判断它是偶然偏差、协商、抵抗还是新的支配形式；不能把偏离自动认定为反霸权。金句把它说透——"揭穿不是终点；在裂缝里种下别的可能，才是。"（第8章，转述）命题网络把"反-1 再生产有裂缝"列为可检验性"中"、"反-2 批判可扩大裂缝"列为"低（规范性）"（第五节表5-2），说明这部分是方向而非保证。
 
 它对抗的是两种极端：一是"批判到底就完"的怀疑主义，二是"系统太大无法改"的犬儒。边界是全书最弱处——第8章给出方向（相对自主、反霸权实践），却没有给出"有效反抗"与"被收编的反抗"的判据。这套思路可迁移到组织变革、教育改革落地、微创新设计等"找口子、做替代"的场景。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 - **问题**：若学校完全是经济传送带上被动的一环，改变就无可能，批判也就失去实践意义。
 - **方法论的使用**：提出"相对自主"（学校有自身逻辑，不等于完全自由）与"反霸权实践"（在裂缝中造出另一种可能，不等于革命），如表6-1 的界定。
 - **结论**：再生产并非无缝，学校有相对自主（金句 J7，转述）。
-- **结果**：解析文本把它定位为全书的"规范出路"与"实践指向"（表2-1 L5/L6）。
+- **结果**：解析文本将其作为规范性实践方向；具体反霸权效果须由实施过程和后果证据判断。
 
 ### 案例 2：校本课程与批判教学作为替代（第8章／表6-3"批判"条）
 - **问题**：批判若只否定、不给替代，就滑向"把一切标准推给权力"的虚无。
@@ -122,6 +123,12 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节立论其四、第8章、表6-1相对自主/反霸权、金句J10、表5-2反-1/反-2多处）／V2 ✓（可外推到组织变革、微创新、教育改革落地等解析文本未明说场景）／V3 ✓（"揭穿不是终点、裂缝既是再生产也是反抗"为反直觉判断）
-- **来源文件**：迈克尔·W.阿普尔《意识形态与课程》LY.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 版本沿革、中文译本对应关系、八章结构及主要概念锚点核对通过；各Skill的迁移模型和具体案例仅部分核对。已核对1979年英文初版、1990年英文第二版、2004年第三版及2001年中文译本。中文译本包含“第二版序言”，目录为八章结构，与1990年第二版对应；不应误标为1979年初版的逐字直译。尚未完成英文原著逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（迁移案例仅作文本推演）；V3 未系统检验（反例与理论边界为文本分析，非实证测试）。
+- **原著底本**：Michael W. Apple, *Ideology and Curriculum*. 1st ed., London: Routledge & Kegan Paul, 1979.
+- **英文版本**：2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp.; 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback).
+- **中文译本**：《意识形态与课程》，迈克尔·W.阿普尔著，黄忠敬译，华东师范大学出版社，2001，ISBN 9787561727713。馆藏目录及中文目录包含第二版序言，故本轮以1990年第二版作为中文译本对应底本。
+- **八章结构**：1 “Analyzing Hegemony”；2 “Ideology and Cultural and Economic Reproduction”；3 “Economics and Control in Everyday School Life”；4 “History and Social Control”；5 “Hidden Curriculum and the Nature of Conflict”；6 “The Ideology of Systems Management”；7 “Common Sense Categories and the Politics of Labeling”；8 “Beyond Ideological Reproduction”。
+- **理论归属规则**：霸权分析、文化/经济再生产、隐性课程、系统管理意识形态、常识分类与标签政治、超越意识形态再生产等为Apple本书讨论主题。隐性课程概念的早期经典来源应同时参照Philip W. Jackson；“选择性传统”概念与Raymond Williams的理论脉络相关，Apple是重要运用者和发展者，不应称为概念首创者。七项Skill中的裂缝扩展流程、课程谱系追溯表、日常解码表、标签四步链、最强论证与六路反驳、技术化审计口诀均为蒸馏者建构。
+- **文本核验限制**：已核对版本、目录与部分可检索章节内容；尚未完成英文第二版逐页核验。中文译本引文页码须按2001年版单独核对；不得把解析者的警句、表格和模型标成Apple原句或原著表格。
+- **书目核对来源**：英国国家书目（OBNB）1990年第二版记录；Routledge 2004年第三版版权页/书目页；华东师范大学出版社及高校图书馆2001年中文译本MARC记录。
+- **审计日期**：2026-12-28
