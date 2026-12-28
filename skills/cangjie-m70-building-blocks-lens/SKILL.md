@@ -3,7 +3,8 @@ name: cangjie-m70-building-blocks-lens
 description: |
   当你面对一项复杂认知成就（阅读、数学、科学）或某个学习困难，想追问"它建立在哪些更早、更基础的认知系统之上"，或想给教学找地基时使用。语言信号：「这个能力到底建在什么之上」「地基是什么」「为什么怎么教都教不会」「数的概念从哪来」。适用于课程设计、学习困难诊断、概念起源分析、教育方案设计；不适用于纯技能动作训练或没有可分解底层结构的任务。英文触发：building blocks / core knowledge / foundations of cognition / what does reading build on / innate building blocks.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（building block systems 逐字核验）；3.1「建构块模型」；2.2核心立论第1、6条；6.1核心论点第1条（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
+source_edition: Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*, Oxford University Press, online publication 2022-08-18, print publication 2022-11-10, print ISBN 978-0-19-061824-7, online ISBN 978-0-19-061825-4, DOI 10.1093/oso/9780190618247.001.0001, 532 pages. Source coverage limit: official book record, full table of contents and selected chapter abstracts were checked; continuous 2022 book text was not read. Supplementary sources Spelke (2000) and Spelke & Kinzler (2007) were checked at bibliographic, abstract and selected-passage level, not as complete page-by-page full-text audits.
+source_chapter: 候选原著主题：2022年书第1—10章覆盖视觉、物体、地点、数量、核心知识、形式、行动者、核心社会认知、语言及核心知识之外的认知；第5章为核心知识系统综合（仅据官方目录和摘要，正文未读）。原字段中的3.1、2.2、6.1及摘要逐字核验标签均为解析文件内部锚点。
 tags: [building-blocks, core-knowledge, foundations, learning-diagnosis, education]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination-flexibility, cangjie-m70-five-step-discovery-loop, cangjie-m70-evidence-weight-audit]
 ---
