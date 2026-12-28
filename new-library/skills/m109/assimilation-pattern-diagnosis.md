@@ -20,7 +20,7 @@ related_skills: [cangjie-m109-meaningful-learning-classification, cangjie-m109-p
 
 作者区分下位学习（含派生性与相关性）、上位学习和组合学习。新知可被纳入已有概念之下、形成更包摄的概念，或与已有知识建立非从属的组合关系。
 
-原著定位：Chapter 3; Chapter 4，pp.83–126。本Skill负责把该理论主题转化为可判断、可执行的教育分析工具。
+原著定位：Chapter 3, “Meaningful Reception Learning and Retention,” pp.83–126。本Skill负责把该理论主题转化为可判断、可执行的教育分析工具。
 
 ## I — 方法论原则
 
