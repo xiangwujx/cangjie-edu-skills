@@ -123,6 +123,7 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 - composes-with: `cangjie-m148-three-strategies`（审计三策略的编码方案与可测性）
 - contrasts-with: `cangjie-m148-tacit-knowledge-demo`（缄默知识的"不可言说"不等于不可证伪）
 
+- contrasts-with: `cangjie-m88-falsifiability-audit`（M148侧重理论主张的可证伪条件与竞争解释；M88侧重科学假说与实验/观察证据的承重审查）
 ## 审计信息
 
 - **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
