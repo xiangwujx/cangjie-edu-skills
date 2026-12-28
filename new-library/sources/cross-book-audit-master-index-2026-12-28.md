@@ -7,7 +7,7 @@
 截至本次索引建立时，GitHub仓库中：
 - 书目目录：87个（M58—M145，M105无正式书目目录）；
 - Skill Markdown文件：845个；
-- 已登记跨书主题审计报告：22份。
+- 已登记跨书主题审计报告：23份。
 
 **重要边界：** 22份主题审计报告覆盖若干已识别的高关联主题簇，并不代表845个Skill文件已经逐一完成跨书比对，也不代表87本书的原著正文全部可得或已经完整核验。报告中只对实际读取的Skill作具体判断；未覆盖的书目和Skill仍须继续检查。
 
@@ -62,12 +62,14 @@
 20. [学校领导、制度分析与组织改革](cross-book-overlap-audit-school-leadership-institutional-reform-2026-12-28.md)
     - M58、M69、M71、M90、M91、M134。
 
-### D. 教育技术与语言表达
+### D. 教育技术、语言表达与审美活动
 
 21. [教育技术、教学媒介与数字公平](cross-book-overlap-audit-educational-technology-digital-equity-2026-12-28.md)
     - M58、M59、M95、M100、M104、M136。
 22. [语言发展、读写学习与多模态表达](cross-book-overlap-audit-language-literacy-symbols-2026-12-28.md)
     - M67、M82、M121、M125、M127、M132、M139、M144。
+23. [游戏、创造性表达与审美经验](cross-book-overlap-audit-play-creativity-aesthetic-education-2026-12-28.md)
+    - M81、M82、M104、M121、M124、M126、M127、M138、M140、M143。
 
 ## 三、已确认的版本重复处理
 
