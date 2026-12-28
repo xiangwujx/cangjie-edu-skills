@@ -44,3 +44,6 @@ source_chapters:
 - education-purpose-and-future-agency
 - formative-discipline-and-self-regulation
 - government-instruction-discipline-boundaries
+- cangjie-m142-moral-ideas-into-conduct
+- cangjie-m142-moral-trinity-school-audit
+- cangjie-m140-theory-of-morals-and-community
