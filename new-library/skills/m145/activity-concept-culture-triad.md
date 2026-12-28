@@ -1,17 +1,19 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (Educational Researcher, 1989)
 source_edition: "Published journal article, vol. 18, no. 1, pp. 32–42, DOI 10.3102/0013189X018001032; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The authors say knowledge is in part a product of activity, context, and culture; do not inflate this into a claim that all knowledge is wholly inseparable from every original context."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-activity-concept-culture-triad
 description: Diagnose learning by analysing activity, conceptual tools, and culture as interdependent dimensions.
 source_sections:
   - "Introduction"
   - "Learning and Tools"
   - "Learning and Enculturation"
-
+---
 # 活动—概念—文化互赖诊断
 ## R — Role
 把学习问题从单一的知识或学生因素分析，扩展为活动、概念工具和文化环境的关系分析。
