@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: chapter_summary_plus_operational_extension
 source_book_role: edited_handbook_chapter_text_unavailable
 tags: [self-regulation, co-regulation, socially-shared-regulation, collaborative-learning]
-related_skills: [cangjie-m104-group-awareness-tool-design, cangjie-m104-instructional-guidance-allocation-audit]
+related_skills: [cangjie-m104-group-awareness-tool-design, cangjie-m104-instructional-guidance-allocation-audit, merrill-structured-peer-interaction, cangjie-m145-collaborative-knowledge-construction]
 ---
 
 # 协作学习中的调节：区分个人、共同与社会共享调节
