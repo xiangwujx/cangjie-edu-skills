@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: analyst_cross_chapter_synthesis_not_author_named_method
 source_book_role: cross_chapter_synthesis
 tags: [evidence, inference, assessment, learning-analytics, research-methods]
-related_skills: [cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research]
+related_skills: [cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research, cangjie-m130-learning-evidence-vs-teaching-activity-audit]
 ---
 
 # 学习证据与推断审查：数据不自动构成证据
