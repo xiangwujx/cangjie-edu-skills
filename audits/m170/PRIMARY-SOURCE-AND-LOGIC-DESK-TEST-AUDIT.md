@@ -26,7 +26,7 @@
 | concept-engineering | 第4章“What Is an Intelligence?”，pp.63—73；2011第三版导言对“biopsychological potential”的回顾性表述 | 正式工作定义来自1983正文；“生物心理潜能”是后续回顾性表述 |
 | criteria-sieve | 第4章，尤其前提条件与八项“signs”，pp.65—71 | 八项是经验性迹象，不是固定权重、阈值或通过算法 |
 | double-dissociation | 第6章“Musical Intelligence”，pp.124—125；第4章脑损伤判据 | Gardner提供音乐—语言双向选择性保留材料；“双重分离”是后设方法标签，非作者命名的Skill流程 |
-| multi-entry-design | 1991年 *The Unschooled Mind*；1999年 *Intelligence Reframed* 第7章，pp.157—181；2011第三版导言，pp.xvi—xvii | 多入口教学属于后续教育思想；七类入口来自1999年著作，不能归入1983年原始理论 |
+| multi-entry-design | 1991年 *The Unschooled Mind*；1999年 *Intelligence Reframed* 第10章，pp.157—181；2011第三版导言，pp.xvi—xvii | 多入口教学属于后续教育思想；七类入口来自1999年著作，不能归入1983年原始理论 |
 | profile-not-rank | 1993十周年版引言，2011第三版页xl—xlii；2011第三版导言，pp.xvi—xvii | 作者既主张了解个体画像以支持个别化，也反对将人固定归类为某种画像 |
 | symbol-mediation | 第4章符号系统判据，p.71；第12章“The Socialization of Human Intelligences Through Symbols”，pp.315—346 | 符号系统连接生物能力与文化生活；原著不支持智能与符号系统一一对应 |
 
