@@ -6,6 +6,7 @@ source_book: John S. Brubacher, On the Philosophy of Higher Education (Jossey-Ba
 source_chapters:
   - Chapter 4, Higher Education for Whom?
 status: provisional_source_limited
+internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 claim_status: [operationalization]
