@@ -1,15 +1,17 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part VII reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's strict regulation of desire is historically situated; contemporary practice must distinguish impulse regulation from suppression of legitimate needs."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-desire-curiosity-and-recreation
 description: Distinguish impulsive demands from genuine curiosity and protect purposeful recreation as part of learning.
 source_chapters:
   - "Part VII"
-
+---
 # 欲望、好奇心与休闲
 ## R — Role
 帮助教育者区分即时欲望、求知好奇和合理休闲，避免把自律误解为压抑一切需求。
