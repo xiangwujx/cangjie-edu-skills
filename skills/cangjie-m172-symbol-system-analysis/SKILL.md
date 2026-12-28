@@ -111,6 +111,7 @@ Goodman关于符号系统、指涉、密度、充满性和例示等概念是重�
 - contrasts-with: `cangjie-m172-u-curve-observation`（符号机制 vs 发展阶段）
 - audited-by: `cangjie-m172-disciplined-intuition`（符号可分析性 vs 默会知识）
 
+- contrasts-with: `cangjie-m172-disciplined-intuition`（补齐双向对比关系）
 ## 外部理论来源
 
 - Goodman, N. (1968). *Languages of Art: An Approach to a Theory of Symbols*. Indianapolis: Bobbs-Merrill.（本书相关符号系统论述的重要理论来源。）
