@@ -3,7 +3,7 @@ name: cangjie-m181-attribution-shift
 description: |
   当父母面对孩子反复出现的问题行为，第一反应总是责怪、修理或给孩子贴标签，需要先检查自己的互动方式、期待和恐惧是否参与维持问题时使用。重点是把诊断视线从孩子单方转回亲子互动关系，不直接解释儿童行为背后的四种错误目标；若需要解释儿童行为目的，使用 M180 错误目标翻译器。若已明确问题在父母自身，再用恐惧清单或投射探测器定位具体来源。英文触发：parental attribution shift / parents as first environment / self-audit before correcting.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_edition: First edition: *The Challenge of Parenthood*, Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised edition: Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836; Google Books records Duell, Sloan and Pearce for another 1958 issue. This M181 work is distinct from M180 *Children: The Challenge* (1964, by Dreikurs with Vicki Soltz); similar titles must not be merged. Chinese editions include: 花莹莹译, 生活·读书·新知三联书店/生活书店, 2017, ISBN 9787807681922, 464 pp.; 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428/440 pp. (catalog variants); 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp.; 马玉强译, 中国妇女出版社, 2023, ISBN 9787512722088, 350 pp. The direct English base of the Chinese editions is not independently confirmed.
 source_chapter: Part I “The Situation of the Parents”（p.3起）与Part II “The Situation of the Child”（p.24起），关于父母态度、儿童行为及亲子互动的讨论。归因换边器是本Skill构造的反思工具，不是原著诊断量表。
 tags: [attribution, self-audit, parenting, environment, diagnosis]
 related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-detector, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-task-separation-home, cangjie-m180-mistaken-goals-translator]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-dete
 
 ## R — 原文 (Reading)
 
-> 「孩子的挑战，表面上是孩子的行为，实质上是父母的功课。」【原文·短句】「孩子的不当行为多半不是'天性顽劣'，而是对父母方式的创造性回应。」【原文】
+> 「孩子的挑战，表面上是孩子的行为，实质上是父母的功课。」【原文·短句】「孩子的不当行为多半不是'天性顽劣'，而是对父母方式的创造性回应。」【转述·概括；未逐字核验】
 
-— 据解析文本「1.1 全书哲学级定调」与「4.2 父母即环境」【原文】，锚点：1.2立论一、6第一步·归因换边、7.1论点一、9.1归因换边器
+— 据解析文本「1.1 全书哲学级定调」与「4.2 父母即环境」【转述·概括；未逐字核验】，锚点：1.2立论一、6第一步·归因换边、7.1论点一、9.1归因换边器
 
 ---
 
