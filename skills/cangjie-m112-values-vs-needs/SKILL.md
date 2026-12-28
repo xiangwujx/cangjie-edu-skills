@@ -3,7 +3,8 @@ name: cangjie-m112-values-vs-needs
 description: |
   当冲突涉及信仰、审美、生活方式，你不确定"这件事能不能商量、该不该坚持"，想分清可协商的需求与不可强加的价值观时使用。语言信号：「这能商量吗」「凭什么要听你的 beliefs」「三观不合怎么办」。适用于价值观分歧、代际观念冲突、夫妻审美差异、跨文化沟通；不适用于安全/法律/健康底线问题，也不替代需求冲突的共创。英文触发：values vs needs / clashes of values / agree to disagree / non-negotiable / can't be negotiated.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 四.2核心概念精释◆需求冲突与价值观冲突；七.1论点七；八.4适用短板；四.1共创单元
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 四.2核心概念精释◆需求冲突与价值观冲突；七.1论点七；八.4适用短板；四.1共创单元（其中一.2/二.2/二.4/三/四.1/四.2/六/七.1/八.4等为解析文件内部锚点，非原著正式章节）
 tags: [values, needs, boundary, negotiation, tolerance]
 related_skills: [cangjie-m112-no-lose-method, cangjie-m112-behavior-window, cangjie-m112-i-message]
 ---
