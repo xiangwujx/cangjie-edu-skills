@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_text_and_internal_coherence_with_ocr_limitations
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [ausubel, educational-psychology, cognitive-structure, learning]
-related_skills: [cangjie-m109-meaningful-learning-classification, cangjie-m109-prior-knowledge-diagnosis]
+related_skills: [cangjie-m109-meaningful-learning-classification, how-people-learn-transfer-design-and-assessment, cangjie-m136-learning-transfer-design]
 ---
 
 # 迁移促进：通过认知结构改善支持后续学习
