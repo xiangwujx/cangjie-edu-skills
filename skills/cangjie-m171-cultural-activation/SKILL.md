@@ -2,8 +2,9 @@
 name: cangjie-m171-cultural-activation
 description: |
   当你面对"有潜能却表现不出来""换个环境就像换了个人"，或设计培养方案时想弄清"天赋如何变成可见能力"时使用。语言信号：「明明有天赋怎么没体现」「环境不对人就废了」「怎么把潜力激活」。适用于教育设计、人才发展、跨文化管理、自我定位；不适用于纯生理能力或与文化价值无关的机械技能。英文触发：cultural activation / bio-psychological potential / activate in a cultural setting / potential to performance / value in a culture.
-source_book: 《智能的结构》 霍华德·加德纳
-source_chapter: 2.2 核心立论第4、7条；3.1 文化激活模型；6.3 金句5（1999修订定义）；5.1 文化激活框架；第12章
+source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
+source_edition: Primary texts: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107. *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 (hardback) / 9780465026111 (paperback). Educational application references include *The Unschooled Mind* (Basic Books, 1991) and *Multiple Intelligences: The Theory in Practice* (Basic Books, 1993). The Chinese title 《智能的结构》 (沈致隆译, 浙江人民出版社, 2013, ISBN 9787213056154) translates *Frames of Mind*, not the whole cross-book corpus.
+source_chapter: *Intelligence Reframed* 1999, pp.33–34（修订后的“biopsychological potential”定义）；*Frames of Mind* 第12—14章作为符号化与教育应用背景。不得把1999年定义误标为1993年《智能的结构》引言。
 tags: [activation, potential, culture, environment, development, values]
 related_skills: [cangjie-m171-definition-reset, cangjie-m171-combination-lens, cangjie-m171-multi-channel-design, cangjie-m171-eight-criteria-gate]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m171-definition-reset, cangjie-m171-combination-lens, c
 
 ## I — 方法论骨架 (Interpretation)
 
-加德纳把"智能"定义里写进了文化维度：智能不是现成的分数，而是生物—心理潜能，必须由文化环境"激活"才成为可见能力——"被珍视的产品"一语把价值判断写进定义本身。不存在脱离文化价值的纯智能。
+Gardner在1999年 *Intelligence Reframed* 中将智能定义为可在文化情境中被激活、用于解决问题或创造有文化价值产品的生物心理潜能。该定义属于1999年修订表述，不应归入1983年《Frames of Mind》或1993年十周年版引言。不存在脱离文化价值的纯智能。
 
 机制是"潜能×环境→可见能力"：潜能是种子，文化价值决定哪粒种子被浇水、被看见、被奖励。它对抗的是"天赋决定论"（有天赋自然显现）和"环境万能论"（人人都可塑成任何样）两种极端。加德纳的判断是：教育是智能的社会化培育——通过符号系统把智能引入文化，教学应面向多维智能。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m171-definition-reset, cangjie-m171-combination-lens, c
 - **问题**：1983年定义"解决问题或创制产品"未充分说明潜能如何变为能力。
 - **方法论的使用**：1999年后修订为"在文化情境中可被激活的生物—心理潜能"，明确文化激活机制。
 - **结论**：智能定义内含文化维度，不存在脱离文化价值的纯智能。
-- **结果**：理论从"静态能力清单"升级为"潜能—环境互动模型"。
+- **结果**：呈现Gardner在1999年对智能定义的修订；“潜能—环境互动模型”是本Skill的概括。
 
 ### 案例 2：教育是智能的社会化培育（2.2 第7条／第12—14章）
 - **问题**：智能如何从个体潜能变成社会可见的成就？
@@ -117,6 +118,12 @@ related_skills: [cangjie-m171-definition-reset, cangjie-m171-combination-lens, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（金句5逐字核验注明版本、2.2第4及第7条、3.1模型、第12章、5.1框架多处佐证）／V2 ✓（可外推到人才发展、跨文化管理等书中未明说场景）／V3 ✓（"价值判断写进智能定义、不存在脱离文化价值的纯智能"为反直觉判断）
-- **来源文件**：霍华德·加德纳《智能的结构》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：**V1 未通过，当前条目不应作为一部独立书目验收。**七项Skill的内容与M170《Frames of Mind》主题高度重叠，其中部分依据来自1993年十周年版引言，部分来自Gardner 1999年 *Intelligence Reframed*，另有教育应用内容来自1991/1993年后续著作。原解析文件却统一标为《智能的结构》Y.md，未逐条区分来源，造成跨书混引。已将source_book改为“多元智能理论跨书专题”，并逐项标注可识别的来源边界；在完成每条引文与模型的原始文本映射前，不把它视为独立新书，也不宣称V1全部通过。V2为纸面应用推演；V3为理论边界文本检查，均非实证验证。
+- **核心来源一**：Howard Gardner, *Frames of Mind: The Theory of Multiple Intelligences*. Basic Books, 1983; 10th-anniversary edition, Basic Books, 1993, ISBN 9780465025107. 中文译本《智能的结构》，沈致隆译，浙江人民出版社，2013，ISBN 9787213056154。
+- **核心来源二**：Howard Gardner, *Intelligence Reframed: Multiple Intelligences for the 21st Century*. Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111. “生物心理潜能—文化情境激活”的修订定义来自该书pp.33–34，不能误标为《智能的结构》1993年引言或1983年初版原句。
+- **教育应用来源**：Gardner, *The Unschooled Mind* (Basic Books, 1991)；*Multiple Intelligences: The Theory in Practice* (Basic Books, 1993)。多入口点等教育应用框架须根据具体论点标注对应著作。
+- **与M170的重复关系**：M170已按单一原著 *Frames of Mind* 建立七项Skill；M171七项与M170在定义、八判据、双分离/证据、教育应用、智能画像、符号化和自我批评等主题上高度重合。M171应视为跨书扩展专题，不应计作第二本独立原著。当前保留文件，未擅自删除或合并。
+- **理论边界**：Gardner将多元智能作为理论构想持续修订；1999年提出自然观察智能等候选扩展，不应倒置为1983年原著七种候选智能清单。双重分离支持相对可分离性，不等于日常认知中完全独立；多元智能不等于学习风格、人格类型或固定职业标签。
+- **文本核验限制**：已核对上述著作书目、1993年版目录/引言、1999年版目录与修订定义页码；未完成跨书引文逐条核验。所有未注明来源的“金句”和模型暂按解析者转述处理。
+- **书目核对来源**：Basic Books/Hachette官方书目；Indiana University图书馆目录；Google Books目录；Gardner官方推荐书目。
+- **审计日期**：2026-12-28
