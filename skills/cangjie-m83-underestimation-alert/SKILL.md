@@ -3,8 +3,8 @@ name: cangjie-m83-underestimation-alert
 description: |
   当你发现自己（或他人）用"幼稚""长大了就懂""这题太难他不会"来打发孩子（或新手、外行）的表现，或某个测评显示"不行"而你怀疑测错了对象时使用。语言信号：「他怎么会不懂」「这么简单都不会」「测评说他不行」「这问题太幼稚」。适用于评价儿童能力、审视测评结论、纠正对新手的低估、保护提问勇气；不适用于确实存在能力差距且需要如实补偿的场景。英文触发：underestimation bias / measurement blind spot / don't judge too young / capability myth.
 source_book: 《幼童与哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、论点、Q编号、模型和流程均按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 2.2「理论革新·系统批判低估偏向」；4.2「低估之谬（The Underestimation Fallacy）」；9.1「低估警报」；6「第八环·批判低估」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *Philosophy and the Young Child*, Harvard University Press, Cambridge, MA, 1980 first edition, 115 pages, ISBN 0-674-66605-4. The 1982 paperback (ISBN 0-674-66606-2) is a paperback issue of the same work, not a new edition. Source coverage limit: bibliographic records, the complete nine-chapter table of contents and partial Google Books preview were checked; the complete 1980 text was not read. Secondary scholarship directly quotes pp.83–85 on adult defensiveness and shared inquiry; this is not a substitute for continuous primary text.
+source_chapter:中文解析文件内部锚点： 2.2「理论革新·系统批判低估偏向」；4.2「低估之谬（The Underestimation Fallacy）」；9.1「低估警报」；6「第八环·批判低估」（解析文件内部锚点，非原著正式章节）；1980年原著正式目录只有九章，现有章号、节次、模型和流程均未由连续原著正文核实；不得将其视为Matthews原著章节或固定方法。
 tags: [underestimation, measurement-bias, capability, children, diagnostic]
 related_skills: [cangjie-m83-invitation-detector, cangjie-m83-five-six-window, cangjie-m83-text-juxtaposition]
 ---
