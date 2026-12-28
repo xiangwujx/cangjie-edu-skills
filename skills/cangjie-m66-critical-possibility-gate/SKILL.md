@@ -6,7 +6,7 @@ source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.�
 source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
 source_chapter: 第三节·迁移边界三·可能语言须有成本核算；第四节·动作五写可能句；第五节·可能语言须有第一步；第七节·可能空转（解析文件内部锚点，非原著正式章节）
 tags: [action, first-step, cost-accounting, possibility, decision]
-related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellectual, cangjie-m66-language-audit]
+related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellectual, cangjie-m66-language-audit, cangjie-m66-counter-memory]
 ---
 
 # 批判—可能闸门：每条批判后面必须跟第一步
@@ -114,6 +114,7 @@ related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellect
 - audited-by: `cangjie-m66-transformative-intellectual`（检验身份是否落地为行动）
 - composes-with: `cangjie-m66-language-audit`（批判段的技术来源）
 
+- composes-with: `cangjie-m66-counter-memory`（恢复被遮蔽的历史经验，为可能性方案补充被排除的选项）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第三节边界三、第四节动作五、第五节出-2、第六节金句、第七节可能空转 多处佐证）／V2 ✓（可外推到方案评审、个人改变、指标设计等书中未明说场景）／V3 ✓（"批判不接可能只是怨言""无成本核算即修辞"为反直觉判据）
