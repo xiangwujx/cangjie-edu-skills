@@ -3,8 +3,8 @@ name: cangjie-m159-monologue-respect
 description: |
   当你看到孩子或成人自言自语、大声思维、各说各话，本能想去制止、纠正"你怎么不跟别人说话"时，用这条尊重律判断该不该介入。语言信号：「不许自言自语」「别一个人嘟囔」「自言自语是不是有问题」「安静下来」。适用于幼儿教育、课堂纪律、自我学习出声思考、对"不许说话"纪律的反思；不适用于以规则秩序为硬约束或真正需要即时纠错的场合。英文触发：private speech / self-talk / monologue as thinking / don't stop self-talk / egocentric speech.
 source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
-source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
-source_chapter: 第I章儿童言语功能观察；第II章儿童自我中心思维；第IV章儿童两种思维类型。自言自语作为自我调节工具的解释须与维果茨基后续理论区分。
+source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators (five chapters); 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp., adding “La mesure du langage égocentrique” after Chapter I. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp.; the added chapter appears as Chapter VI in the English contents. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
+source_chapter: 第I章关于重复、独白与集体独白的言语功能分类；第II章儿童之间的对话类型与阶段；第VI章自我中心言语的测量。自言自语作为自我调节工具的解释须与维果茨基后续理论区分。
 tags: [egocentric-speech, monologue, respect, self-talk, non-intervention]
 related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-explanation-gap, cangjie-m159-nine-step-listening-loop, cangjie-m159-decentering-drill]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
+> **版本与概念边界：**原著1923年法文初版为五章；1948年法文第三版修订增补一章，并将其置于原第I章之后；1959年英文第三版由Marjorie与Ruth Gabain翻译，六章章序中将新增章置于第VI章。当前以Piaget基金会法文文本入口及1959年英文第三版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「自我中心是发展的必经花园，不是待铲除的杂草。」【解析文本所载概括，原著逐字核验未完成】
 
@@ -128,7 +128,7 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-understanding-e
 - **法文原著**：Jean Piaget, *Le langage et la pensée chez l'enfant*. Neuchâtel/Paris: Delachaux et Niestlé, 1923, first edition, 318 pp., with a preface by Édouard Claparède and named collaborators. 3rd French edition, revised and enlarged, 1948, 213 pp.
 - **英文参照版**：*The Language and Thought of the Child*, 3rd ed., revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, translated by Marjorie and Ruth Gabain, xxiv + 288 pp. 1959年英文第三版对应法文1948年修订增补文本；英文版初版实际早于此（1926），第二版1932年。
 - **中文译本**：《儿童的语言与思维》，皮亚杰著，傅统先译，文化教育出版社，1980年，322页。图书馆目录将该中文版本记录为从英文版翻译；不能默认其直接依据法文原版。
-- **六章结构**：Chapter I, “The Functions of Language of Two Six-Year-Old Children”；Chapter II, “The Language and Thought of the Child”；Chapter III, “The Language and Logic of the Child”；Chapter IV, “The Two Types of Thought in the Child”；Chapter V, “Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven”；Chapter VI, “The Questions of a Six-Year-Old Child”。章节锚点按1959年英文第三版；中文译本页码不直接对应。
+- **版本与章序差异**：1923年法文初版为五章；1948年法文第三版在原第1章之后增补“Mesure du langage égocentrique”新章；1959年英文第三版将该新增章置于末尾，形成六章结构。以下章名与章序按1959年英文第三版：Chapter I, “The Functions of Language in Two Children of Six”；Chapter II, “Types and Stages in the Conversation of Children between the Ages of Four and Seven”；Chapter III, “Understanding and Verbal Explanation between Children of the Same Age between the Years of Six and Eight”；Chapter IV, “Some Peculiarities of Verbal Understanding in the Child between the Ages of Nine and Eleven”；Chapter V, “The Questions of a Child of Six”；Chapter VI, “The Measure of Ego-Centric Language in Verbal Communication between the Adult and the Child and in Verbal Exchanges between Children”。1948年法文版章序与1959年英译本不同；中文译本页码不直接对应。
 - **理论归属规则**：自我中心言语、社会化言语、儿童言语理解、临床方法及去中心化等概念应按皮亚杰原著语境解释；“私人言语”的自我调节功能主要关联维果茨基及后续研究，不得倒置为皮亚杰本书结论。九步闭环、临床追问术、观点采择练习、复述检验仪、独白尊重律等均为蒸馏者建构。
 - **文本核验限制**：让·皮亚杰基金会提供法文原文书目、目录和章节文本入口；本轮核对了版本沿革、六章标题及部分概念，但没有完成全书逐页审计。具体样本量、观察时长、百分比和中文逐字引文，须在可定位原文页码后才能作为确证。
 - **书目核对来源**：Fondation Jean Piaget正式书目；日本国立国会图书馆与NLM对1959年英文第三版的书目记录；日本国立国会图书馆与CiNii对1980年中文译本的馆藏记录。
