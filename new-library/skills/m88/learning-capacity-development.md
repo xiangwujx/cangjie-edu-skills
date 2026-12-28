@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapter: Chapter 6, Development of the Learning Capacity
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Hebb比较不同物种的简单习惯与复杂关系学习，并讨论黑暗饲�
 
 ## 验收
 1949年第6章原文直接支持学习速度、任务复杂度和迁移能力的区分；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 分开比较学习速度、任务复杂度、关系理解、迁移和洞察。
+- [ ] 不把高等物种的复杂学习优势误写成所有简单任务都更快。
+- [ ] 将跨物种结论限定在1949年原著所用数据和历史科学背景内。
