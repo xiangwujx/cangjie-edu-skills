@@ -1,0 +1,84 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 662,
+    "end": 668,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m151-seven-step-development",
+      "related_skills": [
+        "cangjie-m151-design-six-elements",
+        "cangjie-m151-implementation-orientations",
+        "cangjie-m151-assessment-alignment"
+      ],
+      "blob_sha": "eb3abc7c67637f709cab2e4b4ddd9ee61d50f976"
+    },
+    {
+      "id": "cangjie-m152-exploration-exploitation-childhood",
+      "related_skills": [
+        "cangjie-m152-lantern-spotlight-modes",
+        "cangjie-m152-love-as-infrastructure",
+        "cangjie-m152-theory-theory-lens"
+      ],
+      "blob_sha": "d797aaf44c6397d083ce298e4a84019725941e5b"
+    },
+    {
+      "id": "cangjie-m152-five-step-gopnik-loop",
+      "related_skills": [
+        "cangjie-m152-theory-theory-lens",
+        "cangjie-m152-intervention-causal-probe",
+        "cangjie-m152-exploration-exploitation-childhood"
+      ],
+      "blob_sha": "a714053cac6efb668b852fe05085f7d0b2cc9d6d"
+    },
+    {
+      "id": "cangjie-m152-intervention-causal-probe",
+      "related_skills": [
+        "cangjie-m152-theory-theory-lens",
+        "cangjie-m152-five-step-gopnik-loop",
+        "cangjie-m152-possible-worlds-simulation",
+        "cangjie-m147-inquiry-five-step",
+        "cangjie-m161-four-factor-attribution"
+      ],
+      "blob_sha": "14083832587a19f4ae560bd202d652f19e9458a1"
+    },
+    {
+      "id": "cangjie-m152-lantern-spotlight-modes",
+      "related_skills": [
+        "cangjie-m152-exploration-exploitation-childhood",
+        "cangjie-m152-possible-worlds-simulation",
+        "cangjie-m152-theory-theory-lens"
+      ],
+      "blob_sha": "b2de27fb1b6d8f14893cd9a64fc72e23e40648d1"
+    },
+    {
+      "id": "cangjie-m152-love-as-infrastructure",
+      "related_skills": [
+        "cangjie-m152-exploration-exploitation-childhood",
+        "cangjie-m152-lantern-spotlight-modes",
+        "cangjie-m152-theory-theory-lens"
+      ],
+      "blob_sha": "ea8e2dd792749206c0814ea9b2911eeb5c80ff51"
+    },
+    {
+      "id": "cangjie-m152-possible-worlds-simulation",
+      "related_skills": [
+        "cangjie-m152-lantern-spotlight-modes",
+        "cangjie-m152-theory-theory-lens",
+        "cangjie-m152-intervention-causal-probe"
+      ],
+      "blob_sha": "672f05e1c61bc3060750b3ff0a4a2db8b842ff11"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
