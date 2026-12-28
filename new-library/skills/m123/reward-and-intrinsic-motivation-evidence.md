@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: chronology_and_evidence_boundary
 claim_status: original_book_exposition_plus_later_research
 tags: [deci, rewards, intrinsic-motivation, evidence]
-related_skills: [cangjie-m123-controlling-informational-context-diagnosis, cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-autonomy-supportive-context-design]
+related_skills: [cangjie-m123-controlling-informational-context-diagnosis, cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-autonomy-supportive-context-design, cangjie-m109-motivation-cognitive-drive]
 ---
 
 # 奖励与内在动机证据审查：区分实验发现、理论解释和后续研究
