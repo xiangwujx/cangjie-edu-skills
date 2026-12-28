@@ -3,7 +3,7 @@ name: cangjie-m70-evidence-weight-audit
 description: |
   当你看到用一个间接指标（注视时长、行为表现、神经信号）直接推出一个强理论结论（"婴儿会算术""有数感"），想审计这个推断是否超载、竞争解释是否被排除时使用。语言信号：「这个结论是不是推过头了」「测的是能力还是表现」「有没有别的解释」「相关不等于因果」。适用于研究评审、数据结论审查、实验设计、AI评测指标反思；不适用于指标与结论同层直接对应的简单测量。英文触发：evidence weight / indirect measure / overinterpretation / performance vs competence / replication.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 5.3「论证结构审计·最脆弱一环」；7.2「前提审计」；7.5「纠偏·误读三」；6.3金句第6条【转述·推断】
+source_chapter: 5.3「论证结构审计·最脆弱一环」；7.2「前提审计」；7.5「纠偏·误读三」；6.3金句第6条【转述·推断】（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
 tags: [evidence-weight, indirect-measure, replication, overinterpretation, audit]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-domain-specificity-check, cangjie-m70-building-blocks-lens]
 ---
