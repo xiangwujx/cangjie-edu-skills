@@ -6,6 +6,7 @@ acceptance_scope: internal_coherence_only
 source_coverage: partial_2022_frontmatter_only
 candidate_chapters: [6]
 reviewed_on: 2026-12-27
+related_skills: [sawyer-preconception-diagnosis, giordan-conception-system-diagnosis, cangjie-m132-conceptual-change-approach-boundary]
 ---
 # R — Role
 
