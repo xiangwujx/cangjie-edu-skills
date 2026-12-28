@@ -3,8 +3,8 @@ name: cangjie-m84-mutual-liberation
 description: |
   当你设计教育、公益或帮助他人的方案，想检验它究竟是在解放对方还是单向占有，或想理解为什么"帮助孩子"也会反过来改变成人时使用。语言信号：「这到底是在帮谁」「是不是我们一厢情愿」「单向付出为什么累」「怎么让双方都成长」。适用于教育设计、亲子关系、公益/帮扶项目、导师制、组织赋能；不适用于纯单向的服务交付场景。英文触发：mutual liberation / who is being liberated / one-way help critique / reciprocal growth.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「双向解放（Mutual Liberation）」；1.2「立论四·双向解放论」；6「第九步·双向记录Archive」；9.1「双向解放律」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *The Philosophy of Childhood*, Harvard University Press, Cambridge, MA, 1994 first edition, 136 pages, ISBN 0-674-66480-9 (hardcover) / 0-674-66481-7 (paperback). The 1996 record and later paperback are the same work's reissue/format, not a separate work. Source coverage limit: official bibliographic records, the complete 11-chapter table of contents and partial Google Books/Perlego preview were checked; the complete 1994 text was not read. A 1994 review quotes selected original passages but does not replace primary text.
+source_chapter:候选原著章节：Chapter 7 “Children's Rights”（目录定位，正文未读）。解析文件内部锚点：4.2、1.2、6、9.1；“双向解放”是分析者的解释性概括，不作为Matthews原著固定方法。
 tags: [mutual-liberation, reciprocity, education-ethics, reflexivity, relational]
 related_skills: [cangjie-m84-amnesia-return, cangjie-m84-rights-subject, cangjie-m84-no-standard-age]
 ---
