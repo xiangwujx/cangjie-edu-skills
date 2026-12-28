@@ -3,6 +3,7 @@ name: cangjie-m118-knowing-by-doing
 description: |
   当学生"听懂了却不会用"、课堂缺乏真实互动，或你想把理解从静态占有变成行动中的建构时使用。语言信号：「听得懂不会做」「怎么让学生真正参与」「协作怎么落地」「知和行怎么统一」。适用于活动设计、协作学习、项目制课堂、教师角色转型；不适用于只需静心研读的抽象理论研习或纯记背。英文触发：knowing as doing / learning by doing / collaborative culture / agency reflection collaboration culture.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
+source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
 source_chapter: 第8章「知即行」；四、关键核心概念·知即行/协作文化；二、核心学术价值·2.2；三、全书思维框架·第八环
 tags: [learning-by-doing, collaboration, agency, reflection, culture]
 related_skills: [cangjie-m118-folk-pedagogy-diagnosis, cangjie-m118-narrative-lens, cangjie-m118-culture-nine-step-loop, cangjie-m118-possibility-audit]
