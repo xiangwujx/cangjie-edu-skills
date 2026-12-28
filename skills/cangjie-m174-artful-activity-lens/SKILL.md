@@ -6,7 +6,7 @@ source_book: *Artful Scribbles: The Significance of Children's Drawings* — How
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: *Artful Scribbles* (1980), “First Scribbles”、“The Romance of Forms”、“Tadpoles as Things”及“Children's Drawings as Works of Art”；三维观察表为Skill自建。
 tags: [artful, process-over-product, definition-of-art, creative-activity, value]
-related_skills: [cangjie-m174-double-immunity, cangjie-m174-four-stage-observation, cangjie-m174-syntax-before-semantics]
+related_skills: [cangjie-m174-double-immunity, cangjie-m174-four-stage-observation, cangjie-m174-syntax-before-semantics, cangjie-m173-symbol-system-lens]
 ---
 
 # artful 透镜：涂鸦是艺术的活动，即便不产出艺术品
@@ -64,7 +64,7 @@ Gardner以《Artful Scribbles: The Significance of Children's Drawings》为题�
 
 ### 与相邻Skill的区分
 - 与double-immunity：前者描述创作活动，后者约束成人解释。
-- 与four-stage-observation：前者观察活动过程，后者描述形态发展。
+- 与four-stage-observation：前者观察活动过程，后者描述形态发展。\n- 跨书路由：当过程观察进一步需要判断儿童如何逐步获得和使用艺术符号时，转M173 symbol-system-lens；本Skill仍以活动过程、材料操作和儿童表达意图的现场记录为中心。
 
 ---
 
@@ -105,7 +105,7 @@ Gardner以《Artful Scribbles: The Significance of Children's Drawings》为题�
 
 - contrasts-with: `cangjie-m174-double-immunity`（定性 vs 解读伦理）
 - composes-with: `cangjie-m174-four-stage-observation`（用形态发展佐证探索）
-- audited-by: `cangjie-m174-syntax-before-semantics`（句法探索即形态/惯例试探）
+- audited-by: `cangjie-m174-syntax-before-semantics`（句法探索即形态/惯例试探）\n- composes-with: `cangjie-m173-symbol-system-lens`（从创作过程进入符号使用发展分析）
 
 ## 审计信息
 
