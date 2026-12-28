@@ -3,7 +3,8 @@ name: cangjie-m87-outsourcing-audit
 description: |
   当知识可以检索、技能可以训练、内容可以外包，你想弄清"还剩什么必须由我这个真人来完成"时使用。语言信号：「这部分能不能交给AI/视频/教参」「我到底还有什么不可替代的」「技术都能做了还需要我吗」「把能外包的都外包」。适用于教学设计、AI时代的职业自检、课程重构、个人价值定位；不适用于必须全程亲历的信任建立或情感陪伴场景。英文触发：outsourcing audit / what remains human / irreplaceable / AI-era education.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 2.3「认知贡献·外包审计」；六.第二步「外包审计」；五.Q7「元认知反身」；9.1「外包审计仪」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
+source_chapter: 2.3「认知贡献·外包审计」；六.第二步「外包审计」；五.Q7「元认知反身」；9.1「外包审计仪」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [audit, technology, irreplaceable, self-check, ai-era]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-soul-signal-watch, cangjie-m87-nine-step-loop, cangjie-m87-maieutic-questioning]
 ---
