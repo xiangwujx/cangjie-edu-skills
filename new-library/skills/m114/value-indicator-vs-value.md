@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_snippets_and_secondary_evidence_only
 claim_status: original_framework_as_reported_plus_analyst_operationalization
 tags: [raths, harmin, simon, values-clarification, value-education]
-related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-seven-criteria-valuing-audit, cangjie-m114-value-indicator-observation]
+related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-seven-criteria-valuing-audit, cangjie-m114-value-indicator-observation, kohlberg-value-education-anti-indoctrination]
 ---
 
 # 价值指示物辨析：判断线索是否已形成稳定价值
