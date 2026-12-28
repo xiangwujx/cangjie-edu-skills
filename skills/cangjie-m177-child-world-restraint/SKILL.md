@@ -2,8 +2,9 @@
 name: cangjie-m177-child-world-restraint
 description: |
   当你想判断"该不该介入孩子的世界"、如何保护孩子的秘密与自我性，或需要为不打扰、不追问、不拆穿找到教育理由时使用。语言信号：「要不要拆穿他」「别打扰他吧」「孩子有自己的秘密」「该不该管」。适用于亲子沟通、课堂观察、儿童隐私与边界、陪伴与自主；不适用于涉及安全与健康风险必须介入的场景。英文触发：child's world / restraint / not to disturb / protect privacy.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 童年世界章（F7孩子的世界，章题转述·推断）；第6节核心论点6与金句⑥；第4节核心概念表；第11节终极总括
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: “The Pedagogy of the Child's Secret”相关章节主题，讨论儿童的秘密、童年世界与成人的教育性克制。儿童世界并非成人可以完全占有，但不应简化为成人绝不可理解或接近。
 tags: [child-world, restraint, privacy, non-interference, autonomy]
 related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangjie-m177-kairos-timing, cangjie-m177-anecdote-writing]
 ---
@@ -20,11 +21,11 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangji
 
 ## I — 方法论骨架 (Interpretation)
 
-范梅南提出一个反常识的命题：童年的世界不可被成人完全进入，而教育机智恰恰包括"不去打扰"的克制——保护孩子的秘密与自我性。孩子不是成人的预备役，他此刻的世界有自身的意义，成人无权以"为你好"之名全面进驻。
+van Manen强调儿童有其自身的生活世界与秘密，成人无法完全占有或透明化儿童经验；教育性克制要求尊重其主体性，但不意味着成人永远不能理解、回应或在必要时介入。
 
 这一面把"克制"重新定义为教育行动：不追问、不拆穿、不占据，都是积极的保护，而非失职。它与"替代父母关系"形成辩证——父母替身照护孩子，但照护的边界恰恰是承认孩子的独立世界。它与"意向性双向"呼应：教育行动既要朝向孩子之善，又要向孩子的世界开放，允许自己的意向被孩子世界的现实修正。
 
-它对抗两种常见过度：一是"透明化"——要求孩子一切都向成人汇报；二是"拯救癖"——孩子一有情绪就介入摆平。范梅南在终极收束中说得好："好的教师的最后一课，是知道自己何时不该开口。"可迁移到亲子边界、朋友陪伴、管理中的授权与不打扰。
+它对抗两种常见过度：一是"透明化"——要求孩子一切都向成人汇报；二是"拯救癖"——孩子一有情绪就介入摆平。解析材料将“知道何时不该开口”概括为教育性克制；本轮未核实该句为van Manen原著逐字引文，暂标为蒸馏者表达。可迁移到亲子边界、朋友陪伴、管理中的授权与不打扰。
 
 ---
 
@@ -40,7 +41,7 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangji
 - **问题**：如何给全书教育机智一个不遗漏边界的总结？
 - **方法论的使用**：把"对孩子自己世界的克制保护"列为与思想性在场、信任回应并列的第三要素。
 - **结论**：好的教育含"知道自己何时不该开口"。
-- **结果**：哲学收束"好的教师的最后一课，是知道自己何时不该开口"成为全书名句。
+- **结果**：将“适时不介入”作为教育机智的反思提示；不把解析者短句称为全书原著名句。
 
 ---
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangji
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（F7孩子的世界、金句⑥、第4节核心概念表、第11节终极总括多处佐证）／V2 ✓（可外推到朋友陪伴、管理授权等书中未明说的不打扰场景）／V3 ✓（"不打扰是教育行动""最后一课是知道何时不开口"为反直觉判断）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
