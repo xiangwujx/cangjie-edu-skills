@@ -2,8 +2,10 @@
 name: ericsson-innate-talent-claim-evidence-audit
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson, Krampe & Tesch-Römer (1993); Ericsson (2006)
+source_chapters: "2016 Peak, chapter 8 (TOC-level anchor only); primary support: Ericsson, Krampe & Tesch-Römer (1993) and Ericsson (2006)"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Ericsson等人比较不同水平的音乐家、棋手和其他领域表现，发
 
 ## 验收
 1993年原始论文和2006年Ericsson章节全文支持多因素、长期训练和避免天赋标签的审慎结论；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分先天因素、训练机会、训练质量、身体条件和环境资源。
+- [ ] 不把专家表现简单归因于固定天赋，也不声称遗传因素完全无关。
+- [ ] 将研究样本结论限定在其领域、样本和测量条件内。
