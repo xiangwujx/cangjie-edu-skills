@@ -5,6 +5,7 @@ source_chapter: 7, Children's Rights
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 儿童权利与主体尊重
@@ -49,3 +50,8 @@ source_coverage: bibliographic_and_partial_preview
 
 ## 验收
 第7章目录和1994年书评对原著的直接引述支持核心主张；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 记录儿童自己的观点和理由，不以成人推测替代。
+- [ ] 明确区分儿童参与、共同决定与成人保护责任。
+- [ ] 未采纳儿童意见时，说明具体风险、法律义务和权衡理由。
