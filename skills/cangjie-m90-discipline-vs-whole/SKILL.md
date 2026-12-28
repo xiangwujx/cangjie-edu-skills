@@ -3,8 +3,8 @@ name: cangjie-m90-discipline-vs-whole
 description: |
   当你要判断一个教育方案/学校文化偏"纪律规训"还是偏"全人成长"，或想在这两极之间找平衡时使用。语言信号：「管得太严还是太松」「要纪律还是要个性」「这学校是规训还是育人」「两种方法哪个对」。适用于德育方案评估、学校文化诊断、课程与管理制度设计、比较不同教育传统；不适用于纯粹的事务管理或两极都不适用的中性情境。英文触发：discipline vs whole person / strict vs holistic education / school culture /规训 vs 全人.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节「总纲与学术坐标」核心立论④；第3节「全书思维框架」F4 两极框架；第8节「认知迁移体系」模型4 纪律-全人张力（解析文件内部锚点，非原著正式章节）
+source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
+source_chapter:原著正式章节锚点：第二部分Chapter V–VII（耶稣会、大学制度及其比较）。Durkheim指出两者教育目的和基本程序并非截然相反，差异主要在方式、强度、节奏和文化态度。旧解析文件第2/3/8节及“纪律—全人两极”是内部框架，不能归为作者观点。
 tags: [discipline, whole-person, school-culture, tension, balance]
 related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-educate-for-person, cangjie-m90-teleology-four-critiques, cangjie-m90-socialization-lens]
 ---
