@@ -8,6 +8,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
+related_skills: [cangjie-m95-effective-teaching-pedagogical-content-knowledge, cangjie-m135-meta-analysis-evidence-appraisal, cangjie-m104-learning-evidence-inference-audit, cangjie-m104-design-based-research]
 name: cangjie-m136-evidence-informed-teaching
 description: Connect subject-specific teaching decisions with evidence about how learners understand and use knowledge.
 source_chapters:
