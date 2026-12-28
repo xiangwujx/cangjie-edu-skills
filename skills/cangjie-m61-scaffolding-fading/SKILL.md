@@ -3,7 +3,8 @@ name: cangjie-m61-scaffolding-fading
 description: |
   当你要为项目学习或探究任务设计具体支架，既让学习者进入复杂真实任务，又保留其关键认知工作，并预设逐项撤架条件时使用。若问题是跨教学方法如何分配认知责任、区分生产性与杂务性困难，使用 M104；若问题是支架是否应随新手/熟手水平变化，使用 M138。英文触发：project-based learning scaffolds / preserve learner cognitive work / scaffold complex inquiry.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 2.5「总纲二：主动建构必须有指导，脚手架不是降低思考」；3.3「对读二：脚手架×项目学习——不是少教，而是精确支持」；第3章 Scaffolding（pp.53–71）
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2022年第三版官方目录，章节正文未读取）：第3章 “Scaffolding”，作者Iris Tabak与Brian J. Reiser。原字段中的2.5、3.3为解析文件内部锚点。
 tags: [scaffolding, fading, project-based-learning, guidance, cognitive-work]
 related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-cognitive-apprenticeship, cangjie-m61-design-research-loop, cangjie-m104-scaffolding-fading, cangjie-m138-scaffolding-fading]
 ---
