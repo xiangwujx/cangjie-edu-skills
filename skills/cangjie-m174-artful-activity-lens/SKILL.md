@@ -47,27 +47,24 @@ Gardner以《Artful Scribbles: The Significance of Children's Drawings》为题�
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 观察儿童涂鸦，想记录其形式探索和材料操作。
+2. 评价儿童创作时，不想只看作品像不像。
+3. 设计艺术活动，想观察儿童如何尝试线条、形状和表达。
+4. 需要区分创作过程、表达意图和最终成品。
+5. 想形成过程性观察记录，而非给作品贴艺术/非艺术标签。
 
-1. 争论"儿童涂鸦算不算艺术"，想给出有依据的中间立场。
-2. 判断一项业余创作/过程活动的价值，而非只看成品。
-3. 面对"AI 生成画算不算艺术"的问题，想用过程特征分析。
-4. 设计艺术教育，想强调"探索过程"而非"作品像不像"。
-5. 做过程性评价，想为"没有成品的创作"正名。
+### 语言信号
+- 「孩子画画时在探索什么」
+- 「怎么观察创作过程」
+- 「除了成品还能看什么」
+- 英文：artful activity / process over product / children's drawing process
 
-### 语言信号（出现这些就应激活）
-
-- 「涂鸦算艺术吗 / 这算不算创作」
-- 「孩子是在艺术吗 / AI画的是艺术吗」
-- 「过程比结果重要 / artful 活动」
-- 英文：artful activity / art vs artwork / process over product / creative activity
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m174-double-immunity` 的区别：双重免疫是"如何解读"的伦理，本透镜是"算不算艺术"的价值判定——解读 vs 定性。
-- 与 `cangjie-m174-four-stage-observation` 的区别：四阶段描述形态发展，本透镜判定活动的艺术性——描述 vs 定性。
+### 与相邻Skill的区分
+- 与double-immunity：前者描述创作活动，后者约束成人解释。
+- 与four-stage-observation：前者观察活动过程，后者描述形态发展。
 
 ---
 
