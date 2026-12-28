@@ -3,7 +3,8 @@ name: cangjie-m73-listening-first-protocol
 description: |
   当一场对话总在抢话、回应各说各话、发言人没有被真正听见，或你想把"认真听"从态度变成可执行、可考核的动作时使用。语言信号：「大家都在抢着说」「回应根本没接上」「怎么让人真的听进去」「先听再说」。适用于课堂教学、会议复盘、亲子沟通、面试谈判、工作坊设计；不适用于纯讲授传递信息或紧急决策需要快速决断的场合。英文触发：listening first / wait time 3 seconds / paraphrase before respond / passive activity.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 四.2概念二「倾听与被动的能动性」；六.STEP2静默重置；9.2模型二/模型三；附录工具二「倾听日志模板」
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829。
+source_chapter: 解析文件内部锚点涉及倾听、静默和倾听日志；具体对应原著章节标题与页码尚待逐页核定，不将内部编号视为原著章节。
 tags: [listening, wait-time, paraphrase, dialogue-protocol, facilitation]
 related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-moist-classroom-lens, cangjie-m73-listening-journal-audit, cangjie-m73-relationship-rebuild-sevensteps, cangjie-m72-listening-base, cangjie-m79-engrossment-listening, cangjie-m112-active-listening]
 ---
