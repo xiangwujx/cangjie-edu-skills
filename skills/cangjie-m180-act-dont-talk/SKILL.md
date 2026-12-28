@@ -1,7 +1,7 @@
 ---
 name: cangjie-m180-act-dont-talk
 description: |
-  当你反复说教、讲道理、提醒却毫无效果，越说孩子/下属越充耳不闻，想改用"少说多做"的方时使用。语言信号：「说了多少遍都没用」「道理都懂就是不做」「又唠叨了」「怎么讲都不听」。适用于亲子管教、团队管理、界限执行、习惯纠正；不适用于需要倾听共情或理性商量的场合（那是语言的正道）。英文触发：act don't talk / actions speak louder / stop lecturing / model don't preach.
+  当反复说教、讲道理或提醒已陷入循环，成人需要停止唠叨并用示范、平静执行或实际行动落实既定约定时使用。重点是“停止无效说教并采取行动”，不负责设计后果内容；若问题是“应设置什么自然/逻辑后果”，使用 M180 自然结果Skill。适用于亲子管教和团队中已明确约定的执行问题；不适用于需要倾听共情或共同商议的场合。英文触发：stop lecturing / act on agreed boundaries / model rather than preach.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第18章“用行动，而不是用语言”；并参照第31章“倾听”和第38章“和他们谈，而不是对他们讲”。行动代替反复说教，不等于取消沟通。
@@ -51,25 +51,21 @@ related_skills: [cangjie-m180-firm-not-harsh, cangjie-m180-mind-your-own-busines
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 说了多少遍都没用，越说越充耳不闻。
-2. 发现自己在唠叨、讲道理、反复提醒。
-3. 陷入权力之争，语言正在给对方对抗的靶子。
-4. 想用示范代替说教来立规矩。
-5. 团队里会议不断却无行动，想改为执行约定。
+1. 你发现自己重复同样的提醒和说教，却没有改变实际行为。
+2. 规则或约定已经明确，需要停止争辩并平静落实。
+3. 你想用成人示范和一致行动代替威胁、唠叨或空洞承诺。
 
 ### 语言信号（出现这些就应激活）
 
-- 「说了多少遍都没用 / 怎么讲都不听」
-- 「道理都懂就是不做 / 又唠叨了」
-- 「少说多做 / 行动胜过语言 / 别讲了」
-- 英文：act don't talk / actions speak louder / stop lecturing / model don't preach
+- 「我已经说了很多遍 / 我又开始唠叨了」
+- 「怎样用行动落实约定 / 不再靠威胁」
+- 「少说多做 / 停止说教」
+- 英文：stop lecturing / act on agreed boundaries / model rather than preach
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m180-firm-not-harsh` 的区别：本 skill 是落实坚定姿态的具体手段，坚定是 attitude，行动是 method。
-- 与 `cangjie-m180-mind-your-own-business` 的区别：本 skill 强调"用行动立界限"，课题分离强调"退出不属于你的事"，一个主动执行、一个主动退出。
-
----
+- 与M180自然结果与合理逻辑结果不同：本Skill解决成人如何停止说教并执行既定约定；自然结果Skill负责设计何种后果与行为相关。
+- 与M180坚定而非强硬不同：坚定是成人执行界限的姿态，本Skill是停止无效说教的具体行动方式。
 
 ## E — 可执行步骤 (Execution)
 
