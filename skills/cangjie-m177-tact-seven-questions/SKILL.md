@@ -55,27 +55,25 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, c
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 刚发生一次师生或亲子冲突，想复盘处理是否妥当。
+2. 观课、评课，需要分析行动对儿童产生了什么作用。
+3. 写班主任记录或成长反思，想避免空泛表态。
+4. 想检查是否保护了儿童空间、脆弱和独特性。
+5. 教研活动中带一件轶事做结构化复盘。
 
-1. 刚发生一次师生/亲子冲突，想冷静复盘自己处理得是否妥当。
-2. 观课、评课，需要一份比"好不好"更细的结构化评价框架。
-3. 写班主任工作记录、成长反思，想避免空泛表态。
-4. 家长想知道自己刚才的回应是否保护到了孩子。
-5. 教研活动中带一件轶事做共同复盘。
+### 语言信号
+- 「这次处理到底好不好」
+- 「我是不是伤到了他」
+- 「机智体现在哪些方面」
+- 「七项作用如何检查」
+- 英文：seven functions of pedagogical tact / tact review / protect vulnerability
 
-### 语言信号（出现这些就应激活）
-
-- 「这次处理到底好不好 / 复盘一下刚才那件事」
-- 「我是不是伤到了他 / 机智体现在哪些方面」
-- 「观课评课 / 冲突复盘 / 六面检查」
-- 英文：six faces of tact / pedagogical review / protect space / repair rupture
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m177-pedagogical-tact` 的区别：透镜用于当下决策"何为善"，七问用于事后审计"六面是否到位"。
-- 与 `cangjie-m177-trust-audit` 的区别：七问审计行动的多面质量，信任审计专问"是否配得上替代父母的信任"一个维度。
+### 与相邻Skill的区分
+- 与pedagogical-tact：机智透镜帮助理解当下判断，七问用于事后检查行动的七项作用。
+- 与trust-audit：七问复盘多方面教育作用，信任审计专门检查托付责任。
 
 ---
 
