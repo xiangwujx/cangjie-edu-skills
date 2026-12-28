@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-science-as-organised-inquiry
 description: Teach science as the organised reconstruction of experience through controlled inquiry, not as detached facts.
 source_chapters:
   - "Chapter XVII, Science in the Course of Study, pp. 256–270"
-
+---
 # 科学课程与探究方法
 ## R — Role
 把科学知识呈现为经验经过控制、实验和概念重组后形成的系统认识。
