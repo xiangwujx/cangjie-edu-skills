@@ -3,7 +3,8 @@ name: cangjie-m94-discourse-positioning
 description: |
   当你面对一个课程/教育议题，想先弄清它属于哪个话语传统、和谁对话，而不是急着下定论或开药方时使用。语言信号：「这属于哪一流派」「从哪个角度看」「它和哪些立场在对话」「先定位再判断」。适用于课程论文选题、改革文本批判阅读、学术综述、团队议题分类；不适用于需要立刻给出可执行方案的交付场合。英文触发：discourse positioning / locate the discourse / curriculum traditions / map the conversation.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_chapter: 第5节「五步可复用流程（话语定位法）」第一步；第3节F1—F8八框架；第4节（二）核心概念「话语」；第8节认知迁移体系
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第5节「五步可复用流程（话语定位法）」第一步；第3节F1—F8八框架；第4节（二）核心概念「话语」；第8节认知迁移体系（解析文件内部锚点，非原著正式章节）
 tags: [discourse, positioning, curriculum-traditions, mapping, analysis]
 related_skills: [cangjie-m94-hundred-year-checkup, cangjie-m94-reconceptualization-rewrite, cangjie-m94-conversation-facilitation, cangjie-m94-relevance-crisis-test]
 ---
