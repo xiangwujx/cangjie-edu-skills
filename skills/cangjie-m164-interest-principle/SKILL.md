@@ -6,7 +6,7 @@ source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer�
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
 source_chapter: 第二篇“Intellectual Education”，关于心智发展、学习兴趣、愉悦与主动活动的论述。兴趣框架与课程设计流程为本Skill操作化。
 tags: [interest, motivation, pleasure, engagement, anti-rote]
-related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, cangjie-m164-activity-hierarchy]
+related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, cangjie-m164-life-activity-matrix]
 ---
 
 # 兴趣原则：让学习活动尽可能激发主动投入
@@ -119,7 +119,7 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 
 - composes-with: `cangjie-m164-recapitulation`（顺序加动力）
 - contrasts-with: `cangjie-m164-natural-consequence`（兴趣激学 vs 后果管行）
-- composes-with: `cangjie-m164-activity-hierarchy`（兴趣需对接有价值的活动）
+- composes-with: `cangjie-m164-life-activity-matrix`（兴趣需对接有价值的活动）
 
 ## 审计信息
 
