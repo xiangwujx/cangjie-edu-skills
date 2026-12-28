@@ -1,0 +1,190 @@
+# 907/908 全图闭合与结构检查报告
+
+- 日期：2026-12-28
+- 仓库：`xiangwujx/cangjie-edu-skills`
+- 分支：`main`
+- 图数据：`audits/full-library-acceptance/NETWORK-908-WORKING.json`
+- Skill 源文件快照：`971d1ef3f4661e2f2d60157f77bc21994cbcab44`
+- 本报告基于当前主分支读取结果；不把 `new-library` 下未登记的工作文件计入正式 Skill 节点。
+
+## 一、节点与文件闭合
+
+| 项目 | 检查结果 |
+|---|---:|
+| 书目数 | 128 |
+| `catalog.json` 唯一 Skill ID | 908 |
+| `SKILL-INDEX.md` 登记数 | 908 |
+| 正式路径 `skills/<id>/SKILL.md` | 908 |
+| 网络工作快照节点 | 908 |
+| 节点文件 SHA 与主分支当前文件 SHA 不一致 | 0 |
+| 重复节点 ID | 0 |
+| 悬空 `related_skills` 引用 | 0 |
+| 悬空有类型关系引用 | 0 |
+
+**计数纠正：**此前沿用的 907 是旧阶段统计。当前 `catalog.json`、索引、正式 Skill 文件和网络快照均为 908，后续以 908 为准。旧文件 `NETWORK-907-WORKING.json` 已删除，避免误用。
+
+## 二、关联网络闭合
+
+### 2.1 无类型的相邻关联
+
+- `related_skills` 引用：3,780 条。
+- 跨书引用：470 条。
+- 跨书唯一 Skill 对：310 组。
+- 双向互引：160 组。
+- 单向引用：150 组。
+
+单向引用不自动判为错误。该字段表达的是源 Skill 对目标 Skill 的调用/参照建议，不要求所有关联都反向重复登记。
+
+### 2.2 有类型的关系
+
+完成对称关系闭合后，共有 1,410 条有类型关系：
+
+| 关系类型 | 边数 | 方向规则 |
+|---|---:|---|
+| `composes-with` | 1,222 | 对称 |
+| `contrasts-with` | 66 | 对称 |
+| `part-of` | 67 | 子项指向所属流程/整体 |
+| `audited-by` | 25 | 被审对象指向审查依据/审查工具 |
+| `routes-to` | 23 | 统筹流程指向可调用的专门 Skill |
+| `complements` | 4 | 对称 |
+| `follows` | 1 | 保留先后方向 |
+| `precedes` | 2 | 保留先后方向 |
+
+检查结果：
+
+- 对称关系缺失反向边：0。
+- 未分类关系：0。
+- 重复有类型边：0。
+- 自引用：0。
+- 悬空目标：0。
+
+本轮为 `composes-with`、`contrasts-with`、`complements` 补齐了 496 条反向边。没有把 `part-of`、`routes-to`、`audited-by`、`follows`、`precedes` 错误地改成对称关系。
+
+### 2.3 连通分量
+
+按 `related_skills` 建立无向图后：
+
+- Skill 节点连通分量：**1**。
+- 连通分量覆盖：**908/908 张 Skill**。
+- 书目连通分量：**1**。
+- 连通分量覆盖：**128/128 册**。
+
+此前发现的 44 册孤立书目已逐册审查，并补入有明确学科或方法关联的跨书引用；随后又处理了 M88/M148 形成的两册独立分量。现在全库已形成一个连通分量。
+
+## 三、跨书关联补入记录
+
+以下为本轮补入的 47 条跨书引用。引用表示方法互补、理论参照、应用衔接或比较入口，不表示两个 Skill 等价，也不意味着每次都必须同时触发。
+
+| 来源 Skill | 新增关联 Skill |
+|---|---|
+| `cangjie-m62-attunement` | `cangjie-m80-language-mediation` |
+| `cangjie-m63-network-lens` | `cangjie-m155-community-of-practice` |
+| `cangjie-m64-freedom-bisection` | `cangjie-m133-academic-freedom-boundary` |
+| `cangjie-m65-win-win-solver` | `cangjie-m112-no-lose-method` |
+| `cangjie-m70-domain-specificity-check` | `cangjie-m173-domain-transfer-test` |
+| `cangjie-m74-structure-before-tool` | `cangjie-m157-debugging-culture` |
+| `cangjie-m76-domination-compass` | `cangjie-m68-knowledge-politics-audit` |
+| `cangjie-m77-nine-step-design-loop` | `cangjie-m60-learning-design-loop` |
+| `cangjie-m78-caring-relation` | `cangjie-m79-care-education-four` |
+| `cangjie-m81-instruction-leads-development` | `cangjie-m80-zpd-zone-locator` |
+| `cangjie-m83-invitation-detector` | `cangjie-m175-three-nature-checkup` |
+| `cangjie-m84-name-first` | `cangjie-m175-three-nature-checkup` |
+| `cangjie-m85-stage-diagnosis-lens` | `cangjie-m86-stage-not-label` |
+| `cangjie-m89-good-enough-care` | `cangjie-m62-attunement` |
+| `cangjie-m90-social-origin-of-ideas` | `cangjie-m102-classification-audit` |
+| `cangjie-m91-teach-less-learn-more` | `cangjie-m137-educative-teaching` |
+| `cangjie-m93-reconceptualization-shift` | `cangjie-m94-reconceptualization-rewrite` |
+| `cangjie-m96-meaning-inquiry-loop` | `cangjie-m87-maieutic-questioning` |
+| `cangjie-m99-tyler-four-question-checkup` | `cangjie-m116-curriculum-theory-construction` |
+| `cangjie-m100-four-layer-definition` | `cangjie-m157-debugging-culture` |
+| `cangjie-m101-core-system-lens` | `cangjie-m136-deep-knowledge-triad` |
+| `cangjie-m102-horizontal-vertical-discourse` | `cangjie-m156-hidden-curriculum-awareness` |
+| `cangjie-m106-retrieval-practice` | `cangjie-m97-deliberate-practice-loop` |
+| `cangjie-m107-productive-disequilibrium` | `cangjie-m98-cognitive-conflict-design` |
+| `cangjie-m110-future-wise-nine-steps` | `cangjie-m119-backward-design` |
+| `cangjie-m115-output-loop` | `cangjie-m97-deliberate-practice-loop` |
+| `cangjie-m120-variance-bandwidth` | `cangjie-m132-developmental-locator` |
+| `cangjie-m128-educator-quality-law` | `cangjie-m175-three-nature-checkup` |
+| `cangjie-m130-understanding-as-structure` | `cangjie-m136-deep-knowledge-triad` |
+| `cangjie-m131-enrichment-triad-funnel` | `cangjie-m126-capability-first-design` |
+| `cangjie-m132-developmental-locator` | `cangjie-m80-zpd-zone-locator` |
+| `cangjie-m141-experience-knowledge-loop` | `cangjie-m140-experience-loop` |
+| `cangjie-m143-honor-lever` | `cangjie-m137-interest-diagnosis` |
+| `cangjie-m144-intuition-anchoring` | `cangjie-m137-educative-teaching` |
+| `cangjie-m146-secure-base-lens` | `cangjie-m62-attunement` |
+| `cangjie-m149-learning-hierarchy` | `cangjie-m150-prerequisite-tree` |
+| `cangjie-m153-illusion-of-competence` | `cangjie-m97-deliberate-practice-loop` |
+| `cangjie-m157-debugging-culture` | `cangjie-m107-meaning-not-transferred` |
+| `cangjie-m158-consequence-feedback-loop` | `cangjie-m140-experience-loop` |
+| `cangjie-m160-equilibration-engine` | `cangjie-m161-disequilibrium-engine` |
+| `cangjie-m164-natural-consequence` | `cangjie-m180-natural-logical-consequences` |
+| `cangjie-m167-interdisciplinary-integration` | `cangjie-m116-curriculum-theory-construction` |
+| `cangjie-m169-little-teacher` | `cangjie-m140-experience-loop` |
+| `cangjie-m171-combination-lens` | `cangjie-m173-three-domains-audit` |
+| `cangjie-m88-dual-trace-memory` | `cangjie-m153-sleep-consolidation` |
+| `cangjie-m148-component-diagnosis` | `cangjie-m149-task-analysis` |
+| `cangjie-m148-novelty-automatization` | `cangjie-m138-scaffolding-fading` |
+
+## 四、循环关系检查
+
+排除本身具有对称语义的三类关系后，仍有 4 个强连通分量：
+
+1. M173：`three-domains-audit` 与 `five-question-domain-loop`。
+2. M74：`structure-before-tool` 与 `tech-intervention-loop`。
+3. M81：`foreign-theory-critique` 与 `five-step-translation-loop`。
+4. M96：`inverted-pyramid-audit` 与 `meaning-inquiry-loop`。
+
+逐项检查后，这四组均由两种关系共同构成：专门 Skill 作为组成部分归属于统筹流程（`part-of`），统筹流程又将任务路由至专门 Skill（`routes-to`）。这是模块归属与调用关系形成的结构闭环，不是执行步骤互相等待的死循环。
+
+目前没有发现纯执行依赖关系中的循环。四组关系保留，不为消除图论上的强连通分量而破坏真实的编排语义。
+
+## 五、无显式类型关系的节点
+
+有 14 张 Skill 没有单独的有类型 `relations` 边：
+
+- M116：12 张专门 Skill；
+- M160：`cangjie-m160-operation-structure-audit`；
+- M173：`cangjie-m173-symbol-system-lens`。
+
+这些节点均有有效的 `related_skills` 引用，因此不属于孤立节点。M116统筹流程已补入指向17张专门Skill的 `routes-to` 关系。其余节点暂不把普通关联强行改写成 `composes-with` 或 `part-of`，避免错误赋予关系语义。
+
+## 六、重复触发与边界审查
+
+对 908 张 Skill 的触发描述做了精确重复和文本相似候选扫描：
+
+- 完全相同的触发描述：0 组。
+- 文本相似候选：23 组（字符三元组相似度阈值 0.22，仅用于筛查，不等同于重复判定）。
+
+优先复核的候选包括：
+
+| 候选 Skill | 主要边界 |
+|---|---|
+| M136 `four-lens-design` / M95 `four-centered-audit` | 设计框架与诊断审计 |
+| M58 `structure-teaching-loop` / M60 `learning-design-loop` | 学科结构与螺旋组织；学习科学证据与迭代 |
+| M159 `monologue-respect` / M80 `private-speech-protection` | 是否介入的教育立场；私语的认知发展功能 |
+| M59 `guided-fading` / M60 `scaffolding-gradient` | 练习中的指导与反馈；支架强度和撤除梯度 |
+| M103 `disequilibrium-design` / M98 `cognitive-conflict-design` / M161 `disequilibrium-engine` | 教学冲突设计；冲突强度调节；认知结构变化机制 |
+| M93 `reconceptualization-shift` / M94 `reconceptualization-rewrite` | 问题层级转向；具体改写流程 |
+| M113 `two-dimension-objective` / M150 `performance-objective` | 目标的内容—行为维度；可测性能目标的编写 |
+| M149 `learning-hierarchy` / M150 `prerequisite-tree` | 学习结果层级；任务与先决条件依赖图 |
+| M175 `three-nature-checkup` / M176 `three-dimension-model` | 课堂复盘工具；思维理论结构 |
+| M136 `prior-knowledge-diagnosis` / M61 `concept-change-loop` | 前概念诊断；概念转变过程 |
+
+M88与M148均有 `falsifiability-audit` 同名 Skill，但对象不同：M88侧重科学口号、引文和传播主张是否被误引或简化；M148侧重理论、定义和产品主张能否被判错，尤其检查循环定义。该组保留为领域化专门工具，不合并。
+
+上述候选不直接判定为重复。下一轮应以实际触发测试区分“应同时调用”“二选一调用”和“触发边界需要进一步收窄”，避免只依据名称或相似词合并。
+
+## 七、当前验收结论
+
+**全图结构闭合：通过。**
+
+通过范围：
+- 908 个正式节点与文件 SHA 一致；
+- 128 册全部进入同一关联连通分量；
+- 3,780 条相邻引用全部有目标；
+- 1,410 条有类型关系完成悬空、重复、自引用和对称闭合检查；
+- 对称关系反向边完整；
+- 4 组强连通关系已按编排语义解释，不属于执行依赖死循环；
+- 44 册此前孤立书目均已建立有依据的跨书入口。
+
+**尚未宣告完成的项目：**23 组触发相似候选的逐场景实测，以及 14 张无显式类型关系 Skill 的关系语义补充审查。它们不影响本轮节点闭合和连通性通过，但仍属于后续质量审计范围。
