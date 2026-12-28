@@ -3,7 +3,8 @@ name: cangjie-m108-question-bell-rhythm
 description: |
   当你要设计提问与答疑——问什么先、问什么后、答多深、什么时候停下来等对方想——时使用。语言信号：「问题怎么问才问到点子上」「先问简单的还是难的」「答得太细他就不想了」「怎么把握回答的分寸」。适用于课堂问答、技术面试、辅导答疑、客服与支持文档设计；不适用于只需一句标准答案的查询场景。英文触发：ask like splitting wood / answer like a bell / question sequencing / wait for the resonance / shan wen shan da.
 source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_chapter: 撞钟段；经文6；第2节核心立论⑨；第4节概念表「善问善答」；第7节对读三「与波利亚《怎样解题》」；第8节模型5；第6节经文6
+source_edition: 当前解析底本所据《礼记·学记》的点校本、校勘本及具体版本未记录；经文编号与分段标签按现有解析材料保留，不将分析者分段误作原典正式章次。
+source_chapter: 撞钟段；经文6；第2节核心立论⑨；第4节概念表「善问善答」；第7节对读三「与波利亚《怎样解题》」；第8节模型5；第6节经文6（其中节次、模型、论点、经文序号及流程编号为解析文件内部锚点；经文原句与传世篇章归属另行保留）
 tags: [questioning, sequencing, answering, pacing, dialogue]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-yushi-sunmo]
 ---
