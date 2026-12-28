@@ -69,7 +69,7 @@ Gardner的艺术发展研究关注符号使用、艺术媒介和发展环境。�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m173-symbol-system-lens` 的区别：符号透镜分析符号系统本身的结构，本 skill 分析符号系统的"可得性"如何随文化变化。
-- 与 `cangjie-m173-three-domains-audit` 的区别：三领域自查在个体内分领域，本 skill 在群体/文化间作对照。
+- 与 `cangjie-m173-three-domains-audit` 的区别：领域化审查用于具体艺术领域内的比较，本Skill进一步比较不同文化环境中的资源与任务条件。
 
 ---
 
