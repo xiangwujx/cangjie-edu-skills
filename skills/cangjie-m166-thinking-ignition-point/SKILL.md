@@ -6,7 +6,7 @@ source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年�
 source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
 source_chapter: 第三版第3章“思维课程的开发”（pp.103–158）及第4章“思维课堂的构建”（pp.159–208）。思维点火处是本Skill的教学设计概念化，不是作者原著中已验证的单一心理机制。
 tags: [ignition-point, knowledge-thinking-wisdom, subject-integration, thinking-moment, lesson-design]
-related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-knowledge-base-checkup, cangjie-m166-five-dimension-system, cangjie-m166-thinking-classroom-three]
+related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-knowledge-base-checkup, cangjie-m166-five-dimension-system, cangjie-m166-thinking-classroom-three, cangjie-m170-symbol-mediation, cangjie-m172-symbol-system-analysis, cangjie-m173-symbol-system-lens, cangjie-m176-philosophy-concept-toolkit, cangjie-m178-reproductive-vs-productive, cangjie-m183-nine-step-creative-loop]
 ---
 
 # 思维点火处：找到"知识转化为思维"的那一刻并放大它
@@ -69,6 +69,7 @@ related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-knowledge-base-checku
 - 与 `cangjie-m166-knowledge-base-checkup` 的区别：体检回答"有没有思维"；本 skill 回答"思维在哪里点燃"，诊断在前、定位在后。
 - 与 `cangjie-m166-thinking-classroom-three` 的区别：本 skill 设计"想什么"（思维内容）；三要素营造"敢想敢说"的场（思维文化）。
 - 与 `cangjie-m166-nine-step-loop` 的区别：本 skill 是九步闭环第二步（转化定位）的展开。
+- 跨书路由：若问题转为“能力如何通过不同媒介表达/评价”，转 `cangjie-m170-symbol-mediation`；若分析艺术作品或艺术媒介自身的符号规则，转 `cangjie-m172-symbol-system-analysis`；若观察儿童艺术符号能力的发展，转 `cangjie-m173-symbol-system-lens`；若核心任务是哲学概念澄清，转 `cangjie-m176-philosophy-concept-toolkit`；若需判断学习者是在复现程序还是把握并重组结构，转 `cangjie-m178-reproductive-vs-productive`；若需端到端重构创造性学习流程，转 `cangjie-m183-nine-step-creative-loop`。这些工具分别处理表征机制、艺术符号、发展过程、概念分析、思维性质诊断和完整设计流程，不替代本Skill对具体学科知识点进行思维定位。
 
 ---
 
@@ -120,6 +121,7 @@ related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-knowledge-base-checku
 - composes-with: `cangjie-m166-knowledge-base-checkup`（先体检再定位）
 - composes-with: `cangjie-m166-thinking-classroom-three`（点火后需要文化土壤承接）
 - audited-by: `cangjie-m166-five-dimension-system`（点火处属课程/课堂维度）
+- routes-to: `cangjie-m170-symbol-mediation`、`cangjie-m172-symbol-system-analysis`、`cangjie-m173-symbol-system-lens`、`cangjie-m176-philosophy-concept-toolkit`、`cangjie-m178-reproductive-vs-productive`、`cangjie-m183-nine-step-creative-loop`（按具体任务转交，不作同义替代）
 
 ## 审计信息
 
