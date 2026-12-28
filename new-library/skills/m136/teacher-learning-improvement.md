@@ -4,15 +4,21 @@ source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 8 tit
 claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "This Skill operationalizes teacher learning as professional learning; do not treat its steps as a verbatim source model."
-status: provisional_source_limited
+status: superseded
+superseded_by: how-people-learn-teacher-learning-professional-community
+supersession_reason: "The 2000 Expanded Edition M95 Skill covers the same teacher-learning and professional-community workflow using the expanded report. M136 is retained as a bibliographic trace to the 1999 first edition; do not trigger it as an independent workflow."
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
-name: cangjie-m136-teacher-learning-improvement
+name: cangjie-m136-teacher-learning-improvement (1999 edition source record)
 description: Design teacher professional learning around subject knowledge, learner evidence, practice, and reflection.
 source_chapters:
   - "Chapter 8, Teacher Learning, pp. 178–193"
 ---
+# 1999版来源记录：教师专业学习改进
+
+本文件对应《How People Learn》1999年初版第8章。教师专业学习与共同体工作流统一调用M95扩展版；本文件仅保留初版来源与版本追踪，不作为独立工作流触发。
+
 # 教师专业学习改进
 ## R — Role
 将教师发展从一次性培训转向围绕教学实践和学生学习证据的持续专业学习。
