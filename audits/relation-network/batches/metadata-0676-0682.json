@@ -1,0 +1,96 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 676,
+    "end": 682,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m153-sleep-consolidation",
+      "related_skills": [
+        "cangjie-m153-dual-mode-switch",
+        "cangjie-m153-chunking",
+        "cangjie-m153-procrastination-four-buttons",
+        "cangjie-m153-illusion-of-competence"
+      ],
+      "blob_sha": "839a588db67b8aac7ff8bcc712f05f466cc38e40"
+    },
+    {
+      "id": "cangjie-m154-development-climate-fit",
+      "related_skills": [
+        "cangjie-m154-motivation-three-plug",
+        "cangjie-m154-prior-knowledge-probe",
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m154-self-regulated-handover"
+      ],
+      "blob_sha": "89e5badd18806115041bb0eb84580556d1ffe91f"
+    },
+    {
+      "id": "cangjie-m154-mastery-three-conditions",
+      "related_skills": [
+        "cangjie-m154-structure-mapping",
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m154-prior-knowledge-probe",
+        "cangjie-m154-self-regulated-handover"
+      ],
+      "blob_sha": "eb99552718bc5fdd624768d3f97379e5be382244"
+    },
+    {
+      "id": "cangjie-m154-motivation-three-plug",
+      "related_skills": [
+        "cangjie-m154-development-climate-fit",
+        "cangjie-m154-prior-knowledge-probe",
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m154-self-regulated-handover",
+        "cangjie-m92-intrinsic-motivation-three",
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m123-autonomy-support-five",
+        "cangjie-m184-self-efficacy-switch"
+      ],
+      "blob_sha": "6c3521badea7a73376b4c017dcf1c80059e744a1"
+    },
+    {
+      "id": "cangjie-m154-prior-knowledge-probe",
+      "related_skills": [
+        "cangjie-m154-structure-mapping",
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m154-development-climate-fit",
+        "cangjie-m154-self-regulated-handover"
+      ],
+      "blob_sha": "bf790f32b737a63c84ae7200b6ef5cc8bf4e5105"
+    },
+    {
+      "id": "cangjie-m154-self-regulated-handover",
+      "related_skills": [
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m154-prior-knowledge-probe",
+        "cangjie-m154-motivation-three-plug",
+        "cangjie-m154-development-climate-fit",
+        "cangjie-m136-metacognition-loop",
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m185-regulation-ecology-map"
+      ],
+      "blob_sha": "39c882f1e21c0113a2835f20ff90126e557b7a6e"
+    },
+    {
+      "id": "cangjie-m154-structure-mapping",
+      "related_skills": [
+        "cangjie-m154-prior-knowledge-probe",
+        "cangjie-m154-mastery-three-conditions",
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m154-self-regulated-handover"
+      ],
+      "blob_sha": "03dfad46a59487c2e064cc2224a680510eacc8a8"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
