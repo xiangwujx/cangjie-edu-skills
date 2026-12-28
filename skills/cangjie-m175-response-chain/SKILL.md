@@ -49,29 +49,27 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-teacher-withdra
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 讨论中大家轮流发言，却没有回应彼此观点。
+2. 想训练学生先准确理解，再表达赞同、质疑或补充。
+3. 线上讨论区回帖彼此孤立，缺少观点连接。
+4. 想让参与者给出理由、例子或反例，而不只表态。
+5. 需要判断讨论是否形成了真正的观点互动。
 
-1. 会议或讨论中大家轮流发言却互不回应，像各念稿子。
-2. 想让课堂/家庭对话有真正的观点交锋与理由碰撞。
-3. 线上讨论区里回帖都是孤立表态，想引出对话链。
-4. 想训练孩子/自己"先听再说、说必带理由"的表达习惯。
-5. 诊断一场讨论"思维到底有没有发生"。
+### 语言信号
+- 「大家各讲各的」
+- 「如何接住别人的观点」
+- 「怎样让讨论有来有往」
+- 「先理解再回应」
+- 英文：response chain / building on others' ideas / dialogic response
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与community-of-inquiry：回应链是局部发言工具，不等于整个探究共同体。
+- 与teacher-withdrawal：回应链调整参与者之间的发言关系，教师促进者调整教师介入。
 
-- 「轮流独白 / 各讲各的 / 接不上话」
-- 「怎么让发言真的对上 / 讨论没有交锋」
-- 「先回应再说 / 因为……所以……」
-- 英文：response chain / build on others' ideas / link your reply
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m175-community-of-inquiry` 的区别：共同体是整体组织（空间＋文本＋发言），回应链只是其中的发言规则这一环。
-- 与 `cangjie-m175-teacher-withdrawal` 的区别：回应链管"发言者之间怎么接"，教师退位管"教师何时示范、何时沉默"。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
