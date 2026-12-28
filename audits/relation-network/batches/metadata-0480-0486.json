@@ -1,0 +1,103 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 480,
+    "end": 486,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m126-argument-audit",
+      "related_skills": [
+        "cangjie-m126-canonical-internal-critique",
+        "cangjie-m126-narrative-imagination",
+        "cangjie-m126-socratic-self-examination",
+        "cangjie-m126-three-capabilities-audit"
+      ],
+      "blob_sha": "d67de5a36dcc33af9eca6309169e84e72069d25f"
+    },
+    {
+      "id": "cangjie-m126-canonical-internal-critique",
+      "related_skills": [
+        "cangjie-m126-socratic-self-examination",
+        "cangjie-m126-concentric-circles",
+        "cangjie-m126-argument-audit",
+        "cangjie-m126-capability-first-design"
+      ],
+      "blob_sha": "9820c4ea0021be839846dcfd032ee1776706f1f6"
+    },
+    {
+      "id": "cangjie-m126-capability-first-design",
+      "related_skills": [
+        "cangjie-m126-three-capabilities-audit",
+        "cangjie-m126-socratic-self-examination",
+        "cangjie-m126-narrative-imagination",
+        "cangjie-m126-concentric-circles",
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m124-five-step-purpose-design",
+        "cangjie-m140-experience-loop",
+        "cangjie-m142-school-community"
+      ],
+      "blob_sha": "d29d93fd05cc2bf2a09d7b1cff62e3b5885afccf"
+    },
+    {
+      "id": "cangjie-m126-concentric-circles",
+      "related_skills": [
+        "cangjie-m126-narrative-imagination",
+        "cangjie-m126-three-capabilities-audit",
+        "cangjie-m126-capability-first-design",
+        "cangjie-m126-canonical-internal-critique"
+      ],
+      "blob_sha": "4629d17c07cbbe9b7b46168b5daab13f8feeab9a"
+    },
+    {
+      "id": "cangjie-m126-narrative-imagination",
+      "related_skills": [
+        "cangjie-m126-three-capabilities-audit",
+        "cangjie-m126-concentric-circles",
+        "cangjie-m126-capability-first-design",
+        "cangjie-m126-argument-audit",
+        "cangjie-m118-narrative-lens"
+      ],
+      "blob_sha": "32bd7f5715d6274ff4bec4977678efbdba02dc80"
+    },
+    {
+      "id": "cangjie-m126-socratic-self-examination",
+      "related_skills": [
+        "cangjie-m126-three-capabilities-audit",
+        "cangjie-m126-canonical-internal-critique",
+        "cangjie-m126-capability-first-design",
+        "cangjie-m126-argument-audit"
+      ],
+      "blob_sha": "fb85d8dabca3ba794ef82a7a3463b8085f594063"
+    },
+    {
+      "id": "cangjie-m126-three-capabilities-audit",
+      "related_skills": [
+        "cangjie-m126-capability-first-design",
+        "cangjie-m126-socratic-self-examination",
+        "cangjie-m126-narrative-imagination",
+        "cangjie-m126-concentric-circles",
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m114-seven-criteria-test",
+        "cangjie-m79-care-education-four",
+        "cangjie-m142-school-community"
+      ],
+      "blob_sha": "0a4c7a2f0bfdfb31e58cd1902e998087c1d2ae17"
+    }
+  ],
+  "audit_flags": [
+    "M126 capability-first-design and three-capabilities-audit connect to M124/M140/M142; verify functional distinctions and avoid generic capability-trigger overlap.",
+    "M126 narrative-imagination links to M118 narrative-lens; compare scope and method boundaries.",
+    "M126 three-capabilities-audit has 8 references, including M114/M79/M142; validate whether these are assessment criteria or broad conceptual associations."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
