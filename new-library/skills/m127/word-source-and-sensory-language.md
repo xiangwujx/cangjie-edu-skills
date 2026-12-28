@@ -12,6 +12,9 @@ related_skills:
   - cangjie-m127-reading-as-creative-experience
   - cangjie-m127-book-of-nature-to-scientific-thinking
   - cangjie-m127-study-the-child-as-individual
+  - cangjie-m144-language-sound-and-word-learning
+  - cangjie-m139-language-as-sign-system
+  - vygotsky-written-language-prehistory
 ---
 
 # 词语来源与感官语言
