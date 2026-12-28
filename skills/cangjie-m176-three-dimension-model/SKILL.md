@@ -6,7 +6,7 @@ source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教�
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.3关于三维思维相互作用的论述（约p.66）；Ch.9 “The Transactive Dimensions of Thinking” (pp.197—204)，以及Ch.10—13对批判性、创造性、关怀性思维和判断的展开。
 tags: [three-dimensions, critical-thinking, creative-thinking, caring-thinking, integrated-model]
-related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-tentative, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-philosophy-concept-toolkit]
+related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-tentative, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-philosophy-concept-toolkit, cangjie-m175-three-nature-checkup, cangjie-m175-community-of-inquiry]
 ---
 
 # 三维思维模型：批判、创造与关怀的相互作用
