@@ -1,8 +1,10 @@
 ---
 name: kohlberg-moral-stage-scoring
 source_book: The Psychology of Moral Development (1984), ch.5; source chapter: Moral Stages and Moralization (1976)
+source_chapters: "Chapter 5 — The Meaning and Measurement of Moral Judgment; Appendices A and B; underlying 1976 article Moral Stages and Moralization"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Kohlberg 1976年《Moral Stages and Moralization》说明了六阶段理论及�
 
 ## 验收
 1976年原始章节直接支持评分方法；1984年卷集目录及附录支持测量框架；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 按同一议题的完整理由组织评分，不以单句、选择结果或行为表现直接判定阶段。
+- [ ] 区分早期aspect scoring与issue scoring，避免把已被作者批评的旧方法混用。
+- [ ] 保留访谈程序、评分者训练和评分可靠性要求；证据不足时不强行归类。
