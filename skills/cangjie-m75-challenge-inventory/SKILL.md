@@ -3,7 +3,8 @@ name: cangjie-m75-challenge-inventory
 description: |
   当你或组织陷入"来不及了""存量正在贬值"的焦虑，想把模糊的不安变成可处理的课题清单时使用。语言信号：「世界变得太快」「我这行是不是要完了」「哪些东西正在贬值」「先别谈方案，先看挑战」。适用于职业规划、组织战略盘点、课程与培训需求诊断、个人年度复盘；不适用于价值恒定的内在修养（品性、健康、信任）或需要立刻执行的紧急决策。英文触发：challenge inventory / change diagnosis / skills obsolescence / VUCA / future-proofing.
 source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之一「现代人面临的各种挑战」（第19页）；第三节 F1挑战框架；第五节「三个真问题」真问题一；第八节「跨场景思维模型五条」①挑战清单法
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第一部分之一「现代人面临的各种挑战」（第19页）；第三节 F1挑战框架；第五节「三个真问题」真问题一；第八节「跨场景思维模型五条」①挑战清单法（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [challenge, diagnosis, change, obsolescence, planning]
 related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-stock-flow-reframe, cangjie-m75-multi-channel-supply]
 ---
