@@ -3,7 +3,8 @@ name: cangjie-m73-listening-journal-audit
 description: |
   当你想把自己变成自己对话的观察者、量化"我到底有没有在听"，或想把一次重要对话（会议、谈判、亲子）复盘成可累积的证据链时使用。语言信号：「我是不是总打断别人」「我的对话瓶颈在哪」「怎么量化倾听」「记录自己的沟通问题」。适用于个人沟通改进、管理者自我复盘、教师即研究者、90 天实践计划；不适用于评价他人或不愿投入每周 10 分钟记录的场合。英文触发：listening journal / self-audit of conversation / teacher as researcher / evidence chain.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 9.3个人成长层应用「倾听日志」；四.2概念七「教师即研究者」；附录工具二「倾听日志模板」；11.3九十天实践计划
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
+source_chapter: 9.3个人成长层应用「倾听日志」；四.2概念七「教师即研究者」；附录工具二「倾听日志模板」；11.3九十天实践计划（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [self-audit, journaling, teacher-researcher, evidence, communication]
 related_skills: [cangjie-m73-listening-first-protocol, cangjie-m73-non-evaluative-observation, cangjie-m73-moist-classroom-lens, cangjie-m73-relationship-rebuild-sevensteps]
 ---
