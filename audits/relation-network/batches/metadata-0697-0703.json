@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 697,
+    "end": 703,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m156-waiting-audit",
+      "related_skills": [
+        "cangjie-m156-three-feature-scan",
+        "cangjie-m156-hidden-curriculum-awareness",
+        "cangjie-m156-classroom-observation-five-steps",
+        "cangjie-m156-praise-economy"
+      ],
+      "blob_sha": "1dcb4e91176b6da64f58ddbc81e1850f4fee19cd"
+    },
+    {
+      "id": "cangjie-m157-body-syntonic",
+      "related_skills": [
+        "cangjie-m157-microworld-design",
+        "cangjie-m157-gear-model",
+        "cangjie-m157-inversion-principle",
+        "cangjie-m157-powerful-ideas-audit"
+      ],
+      "blob_sha": "4ac1e41c07d1287808c319186cc79970d37f8f37"
+    },
+    {
+      "id": "cangjie-m157-debugging-culture",
+      "related_skills": [
+        "cangjie-m157-inversion-principle",
+        "cangjie-m157-gear-model",
+        "cangjie-m157-microworld-design",
+        "cangjie-m157-powerful-ideas-audit"
+      ],
+      "blob_sha": "e61e97c0a28bfc1b2b0a458acc3bb6f3811def38"
+    },
+    {
+      "id": "cangjie-m157-gear-model",
+      "related_skills": [
+        "cangjie-m157-body-syntonic",
+        "cangjie-m157-debugging-culture",
+        "cangjie-m157-proteus-choice",
+        "cangjie-m157-inversion-principle"
+      ],
+      "blob_sha": "7ee0d9ac82d815a7fe91153b0d27cfcfabd25061"
+    },
+    {
+      "id": "cangjie-m157-inversion-principle",
+      "related_skills": [
+        "cangjie-m157-proteus-choice",
+        "cangjie-m157-body-syntonic",
+        "cangjie-m157-debugging-culture",
+        "cangjie-m157-powerful-ideas-audit"
+      ],
+      "blob_sha": "e169b7ff14d7a4202582a17a8606d8c9a36a5985"
+    },
+    {
+      "id": "cangjie-m157-microworld-design",
+      "related_skills": [
+        "cangjie-m157-body-syntonic",
+        "cangjie-m157-powerful-ideas-audit",
+        "cangjie-m157-debugging-culture",
+        "cangjie-m157-inversion-principle"
+      ],
+      "blob_sha": "085eea9d66cdefe5ecf071ed2e623f8f55a6ad83"
+    },
+    {
+      "id": "cangjie-m157-powerful-ideas-audit",
+      "related_skills": [
+        "cangjie-m157-proteus-choice",
+        "cangjie-m157-microworld-design",
+        "cangjie-m157-debugging-culture",
+        "cangjie-m157-inversion-principle"
+      ],
+      "blob_sha": "3c9c55e279187c0bbcc44ab0a54a796bb552e0cb"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
