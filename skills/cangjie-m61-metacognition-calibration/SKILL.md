@@ -3,7 +3,8 @@ name: cangjie-m61-metacognition-calibration
 description: |
   当学习者说"我觉得懂了"却考不出来，或你想让反思从写日志变成真正改变下一步策略时使用。语言信号：「我觉得我懂了」「为什么一看就会一做就错」「反思日志写了没用」「怎么让他自己发现薄弱点」。适用于自调节学习、考试复习、培训后复盘、元认知训练；不适用于只需外部评分的一次性测验或纯体力操作训练。英文触发：metacognition / calibration / self-regulated learning / confidence-performance gap.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 3.4「对读三：元认知×自我调节——不是泛称反思，而是监控与控制」；第5章 Winne & Azevedo, Metacognition and Self-Regulated Learning（pp.93–113）
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2022年第三版官方目录，章节正文未读取）：第5章 “Metacognition and Self-Regulated Learning”，作者Philip H. Winne与Roger Azevedo。原字段中的3.4为解析文件内部锚点。
 tags: [metacognition, calibration, self-regulated-learning, monitoring, feedback]
 related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-knowledge-building-version, cangjie-m61-design-research-loop]
 ---
