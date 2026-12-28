@@ -6,7 +6,7 @@ source_book: *Handbook of Self-Regulation of Learning and Performance* — edite
 source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
 source_chapter: 第5章“Self-Regulated, Co-Regulated, and Socially Shared Regulation of Learning”（pp.65–84，Hadwin、Järvelä、Miller），关于自我调节、共调节与社会共享调节的层级关系。调节生态图为本Skill建构。
 tags: [co-regulation, shared-regulation, ecology, help-seeking, diagnosis]
-related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-calibration-check, cangjie-m185-handbook-five-steps, cangjie-m185-measurement-scaling]
+related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-calibration-check, cangjie-m185-handbook-five-steps, cangjie-m185-measurement-scaling, cangjie-m136-metacognition-loop, cangjie-m154-self-regulated-handover, cangjie-m184-three-cycle-model]
 ---
 
 # 调节生态图：失败先查社会分布，而非只怪自制力
