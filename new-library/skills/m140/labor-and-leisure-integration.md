@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-labor-and-leisure-integration
 description: Audit educational divisions that separate productive work from intellectual freedom and leisure.
 source_chapters:
   - "Chapter XIX, Labor and Leisure, pp. 293–305"
-
+---
 # 劳动与闲暇的教育整合
 ## R — Role
 识别课程是否复制社会中劳动与闲暇、执行与思考之间的阶层分割。
