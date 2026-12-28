@@ -1,10 +1,10 @@
 ---
 name: cangjie-m160-conflict-design
 description: |
-  当你想让别人（或自己）真正理解一个概念、改变一个错误观念，而"讲清楚、多重复"都无效时，用受控的认知冲突制造不平衡再重建。语言信号：「讲了还是不懂」「记住了但不会用」「怎么让他真正明白」「直接告诉没用」。适用于概念教学、纠错、科普、培训、说服；不适用于纯技能流程训练或对方承载力不足、会引发系统失衡的场合。英文触发：cognitive conflict / controlled disequilibrium / conservation task / counter-example / misconception repair.
+  本Skill是基于Piaget发展研究案例的教学迁移，不是1970年讲座提出的认知冲突教学法。仅当学习者已有可描述的预测、且可用安全反例检验时使用。语言信号：「讲了还是不懂」「记住了但不会用」「怎么检验原有解释」「能否用反例比较」。适用于概念教学、纠错与科普；不适用于纯技能流程或会造成羞辱、焦虑和安全风险的场合。英文触发：counter-example design / prediction discrepancy / misconception testing.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 1970年四场Woodbridge讲座整体；关于操作、可逆性与认知结构变化的论述可重点回查第二至第四讲（1970版各讲起始页：1、21、41、59）。将认知冲突转化为教学设计是本Skill迁移，不是Piaget原著提出的教学流程。章节标题尚未从完整授权文本核实。
+source_chapter: 无直接“认知冲突设计”章节或原著程序。可参考第二至第四讲关于操作、结构、速度/时间判断和儿童发展差异的案例；将预测差异转成教学反例是Skill迁移，不是Piaget原著方法。
 tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
 related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -15,7 +15,9 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 
 > **版本与术语规则：**本轮目标为Piaget的1970年 *Genetic Epistemology*，内容为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座，由Eleanor Duckworth译为英文。Piaget同年另有法文著作 *L'épistémologie génétique*，二者是不同书目，不能混为一书。“genetic”在此指知识的发生、生成与发展，不指遗传学或基因机制。解析文本中的五步闭环、冲突设计表、收敛决策树和治理流程均为蒸馏者建构，不是原著固定程序。
 
-> 「主动为旧图式制造受控的不平衡（反例、变式、错误呈现）——平衡化只被矛盾驱动，不被和平驱动。」【转述·推断】（据4.4第三步概括，措辞微异从严标注）
+> **原文见证范围：**1970年Columbia University Press版的官方预览可核版权页与开篇；另有1971年Norton Library重印本全文扫描，版权标注为©1970 Columbia University Press。该重印本作为完整文本见证使用，不冒称为1970年首印本扫描。
+
+> 1970年讲座讨论儿童操作、结构和知识发展中的判断差异，但全文未提出“cognitive conflict”或“disequilibrium”作为机制，也未给出冲突教学程序。本Skill将发展研究中的预测差异转化为教学反例设计，属于分析者迁移并与后续建构主义教学理论相关。
 
 — 据解析文本「4.4 第三步〔冲突设计〕」与「4.1 方法五」【转述·推断】，锚点：4.1方法五、4.4第三步、6.5纠偏三、7.2③、7.4守恒提问
 
@@ -37,11 +39,11 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 
 > **案例归属规则：**Piaget在讲座中的理论论证、他引用的实验研究、解析者的哲学化重建和本Skill构造的教学/组织应用必须分别标明。不能把后续发展心理学研究或蒸馏流程倒置为1970年讲座的原始内容。
 
-### 案例 1：守恒实验作为受控冲突（4.1 方法五 / 5.2）
-- **问题**：儿童坚信"矮胖杯里的水变少了"，如何让他真正理解守恒？
-- **方法论的使用**：把液体倒入不同形状的杯子，制造旧图式预测失败的情境——不是灌输"守恒"，而是制造不平衡并观察重建。
-- **结论**：守恒概念不是见得多就建成，而是图式重组后才"看见"守恒。
-- **结果**：守恒任务展示儿童对数量关系的理解可能经历发展变化；具体年龄与发展轨迹来自更广泛的Piaget研究，不能作为本书四场讲座中已逐项核验的数据。
+### 案例 1：速度与隧道任务中的判断变化（第四讲；教学设计为Skill迁移）
+- **问题**：儿童如何协调距离、时间与速度的关系？
+- **方法论的使用**：原著让儿童判断两辆玩具车通过不同长度隧道、进入与离开时间相同的速度；随后移除隧道观察超越，再恢复隧道。记录儿童在不同观察条件下的判断变化。把该任务用于教学反例比较是本Skill迁移。
+- **结论**：儿童对速度的判断受空间长度、时间顺序和可见运动线索影响；不同阶段的回答差异揭示了关系协调尚未完成。
+- **结果**：展示原著如何用分阶段任务揭示判断变化；不把差异自动解释为“冲突必然带来更高结构”。
 
 ### 案例 2：守恒提问与月度观点对照（本Skill构造的教学迁移）
 - **问题**：如何把冲突设计落到日常教学与自我成长？
