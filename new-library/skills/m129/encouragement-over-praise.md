@@ -12,6 +12,8 @@ related_skills:
   - cangjie-m129-mistaken-goals-belief-decoder
   - cangjie-m129-positive-discipline-outcomes-design
   - cangjie-m129-connection-before-correction
+  - cangjie-m123-controlling-informational-context-diagnosis
+  - cangjie-m123-reward-and-intrinsic-motivation-evidence
 ---
 
 # 鼓励优先于评价性表扬
