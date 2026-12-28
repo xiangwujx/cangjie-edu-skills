@@ -6,7 +6,7 @@ source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970�
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
 source_chapter: 无直接“认知冲突设计”章节或原著程序。可参考第二至第四讲关于操作、结构、速度/时间判断和儿童发展差异的案例；将预测差异转成教学反例是Skill迁移，不是Piaget原著方法。
 tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
-related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
+related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy, cangjie-m160-operation-structure-audit]
 ---
 
 # 冲突设计：用受控的不平衡，逼出真正的重建
