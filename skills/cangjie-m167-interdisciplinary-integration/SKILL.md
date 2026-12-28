@@ -31,7 +31,9 @@ related_skills: [cangjie-m167-few-but-deep, cangjie-m167-rhythm-three-stages, ca
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与应用演示 (Past Application)
+
+> **案例归属说明：**本节案例用于展示原著论点与方法的应用。除明确标注为怀特海在1929年文本中报告的具体案例并有页码依据者外，均为解析者重组或Skill构造的演示，不应归为作者的实证案例。
 
 ### 案例 1："城市水资源"主题项目（六.步骤四·学科整合架构）
 - **问题**：学科割裂，学生看不到各科知识的关联与用途。
