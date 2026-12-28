@@ -29,3 +29,6 @@ Google Books部分预览及原著pp.83–85的学术直接引述可得；完整�
 - 旧候选审计：`../../sources/m83-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`../../sources/m83-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`../../sources/m83-final-acceptance-2026-12-27.md`
+
+## 2026-12-28结构补充
+两项Skill已补入claim_status与按功能定制的quality_checks；R/I/A1/A2/E/B结构复核通过。完整连续正文未读取，source_coverage保持bibliographic_and_partial_preview。
