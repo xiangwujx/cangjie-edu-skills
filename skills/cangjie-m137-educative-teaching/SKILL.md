@@ -3,6 +3,7 @@ name: cangjie-m137-educative-teaching
 description: |
   当你要检查一门课、一次培训或任何"教学"是否在传递价值、是否需要为价值后果负责，或想落实"课程育人/课程思政"时使用。语言信号：「只教技巧行不行」「知识是中立的吗」「这门课在塑造什么样的人」「课程思政怎么落到专业课上」。适用于课程育人设计、价值观教育、教师反思、培训内容审查；不适用于纯工具性技能演示的即时操作说明。英文触发：educative teaching / value-laden instruction / curriculum moral education / teaching is never neutral.
 source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
+source_edition: "Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet*, Göttingen: Johann Friedrich Röwer, 1806, first German edition. ETH-Bibliothek Zürich, Rar 38744, DOI 10.3931/e-rara-88018. Original scan and OCR are available; OCR contains Fraktur recognition errors, and image-level line-by-line proofreading is incomplete. See `new-library/sources/m137-final-acceptance-2026-12-28.md`."
 source_chapter: 7.2核心短句（教育性教学）；3.1案例分析（压力测试）；4.2核心概念释义；7.3案例分析（课程思政）
 tags: [educative-teaching, values, moral-education, curriculum, responsibility]
 related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-interest-diagnosis]
