@@ -3,6 +3,7 @@ name: cangjie-m130-cognitive-load-budget
 description: |
   当你要引入一个多组件、高门槛的工具或制度，担心它太复杂推不动，或发现一个好工具进入应试/高压环境后退化成填空走形式时使用。语言信号：「工具太复杂推不动」「为什么好工具变味了」「填表式走过场」「怎么防止退化」。适用于多组件工具采用决策、制度防变质设计、课程/流程减负改造；不适用于简单单组件工具，也不把减负等同于削减学习者的核心认知劳动。英文触发：cognitive load budget / tool adoption / implementational fidelity / anti-simplification.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 8.7应用启示「工具采用的负荷预算·防变质制度设计」；8.6案例1「Vee的沉寂」；6.1案例2「填空式概念图」；4.2「Gowin Vee边界」
 tags: [cognitive-load, tool-adoption, fidelity, anti-simplification, implementation]
 related_skills: [cangjie-m130-tool-lineage-audit, cangjie-m130-concept-map-five-steps, cangjie-m130-teaching-learning-fallacy]
