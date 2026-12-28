@@ -3,7 +3,7 @@ name: cangjie-m183-trial-error-reframe
 description: |
   当学习者或团队因怕犯错而不敢尝试，或你正在把错误当污点、用批评和惩罚处理试错时使用。语言信号：「孩子怕做错不敢试」「一见错就骂」「犯错就完了」「怎么让人敢试」。适用于课堂容错文化、团队复盘、个人成长中的失败处理、创新试错；不适用于必须零失误的安全操作或合规审计。英文触发：trial and error / error as footprint / psychological safety / fail safely。
 source_book: 《童年與解放》/《童年与解放》 — 黄武雄；本轮以2004年扩写版《童年與解放衍本》及2013年纪念版为主要参照。
-source_edition: Original edition: 人本教育基金會, Taipei, 1994 (the work was previously developed under the title 《人與世界》); 1995 second printing/edition. Expanded version: 左岸文化, 2004, *童年與解放衍本*, ISBN 9867865608. 20th-anniversary edition: 左岸文化, 2013, *童年與解放衍本*, 320 pp., ISBN 9789866723865. Simplified Chinese edition: *童年与解放*, 首都师范大学出版社, 2009, ISBN 9787811195101, 191 pp.; reprinted 2011.
+source_edition: First edition: 人本教育基金會, Taipei, 1994, originally developed under the title《人與世界》; Google Books records a 1995 second edition, 231 pp., ISBN 9579984719. Left Bank expanded edition: 2004, described by the author as his preferred version. 20th-anniversary issue: 左岸文化, 2013, ISBN 9789866723865, 320 pp. (the author refers to a 2014 second-edition reissue; catalogues list 2013 publication). 2023 reprint: the author states it is basically a reprint of the 2004 Left Bank edition, not necessarily the 2013 anniversary issue. Simplified Chinese edition: 首都师范大学出版社, 2009. The exact text lineage and page-level correspondence among these versions are not fully established; do not silently merge them.
 source_chapter: 关于“生之勇气”、创造性学习和试误的讨论。把错误改写为学习足迹是本Skill的教学化表达，具体语言案例须逐条核对。
 tags: [trial-and-error, error-reframe, courage, psychological-safety, growth]
 related_skills: [cangjie-m183-whole-utterance-trial, cangjie-m183-forest-before-trees, cangjie-m183-nine-step-creative-loop, cangjie-m183-liberation-audit]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m183-whole-utterance-trial, cangjie-m183-forest-before-
 
 ## R — 原文 (Reading)
 
-> 「生之勇气以安全为土壤——威胁性环境最先摧毁的就是体验的勇；先有保障，后有冒险。」【原文·短句】
+> 「生之勇气以安全为土壤——威胁性环境最先摧毁的就是体验的勇；先有保障，后有冒险。」【Skill建构·非原著引文】
 
-— 据解析文本「9.1 试误正名术」与「四.2 生之勇气」【原文】，锚点：9.1试误正名术、四.2生之勇气、六第四步允许试误、六第五步守护勇气
+— 据解析文本「9.1 试误正名术」与「四.2 生之勇气」【转述·概括；未逐字核验】，锚点：9.1试误正名术、四.2生之勇气、六第四步允许试误、六第五步守护勇气
 
 ---
 
