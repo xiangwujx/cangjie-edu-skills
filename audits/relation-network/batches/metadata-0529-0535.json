@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 529,
+    "end": 535,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m132-theory-change-lens",
+      "related_skills": [
+        "cangjie-m132-paradigm-selector",
+        "cangjie-m132-metacognition-os",
+        "cangjie-m132-cognitive-diagnosis-loop",
+        "cangjie-m132-constraints-three-factors"
+      ],
+      "blob_sha": "f0daa88a3f017522622969cd09912ee0351a4d2f"
+    },
+    {
+      "id": "cangjie-m133-academic-freedom-boundary",
+      "related_skills": [
+        "cangjie-m133-experience-over-logic",
+        "cangjie-m133-limited-courage",
+        "cangjie-m133-five-step-legitimacy-loop",
+        "cangjie-m69-institution-spectrum-lens",
+        "cangjie-m69-radical-monopoly-test",
+        "cangjie-m75-integration-principle",
+        "cangjie-m151-four-foundations-inquiry"
+      ],
+      "blob_sha": "ec00add376b985a347650328c341a5acfd27f834"
+    },
+    {
+      "id": "cangjie-m133-common-base-point",
+      "related_skills": [
+        "cangjie-m133-two-pole-map",
+        "cangjie-m133-five-step-legitimacy-loop",
+        "cangjie-m133-experience-over-logic"
+      ],
+      "blob_sha": "851f43db20ae066ed3e032b51846fb510768662e"
+    },
+    {
+      "id": "cangjie-m133-experience-over-logic",
+      "related_skills": [
+        "cangjie-m133-common-base-point",
+        "cangjie-m133-five-step-legitimacy-loop",
+        "cangjie-m133-academic-freedom-boundary"
+      ],
+      "blob_sha": "e80a359c8006a2122f90dc667f7723b4103ae5d9"
+    },
+    {
+      "id": "cangjie-m133-five-step-legitimacy-loop",
+      "related_skills": [
+        "cangjie-m133-common-base-point",
+        "cangjie-m133-two-pole-map",
+        "cangjie-m133-experience-over-logic",
+        "cangjie-m133-limited-courage",
+        "cangjie-m69-institution-spectrum-lens",
+        "cangjie-m69-radical-monopoly-test",
+        "cangjie-m75-integration-principle",
+        "cangjie-m151-four-foundations-inquiry"
+      ],
+      "blob_sha": "3c4aa8b317937554d03e94d1935ca947300bdd8c"
+    },
+    {
+      "id": "cangjie-m133-limited-courage",
+      "related_skills": [
+        "cangjie-m133-two-pole-map",
+        "cangjie-m133-five-step-legitimacy-loop",
+        "cangjie-m133-academic-freedom-boundary"
+      ],
+      "blob_sha": "c37644536eb9bbf89e4d64a13b555dd706a95f97"
+    },
+    {
+      "id": "cangjie-m133-meaning-community-lens",
+      "related_skills": [
+        "cangjie-m133-two-pole-map",
+        "cangjie-m133-academic-freedom-boundary",
+        "cangjie-m133-five-step-legitimacy-loop"
+      ],
+      "blob_sha": "8cea435a223d2eebc927e3961310ec7023a3e8de"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
