@@ -6,7 +6,7 @@ source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969 (Part I reprints Piaget's 1965 text; Part II reprints the 1939 essay *Les méthodes nouvelles, leurs bases psychologiques*; French pagination pp.9–195 and 197–264). English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985. Page anchors in this Skill refer to the 1969 French edition unless otherwise stated; English pagination differs.
 source_chapter: Part I, Chapter 2, pp.59–64（成熟与练习、物理/逻辑—数学经验、教育/社会传递、平衡化）。四因素框架为原著直接论述；本Skill的归因表与干预建议为操作化迁移。
 tags: [attribution, four-factors, equilibration, bottleneck, root-cause]
-related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-reinvention-principle]
+related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-reinvention-principle, cangjie-m152-intervention-causal-probe]
 ---
 
 # 四因素归因盘：把"不会"拆成三种不同病因
@@ -75,6 +75,7 @@ Piaget在第一部分明确讨论四个相互作用的发展因素：
 
 - 与 `cangjie-m161-structure-diagnosis` 的区别：诊断镜回答"到了没有"，归因盘回答"为什么没到"，先测后归因。
 - 与 `cangjie-m161-maturity-training-match` 的区别：归因盘诊断病因，成熟-训练匹配根据病因决定干预时机与强度。
+- 跨书路由：四因素分析先形成学习瓶颈的多因素工作假设，不把四因素当作可加总的量表；只有当后续问题需要安全操纵某一变量、区分竞争因果解释时，才转M152。若需要把整个教学干预做成可比较、可停止并能反馈的试点，则转M147。
 
 ---
 
@@ -125,6 +126,7 @@ Piaget在第一部分明确讨论四个相互作用的发展因素：
 - composes-with: `cangjie-m161-maturity-training-match`（归因落到干预时机）
 - composes-with: `cangjie-m161-disequilibrium-engine`（图式错误归因后的重构机制）
 - contrasts-with: `cangjie-m161-reinvention-principle`（归因盘解释障碍，再发明原则给出教学立场）
+- composes-with: `cangjie-m152-intervention-causal-probe`（多因素归因后，在安全可行时检验具体因果假设）
 
 ## 审计信息
 
