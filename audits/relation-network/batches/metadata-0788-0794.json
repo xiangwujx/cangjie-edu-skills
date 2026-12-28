@@ -1,0 +1,82 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 788,
+    "end": 794,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m169-little-teacher",
+      "related_skills": [
+        "cangjie-m169-learning-by-doing",
+        "cangjie-m169-society-as-school",
+        "cangjie-m169-good-life-standard"
+      ],
+      "blob_sha": "0e4c6042c9d01667b746189f95ea992bd49842d8"
+    },
+    {
+      "id": "cangjie-m169-proposition-inversion",
+      "related_skills": [
+        "cangjie-m169-good-life-standard",
+        "cangjie-m169-life-audit",
+        "cangjie-m169-society-as-school"
+      ],
+      "blob_sha": "2f9823869dd07728e5c9a8cebcdde588128bd6b4"
+    },
+    {
+      "id": "cangjie-m169-society-as-school",
+      "related_skills": [
+        "cangjie-m169-learning-by-doing",
+        "cangjie-m169-life-audit",
+        "cangjie-m169-little-teacher"
+      ],
+      "blob_sha": "ec654f7f7aceaccea882a62bdb4de5b8da9d219a"
+    },
+    {
+      "id": "cangjie-m170-boundary-review",
+      "related_skills": [
+        "cangjie-m170-criteria-sieve",
+        "cangjie-m170-double-dissociation",
+        "cangjie-m170-profile-not-rank"
+      ],
+      "blob_sha": "68e43933f3a25f583cc58a9bed3db661c19863e2"
+    },
+    {
+      "id": "cangjie-m170-concept-engineering",
+      "related_skills": [
+        "cangjie-m170-criteria-sieve",
+        "cangjie-m170-boundary-review",
+        "cangjie-m170-profile-not-rank"
+      ],
+      "blob_sha": "5c84ea28c5192d6c59c113b11c64a53e61633512"
+    },
+    {
+      "id": "cangjie-m170-criteria-sieve",
+      "related_skills": [
+        "cangjie-m170-concept-engineering",
+        "cangjie-m170-double-dissociation",
+        "cangjie-m170-boundary-review"
+      ],
+      "blob_sha": "828ded080e150d0db2b2dd8eb880177740f0a563"
+    },
+    {
+      "id": "cangjie-m170-double-dissociation",
+      "related_skills": [
+        "cangjie-m170-criteria-sieve",
+        "cangjie-m170-boundary-review",
+        "cangjie-m170-concept-engineering"
+      ],
+      "blob_sha": "c7a79a20608062edcf4625ecbcff5d2c027887c6"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
