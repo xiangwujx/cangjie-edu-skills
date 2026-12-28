@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1984 bibliographic data, contents/chapter structure and ERIC abstract; continuous 1984 chapter text unavailable"
+related_skills: [cangjie-m134-school-wide-system-diagnosis, cangjie-m134-school-goals-and-tradeoffs, cangjie-m134-school-comparison-and-context, cangjie-m134-school-system-redesign]
 name: cangjie-m134-incremental-school-improvement
 description: |
   当改革目标宏大但实施路径不清时，基于学校现有条件设计可执行的渐进改进。
