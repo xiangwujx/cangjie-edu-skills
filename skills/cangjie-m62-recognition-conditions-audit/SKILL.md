@@ -3,7 +3,8 @@ name: cangjie-m62-recognition-conditions-audit
 description: |
   当你学了一堆"要多回应、要共情"的照护/沟通技巧，却把它变成父母的自我审查或员工的额外负担，或想追问"谁有条件做到"时使用。语言信号：「我做得够不够好」「是不是我的错」「为什么道理都懂却做不到」「制度上怎么支持」。适用于照护政策设计、组织支持评估、咨询伦理反思、社会政策分析；不适用于只关注个体技巧练习的场景。英文触发：conditions for recognition / who has the capacity / care labor distribution / structural audit.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第七节「理性批判」三「逐条评断」；第五节「框架与论证审计」五「三个隐藏前提」；第九节「完成度自检」二「限度声明」
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第五节“框架与论证审计”、第七节“理性批判”及第九节“完成度自检”。本Skill已在M62结项记录中标记为分析者扩展，不属于Stern 1985原著方法；原著正文未读取。
 tags: [critical-audit, care-conditions, structural-audit, ethics, hidden-premises]
 related_skills: [cangjie-m62-attunement, cangjie-m62-rig-interaction-format, cangjie-m62-core-self-four-pillars, cangjie-m62-four-selves-map]
 ---
