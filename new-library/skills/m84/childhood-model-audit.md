@@ -5,6 +5,7 @@ source_chapters: 3-5
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 儿童观与发展模型审查
@@ -49,3 +50,8 @@ source_coverage: bibliographic_and_partial_preview
 
 ## 验收
 第3–5章目录、简介和部分预览支持主题定位；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分理论主张、任务表现、研究者解释和能力推断。
+- [ ] 检查年龄边界、任务熟悉度和语言要求是否影响结果。
+- [ ] 不以单次失败推断儿童缺乏某种整体能力。
