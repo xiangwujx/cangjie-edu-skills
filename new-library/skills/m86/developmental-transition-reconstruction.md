@@ -3,7 +3,8 @@ name: kohlberg-developmental-transition-reconstruction
 source_book: Lawrence Kohlberg and Ann Higgins, The Psychology of Moral Development (1984)
 source_chapters: [6]
 claim_status: [textual_synthesis, operationalization]
-status: accepted
+status: provisional_source_limited
+internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
 ---
