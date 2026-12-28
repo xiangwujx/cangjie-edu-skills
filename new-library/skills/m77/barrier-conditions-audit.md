@@ -2,6 +2,8 @@
 id: illeris2007-barrier-conditions-audit
 name: 学习障碍与抵抗条件审查
 skill_type: diagnostic
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "Chapter 9 — Barriers to learning (2007 English edition contents; 2017 second-edition preview only; Danish original text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
