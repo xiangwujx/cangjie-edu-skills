@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letter VIII reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-number-and-quantity-foundation
 description: Build number and calculation from concrete units, comparison, and progressively organised relations.
 source_chapters:
   - "Letter VIII"
-
+---
 # 数量关系与计算基础
 ## R — Role
 从具体对象的单位性、数量比较和组合关系发展数概念与计算能力。
