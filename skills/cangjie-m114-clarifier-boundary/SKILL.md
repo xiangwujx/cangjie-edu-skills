@@ -3,7 +3,8 @@ name: cangjie-m114-clarifier-boundary
 description: |
   当你要判断"这件事该让对方自己选，还是我必须干预"，尤其在启发式沟通与坚持原则/底线之间拿捏分寸时使用。语言信号：「管到什么程度」「尊重他的选择还是干预」「不评判会不会没立场」「涉及底线怎么办」。适用于基层工作、德育、调解、管理授权、亲子沟通中的分寸判断；不适用于纯规则执行（直接按章办）或纯自选无关他人的场合。英文触发：clarifier vs judge / non-directive / boundaries of facilitation / locus of consequence / intervention threshold.
 source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §3.1 第三段；§4.1 模型五·澄清者与裁判者的界线（角色纪律）；§5.3 风险与替代方案；§7.4 误读三
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: §3.1 第三段；§4.1 模型五·澄清者与裁判者的界线（角色纪律）；§5.3 风险与替代方案；§7.4 误读三（解析文件内部锚点，非原著正式章节）
 tags: [boundary, facilitation, role-discipline, intervention, ethics]
 related_skills: [cangjie-m114-clarifying-questions, cangjie-m114-seven-criteria-test, cangjie-m114-concept-surgery]
 ---
