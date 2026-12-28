@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+related_skills: [cangjie-m136-learning-science-evidence-synthesis, cangjie-m138-evidence-synthesis-and-boundary-check, cangjie-m104-learning-evidence-inference-audit, cangjie-m136-evidence-informed-teaching]
 name: cangjie-m135-meta-analysis-evidence-appraisal
 description: |
   评价教育干预效果时，审查元分析证据的来源、质量、异质性与适用范围。
