@@ -43,3 +43,6 @@ source_chapters:
 - worked-example-and-completion-design
 - knowledge-type-diagnostic
 - cognitive-architecture-load-analysis
+- cangjie-m109-problem-solving-training
+- merrill-problem-centered-whole-task-design
+- cangjie-m132-reasoning-problem-solving-development
