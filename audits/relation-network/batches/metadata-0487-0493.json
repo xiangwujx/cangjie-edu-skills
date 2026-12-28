@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 487,
+    "end": 493,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m127-connect-before-correct",
+      "related_skills": [
+        "cangjie-m127-self-esteem-guard",
+        "cangjie-m127-study-the-child",
+        "cangjie-m127-five-education-lens",
+        "cangjie-m129-connect-before-correct"
+      ],
+      "blob_sha": "674e6b52dfaf210d57368be514a0187d058ce256"
+    },
+    {
+      "id": "cangjie-m127-five-education-lens",
+      "related_skills": [
+        "cangjie-m127-living-knowledge",
+        "cangjie-m127-joy-calibration",
+        "cangjie-m127-study-the-child"
+      ],
+      "blob_sha": "91ea13753356ebd6f69e2ca242cbde38ade0fb9f"
+    },
+    {
+      "id": "cangjie-m127-joy-calibration",
+      "related_skills": [
+        "cangjie-m127-self-esteem-guard",
+        "cangjie-m127-five-education-lens",
+        "cangjie-m127-study-the-child"
+      ],
+      "blob_sha": "30e3ad9f4c15f7943e4268ec14549d96bf89fd6d"
+    },
+    {
+      "id": "cangjie-m127-living-knowledge",
+      "related_skills": [
+        "cangjie-m127-word-source-journey",
+        "cangjie-m127-five-education-lens",
+        "cangjie-m127-joy-calibration"
+      ],
+      "blob_sha": "23b03becf9394bd1aab0b5c674d22ed72567560d"
+    },
+    {
+      "id": "cangjie-m127-self-esteem-guard",
+      "related_skills": [
+        "cangjie-m127-connect-before-correct",
+        "cangjie-m127-joy-calibration",
+        "cangjie-m127-five-education-lens"
+      ],
+      "blob_sha": "ad06c86a7a7183233c29ef006667c045612c1d0a"
+    },
+    {
+      "id": "cangjie-m127-study-the-child",
+      "related_skills": [
+        "cangjie-m127-connect-before-correct",
+        "cangjie-m127-five-education-lens",
+        "cangjie-m127-joy-calibration",
+        "cangjie-m73-non-evaluative-observation",
+        "cangjie-m121-documentation-trace",
+        "cangjie-m168-continuous-observation-diary"
+      ],
+      "blob_sha": "c446ec70eba64749989fa6a0225a1a5461008710"
+    },
+    {
+      "id": "cangjie-m127-word-source-journey",
+      "related_skills": [
+        "cangjie-m127-living-knowledge",
+        "cangjie-m127-joy-calibration",
+        "cangjie-m127-study-the-child"
+      ],
+      "blob_sha": "078070523ba62a62216af877d71bdcce09073641"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
