@@ -1,14 +1,16 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-social-environment-direction
 description: Shape environments so that they elicit meaningful participation rather than merely enforce external compliance.
 source_chapters:
   - "Chapter II, Education as a Social Function, pp. 12–27"
   - "Chapter III, Education as Direction, pp. 28–48"
-
+---
 # 社会环境引导与参与
 ## R — Role
 通过环境、活动和互动结构影响学习者的行为倾向与共同参与。
