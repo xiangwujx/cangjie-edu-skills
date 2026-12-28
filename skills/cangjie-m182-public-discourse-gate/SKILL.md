@@ -3,7 +3,7 @@ name: cangjie-m182-public-discourse-gate
 description: |
   当你要做一个影响他人的教育或组织决定，却只有精英闭门、官方宣讲，或你发现异议被压制、问题反复出现却没人讨论时使用。语言信号：「没人敢提意见」「会上都是一团和气」「决定早就内定了」「孩子问了个奇怪的问题」。适用于教改决策、课程争议、家校沟通与组织重大决定；不适用于紧急安全决策或已有明确规程的例行事务。英文触发：public discourse / leave a seat for dissent / education reform dialogue / debate space.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于教育改革应发展公共论述的篇章及教改对话录。公共论述守门律为本Skill应用工具。
 tags: [public-discourse, dissent, education-reform, decision-making, dialogue]
 related_skills: [cangjie-m182-clown-hat-detector, cangjie-m182-two-tasks-audit, cangjie-m182-subject-experience-thinking]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m182-clown-hat-detector, cangjie-m182-two-tasks-audit, 
 
 ## R — 原文 (Reading)
 
-> 「教育改革要发展公共论述。」【原文·短句】「教改的败因不在方案不精，而在论述空间不存——唯有教师、家长、社会围绕教育原点展开平等对话，教改才有纠错的机制。」【原文】
+> 「教育改革要发展公共论述。」【章节标题/主题；逐字页码待核】「教改的败因不在方案不精，而在论述空间不存——唯有教师、家长、社会围绕教育原点展开平等对话，教改才有纠错的机制。」【转述·概括；未逐字核验】
 
-— 据解析文本「7.2 核心短句」与「4.2 公共论述」【原文】，锚点：2.2公共论述纲领、3第八环、4.1篇四、6第八步、7.1论点七、9.1守门律
+— 据解析文本「7.2 核心短句」与「4.2 公共论述」【转述·概括；未逐字核验】，锚点：2.2公共论述纲领、3第八环、4.1篇四、6第八步、7.1论点七、9.1守门律
 
 ---
 
