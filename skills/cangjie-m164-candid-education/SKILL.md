@@ -4,7 +4,7 @@ description: |
   当成人要求孩子诚实、自制或守规矩，却发现自己的威胁、承诺与实际行为不一致时使用。语言信号：「要求孩子诚实，自己却说谎」「威胁不兑现」「如何以身作则」「道德说教为什么无效」。适用于家庭管教、课堂规则、承诺兑现与成人示范审查。英文触发：adult modeling / moral consistency / truthfulness / inconsistent threats.
 source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
 source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第三篇「Moral Education」中关于家长威胁不兑现、要求诚实却示范不诚实、要求自制却愤怒斥责的讨论。解析文本“坦率教育”主题来自误读，不是原著概念。
+source_chapter: 第三篇「Moral Education」：成人要求儿童诚实、自制，却以虚假威胁和不一致行为示范相反做法。原著中的“candid medical man”与此Skill命名无关。
 tags: [candid-education, honesty, moral-consistency, adult-modeling]
 related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-principle, cangjie-m164-curriculum-politics]
 ---
