@@ -3,6 +3,7 @@ name: cangjie-m146-defensive-process-lens
 description: |
   当有人表现出"我不在乎""我记不清了""我没感觉"，你怀疑这不是冷漠而是长期压力下的自我保护，或你想理解自己为什么"讲不出、想不起、不觉得"时使用。用防御性过程透镜把切断信息的行为看成适应策略，并追问它在保护什么。语言信号：「他怎么这么冷」「说不出来」「一提就岔开」「我没事」。适用于临床观察、关系咨询、自我觉察、组织中的沉默现象；不适用于把防御当道德缺陷或强行揭穿。英文触发：defensive processes / segregation of information / dissociation / emotional numbing.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
+source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 卷二《分离：焦虑与愤怒》与卷三《丧失》；第二节六句其六；第三节模型五·防御性过程；第四节动作五·找切断的信息；表6-3"冷漠"误用
 tags: [defensive-process, information-segregation, adaptation, self-awareness, clinical]
 related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-model, cangjie-m146-mourning-sequence]
