@@ -2,13 +2,14 @@
 name: cangjie-m175-teacher-withdrawal
 description: |
   当你带讨论/带团队时忍不住一直讲、抢着给答案，或相反地完全撒手不管导致讨论跑题时使用。语言信号：「我一讲学生就不说了」「我该不该介入」「什么时候该闭嘴」「问题我也不确定」。适用于教师、主持人、团队 leader、家长的引导节奏把控；不适用于需要明确示范标准动作的技能教学，也不把退位当成缺席。英文触发：teacher withdrawal / facilitator silence / fade back / let the dialogue continue.
-source_book: 《教室里的哲学》 马修·李普曼
-source_chapter: 4.2教师退位精释；6第七步·教师退位（Withdraw）；2.3认知贡献·教师退位节律；7.1论点六
+source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
+source_chapter: 1980年第二版Part II关于教师如何促进儿童哲学探究的讨论；“示范一次、追问一次、然后沉默”是本Skill的简化操作模式，不是Lipman原著规定的统一程序。
 tags: [teacher-withdrawal, facilitation, silence, timing, questioning]
 related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain, cangjie-m175-p4c-nine-step-loop]
 ---
 
-# 教师退位：示范一次、追问一次、然后沉默
+# 教师退位：从主讲者转为探究促进者
 
 ## R — 原文 (Reading)
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain,
 
 教师退位是 P4C 教师培训的核心节律：示范一次、追问一次、然后沉默。它把"我要教的内容"换成"他们在追问的方向"。这是从讲授者到探究促进者的身份转型。
 
-它对抗两种失败：一是教师全程掌控、抢着给答案，学生于是"等答案"而非"找理由"；二是把退位误解为撒手不管，讨论跑题、冲突升级、思维停滞时无人出手。李普曼的边界很清楚：退位不等于退场——探究跑题时的召回、冲突升级时的调解、思维停滞时的点火，皆是教师的专业时刻。
+它对抗两种失败：一是教师全程掌控、抢着给答案，学生于是"等答案"而非"找理由"；二是把退位误解为撒手不管，讨论跑题、冲突升级、思维停滞时无人出手。本Skill将教师角色概括为减少答案垄断、增加追问与倾听；退位不等于退场，教师仍须在讨论失焦、伤害发生或推理停滞时进行引导。
 
 核心机制是"沉默给思维让出空间"：教师的那句"这个问题我也不确定，大家怎么看？"把判断权交还共同体，反而激活了推理。沉默在这里不是空缺，而是一种精心控制的介入节律。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain,
 - **问题**：教师若继续宣读与批评，学生思维零参与。
 - **方法论的使用**：改造后教师退位，全程只问"你的理由是？"，把判断交还孩子。
 - **结论**：教师少说，学生才多想。
-- **结果**：孩子们自己提出问题、回应同学，下课时追问"下周还能讨论吗"——存疑成了最好的邀请函。
+- **结果**：这是课堂设计希望观察到的学生主动提问与回应，不是已有课堂记录或实证结果。
 
 ### 案例 2：从讲授者到探究促进者（4.2、7.1论点六）
 - **问题**：教师习惯做知识的颁布者，课堂成了教师的讲坛。
@@ -118,6 +119,14 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2教师退位精释、6第七步、2.3节律、7.1论点六多处佐证）／V2 ✓（可外推到会议主持、团队带领、家长对话等书中未明说的场景）／V3 ✓（"教师的沉默不是缺席而是给思维让出的空间"为反直觉判断）
-- **来源文件**：马修·李普曼《教室里的哲学》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
+- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
+- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
+- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
+- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
+- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
+- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
+- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **审计日期**：2026-12-28
