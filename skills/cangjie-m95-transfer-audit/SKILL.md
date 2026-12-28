@@ -3,8 +3,8 @@ name: cangjie-m95-transfer-audit
 description: |
   当你想知道学生/学员是否真的学会了、能否把课堂所学用到新情境，或设计完教学后要验证效果、诊断"教了却不会用"时使用。语言信号：「当堂会过后就忘」「换题型就不会」「学的东西用不上」「怎么验证真学会了」。适用于单元检测、培训效果评估、课程迭代、招聘考核设计；不适用于只考查记忆复述的场合。英文触发：transfer of learning / near and far transfer / "teached equals learned" illusion / new situation test.
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，4.2、六等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第3章「学习与迁移」；4.2「迁移」精释；六.第七步「迁移检验（Transfer）」；7.1论点四（其中4.2、六等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
+source_chapter:原著正式章节锚点：Chapter 3 “Learning and Transfer”（p.51）。原文将迁移视为动态过程，单次远迁移测试可能低估迁移；不能把迁移设为唯一终审。旧解析文件4.2、六.第七步和7.1为内部锚点；迁移检验流程是本库操作化。
 tags: [transfer, assessment, far-transfer, schema, evaluation]
 related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowledge, cangjie-m95-evidence-teaching-loop, cangjie-m95-metacognition-check]
 ---
