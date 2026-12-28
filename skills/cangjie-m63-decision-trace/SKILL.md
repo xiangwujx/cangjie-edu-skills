@@ -3,7 +3,8 @@ name: cangjie-m63-decision-trace
 description: |
   当你在信息冲突、价值不确定的情境下必须"此刻决定信什么、先做什么"，并想让判断可复盘、可校准时使用。语言信号：「到底该信哪个」「两难怎么决策」「事后总后悔判断失误」。适用于信息素养、危机决策、投资判断、政策取舍、个人成长复盘；不适用于有明确标准答案的确定性计算。英文触发：decision is learning / judgment under uncertainty / decision journal / calibration / trace.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第二节一「核心立论其六·决策本身就是学习」；第三节一「模型五决策即学习」；第四节二「动作五留痕」；第二节二「知与未知的分界」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 6 “Connectivism”，尤其第八项原则“Decision-making is itself a learning process”。决策日志、预期记录和动态校准程序是本库操作化，不是作者原文给出的固定流程。
 tags: [decision, uncertainty, judgment, calibration, decision-journal]
 related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-self-org-condition-design, cangjie-m63-network-lens, cangjie-m63-connectivism-boundary-guard]
 ---
