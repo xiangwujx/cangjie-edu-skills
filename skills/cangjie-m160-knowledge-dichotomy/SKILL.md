@@ -73,7 +73,7 @@ related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m160-genetic-audit` 的区别：发生审计追"怎么来的"，二分刀判"属于哪类、走哪条验证通道"——一个回头看过程，一个先分类再分流。
-- 与 `cangjie-m160-schema-governance` 的区别：图式治理管"新旧图式如何同化顺应"，二分刀管"知识分两类各用什么法"——一个处理改造机制，一个处理分类入口。
+- 与 `cangjie-m160-schema-governance` 的区别：scheme治理分析行动的可重复、可推广与协调；知识二分分析物理知识和逻辑—数学知识的来源及抽象方式。
 
 ---
 
