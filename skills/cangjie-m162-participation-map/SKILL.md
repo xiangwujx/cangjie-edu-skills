@@ -27,7 +27,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 本Skill将实践参与视角用于观察新人如何获得提问、操作、协作和承担责任的机会；“参与图谱”是应用工具。LPP与“边缘—中心”轨迹需明确标注为1991年的后续理论发展。
 
-边界需说清：LPP 概念在本书仍是雏形，1991年与温格合著才定型。参与变化也无法穷尽个体内部的表征改变——二者是分析性区分的两端而非互斥；完全弃置"获得"侧会让自学、扫盲、远程等共同体缺位场景无从设计。可迁移到师徒制、团队融入、组织学习设计。
+边界需说清：1988年本书提供实践参与与活动社会组织的经验分析，但未提出LPP术语或模型；LPP由Lave与Wenger 1991年系统提出，须与原著明确区分。参与变化也无法穷尽个体内部的表征改变——二者是分析性区分的两端而非互斥；完全弃置"获得"侧会让自学、扫盲、远程等共同体缺位场景无从设计。可迁移到师徒制、团队融入、组织学习设计。
 
 ---
 
@@ -112,6 +112,14 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 - 与"获得隐喻（Sfard 1998）"不同：本 skill 主张参与变化，获得侧被视为副产品，二者是分析性两端。
 
 ---
+
+
+## 外部研究参照
+
+- Lave, J., & Wenger, E. (1991). *Situated Learning: Legitimate Peripheral Participation*. Cambridge: Cambridge University Press. ISBN 9780521413084. DOI: https://doi.org/10.1017/CBO9780511815355.（LPP与裁缝学徒案例的直接理论来源。）
+- Wenger, E. (1998). *Communities of Practice: Learning, Meaning, and Identity*. Cambridge: Cambridge University Press. DOI: https://doi.org/10.1017/CBO9780511803932.（实践共同体理论的后续展开。）
+- Contu, A., & Willmott, H. (2003). Re-embedding situatedness: The importance of power relations in learning theory. *Organization Science, 14*(3), 283–296. https://doi.org/10.1287/orsc.14.3.283.15167.（对情境学习理论权力维度的批评。）
+- Sfard, A. (1998). On two metaphors for learning and the dangers of choosing just one. *Educational Researcher, 27*(2), 4–13. https://doi.org/10.3102/0013189X027002004.（获得隐喻与参与隐喻的区分及其互补警示。）
 
 ## 相关 skills
 
