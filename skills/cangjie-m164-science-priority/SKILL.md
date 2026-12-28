@@ -2,9 +2,9 @@
 name: cangjie-m164-science-priority
 description: |
   当你要为科学/实科教育辩护、拆解"古典学科更训练心智"的说法、或校准通识中科学的权重时使用。语言信号：「科学为什么最重要」「学古典还有用吗」「形式训练说对不对」「通识课怎么配比」。适用于课程辩护、通识课设计、科学教育论证、回应"无用之用"论；不适用于需平衡人文与科学的完整课程决策（须配阿诺德视角）。英文触发：what knowledge is of most worth / science first / formal discipline critique / liberal education.
-source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
-source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第一篇《什么知识最有价值？》（科学加冕、古典批判）；第3节 F2科学框架；第4节 关键核心概念（形式训练批判）；第6节 核心论点2、6
+source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
+source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
+source_chapter: 第一篇“What Knowledge is of Most Worth?”，关于科学知识价值、生活活动需要与形式训练说的批判。科学优先论证是Spencer的历史性立场，不作为现代课程的唯一价值结论。
 tags: [science, curriculum, formal-discipline, utility, classical-critique]
 related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
 ---
@@ -23,7 +23,7 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 ## I — 方法论骨架 (Interpretation)
 
-斯宾塞的加冕论证有两步：其一，按活动等级表，谋生（间接自我保全）所需知识即科学，科学最实用；其二，针对"古典学科更训练心智"的形式训练辩护，他指出科学同样且更好地训练心智——记忆、判断、推理在科学中训练得更充分。两步合起来，古典课程的最后防线被攻破。
+斯宾塞的加冕论证有两步：其一，按活动等级表，谋生（间接自我保全）所需知识即科学，科学最实用；其二，针对“古典学科更训练心智”的形式训练辩护，Spencer主张科学同样且更好地训练记忆、判断与推理。此处呈现的是作者的论证立场，不应当作已被现代研究证实的比较结论。
 
 机制是"双理由加冕"：科学既最实用（对生活活动贡献最大），又最能训练心智（形式训练说的功绩被科学夺走）。它对抗的是"知识自为目的"的自由教育论——纽曼式"无用之用"在效用法庭前被判死刑。
 
@@ -40,13 +40,13 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 ### 案例 1：形式训练说的破产（第一篇 / 第4节）
 - **问题**：古典课程辩护者称古典语言最能训练心智。
 - **方法论的使用**：检验"心智训练"主张——科学在记忆、判断、推理上的训练不逊于甚至优于古典，形式训练说无法为古典独占辩护。
-- **结论**：科学同样且更好地训练心智，古典的最后理由破产。
+- **结论**：Spencer据此反驳古典学科独占心智训练价值的主张；这不等于古典知识没有教育价值。
 - **结果**：成为课程辩护的经典论证，至今仍被引用。
 
 ### 案例 2：科学的加冕（第6节 核心论点2、6）
 - **问题**：什么知识最有价值？
 - **方法论的使用**：以"一致回答是——科学"作结，并指出古典课程是形式训练说庇护的偶像迷信。
-- **结论**：科学兼具实用与训练双重优势，登上课程首位。
+- **结论**：在Spencer自己的价值框架中，科学因实用价值与心智训练价值而居课程优先位置；这仍是可讨论、可反驳的历史性主张。
 - **结果**：成为19世纪科学课程优先论的重要论证之一，对后续课程改革产生影响；“主导此后一个世纪”需要独立的课程史证据。
 
 ---
@@ -125,8 +125,12 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
-- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
-- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 原著书目信息、四篇文章构成与目录核对通过；具体论点与案例仅部分核对。已核对1861年伦敦汇编本书目（Williams and Norgate，vi + 190页）及四篇文章的原始发表出处。须注意四篇文章的写作/发表时间并非按书中排列顺序：智育篇早于其他篇章，发表于1854年；其余分别发表于1858—1859年。V2 未独立测试（尚无现代课程实施、学习结果与反馈数据）；V3 未系统检验（尚未完成阶层、性别、帝国/殖民语境及现代科学教育反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*. London: Williams and Norgate, 1861, vi + 190 pp. 另有1861年纽约版及其他发行记录；本轮以伦敦汇编本及其原序为主要书目依据。
+- **四篇原始文章**：①“What Knowledge is of Most Worth?”，*Westminster Review*, July 1859；②“Intellectual Education”，*North British Review*, May 1854；③“Moral Education”，*British Quarterly Review*, April 1858；④“Physical Education”，*British Quarterly Review*, April 1859。斯宾塞在原序中明确说明四篇最初分别发表，汇编时作了文字修订，并对智育篇作重要增补。
+- **中文译本**：①《教育论》，胡毅、王承绪译，人民教育出版社，1962年全译本；②《教育论：智育、德育和体育》，王占魁译，中国轻工业出版社，2016年，ISBN 9787518412365。另有1880年代以来的早期节译，不能与全译本混同。
+- **正式结构**：四篇依次为“What Knowledge is of Most Worth?”、“Intellectual Education”、“Moral Education”、“Physical Education”。后来的 *Essays on Education and Kindred Subjects* 另收若干教育以外的文章，不能把其第二部分误算为本书四篇教育论述的一部分。
+- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；活动等级表的现代量化、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
+- **文本核验限制**：Wellcome Collection与Project Gutenberg/Online Library of Liberty提供可访问的原著数字文本及原序/目录；本轮核对了书目、四篇来源、目录和部分段落，但未逐页审计全部文本。中文引文页码与英文原著页码不对应。
+- **书目核对来源**：Wellcome Collection 1861年版本记录；National Library of Ireland目录；Project Gutenberg原序与目录；人民教育出版社译本史料；中国轻工业出版社2016年译本馆藏记录。
+- **审计日期**：2026-12-28
