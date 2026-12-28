@@ -3,6 +3,7 @@ name: cangjie-m121-hundred-languages-lens
 description: |
   当你想检查一套教育/管理/内容体系是否把鲜活的多样性压成了单一通道，或想为一个被"标准化"的群体找回表达权利时使用。语言信号：「怎么都变成一个样」「只会考试不会想」「我们把他教窄了」「不，本来不止这一种」。适用于课程审视、组织创新、亲子沟通、产品设计中的多样性审计；不适用于需要统一标准的安全或合规场景。英文触发：hundred languages / the hundred is there / stolen ninety-nine / multiple modes of expression.
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 同名诗《不，百种是在那里》；第二节「核心立论·偷窃批判论」；第六节「原文金句（同名诗）」；第十二节「终极一句话总括」
 tags: [hundred-languages, diversity, expression, ethics, audit, Reggio]
 related_skills: [cangjie-m121-child-image-first, cangjie-m121-listening-four-moves, cangjie-m121-third-teacher-space, cangjie-m121-emergent-project]
