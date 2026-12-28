@@ -1162,3 +1162,14 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **V2/V3：**新增合成场景测试和概念性反例审查。桌面测试验证七项Skill的调用与交接逻辑；概念性边界审查检查身体类比、个体模型、编程外化、调试、微世界、强大观念和技术塑造的失效条件。两项均不代表真实学习者经验效度或跨年龄/学科实地验证。
 
 详情见 `audits/m157/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
+
+
+## 七十三、M158《爱弥儿》七项Skill来源、逻辑与边界审查
+
+**版本证据：**BnF确认1762年初版为四册物理形态、五卷文本结构；2009年GF Flammarion/André Charrak现代法文参考版为841页。发现MiMoText/roman18可访问法文文本的底本实际是1780—1789年Du Peyrou与Moultou《全集》第4、5卷，不是1762年初版OCR，已在七项Skill中逐份明确标注，避免把后期文本见证冒充初版全文。
+
+**逻辑修订：**将“自然后果”收束为“事物依赖与经验后果”，区分事物本身的结果与成人安排的教育情境；修正“三种教育”案例中把同伴奖励/社会评价误归为自然教育的问题；移除将unschooling等同于消极教育的英文触发；明确窗口期/敏感期为现代转译，不是卢梭的神经发展术语。
+
+**测试状态：**已完成合成桌面场景测试、触发路由检查和概念性反例审查。真实教育实践、多年龄段发展、历史语境、性别秩序、阶层条件和现代发展研究的实地验证仍未完成。
+
+详情见 `audits/m158/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
