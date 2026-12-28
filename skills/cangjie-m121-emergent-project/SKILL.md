@@ -3,6 +3,7 @@ name: cangjie-m121-emergent-project
 description: |
   当你想做一门"没有预设教案"的课、一个从参与者兴趣出发的项目或探究，却担心它流于随意时使用。语言信号：「课怎么生成」「没有教案会不会乱」「跟着兴趣走」「项目怎么展开」「生成课程」。适用于项目化学习、生成课程、创新工作坊、探究式教学；不适用于目标固定、须按标准流程交付的培训与合规训练。英文触发：progettazione / emergent curriculum / project approach / negotiated curriculum / inquiry-based.
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 第9章「教师的基本角色」；第14章「基于设计、档案记录和交谈的协商性学习」；第四节「方案活动（progettazione）」概念表；第五节「真问题二」
 tags: [progettazione, emergent, project, inquiry, curriculum, negotiation]
 related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-documentation-trace, cangjie-m121-third-teacher-space, cangjie-m121-following-leadership]
