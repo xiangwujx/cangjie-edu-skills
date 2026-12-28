@@ -3,8 +3,8 @@ name: cangjie-m91-intuition-first
 description: |
   当你讲一个抽象概念，学生/听众两眼发懵，你想先给例子、演示、实物再给定义时使用。语言信号：「先举个例子」「太抽象听不懂」「能不能演示一下」「从实物到文字」。适用于课堂教学、科普、产品说明、写作中的概念引入、家庭教育中的识字启蒙；不适用于抽象能力已成熟、需要脱离实物进行纯符号推演的场合。英文触发：intuition first / concrete before abstract / demonstration / sense-perception first.
 source_book: 《大教学论》 夸美纽斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
-source_chapter: 教学原则章「直观性：一切知识从感官的感知开始」；第4章「F4 原则框架」；第8章「模型2 直观优先」；第一至三章配套案例「先实物后文字」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Johannes Amos Comenius, *Didactica Magna, universale omnes omnia docendi artificium exhibens*, first publicly printed in 1657 in Amsterdam as Part I of *Opera didactica omnia*, printed by Christophorus Cunradus and Gabriel a Roy with support from Laurentius de Geer. The Latin text was formed/revised c.1633–1638; the earlier Czech *Didaktika* (c.1628–1632) is a conceptual predecessor, not a verbatim source text. Source coverage: CAMENA's 1657 scan and Latin transcription, title page, author's preface, complete 33-chapter contents and relevant passages in Chapters 1, 13–17, 21 and 26–32 were checked/read; the full 33 chapters were not read page by page. 1957 facsimile and 1986 *Opera Omnia* 15/I are comparison editions, not the first publication.
+source_chapter:原著正式章节锚点：Chapters 17–20及科学、艺术教学章节中关于感官和直观的论述。感官经验是知识起点有原文依据；“先实物后文字、抽象时撤除实物”的完整程序不应未经核验归为作者固定方法。旧解析文件F4、模型2和配套案例均为内部锚点。
 tags: [intuition, demonstration, concrete, sense-perception, example-first]
 related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-imitate-nature, cangjie-m91-teach-less-learn-more, cangjie-m91-bounded-discipline]
 ---
