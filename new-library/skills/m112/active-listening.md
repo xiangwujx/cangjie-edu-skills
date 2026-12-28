@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_and_model_scope_with_edition_limits
 claim_status: original_book_claims_plus_later_gti_model_material_and_operational_extension
 tags: [gordon, parent-effectiveness-training, communication, family-education]
-related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-active-listening, cangjie-m112-no-lose-conflict-resolution]
+related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-no-lose-conflict-resolution, cangjie-m121-listening-as-pedagogical-practice, sato-exploratory-dialogue, cangjie-m114-clarifying-response-dialogue]
 ---
 
 # 积极倾听：解码并回馈对方的意思与感受
