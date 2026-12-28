@@ -5,6 +5,7 @@ source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
 source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第二编第四章第二至四节
+tags: [curriculum-goals, goal-determination, hierarchy, decision-procedure]
 source_chapter_status: 目录核验；原文论证与模式步骤待逐段核验
 source_page_anchor_1996: "第四章第二节：p.90；第三节：p.98；第四节：p.103"
 source_page_anchor_2020: 未核验；不得沿用1996版页码
