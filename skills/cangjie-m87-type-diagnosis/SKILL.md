@@ -3,8 +3,8 @@ name: cangjie-m87-type-diagnosis
 description: |
   当你想判断一堂课、一次培训或一场讲解属于哪种形态，或困惑"为什么这堂课很热闹却没发生真正的学习"时使用。语言信号：「这堂课到底是哪一种」「学生只是在崇拜」「我讲得很精彩可学生没思考」「怎么改造我的课」。适用于听课评课、教学自检、培训设计、识别伪互动；不适用于纯流程性告知或只需传递标准答案的场景。英文触发：three types of education / Socratic vs didactic / master-disciple teaching / classroom diagnosis.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
-source_chapter: 第2章「教育的基本类型」；2.2「理论革新」；4.1「分章核心论点提取」；二.4「现实价值·三种教育类型的课堂识别」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target work: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*, selected, arranged and introduced by Hermann Horn, R. Piper & Co., München, 1977 first edition, 388 pages. The 1981 Deutscher Taschenbuch Verlag (dtv 1617), 387-page edition is an authorized unchanged reprint of the 1977 copyright text; the 1992 Piper edition, 388 pages, is the second edition. The 1983 Chinese title 《甚么是教育》 translates Horn's edited reader, not an education monograph independently authored by Jaspers. Source coverage limit: 1992 edition contents/front matter and 1977/1981/1992 bibliographic records checked; relevant original passages from Jaspers, *Die Idee der Universität* (1923) were read; the 1946 revised edition was cross-checked separately. Other selections in Horn's reader have not all been traced to their original Jaspers works.
+source_chapter:直接原始来源：Karl Jaspers, *Die Idee der Universität*, 1923 first edition中明确区分scholastische Erziehung、Meistererziehung、sokratische Erziehung的段落；1946年修订版单独对照。Horn 1977/1992读本把材料编入“Reflexionen über Erziehung”主题选文，并不存在旧Skill所称“第2章教育基本类型”。旧解析文件的2.2、4.1和六步流程均为内部锚点。
 tags: [diagnosis, socratic, classroom, teaching-type, maieutics]
 related_skills: [cangjie-m87-maieutic-questioning, cangjie-m87-authority-yielding, cangjie-m87-nine-step-loop, cangjie-m87-soul-signal-watch]
 ---
