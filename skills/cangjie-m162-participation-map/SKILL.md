@@ -130,7 +130,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 ## 审计信息
 
-- **验收状态**：V1 书目信息、正式目录、章节标题及出版社公开章节摘要已核对；各Skill的原著案例对应关系仅完成初步锚定，尚未达到逐页原文核验标准。当前仓库未提供M162原著全文或可逐页复核的Y.md；已取得的出版社公开节选仅覆盖导论部分，不能据此宣称全书案例证据已核验。V2 已完成桌面情境逻辑测试（见 audits/m162/V2-DESK-SCENARIO-TEST.md）；该测试不含真实学习者数据，不构成教学效果或迁移效果验证；V3 未系统检验（尚未完成不同文化、阶层、工具条件及反例场景测试）。
+- **验收状态**：V1 书目信息、正式目录、章节标题及出版社公开章节摘要已核对；各Skill的原著案例对应关系仅完成初步锚定，尚未达到逐页原文核验标准。当前仓库未提供M162原著全文或可逐页复核的Y.md；已取得的出版社公开节选仅覆盖导论部分，不能据此宣称全书案例证据已核验。V2 已完成桌面情境逻辑测试（见 audits/m162/V2-DESK-SCENARIO-TEST.md）；该测试不含真实学习者数据，不构成教学效果或迁移效果验证；V3 已完成桌面边界与反例压力测试（见 audits/m162/V3-BOUNDARY-COUNTEREXAMPLE-TEST.md），并据此修订七项Skill的执行步骤；该测试不含真实样本，跨文化、阶层及特殊群体的实证验证仍未完成。
 - **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*. Cambridge: Cambridge University Press, 1988, 232 pp. Hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268.
 - **译本情况**：已核对日文译本《日常生活の認知行動：ひとは日常生活でどう計算し、実践するか》，新曜社，1995，武藤隆、山下清美、中野茂、中村美代子等译。此次检索未在权威中文馆藏目录中确认该书的正式中文译本；不把相近主题的中文著作误当作本书译本。
 - **正式目录与页码**：Chapter 1 “Introduction: Psychology and Anthropology I”（pp.1–20）；Part I “Theory in Practice”（pp.21–22）；Chapter 2 “Missionaries and Cannibals (Indoors)”（pp.23–44）；Chapter 3 “Life after School”（pp.45–75）；Chapter 4 “Psychology and Anthropology II”（pp.76–94）；Part II “Practice in Theory”（pp.95–96）；Chapter 5 “Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；Chapter 6 “Out of Trees of Knowledge into Fields for Activity”（pp.124–144）；Chapter 7 “Through the Supermarket”（pp.145–169）；Chapter 8 “Outdoors: A Social Anthropology of Cognition in Practice”（pp.170–190）；Notes（pp.191–205）；References（pp.206–214）。
