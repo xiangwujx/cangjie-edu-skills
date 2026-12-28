@@ -117,6 +117,7 @@ related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-
 - contrasts-with: `cangjie-m89-reverse-the-rule`（本主张是反向提法的产物）
 - composes-with: `cangjie-m89-alone-in-presence`（接住之后才能谈在场中独处）
 
+- contrasts-with: `cangjie-m89-reverse-the-rule`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第二节五句枢轴、第三节模型一三环、附录B「什么叫足够好」多处佐证）／V2 ✓（可外推到带教、管理、自我成长等书中未明说的场景）／V3 ✓（"完美反而阻碍分化、恰到好处的失败才长出我"为反直觉判断）
