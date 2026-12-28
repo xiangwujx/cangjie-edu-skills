@@ -1,12 +1,18 @@
 ---
 id: sawyer-scaffolding-gradient
-name: 动态支架配置与渐退
-status: accepted
+name: 动态支架配置与渐退（2014版来源记录）
+status: superseded
+superseded_by: sawyer3-scaffolding-fading
+supersession_reason: "The 2022 third-edition M61 skill covers the same general scaffolding configuration and fading role, adds a clearer distinction between temporary scaffolds and stable accessibility supports, and is the current operational entry point. M60 is retained as a source-edition trace for the 2014 second edition."
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2014_preface_only
 candidate_chapters: [3]
 reviewed_on: 2026-12-27
 ---
+# 2014版来源记录：动态支架配置与渐退
+
+本文件对应2014年第二版第3章候选来源。通用支架配置与渐退任务统一调用M61 `scaffolding-fading`；本文件仅保留2014版来源和历史蒸馏记录，不作为独立工作流触发。
+
 # R — Role
 
 根据学习者当前能力与任务要求之间的差距，配置适量、可调整的支持，并依据表现逐步减少或重新增加支持，帮助学习者走向独立完成。
