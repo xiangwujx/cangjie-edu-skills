@@ -5,6 +5,7 @@ source_chapter: Full lecture transcript
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+related_skills: [cangjie-m140-play-and-work-curriculum, cangjie-m143-learning-through-play-and-practice, cangjie-m127-reading-as-creative-experience]
 claim_status: [original_explicit, operationalization]
 ---
 
