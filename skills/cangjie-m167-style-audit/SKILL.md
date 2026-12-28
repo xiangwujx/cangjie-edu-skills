@@ -4,7 +4,7 @@ description: |
   当你写完方案、论文、代码或做完设计，觉得"能用但啰嗦"，想在正确之外追求简洁优雅时使用。语言信号：「太啰嗦了」「能不能更简洁」「有没有冗余」「怎么改得漂亮」。适用于写作、演讲、代码与设计评审、解决方案优化、成果打磨；不适用于以覆盖全面为首要目标的初稿阶段或以正确性尚未达标为前提的场景。英文触发：style / simplicity / elegance / no redundancy / concise without waste.
 source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
 source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
-source_chapter: Essay 8, “The Organisation of Thought”（1929年英文版p.153起）；Essay 9, “The Anatomy of Some Scientific Ideas”（p.180）；Essay 10, “Space, Time and Relativity”（p.232）。风格审计表与跨领域评价规则为本Skill迁移。
+source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起；风格论见该篇后段，1967年重印本p.12–13附近）。风格审计表与跨领域评价规则为本Skill迁移。
 tags: [style, elegance, simplicity, restraint, quality-audit]
 related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cangjie-m167-freedom-discipline-calibration, cangjie-m167-living-ideas-link]
 ---
