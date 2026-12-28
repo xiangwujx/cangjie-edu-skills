@@ -12,7 +12,7 @@
 
 ## 当前状态
 
-审计进行中。2005年第二版正式书目、版权页CIP和完整12章目录已确认；已取得第5章（pp.63–73）和第12章（pp.173–180）连续正文。其余章节连续正文未取得。source_coverage为bibliographic_and_partial_text。
+已完成内部逻辑验收，4/4 accepted，验收范围internal_coherence_only。2005年第二版正式书目、版权页CIP和完整12章目录已确认；已取得第5章（pp.63–73）和第12章（pp.173–180）连续正文。其余章节连续正文未取得。source_coverage为bibliographic_and_partial_text。
 
 ## 旧版七项候选
 
@@ -53,3 +53,6 @@ Skill数量按独立决策功能决定；相邻章节若没有独立判断逻辑
 ## 最终验收
 
 m79已按内部逻辑自洽标准完成，4/4项新建Skill accepted。最终报告：`../../sources/m79-final-acceptance-2026-12-27.md`；交叉审计：`../../sources/m79-core-skill-cross-audit-2026-12-27.md`。source_coverage为bibliographic_and_partial_text，仅第5章和第12章连续正文已读；其余章节未读取，不宣称全书原文核验。
+
+## 2026-12-28结构补充
+四项Skill均已补入claim_status与quality_checks；source_coverage保持bibliographic_and_partial_text，仅第5章和第12章连续正文已读。
