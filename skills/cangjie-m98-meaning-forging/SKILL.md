@@ -3,7 +3,8 @@ name: cangjie-m98-meaning-forging
 description: |
   当学习者"记住了但没真正理解"、你想让知识变成"他自己的意义"、或要设计"发问—对质—表达—论辩—网化"的深度学习活动时时使用。语言信号：「背下来了但不懂」「怎么让他真正理解」「意义炼制」「用自己的话讲出来」。适用于概念教学、项目式学习、深度学习活动设计、自学中的意义建构；不适用于纯机械记忆任务或只需照做的程序性步骤。英文触发：meaning forging / sens making / deep learning / articulate and defend / meaning construction。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_chapter: 3.2「意义炼制」；六·步骤三「提供思维工具」、步骤五「推动意义表达与论辩」；4.2「概念三：意义炼制（Forge du Sens）」；7.1 论点四
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 3.2「意义炼制」；六·步骤三「提供思维工具」、步骤五「推动意义表达与论辩」；4.2「概念三：意义炼制（Forge du Sens）」；7.1 论点四（解析文件内部锚点，非原著正式章节）
 tags: [meaning-forging, sens-making, articulation, argumentation, thinking-tools]
 related_skills: [cangjie-m98-cognitive-conflict-design, cangjie-m98-social-confrontation, cangjie-m98-prior-conception-diagnosis, cangjie-m98-cross-context-mobilization]
 ---
