@@ -3,7 +3,8 @@ name: cangjie-m103-leverage-concept
 description: |
   当你在设计课程/培训序列，想知道"先教哪个概念能带动其他概念"，或发现学生多个相关概念都薄弱想找一处发力点时请使用。语言信号：「先教哪个最划算」「有没有一通百通的抓手」「教A能不能顺带把B也修好」「课程序列怎么排」。适用于课程地图设计、概念序列编排、以少胜多的教学设计；不适用于概念之间彼此孤立、无结构通道的情形。英文触发：leverage concept / structural leverage / transfer channel / curricular sequencing / teach one fix another.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_chapter: 9.1「杠杆概念策略」；4.2「结构杠杆（跨概念迁移）」；4.1第7—8章；1.2立论四（远迁移审慎律）；7.1论点五
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 9.1「杠杆概念策略」；4.2「结构杠杆（跨概念迁移）」；4.1第7—8章；1.2立论四（远迁移审慎律）；7.1论点五（解析文件内部锚点，非原著正式章节）
 tags: [leverage, transfer, sequencing, curriculum-map, structural-channel]
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-verbal-bubble-test]
 ---
