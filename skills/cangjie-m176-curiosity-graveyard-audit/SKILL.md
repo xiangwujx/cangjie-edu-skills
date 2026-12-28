@@ -2,8 +2,9 @@
 name: cangjie-m176-curiosity-graveyard-audit
 description: |
   当孩子上学后从活泼好奇变得被动消极、你想诊断教育/环境如何耗尽了探究天性，或想守护好奇心时使用。语言信号：「上学后就不爱问了」「孩子变钝了」「眼睛不亮了」「好奇心没了」。适用于家长观察、学校自检、课程复盘、教育目标反思；不适用于责怪个别教师或单纯归咎学生。英文触发：death of wonder / curiosity graveyard / why children stop asking / preserve curiosity.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 0.2写作背景·好奇心消失之谜；2.4经典案例·好奇心坟场；4.2好奇心坟场精释；1.5层级价值；6第九步·好奇心守护
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第二版引言（pp.1–6）与第1章“The Reflective Model of Educational Practice”（pp.9–27），以及第3章“Obstacles and Misconceptions in Teaching for Thinking”（pp.64–80）。好奇心守护三问是本Skill构造的自检工具，不是Lipman原著规定的量表。
 tags: [curiosity, wonder, diagnosis, education-critique, self-check]
 related_skills: [cangjie-m176-three-dim-nine-step-loop, cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-tentative]
 ---
@@ -20,13 +21,13 @@ related_skills: [cangjie-m176-three-dim-nine-step-loop, cangjie-m176-seven-failu
 
 ## I — 方法论骨架 (Interpretation)
 
-好奇心坟场是李普曼在全书开篇的著名诊断：儿童进幼儿园时活泼好奇、想象丰富、渴望探究，上学后这些品质逐渐消失，变得被动消极。他把矛头指向制度而非教师：学校体系以信息传递取代探究、以标准答案消灭问题、以安静听讲压倒提问——制度性地、系统性地耗尽了儿童的思维天性。
+解析材料用“好奇心坟场”概括Lipman对学校教育抑制探究的批评。不能把儿童入学后好奇心必然下降当作普遍实证规律；Lipman的重点是审查课程、教学方式和学校制度是否为提问与探究留下空间。
 
 它对抗的是两种常见归因：责怪孩子"不努力"、责怪教师"教得不好"。李普曼明确"诊断不责怪教师"——教师同为制度的承压者；问题在教育目标（获取知识）与教育方法（传递模式）本身。这是视角的根本转换：从找替罪羊到查结构。
 
 处方是系统性的：把思维教育立为学校的主要工作（而非偶然结果），让探究共同体成为教学的基本形态——让儿童回到主体的位置，让问题重新优先。好奇心的保卫因此不是靠个别教师加倍努力，而是靠目标与形态的双重转换。
 
-李普曼还给了一个可操作的自检口径："每学期初的三问"——保住了几个孩子的好奇心？有多少次真正的探究（而非伪讨论）？并把"孩子们今天眼睛亮了吗"作为唯一不能量化、却最高指标的守护信号。
+本Skill构造“每学期三问”作为教师反思提示；“孩子眼睛亮了吗”是观察线索之一，不是唯一或最高评价指标，也不是Lipman原著正式量表。
 
 ---
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m176-three-dim-nine-step-loop, cangjie-m176-seven-failu
 - **问题**：儿童入园时好奇、入学后变钝，原因何在？
 - **方法论的使用**：李普曼对比家庭前五年（自然激励探究）与学校体系（信息传递、标准答案、安静听讲），诊断出制度性耗尽。
 - **结论**：不是教师的错，是教育目标与方法的错。
-- **结果**：处方——把思维教育立为主要工作，让探究共同体成为基本教学形态。
+- **结果**：提出将探究共同体作为改进思维教育的重要教学方向；具体成效须结合课程实施与学习证据评估。
 
 ### 案例 2：每学期初的三问自检（2.4 应用）
 - **问题**：教师如何对抗"好奇心坟场"制度。
@@ -118,6 +119,13 @@ related_skills: [cangjie-m176-three-dim-nine-step-loop, cangjie-m176-seven-failu
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.4案例、4.2精释、0.2背景、1.5价值、6第九步多处佐证）／V2 ✓（可外推到家庭教育、课程复盘等书中未明说的场景）／V3 ✓（"诊断不责怪教师而是制度与方法之错"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
