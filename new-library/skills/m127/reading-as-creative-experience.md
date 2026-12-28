@@ -12,6 +12,9 @@ related_skills:
   - cangjie-m127-word-source-and-sensory-language
   - cangjie-m127-joyful-school-experience-design
   - cangjie-m127-whole-child-development-check
+  - cangjie-m125-writing-reading-development-sequence
+  - cangjie-m144-language-sound-and-word-learning
+  - cangjie-m121-hundred-languages-expression
 ---
 
 # 阅读作为创造性经验
