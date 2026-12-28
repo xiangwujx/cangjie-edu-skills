@@ -1,12 +1,13 @@
 ---
 name: cangjie-m156-hidden-curriculum-awareness
 description: |
-  当你想知道一个环境（学校、公司、家庭）除了明面上的目标，还在暗中教会成员什么——等待、服从、竞争、自处——或想解释"学生学到的远不止课程表"时使用。语言信号：「学校到底教了什么」「课程之外的东西」「潜移默化」「隐性课程」。适用于教育评价、组织文化诊断、改革方案批判、家长反思；不适用于只关心显性课程内容传递的场景。英文触发：hidden curriculum / implicit learning / unintended learning / school culture / what schools really teach.
+  当你需要依据Jackson《课堂生活》的课堂观察视角，描述学生在拥挤、等待、评价、教师关注和同伴互动中的实际学校经验，并辨认这些经验带来的非正式教训时使用。重点是现象描述和经验证据，不直接把观察结果升级为完整的权力批判理论。英文触发：Jackson Life in Classrooms / classroom lived experience / waiting praise power / hidden lessons of schooling.
+
 source_book: 《课堂生活》 Philip W. Jackson
 source_edition: *Life in Classrooms*, Teachers College Press, 1990 reissue with a new introduction, ISBN 9780807730348; first edition: Holt, Rinehart & Winston, 1968; Chinese translation: 北京师范大学出版社, 2021, 丁道勇译, ISBN 9787303263646
 source_chapter: 原著主题锚点：第1章「The Daily Grind」及第2章「Students' Feelings about School」；第5章「The Need for New Perspectives」涉及新的研究视角。隐性课程不是原著独立章节标题。
 tags: [hidden-curriculum, implicit-learning, school-culture, unintended-consequences, critical-awareness]
-related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-lens, cangjie-m156-waiting-audit, cangjie-m156-classroom-observation-five-steps]
+related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-lens, cangjie-m156-waiting-audit, cangjie-m156-classroom-observation-five-steps, cangjie-m66-hidden-curriculum-reader, cangjie-m68-hidden-curriculum-lens, cangjie-m165-hidden-curriculum-decode]
 ---
 
 # 隐性课程自觉：追问一个环境"暗中教了什么"
@@ -49,29 +50,27 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 想评估学校/组织"实际教了什么"而非课程表写了什么。
-2. 改革方案上线后，想预判它会带来哪些隐性后果。
-3. 反思家庭教育中孩子"潜移默化"学到什么。
-4. 做组织文化诊断，追问文化暗中传递的规范。
-5. 想用批判视角审视"适应"叙事背后是否是抵抗或再生产。
+1. 你要依据课堂生活观察，理解学生每天实际经历的拥挤、等待、评价、教师关注和同伴互动。
+2. 你想区分课程表上的正式目标与学生在课堂生活中逐渐学会的非正式教训。
+3. 你需要记录学生对学校生活的感受和应对方式，而不把研究者的解释当成学生已经习得的事实。
+4. 你希望以Jackson的现象描述为基础，再决定是否进入后续的制度或权力批判。
 
 ### 语言信号（出现这些就应激活）
 
-- 「学校到底教了什么 / 课程之外的东西」
-- 「潜移默化 / 隐性课程 / 氛围」
-- 「 reform 会有什么副作用 / 真正学到的」
-- 英文：hidden curriculum / implicit learning / unintended learning / school culture / what schools really teach
+- 「学生每天在课堂里实际经历了什么」
+- 「等待、拥挤、评价和教师关注带来什么教训」
+- 「如何从课堂生活观察隐性经验」
+- 英文：Jackson Life in Classrooms / classroom lived experience / waiting praise power / hidden lessons of schooling
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m156-three-feature-scan` 的区别：三特征扫描描述结构，本 skill 追问结构"教了什么"。
-- 与 `cangjie-m156-four-critical-lens` 的区别：四批判是对改革方案的批判工具，本 skill 是对环境隐性后果的觉察视角。
-
----
+- 与M66不同：本Skill以Jackson的课堂经验描述为基础；M66从Giroux的教师专业身份和文化政治出发，形成公开审议议题。
+- 与M68不同：本Skill先描述学生实际经历；M68解释隐性课程背后的规训、身份和权力机制。
+- 与M165不同：本Skill提供课堂生活的现象学观察视角；M165提供对具体日常惯例进行编码、检验替代解释的操作程序。
 
 ## E — 可执行步骤 (Execution)
 
