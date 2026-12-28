@@ -1,7 +1,7 @@
 ---
 name: cangjie-m174-scribble-archive
 description: |
-  当你想为孩子（或学习者）建立一份长期、可复查的成长档案，用形态编年而非单张作品来观察发展，或想让"阶段判断"有据可查时使用。语言信号：「给孩子留个成长记录」「怎么长期跟踪发展」「就这一张能说明问题吗」「建立作品档案」。适用于家庭教育、儿童发展研究、教学档案袋评估；不适用于一次性作品评价，也不把档案当阶段测试的工具。英文触发：scribble archive / developmental portfolio / longitudinal collection / growth record.
+  当你想为儿童建立可追溯的绘画成长档案，保存作品、任务背景、材料和儿童说明，以支持纵向观察时使用。语言信号：「怎么长期记录孩子的画」「单张作品能说明什么吗」「建立涂鸦档案」。适用于家庭和学校的艺术发展记录；档案是观察材料，不是标准化测验或心理诊断。英文触发：scribble archive / longitudinal drawing record / developmental portfolio / growth record.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: Gardner, *Artful Scribbles* (1980), “First Scribbles”及“The Developmental Course of Scribbling”；主要档案来源为Rhoda Kellogg, *Analyzing Children's Art* (1969)。个人成长档案为Skill现代迁移。
