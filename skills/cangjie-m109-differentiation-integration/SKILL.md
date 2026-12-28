@@ -3,8 +3,8 @@ name: cangjie-m109-differentiation-integration
 description: |
   当你要编排一门课程、一次培训或一篇演讲的结构，纠结"先讲什么后讲什么"以及"怎么把新旧知识连起来"时使用。语言信号：「先讲什么后讲什么」「知识怎么排序」「怎么把新旧知识连起来」「演讲结构怎么搭」。适用于课程设计、知识体系搭建、培训体系设计、演讲结构；不适用于纯事实清单罗列或需要频繁跳跃的探索式学习。英文触发：progressive differentiation / integrative reconciliation / curriculum sequencing / top-down teaching.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 2.2「课程组织的两大原则」；4.2「渐进分化与综合贯通」；第6章「STEP 4/STEP 5」；7.2核心短句6（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: David P. Ausubel, *Educational Psychology: A Cognitive View*, Holt, Rinehart and Winston, New York, 1968 single-author first edition, xviii + 685 pages, ISBN 9780030696404 / 0030696402, Library of Congress Control Number 68020077. Exclude the 1978 version that adds Joseph D. Novak and Helen Hanesian, and the 1976 Spanish translation. Source coverage: a third-party hosted 662-page English scan/OCR contains title/copyright pages, Ausubel's January 1968 preface, full 17-chapter contents, body, references and index; core chapters were searched and sampled, not every page proofread. The scan is not publisher-authorized, OCR has recognition errors, and printed pagination differs from scan pages.
+source_chapter:原著正式章节锚点：Chapter 4 “Cognitive Structure and Transfer”，progressive differentiation与integrative reconciliation集中于印刷页147–160。旧Skill的“学科史顺序不是心理学顺序”等口号不冒充原文；内容组织矩阵与五步流程是本库操作化。
 tags: [differentiation, integration, curriculum, sequencing, knowledge-structure]
 related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop]
 ---
