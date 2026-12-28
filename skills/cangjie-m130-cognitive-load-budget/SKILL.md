@@ -1,10 +1,11 @@
 ---
 name: cangjie-m130-cognitive-load-budget
 description: |
-  当你要引入一个多组件、高门槛的工具或制度，担心它太复杂推不动，或发现一个好工具进入应试/高压环境后退化成填空走形式时使用。语言信号：「工具太复杂推不动」「为什么好工具变味了」「填表式走过场」「怎么防止退化」。适用于多组件工具采用决策、制度防变质设计、课程/流程减负改造；不适用于简单单组件工具，也不把减负等同于削减学习者的核心认知劳动。英文触发：cognitive load budget / tool adoption / implementational fidelity / anti-simplification.
+  当你要引入一个多组件、高门槛的工具或制度，担心它太复杂推不动，或发现一个好工具进入应试/高压环境后退化成填空走形式时使用。语言信号：「工具太复杂推不动」「为什么好工具变味了」「填表式走过场」「怎么防止退化」。适用于多组件工具采用决策、制度防变质设计、课程/流程减负改造；不适用于简单单组件工具，也不把减负等同于削减学习者的核心认知劳动。英文触发：implementation burden / tool adoption / implementational fidelity / anti-simplification.
 source_book: 仓库独立方法（非Novak与Gowin原著来源；历史归档编号M130）
 source_edition: "Not applicable as a source attribution. The M130 source audit explicitly finds that 'cognitive-load-budget' is not a core method in *Learning How to Learn* (1984), and the available original text does not support the claimed tool-adoption theory. Treat this as an independent legacy repository method, not a source-derived M130 skill. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 不建立原著章节映射；旧解析文件中的8.7、8.6、6.1、4.2均为解析稿内部编号，不代表原著章节或该Skill的原著来源
+status: legacy_non_source_method
 tags: [cognitive-load, tool-adoption, fidelity, anti-simplification, implementation]
 related_skills: [cangjie-m130-tool-lineage-audit, cangjie-m130-concept-map-five-steps, cangjie-m130-teaching-learning-fallacy]
 ---
