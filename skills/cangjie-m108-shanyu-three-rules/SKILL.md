@@ -3,7 +3,8 @@ name: cangjie-m108-shanyu-three-rules
 description: |
   当你要引导而不是直接给答案，想让对方愿学、易学、会自己想时使用。语言信号：「一讲就懂一做就废」「我该不该直接告诉他」「怎么启发而不是灌」「怎么让他自己想明白」。适用于课堂教学、辅导带教、亲子沟通、写作引导；不适用于基础技能操练与需要直接告知的紧急场景。英文触发：guide not drag / prompt rather than tell / scaffolding questions / Socratic guidance / shanyu.
 source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_chapter: 善喻段；第6节经文4；第2节核心立论⑦；第8节模型2「善喻三则」；第7节纠偏三「启发式」谱系辨析
+source_edition: 当前解析底本所据《礼记·学记》的点校本、校勘本及具体版本未记录；经文编号与分段标签按现有解析材料保留，不将分析者分段误作原典正式章次。
+source_chapter: 善喻段；第6节经文4；第2节核心立论⑦；第8节模型2「善喻三则」；第7节纠偏三「启发式」谱系辨析（其中节次、模型、论点、经文序号及流程编号为解析文件内部锚点；经文原句与传世篇章归属另行保留）
 tags: [shanyu, guidance, heuristic, teaching, prompting]
 related_skills: [cangjie-m108-yushi-sunmo, cangjie-m108-four-faults-remedy, cangjie-m108-question-bell-rhythm, cangjie-m108-teaching-learning-growth]
 ---
