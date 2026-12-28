@@ -2,6 +2,8 @@
 id: illeris2007-learning-dimensions-diagnostic
 name: 学习三维条件诊断
 skill_type: diagnostic
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "Chapter 3 — The processes and dimensions of learning (2007 English edition contents; 2017 preview used for framework confirmation)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
