@@ -3,7 +3,7 @@ name: cangjie-m69-hidden-curriculum-decode
 description: |
   当你要审计学校化制度如何把学分、课时、证书和年级进阶包装成能力、学习与成长，并识别“只有学校能教育人”的制度信念时使用。重点是伊利奇对学校制度和教育商品化的批判；若要观察排队、评分、表扬等日常惯例传递了什么规范，使用 M165。英文触发：schooling institutional myth / credential versus competence / process versus learning confusion.
 source_book: 《去学校化社会》 伊万·伊利奇
-source_chapter: 第二章「学校现象学」；第三节「M1三重混淆模型」；表6-1「隐性课程／三重混淆」；表6-2 判断J3、J4、J5
+source_chapter: 第二章「学校现象学」；第三节「M1三重混淆模型」；表6-1「隐性课程／三重混淆」；表6-2 判断J3、J4、J5（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [hidden-curriculum, three-confusions, credential, curriculum-audit, diagnosis]
 related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-learning-web-design, cangjie-m165-hidden-curriculum-decode]
 ---
