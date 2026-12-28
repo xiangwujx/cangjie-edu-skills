@@ -78,3 +78,14 @@
 - 后续理论补充：equilibration-engine。
 - V2真实学习者或组织实践验证：未完成。
 - V3跨学科、跨年龄及后续理论反例的实地验证：未完成。
+
+## 八、主要来源链接
+
+- Columbia University Press / De Gruyter, [1970年正式书目与目录](https://doi.org/10.7312/piag91272)：确认Eleanor Duckworth英译、84页、四场讲座起始页1、21、41、59及结论p.77。
+- Columbia University Press, [1970年版PDF预览](https://api.pageplace.de/preview/DT0400.9780231882910_A39320646/preview-9780231882910_A39320646.pdf)：可核书名页、译者和版权信息。
+- NLM Catalog, [1970年书目记录](https://www.ncbi.nlm.nih.gov/nlmcatalog/233221)：确认Columbia University Press、84页、ISBN 9780231033862及1968年10月讲座背景。
+- Piaget Foundation, [Piaget 1970年著作书目](https://www.fondationjeanpiaget.ch/fjp/site/bibliographie/index_livres_chrono.php)：区分 *Genetic Epistemology* 与另一部法文 *L'épistémologie génétique*，并记录1981年Norton/G.J. McLeod重印本与原版内容相同。
+- [1971年Norton Library重印本全文扫描](https://w.rexresearch1.com/PiagetChildPsychologyLibrary/GeneticEpistemology.pdf)：版权页标注©1970 Columbia University Press、首次在Norton Library出版于1971年；第三方托管，作为全文文本见证使用。
+- Google Books, [1970年版书目记录](https://books.google.com/books/about/Genetic_Epistemology.html?id=fDrYzwEACAAJ)：辅助核对书名、译者和84页信息。
+
+**版本说明：**1971年Norton Library重印本是本轮可读的完整文本见证；Piaget Foundation另记录1981年Norton/G.J. McLeod平装本为内容相同的再版。二者不可混为同一印次。
