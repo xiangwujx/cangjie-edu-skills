@@ -49,29 +49,27 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-community-of-inqui
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 课程只教知识和答案，想把思维方式纳入教学目标。
+2. 学生会答题，却不会提出问题、给出理由或检验证据。
+3. 需要设计思维训练，并判断是否发生了迁移。
+4. 面对“思维是天生的，教不会”的说法，想区分能力差异与教育机会。
+5. 想把思维培养落实到具体学科内容，而非空转训练。
 
-1. 你或孩子说"我天生不是思考的料""我就是记不住、想不清"，想换个诊断框架。
-2. 课程/培训只教知识与答案，你想把"发展思维"立为明确的主目标。
-3. 设计思维教育或自学方案，想确认它可教、可测、可课程化，而非靠天赋。
-4. 面对"思维是天生的、教不会"的质疑，需要有理有据地回应。
-5. 想给成人或孩子设计"思维训练"方案，担心沦为空转的推理游戏。
+### 语言信号
+- 「思维能不能教」
+- 「怎样把推理纳入课程」
+- 「会答题但不会论证」
+- 「思维训练怎么评价」
+- 英文：teachability of thinking / thinking skills in curriculum
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与p4c-nine-step-loop：思维可教性讨论课程目标和证据，九步流程规划一次具体P4C活动。
+- 与three-nature-checkup：本Skill讨论思维培养是否可落实，三性体检是后续著作提供的复盘视角。
 
-- 「我天生不会思考 / 思维是天生的」
-- 「思维能不能教 / 怎么训练思维」
-- 「有知识没思维 / 会答题不会提问」
-- 英文：teachability of thinking / thinking is teachable / critical thinking training
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m175-p4c-nine-step-loop` 的区别：本 skill 是信念层的重诊断（思维可教），九步闭环是操作层的完整流程。
-- 与 `cangjie-m175-educational-novel` 的区别：本 skill 回答"能不能教"，教育小说回答"用什么载体教"。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
