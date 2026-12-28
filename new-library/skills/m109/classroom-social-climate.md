@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_text_and_internal_coherence_with_ocr_limitations
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [ausubel, educational-psychology, learning, instruction]
-related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-meaningful-learning-classification]
+related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-meaningful-learning-classification, cangjie-m104-collaborative-regulation-analysis]
 ---
 
 # 课堂社会气候审查：分析合作、竞争与群体规范
