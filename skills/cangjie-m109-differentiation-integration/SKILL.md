@@ -3,7 +3,8 @@ name: cangjie-m109-differentiation-integration
 description: |
   当你要编排一门课程、一次培训或一篇演讲的结构，纠结"先讲什么后讲什么"以及"怎么把新旧知识连起来"时使用。语言信号：「先讲什么后讲什么」「知识怎么排序」「怎么把新旧知识连起来」「演讲结构怎么搭」。适用于课程设计、知识体系搭建、培训体系设计、演讲结构；不适用于纯事实清单罗列或需要频繁跳跃的探索式学习。英文触发：progressive differentiation / integrative reconciliation / curriculum sequencing / top-down teaching.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_chapter: 2.2「课程组织的两大原则」；4.2「渐进分化与综合贯通」；第6章「STEP 4/STEP 5」；7.2核心短句6
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 2.2「课程组织的两大原则」；4.2「渐进分化与综合贯通」；第6章「STEP 4/STEP 5」；7.2核心短句6（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [differentiation, integration, curriculum, sequencing, knowledge-structure]
 related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop]
 ---
