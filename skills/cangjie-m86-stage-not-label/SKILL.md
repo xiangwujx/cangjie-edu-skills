@@ -3,7 +3,8 @@ name: cangjie-m86-stage-not-label
 description: |
   当你想用一个"阶段/水平/成熟度"框架去理解人，却担心把它误用成人品评价、贴标签、分三六九等时使用——坚持"定位而不定级"，让诊断只服务于下一步怎么问。语言信号：「他在第几级」「能给人打分吗」「别贴标签」「阶段是不是人品」。适用于德育诊断、员工/学生评估场景、冲突调解、任何用发展框架理解人的场合；不适用于需要公开评级考核的正式评价（本 skill 明确反对），也不把诊断结果外传。英文触发：stage not label / diagnose don't grade / stage is not age / anti-labeling.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 第3章（二）「概念网络·最需纠正的一组混淆」；五步流程第三步「定位而不定级」；第7章「纠偏·三种常见误读」；表5「概念网络」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 第3章（二）「概念网络·最需纠正的一组混淆」；五步流程第三步「定位而不定级」；第7章「纠偏·三种常见误读」；表5「概念网络」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [anti-labeling, stage-vs-age, diagnosis, moral-reasoning, boundary]
 related_skills: [cangjie-m86-three-line-reading, cangjie-m86-reason-structure-extraction, cangjie-m86-conflict-restoration-five-step]
 ---
