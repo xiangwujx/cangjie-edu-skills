@@ -4,7 +4,7 @@ description: |
   当你把"能力"全归到个人头脑、想弄清某个能力到底依赖哪些外部工具与他人、或要重新设计工具与协作时使用。语言信号：「全靠他自己会才行吗」「换个工具就不会了」「是不是人不行」「能不能让他用计算器/查资料」。适用于工具设计、协作流程、能力评估、培训环境设计；不适用于只想测纯脑内记忆或刻意训练无工具能力的场合。英文触发：distributed cognition / extended mind / tools and artifacts / cognition in the wild / scaffolding artifacts.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第1章“Introduction: Psychology and Anthropology I”（pp.1–20）直接讨论认知活动延展于心智、身体、活动与文化组织的环境；第5—7章进一步分析超市活动与实践组织。Hutchins 1995是后续分布式认知理论的重要系统发展。
+source_chapter: 第1章“Introduction: Psychology and Anthropology I”（pp.1–20；https://doi.org/10.1017/CBO9780511609268.002）直接讨论认知活动延展于心智、身体、活动与文化组织的环境；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）、第6章（pp.124–144；https://doi.org/10.1017/CBO9780511609268.007）与第7章（pp.145–169；https://doi.org/10.1017/CBO9780511609268.008）进一步分析超市活动与实践组织。Hutchins 1995是后续分布式认知理论的重要系统发展。
 tags: [distributed-cognition, artifacts, tools, extended-mind, affordance]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, cangjie-m162-problem-deconstruction, cangjie-m162-transfer-cooling]
 ---
