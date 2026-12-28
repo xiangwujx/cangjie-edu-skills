@@ -915,7 +915,7 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 - **M116十八张**：原有source_edition、source_chapter、source_chapter_status、source_page_anchor及evidence_status等证据元数据较完整；但其中11张缺少必需字段tags。已依据各Skill的description和任务对象补齐tags。修改后复核18张，六项必需字段、RIA++六段均存在，related_skills全部可解析到catalog.json正式ID，无悬空引用。
 - **M117七张**：补入Bloom认知领域Handbook I（1956）与情感领域Handbook II（1964）的分册书目锚点，并注明中文译本版次未记录；将节次、模型、论点、操作流程和迁移应用编号标为解析文件内部锚点。
 
-本批修改32张Skill文件：M113七张、M114七张、M115七张、M116十一张、M117七张。累计修改的唯一Skill文件数由387张增至419张。
+本批修改39张Skill文件：M113七张、M114七张、M115七张、M116十一张、M117七张。累计修改的唯一Skill文件数由387张增至426张。
 
 ### 57. 元数据抽样范围更新（二十二）
 
