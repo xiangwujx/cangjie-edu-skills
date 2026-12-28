@@ -3,7 +3,7 @@ name: cangjie-m164-interest-principle
 description: |
   当你设计教学或学习活动时，想用兴趣而非强制来驱动学习、处理"学生不愿学/一学就痛苦"的问题时使用。语言信号：「怎么让学生愿意学」「一上课就走神」「强制背诵有用吗」「兴趣是最好的老师」。适用于课堂教学设计、自学动力设计、培训 engagement、反填鸭教学；不适用于只需机械执行既定练习、且没有教学设计调整空间的场合；但若要改进训练安排，仍可使用本Skill检查兴趣与练习的关系。英文触发：interest principle / pleasure and pain / intrinsic motivation / anti-rote learning.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
-source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
+source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
 source_chapter: 第二篇“Intellectual Education”，关于心智发展、学习兴趣、愉悦与主动活动的论述。兴趣框架与课程设计流程为本Skill操作化。
 tags: [interest, motivation, pleasure, engagement, anti-rote]
 related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, cangjie-m164-life-activity-matrix]
