@@ -6,7 +6,7 @@ source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne We
 source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 本项五步法为蒸馏者构造的应用流程，无对应的原著章节模型；理论依据参见第1章（pp.27–44）、第3章（pp.59–88）与第4章（pp.89–118）。「三（一）」「四（四）」等为解析材料内部编号，不是原著章节。
 tags: [apprenticeship, onboarding, five-steps, mentoring, learning-pathway]
-related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-participation-identity, cangjie-m155-learning-curriculum]
+related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-community-of-practice, cangjie-m155-participation-identity, cangjie-m155-learning-curriculum, cangjie-m137-educative-teaching, cangjie-m138-scaffolding-fading, cangjie-m177-pedagogical-tact]
 ---
 
 # 实践共同体参与五步法：从识别共同体到持续参与的应用闭环
