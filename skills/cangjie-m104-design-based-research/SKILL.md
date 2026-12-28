@@ -3,8 +3,8 @@ name: cangjie-m104-design-based-research
 description: |
   当你要在真实情境中改进一个干预/产品/方案，同时想让改进产生可迁移的知识，或纠结"试点成功了能不能推广"时使用。语言信号：「试点有效能推广吗」「怎么边做边改还知道为什么」「迭代了很多版但说不清学到了什么」「怎么让一线真正用起来」。适用于教育干预开发、产品/服务迭代、组织改进、行动研究；不适用于只需一次性交付的固定方案或纯实验室因果验证。英文触发：design-based research / DBR / DBIR / participatory design / iterative redesign.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_edition: 当前解析底本的具体版次、卷次编排及页码体系未完整记录；明确列出的原著章号、页码和作者线索按现有材料保留，模型、节次、论点和概念表编号属于解析文件内部锚点。
-source_chapter: 4.2「DBR：把干预做成理论可学习的对象」；4.3「DBIR与参与式设计」；导论第5、7页；第37—39章；6.1论点8（其中2.1/2.2/2.3/2.4/2.5/2.6/3.1—3.6/4.1—4.8/5.1/5.3/6.1/6.2/9.3等为解析文件内部锚点；明确列出的原著章号、页码与作者线索另行保留）
+source_edition: Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman and Peter Reimann (eds.), *International Handbook of the Learning Sciences*, Routledge, 2018, 51 chapters, ISBN 978-1-138-67059-4 (hardback), 978-1-138-67056-3 (paperback), 978-1-315-61757-2 (eBook). This is a multi-author handbook, not a single-author monograph. Source coverage limit: publisher-authorized preview, full contents, editors' notes and chapter-author metadata checked; no continuous chapter text was obtained. Each chapter's claim must be attributed to its chapter author, not automatically to the four editors.
+source_chapter:原著正式章节锚点：Chapter 37 “Design-Based Research (DBR)”（Sadhana Puntambekar，pp.383–392）；相邻但不同的方法为Chapter 38 DBIR（Barry Fishman与William Penuel，pp.393–400）及Chapter 39 Participatory Design（Kimberley Gomez等，pp.401–409）。本Skill仅指DBR，不能把三章混为统一流程。正文未取得。
 tags: [design-based-research, DBIR, participatory-design, iteration, implementation]
 related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budget, cangjie-m104-scaffolding-fading, cangjie-m104-shared-regulation]
 ---
