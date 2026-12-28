@@ -3,7 +3,8 @@ name: cangjie-m94-reconceptualization-rewrite
 description: |
   当你把一个课程/教育议题总是写成"怎么开发、怎么实施、怎么测评"，想把它升级为"这个现象该如何理解"时使用。语言信号：「这课怎么设计」「怎么落地实施」「能不能换个更高层的问题」「从理解而不是开发的角度」。适用于论文选题升级、课程设计反思、议题重构；不适用于需要立刻产出一堂课的教案或执行清单的场合。英文触发：reconceptualization / from development to understanding / reframe the question / curriculum inquiry.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_chapter: 第5节「五步可复用流程」第三步·再概念化改写；第2节核心立论其三（再概念化）；第3节F3；第7节纠偏误读一；第8节实操方法论④
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第5节「五步可复用流程」第三步·再概念化改写；第2节核心立论其三（再概念化）；第3节F3；第7节纠偏误读一；第8节实操方法论④（解析文件内部锚点，非原著正式章节）
 tags: [reconceptualization, reframe, inquiry, curriculum-design, question-upgrade]
 related_skills: [cangjie-m94-discourse-positioning, cangjie-m94-currere-four-step, cangjie-m94-conversation-facilitation, cangjie-m94-relevance-crisis-test]
 ---
