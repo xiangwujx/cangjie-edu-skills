@@ -3,7 +3,7 @@ name: cangjie-m161-four-factor-attribution
 description: |
   当你面对成长/学习瓶颈，想弄清"为什么不会"、避免把一切都归咎于"不努力"或"没天赋"时使用。语言信号：「他到底是没开窍还是没练」「是不是天赋不行」「资料给够了怎么还不会」「问题出在哪一环」。适用于学习困难归因、团队能力诊断、自我瓶颈分析、培训复盘；不适用于需要立即给出操作步骤的纯执行场景。英文触发：four-factor attribution / nature vs nurture / growth bottleneck / maturity experience equilibration / root cause of learning failure.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
-source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
+source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969 (Part I reprints Piaget's 1965 text; Part II reprints the 1939 essay *Les méthodes nouvelles, leurs bases psychologiques*; French pagination pp.9–195 and 197–264). English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985. Page anchors in this Skill refer to the 1969 French edition unless otherwise stated; English pagination differs.
 source_chapter: Part I, Chapter 2, pp.59–64（成熟与练习、物理/逻辑—数学经验、教育/社会传递、平衡化）。四因素框架为原著直接论述；本Skill的归因表与干预建议为操作化迁移。
 tags: [attribution, four-factors, equilibration, bottleneck, root-cause]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-reinvention-principle]
@@ -128,7 +128,7 @@ Piaget在第一部分明确讨论四个相互作用的发展因素：
 
 ## 审计信息
 
-- **验收状态**：V1 原著书目信息、两部分文本构成与目录锚点核对通过；各Skill具体论点和案例仅部分核对。已核对法文原著 *Psychologie et pédagogie*（Denoël, 1969）、Derek Coltman英译本（Orion Press, 1970，186页）及两种中文译本书目信息。英文版由两篇相隔约30年的文本构成：第一部分“Education and Teaching since 1935”源自Piaget 1965年发表的教育论述；第二部分“The New Methods: Their Psychological Foundations”写于1935年。尚未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无教学干预与学习者表现记录）；V3 未系统检验（尚未完成跨学段、学科、文化环境及反例条件测试）。
+- **验收状态**：V1书目、版本与两部分文本构成通过；Piaget基金会提供1965年第一部分与1939年第二部分的法文原文入口，关键论点及法文1969版页码锚点已核。第二部分写作/发表年份为1939，不是1935。英文1970年Coltman译本为186页，页码与法文版不同；本Skill的页码均标注为法文1969版。V2合成场景测试与V3概念性反例审查待完成；真实教学干预和学习者表现验证尚未进行。
 - **原著底本**：Jean Piaget, *Psychologie et pédagogie*. Paris: Denoël, 1969.
 - **英文参照版**：*Science of Education and the Psychology of the Child*, translated from the French by Derek Coltman, New York: Orion Press, 1970, 186 pp., ISBN 9780670621729. 后续Longman版为同一译本的再版。
 - **中文译本**：①《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页；②《教育科学与儿童心理学》，杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985。两种中文版本的页码和具体措辞不得混用；引用时须注明采用版本。
