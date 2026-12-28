@@ -11,6 +11,9 @@ related_skills:
   - cangjie-m128-adult-self-observation
   - cangjie-m128-mutual-learning-reflection-archive
   - cangjie-m128-love-as-attentive-presence
+  - cangjie-m112-parent-self-modification
+  - cangjie-m120-parenting-concern-response-coordinator
+  - cangjie-m144-mother-child-attachment-and-moral-development
 ---
 
 # 将养育理解为成长机会
