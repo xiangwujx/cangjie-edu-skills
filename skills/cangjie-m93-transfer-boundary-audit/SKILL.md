@@ -3,7 +3,8 @@ name: cangjie-m93-transfer-boundary-audit
 description: |
   当你准备把一个方法/概念迁移到新场景，想先检查它会不会被误读、滥用或越过失效边界时使用。语言信号：「这个方法能不能用到……」「会不会用歪了」「怎么判断用错了」「有没有不能用的地方」「是不是又成了口号」。适用于教师研修、方法推广、叙事研究审稿、理论移植前的合规检查；不适用于方法本身还未成立、需要正面阐述的场合。英文触发：transfer boundary / misuse audit / limits of a method / boundaries / validity conditions.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 第三节四「迁移的边界：三条不可越过」；第十节一「四问读懂任何自传式研究」与表10-1；第五节三「三个隐藏前提」；第七节三
+source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
+source_chapter: 第三节四「迁移的边界：三条不可越过」；第十节一「四问读懂任何自传式研究」与表10-1；第五节三「三个隐藏前提」；第七节三（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
 tags: [boundary, misuse-audit, transfer, validity, critical-check]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-reconceptualization-shift, cangjie-m93-self-political-lens, cangjie-m93-steelman-then-refute]
 ---
