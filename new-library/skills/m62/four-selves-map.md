@@ -6,6 +6,7 @@ acceptance_scope: internal_coherence_only
 source_coverage: partial_1985_metadata_only
 candidate_chapters: ["The Sense of an Emergent Self", "The Sense of a Core Self", "The Sense of a Subjective Self", "The Sense of a Verbal Self"]
 reviewed_on: 2026-12-27
+related_skills: [cangjie-m122-eight-stage-psychosocial-map, cangjie-m84-childhood-model-audit, cangjie-m70-building-blocks-lens]
 ---
 # R — Role
 
