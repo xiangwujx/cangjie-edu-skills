@@ -7,6 +7,7 @@ source_limitations:
 status: accepted
 acceptance_scope: full_text_claim_check_and_internal_logic
 source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
+related_skills: [comenius-universal-education-access, cangjie-m134-knowledge-access-and-curriculum-equity, cangjie-m100-digital-divide-beyond-access]
 name: cangjie-m144-public-education-and-common-access
 description: Examine whether foundational knowledge and learning methods can become accessible to ordinary families and children.
 source_chapters:
