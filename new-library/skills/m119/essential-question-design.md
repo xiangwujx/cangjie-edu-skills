@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_text_claim_check_and_internal_logic
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wiggins, mctighe, understanding-by-design, backward-design, curriculum-design]
-related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-six-facets-understanding-evidence]
+related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-six-facets-understanding-evidence, bruner-productive-question-design, cangjie-m139-recitation-as-inquiry, giordan-questioning-culture-development]
 ---
 
 # 基本问题设计：按意图与范围组合开放、引导、主题和统摄问题
