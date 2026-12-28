@@ -3,8 +3,8 @@ name: cangjie-m111-mental-image-anchor
 description: |
   当你面对抽象概念（无穷、概率、递归、组织边界、导数）却"脑中没有画面"，想先造一个可运行的心理图像再上形式定义时使用。语言信号：「这概念太抽象想不出画面」「给我打个比方」「我脑里的图像对吗」。适用于学数学、理解抽象概念、讲解抽象理论、跨领域类比；不适用于本质不可图像化的高维/纯形式结构，或已有清晰图像的场景。英文触发：mental image / visualize concept / analogy / multiple mental models / make it concrete.
 source_book: 《数学觉醒》 戴维·贝西
-source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 四.1 M4心理图像锚定模型；二.4原文金句C级；七.2前提审计表；六.2第10章视觉的艺术（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
+source_edition: David Bessis, *Mathematica : une aventure au cœur de nous-mêmes*, Éditions du Seuil, Paris, 2022-01, 361 pages (some catalogues record 368), print ISBN 978-2-02-149397-9, eBook ISBN 978-2-02-149398-6. French original is the target edition. English translation: *Mathematica: A Secret World of Intuition and Curiosity*, Yale University Press, 2024, translated by Kevin Frey, 330 pages; auxiliary only. Source coverage: French National Library and publisher records, complete 20-chapter contents, official French description, and APMEP professional review (2023) with specific quotations/paraphrases from Chapters 9, 11, 12 and 13; no continuous French chapter text or full-book searchable scan was obtained. All old internal section/model numbers are not original chapter references.
+source_chapter:原著目录锚点：Chapter 9 “Un truc qui cloche”（APMEP书评直接讨论把命题当作待记忆信息，或作为引发心理图像的媒介）；Chapter 10 “Apprendre à voir”（仅目录确认）。删除未核实的“导数37种理解方式”和作者五原则模型归属。旧解析文件M4、二.4、七.2为内部锚点。
 tags: [mental-image, visualization, analogy, abstract-concept, multi-model]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-system3-loop, cangjie-m111-child-pose]
 ---
