@@ -5,7 +5,7 @@ description: |
 source_book: 《民主主义与教育》 约翰·杜威
 source_chapter: 1.5层级价值②社会层；4.2概念六·雏形的社会；7.1论点三；附录工具四「民主课堂/会议操作规则」
 tags: [embryonic-society, democratic-classroom, governance, participation, shared-experience]
-related_skills: [cangjie-m140-experience-redesign-seven-step, cangjie-m140-experience-loop, cangjie-m140-miseducation-alert]
+related_skills: [cangjie-m140-experience-redesign-seven-step, cangjie-m140-experience-loop, cangjie-m140-miseducation-alert, cangjie-m142-school-community, cangjie-m142-method-as-ethics, cangjie-m126-capability-first-design, cangjie-m79-care-education-four]
 ---
 
 # 雏形社会设计：让集体成为"简化的、净化的、平衡的社会"
