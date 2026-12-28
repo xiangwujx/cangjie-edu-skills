@@ -2,8 +2,9 @@
 name: cangjie-m177-trust-audit
 description: |
   当你想检查自己（作为教师/家长/成人）的行动是否配得上孩子交付的信任，或处理师生/亲子关系中的脆弱与界限时使用。语言信号：「他信任我我却辜负了」「这个孩子很脆弱」「我有没有滥用成人权力」「配不配当他的老师」。适用于师生关系、亲子沟通、班主任工作、任何对弱势方的照护关系；不适用于平等成人间的契约协商。英文触发：in loco parentis / trust and vulnerability / substitute parent /成人责任.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 关系章（F2替代父母，通行微异）；第5节五步流程第四步·信任审计；第6节核心论点2；第7.1节前提审计
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: “The Pedagogical Relation”章节主题，关于成人与儿童之间的教育关系、信任与责任。“信任审计”是本Skill操作化。
 tags: [trust, vulnerability, in-loco-parentis, ethics, responsibility]
 related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-tact-seven-questions, cangjie-m177-child-world-restraint, cangjie-m177-dialogue-circle]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-tact-seven-question
 
 ## I — 方法论骨架 (Interpretation)
 
-替代父母关系（in loco parentis）是范梅南为教育规范性找到的基石：成人不是知识的卖方、不是契约的一方，而是站在"父母替身"的位置与孩子相处。孩子的信任与脆弱是关系的原初结构——正因为孩子把脆弱交出来，成人的每一个行动都带上了伦理重量。
+van Manen讨论成人在教育关系中承担类似父母的责任；将其概括为“替代父母”有解释力，但in loco parentis是具有法律含义的术语，不应在未核对原文时直接等同。孩子的信任与脆弱是关系的原初结构——正因为孩子把脆弱交出来，成人的每一个行动都带上了伦理重量。
 
 "信任审计"是五步机智训练法的第四步：我的行动是否配得上孩子的替代父母信任？它把抽象师德变成一个可执行的追问——我在这个瞬间是在回应孩子的托付，还是在消费他的信任（敷衍、羞辱、利用权力）？它对抗的是把师生关系降格为契约服务或权力管理的倾向。
 
@@ -40,7 +41,7 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-tact-seven-question
 - **问题**：教师如何把师德从口号变成日常检查？
 - **方法论的使用**：每个教育时刻追问"我的行动是否配得上孩子的替代父母信任"。
 - **结论**：把规范性落到一个可反复自问的判据。
-- **结果**：与时机扫描、对话圈共同构成机智训练闭环。
+- **结果**：信任审计可与时机扫描、轶事写作和同伴讨论组合；该流程是本Skill构建，不是作者原著程序。
 
 ---
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-tact-seven-question
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（F2替代父母、第5节第四步、金句②、第7.1节前提审计多处佐证）／V2 ✓（可外推到医患、咨询、照护等书中未明说的弱者关系）／V3 ✓（"孩子的脆弱是规范性来源""好老师可能是规训润滑剂"为反直觉双重判断）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
