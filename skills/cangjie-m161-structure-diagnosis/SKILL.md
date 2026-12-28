@@ -4,7 +4,7 @@ description: |
   当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：structure diagnosis / cognitive water level / conservation probe / reversibility test / stage check.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
-source_chapter: Part I, Chapter 2, “Advances in Child and Adolescent Psychology”；Part II, Chapter 2, “Education Principles and Psychological Data”。守恒、可逆性与观点采择是相关发展研究中的任务线索；三探针组合为本Skill建构。
+source_chapter: Part I, Chapter 2, pp.49–66（发展阶段、具体操作、可逆性与语言理解任务）；Part II, Chapter 2（教育原则与心理学数据）。三探针组合为本Skill建构，其中观点采择并非本书的标准化诊断工具。
 tags: [diagnosis, conservation, reversibility, stage, prerequisite]
 related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-training-match, cangjie-m161-image-vs-operation, cangjie-m161-action-symbol-ladder]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-tra
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述（法文版页码9–195）；第二部分《新教学方法及其心理学基础》原文发表于1939年，后收入1969年法文版（页码197–264），并非1935年。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「第一步·结构诊断（Diagnose）：先判断对象处于何种认知水位——能用言语复述，还是能进行可逆运算？以『守恒—可逆—观点采择』三探针快速定位。」【解析稿整理；原著页码待核】
 
@@ -35,11 +35,11 @@ Piaget强调教学效果受学习者已有结构与发展条件影响；当任�
 
 > **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
-### 示例 1：液体守恒任务（Piaget相关研究中的经典任务；非本书已确认案例，具体原始出处待核）
-- **问题**：给前运算阶段（约4—7岁）儿童看两杯等量的水，把其中一杯倒入高细杯，儿童断言"高杯的水更多"。
-- **方法论的使用**：用守恒探针检验——儿童判断被知觉外观劫持，无法进行可逆运算，说明守恒结构尚未形成。
-- **结论**：会说"一样多"不等于具备守恒结构，判断被外观左右即结构未到。
-- **结果**：该任务可用于观察儿童如何协调液体高度、容器宽度与数量判断；它不是本书已确认的直接案例，单项表现也不能证明儿童整体结构水平。
+### 示例 1：长度与序列关系判断（第一部分p.65；原著案例）
+- **问题**：儿童能说A小、C大、B中等，却难以同时承认B大于A且小于C，为什么？
+- **方法论的使用**：以木条长度和A＜B＜C序列任务观察儿童是否能协调关系，而不是只复述“大/小”词语。
+- **结论**：言语标签并不等于关系结构；需要观察儿童能否同时协调多个关系。
+- **结果**：提供原著直接论述的结构证据；本Skill的三探针组合仍是分析者建构，不是Piaget的标准化量表。
 
 ### 示例 2：分数概念教学前测（蒸馏者构造示例）
 - **问题**：学生能背"分子分母"，却无法判断 1/2 与 1/3 谁大。
