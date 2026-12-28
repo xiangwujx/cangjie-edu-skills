@@ -1,0 +1,90 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 634,
+    "end": 640,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m147-reversible-choice",
+      "related_skills": [
+        "cangjie-m147-plasticity-window",
+        "cangjie-m147-learning-ecology",
+        "cangjie-m147-blackbox-layering",
+        "cangjie-m147-inquiry-five-step"
+      ],
+      "blob_sha": "c8a1cb2001c9e099b31ddeb645fb7fccfd3892c4"
+    },
+    {
+      "id": "cangjie-m148-competing-models",
+      "related_skills": [
+        "cangjie-m148-component-diagnosis",
+        "cangjie-m148-definition-reframe",
+        "cangjie-m148-falsifiability-audit",
+        "cangjie-m148-novelty-automatization"
+      ],
+      "blob_sha": "51b006bf5c3ffb875529b4d9dfa720d416335bbd"
+    },
+    {
+      "id": "cangjie-m148-component-diagnosis",
+      "related_skills": [
+        "cangjie-m148-competing-models",
+        "cangjie-m148-definition-reframe",
+        "cangjie-m148-novelty-automatization",
+        "cangjie-m148-tacit-knowledge-demo"
+      ],
+      "blob_sha": "4e3d93d1c54998185065cae23bb2696a5f08d9f4"
+    },
+    {
+      "id": "cangjie-m148-definition-reframe",
+      "related_skills": [
+        "cangjie-m148-component-diagnosis",
+        "cangjie-m148-falsifiability-audit",
+        "cangjie-m148-competing-models",
+        "cangjie-m148-three-strategies"
+      ],
+      "blob_sha": "6f26695150db56a9b4f8a8c893aae0b2f976c670"
+    },
+    {
+      "id": "cangjie-m148-falsifiability-audit",
+      "related_skills": [
+        "cangjie-m148-definition-reframe",
+        "cangjie-m148-competing-models",
+        "cangjie-m148-three-strategies",
+        "cangjie-m148-tacit-knowledge-demo",
+        "cangjie-m88-falsifiability-audit"
+      ],
+      "blob_sha": "56658668af39842d9e206d17814a0b8ffccd7cdd"
+    },
+    {
+      "id": "cangjie-m148-novelty-automatization",
+      "related_skills": [
+        "cangjie-m148-component-diagnosis",
+        "cangjie-m148-tacit-knowledge-demo",
+        "cangjie-m148-competing-models",
+        "cangjie-m148-three-strategies"
+      ],
+      "blob_sha": "e41c60f3d9eca59943133648e07dea6c346d3931"
+    },
+    {
+      "id": "cangjie-m148-tacit-knowledge-demo",
+      "related_skills": [
+        "cangjie-m148-three-strategies",
+        "cangjie-m148-novelty-automatization",
+        "cangjie-m148-component-diagnosis",
+        "cangjie-m148-definition-reframe"
+      ],
+      "blob_sha": "0a85d8b6349f2d5c3e44131f4426da2c56b7696e"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
