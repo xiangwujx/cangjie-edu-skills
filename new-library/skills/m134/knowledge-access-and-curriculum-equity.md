@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1984 bibliographic data, contents/chapter structure and ERIC abstract; continuous 1984 chapter text unavailable"
+related_skills: [comenius-universal-education-access, cangjie-m144-public-education-and-common-access, cangjie-m100-digital-divide-beyond-access, bruner-selection-meritocracy-risk-review, cangjie-m133-higher-education-access-and-selection]
 name: cangjie-m134-knowledge-access-and-curriculum-equity
 description: |
   当学生成绩差异被归因于个人能力时，检查不同群体接触重要知识、课程资源和高质量教学的机会。
