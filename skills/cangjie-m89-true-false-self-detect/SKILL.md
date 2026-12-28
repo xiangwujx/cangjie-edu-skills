@@ -6,7 +6,7 @@ source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温�
 source_edition: Source correction: this legacy candidate's true/false self theory is not sourced from M89's 1964 anthology. Primary source: D. W. Winnicott, “Ego Distortion in Terms of True and False Self” (1960), later collected in *The Maturational Processes and the Facilitating Environment* (1965). M89 context edition: Pelican Books, 1964; only the 2021 Penguin authorized sample through about pp.1–10 was read.
 source_chapter:非M89原著章节。正式来源为Winnicott 1960年“Ego Distortion in Terms of True and False Self”；M89目录没有True/False Self论文。旧解析文件第二部、模型、表格和附录均为内部锚点。
 tags: [true-self, false-self, spontaneity, compliance, vitality]
-related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
+related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule, cangjie-m89-transitional-space]
 ---
 
 # 真我／假我辨识：判断标准是有无自发的姿态
@@ -117,6 +117,7 @@ related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, ca
 - composes-with: `cangjie-m89-alone-in-presence`（共同指向关系健康）
 - composes-with: `cangjie-m89-reverse-the-rule`（"成功即健康"被翻转）
 
+- contrasts-with: `cangjie-m89-holding-before-explanation`（真/假自体讨论自发性是否被替代；抱持讨论照护环境如何承接发展）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第二节其五/表2-1 L6、第三节模型四、表6-1、表6-2 J6 多处佐证）／V2 ✓（可外推到"优秀但空虚"、讨好型人格、创意自我失语等场景）／V3 ✓（"假我是成功、代价是真我被藏起"为反直觉判断）
