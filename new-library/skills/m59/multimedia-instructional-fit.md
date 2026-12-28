@@ -15,6 +15,11 @@ source_refs:
   - "Merrill 2012, Chapter 2, printed p.39 (author-provided iBook project excerpt; partial multimedia passage)."
 
   - "Clark, R. C., & Mayer, R. E. (2003). E-Learning and the Science of Instruction; Mayer, R. E. (2001). Multimedia Learning. The five multimedia prescriptions summarized by Merrill (2009) are attributed to these sources, not claimed as Merrill’s original principles."
+related_skills:
+  - bruner-teaching-aids-fit
+  - how-people-learn-technology-supported-learning-design
+  - cangjie-m136-technology-affordance-evaluation
+
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
