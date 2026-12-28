@@ -1,7 +1,7 @@
 ---
 name: cangjie-m172-art-as-lab
 description: |
-  当你想用艺术/创作活动作为窗口，去研究和理解更一般的心智、认知或组织问题，或怀疑"艺术只是装饰、不是严肃认知"时使用。语言信号：「艺术能告诉我们关于大脑的什么」「这只是娱乐还是有认知价值」「怎么把创作当研究工具」。适用于认知研究、教育研究、组织创新、跨学科研究设计；不适用于只需美学鉴赏或纯技术训练的场合。英文触发：art as laboratory / cognitive approach to creativity / art and mind / project zero / bidirectional bridge.
+  当你想把艺术或创作活动作为认知研究对象，考察发展、媒介、脑功能或创造过程时使用。语言信号：「艺术能揭示哪些认知过程」「创作活动能否成为研究材料」「如何跨学科研究艺术与心智」。适用于认知研究、艺术教育研究和跨学科研究设计；不适用于只需美学鉴赏或纯技术训练。英文触发：cognitive approach to creativity / art and mind / artistic development / Project Zero.
 source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
 source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049.
 source_chapter: 全书五部分，尤其Part I“Masters”、Part II“Artistic Development in Children”、Part III“On Education and Media”与Part V“The Heights of Creativity”。“艺术作为认知实验室”是本Skill对Gardner研究纲领的概括，不是原著逐字命题。
