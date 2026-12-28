@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-subject-matter-reorganisation
 description: Organise subject matter as the developed form of meanings already implicit in social and practical experience.
 source_chapters:
   - "Chapter XIV, The Nature of Subject Matter, pp. 212–227"
-
+---
 # 教材内容的经验化组织
 ## R — Role
 审查学科内容是否与学习者正在发展的经验和社会活动建立联系。
