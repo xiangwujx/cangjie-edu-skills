@@ -15,6 +15,9 @@ related_skills:
   - cangjie-m132-representation-concept-development
   - cangjie-m132-social-cognition-theory-of-mind
   - cangjie-m132-infant-cognition-development
+  - cangjie-m139-language-as-sign-system
+  - wellman-language-scaffold
+  - cangjie-m144-language-sound-and-word-learning
 ---
 
 # 语言发展
