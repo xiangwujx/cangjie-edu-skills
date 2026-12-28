@@ -2,6 +2,8 @@
 id: illeris2007-learning-outcome-evidence-audit
 name: 学习结果与非学习证据审查
 skill_type: evaluation
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "Chapter 1 — Introduction (learning definition and outcome distinction; 2017 second-edition text read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
