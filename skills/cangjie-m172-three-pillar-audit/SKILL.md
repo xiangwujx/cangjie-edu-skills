@@ -2,7 +2,7 @@
 name: cangjie-m172-three-pillar-audit
 description: |
   当你设计或审查艺术/美育课程，想检查艺术发展、教育与知识传递、创造力是否得到适当关注时使用。语言信号：「课程是否只教技巧」「发展过程和创作能力是否被忽略」「课程结构覆盖是否完整」。适用于艺术课程设计和美育方案审查；三维框架是本Skill对原著五部分的重组，不是Gardner提出的正式模型。英文触发：arts curriculum audit / development / education and knowledge transmission / creativity.
-source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海译，2008）。
 source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049.
 source_chapter: 全书五部分。将艺术发展、艺术创造力与艺术知识概括为“三支柱”是本Skill对全书研究主题的重组，不是原著正式目录或Gardner明确命名的三柱模型。
 tags: [three-pillars, curriculum, audit, arts-education, coverage, project-zero]
@@ -120,7 +120,7 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 - **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
 - **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
 - **平装再版**：Basic Books, 1984, ISBN 9780465004454.
-- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
 - **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
 - **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
 - **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
