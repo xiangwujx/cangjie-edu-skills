@@ -6,7 +6,7 @@ source_book: 《去学校化社会》 伊万·伊利奇
 source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第四章「制度光谱」；第五章「荒谬的一致性」；表6-1「激进垄断」；表6-2 判断J7；第五节表5-3「反例压力测试」（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [radical-monopoly, foreclosed-alternatives, institution, diagnosis, critique]
-related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-learning-web-design, cangjie-m69-diagnosis-solution-gap-audit]
+related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-learning-web-design, cangjie-m69-diagnosis-solution-gap-audit, cangjie-m75-integration-principle, cangjie-m75-multi-channel-supply, cangjie-m133-five-step-legitimacy-loop]
 ---
 
 # 激进垄断测试：判断它是"做得大"还是"把替代想法的路堵死"
