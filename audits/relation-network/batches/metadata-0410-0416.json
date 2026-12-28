@@ -1,0 +1,91 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 410,
+    "end": 416,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m116-content-selection-criteria",
+      "related_skills": [
+        "cangjie-m116-curriculum-content-orientations",
+        "cangjie-m116-content-organization-principles",
+        "cangjie-m116-alignment-chain"
+      ],
+      "blob_sha": "c7c6dc7aa0ad13772a7f9959334ad133b4220bc0"
+    },
+    {
+      "id": "cangjie-m116-content-organization-principles",
+      "related_skills": [
+        "cangjie-m116-curriculum-content-orientations",
+        "cangjie-m116-content-selection-criteria",
+        "cangjie-m116-alignment-chain"
+      ],
+      "blob_sha": "9cfb87a8583342efc5e387f59cbbe021df9a2b63"
+    },
+    {
+      "id": "cangjie-m116-process-inquiry-model",
+      "related_skills": [
+        "cangjie-m116-paradigm-positioning",
+        "cangjie-m116-practical-inquiry-model",
+        "cangjie-m116-critical-inquiry-model",
+        "cangjie-m139-inquiry-loop"
+      ],
+      "blob_sha": "3fba7fb4c6db1e1a7b508b4f8f58c4cd1a977b68"
+    },
+    {
+      "id": "cangjie-m116-practical-inquiry-model",
+      "related_skills": [
+        "cangjie-m116-paradigm-positioning",
+        "cangjie-m116-process-inquiry-model",
+        "cangjie-m116-critical-inquiry-model",
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m179-confucian-inquiry-community",
+        "cangjie-m182-public-discourse-gate"
+      ],
+      "blob_sha": "bbacaa47f084cf0f56ebf7d4deebe7c0d42e41ee"
+    },
+    {
+      "id": "cangjie-m116-critical-inquiry-model",
+      "related_skills": [
+        "cangjie-m116-paradigm-positioning",
+        "cangjie-m116-practical-inquiry-model",
+        "cangjie-m116-curriculum-content-orientations",
+        "cangjie-m165-curriculum-genealogy"
+      ],
+      "blob_sha": "3b714e34041a8fd307d3b550dd67e29fa97d3384"
+    },
+    {
+      "id": "cangjie-m116-curriculum-theory-construction",
+      "related_skills": [
+        "cangjie-m116-paradigm-positioning",
+        "cangjie-m116-curriculum-issues-analysis",
+        "cangjie-m116-course-analysis-five-step"
+      ],
+      "blob_sha": "bed4e169732b3757751c6f7d8038a4e58845c593"
+    },
+    {
+      "id": "cangjie-m116-curriculum-issues-analysis",
+      "related_skills": [
+        "cangjie-m116-curriculum-theory-construction",
+        "cangjie-m116-curriculum-futures-inquiry",
+        "cangjie-m116-course-analysis-five-step"
+      ],
+      "blob_sha": "c8c34c4702ee5b12b8196a9e78c51e159e468b1a"
+    }
+  ],
+  "audit_flags": [
+    "M116 practical-inquiry-model links to M175/M179/M182; verify these are genuine methodological compositions or conceptual comparisons, not generic topical proximity.",
+    "M116 process-inquiry-model links to M139 inquiry-loop; confirm direction and avoid collapsing a book-specific model into a generic workflow."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
