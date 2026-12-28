@@ -1,0 +1,94 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 466,
+    "end": 472,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m124-aesthetic-dual-role-guard",
+      "related_skills": [
+        "cangjie-m124-know-feel-will-diagnosis",
+        "cangjie-m124-five-step-purpose-design",
+        "cangjie-m124-mindful-guard",
+        "cangjie-m126-capability-first-design",
+        "cangjie-m126-narrative-imagination",
+        "cangjie-m79-care-education-four"
+      ],
+      "blob_sha": "1bd7b000f47f106990fd731c81d89adc5fd5986f"
+    },
+    {
+      "id": "cangjie-m124-complete-person-audit",
+      "related_skills": [
+        "cangjie-m124-development-harmony-balance",
+        "cangjie-m124-know-feel-will-diagnosis",
+        "cangjie-m124-five-step-purpose-design",
+        "cangjie-m126-three-capabilities-audit",
+        "cangjie-m126-capability-first-design",
+        "cangjie-m79-care-education-four",
+        "cangjie-m142-school-community"
+      ],
+      "blob_sha": "018e33df0d4950d4b0a2b2af7f868275967f4177"
+    },
+    {
+      "id": "cangjie-m124-development-harmony-balance",
+      "related_skills": [
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m124-five-step-purpose-design",
+        "cangjie-m124-know-feel-will-diagnosis"
+      ],
+      "blob_sha": "7a5124a5ea3241fd469b89874f4e2b3996854f49"
+    },
+    {
+      "id": "cangjie-m124-five-step-purpose-design",
+      "related_skills": [
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m124-know-feel-will-diagnosis",
+        "cangjie-m124-aesthetic-dual-role-guard"
+      ],
+      "blob_sha": "251cb5000c18ed72c118563936ac6230a956a5c9"
+    },
+    {
+      "id": "cangjie-m124-framework-transplant-audit",
+      "related_skills": [
+        "cangjie-m124-know-feel-will-diagnosis",
+        "cangjie-m124-development-harmony-balance",
+        "cangjie-m124-five-step-purpose-design"
+      ],
+      "blob_sha": "c49d7dbd8f1cf07b95583038516df2e79199a932"
+    },
+    {
+      "id": "cangjie-m124-know-feel-will-diagnosis",
+      "related_skills": [
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m124-aesthetic-dual-role-guard",
+        "cangjie-m124-framework-transplant-audit"
+      ],
+      "blob_sha": "62c438f70d1cc331fb6c46d06fbc1e18d76d5014"
+    },
+    {
+      "id": "cangjie-m124-mindful-guard",
+      "related_skills": [
+        "cangjie-m124-aesthetic-dual-role-guard",
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m124-five-step-purpose-design"
+      ],
+      "blob_sha": "ab2c269575cfcb8b49324168a1d1b791594d4ac3"
+    }
+  ],
+  "audit_flags": [
+    "M124 complete-person-audit links to M126/M79/M142; check whether these are valid extensions or over-broad whole-person associations.",
+    "M124 framework-transplant-audit should be checked for a unique boundary so it does not trigger alongside every framework-application skill.",
+    "M124 aesthetic-dual-role-guard cross-links to M126 capability-first-design/narrative-imagination and M79 care-education; verify exact conceptual role."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
