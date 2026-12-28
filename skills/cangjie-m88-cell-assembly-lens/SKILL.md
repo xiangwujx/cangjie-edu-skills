@@ -3,7 +3,8 @@ name: cangjie-m88-cell-assembly-lens
 description: |
   当你想理解一个概念/记忆/知识为何是"分布式、网络化"而非存在一个单点，或要设计能形成稳固表征的重复经验时使用。语言信号：「记忆到底存在哪里」「概念是不是一张网」「为什么找不到单一位置」「分布式表征」。适用于概念建模、知识图谱、记忆研究理解、学习系统设计；不适用于需要精确定位单点故障的简单排查场景。英文触发：cell assembly / distributed representation / engram / distributed memory.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_chapter: 引言纲要「细胞集合」；2.2「核心立论2」；3.1「细胞集合模型」；6.1「论点2」；7.3「拉什利之争」
+source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
+source_chapter: 引言纲要「细胞集合」；2.2「核心立论2」；3.1「细胞集合模型」；6.1「论点2」；7.3「拉什利之争」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
 tags: [cell-assembly, distributed, representation, memory, network]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-bridging-construction, cangjie-m88-falsifiability-audit]
 ---
