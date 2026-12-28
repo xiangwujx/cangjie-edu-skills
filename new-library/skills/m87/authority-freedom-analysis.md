@@ -4,6 +4,7 @@ source_book: Karl Jaspers, Die Idee der Universität (1923)
 source_chapter: Erziehung (Bildung), Meistererziehung and Sokratische Erziehung
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Jaspers指出，大师式教育中的学生可能因依附教师人格而逃避�
 
 ## 验收
 1923年《Die Idee der Universität》原文直接支持大师式/苏格拉底式教育和权威—自由关系；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分专业/精神权威、制度权力、强制和个人崇拜。
+- [ ] 保留Jaspers对尊重与权威的正面作用，不将其观点简化为取消一切权威。
+- [ ] 判断权威是否支持学生独立判断和承担责任。
