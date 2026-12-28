@@ -3,8 +3,8 @@ name: cangjie-m77-learning-type-diagnostic
 description: |
   当你设计教学/培训却不确定该用重复、联系旧知、制造冲突还是批判反思，或发现"方法对了却目标没达成"时使用。语言信号：「背了就忘」「理解了不会用」「怎么让他改掉旧想法」「成人培训要深到哪」。适用于课程目标分层、纠正性教学、成人教育、自学策略选择；不适用于目标本身尚不明确的场合。英文触发：four types of learning / cumulative assimilation accommodation transformative / learning type match / depth of learning.
 source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第4章「学习的不同类型」；4.2「学习分类四类型（Four Types of Learning）」；7.1论点五；第六节「全视角学习设计九步闭环·第一步定义目标」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary target: Knud Illeris, Danish *Læring*, second revised edition, Roskilde Universitetsforlag, 2006, 297 pages, ISBN 978-87-7867-335-0; first Danish edition 1999. Formal English translation: *How We Learn: Learning and Non-learning in School and Beyond*, translated by Margaret Malone, Routledge, 2007 first English edition; revised English second edition, Routledge, 2017, ISBN 978-1-138-68981-7. Source coverage limit: continuous Danish 1999/2006 text and English 2007 text were not read; 2017 English preview provides the preface, contents, Chapter 1 complete and part of Chapter 2 only. The chapter numbers below follow the 2017 English second-edition table of contents, not verified Danish original chapter numbering.
+source_chapter: 第4章「学习的不同类型」；4.2「学习分类四类型（Four Types of Learning）」；7.1论点五；第六节「全视角学习设计九步闭环·第一步定义目标」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；上述章号依据2017年英文第二版目录，非已核验的丹麦语原著章号；解析文件内部编号继续视为内部锚点。
 tags: [learning-types, accommodation, transformative, objective-design, diagnosis]
 related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-kolb-cycle-check, cangjie-m77-nine-step-design-loop, cangjie-m77-nonlearning-detective]
 ---
