@@ -2,9 +2,9 @@
 name: cangjie-m163-dual-reference
 description: |
   当你拿到一个分数/绩效数值，想知道它"跟别人比怎样"与"跟目标比怎样"、或纠结该用排名还是达标来解释结果时使用。语言信号：「这个分数算好还是差」「排名和达标有什么区别」「常模参照标准参照」「怎么给学生反馈成绩」。适用于成绩反馈、绩效分析、达标考核、选拔决策；不适用于两套结论冲突时无需裁决的场合。英文触发：norm-referenced vs criterion-referenced / percentile / standard score / mastery cutoff.
-source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
-source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
-source_chapter: 第二节 总纲与学术坐标（核心立论其五）；第三节 F6解释框架；第四节 核心概念（常模／标准参照）；第五节 五步流程；第六节 金句6；Gronlund 1973标准参照专著
+source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
+source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
+source_chapter: 全书关于norm-referenced tests与criterion-referenced tests的测验解释和教学决策内容；具体章节编号/页码待完整目录与正文核验。标准参照测验术语史还需参照Glaser等先行文献。
 tags: [norm-referenced, criterion-referenced, score-interpretation, mastery, percentile]
 related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, cangjie-m163-behavioral-objective]
 ---
@@ -41,13 +41,13 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, 
 - **问题**：一个分数在常模参照与标准参照下分别意味着什么？
 - **方法论的使用**：对同一分数分别作常模解释（如百分等级）与标准解释（如是否达掌握切线），比较两种解释导向的教学决策差异。
 - **结论**：分数含义取决于参照系，脱离参照系谈分数无意义。
-- **结果**：成为第五节"真问题一"的验证方法。
+- **结果**：作为本Skill内部案例，演示同一分数如何因参照框架不同而产生不同解释。
 
 ### 案例 2：给家长的两个参照系（第八节 实操方法论）
 - **问题**：家长问孩子成绩，如何问才有用？
 - **方法论的使用**：改问两个参照系——"跟目标比差什么？跟同学比排哪里？"前者指向补缺，后者只在必要时看。
 - **结论**：标准参照服务改进，常模参照服务必要的选择。
-- **结果**：把双轨解释变成家长可直接用的提问框架。
+- **结果**：形成供家长沟通时参考的提问框架；效果尚未经过实际使用评估。
 
 ---
 
@@ -124,8 +124,12 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, 
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
-- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
-- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
+- **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
+- **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
+- **目录核验范围**：Google Books可见第五版部分目录条目，包括“Preparing Instructional Objectives”（p.24）；另可确认全书讨论教学目标、课堂测验编制、测验选择、常模/标准参照解释、信度、效度与项目分析等主题。其余章节标题和页码未取得完整可靠目录，不臆造章节编号。
+- **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
+- **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
+- **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **审计日期**：2026-12-28
