@@ -3,6 +3,7 @@ name: cangjie-m124-development-harmony-balance
 description: |
   当你评估一个成长方案或人生安排，纠结该"把长处推到极致"还是"补齐短板求均衡"，或怀疑自己顾此失彼时使用。语言信号：「要不要专精」「全面发展还是术业专攻」「是不是太偏了」「成长期该侧重什么」。适用于成长规划、教育与培训方案评估、人生阶段取舍；不适用于单项竞技冲刺或明确需要扬长的场景。英文触发：development and harmony / depth vs balance / specialization vs well-rounded / 发达且调和。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 开头「完全之人物」定义句；第4节核心概念·发达且调和；第8节认知迁移·发达且调和之衡
 tags: [balance, development, specialization, growth-planning]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-five-step-purpose-design, cangjie-m124-know-feel-will-diagnosis]
