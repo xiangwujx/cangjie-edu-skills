@@ -6,7 +6,7 @@ source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part III “The Efficient Methods”中关于责任、独立性、后果与亲子合作的讨论；与Adlerian task separation存在理论关联。家庭版课题分离仪是本Skill迁移。
 tags: [task-separation, boundaries, autonomy, ownership, parenting]
-related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-parental-alliance, cangjie-m181-courage-model]
+related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-parental-alliance, cangjie-m181-courage-model, cangjie-m180-mind-your-own-business]
 ---
 
 # 课题分离仪（家庭版）：把"替他活"的主权逐级归还
@@ -119,6 +119,7 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control
 - composes-with: `cangjie-m181-indulgence-control-diagnosis`（先定诊再移交主权）
 - composes-with: `cangjie-m181-parental-alliance`（移交需夫妻口径一致）
 - composes-with: `cangjie-m181-courage-model`（移交后用道歉示范巩固）
+- related-to: `cangjie-m180-mind-your-own-business`（儿童之间的即时冲突介入边界，勿与成长责任移交混用）
 
 ## 审计信息
 
