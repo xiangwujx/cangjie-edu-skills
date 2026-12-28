@@ -4,7 +4,7 @@ description: |
   当你在"放手让孩子自由探索"和"严格训练基本功"之间摇摆、管太死扼杀创造力、放太松又流于浮浅时使用。语言信号：「该管还是该放」「一放就乱一管就死」「快乐教育还是严格训练」「怎么把握尺度」。适用于家庭教育、课堂管理、团队管理、自我管理、训练计划设计；不适用于需要明确规章的合规场景或一次性短期任务。英文触发：freedom and discipline / pacing autonomy / self-discipline / when to loosen / authority balance.
 source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
 source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Full-text witness: Free Press paperback, New York, 1967, vii + 165 pp.; it contains the same 10 essay titles but has different pagination, and its preface notes omissions in Chapter II. The 1929 first essay is also available as a transcription from a 1929 Macmillan scan, corrected against the 1917 printing. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
-source_chapter: Essay 3, “The Rhythmic Claims of Freedom and Discipline”（1929年版p.45起；1967年版p.29起）；Essay 2, “The Rhythm of Education”（1929年版p.24起；1967年版p.15起）为三阶段节奏背景。自由—纪律校准表为本Skill建构。
+source_chapter: Essay 3, “The Rhythmic Claims of Freedom and Discipline”（1929年版p.45起；1967年Free Press文本见p.29起）；Essay 2, “The Rhythm of Education”（1929年版p.24起；1967年版p.15起）为三阶段节奏背景。自由—纪律校准表为本Skill建构。
 tags: [freedom-discipline, pacing, autonomy, self-regulation, rhythm]
 related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cangjie-m167-style-audit]
 ---
