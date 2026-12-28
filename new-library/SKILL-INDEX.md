@@ -128,11 +128,6 @@
 旧版Skills中的3.1、3.2、3.5、4.2、4.7等标签是中文解析文档内部编号，不是原著章节号。尤其design-research-loop所称“本书专属六步闭环”必须作为本库综合重新标记，不归为Sawyer或Barab原著提出。
 
 
-## m62 — Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*（《婴幼儿的人际世界》）
-
-**当前状态：启动中。** 以英语原著为目标，先确认版本、出版社书目、章节结构和旧版候选Skill来源映射。旧版7项Skill只作为内部逻辑检查对象，不直接作为原著证据；不因当前不可读正文反复追查无结果入口。
-
-
 ## m62 — Daniel N. Stern, *The Interpersonal World of the Infant*（1985）
 
 原著语言：英语。Basic Books初版，1985，ISBN 9780465034031，x, 304页。2000年平装版新增作者导言，当前不将其视为已确认的全面修订第二版。
@@ -154,19 +149,9 @@
 原著语言：英语。目标文本为George Siemens于2005年发表的原始论文，而非后续书籍、课程材料或中文二手解析。**当前状态：已验收。** 2005年期刊论文全文已读取；现有7项候选已标准化并验收。6项为论文概念/原则的本库操作化，1项为外部批判性扩展。全部具备R/I/A1/A2/E/B结构、产出、停止条件和来源边界。最终记录见sources/m63-final-acceptance-2026-12-27.md。
 
 
-## m64 — 井上哲次郎《教育与宗教的冲突》
-
-原著语言：日语。旧版目录记录作者井上哲次郎，原著候选题名为《教育と宗教の衝突》。**当前状态：启动中。** 先确认日文原著版本、正式出版记录和旧版7项Skill的来源映射；按用户指令以现有Skill内部逻辑自洽为验收标准，不因无结果入口反复追查。
-
-
 ## m64 — 井上哲次郎『教育ト宗教ノ衝突』（1893年增补第二版）
 
 原著语言：日语。NDL书目ID 000000459960，DOI 10.11501/814826，183页。**当前状态：已验收（内部逻辑自洽范围）。** 7项候选已标准化为批判性阅读工具，全部accepted；全部明确为分析者方法，不归为井上原著。日文连续正文未读取，覆盖限制保留。最终记录见sources/m64-final-acceptance-2026-12-27.md。
-
-## m65 — Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*（2025）
-
-出版社：Conjecture Institute。出版日期：2025-01-13。平装ISBN 9781544547978；eBook ISBN 9781544547985；210页。**当前状态：启动中。** 现有7项Skill正在按内部逻辑、概念边界、输入输出和交接关系复核。书中思想来源、作者观点与本库操作化必须区分；不把作者倡导的育儿立场直接当作已验证的普遍实证结论。
-
 
 ## m65 — Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*（2025）
 
