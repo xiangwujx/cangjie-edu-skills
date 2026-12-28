@@ -3,8 +3,8 @@ name: cangjie-m167-rhythm-three-stages
 description: |
   当你设计课程、学习新技能或推进项目，发现节奏死板、学生/自己要么过早被要求精确、要么迟迟不进入扎实训练时使用。语言信号：「先玩还是先练」「什么时候该放手」「学不进去是不是方法错了」「怎么安排进度节奏」。适用于课程设计、自学规划、技能训练、项目节奏安排；不适用于一次性告知答案的紧急任务，也不适用于纯流程执行。英文触发：rhythm of education / romance precision generalization / stages of learning / learning rhythm / pacing.
 source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
-source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
-source_chapter: Essay 2, “The Rhythm of Education”（1929年英文版p.24起）；Essay 3, “The Rhythmic Claims of Freedom and Discipline”（p.45）补充自由与纪律关系。浪漫、精确、综合阶段为Whitehead原著论述；诊断量表与项目节奏迁移为本Skill建构。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Full-text witness: Free Press paperback, New York, 1967, vii + 165 pp.; it contains the same 10 essay titles but has different pagination, and its preface notes omissions in Chapter II. The 1929 first essay is also available as a transcription from a 1929 Macmillan scan, corrected against the 1917 printing. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 2, “The Rhythm of Education”（1929年版p.24起；1967年版p.15起）；Essay 3, “The Rhythmic Claims of Freedom and Discipline”（1929年版p.45起；1967年版p.29起）补充自由与纪律关系。浪漫、精确、综合阶段为Whitehead原著论述；诊断量表与项目节奏迁移为本Skill建构。
 tags: [rhythm, romance-precision-generalization, curriculum, pacing, spiral]
 related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert-ideas-audit, cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep]
 ---
