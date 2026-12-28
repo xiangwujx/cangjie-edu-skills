@@ -4,7 +4,7 @@ description: |
   当你想读懂一所学校、一个组织或一套日常安排"没写进规则却在教什么"——作息、排队、评分、表扬、等待方式在悄悄教哪些规则时使用。语言信号：「学校到底在教什么」「规则没写但人人都懂」「孩子怎么变得守时顺从」「那些没写出来的规矩」。适用于课堂/班级文化诊断、组织文化审查、育儿与培训环境设计；不适用于只看显性的课程文本或规章制度条文本身，也不把一切常规都读成压迫。英文触发：hidden curriculum / unintended learning / school culture / implicit rules。
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
-source_chapter: 第5章“Hidden Curriculum and the Nature of Conflict”；隐性课程的早期经典讨论另参照Jackson 1968 *Life in Classrooms*。日常规则解码链为本Skill建构。
+source_chapter: 第5章“The Hidden Curriculum and the Nature of Conflict”（1990年第二版，pp. 82–104）；隐性课程的早期经典讨论另参照Jackson 1968 *Life in Classrooms*。日常规则解码链为本Skill建构。
 tags: [hidden-curriculum, implicit-rules, school-culture, routine, socialization]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-audit, cangjie-m165-crack-resistance, cangjie-m165-curriculum-genealogy]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-au
 
 ## I — 方法论骨架 (Interpretation)
 
-隐性课程解码把"学校在教什么"从课表扩到作息与评价。它的核心命题是：最有效的教导常常不在课表上——守时、竞争、顺从、延迟满足这些规则，是通过排队、举手、评分、表扬、等待这些日常动作被教会的，而非通过讲授。它对抗的是"只看课表和校规就以为看清了教育"的错觉。
+隐性课程解码把"学校在教什么"从课表扩到作息与评价。它的核心命题是：学校的社会化影响不只来自正式课表，也可能来自排队、举手、评分、表扬、等待等重复日常安排；这些安排可能传递守时、竞争、顺从或延迟满足等规范，具体含义须由情境证据支持。它对抗的是"只看课表和校规就以为看清了教育"的错觉。
 
 它的操作机制是"把日常动作翻译成它暗含的规则"：观察到一种重复的日常安排，就追问"这套安排训练学生什么品性、奖励什么行为、惩罚什么偏离"。在命题网络里，日常链是"作息→评级→分轨→标签→自我认同"，隐性课程是这条链的起点；当某些制度安排被反复实践并被视为理所当然时，它们可能参与维持霸权；但日常惯例不必然都服务于同一权力结构，须分析其具体作用。
 
@@ -72,8 +72,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-au
 
 ## E — 可执行步骤 (Execution)
 
-1. **列日常动作**：记录一个环境里重复出现的安排——作息、排队、评分、表扬、等待、举手、分班。
-   - 完成标准：得到一份可观察的动作清单，至少 5 项。
+1. **列日常动作**：记录与研究问题相关、反复出现的安排——作息、排队、评分、表扬、等待、举手、分班。
+   - 完成标准：清单中的每项均可观察或由可靠记录支持，不设固定数量。
 2. **逐项译规则**：对每个动作问"它训练什么品性、奖励什么、惩罚什么偏离"。
    - 完成标准：每项动作对应一条被教会的隐性规则。
 3. **连成日常链**：把规则串成"作息→评级→分轨→标签→认同"的链条，看是否指向自我认同。
