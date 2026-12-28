@@ -2,8 +2,10 @@
 name: ericsson-plateau-diagnosis-and-retraining
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson (2006), The Influence of Experience and Deliberate Practice...
+source_chapters: "2016 Peak, chapters 5–6 (TOC-level anchors only); primary support: Ericsson (2006), The Influence of Experience and Deliberate Practice"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Ericsson比较日常技能的自动化轨迹与专家表现的持续改进轨迹
 
 ## 验收
 Ericsson 2006年章节全文支持自动化、平台期和通过挑战性任务持续改进的机制；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 先确认表现停滞是否稳定，并排除测量和任务变化。
+- [ ] 定位具体瓶颈，再设计有反馈的再训练任务。
+- [ ] 不把平台期解释为绝对能力上限，也不保证所有平台都能突破。
