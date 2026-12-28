@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 9, Technology to Support Learning
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第9章直接支持技术作为学习支持工具、而非自动有效的独立因素；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 先明确学习目标和活动，再判断技术功能是否匹配。
+- [ ] 检查技术是否支持表征、反馈、协作、反思或修订等具体学习活动。
+- [ ] 不把使用技术本身当作学习效果，也不忽略教师和共同体条件。
