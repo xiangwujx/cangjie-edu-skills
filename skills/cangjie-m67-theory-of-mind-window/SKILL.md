@@ -3,7 +3,8 @@ name: cangjie-m67-theory-of-mind-window
 description: |
   当你想探测一个人（儿童/学习者/用户）是否真正理解"别人会持有与自己不同的、甚至错误的信念"，并据此判断其社会认知发展阶段时使用。语言信号：「他能不能想到别人不知道」「换个角度会不会」「测一下他懂不懂别人想法」「错误信念任务」。适用于心智理论评估、社会认知诊断、共情/视角转换教学设计；不适用于纯认知能力测评或没有"他人心理状态"参与的任务。英文触发：false belief task / Sally-Anne / theory of mind assessment / perspective taking / four-year-old change.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 2.2核心立论第3条；4.2问题—分析—解决；3.1四岁革命模型；1.2时代症候（思想线）；6.2核心概念谱系（解析文件内部锚点，非原著正式章节）
+source_edition: Henry M. Wellman, *Making Minds: How Theory of Mind Develops*, Oxford University Press, 2014, ISBN 978-0-19-933491-9 (print), 978-0-19-020747-2 (online), DOI 10.1093/acprof:oso/9780199334919.001.0001. Source coverage limit: official book record, complete table of contents and selected chapter abstracts were checked; continuous 2014 book text was not read.
+source_chapter: 候选原著主题：第2章学前儿童belief-desire理解、第5章发展进程、第8—9章婴儿行动与起源发展（仅据官方目录，正文未读）。原字段中的2.2、4.2、3.1、1.2、6.2均为解析文件内部锚点；不得把发展趋势写成不可逆关键期或严格月龄阈值。
 tags: [false-belief, theory-of-mind, assessment, perspective-taking, developmental-window]
 related_skills: [cangjie-m67-level-ladder, cangjie-m67-five-task-scale, cangjie-m67-concept-vs-performance]
 ---
