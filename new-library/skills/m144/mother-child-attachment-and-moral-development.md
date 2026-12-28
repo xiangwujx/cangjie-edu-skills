@@ -7,6 +7,7 @@ source_limitations:
 status: accepted
 acceptance_scope: full_text_claim_check_and_internal_logic
 source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
+related_skills: [cangjie-m112-parent-self-modification, cangjie-m128-parenthood-as-growth-opportunity, cangjie-m127-family-school-child-support]
 name: cangjie-m144-mother-child-attachment-and-moral-development
 description: Analyse how early trust and affection support later moral understanding and independent responsibility.
 source_chapters:
