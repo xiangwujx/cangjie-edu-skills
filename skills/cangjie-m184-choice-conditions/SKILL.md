@@ -6,7 +6,7 @@ source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Pers
 source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
 source_chapter: 主要外部来源为Schunk & Zimmerman 1994关于自我调节学习与社会能力的论述；第二版第4章“Social Cognitive Theory and Self-Regulated Learning”提供社会认知背景。四项任务选择权不能误标为本书第5章或全书共识。
 tags: [choice, autonomy, task-conditions, participation, motivation]
-related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-model, cangjie-m184-theory-comparison-matrix, cangjie-m184-volition-control]
+related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-model, cangjie-m184-theory-comparison-matrix, cangjie-m184-volition-control, cangjie-m123-autonomy-support-five, cangjie-m123-three-needs-audit, cangjie-m154-motivation-three-plug]
 ---
 
 # 四个任务条件：按不出主动性，只能让出选择权
