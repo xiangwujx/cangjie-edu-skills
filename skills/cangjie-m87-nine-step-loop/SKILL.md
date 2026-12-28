@@ -1,11 +1,11 @@
 ---
 name: cangjie-m87-nine-step-loop
 description: |
-  当你想对一节课/一次教学设计做完整自检与改造，从诊断到复盘走一遍闭环时使用。语言信号：「怎么系统地改造一节课」「教学设计自检清单」「从备课到复盘的流程」「这算不算真的教育」。适用于教学设计、公开课打磨、研学设计、培训机构教研；不适用于单点的快速判断（那时用具体子skill）或纯知识传递任务。英文触发：nine-step teaching loop / instructional self-audit / lesson design cycle / Socratic lesson redesign.
+  当你要依据雅斯贝尔斯的教育哲学审查一场教学活动是否真正发生了精神相遇、主体唤醒和权威让渡，而不只是完成知识传递或流程训练时使用。它是教育本质与师生关系的哲学自检，不是通用课程开发流程；若任务是认知发展教学设计，使用 M103；若是把常规课改造成思维课，使用 M166。英文触发：Jaspers education self-audit / existential encounter / educational awakening.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
 source_chapter: 六「解决问题逻辑·灵魂唤醒九步闭环」；9.2「从书本到方法论的迁移路径」；六.九步闭环实操案例
 tags: [workflow, self-audit, lesson-design, reflection, loop]
-related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cangjie-m87-maieutic-questioning, cangjie-m87-soul-signal-watch]
+related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cangjie-m87-maieutic-questioning, cangjie-m87-soul-signal-watch, cangjie-m103-nine-step-loop, cangjie-m166-nine-step-loop]
 ---
 
 # 灵魂唤醒九步闭环：从判型到相遇复盘的全流程自检
@@ -50,25 +50,21 @@ related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cang
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 要完整设计或打磨一节课/一场培训，想要端到端流程。
-2. 教研活动中做教学反思，需要结构化框架。
-3. 公开课打磨，想系统改造而非零敲碎打。
-4. 想自查"我这堂课到底算不算教育"。
-5. 设计研学或工作坊，想确保"相遇"真正发生。
+1. 你想判断一节课是否真正发生了师生相遇、精神唤醒和主体成长。
+2. 课堂内容完整、讲解精彩，却怀疑学生只是在接受知识或崇拜教师。
+3. 你需要从教育类型、真问题、精神助产、权威让渡和界限等维度反思教育是否发生。
 
 ### 语言信号（出现这些就应激活）
 
-- 「怎么系统地改造一节课 / 教学设计自检清单」
-- 「从备课到复盘的流程 / 全流程」
-- 「这算不算真的教育 / 九步闭环」
-- 英文：nine-step teaching loop / instructional self-audit / lesson design cycle
+- 「这算不算真正的教育 / 学生有没有发生精神成长」
+- 「课堂只是讲完了知识吗 / 教师是否垄断权威」
+- 「雅斯贝尔斯的教育思想如何审查课堂」
+- 英文：Jaspers education self-audit / existential encounter / educational awakening
 
 ### 与相邻 skill 的区分
 
-- 与各子 skill（如 `cangjie-m87-type-diagnosis`、`cangjie-m87-maieutic-questioning`）的区别：子 skill 解决单点，本 skill 负责串联成完整闭环。
-- 与 `cangjie-m87-bildung-soaking` 的区别：本闭环面向单次教学设计，陶冶浸润面向跨学期的长期养成。
-
----
+- 与M103不同：M87审查教育是否发生精神相遇；M103设计并检验认知发展教学过程。
+- 与M166不同：M87是教育哲学自检；M166是把课程内容改造成思维学习机会的教学工程流程。
 
 ## E — 可执行步骤 (Execution)
 
