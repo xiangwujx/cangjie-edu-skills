@@ -5,7 +5,7 @@ description: |
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
 source_chapter: 1.2「核心立论」；第6章「STEP 1 锚定诊断」；4.2「认知结构三变量」；9.4「个人三性年度审计」
 tags: [diagnosis, prior-knowledge, schema, readiness, three-properties]
-related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop]
+related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop, cangjie-m60-preconception-diagnosis, cangjie-m95-prior-conception-probe, cangjie-m98-prior-conception-diagnosis]
 ---
 
 # 锚定诊断：先测量海岸，再决定扬帆
