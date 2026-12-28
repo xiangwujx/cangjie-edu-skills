@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: chapter_summary_plus_operational_extension
 source_book_role: edited_handbook_chapter_text_unavailable
 tags: [design-based-research, iterative-design, learning-environments, theory-building]
-related_skills: [cangjie-m104-design-based-implementation-research, cangjie-m104-participatory-design, cangjie-m104-learning-evidence-inference-audit]
+related_skills: [cangjie-m104-design-based-implementation-research, cangjie-m104-participatory-design, cangjie-m104-learning-evidence-inference-audit, cangjie-m138-instructional-effect-experiment, cangjie-m136-evidence-informed-teaching]
 ---
 
 # 设计型研究（DBR）：在真实情境中迭代并生成理论
