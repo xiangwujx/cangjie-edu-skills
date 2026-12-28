@@ -9,6 +9,7 @@ internal_review: passed
 claim_status: [textual_synthesis, operationalization]
 source_book_role: target_book_context_only_continuous_text_unavailable
 source_chapters: "No chapter-level anchor verified; 1998 book publisher summary and catalogue only"
+related_skills: [bruner-productive-question-design, cangjie-m139-recitation-as-inquiry, cangjie-m119-essential-question-design, cangjie-m111-childlike-inquiry-posture]
 ---
 
 # 质疑文化建设
