@@ -4,6 +4,7 @@ description: |
   当教学或训练后出现进步，需要判断获得是否稳定、是否伴随发展偏离、是否能成为后续自主建构的起点时使用。适用于训练效果审查和长期学习评价。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Jean Piaget's original French preface, pp.9–11
+source_chapters: "Original French preface, pp.9–11 (front matter; not a numbered chapter)"
 source_coverage: original_french_preface_full_text
 status: accepted
 internal_review: passed
