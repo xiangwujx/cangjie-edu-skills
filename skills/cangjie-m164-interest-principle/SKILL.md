@@ -2,14 +2,14 @@
 name: cangjie-m164-interest-principle
 description: |
   当你设计教学或学习活动时，想用兴趣而非强制来驱动学习、处理"学生不愿学/一学就痛苦"的问题时使用。语言信号：「怎么让学生愿意学」「一上课就走神」「强制背诵有用吗」「兴趣是最好的老师」。适用于课堂教学设计、自学动力设计、培训 engagement、反填鸭教学；不适用于必须经历的枯燥基础训练阶段。英文触发：interest principle / pleasure and pain / intrinsic motivation / anti-rote learning.
-source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
-source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第二篇「Intellectual Education」：顺应心智自然发展、兴趣、由具体到抽象与主动学习的讨论。兴趣检查表为本Skill的现代操作化。
+source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
+source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
+source_chapter: 第二篇“Intellectual Education”，关于心智发展、学习兴趣、愉悦与主动活动的论述。兴趣框架与课程设计流程为本Skill操作化。
 tags: [interest, motivation, pleasure, engagement, anti-rote]
 related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, cangjie-m164-activity-hierarchy]
 ---
 
-# 兴趣原则：以快乐为燃料，反对填鸭强制
+# 兴趣原则：让学习活动尽可能激发主动投入
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -41,7 +41,7 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 - **问题**：传统学校靠背诵与惩罚维持学习，效果如何？
 - **方法论的使用**：以快乐—痛苦为心理基础，主张让兴趣成为学习燃料，反对把学习变成强制苦役。
 - **结论**：强制维持的学习难以持久，兴趣驱动的学习顺应心智自然。
-- **结果**：成为第二篇《智育》与"自然教育"谱系的核心主张。
+- **结果**：呈现Spencer关于兴趣与心智活动的教育主张；“自然教育谱系”是后续思想史比较，不等同于原著自我定位。
 
 ### 案例 2：本Skill构造的兴趣检查框架（非原著正式模型）
 - **问题**：如何定位兴趣原则在教育思想史中的位置？
@@ -123,8 +123,12 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
-- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
-- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 原著书目信息、四篇文章构成与目录核对通过；具体论点与案例仅部分核对。已核对1861年伦敦汇编本书目（Williams and Norgate，vi + 190页）及四篇文章的原始发表出处。须注意四篇文章的写作/发表时间并非按书中排列顺序：智育篇早于其他篇章，发表于1854年；其余分别发表于1858—1859年。V2 未独立测试（尚无现代课程实施、学习结果与反馈数据）；V3 未系统检验（尚未完成阶层、性别、帝国/殖民语境及现代科学教育反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*. London: Williams and Norgate, 1861, vi + 190 pp. 另有1861年纽约版及其他发行记录；本轮以伦敦汇编本及其原序为主要书目依据。
+- **四篇原始文章**：①“What Knowledge is of Most Worth?”，*Westminster Review*, July 1859；②“Intellectual Education”，*North British Review*, May 1854；③“Moral Education”，*British Quarterly Review*, April 1858；④“Physical Education”，*British Quarterly Review*, April 1859。斯宾塞在原序中明确说明四篇最初分别发表，汇编时作了文字修订，并对智育篇作重要增补。
+- **中文译本**：①《教育论》，胡毅、王承绪译，人民教育出版社，1962年全译本；②《教育论：智育、德育和体育》，王占魁译，中国轻工业出版社，2016年，ISBN 9787518412365。另有1880年代以来的早期节译，不能与全译本混同。
+- **正式结构**：四篇依次为“What Knowledge is of Most Worth?”、“Intellectual Education”、“Moral Education”、“Physical Education”。后来的 *Essays on Education and Kindred Subjects* 另收若干教育以外的文章，不能把其第二部分误算为本书四篇教育论述的一部分。
+- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；活动等级表的现代量化、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
+- **文本核验限制**：Wellcome Collection与Project Gutenberg/Online Library of Liberty提供可访问的原著数字文本及原序/目录；本轮核对了书目、四篇来源、目录和部分段落，但未逐页审计全部文本。中文引文页码与英文原著页码不对应。
+- **书目核对来源**：Wellcome Collection 1861年版本记录；National Library of Ireland目录；Project Gutenberg原序与目录；人民教育出版社译本史料；中国轻工业出版社2016年译本馆藏记录。
+- **审计日期**：2026-12-28
