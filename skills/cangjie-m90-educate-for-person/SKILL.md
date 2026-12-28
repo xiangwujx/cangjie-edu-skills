@@ -3,8 +3,8 @@ name: cangjie-m90-educate-for-person
 description: |
   当你设计课程或教育方案，想校准"这到底是为人，还是为考试/为国家/为劳动力市场"时使用。语言信号：「教育是为了人还是为了分数」「这课程对人有什么用」「别把孩子当工具」「全人教育怎么落地」。适用于课程设计校准、教育目的反思、人文教育论证、审视教育的异化；不适用于纯技能训练或目标明确的中性培训。英文触发：educate for the person / cult of man / humanistic education / whole person / education for what.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节「总纲」核心立论③；第3节「全书思维框架」F3 文艺复兴框架；第8节「认知迁移体系」实操方法论④；第4节关键概念「人的崇拜」（解析文件内部锚点，非原著正式章节）
+source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
+source_chapter:原著正式章节锚点：第二部分Chapter XII “L'enseignement de l'homme”与Chapter XIII “L'enseignement de la nature”。两类教学相互补充、相互渗透；不能把“人的教学”简化为反科学立场。旧解析文件第2/3/4/8节均为内部锚点。
 tags: [humanism, curriculum-design, whole-person, purpose, cult-of-man]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-discipline-vs-whole, cangjie-m90-five-step-genealogy, cangjie-m90-school-as-social-organ]
 ---
