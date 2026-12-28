@@ -6,7 +6,7 @@ source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
 source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于“独立思考与主体经验”及社区大学的相关论述。主体经验思考模型为本Skill的归纳。
 tags: [subject-experience, independent-thinking, authorship, general-education, knowledge]
-related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-experience-ladder-triangle, cangjie-m182-public-discourse-gate]
+related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-experience-ladder-triangle, cangjie-m182-public-discourse-gate, cangjie-m111-writing-as-thinking]
 ---
 
 # 主体经验与独立思考：没有自己的经验可思，"思考"只是搬运
@@ -67,6 +67,7 @@ related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-experience-ladder-t
 - 与 `cangjie-m182-knowledge-triage` 的区别：分诊器决定知识该套装传递还是经验重建，本 skill 检验重建是否真在主体身上发生。
 - 与 `cangjie-m182-experience-ladder-triangle` 的区别：三角管认知次序（经验→抽象→想象），本 skill 管经验的归属（是不是"我的"）。
 - 与 `cangjie-m182-public-discourse-gate` 的区别：论述守门律开异议通道，本 skill 要求发言者有自己的经验根基，否则论述也是搬运。
+- 跨书路由：若已经有具体观察、操作或试错经验，但需要通过成文暴露逻辑缝隙、修订模糊理解，转M111写作即思考；若表达缺乏主体经验来源，应先补经验与知识条件，本Skill不以写得流畅作为主体思考的证据。
 
 ---
 
@@ -120,6 +121,7 @@ related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-experience-ladder-t
 - composes-with: `cangjie-m182-knowledge-triage`（分诊后检验重建是否发生）
 - composes-with: `cangjie-m182-experience-ladder-triangle`（确保抽象由学生自己的经验结晶）
 - composes-with: `cangjie-m182-public-discourse-gate`（论述质量依赖主体的经验与抽象能力）
+- composes-with: `cangjie-m111-writing-as-thinking`（经验具备后用写作外化和检验表达）
 
 ## 审计信息
 
