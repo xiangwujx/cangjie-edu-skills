@@ -3,6 +3,7 @@ name: cangjie-m69-hidden-curriculum-decode
 description: |
   当你要审计学校化制度如何把学分、课时、证书和年级进阶包装成能力、学习与成长，并识别“只有学校能教育人”的制度信念时使用。重点是伊利奇对学校制度和教育商品化的批判；若要观察排队、评分、表扬等日常惯例传递了什么规范，使用 M165。英文触发：schooling institutional myth / credential versus competence / process versus learning confusion.
 source_book: 《去学校化社会》 伊万·伊利奇
+source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第二章「学校现象学」；第三节「M1三重混淆模型」；表6-1「隐性课程／三重混淆」；表6-2 判断J3、J4、J5（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [hidden-curriculum, three-confusions, credential, curriculum-audit, diagnosis]
 related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-learning-web-design, cangjie-m165-hidden-curriculum-decode]
@@ -112,6 +113,7 @@ related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopol
 - contrasts-with: `cangjie-m69-radical-monopoly-test`（解码查"教了什么"，垄断测试查"替代是否被排除"）
 - composes-with: `cangjie-m69-learning-web-design`（诊断出混淆后用四类网络重接资源）
 
+- contrasts-with: `cangjie-m165-hidden-curriculum-decode`（M69聚焦学校制度仪式的社会化作用；M165聚焦日常惯例的事实—解释—替代解释编码）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第二章、第三节M1、表6-1、表6-2 J3/J4/J5、表3-2多处佐证）／V2 ✓（可外推到企业培训评估、组织文化诊断、证书制度反思等书中未明说场景）／V3 ✓（"学校最重要的产品是被教育过的人""教过≠学会"为反直觉判断）
