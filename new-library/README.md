@@ -27,7 +27,7 @@
 - 已完成：m78 — Nel Noddings, *Starting at Home: Caring and Social Policy*（2002）。8项Skill内部逻辑验收完成；source_coverage为bibliographic_and_partial_toc，原著连续正文未读取。最终记录：sources/m78-final-acceptance-2026-12-27.md。
 - 已完成：m79 — Nel Noddings, *The Challenge to Care in Schools: An Alternative Approach to Education*（2005第二版）。4项新建Skill通过内部逻辑验收；直接正文覆盖第5章、第12章，其他章节限制保留。最终记录：sources/m79-final-acceptance-2026-12-27.md。
 - 已完成：m80 — 列夫·维果茨基《思维与语言》（1934年俄语原著）。7项核心Skill通过内部逻辑验收；第1–5章、第7章直接文本已读，第6章限制保留。最终记录：sources/m80-final-acceptance-2026-12-27.md。
-- 已完成：m81 — 列夫·维果茨基《教育心理学：简明教程》（1926年俄语原著）。旧版七项中4项降为共享工具，3项保留待原文核验；当前没有足够正文证据建立作者专属Skill。最终记录：sources/m81-stage-acceptance-2026-12-27.md。
+- 已完成：m81 — 列夫·维果茨基《教育心理学：简明教程》（1926年俄语初版）。已建立11项核心Skill并通过内部逻辑与职责交叉验收；原著正文依据为1991年俄文重印本的选段连续文本，尚未与1926年初版扫描件逐页校勘，source_coverage为bibliographic_and_partial_text。旧版四项元方法降为共享工具，stimulus-history-diagnosis重建，instruction-leads-development不接受为作者方法，teachability-design拆分。最终记录：sources/m81-stage-acceptance-2026-12-27.md。
 - 已完成：m82 — 列夫·维果茨基《社会中的心理》（*Mind in Society*, 1978编辑集本）。追溯俄文来源后建立6项Skill并通过内部逻辑验收；第1–4章1930年稿文本学争议已记录。最终记录：sources/m82-final-acceptance-2026-12-27.md。
 - 已完成：m83 — Gareth B. Matthews《幼童与哲学》（1980年英语原著）。2项新建Skill通过内部逻辑验收；原著全文未读取，来源限制保留。最终记录：sources/m83-final-acceptance-2026-12-27.md。
 - 已完成：m84 — Gareth B. Matthews《童年哲学》（1994年英语原著）。3项新建Skill通过内部逻辑验收；原著全文未读取，来源限制保留。最终记录：sources/m84-final-acceptance-2026-12-27.md。
