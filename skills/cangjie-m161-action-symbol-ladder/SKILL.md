@@ -4,7 +4,7 @@ description: |
   当你或对方"道理都懂就是不会"、面对抽象概念卡住、或要把抽象知识退回可操作层面重新上手时使用。语言信号：「道理都懂就是不会」「太抽象了理解不了」「退回从头做一遍」「怎么从具体到抽象」。适用于数学与逻辑教学、抽象概念讲解、职场带教、自学破解难题；不适用于对方已稳固掌握运算、需直接进行符号推演的场合。英文触发：action representation symbol / concrete to abstract / enactive iconic symbolic / concrete manipulatives / scaffold abstraction.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
-source_chapter: Part II, Chapter 2, “Education Principles and Psychological Data”，关于儿童心理发展、动作与认知结构的讨论。动作—表象—符号三表征模式来自Bruner，不是本书原著章节内容；本Skill作跨理论整合。
+source_chapter: Part I, Chapter 2, pp.55–59（figurative/operative aspects、动作与心理意象）；Part II, Chapter 1, p.205（主动发现与再发明）。Bruner的enactive—iconic—symbolic三表征模式不属于本书，是跨理论整合。
 tags: [abstraction-ladder, manipulatives, representation, symbol, scaffolding]
 related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-structure-diagnosis]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述（法文版页码9–195）；第二部分《新教学方法及其心理学基础》原文发表于1939年，后收入1969年法文版（页码197–264），并非1935年。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「第七步·符号提升（Abstract）：待运算结构稳固后，再引入语言与符号的概括，完成『动作—表象—符号』的上升。」【解析稿整理；原著页码待核】
 
