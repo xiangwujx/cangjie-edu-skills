@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 536,
+    "end": 542,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m133-two-pole-map",
+      "related_skills": [
+        "cangjie-m133-common-base-point",
+        "cangjie-m133-limited-courage",
+        "cangjie-m133-five-step-legitimacy-loop"
+      ],
+      "blob_sha": "52e559c2c9cbd46227fee4b133b78168e6053b2f"
+    },
+    {
+      "id": "cangjie-m134-evaluation-depth-audit",
+      "related_skills": [
+        "cangjie-m134-goal-focus-audit",
+        "cangjie-m134-talk-ratio-mirror",
+        "cangjie-m134-sameness-alert"
+      ],
+      "blob_sha": "33efa1eab9f7c452b0410e192944e8957aa7bbff"
+    },
+    {
+      "id": "cangjie-m134-goal-focus-audit",
+      "related_skills": [
+        "cangjie-m134-sameness-alert",
+        "cangjie-m134-evaluation-depth-audit",
+        "cangjie-m134-reform-root-audit"
+      ],
+      "blob_sha": "8fefbc7e6c9f43a85fbe63b9638aa22595265b37"
+    },
+    {
+      "id": "cangjie-m134-reform-root-audit",
+      "related_skills": [
+        "cangjie-m134-simultaneous-renewal",
+        "cangjie-m134-sameness-alert",
+        "cangjie-m134-goal-focus-audit",
+        "cangjie-m134-evaluation-depth-audit",
+        "cangjie-m68-transformative-intellectual",
+        "cangjie-m71-three-subsystems-lens",
+        "cangjie-m71-vision-leadership",
+        "cangjie-m151-four-foundations-inquiry"
+      ],
+      "blob_sha": "06df3abf47e77fa6012b4e671f3f933a0afc8068"
+    },
+    {
+      "id": "cangjie-m134-sameness-alert",
+      "related_skills": [
+        "cangjie-m134-reform-root-audit",
+        "cangjie-m134-goal-focus-audit",
+        "cangjie-m134-talk-ratio-mirror"
+      ],
+      "blob_sha": "6a267dd6132e6fa56770706ca85e9893bf3af45a"
+    },
+    {
+      "id": "cangjie-m134-simultaneous-renewal",
+      "related_skills": [
+        "cangjie-m134-reform-root-audit",
+        "cangjie-m134-sameness-alert",
+        "cangjie-m134-goal-focus-audit",
+        "cangjie-m68-transformative-intellectual",
+        "cangjie-m71-three-subsystems-lens",
+        "cangjie-m71-vision-leadership",
+        "cangjie-m72-collegial-fact-culture",
+        "cangjie-m142-school-community"
+      ],
+      "blob_sha": "a8eb41113dd8e655b3491beefd3d00ea21f6a110"
+    },
+    {
+      "id": "cangjie-m134-subject-integration-check",
+      "related_skills": [
+        "cangjie-m134-talk-ratio-mirror",
+        "cangjie-m134-goal-focus-audit",
+        "cangjie-m134-evaluation-depth-audit"
+      ],
+      "blob_sha": "b34730b1d8cb9326f853f9ff6779422f62c6a506"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
