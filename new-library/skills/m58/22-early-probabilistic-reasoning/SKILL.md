@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["3"]
 tags: [概率教育, 直觉理解, 数学启蒙, 随机现象, 游戏化学习, 概念形成]
 claim_status: [会议成员备忘录, 布鲁纳收录, 操作化扩展]
+related_skills: [bruner-foundational-logical-operations-pre-curriculum, cangjie-m111-mental-image-construction, cangjie-m127-life-problem-mathematics-inquiry, cangjie-m143-learning-through-play-and-practice]
 ---
 
 # R — Role
