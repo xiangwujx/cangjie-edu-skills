@@ -121,7 +121,7 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, c
 
 - composes-with: `cangjie-m177-anecdote-writing`（七问以轶事为审计材料）
 - contrasts-with: `cangjie-m177-pedagogical-tact`（当下决策 vs 事后复盘）
-- composes-with: `cangjie-m177-trust-audit`（信任是六面之上的总检验）
+- composes-with: `cangjie-m177-trust-audit`（信任审计聚焦托付责任，与七项作用复盘互补）
 - part-of: `cangjie-m177-kairos-timing`（时机是六面之外的第七个追问维度）
 
 ## 审计信息
