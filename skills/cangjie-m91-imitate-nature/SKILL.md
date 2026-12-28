@@ -3,8 +3,8 @@ name: cangjie-m91-imitate-nature
 description: |
   当你设计教学序列、培训节奏或成长路径，想判断"这个顺序是不是逆着规律、在催熟"时使用。语言信号：「这么教是不是太早了」「顺序对不对」「要不要拔苗助长」「学习有没有自然阶段」。适用于课程排序、儿童养育、技能训练编排、产品上手流程设计；不适用于把"自然"当作论证证据的场合，也不把自然类比当成科学证明。英文触发：follow nature / developmental sequence / readiness / learning order.
 source_book: 《大教学论》 夸美纽斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
-source_chapter: 第13章「教育适应自然」；第4章「F3 自然框架」；第8章「模型3 模仿自然」；第7章「纠偏：顺应自然≠自然主义教育」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Johannes Amos Comenius, *Didactica Magna, universale omnes omnia docendi artificium exhibens*, first publicly printed in 1657 in Amsterdam as Part I of *Opera didactica omnia*, printed by Christophorus Cunradus and Gabriel a Roy with support from Laurentius de Geer. The Latin text was formed/revised c.1633–1638; the earlier Czech *Didaktika* (c.1628–1632) is a conceptual predecessor, not a verbatim source text. Source coverage: CAMENA's 1657 scan and Latin transcription, title page, author's preface, complete 33-chapter contents and relevant passages in Chapters 1, 13–17, 21 and 26–32 were checked/read; the full 33 chapters were not read page by page. 1957 facsimile and 1986 *Opera Omnia* 15/I are comparison editions, not the first publication.
+source_chapter:原著正式章节锚点：Chapters 13–17，尤其Chapter 17“教学便利的基础”十项原则。Comenius的自然类比带有17世纪神学/目的论前提，不等同现代生物发展规律。旧解析文件第4章F3、模型3和纠偏步骤均为内部锚点。
 tags: [nature-analogy, sequence, readiness, imitation, design]
 related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-intuition-first, cangjie-m91-teach-less-learn-more, cangjie-m91-four-tier-system]
 ---
