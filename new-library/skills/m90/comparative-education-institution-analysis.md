@@ -4,6 +4,7 @@ source_book: Émile Durkheim, L'évolution pédagogique en France (course 1904-1
 source_chapters: Part II chs.5-7
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Durkheim比较耶稣会的密集书面练习、持续监督和竞争制度，与
 
 ## 验收
 1938年第二部分第V–VII章原文直接支持比较对象与关键差异；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 明确比较的历史时期与制度对象，并比较课程、教学、纪律、组织和社会接受度。
+- [ ] 同时记录制度共同点与差异，不用单一特征建立二元对立。
+- [ ] 不将Durkheim的历史比较直接改写成现代制度优劣排名。
