@@ -9,7 +9,7 @@ tags: [teacher-withdrawal, facilitation, silence, timing, questioning]
 related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain, cangjie-m175-p4c-nine-step-loop]
 ---
 
-# 教师退位：从主讲者转为探究促进者
+# 教师去中心化：探究促进者的介入节奏
 
 ## R — 原著依据 (Reading)
 
