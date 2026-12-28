@@ -6,7 +6,7 @@ source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Th
 source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
 source_chapter: 原文正式章节锚点：Section 5 “Networks, Small Worlds, Weak Ties”及Section 6 “Connectivism”。网络地图和连接识别流程是本库对节点、连接及网络结构概念的操作化。
 tags: [connectivism, network, node, knowledge-management, transfer]
-related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-pipeline-audit, cangjie-m63-weak-tie-bridge, cangjie-m63-connectivism-boundary-guard]
+related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-pipeline-audit, cangjie-m63-weak-tie-bridge, cangjie-m63-connectivism-boundary-guard, cangjie-m155-community-of-practice]
 ---
 
 # 网络透镜：把"学了多少"改写为"网能不能供上"

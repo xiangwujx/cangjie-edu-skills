@@ -6,7 +6,7 @@ source_book: 《教育与宗教的冲突》 井上哲次郎
 source_edition: 井上哲次郎『教育ト宗教ノ衝突』／『教育と宗教の衝突』，1893年4月增补第二版，敬業社等，183页。国立国会图书馆书目ID 000000459960，数字资料DOI 10.11501/814826。来源范围限制：当前确认NDL书目、版本和数字化记录，未读取183页连续日文正文；不得将中文解析文件内容写成原著已核验结论。
 source_chapter: 中文解析文件内部锚点：第二节论点C、第三节核心论点4、第四节模型三、第六节三。1893年日文原著正文未读取；自由内外边界审查是分析者工具，不归为井上原著方法。
 tags: [freedom, rights, bisection, conscience, policy-analysis]
-related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cangjie-m64-polemic-triage, cangjie-m64-institutional-echo]
+related_skills: [cangjie-m64-axiom-audit, cangjie-m64-binary-pressure-test, cangjie-m64-polemic-triage, cangjie-m64-institutional-echo, cangjie-m133-academic-freedom-boundary]
 ---
 
 # 自由两截化识别：内心归你，行为归我

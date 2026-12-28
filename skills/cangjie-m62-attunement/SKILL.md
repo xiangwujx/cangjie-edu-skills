@@ -6,7 +6,7 @@ source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
 source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
 source_chapter: 解析文件内部锚点：第二节“总纲与学术坐标”及第三节模型四、第四节动作二。1985年原著正式章节与正文内容尚未直接核验；不得将这些中文解析小节标题冒充原著章节。
 tags: [attunement, vitality-affect, empathy, cross-channel, form-over-content]
-related_skills: [cangjie-m62-four-selves-map, cangjie-m62-core-self-four-pillars, cangjie-m62-rig-interaction-format, cangjie-m62-recognition-conditions-audit]
+related_skills: [cangjie-m62-four-selves-map, cangjie-m62-core-self-four-pillars, cangjie-m62-rig-interaction-format, cangjie-m62-recognition-conditions-audit, cangjie-m80-language-mediation]
 ---
 
 # 调谐：对上那股劲，而不是复制内容

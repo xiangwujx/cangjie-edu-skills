@@ -6,7 +6,7 @@ source_book: 《主权儿童》 亚伦·斯图普尔
 source_edition: Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*, Conjecture Institute, published 2025-01-13, paperback ISBN 978-1-5445-4797-8, eBook ISBN 978-1-5445-4798-5, 210 pages. Source coverage limit: the continuous book text and complete chapter list were not read; currently available evidence is publisher/author publication information and content summary. Skill procedures are legacy-candidate operationalizations, not verified fixed methods from Stupple’s text.
 source_chapter: 六.解决问题逻辑·主权解题八步法；三.环5方法论替代；增补四·三个微型场景演练；九.启示六失败的信息论价值（解析文件内部锚点，非原著正式章节）
 tags: [conflict-resolution, collaboration, workflow, win-win, problem-solving]
-related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-legitimacy, cangjie-m65-third-space-blast]
+related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-legitimacy, cangjie-m65-third-space-blast, cangjie-m112-no-lose-method]
 ---
 
 # 主权解题八步法：把控制问题改写为协作解题

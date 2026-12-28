@@ -6,7 +6,7 @@ source_book: 《教育技术学》 何克抗、李文光
 source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
 source_chapter: 第五节「真问题一：先进的技术能否自然带来好的教学」；第八节模型①「结构先行」；第六节费曼式核心论点3；第七节具名对手「罗伯特·克拉克」；第七章第37—39页「媒体对教学结构的影响」（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [decision, technology-adoption, structure, evaluation, procurement]
-related_skills: [cangjie-m74-tech-intervention-loop, cangjie-m74-dual-subject-configuration, cangjie-m74-experiment-touchstone]
+related_skills: [cangjie-m74-tech-intervention-loop, cangjie-m74-dual-subject-configuration, cangjie-m74-experiment-touchstone, cangjie-m157-debugging-culture]
 ---
 
 # 结构先行：技术介入前先问"它改变了活动的结构吗"

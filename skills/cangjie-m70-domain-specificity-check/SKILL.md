@@ -6,7 +6,7 @@ source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯�
 source_edition: Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*, Oxford University Press, online publication 2022-08-18, print publication 2022-11-10, print ISBN 978-0-19-061824-7, online ISBN 978-0-19-061825-4, DOI 10.1093/oso/9780190618247.001.0001, 532 pages. Source coverage limit: official book record, full table of contents and selected chapter abstracts were checked; continuous 2022 book text was not read. Supplementary sources Spelke (2000) and Spelke & Kinzler (2007) were checked at bibliographic, abstract and selected-passage level, not as complete page-by-page full-text audits.
 source_chapter: 候选原著主题：第5章“Core Knowledge”及第10章“Beyond Core Knowledge”（仅据官方目录和摘要，正文未读）；补充概念来源包括Spelke (2000)与Spelke & Kinzler (2007)。原字段中的3.1、4.3、6.2及摘要逐字核验标签均为解析文件内部锚点。
 tags: [domain-specificity, transfer, modularity, explanation-audit, cognition]
-related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-cross-species-convergence, cangjie-m70-evidence-weight-audit]
+related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-cross-species-convergence, cangjie-m70-evidence-weight-audit, cangjie-m173-domain-transfer-test]
 ---
 
 # 领域特异性检验：别把一个领域的解释套到另一个领域
