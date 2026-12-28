@@ -3,8 +3,8 @@ name: cangjie-m107-construct-audit
 description: |
   当你面对一个"知识"、教材、专家意见或团队共识，想知道它是谁、用什么图式、在什么经验中建构出来的时使用。语言信号：「这个结论怎么来的」「凭什么说这是客观事实」「谁在什么情况下总结出来的」「别把建构当真理」。适用于文献审阅、政策与教材审计、专家意见评估、自我信念盘点；不适用于对方拒绝对话的单方面"分析"，也不替代专业标准裁决。英文触发：construct audit / who constructed this / under what experience / genealogy of knowledge / taken-for-granted.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第二节「认知贡献与现实启发」两个元问题；第四节「解析本书方法论」自传民族志与谱系学方法；第七节跨场景模型「建构审计」；第五节消化二问；第六节前提审计（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:跨章节定位：作者序言说明第1章为思想自传，第2章为哲学史回顾，第3—5章为Piaget理论、概念建构与反思抽象，第6—8章讨论自我/他者、语言、控制论，第9章数概念，第10章教育观。旧Skill的“建构审计”是本库跨章节综合，非作者命名方法；“第二至第七节”均为旧解析文件内部锚点。
 tags: [audit, genealogy, prior-conditions, belief, epistemology]
 related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-error-archaeology, cangjie-m107-second-order-observation, cangjie-m107-meaning-not-transferred]
 ---
