@@ -4,7 +4,7 @@ description: |
   当儿童身体活动不足、自由游戏被正式操练或成人限制取代，或需要设计兼顾安全与自主性的身体活动时使用。语言信号：「孩子没有自由活动时间」「体育课只有队列操练」「如何保留户外游戏」「活动空间怎么设计」。适用于学校体育、课间活动、家庭活动环境和儿童友好空间；不用于替代医疗康复或专业运动训练。英文触发：natural play / free play / physical activity / play-based movement.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
-source_chapter: 第四篇“Physical Education”，关于儿童自发游戏、正式体操的局限、衣着与活动自由的论述。将其转化为现代包容性活动设计是本Skill的应用建模。
+source_chapter: 第四篇“Physical Education”（1861伦敦版，pp. 144–190），关于儿童自发游戏、正式体操的局限、衣着与活动自由的论述。将其转化为现代包容性活动设计是本Skill的应用建模。
 tags: [physical-education, natural-play, free-play, movement, child-development]
 related_skills: [cangjie-m164-physical-development-balance, cangjie-m164-interest-principle, cangjie-m164-natural-consequence]
 ---
