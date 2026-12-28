@@ -3,7 +3,8 @@ name: cangjie-m111-writing-as-thinking
 description: |
   当你有一个模糊的直觉、写不出来或讲不清，想借写作把模糊逼成清晰、暴露思维缝隙时使用。语言信号：「我大概懂但写不出来」「写出来才发现有漏洞」「讲给外行听才真正懂」。适用于学术写作、代码注释、教学讲稿、费曼式短文、复盘记录；不适用于写作会替代必要验证的场景，或只需口头快速沟通的场合。英文触发：writing as thinking / clarify by writing / Feynman technique / expose gaps / teach to learn.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [writing, clarification, feynman, expose-gaps, understanding]
 related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
