@@ -70,7 +70,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 - 「别说他 / 让他自己体会 / 事物后果」
 - 「让他承担结果 / 别急着纠正」
 - 「怎么设计规则 / 让问题自己暴露」
-- 英文：natural consequences / feedback loop / design environment / let it teach
+- 英文：dependence on things / consequences of things / feedback loop / design environment
 
 ### 与相邻 skill 的区分
 
