@@ -1,9 +1,11 @@
 ---
 name: pinar-reconceptualization-field-analysis
 source_book: William F. Pinar, Autobiography, Politics, and Sexuality (1994)
+source_chapters: "Pinar 1978 essay 'What is the Reconceptualization?' (included in 1994 collection, pp.63–76)"
 source_original_text: What is the Reconceptualization? (1978; related 1978/1979 publications)
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Pinar通过辨析传统课程研究、概念经验主义和重概念化取向，
 
 ## 验收
 1994合集目录、1978年原始论文记录和可得摘要/部分正文支持领域取向分析；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分traditionalists、conceptual empiricists和reconceptualists等领域取向。
+- [ ] 保留reconceptualization内部的理论和方法多样性，不虚构统一学派。
+- [ ] 将分析步骤标为本库操作化，不把它写成课程开发的固定流程。
