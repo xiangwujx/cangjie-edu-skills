@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
----
+claim_status: [original_explicit, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-method-as-ethical-training
 description: Audit the ethical habits produced by instructional organisation, motivation, competition, and learning activity.
 source_chapters:
   - "Chapter III, The Moral Training from Methods of Instruction"
-
+---
 # 教学方法的伦理训练审查
 ## R — Role
 分析教学组织方式在知识教学之外培养了何种动机、习惯和社会关系。
