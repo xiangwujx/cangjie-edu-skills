@@ -3,6 +3,7 @@ name: cangjie-m138-design-review-loop
 description: |
   当你要系统地设计或改造一节课、一份教材、一个培训项目，想从任务分析到支架撤除一步步审查"每一改省了哪本账"时使用。语言信号：「怎么系统改造一节课」「教学设计流程」「讲义怎么优化」「设计审查怎么做」「从任务到检验」。适用于课程开发、讲义改造、培训设计、教材评审；不适用于单次 casual 讲解或判断"学什么值得"的目的论问题。英文触发：instructional design review / seven-step design / task analysis to fading / cognitive load design process.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 第四节「解析本书方法论」七步设计审查（表4-1）；第三节模型操作化；第四节三处弱点与纠偏
 tags: [instructional-design, seven-steps, review-loop, task-analysis, transfer]
 related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-element-interactivity, cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fading]
