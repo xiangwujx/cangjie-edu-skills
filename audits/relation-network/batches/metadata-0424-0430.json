@@ -1,0 +1,94 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 424,
+    "end": 430,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m117-verb-level-diagnosis",
+      "related_skills": [
+        "cangjie-m117-cognitive-ladder",
+        "cangjie-m117-behavioral-objective",
+        "cangjie-m117-level-distribution-audit",
+        "cangjie-m117-taxonomy-humility"
+      ],
+      "blob_sha": "f79f6f1d80416a1007c8798445c339333a7361b7"
+    },
+    {
+      "id": "cangjie-m118-culture-nine-step-loop",
+      "related_skills": [
+        "cangjie-m118-culture-toolkit-lens",
+        "cangjie-m118-folk-pedagogy-diagnosis",
+        "cangjie-m118-three-time-curriculum",
+        "cangjie-m118-narrative-lens"
+      ],
+      "blob_sha": "8a45b37474bc7d928bb55e70e4f6a99636ab64e8"
+    },
+    {
+      "id": "cangjie-m118-culture-toolkit-lens",
+      "related_skills": [
+        "cangjie-m118-folk-pedagogy-diagnosis",
+        "cangjie-m118-three-time-curriculum",
+        "cangjie-m118-possibility-audit",
+        "cangjie-m118-culture-nine-step-loop"
+      ],
+      "blob_sha": "007c8dab18f8ca592ac4b4473f2da26e8029eaba"
+    },
+    {
+      "id": "cangjie-m118-folk-pedagogy-diagnosis",
+      "related_skills": [
+        "cangjie-m118-culture-toolkit-lens",
+        "cangjie-m118-culture-nine-step-loop",
+        "cangjie-m118-knowing-by-doing",
+        "cangjie-m118-narrative-lens"
+      ],
+      "blob_sha": "c2233f3545b271e5e2a7516b53c7fbb1fe6181d9"
+    },
+    {
+      "id": "cangjie-m118-knowing-by-doing",
+      "related_skills": [
+        "cangjie-m118-folk-pedagogy-diagnosis",
+        "cangjie-m118-narrative-lens",
+        "cangjie-m118-culture-nine-step-loop",
+        "cangjie-m118-possibility-audit"
+      ],
+      "blob_sha": "094d726c956424238390e02153d452cacba8257c"
+    },
+    {
+      "id": "cangjie-m118-narrative-lens",
+      "related_skills": [
+        "cangjie-m118-possibility-audit",
+        "cangjie-m118-three-time-curriculum",
+        "cangjie-m118-knowing-by-doing",
+        "cangjie-m118-culture-nine-step-loop",
+        "cangjie-m126-narrative-imagination"
+      ],
+      "blob_sha": "bca0a7b84124cc3e215ae986546cb53965cb082f"
+    },
+    {
+      "id": "cangjie-m118-possibility-audit",
+      "related_skills": [
+        "cangjie-m118-culture-toolkit-lens",
+        "cangjie-m118-three-time-curriculum",
+        "cangjie-m118-culture-nine-step-loop",
+        "cangjie-m118-narrative-lens"
+      ],
+      "blob_sha": "30b21b54046595d5bf75abe529684164cffee54e"
+    }
+  ],
+  "audit_flags": [
+    "M118 cluster has reciprocal links among cultural diagnosis, toolkit, narrative and possibility nodes; verify each relation's functional distinction and duplicate-trigger risk.",
+    "M118 narrative-lens links to M126 narrative-imagination; validate whether this is complementary method, specialization, or duplicate coverage."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
