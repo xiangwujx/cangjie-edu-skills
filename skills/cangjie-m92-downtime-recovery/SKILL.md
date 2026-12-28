@@ -3,8 +3,8 @@ name: cangjie-m92-downtime-recovery
 description: |
   当孩子的时间表被学业填满、睡眠不足、发呆玩耍被视为浪费，你想恢复停工期与睡眠作为大脑必要维护时使用。语言信号：「日程排满了」「发呆就是浪费时间」「睡不够还硬撑」「没时间玩」。适用于家庭作息设计、学习计划留白、成人精力管理、组织休息制度；不适用于把停工期当作效率工具来管理（否则失去意义）。英文触发：downtime / sleep / recovery / unstructured play / brain maintenance.
 source_book: 《自驱型成长》 威廉·斯蒂克斯洛德、奈德·约翰逊
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第6章、第7章（恢复条件框架）；2.4「五步流程·第五步保障恢复条件」；2.6「论点六」；2.6「核心概念辨析·彻底停工期」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
+source_chapter:未取得休息、非结构化时间和恢复条件相关章节连续正文；旧Skill所称第6/7章、恢复条件框架和五步流程尚未核验。2.4/2.6为解析文件内部锚点，保留候选待原文。
 tags: [downtime, sleep, recovery, play, maintenance]
 related_skills: [cangjie-m92-stress-control-lens, cangjie-m92-intrinsic-motivation-three, cangjie-m92-non-anxious-presence, cangjie-m92-consultant-parent]
 ---
