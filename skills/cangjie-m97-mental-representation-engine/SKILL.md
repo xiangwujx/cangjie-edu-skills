@@ -3,8 +3,8 @@ name: cangjie-m97-mental-representation-engine
 description: |
   当你想解释"高手到底强在哪"、想让技能从"会做"升级到"能预判、能应变"、或想设计"先在大脑里预演再动手"的训练时使用。语言信号：「高手强在哪里」「怎么才能预判」「先看懂再动手」「脑子里过一遍」「为什么他会我不会」。适用于技能学习、专家-新手差距分析、教学设计、写作/手术/运动等复杂技能训练；不适用于纯体力重复性劳动或没有模式可循的随机任务。英文触发：mental representation / mental simulation / expert novice difference / chunking / visualize before acting。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第3章「心理表征」；1.2 立论二「表征论」；2.2「心理表征五功能」；4.2「心理表征（Mental Representation）」；9.1「表征预演术」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: K. Anders Ericsson and Robert Pool, *Peak: Secrets from the New Science of Expertise*, Houghton Mifflin Harcourt / HarperCollins, United States first edition, 2016-04-05, 336 pages, ISBN 978-0-544-45625-9. The book is a popular synthesis co-written by Ericsson and science writer Robert Pool. Source coverage limit: official bibliographic record and complete nine-chapter contents checked; continuous 2016 book text was not obtained. The underlying Ericsson, Krampe and Tesch-Römer 1993 *Psychological Review* article was read in full, as was Ericsson's 2006 Chapter 38 in *The Cambridge Handbook of Expertise and Expert Performance*. These underlying sources do not substitute for the 2016 book text.
+source_chapter:候选原著章节：Chapter 3 “Mental Representations”（仅据官方目录，2016年书正文未读）。心理表征是专家表现研究核心概念，但高度领域特定，不等同一般脑内图像；2006年Ericsson章节全文已读。旧解析文件1.2/2.2/4.2/9.1为内部锚点。
 tags: [mental-representation, expertise, visualization, anticipation, skill-acquisition]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-deliberate-practice-loop, cangjie-m97-stretch-zone-locator, cangjie-m97-plateau-breaking]
 ---
