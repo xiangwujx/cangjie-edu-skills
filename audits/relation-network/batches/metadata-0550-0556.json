@@ -1,0 +1,96 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 550,
+    "end": 556,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m135-visible-teaching",
+      "related_skills": [
+        "cangjie-m135-visible-learning",
+        "cangjie-m135-feedback-triplet",
+        "cangjie-m135-effect-size-lens"
+      ],
+      "blob_sha": "73f92501f03a6911aa3d5dd0e7043f7641f0426e"
+    },
+    {
+      "id": "cangjie-m136-conditionalized-coding",
+      "related_skills": [
+        "cangjie-m136-deep-knowledge-triad",
+        "cangjie-m136-transfer-bridging",
+        "cangjie-m136-prior-knowledge-diagnosis",
+        "cangjie-m136-four-lens-design",
+        "cangjie-m95-conditionalized-knowledge"
+      ],
+      "blob_sha": "6caca01abc483f98e7d09d233e3ff1afa1086af3"
+    },
+    {
+      "id": "cangjie-m136-deep-knowledge-triad",
+      "related_skills": [
+        "cangjie-m136-prior-knowledge-diagnosis",
+        "cangjie-m136-conditionalized-coding",
+        "cangjie-m136-transfer-bridging",
+        "cangjie-m136-evidence-grading"
+      ],
+      "blob_sha": "5f130f9d1c3819f434552603b8e2327c9944550c"
+    },
+    {
+      "id": "cangjie-m136-evidence-grading",
+      "related_skills": [
+        "cangjie-m136-four-lens-design",
+        "cangjie-m136-deep-knowledge-triad",
+        "cangjie-m136-transfer-bridging",
+        "cangjie-m136-metacognition-loop"
+      ],
+      "blob_sha": "f28c200d2ef1c0109b68349ea7d989ffb00d9c1f"
+    },
+    {
+      "id": "cangjie-m136-four-lens-design",
+      "related_skills": [
+        "cangjie-m136-prior-knowledge-diagnosis",
+        "cangjie-m136-deep-knowledge-triad",
+        "cangjie-m136-metacognition-loop",
+        "cangjie-m136-evidence-grading"
+      ],
+      "blob_sha": "f51af01960a3a48ec709cca492f3a0f4bc6dc668"
+    },
+    {
+      "id": "cangjie-m136-metacognition-loop",
+      "related_skills": [
+        "cangjie-m136-four-lens-design",
+        "cangjie-m136-transfer-bridging",
+        "cangjie-m136-prior-knowledge-diagnosis",
+        "cangjie-m136-evidence-grading",
+        "cangjie-m154-self-regulated-handover",
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m185-regulation-ecology-map"
+      ],
+      "blob_sha": "50cebfa04ba9d8b55d11f630106c3a0b10774624"
+    },
+    {
+      "id": "cangjie-m136-prior-knowledge-diagnosis",
+      "related_skills": [
+        "cangjie-m136-deep-knowledge-triad",
+        "cangjie-m136-metacognition-loop",
+        "cangjie-m136-four-lens-design",
+        "cangjie-m136-transfer-bridging",
+        "cangjie-m95-prior-conception-probe",
+        "cangjie-m60-preconception-diagnosis",
+        "cangjie-m98-prior-conception-diagnosis",
+        "cangjie-m109-anchor-diagnosis"
+      ],
+      "blob_sha": "98099aa8a3167a4aa0e5c8029af4f88cfb812247"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
