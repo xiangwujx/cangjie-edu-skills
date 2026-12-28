@@ -3,7 +3,8 @@ name: cangjie-m88-perceptual-learning-window
 description: |
   当你要设计早期技能训练（语音、乐器、运动、视觉辨别），或想论证"知觉是练出来的而非天生的、且有关键期"时使用。语言信号：「是不是越早学越好」「为什么大龄 learner 发音难改」「关键期/敏感期」「这个能力天生还是练的」。适用于儿童技能启蒙、语言语音训练、知觉训练、敏感期课程设计；不适用于纯知识记忆或强调成人可塑性的场景。英文触发：perceptual learning / critical period / early experience / learned skill.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_chapter: 1.3「写作处境·先天白内障案例」；2.2「核心立论5」；3.1「知觉学习模型」；3.3「实操方法论其二」；6.1「论点5」
+source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
+source_chapter: 1.3「写作处境·先天白内障案例」；2.2「核心立论5」；3.1「知觉学习模型」；3.3「实操方法论其二」；6.1「论点5」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
 tags: [perceptual-learning, early-experience, critical-period, skill, feedback]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-dual-trace-memory, cangjie-m88-falsifiability-audit, cangjie-m88-bridging-construction]
 ---
