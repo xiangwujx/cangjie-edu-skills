@@ -3,8 +3,8 @@ name: cangjie-m82-mediation-triangle
 description: |
   当你面对一个行为，想知道"中间到底是什么在替人记事、替人定向"，而不满足于"环境决定"或"天生如此"两种解释时使用。语言信号：「他靠什么记住的」「给个提示就好了」「文化到底怎么影响人」。适用于教学设计、工具/提示物设计、宣讲与培训、行为分析；不适用于无符号参与的纯反射或生理反应场景。英文触发：mediation triangle / psychological tool / stimulus-sign-response / mediated action.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第1章「工具与符号」；第二节「总纲与学术坐标」L1、对话者二；第三节「认知迁移建构·模型一/迁移三」；第五节「框架与论证审计·最强处」；第六节 J1（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target edition: L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes*, Harvard University Press, 1978, 159 pages, edited by Michael Cole, Vera John-Steiner, Sylvia Scribner and Ellen Souberman, ISBN 0-674-57629-2. This is an English edited anthology, not a book compiled by Vygotsky himself. Its chapters combine different source texts (1930 unpublished manuscript, c.1931 manuscript/1960–1983 Russian collection, 1933 lecture/1966 article, 1935 posthumous collection) and editorial insertions. Source coverage limit: the 1978 Editors' Preface, relevant 1931/1935 Russian source texts and 1933 lecture's 1966 Russian publication were consulted; the 1930 source text for Chapters 1–4 remains textually disputed and is not treated as an authenticated original Russian manuscript.
+source_chapter: 第1章「工具与符号」；第二节「总纲与学术坐标」L1、对话者二；第三节「认知迁移建构·模型一/迁移三」；第五节「框架与论证审计·最强处」；第六节 J1（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）；所列章号为1978年编辑集本目录章号，不等同单一俄文原著章节；第1—4章1930年源稿作者归属及原始文本存在争议，须按章节来源追踪表区分作者文本与编辑插入。解析文件内部节次/模型编号仍为内部锚点。
 tags: [mediation, sign, tool, behavior, cultural-origin]
 related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-symbol-ladder-design, cangjie-m82-mediation-boundary-guard, cangjie-m82-zpd-calibration]
 ---
