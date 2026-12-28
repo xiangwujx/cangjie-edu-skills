@@ -1,15 +1,17 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; complete 8-chapter text accessible in a digitized reproduction and checked against the Macmillan 1938 catalogue record."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The PDF reproduction is a later digitization/reprint, not a page-image facsimile of the original Macmillan copy."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-either-or-to-positive-reconstruction
 description: Replace traditional-versus-progressive positioning with constructive analysis of the educational conditions and consequences.
 source_chapters:
   - "Chapter 1, Traditional vs. Progressive Education"
-
+---
 # 非此即彼批判与正向重建
 ## R — Role
 把传统与进步的立场对立改写为对教育经验质量、知识组织和教师指导的具体分析。
