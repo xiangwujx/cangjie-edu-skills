@@ -3,7 +3,8 @@ name: cangjie-m115-naming-method
 description: |
   当你有一个模糊的学习愿望（"学好英语""提升写作"）却迟迟无法开始、无法判断进度时使用。语言信号：「我想学好X但不知道算学到什么程度」「目标太模糊没法执行」「怎么把愿望变成可管理的任务」「这个目标怎么验收」。适用于设定学习目标、拆解模糊愿望、给项目定义验收标准；不适用于已经清晰可测的短期任务，也不把命名当成规划的全部。英文触发：goal naming / naming method / Peter Drucker / make goals manageable / define success criteria.
 source_book: 《学会学习》 斋藤孝
-source_chapter: 二.2理论革新·命名思考法；4.2命名思考法（Naming Method，德鲁克）；四.1 Part2第1篇德鲁克目标管理；9.1命名聚焦术；七.2核心短句
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列一.2/二.2/三/四.1/4.1/4.2/六/七/八/九等结构与跨书案例线索按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 二.2理论革新·命名思考法；4.2命名思考法（Naming Method，德鲁克）；四.1 Part2第1篇德鲁克目标管理；9.1命名聚焦术；七.2核心短句（其中节次、模型、论点、流程与Part编号为解析文件内部锚点；明确列出的跨书作者/篇名线索另行保留）
 tags: [goal-setting, naming, focus, drucker, verifiability]
 related_skills: [cangjie-m115-need-verify, cangjie-m115-trial-match-learning, cangjie-m115-output-loop]
 ---
