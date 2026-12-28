@@ -122,6 +122,8 @@ related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cang
 - composes-with: `cangjie-m87-maieutic-questioning`（第三、四步）
 - audited-by: `cangjie-m87-soul-signal-watch`（第六步实时监测）
 
+- contrasts-with: `cangjie-m103-nine-step-loop`（M87旧九步为教育主题的分析者综合；M103九步聚焦学习子结构诊断与杠杆干预）
+- contrasts-with: `cangjie-m166-nine-step-loop`（M87旧九步为教育读本迁移工具；M166九步聚焦知识库检查、问题重构和方法整合）
 ## 审计信息
 
 - **三重验证**：V1 ✓（六全节、9.2、六.九步闭环实操案例多处佐证）／V2 ✓（可外推到培训教研、研学、工作坊等书中未明说场景）／V3 ✓（"以相遇而非讲完为终点""教育不可速效"为反直觉判断）
