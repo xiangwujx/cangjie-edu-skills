@@ -1,7 +1,8 @@
 ---
 name: cangjie-m179-confucian-inquiry-community
 description: |
-  当你组织一场探究式讨论/读书会/课堂，想让共同体从参与者自己的语言里长出、而非套用僵硬的发言规程时使用。语言信号：「讨论总是冷场」「发言很整齐但没思考」「怎么让大家真正对话」「教学相长」。适用于探究共同体设计、读书会主持、讨论课组织、教研共同体；不适用于需要严格议程与表决程序的正式会议。英文触发：community of inquiry / dialogic teaching / Confucian dialogue / mutual learning.
+  当你要依据儒家“教学相长”“不愤不启、不悱不发”等教育思想，组织师生互为学习者、从真实困惑和成员原话出发、按思维时机相互启发的探究共同体时使用。重点是师生共同探究与个别化启发时机，不替代P4C的结构化探究共同体流程。英文触发：Confucian teaching-learning mutual growth / 不愤不启 / teacher-student co-inquiry / timely prompting.
+
 source_book: 《儿童哲学导论》 — 高振宇
 source_edition: 1st ed., 广西师范大学出版社, 2020-08, ISBN 9787559830357. Catalog records vary in reported page count (296/304 pp.); use the physical book's copyright page for exact pagination.
 source_chapter: 第1章“儿童哲学的内涵与意义”中对儿童哲学再概念化的讨论；第4章“儿童哲学的课程建构与实践探索”中“孔子对话教学视野下儿童哲学探究团体的重构与创新”。本Skill的三项替代机制为操作化。
@@ -51,25 +52,22 @@ related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critic
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 主持读书会/讨论课，想让大家真正对话而非轮流念稿。
-2. 团队共创想让想法从成员中长出，而非领导灌输。
-3. 讨论总是冷场或形式化，想重构组织形态。
-4. 想建立教研共同体、学习共同体。
-5. 想让教师/主持人从"促进员"变成"共同探究者"。
+1. 你希望师生从单向讲授转为共同探究，教师也能公开提出自己的真实困惑。
+2. 讨论需要从成员原话和真实疑难出发，而不是由教师预设全部问题和答案。
+3. 你需要判断何时启发、何时等待，避免过早点拨或过度沉默。
+4. 你要落实“教学相长”和因材施启，让不同学习者获得不同回应。
 
 ### 语言信号（出现这些就应激活）
 
-- 「讨论总是冷场 / 发言很整齐但没思考」
-- 「怎么让大家真正对话 / 不愤不启」
-- 「教学相长 / 相互成全 / 从我们自己的话开始」
-- 英文：community of inquiry / dialogic teaching / Confucian dialogue / mutual learning
+- 「如何让教师和学生共同探究」
+- 「不愤不启、不悱不发怎样落实」
+- 「如何依据不同卡点个别化启发」
+- 英文：Confucian teaching-learning mutual growth / 不愤不启 / teacher-student co-inquiry / timely prompting
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m179-critical-moment-timing` 的区别：本 skill 是共同体的整体组织形态；愤悱时机是其中"何时介入"的单一技术。
-- 与 `cangjie-m179-teacher-co-reflection` 的区别：本 skill 面向师生课堂共同体；教师共修面向教师自己的成长共同体。
-
----
+- 与M175探究共同体不同：本Skill依据儒家教学相长和启发时机组织师生互为学习者，重在真实困惑、个别化点拨和双向成全；M175依据P4C组织共同刺激、学生提问、理由检验和公共探究规范。
+- 与M179愤悱时机不同：本Skill描述共同体整体组织形态；愤悱时机是其中“何时介入”的单项技术。
 
 ## E — 可执行步骤 (Execution)
 
