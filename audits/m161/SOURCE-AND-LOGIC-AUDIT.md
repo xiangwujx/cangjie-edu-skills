@@ -90,3 +90,11 @@ Piaget区分认知活动中的形象性方面与操作性方面：
 - 七项Skill章节锚点与核心概念：已修订，待完成V2/V3测试。
 - V2真实教学干预与学习者表现：未完成。
 - V3跨学段、学科、文化环境与反例实证检验：未完成。
+
+## 八、原文与书目链接
+
+- Piaget Foundation, [1965年第一部分原文入口](https://www.fondationjeanpiaget.ch/fjp/site/textes/index_extraits_chrono4.php)。
+- Piaget Foundation, [第一部分法文全文PDF：Éducation et instruction depuis 1935](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP65%2869%29_EducEtInstrucDepuis1935.pdf)。
+- Piaget Foundation, [1939年第二部分原文入口：Les méthodes nouvelles, leurs bases psychologiques](https://www.fondationjeanpiaget.ch/fjp/site/textes/index_extraits_chrono2.php)。
+- Piaget Foundation, [Piaget著作书目与版本记录](https://www.fondationjeanpiaget.ch/fjp/site/bibliographie/index_livres_chrono.php)：用于核对1969年法文合集与两篇文本的来源关系。
+- English 1970 edition, *Science of Education and the Psychology of the Child*, Derek Coltman translation; 186 pp. French page anchors in this audit refer to the 1969 Denoël edition, not the English pagination.
