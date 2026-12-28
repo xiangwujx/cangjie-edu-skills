@@ -3,8 +3,8 @@ name: cangjie-m92-decision-boundary
 description: |
   当你想"放手"却不确定哪些事该交给孩子决定、哪些必须守住，需要画一张决定权清单时使用。语言信号：「哪些能让他自己定」「放手到什么程度」「该管到哪一步」「他还没准备好」。适用于划分亲子决定权、团队授权边界、自我可控事务筛选；不适用于安全/法律/不可逆后果的事务（必须成人守门）。英文触发：decision boundary / what to hand over / authority scope / ready or not.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第3章（"这事听你的"·排除未准备选项）；2.3「模型二·转换三步」；2.4「五步流程·第三步划定决定权边界」；2.6「论点四」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
+source_chapter:原著可核锚点：Chapter 1 “The Most Stressful Thing in the Universe”讨论低控制感与压力；孩子决策权的年龄/风险分层、三级决策表和转换三步尚未由相关章节连续正文核实。旧解析文件2.3/2.4/2.6为内部锚点。
 tags: [decision-boundary, authority, authorization, readiness, reversibility]
 related_skills: [cangjie-m92-consultant-parent, cangjie-m92-stress-control-lens, cangjie-m92-nuts-stressors, cangjie-m92-intrinsic-motivation-three]
 ---
