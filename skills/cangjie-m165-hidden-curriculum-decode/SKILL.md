@@ -128,6 +128,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-au
 
 - Jackson, P. W. (1968). *Life in Classrooms*. New York: Holt, Rinehart and Winston.（隐性课程概念的早期经典教育研究来源之一；Apple 1979/1990在课程再生产与冲突框架中进一步讨论。）
 
+- contrasts-with: `cangjie-m69-hidden-curriculum-decode`（M165关注日常惯例证据编码；M69关注学校制度仪式及其社会化作用）
 ## 审计信息
 
 - **验收状态**：V1 版本沿革、2001年中文译本书目对应关系、1990年第二版八章目录与页码核对完成；V2桌面情境测试通过；V3边界反例测试通过；七项Skill交叉调用与触发识别桌面测试通过。以上为公开书目/预览与逻辑桌面测试，不代表1979或1990年英文原著全文逐页核验，也不构成学校田野实证。
