@@ -1,0 +1,90 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 865,
+    "end": 871,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m180-mistaken-goals-translator",
+      "related_skills": [
+        "cangjie-m129-mistaken-goal-decoder",
+        "cangjie-m181-attribution-shift",
+        "cangjie-m181-fear-inventory-audit",
+        "cangjie-m181-projection-detector"
+      ],
+      "blob_sha": "1a0963c62860548e3fbdf8878225048904894a57"
+    },
+    {
+      "id": "cangjie-m180-natural-logical-consequences",
+      "related_skills": [
+        "cangjie-m180-act-dont-talk",
+        "cangjie-m129-solution-focus-3r1h"
+      ],
+      "blob_sha": "d316d4d513a385453ad9890e2126a3e845efab20"
+    },
+    {
+      "id": "cangjie-m181-attribution-shift",
+      "related_skills": [
+        "cangjie-m181-fear-inventory-audit",
+        "cangjie-m181-projection-detector",
+        "cangjie-m181-indulgence-control-diagnosis",
+        "cangjie-m181-task-separation-home",
+        "cangjie-m180-mistaken-goals-translator"
+      ],
+      "blob_sha": "c1a864eca3d7e3b3e5ad74a8c1e23e26b17ac269"
+    },
+    {
+      "id": "cangjie-m181-courage-model",
+      "related_skills": [
+        "cangjie-m181-parental-alliance",
+        "cangjie-m181-attribution-shift",
+        "cangjie-m181-task-separation-home",
+        "cangjie-m181-fear-inventory-audit",
+        "cangjie-m129-repair-over-blame"
+      ],
+      "blob_sha": "db172ac8cf71eee8c302d24cabf7e89df8f77a71"
+    },
+    {
+      "id": "cangjie-m181-fear-inventory-audit",
+      "related_skills": [
+        "cangjie-m181-attribution-shift",
+        "cangjie-m181-indulgence-control-diagnosis",
+        "cangjie-m181-projection-detector",
+        "cangjie-m180-mistaken-goals-translator"
+      ],
+      "blob_sha": "6fc94841228597394f008d9cf6ccd489764f5093"
+    },
+    {
+      "id": "cangjie-m181-indulgence-control-diagnosis",
+      "related_skills": [
+        "cangjie-m181-fear-inventory-audit",
+        "cangjie-m181-attribution-shift",
+        "cangjie-m181-task-separation-home",
+        "cangjie-m181-parental-alliance"
+      ],
+      "blob_sha": "57259b9c0d7961a2b6dce803843a69c3e743c796"
+    },
+    {
+      "id": "cangjie-m181-parental-alliance",
+      "related_skills": [
+        "cangjie-m181-task-separation-home",
+        "cangjie-m181-courage-model",
+        "cangjie-m181-indulgence-control-diagnosis",
+        "cangjie-m181-attribution-shift",
+        "cangjie-m129-democratic-meeting-ritual"
+      ],
+      "blob_sha": "ba1fa0bc0ba2b3748f2d134871a89cf08f16c334"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
