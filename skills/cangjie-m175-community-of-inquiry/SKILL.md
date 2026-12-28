@@ -2,8 +2,9 @@
 name: cangjie-m175-community-of-inquiry
 description: |
   当你想把一堂课/一场会议从"老师讲学生听"改造成"人人提问、彼此论证的公共推理"，或发现课堂只是轮流独白时使用。语言信号：「怎么让课堂真正讨论起来」「师生问答总是冷场」「把讲台取消」「让共识在对话里长出来」。适用于哲学课、探究课、班会、教研、读书会；不适用于需要教师直接讲授的技能示范或紧急决策。英文触发：community of inquiry / dialogic teaching / public reasoning / micro-democracy.
-source_book: 《教室里的哲学》 马修·李普曼
-source_chapter: 1.2立论三·探究共同体论；4.2探究共同体精释；2.2理论革新；5.第四环·立制；7.1论点四
+source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
+source_chapter: 1980年第二版Part I关于教育改革与哲学探究的论述；Part II关于课程与教学方法、教师行为的论述。探究共同体的三项课堂操作要素为本Skill整理，不是原著规定的封闭三要素模型。
 tags: [community-of-inquiry, dialogue, public-reasoning, democracy, facilitation]
 related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, cangjie-m175-teacher-withdrawal]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 
 ## I — 方法论骨架 (Interpretation)
 
-探究共同体是 P4C 的课堂组织形式，源自杜威与皮尔士的探究理论。它的三要素是：围圈而坐（取消讲台与排位的空间权威）、共读文本（共同的思维起点）、回应链发言（每个发言回应前一个发言）。三者合力把"师生问答制"改写为"公共推理制"。
+探究共同体是 P4C 的课堂组织形式，源自杜威与皮尔士的探究理论。本Skill把围圈/平等座位、共同文本与回应性发言整理为三个便于设计课堂的要素；这是操作化清单，不是Lipman原著明列的必要充分条件。三者合力把"师生问答制"改写为"公共推理制"。
 
 它对抗的是皮亚杰所说的"集体独白"——表面上一人接一人说话，实则各说各的、互不相接。共同体的判据不是发言人数，而是发言之间是否真正回应、是否有理由、共识是否在对话中生成而非从权威口中颁布。它把课堂变成"微型民主"：学会说理的人才配得上公民之名。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 - **问题**：教师第一次试课问、学生答，三分钟冷场——把探究共同体上成了师生问答课。
 - **方法论的使用**：诊断出"无围圈、无学生发问、无回应链"；改造为座位成圈、教师坐在圈中、学生先提问题写在黑板中央、发言必须回应同学。
 - **结论**：共同体不是围个圈就成立，须有空间、文本、回应链三要素同时到位。
-- **结果**：一学期后该班课堂发言率与作文说理质量显著提升——"探究共同体一旦成形，思维自己会走路"。
+- **结果**：该案例预设观察课堂参与和说理表现；“一学期后显著提升”没有实测记录，不能作为事实。
 
 ### 案例 2：微型民主与公民预备（1.5 层级价值、7.1论点四）
 - **问题**：教育如何为民主预备公民。
@@ -117,6 +118,14 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论三、4.2精释、2.2、5第四环、7.1论点四、11多处佐证）／V2 ✓（可外推到会议、教研、读书会、家庭对话等书中未明说的场景）／V3 ✓（"共识在对话中生成而非教师颁布"为反直觉判断）
-- **来源文件**：马修·李普曼《教室里的哲学》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
+- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
+- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
+- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
+- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
+- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
+- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
+- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **审计日期**：2026-12-28
