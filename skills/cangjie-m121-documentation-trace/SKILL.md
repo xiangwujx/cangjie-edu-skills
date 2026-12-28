@@ -3,6 +3,7 @@ name: cangjie-m121-documentation-trace
 description: |
   当你需要让学习、决策或成长过程"可见、可回访、可质证"，而不是只留一个结论或分数时使用。语言信号：「我怎么知道他学会了」「过程说不清」「回头再看一遍」「有据可查吗」。适用于教研、项目复盘、成长档案、团队知识管理；不适用于追求可比性与快速问责的标准化考核。英文触发：documentation / make learning visible / pedagogical documentation / learning story / traceable record.
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 第12章「教学档案记录」；第15章「观察记录与评估的关系」；第14章「基于设计、档案记录和交谈的协商性学习」；第三节「F6 档案框架」；第八节「留痕即协商」
 tags: [documentation, trace, reflection, negotiation, visibility, assessment]
 related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-following-leadership, cangjie-m121-child-image-first, cangjie-m73-non-evaluative-observation, cangjie-m127-study-the-child, cangjie-m168-continuous-observation-diary, cangjie-m177-anecdote-writing]
