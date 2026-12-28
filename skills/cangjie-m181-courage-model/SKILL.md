@@ -2,8 +2,9 @@
 name: cangjie-m181-courage-model
 description: |
   当你明知自己刚才的方式错了却因面子不肯承认，或想给孩子示范"不完美也配被爱"，需要把觉察转成可见动作时使用。语言信号：「我错了但说不出口」「承认了会不会没威信」「我就是做不到完美」「要不要跟孩子道歉」。适用于亲子道歉、错误示范、每周成长复盘与权威修复；不适用于为讨好而表演式道歉或用道歉放弃原则底线。英文触发：courage to apologize / model imperfection / admit mistakes to children / trustworthy authority.
-source_book: 《父母：挑战》 鲁道夫·德雷克斯
-source_chapter: 4.1父母成长单元；4.2全书核心概念精释「父母的勇气」；6.解决问题逻辑·第八步·勇气示范、第九步·成长复盘；7.1论点七；7.2核心短句；8.3课题分离的误用风险；9.1勇气复利
+source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
+source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_chapter: Part III “The Efficient Methods”（p.53起），关于鼓励、父母示范、承认错误与亲子关系修复的讨论。勇气复利模型为本Skill建构。
 tags: [courage, apology, modeling, humility, growth]
 related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift, cangjie-m181-task-separation-home, cangjie-m181-fear-inventory-audit]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift,
 
 本书的落点是父母成长：做父母是一生的学习，父母需要如孩子一般的勇气——承认错误、不追求完美、持续成长（4.1、4.2）。勇气的三个具体动作是：向孩子承认"我错了"、接受"不完美的父母也配爱孩子"、在众人面前不因面子推翻原则（4.2）。
 
-机制是示范：父母的勇气示范，是孩子勇气的第一模板；成长中的父母，胜过完美的雕像（4.2）。德雷克斯把道歉重新定义为权威的来源——"向孩子承认'我错了'，是父母最高级的权威"（7.2）；勇气以谦逊为配重，敢于道歉的父母恰恰保有最高的可信权威（4.2边界）。
+机制是示范：父母的勇气示范，是孩子勇气的第一模板；成长中的父母，胜过完美的雕像（4.2）。本Skill将承认错误视为父母示范勇气、修复关系的一种方式；“向孩子承认我错了，是父母最高级的权威”尚未核实为Dreikurs原著逐字引文，暂作解析者概括。勇气以谦逊为配重，敢于道歉的父母恰恰保有最高的可信权威（4.2边界）。
 
 它对抗的是"完美父母"雕像与面子权威：在众人面前为保面子推翻原则，是权威的慢性自杀。复利效应是——每周一次"我错了"，是家庭信任的最大单笔存款（9.1）。这也是九步闭环的最后一步之前的关键动作：先勇气示范，再成长复盘（6第八、九步）。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift,
 - **问题**：妈妈过去全程陪坐催促，方式本身是焦虑的产物，但一直未承认。
 - **方法论的使用**：第八步·勇气示范——第一周对孩子承认："妈妈以前陪你写作业的方式错了，那是我的焦虑，不是你的问题。"
 - **结论**：承认错误不等于放弃权威，敢于道歉的父母恰恰保有最高可信权威（4.2边界）。
-- **结果**：示范比完美更有教育力；配合其他步骤，四周后孩子拖拉减半、妈妈焦虑减半。
+- **结果**：示范承认错误可作为关系修复的尝试；四周后拖拉和焦虑是否下降须由家庭记录验证。
 
 ### 案例 2："最高级的权威"短句（7.2 核心短句）
 - **问题**：父母担心道歉会失去权威、被孩子看轻。
@@ -122,6 +123,13 @@ related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.1父母成长单元、4.2父母的勇气精释与边界、6第八步/第九步、7.2短句、9.1勇气复利多处佐证）／V2 ✓（可外推到伴侣、团队中的认错示范）／V3 ✓（"承认我是最高级权威""成长中的父母胜过完美雕像"为反直觉判断）
-- **来源文件**：鲁道夫·德雷克斯《父母：挑战》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1948年初版、1958年修订版、作者署名、三部分结构及2023年中文译本书目信息核对通过；七项Skill的操作模型与临床案例仅部分核对。已核对Indiana University图书馆、CiNii Books、Google Books与Library of Congress档案中1948/1958版书目信息，并核对2023年中文译本版权信息。V2 未独立测试（父母自查与家庭互动流程为纸面迁移，非家庭实测）；V3 未系统检验（父母归因、恐惧—控制链、婚姻同盟及课题分离的跨文化适配未完成实证审查）。
+- **原著底本**：Rudolf Dreikurs, *The Challenge of Parenthood*. New York: Duell, Sloan and Pearce, 1948, xvi + 334 pp., LCCN 48005711.
+- **修订版**：*The Challenge of Parenthood*, new and revised edition, Hawthorn Books, 1958, xviii + 334 pp., ISBN 0801511836. 本书与Dreikurs 1964年和Vicki Soltz合著的*Children: The Challenge*（M180）是相关但不同的著作，不能把两书内容和作者署名混为一谈。
+- **中文译本**：①《父母：挑战》，程雨凡译，天地出版社，2023，ISBN 9787545574852，428页；②《父母：挑战》，玉冰译，时代文艺出版社，2023，ISBN 9787538771114。不同中文版本页数存在差异，引用页码须注明译本。
+- **1958年修订版结构**：Part I “The Situation of the Parents”（p.3起）；Part II “The Situation of the Child”（p.24起）；Part III “The Efficient Methods”（p.53起）。具体章节与页码须以1958年修订版或所用中文译本核对。
+- **理论归属规则**：父母自身态度、恐惧、补偿性期待与儿童行为互动、鼓励、家庭合作和有效教养方法来自Dreikurs原著；恐惧清单、归因换边器、投射探测器、溺爱/控制定诊表、勇气复利与家庭课题分离仪均为本Skill建构，不是作者原著正式量表。
+- **后续框架边界**：“相关、尊重、合理、预先告知”等4R检查法与Jane Nelsen后来的Positive Discipline体系相关，不得直接归入1948/1958年Dreikurs原著。Adlerian task separation是思想来源之一，不能称为Dreikurs在本书中首创。
+- **文本核验限制**：已核对版本与目录；未逐页审计1958年修订版。原解析中的临床轶事与“超过一半矫正任务消失”“四周后焦虑减半”等量化结果没有本轮可复核的原始数据，不得作为事实。行为解释必须保留假设性，不能将所有儿童问题归因于父母。
+- **书目核对来源**：Indiana University图书馆1948年初版记录；CiNii Books 1958年修订版记录；Google Books 1958年目录；Library of Congress Rudolf Dreikurs Papers；天地出版社/时代文艺出版社2023年书目。
+- **审计日期**：2026-12-28
