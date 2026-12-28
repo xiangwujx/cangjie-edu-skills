@@ -3,8 +3,8 @@ name: cangjie-m109-meaning-form-matrix
 description: |
   当团队陷入"讲授还是探究""模仿还是原创""集权还是授权"这类形式之争，你想把争论拉回"是否有意义"这一性质问题时使用。语言信号：「讲授好还是探究好」「形式重要还是实质重要」「是不是机械学习」「怎么终结这场争论」。适用于教研争论裁决、学习方法选择、管理路线辨析；不适用于与形式/性质无关的其他维度争论。英文触发：meaningful vs rote / reception vs discovery / orthogonal matrix / form versus substance.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 1.3「范式定位」；2.2「理论革新·2×2正交分类」；7.2核心短句3；7.4「应用启示·路线之争的终结条款」；9.4案例2（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: David P. Ausubel, *Educational Psychology: A Cognitive View*, Holt, Rinehart and Winston, New York, 1968 single-author first edition, xviii + 685 pages, ISBN 9780030696404 / 0030696402, Library of Congress Control Number 68020077. Exclude the 1978 version that adds Joseph D. Novak and Helen Hanesian, and the 1976 Spanish translation. Source coverage: a third-party hosted 662-page English scan/OCR contains title/copyright pages, Ausubel's January 1968 preface, full 17-chapter contents, body, references and index; core chapters were searched and sampled, not every page proofread. The scan is not publisher-authorized, OCR has recognition errors, and printed pagination differs from scan pages.
+source_chapter:原著正式章节锚点：Chapter 1 “The Role and Scope of Educational Psychology”中学习类型分类（印刷页20–26），并联系Chapter 2 “Meaning and Meaningful Learning”（pp.37–82）。接受/发现是学习形式，有意义/机械是学习性质，两个维度不可混同；不推出“接受学习普遍优于发现学习”。
 tags: [matrix, orthogonality, meaningful-learning, debate-triage, conceptual-tool]
 related_skills: [cangjie-m109-assimilation-typing, cangjie-m109-anchor-diagnosis, cangjie-m109-five-step-lesson-loop]
 ---
