@@ -1,16 +1,18 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The authors note that authentic versus school activity is initially an underdefined distinction; they later define authentic activity as ordinary practices of a culture. Local audits must state the target culture."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-authentic-activity-audit
 description: Determine whether a learning task participates in the ordinary practices of its target culture or merely imitates school formats.
 source_sections:
   - "Authentic Activity"
   - "Activities of Students, Practitioners, and Just Plain Folks"
-
+---
 # 真实活动审计
 ## R — Role
 判断学习任务是否保留目标实践共同体中的目的、工具、线索和结果，还是只保留学校形式。
