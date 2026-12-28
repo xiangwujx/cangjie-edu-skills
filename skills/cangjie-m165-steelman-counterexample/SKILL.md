@@ -4,7 +4,7 @@ description: |
   当你要评价一个批判性理论/主张是否站得住——既不轻信也不粗暴否定，先把它放到最强版本再逐条压力测试时使用。语言信号：「先把对方最强论证讲出来」「有没有反例」「这个说法会不会太绝对」「怎么判断它对不对」。适用于理论评估、论辩准备、政策/观点评审、形成可修正判断；不适用于已经接受结论、只需执行的场合，也不把"找反例"变成抬杠。英文触发：steelman / strongest version / counterexample test / falsifiability / falsification。
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
-source_chapter: 全书第1—8章，尤其第1章霸权分析、第5章隐性课程与冲突、第8章超越意识形态再生产。最强版本重建、六类反驳与反例压力测试均为蒸馏者建构。
+source_chapter: 不对应Apple原著中的单一章节方法；以第1—8章为被审查对象。最强版本重建、不同立场反驳与反例压力测试均为蒸馏者加入的外部元方法。
 tags: [steelman, counterexample, critical-evaluation, falsifiability, balanced-judgment]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-technization-critique, cangjie-m165-crack-resistance, cangjie-m165-labeling-audit]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-technizatio
 
 ## I — 方法论骨架 (Interpretation)
 
-这是全书元层级的方法——如何公正地评价一个批判理论。它分两步：第一步"立最强版本"（steelman），把对手的论证讲到最强再评估，而不是打稻草人；第二步"反例压力测试"，用不同类型反例（学科硬核、学生能动性、流动证据、真实困难、后结构批评、保守派）逐一施压，看回应是否成立。
+这是蒸馏者在审查Apple全书时加入的外部元方法，不是Apple原著自称的方法。它分两步：第一步"立最强版本"（steelman），把待评论证讲到最强再评估，而不是打稻草人；第二步"反例压力测试"，用不同类型反例（学科硬核、学生能动性、流动证据、真实困难、后结构批评、保守派）逐一施压，看回应是否成立。
 
 解析文本的操作范例很清晰：先给阿普尔最强版本，再列六路反驳（课程技术派、经济决定论、后结构主义、经验研究派、保守主义、后殖民与性别批评），逐条评断"站得住/站不住"。关键判据是"可辩护性"：一个理论要划定自己的射程——本书极擅长"这份知识为何被当作基础"，极不擅长"这份知识是否值得学"。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-technizatio
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 蒸馏者的外部方法应用 (Past Application)
 
 ### 案例 1：六路反驳与评估（第七节表7-1）
 - **问题**：如何公正评价本书，而非简单赞成或否定？
@@ -74,8 +74,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-technizatio
 
 1. **立最强版本**：把待评主张讲到最强、最可辩护的形式，用自己的话复述到对手会点头。
    - 完成标准：最强版本比原表述更难反驳，而非更弱。
-2. **列反驳路径**：从多个不同立场列出反驳（如技术派、决定论、后结构、经验派、保守派），覆盖而非重复。
-   - 完成标准：至少三类立场不同的反驳。
+2. **列反驳路径**：从与主张实质相关的不同立场列出反驳，避免同一论点换词重复。
+   - 完成标准：覆盖主要且彼此不同的反驳类型，不设固定数量。
    - 判停条件：若只能列同一立场的不同措辞，说明立场覆盖不足，回到第2步。
 3. **做反例压力测试**：对每条主张设想具体反例，记录"可能的回应"及"是否成立"。
    - 完成标准：产出"反例—回应—成立度"三栏表。
@@ -83,8 +83,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-technizatio
    - 完成标准：给出"强处/弱处/不能越界"三类判断。
 5. **形成可修正判断**：写一句带条件的判断，并设定"什么新证据会让我改变它"。
    - 完成标准：判断可证伪，含至少一个失效条件。
-6. **一月后重写**：按解析文本第五层进阶，隔一段时间重写判断，指出态度改变处。
-   - 完成标准：能指出一处明确的态度变化。
+6. **条件性复核**：在出现新证据、关键情境变化或预先约定的复核节点时，重新检查判断。
+   - 完成标准：记录哪些证据改变或维持原判断，不设固定一个月期限。
 
 ---
 
