@@ -3,7 +3,8 @@ name: cangjie-m87-type-diagnosis
 description: |
   当你想判断一堂课、一次培训或一场讲解属于哪种形态，或困惑"为什么这堂课很热闹却没发生真正的学习"时使用。语言信号：「这堂课到底是哪一种」「学生只是在崇拜」「我讲得很精彩可学生没思考」「怎么改造我的课」。适用于听课评课、教学自检、培训设计、识别伪互动；不适用于纯流程性告知或只需传递标准答案的场景。英文触发：three types of education / Socratic vs didactic / master-disciple teaching / classroom diagnosis.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 第2章「教育的基本类型」；2.2「理论革新」；4.1「分章核心论点提取」；二.4「现实价值·三种教育类型的课堂识别」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
+source_chapter: 第2章「教育的基本类型」；2.2「理论革新」；4.1「分章核心论点提取」；二.4「现实价值·三种教育类型的课堂识别」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [diagnosis, socratic, classroom, teaching-type, maieutics]
 related_skills: [cangjie-m87-maieutic-questioning, cangjie-m87-authority-yielding, cangjie-m87-nine-step-loop, cangjie-m87-soul-signal-watch]
 ---
