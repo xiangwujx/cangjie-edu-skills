@@ -4,6 +4,7 @@ source_book: Émile Durkheim, L'évolution pédagogique en France (course 1904-1
 source_chapters: Part II chs.5-7
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Durkheim描述耶稣会学校的全天候监督、个人化指导、罗马人与
 
 ## 验收
 1938年第二部分第V–VII章原文直接支持耶稣会监督、个体化指导和竞争机制分析；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 分开分析持续个别监督、师生接触、分组和竞争机制。
+- [ ] 同时记录制度效果与纪律、竞争、监控带来的代价。
+- [ ] 将其限定为历史制度分析，不建议现代学校直接复制。
