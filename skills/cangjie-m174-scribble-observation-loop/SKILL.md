@@ -6,7 +6,7 @@ source_book: *Artful Scribbles: The Significance of Children's Drawings* — How
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: 综合Gardner, *Artful Scribbles* (1980)关于涂鸦、形式、物象和写实尝试的章节，以及Kellogg, *Analyzing Children's Art* (1969)的形态分类。五步闭环为Skill整合。
 tags: [workflow, observation-loop, five-steps, systematic, interpretation]
-related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before-semantics, cangjie-m174-double-immunity]
+related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before-semantics, cangjie-m174-double-immunity, cangjie-m172-u-curve-observation, cangjie-m173-symbol-system-lens]
 ---
 
 # 涂鸦观察法：一次走完的五步解读闭环
@@ -66,7 +66,7 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before
 
 ### 与相邻Skill的区分
 - 与four-stage-observation：阶段观察只是流程中的可选分类步骤。
-- 与double-immunity：双重免疫是解释纪律，本Skill调度完整观察流程。
+- 与double-immunity：双重免疫是解释纪律，本Skill调度完整观察流程。\n- 跨书路由：当纵向作品记录出现早期—中期—后期表现变化，并需要检验是否符合U形模式，转M172 U形观察；当问题从形态记录转为儿童如何使用符号表达意义，转M173 symbol-system-lens。
 
 ---
 
@@ -107,7 +107,7 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before
 
 - part-of 关系网络：调度 `cangjie-m174-four-stage-observation`、`cangjie-m174-syntax-before-semantics`、`cangjie-m174-double-immunity`
 - composes-with: `cangjie-m174-oscillation-permission`（第四步的执行）
-- composes-with: `cangjie-m174-scribble-archive`（第五步的执行）
+- composes-with: `cangjie-m174-scribble-archive`（第五步的执行）\n- routes-to: `cangjie-m172-u-curve-observation`（检验纵向轨迹）、`cangjie-m173-symbol-system-lens`（分析符号使用发展）
 
 ## 审计信息
 
