@@ -1,7 +1,7 @@
 ---
 name: cangjie-m176-six-misconceptions-purifier
 description: |
-  当你发现别人（或自己）把"教思维"误解成"讲思维知识""教批判""技能操练"，或反思性教学没带来反思性学习时使用。语言信号：「讲了思维知识就会想了吗」「教思维不等于教批判」「练几个技能就够了吗」「概念先理清」。适用于思维教学方案净化、概念澄清、教研、课程评审；不适用于流程执行或事实记忆任务。英文触发：six misconceptions / purify concepts / teaching thinking misconceptions / thinking vs knowledge.
+  当你需要审查“教思维”的教学观念，辨析批判性思维、反思性教学、概念讲授、技能操练、逻辑思维和一般学习之间的混淆时使用。语言信号：「讲了思维知识就会思考吗」「逻辑思维等于批判性思维吗」「练技能就够了吗」。六项误解依据Lipman第三章整理，不否定必要的技能练习和内容学习。英文触发：six misconceptions / teaching for thinking / teaching about thinking / critical thinking.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.3 “Obstacles and Misconceptions in Teaching for Thinking” (约pp.72—79)，六项误解按该章内容整理。
