@@ -4,7 +4,7 @@ description: |
   当孩子/学生犯错，你想决定"要不要惩罚、罚多重"、想用自然后果替代任意惩罚时使用。语言信号：「孩子犯错怎么办」「该不该罚」「自然后果管教」「惩罚有没有用」。适用于家庭管教、班级管理、行为矫正；不适用于错误后果过重或涉及安全、需成人立即干预的场合。英文触发：natural consequences / logical consequences / minimal punishment / non-punitive discipline.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
-source_chapter: 第三篇“Moral Education”，关于自然后果、任意惩罚、成人示范与儿童道德学习的论述。家教版自然后果清单为本Skill迁移。
+source_chapter: 第三篇「Moral Education」：自然反应、任意惩罚与成人道德示范的讨论。家教版忘带作业等例子为本Skill现代迁移。
 tags: [discipline, natural-consequence, punishment, child-rearing, minimal-intervention]
 related_skills: [cangjie-m164-interest-principle, cangjie-m164-candid-education, cangjie-m164-activity-hierarchy]
 ---
