@@ -2,8 +2,9 @@
 name: cangjie-m172-three-pillar-audit
 description: |
   当你设计或审查一门艺术/美育课程，想检查它是否只教了技巧却漏了发展规律与创作能力，或想给课程结构做体检时使用。语言信号：「这门课到底覆盖了什么」「光教画画技巧够不够」「课程结构完整吗」。适用于艺术课程设计、美育方案审查、培训体系规划；不适用于单节具体技巧课的执行。英文触发：three pillars / arts curriculum audit / development creation knowledge / curriculum coverage / project zero.
-source_book: 《艺术、心灵与大脑》 霍华德·加德纳
-source_chapter: 第2节 核心立论其一（三支柱）；F1 研究纲领；第4节 分单元核心论点（纲领单元）；第5节 零点观察法第四步；第8节 三支柱审计
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
+source_chapter: 全书五部分。将艺术发展、艺术创造力与艺术知识概括为“三支柱”是本Skill对全书研究主题的重组，不是原著正式目录或Gardner明确命名的三柱模型。
 tags: [three-pillars, curriculum, audit, arts-education, coverage, project-zero]
 related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-analysis, cangjie-m172-zero-point-portfolio, cangjie-m172-disciplined-intuition]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 
 ## I — 方法论骨架 (Interpretation)
 
-三支柱是零点项目的研究结构，也是全书的组织骨架：艺术发展（U形曲线观测）、艺术创造力（双标准检验室）、艺术知识（符号系统的贮藏室）。加德纳用这三柱把"艺术中的心灵"变成一个可系统研究的合法对象。
+本Skill把全书涉及的艺术发展、艺术创造力和艺术知识三类研究主题概括为“三支柱”，便于检查艺术课程的内容覆盖；这不是Project Zero或Gardner在本书中正式命名的固定三支柱模型，也不是本书实际的五部分目录。加德纳用这三柱把"艺术中的心灵"变成一个可系统研究的合法对象。
 
 机制是"覆盖度检查"：拿发展／创造／知识三根柱子去比对一门课程，看它覆盖了哪几柱、漏了哪柱。它对抗的是"技巧本位课程"——只教知识与技艺（第三柱），忽视发展规律（孩子在哪一臂）与创造能力（能否新颖且适当地解答）。三柱缺一，课程就是跛的。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 - **问题**：如何让"艺术认知"成为合法的研究对象？
 - **方法论的使用**：确立艺术发展、艺术创造力、艺术知识三支柱，方法兼用发展研究、实验、个案。
 - **结论**：艺术认知是真实而独立的研究领域。
-- **结果**：零点项目使艺术认知研究首次有了长期基地与清晰结构。
+- **结果**：本书展示了Gardner及相关研究者将艺术发展、创作和知识作为认知研究对象的路径；“首次”与项目制度史结论需另有项目档案支持。
 
 ### 案例 2：以三支柱审计课程（第5节 第四步／第8节 实操）
 - **问题**：学校艺术课程结构是否完整？
@@ -117,6 +118,13 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4节三支柱框架、F1框架、第5节第四步、第8节实操多处佐证，均【转述·推断】）／V2 ✓（可外推到培训体系规划等书中未明说场景）／V3 ✓（"三柱描述性强操作弱"为反直觉的坦白判断）
-- **来源文件**：霍华德·加德纳《艺术、心灵与大脑》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
+- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
+- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
+- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
+- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
+- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **审计日期**：2026-12-28
