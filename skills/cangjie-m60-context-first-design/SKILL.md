@@ -3,7 +3,8 @@ name: cangjie-m60-context-first-design
 description: |
   当你要设计课程、培训或活动，想让学习从真实情境中"长出来"而非先堆内容时使用。语言信号：「先讲内容还是先设情境」「怎么做真实任务」「课堂和生活脱节」「技术选型怎么判断」。适用于课程设计、培训、活动策划、教育技术选型；不适用于基础知识必须显性讲授的场合，也不适用于脱离真实使用场景的纯符号训练。英文触发：situated learning / context-first design / authentic task / situated cognition / technology selection.
 source_book: 《剑桥学习科学手册》 R. 基思·索耶
-source_chapter: 第二节核心立论其二（学习是情境的、社会的、具身的）；第三节F4实践框架（第14—19章）；第五节五步流程④设协作与情境；第八节跨场景思维模型①情境设计；第八节实操方法论"情境三问"
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第14—19章中与项目式/问题式学习、复杂系统、具身与交互设计相关章节。原字段中的第二节、第三节F4、第五节、第八节及“情境三问”均为解析文件内部锚点；不得据此声称这些章节正文已核验。
 tags: [situated-learning, context-design, authentic-task, technology-selection, embodied]
 related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-diagnosis, cangjie-m60-scaffolding-gradient, cangjie-m60-design-based-iteration]
 ---
