@@ -3,8 +3,8 @@ name: cangjie-m180-firm-not-harsh
 description: |
   当父母需要在儿童日常管教中执行已经明确的规则，却容易因情绪而吼叫、威吓或反复让步时使用。重点是德雷克斯原著中的“坚定而不强硬”原则：平静、一致地落实界限，并配合鼓励。若用户需要用“和善/坚定”双坐标矩阵诊断自身姿态或设计双句回应，优先使用 M129《正面管教》的应用版。英文触发：Dreikurs firm without harshness / consistent child boundaries / calm rule enforcement.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第7章关于坚定与和善、界限及亲子合作的讨论；第6章自然/逻辑结果为相关补充。将其整理为“坚定而非强硬”对照表是本Skill操作化。
+source_edition: First edition: New York, 1964, x + 335 pp.; catalogue records vary between Duell, Sloan and Pearce and Hawthorn Books/Hawthorn-Dutton. Later English reissues include E.P. Dutton (1987) and Plume/Penguin (first Plume printing 1990, 335 pp.). The chapter numbering in the 1990 Plume contents (e.g., Ch.18 “Action! Not Words,” Ch.31 “Listen,” Ch.38 “Talk with Them, Not to Them”) differs from early-edition discussion outlines (which list “Action, Not Words” as Ch.20). Current chapter anchors follow the 1990 Plume contents unless stated otherwise. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, 440 pp., ISBN 9787513940535. The direct English base of the Chinese editions is not independently confirmed.
+source_chapter: 1990 Plume版第7章“Be Firm Without Dominating”（p.86起）；第6章“The Use of Natural and Logical Consequences”为相关补充。将其整理为“坚定而非强硬”对照表是本Skill操作化。
 tags: [firmness, boundaries, discipline, respect, gentle]
 related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m180-natural-logical-consequences, cangjie-m180-act-dont-talk, cangjie-m180-encouragement-refill]
 ---
@@ -13,9 +13,9 @@ related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m180-natural-logical
 
 ## R — 原文 (Reading)
 
-> 「坚定是对规则与界限的忠诚，强硬是对权力的使用；坚定的父母不需要提高音量、不需要胜利的姿态——界限的一致执行本身即是全部的说服。」【原文】
+> 「坚定是对规则与界限的忠诚，强硬是对权力的使用；坚定的父母不需要提高音量、不需要胜利的姿态——界限的一致执行本身即是全部的说服。」【转述·概括；未逐字核验】
 
-— 据解析文本「4.2 坚定而非强硬」与「2.2 理论革新」【原文】，锚点：4.2坚定而非强硬（第7章）、2.2理论革新、六.第六步、7.1论点五
+— 据解析文本「4.2 坚定而非强硬」与「2.2 理论革新」【转述·概括；未逐字核验】，锚点：4.2坚定而非强硬（第7章）、2.2理论革新、六.第六步、7.1论点五
 
 ---
 
