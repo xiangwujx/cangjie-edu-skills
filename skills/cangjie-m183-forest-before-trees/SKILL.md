@@ -6,7 +6,7 @@ source_book: 《童年與解放》/《童年与解放》 — 黄武雄；本轮�
 source_edition: Original edition: 人本教育基金會, Taipei, 1994 (the work was previously developed under the title 《人與世界》); 1995 second printing/edition. Expanded version: 左岸文化, 2004, *童年與解放衍本*, ISBN 9867865608. 20th-anniversary edition: 左岸文化, 2013, *童年與解放衍本*, 320 pp., ISBN 9789866723865. Simplified Chinese edition: *童年与解放*, 首都师范大学出版社, 2009, ISBN 9787811195101, 191 pp.; reprinted 2011.
 source_chapter: 关于“掌握整体特征的能力”与经验先行、延迟分析的论述。森林先于树木律为本Skill命名的教学原则，不是作者已验证的普遍认知发展定律。
 tags: [whole-first, gestalt, intuition-before-analysis, delayed-abstraction, onboarding]
-related_skills: [cangjie-m183-whole-utterance-trial, cangjie-m183-dual-capacity-lens, cangjie-m183-nine-step-creative-loop, cangjie-m183-tacit-guardian]
+related_skills: [cangjie-m183-whole-utterance-trial, cangjie-m183-dual-capacity-lens, cangjie-m183-nine-step-creative-loop, cangjie-m183-tacit-guardian, cangjie-m182-experience-ladder-triangle]
 ---
 
 # 森林先于树木律：先见全貌，再入细节
@@ -67,7 +67,7 @@ related_skills: [cangjie-m183-whole-utterance-trial, cangjie-m183-dual-capacity-
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m183-whole-utterance-trial` 的区别：森林律是跨领域总原则，整句试误是语言/习得领域的具体三步机制，后者更专门。
-- 与 `cangjie-m183-nine-step-creative-loop` 的区别：森林律只管"整体先于分析"这一段次序，九步闭环是含情境、试误、配平、审计的完整闭环。
+- 与 `cangjie-m183-nine-step-creative-loop` 的区别：森林律只管"整体先于分析"这一段次序，九步闭环只在需要把情境、试误、配平、审计和默会沉淀整合为端到端方案时调用。\n- 与 `cangjie-m182-experience-ladder-triangle` 的区别：本Skill只决定整体进入与分析的先后；经验—抽象—想象三角进一步安排经验如何结晶为抽象、再由想象回照经验。
 
 ---
 
