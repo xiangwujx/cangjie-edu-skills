@@ -9,6 +9,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
+related_skills: [cangjie-m135-meta-analysis-evidence-appraisal, cangjie-m104-learning-evidence-inference-audit, cangjie-m130-educational-research-knowledge-claim-audit]
 name: cangjie-m136-learning-science-evidence-synthesis
 description: Integrate learning research into a bounded, evidence-aware account of how learning works.
 source_chapters:
