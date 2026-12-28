@@ -9,7 +9,7 @@ tags: [community-of-inquiry, dialogue, public-reasoning, democracy, facilitation
 related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, cangjie-m175-teacher-withdrawal]
 ---
 
-# 探究共同体：把教室变成公共推理的场所
+# 探究共同体：围绕共同问题检验理由
 
 ## R — 原著依据 (Reading)
 
