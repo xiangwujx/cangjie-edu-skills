@@ -66,7 +66,7 @@ related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-science-priorit
 - 「谁的知识最有价值 / 课程是谁定的」
 - 「为什么是这门课 / 谁被排除在外」
 - 「这是客观的吗 / 谁定义的标准」
-- 英文：who's knowledge / curriculum politics / hidden curriculum / power and knowledge
+- 英文：whose knowledge / curriculum politics / hidden curriculum / power and knowledge
 
 ### 与相邻 skill 的区分
 
@@ -100,12 +100,12 @@ related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-science-priorit
 
 ### 常见误用与失效模式（本Skill归纳）
 
-- 把价值预设伪装成客观科学——等级表的家长制编码。
+- 把价值预设伪装成客观科学——五类活动与知识价值排序中的时代性编码。
 - 只排序不审查——忽略谁受益谁被排除。
 
 ### 理论局限与待核问题（评析者判断）
 
-- 斯宾塞本人未见课程政治学（阿普尔1979在其后一个多世纪）。
+- Spencer没有使用当代课程政治学框架审查自己的知识排序；Apple的批判属于后续理论参照。
 - 自由放任意识形态——教育服务竞争的国家中立性幻觉。
 - 霍夫施塔特的历史清算：斯宾塞主义在美国的政治化使其教育思想背上意识形态原罪。
 
