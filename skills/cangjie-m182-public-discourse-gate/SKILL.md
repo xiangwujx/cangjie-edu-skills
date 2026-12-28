@@ -6,7 +6,7 @@ source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
 source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于教育改革应发展公共论述的篇章及教改对话录。公共论述守门律为本Skill应用工具。
 tags: [public-discourse, dissent, education-reform, decision-making, dialogue]
-related_skills: [cangjie-m182-clown-hat-detector, cangjie-m182-two-tasks-audit, cangjie-m182-subject-experience-thinking]
+related_skills: [cangjie-m182-clown-hat-detector, cangjie-m182-two-tasks-audit, cangjie-m182-subject-experience-thinking, cangjie-m116-practical-inquiry-model]
 ---
 
 # 公共论述守门律：重大决定，留一个异议席位
@@ -67,6 +67,7 @@ related_skills: [cangjie-m182-clown-hat-detector, cangjie-m182-two-tasks-audit, 
 - 与 `cangjie-m182-clown-hat-detector` 的区别：小丑帽检测拆表演，本 skill 开空间；一个降仪式浓度，一个给异议席位。
 - 与 `cangjie-m182-two-tasks-audit` 的区别：两件事审计判断决定内容是否合法，本 skill 判断决策过程是否留有论述空间。
 - 与 `cangjie-m182-subject-experience-thinking` 的区别：主体经验关注学生的思考是否有自己的经验可依，本 skill 关注决定是否有公开的异议通道。
+- 与M116实践探究模式区分：本Skill审查决策程序是否保留真实异议、记录未采纳意见并设置复议；M116实践探究模式从具体课程困境出发组织多方审议、理论适配和行动反馈。前者是公共论述程序守门，后者是课程实践问题解决框架。
 
 ---
 
@@ -120,6 +121,7 @@ related_skills: [cangjie-m182-clown-hat-detector, cangjie-m182-two-tasks-audit, 
 - composes-with: `cangjie-m182-clown-hat-detector`（用异议席位防止表演固化）
 - composes-with: `cangjie-m182-two-tasks-audit`（论述围绕两件事这一原点展开）
 - composes-with: `cangjie-m182-subject-experience-thinking`（论述质量依赖主体的经验与抽象能力）
+- contrasts-with: `cangjie-m116-practical-inquiry-model`（公共异议与复议机制 vs 课程实践问题的集体审议流程）
 
 ## 审计信息
 
