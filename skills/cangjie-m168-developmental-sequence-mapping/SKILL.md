@@ -3,8 +3,8 @@ name: cangjie-m168-developmental-sequence-mapping
 description: |
   当你面对孩子的成长、技能习得或用户旅程，想弄清"先发生什么、后发生什么"，而不是急着打分评级时使用。语言信号：「先会什么才会什么」「是不是落后了」「里程碑怎么排」「顺序乱了」。适用于婴幼儿发展评估、技能路径设计、用户旅程梳理、 curriculum 排序；不适用于需要绝对时限承诺的诊断，也不适用于缺乏纵向记录的场景。英文触发：developmental sequence / milestones / sequence before level / developmental map / order of acquisition.
 source_book: 《儿童心理之研究》 — 陈鹤琴（1925年初版，商务印书馆）
-source_edition: Original: 商务印书馆, Shanghai, 1925, 2 vols., 24 chapters. Original 1925 upper and lower scans located; searchable text cross-checks use accessible scan-derived OCR copies. Exact page-by-page alignment against every 1925 scan page has not been completed. Modern reprint: 商务印书馆, 2021, 549 pp., ISBN 9787100192262 (two original volumes consolidated); reprinted again in 2023. This is a Chinese original work, not a translation. Do not mix original-volume page numbers with the 2021 consolidated reprint.
-source_chapter: 第2章“幼稚期之意义”；第3—4章“一个儿童发展的程序（及续）”；第6章“一个儿童动作的发展”。发展程序图为从单一个案材料中提炼的观察工具，不等于群体常模。
+source_edition: 1925 first edition: 商务印书馆，上海，两册；上册10章、下册14章。Wikimedia Commons所存原版扫描：上册345个扫描页、下册421个扫描页（扫描页数不等于书内印刷页数）。后期版本的下册目录发生实质变化；商务印书馆2021年重印本（549页，ISBN 9787100192262）的目录与后期结构一致，而不同于1925年初版。2021重印本的具体底本版权页尚未取得，依据目录判断其采用后期版本文本，不能直接称为1925年初版影印。1925年初版下册第14章为“环境与儿童”、第15章为“感觉与知觉”、第24章为“研究三岁以内儿童之方法”；2021版相应位置为“知识”“学习”“研究两岁以内儿童之方法”。当前仓库与用户Library未找到可复核的扫描OCR全文；原版扫描为图像页，当前核验以书目、目录页和已查看的扫描页为依据，不宣称全书逐页正文核验。
+source_chapter: 1925年初版上册第2—6章：“幼稚期之意义”（p.41）、“一个儿童发展的程序”（pp.54、95）、“儿童身体之发展”（p.151）、“一个儿童动作的发展”（p.190）。这些上册篇目与1947/2021后期目录的前13章相同。
 tags: [developmental-sequence, milestones, curriculum-order, diagnosis, mapping]
 related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-intervention-revalidation-loop, cangjie-m168-theory-case-conclusion]
 ---
