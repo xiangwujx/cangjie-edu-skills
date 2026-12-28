@@ -338,3 +338,26 @@ M88与M148均有 `falsifiability-audit` 同名 Skill，但对象不同：M88侧�
 本轮重点处理了五变量模型的乘法化断言、知识建构中的强制逐轮改写、元认知校准中的强制双向偏差、项目支架的固定数量/迁移门槛，以及婴幼儿互动技能中的强制分类、固定脚本、观察推断混淆和非自愿表达要求。
 
 网络快照中的11个新增修订节点SHA已刷新。图的908节点和关系数量保持不变；原 `generated_from_tree` 仍指向图构建时的基树，当前Skill文件SHA以快照各节点 `sha` 为准。
+
+
+### 方法逻辑闭合阶段性覆盖：M58—M67
+
+截至本轮，已按目录完成M58—M67十本书、70张Skill的正文方法逻辑审查：
+
+| 书目范围 | Skill数 | 针对性修订 | 审计记录 |
+|---|---:|---:|---|
+| M58—M60 | 21 | 20 | BATCH-01、BATCH-02及REPAIR-LOG |
+| M61 | 7 | 5 | `METHOD-LOGIC-CLOSURE-AUDIT-M61-2026-12-28.md` |
+| M62 | 7 | 6 | `METHOD-LOGIC-CLOSURE-AUDIT-M62-2026-12-28.md` |
+| M63 | 7 | 7 | `METHOD-LOGIC-CLOSURE-AUDIT-M63-2026-12-28.md` |
+| M64 | 7 | 7 | `METHOD-LOGIC-CLOSURE-AUDIT-M64-2026-12-28.md` |
+| M65 | 7 | 7 | `METHOD-LOGIC-CLOSURE-AUDIT-M65-2026-12-28.md` |
+| M66 | 7 | 7 | `METHOD-LOGIC-CLOSURE-AUDIT-M66-2026-12-28.md` |
+| M67 | 7 | 7 | `METHOD-LOGIC-CLOSURE-AUDIT-M67-2026-12-28.md` |
+| **合计** | **70** | **66** | — |
+
+4张未修改的Skill经本轮检查暂时保留：M58 intuition-guard、M61 concept-change-loop、M61 design-research-loop、M62 recognition-conditions-audit。保留不等于原著正文或全部引文已核验。
+
+M58—M60组合流程完成10个桌面场景回归；M63—M67完成12个桌面场景回归。两组均为人工判读，不是运行时路由准确率测试。
+
+**重要边界：**本轮方法逻辑审查已覆盖70张Skill，不代表908张全库方法逻辑验收完成。下一步继续按目录进入M68及后续书目；各书原著正文可得范围仍按单张Skill的source_edition/source_chapter字段分别记录，不能把方法逻辑自洽等同于原著核验通过。
