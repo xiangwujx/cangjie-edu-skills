@@ -3,8 +3,8 @@ name: cangjie-m102-classification-audit
 description: |
   当你想诊断一个组织或课程里"知识边界"是强是弱——是部门墙林立还是项目制融合，以及评估弱边界的整合成本时使用。语言信号：「部门墙太厚」「该分工还是打通」「学科该分还是合」「边界是墙还是地图」。适用于组织结构诊断、课程分科设计、跨学科整合评估；不适用于只需执行既定分工或边界无关的纯技术任务。英文触发：classification / knowledge boundaries / departmental silos / integration / strong-weak classification.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 分类与框限篇（第三、四卷传统）；F2语法框架①；第4章关键核心概念「分类」；第8章模型2分类审计；第5章五步流程第2步（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
+source_edition: Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, Rowman & Littlefield, 2000 revised edition, *Class, Codes and Control*, Vol. 5, ISBN 0-8476-9575-1 (hardcover), 0-8476-9576-X / 9780847695768 (paperback). First edition 1996. The 2000 revision contains an introduction and 11 chapters; Chapters 4, 9 and 11 are additions/revisions, while other chapters revise earlier papers and volumes. Source coverage: publisher-authorized preview includes bibliographic pages, contents, revised-edition introduction and the original-edition introduction “Democracy and Pedagogic Rights” in continuous text; continuous full text of 2000 Chapters 1–11 was not obtained. Distinct source works include Bernstein (1975), *Class, Codes and Control* Vol. III (1977), “Code, Modalities and the Process of Cultural Reproduction” (1981), Vol. IV (1990), and “Vertical and Horizontal Discourse” (1999); these are not interchangeable with the 2000 book.
+source_chapter:候选原著章节：2000修订版Chapter 1 “Pedagogic Codes and Their Modalities of Practice”；重要前置来源为*Class, Codes and Control* Vol. III（1977）相关章节。2000年Chapter 1连续正文未取得。Classification分析类别边界及其权力关系，不等于组织部门墙或学科数量。旧解析文件F1、4.2、模型1为内部锚点。
 tags: [classification, knowledge-boundaries, silos, integration, curriculum-structure]
 related_skills: [cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-code-switching-awareness, cangjie-m102-device-three-rules]
 ---
