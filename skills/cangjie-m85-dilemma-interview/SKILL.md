@@ -3,8 +3,8 @@ name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 第4章「方法论篇：两难故事与结构评分」；第3章「F2 方法论框架」；第6章「核心论点·两难故事法」；第8章「实操方法论④ 自我两难访谈」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
+source_edition: Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*, Harper & Row, San Francisco, 1981 first edition, 441 pages, *Essays on Moral Development*, Vol. 1, ISBN 0-06-064760-4 / 9780060647605. This is an essay/chapter collection, not a single-author monograph: Chapter 3 is co-authored with Rochelle Mayer, Chapter 7 with Donald Elfenbein, and Chapter 9 with Clark Power. Source coverage limit: full 10-chapter table of contents, chapter authorship and bibliographic records checked; continuous 1981 collection text not read. The 1971 original text for Chapter 1 was read; other original papers and abstracts have varying partial access. Do not attribute every chapter or later method to Kohlberg alone.
+source_chapter:无可确认的1981年卷集专属章节锚点。第2章 “Education for Justice: A Modern Statement of the Socratic View”（p.29）和第5章 “Justice as Reversibility”（p.190）只提供相关理论背景；两难访谈与阶段评分程序主要须追溯Kohlberg早期博士研究及后续访谈研究，不能归为本卷集固定方法。解析文件中的第4章/第3章/第6章/第8章均为内部锚点。
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue, cangjie-m85-reversibility-test]
 ---
