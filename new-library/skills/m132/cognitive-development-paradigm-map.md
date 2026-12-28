@@ -5,8 +5,12 @@ description: |
 source_book: John H. Flavell, Patricia H. Miller, and Scott A. Miller, Cognitive Development, 4th ed. (Prentice Hall, 2002)
 source_chapters:
   - Chapter 1, Introduction
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_edition: "Target: 2002 fourth English edition, ISBN 0137915756, 423 pages. The Chinese translation (East China Normal University Press, 2002) explicitly identifies itself as the fourth edition. Earlier history: 1977 first edition by Flavell alone; 1985 second edition by Flavell alone; 1993 third edition revised by Patricia H. and Scott A. Miller. Available source text is limited to the 2002 preface, table of contents, book descriptions, and partial previews; no complete continuous text was obtained."
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "2002 fourth-edition preface, contents, publisher descriptions and partial previews; no complete continuous English text"
 related_skills:
   - cangjie-m132-developmental-constraints-analysis
   - cangjie-m132-conceptual-change-approach-boundary
