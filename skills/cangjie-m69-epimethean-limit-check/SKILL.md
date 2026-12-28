@@ -3,6 +3,7 @@ name: cangjie-m69-epimethean-limit-check
 description: |
   当你评估一个技术、发展方案或职业期待是否暗中假设人是"全能的"，因而制造新依赖，或想为制度设计匹配一种"承认有限"的人观时使用。语言信号：「这方案假设人什么都能自己搞定」「越帮忙越依赖」「它把人当全知全能」「承认做不到是不是就算了」。适用于技术伦理评估、发展/援助项目审查、职业倦怠诊断、个人期待校准；不适用于需要鼓励突破能力边界的激励场景，也别把"有限"读成消极无能。英文触发：Epimethean / Promethean / hubris / human limits / technology ethics.
 source_book: 《去学校化社会》 伊万·伊利奇
+source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第七章「'厄庇米修斯式的人'的再生」；第三节「M4两种人模型」；表6-1「厄庇米修斯式的人」；表6-2 判断J10（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [human-limits, epimethean, technology-ethics, dependency, critique]
 related_skills: [cangjie-m69-institution-spectrum-lens, cangjie-m69-learning-web-design, cangjie-m69-diagnosis-solution-gap-audit]
