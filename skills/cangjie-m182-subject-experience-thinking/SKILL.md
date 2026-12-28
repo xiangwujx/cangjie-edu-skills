@@ -3,7 +3,7 @@ name: cangjie-m182-subject-experience-thinking
 description: |
   当学生（或你自己）能说出一堆观点却全是搬运来的、没有自己的经验可依，或你想让"独立思考"不只是门技巧课时使用。语言信号：「他说的都是背来的」「说得很溜但没有自己的想法」「独立思考课上了还是没想法」「通识课变成了另一种灌」。适用于通识教育设计、表达与写作指导、判断思考是否真正属于主体；不适用于纯事实记背任务或缺乏经验条件的大规模标准化备考。英文触发：independent thinking rooted in experience / subject experience / no ideas of one's own / thinking is not parroting.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于“独立思考与主体经验”及社区大学的相关论述。主体经验思考模型为本Skill的归纳。
 tags: [subject-experience, independent-thinking, authorship, general-education, knowledge]
 related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-experience-ladder-triangle, cangjie-m182-public-discourse-gate]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-experience-ladder-t
 
 ## R — 原文 (Reading)
 
-> 「独立思考不是思维技巧课程，而是主体经验的开花——没有自己的经验可思，'思考'只是他人观点的搬运；通识教育若脱离主体经验，会退化为另一种套装。」【原文】
+> 「独立思考不是思维技巧课程，而是主体经验的开花——没有自己的经验可思，'思考'只是他人观点的搬运；通识教育若脱离主体经验，会退化为另一种套装。」【转述·概括；未逐字核验】
 
-— 据解析文本「4.2 独立思考与主体经验」【原文】，锚点：3第六环·主体、4.1篇三之二、2.2三角辩证、6第五步·抽象跟进、7.1论点四
+— 据解析文本「4.2 独立思考与主体经验」【转述·概括；未逐字核验】，锚点：3第六环·主体、4.1篇三之二、2.2三角辩证、6第五步·抽象跟进、7.1论点四
 
 ---
 
