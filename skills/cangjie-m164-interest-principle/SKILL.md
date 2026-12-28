@@ -4,7 +4,7 @@ description: |
   当你设计教学或学习活动时，想用兴趣而非强制来驱动学习、处理"学生不愿学/一学就痛苦"的问题时使用。语言信号：「怎么让学生愿意学」「一上课就走神」「强制背诵有用吗」「兴趣是最好的老师」。适用于课堂教学设计、自学动力设计、培训 engagement、反填鸭教学；不适用于必须经历的枯燥基础训练阶段。英文触发：interest principle / pleasure and pain / intrinsic motivation / anti-rote learning.
 source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
 source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第二篇《智育》；第2节 核心立论⑥（兴趣原则）；第3节 F4兴趣框架；第4节 对比锚"对极是强制教育"；第8节 模型4
+source_chapter: 第二篇「Intellectual Education」：顺应心智自然发展、兴趣、由具体到抽象与主动学习的讨论。兴趣检查表为本Skill的现代操作化。
 tags: [interest, motivation, pleasure, engagement, anti-rote]
 related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, cangjie-m164-activity-hierarchy]
 ---
