@@ -114,7 +114,7 @@ related_skills: [cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecolo
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m185-measurement-scaling`（选测量工具 vs 查自评一致性）
+- complements: `cangjie-m185-measurement-scaling`（选测量工具 vs 查自评一致性）
 - complements: `cangjie-m185-regulation-ecology-map`（查监控精度与查社会分布互补）
 - audited-by: `cangjie-m185-four-part-reading`（用四段检读核查校准证据）
 - part-of: `cangjie-m185-handbook-five-steps`（「择」与「辨」环节的诊断工具）
