@@ -3,7 +3,8 @@ name: cangjie-m64-binary-pressure-test
 description: |
   当你遇到"不是A就是B""要么支持要么反对"的二选一叙事，想检验它是否穷尽、是否被偷换成连续谱时使用。语言信号：「非此即彼」「这就是立场问题」「没有中间地带」。适用于文明冲突论、主义之争、公共政策辩论、立场表态分析；不适用于确实只有两种互斥选项的形式逻辑判断。英文触发：false dichotomy / binary framing / either-or / false dilemma / spectrum test.
 source_book: 《教育与宗教的冲突》 井上哲次郎
-source_chapter: 第二节论点A「以'国家主义／世界主义'的二分定性整场冲突」；第四节模型二「二分对举的压强测试」；第三节二「核心概念：国家主义／世界主义」；第六节二「缺陷二：二分代替分析」
+source_edition: 井上哲次郎『教育ト宗教ノ衝突』／『教育と宗教の衝突』，1893年4月增补第二版，敬業社等，183页。国立国会图书馆书目ID 000000459960，数字资料DOI 10.11501/814826。来源范围限制：当前确认NDL书目、版本和数字化记录，未读取183页连续日文正文；不得将中文解析文件内容写成原著已核验结论。
+source_chapter: 中文解析文件内部锚点：第二节论点A、第三节二、第四节模型二、第六节二。1893年日文原著正式章节和正文未直接核验；本Skill是分析者的论证分析工具，不是原著方法。
 tags: [false-dichotomy, binary, framing, middle-ground, critical-thinking]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-case-representativeness, cangjie-m64-polemic-triage, cangjie-m64-freedom-bisection]
 ---
