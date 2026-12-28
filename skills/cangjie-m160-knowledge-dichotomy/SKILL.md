@@ -6,7 +6,7 @@ source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970�
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
 source_chapter: 第一讲pp.16–19关于物理知识、逻辑—数学知识、简单抽象与反思抽象；第二讲pp.21–23关于操作与结构。二分学习卡为本Skill建构。
 tags: [knowledge-types, dichotomy, learning-method, physical, logico-mathematical]
-related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-schema-governance, cangjie-m160-conflict-design]
+related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-schema-governance, cangjie-m160-conflict-design, cangjie-m160-operation-structure-audit]
 ---
 
 # 知识二分刀：物理知识问经验，逻辑数学知识问动作
