@@ -1,0 +1,82 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 746,
+    "end": 752,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m163-item-type-match",
+      "related_skills": [
+        "cangjie-m163-blueprint-table",
+        "cangjie-m163-quality-triad",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "8c0bc4befb114154874683e6dd3a7ce7adfc6766"
+    },
+    {
+      "id": "cangjie-m163-quality-triad",
+      "related_skills": [
+        "cangjie-m163-item-type-match",
+        "cangjie-m163-assessment-loop",
+        "cangjie-m163-evaluation-formula"
+      ],
+      "blob_sha": "26b89f89fd99825c40c622f16a1eeb1ab305971a"
+    },
+    {
+      "id": "cangjie-m164-life-activity-matrix",
+      "related_skills": [
+        "cangjie-m164-science-priority",
+        "cangjie-m164-curriculum-politics",
+        "cangjie-m164-interest-principle"
+      ],
+      "blob_sha": "18482880df17eb13fcfd92e25dab320d74e4c5d4"
+    },
+    {
+      "id": "cangjie-m164-moral-consistency",
+      "related_skills": [
+        "cangjie-m164-natural-consequence",
+        "cangjie-m164-interest-principle",
+        "cangjie-m164-curriculum-politics"
+      ],
+      "blob_sha": "7696e008d82d97e0de2efb48564388e38c3e48c6"
+    },
+    {
+      "id": "cangjie-m164-curriculum-politics",
+      "related_skills": [
+        "cangjie-m164-life-activity-matrix",
+        "cangjie-m164-science-priority",
+        "cangjie-m164-recapitulation"
+      ],
+      "blob_sha": "085c20304c9cc324b71c0b265b41538e867e94d6"
+    },
+    {
+      "id": "cangjie-m164-interest-principle",
+      "related_skills": [
+        "cangjie-m164-recapitulation",
+        "cangjie-m164-natural-consequence",
+        "cangjie-m164-life-activity-matrix"
+      ],
+      "blob_sha": "b7d4939a9e41c56b31da441eb9c610a462408217"
+    },
+    {
+      "id": "cangjie-m164-natural-consequence",
+      "related_skills": [
+        "cangjie-m164-interest-principle",
+        "cangjie-m164-moral-consistency",
+        "cangjie-m164-life-activity-matrix"
+      ],
+      "blob_sha": "55e6a03174fb6ae0d6bcad9b9792ffd9112df771"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
