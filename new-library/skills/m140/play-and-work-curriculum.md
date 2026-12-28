@@ -41,3 +41,6 @@ source_chapters:
 - activity-based-thinking
 - subject-matter-reorganisation
 - democratic-education-audit
+- vygotsky-play-development-analysis
+- cangjie-m143-learning-through-play-and-practice
+- cangjie-m127-reading-as-creative-experience
