@@ -71,7 +71,7 @@ related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critic
 
 ## E — 可执行步骤 (Execution)
 
-1. **围圈平权**： physically 围坐，取消"先回应再发言"的规程。
+1. **围坐平权**：师生围坐，取消僵化的轮流发言规程，让成员可以承接彼此的真实困惑。
    - 完成标准：无统一发言格式，人人可接话。
 2. **以原话启动**：从参与者的一句原话开始讨论。
    - 完成标准：第一句话来自成员而非教案。
