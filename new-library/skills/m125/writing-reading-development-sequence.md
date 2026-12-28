@@ -12,6 +12,9 @@ related_skills:
   - cangjie-m125-sensory-to-intellectual-bridge
   - cangjie-m125-teacher-presentation-withdrawal
   - cangjie-m125-sensory-material-design
+  - cangjie-m144-language-sound-and-word-learning
+  - cangjie-m127-reading-as-creative-experience
+  - cangjie-m82-written-language-prehistory
 ---
 
 # 读写发展的分解与衔接
