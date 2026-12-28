@@ -49,27 +49,24 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-scribble-arch
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 儿童以前画得更复杂，现在又出现简单涂鸦。
+2. 换了材料或任务后，作品表现明显变化。
+3. 教师想判断表现变化是探索、任务差异还是持续困难。
+4. 家长担心儿童“退步”，需要基于连续材料判断。
+5. 发展记录中出现非线性变化，想避免简单排名。
 
-1. 孩子以前画得"更好"，现在退回简单涂鸦，家长很焦虑。
-2. 学习者出现"倒退"表现，想判断是正常回摆还是真退步。
-3. 设计发展评价，想避免用阶梯等级给成长贴标签。
-4. 面对"阶段是严格的吗"的疑问，想给出编年而非阶梯的解释。
-5. 想疏导"孩子是不是变差了"的育儿焦虑。
+### 语言信号
+- 「以前画得更复杂，现在怎么简单了」
+- 「换材料后表现变了」
+- 「这是真退步吗」
+- 英文：apparent regression / developmental variation / drawing performance fluctuation
 
-### 语言信号（出现这些就应激活）
-
-- 「怎么又倒退回去了 / 是不是退步了」
-- 「以前会画现在不会了 / 阶段是严格的吗」
-- 「回摆 / 序列不是阶梯」
-- 英文：oscillation / developmental backslide / stages not steps / regression in drawing
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m174-four-stage-observation` 的区别：四阶段给坐标，本 skill 给"坐标非阶梯"的校正——一个定位，一个防止误用。
-- 与 `cangjie-m174-scribble-archive` 的区别：档案提供长期轨迹证据，回摆许可提供解读原则——证据 vs 原则。
+### 与相邻Skill的区分
+- 与four-stage-observation：前者解释表现波动，后者描述形态类别。
+- 与scribble-archive：档案提供纵向证据，本Skill判断如何解释变化。
 
 ---
 
