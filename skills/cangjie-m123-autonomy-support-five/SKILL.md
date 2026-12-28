@@ -5,7 +5,7 @@ description: |
 source_book: 《内在动机：自主掌控人生的力量》 爱德华·L.德西、理查德·弗拉斯特
 source_chapter: 第10章「从他人的角度出发：如何促进自主」；4.2支持自主；第九环方法论（第10—11章）；9.2管理场景·自主支持型领导五原则
 tags: [autonomy-support, parenting, management, structure, boundaries]
-related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-informational-reframe, cangjie-m123-motivation-nine-step]
+related_skills: [cangjie-m123-three-needs-audit, cangjie-m123-controlling-informational-reframe, cangjie-m123-motivation-nine-step, cangjie-m92-intrinsic-motivation-three, cangjie-m154-motivation-three-plug, cangjie-m184-choice-conditions]
 ---
 
 # 支持自主五操作：既给选择，又立界限
