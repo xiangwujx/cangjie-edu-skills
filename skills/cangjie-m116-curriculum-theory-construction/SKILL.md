@@ -5,6 +5,7 @@ source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
 source_edition: 1996年初版（页码锚点）；2020年第二版（目录交叉核验，正文页码未核）
 source_chapter: 第四编第十一章
+tags: [curriculum-theory, theory-construction, historical-development, teaching-theory]
 source_chapter_status: 目录核验；理论构建类型与论证细节待原文核验
 source_page_anchor_1996: "第十一章p.240；第一至三节p.240、251、258"
 source_page_anchor_2020: 未核验；不得沿用1996版页码
