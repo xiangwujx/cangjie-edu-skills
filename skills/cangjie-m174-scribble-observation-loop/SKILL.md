@@ -1,7 +1,7 @@
 ---
 name: cangjie-m174-scribble-observation-loop
 description: |
-  当你需要对一幅幼儿涂鸦或一段儿童绘画发展做一次完整、可复用的观察解读，而手头只有零散直觉时，按"涂鸦观察法五步"走完闭环。语言信号：「怎么完整看懂儿童画」「给我一套观察流程」「从哪几步解读涂鸦」「系统解读一遍」。适用于家长、幼儿教师、研究者的完整涂鸦解读流程；不适用于单点快速判断，也不输出"像不像/天才/垃圾"的整体标签。英文触发：scribble observation loop / five-step drawing analysis / systematic interpretation / child drawing workflow.
+  当你需要对儿童涂鸦进行一次完整、克制、可复查的观察时，使用本Skill整合的五步流程：情境、描述、分类、询问意义、纵向复查。语言信号：「怎么系统观察儿童画」「给我一套涂鸦观察流程」。五步法是Skill工作流，不是Gardner原著程序，也不输出天赋或心理诊断。英文触发：scribble observation loop / five-step drawing analysis / child drawing workflow.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: 综合Gardner, *Artful Scribbles* (1980)关于涂鸦、形式、物象和写实尝试的章节，以及Kellogg, *Analyzing Children's Art* (1969)的形态分类。五步闭环为Skill整合。
