@@ -3,7 +3,8 @@ name: cangjie-m73-subjectivity-myth-audit
 description: |
   当课堂、会议或活动看起来热闹活跃，却说不清到底学到了什么；或你想审计一个改革指标测的是"学习本身"还是"学习的外观"时使用。语言信号：「讨论很热闹但没深度」「指标好看却没效果」「小组合作流于形式」「活跃不等于学习」。适用于课堂改革评估、会议质量诊断、改革指标设计；不适用于纯知识记忆核验或需要快速鼓动气氛的场合。英文触发：subjectivity myth / appearance vs substance / superficial cooperation / learning theater.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 四.2概念五「主体性神话（批判）」；三.第一步诊断层；六.STEP1外观剥离；7.1论点三；7.2核心短句
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
+source_chapter: 四.2概念五「主体性神话（批判）」；三.第一步诊断层；六.STEP1外观剥离；7.1论点三；7.2核心短句（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [diagnosis, appearance-vs-substance, myth-audit, reform, classroom]
 related_skills: [cangjie-m73-moist-classroom-lens, cangjie-m73-relationship-rebuild-sevensteps, cangjie-m73-listening-first-protocol]
 ---
