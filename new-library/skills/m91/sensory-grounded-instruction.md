@@ -4,6 +4,7 @@ source_book: Johannes Amos Comenius, Didactica Magna (1657)
 source_chapters: 17-21
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Comenius通过自然对象、工艺操作、图像和教材说明，主张从可
 
 ## 验收
 1657年题名页和第17–21章支持对象、感官经验、例证和教学方法之间的联系；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将感官经验、对象观察、图像/实例与概念说明联系起来。
+- [ ] 区分原著的直观原则与本库设计的现代教学步骤。
+- [ ] 不把“何时撤除实物”或固定支架流程冒充Comenius原文。
