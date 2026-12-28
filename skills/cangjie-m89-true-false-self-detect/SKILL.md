@@ -3,7 +3,8 @@ name: cangjie-m89-true-false-self-detect
 description: |
   当你面对"外表很成功/很会来事，却显得空虚、没有自发的生命力"的人，或想判断一个人的顺从是适应还是真假我错位时使用。语言信号：「他什么都好就是不像自己」「太懂事让人心疼」「成功了却觉得空」「他是不是在讨好」。适用于青少年教育、职场倦怠与"优秀but空"的诊断、亲密关系中的自我压抑、人格与创作的生命力评估；不适用于只是礼貌、社交礼仪或阶段性角色适应的正常情形。英文触发：true self false self / false self disorder / compliant persona / spontaneous gesture / successful but empty.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_chapter: 第二部「孩子与家庭」；第二节「总纲与学术坐标」其五；第三节「认知迁移建构」模型四：真我与假我；第六节表6-1「真我/假我」；附录A「true self / false self」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
+source_chapter: 第二部「孩子与家庭」；第二节「总纲与学术坐标」其五；第三节「认知迁移建构」模型四：真我与假我；第六节表6-1「真我/假我」；附录A「true self / false self」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
 tags: [true-self, false-self, spontaneity, compliance, vitality]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
 ---
