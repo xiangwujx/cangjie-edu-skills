@@ -5,7 +5,7 @@ description: |
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 一.2「三大发现·元认知发现」；四.2「元认知释义与边界」；六 STEP5「元认知与反馈回路」；6.1案例2「认知导师」
 tags: [metacognition, self-monitoring, formative-assessment, self-regulation, feedback-loop]
-related_skills: [cangjie-m136-four-lens-design, cangjie-m136-transfer-bridging, cangjie-m136-prior-knowledge-diagnosis, cangjie-m136-evidence-grading]
+related_skills: [cangjie-m136-four-lens-design, cangjie-m136-transfer-bridging, cangjie-m136-prior-knowledge-diagnosis, cangjie-m136-evidence-grading, cangjie-m154-self-regulated-handover, cangjie-m184-three-cycle-model, cangjie-m185-regulation-ecology-map]
 ---
 
 # 元认知回路：教会学生监控自己的学习
