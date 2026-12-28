@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 655,
+    "end": 661,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m150-prerequisite-tree",
+      "related_skills": [
+        "cangjie-m150-five-outcomes",
+        "cangjie-m150-performance-objective",
+        "cangjie-m150-addie-loop"
+      ],
+      "blob_sha": "da5291b5baeee3320cb257773abf7a1a9c020012"
+    },
+    {
+      "id": "cangjie-m151-assessment-alignment",
+      "related_skills": [
+        "cangjie-m151-seven-step-development",
+        "cangjie-m151-implementation-orientations",
+        "cangjie-m151-development-orientations"
+      ],
+      "blob_sha": "da17b9b40e256ff27b07a0f51b0fc6dc8cddb5ae"
+    },
+    {
+      "id": "cangjie-m151-definition-spectrum",
+      "related_skills": [
+        "cangjie-m151-four-foundations-inquiry",
+        "cangjie-m151-design-six-elements",
+        "cangjie-m151-assessment-alignment",
+        "cangjie-m116-definition-awareness"
+      ],
+      "blob_sha": "e160cbb4adab8dfcd740fc1ad8f8a459362e375f"
+    },
+    {
+      "id": "cangjie-m151-design-six-elements",
+      "related_skills": [
+        "cangjie-m151-four-foundations-inquiry",
+        "cangjie-m151-seven-step-development",
+        "cangjie-m151-assessment-alignment"
+      ],
+      "blob_sha": "96b198a79d7cf58fa552cdd94d97ad559ca7527a"
+    },
+    {
+      "id": "cangjie-m151-development-orientations",
+      "related_skills": [
+        "cangjie-m151-implementation-orientations",
+        "cangjie-m151-four-foundations-inquiry",
+        "cangjie-m151-assessment-alignment"
+      ],
+      "blob_sha": "565bd532b41d208134652aa3a3b62b24e03b11c8"
+    },
+    {
+      "id": "cangjie-m151-four-foundations-inquiry",
+      "related_skills": [
+        "cangjie-m151-definition-spectrum",
+        "cangjie-m151-design-six-elements",
+        "cangjie-m151-assessment-alignment",
+        "cangjie-m69-institution-spectrum-lens",
+        "cangjie-m75-integration-principle",
+        "cangjie-m133-five-step-legitimacy-loop",
+        "cangjie-m134-reform-root-audit",
+        "cangjie-m116-critical-inquiry-model",
+        "cangjie-m165-curriculum-genealogy"
+      ],
+      "blob_sha": "c55a93330327e0b7fbe6ca2506ed7e9b8157cbda"
+    },
+    {
+      "id": "cangjie-m151-implementation-orientations",
+      "related_skills": [
+        "cangjie-m151-development-orientations",
+        "cangjie-m151-seven-step-development",
+        "cangjie-m151-assessment-alignment"
+      ],
+      "blob_sha": "55a1c9e901420b03457fb9745dcfd83e323852cf"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
