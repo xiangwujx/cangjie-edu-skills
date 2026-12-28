@@ -247,3 +247,11 @@ M88与M148均有 `falsifiability-audit` 同名 Skill，但对象不同：M88侧�
 `audits/relation-network/TRIGGER-OVERLAP-REGRESSION-CASES-2026-12-28.md`
 
 该文件是待执行的回归测试集，不把人工编制用例误记为运行时测试通过。
+
+### 6.3 同义改写变体桌面测试
+
+在23组原场景之外，另编制23组语义等价的变体输入，共46条A/B侧输入。逐条按当前触发描述与边界说明进行人工判读，46/46条均符合预期分工。该结果仍属于桌面判读，不是实际路由器运行数据。
+
+变体用例文件：
+
+`audits/relation-network/TRIGGER-OVERLAP-VARIANT-TESTS-2026-12-28.md`
