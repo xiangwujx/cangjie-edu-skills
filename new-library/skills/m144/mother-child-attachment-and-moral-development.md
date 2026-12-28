@@ -1,15 +1,17 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters XIII–XIV reviewed."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The text's Christian theology and maternal-role assumptions are historically specific; contemporary application must include diverse caregivers and nonreligious families."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-mother-child-attachment-and-moral-development
 description: Analyse how early trust and affection support later moral understanding and independent responsibility.
 source_chapters:
   - "Letters XIII–XIV"
-
+---
 # 亲子依恋、道德与责任发展
 ## R — Role
 分析早期信任和关爱如何为儿童理解责任、善意和独立行动提供关系基础。
