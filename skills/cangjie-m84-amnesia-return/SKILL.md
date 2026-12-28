@@ -3,8 +3,8 @@ name: cangjie-m84-amnesia-return
 description: |
   当你无法理解孩子的行为、发现自己"想不起小时候怎么想"、或想疗愈成人自己遗失的惊奇与提问能力时使用。语言信号：「我完全不记得小时候了」「长大就忘了」「我想不起自己什么时候不再问为什么」「怎么重新像孩子一样看世界」。适用于成人自我反思、亲子共情、教育者恢复敏感性、死亡与终极之问的面对；不适用于把怀旧当逃避现实。英文触发：childhood amnesia / existential forgetting / recover childlike wonder / revisit your first questions.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「童年健忘症（Childhood Amnesia as Existential Forgetting）」；6「第四步·回访Return、第五步·死亡与惊奇Face」；7.2核心短句；Q3「健忘症之问」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *The Philosophy of Childhood*, Harvard University Press, Cambridge, MA, 1994 first edition, 136 pages, ISBN 0-674-66480-9 (hardcover) / 0-674-66481-7 (paperback). The 1996 record and later paperback are the same work's reissue/format, not a separate work. Source coverage limit: official bibliographic records, the complete 11-chapter table of contents and partial Google Books/Perlego preview were checked; the complete 1994 text was not read. A 1994 review quotes selected original passages but does not replace primary text.
+source_chapter:候选原著章节：Chapter 8 “Childhood Amnesia”（目录定位；正文未读）。解析文件内部锚点：4.2、6、7.2、Q3；“回返童年”流程是旧解析者建构，不是已核实的Matthews原著方法。
 tags: [childhood-amnesia, existential-forgetting, self-reflection, wonder-revisit, empathy]
 related_skills: [cangjie-m84-name-first, cangjie-m84-mutual-liberation, cangjie-m84-literature-art-lens]
 ---
