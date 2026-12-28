@@ -45,3 +45,7 @@ source_chapters:
 - government-instruction-discipline-boundaries
 - character-formation-through-action
 - teacher-pedagogical-tact
+- cangjie-m125-freedom-based-discipline
+- cangjie-m140-interest-and-discipline
+- cangjie-m143-rule-and-consequence-design
+- cangjie-m91-school-discipline-and-vigilance
