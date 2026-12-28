@@ -13,7 +13,7 @@ related_skills: [cangjie-m156-hidden-curriculum-awareness, cangjie-m156-power-at
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与结构规则：**本轮以1990年修订版 *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
+> **版本与结构规则：**本轮以1990年再版（附新导论） *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
 > 「对任何'课堂改革'方案执行四批判（政治化、抵抗、互动、学科）——改革的盲区即旧结构的再生。」【转述·推断，8.应用⑤】
 
