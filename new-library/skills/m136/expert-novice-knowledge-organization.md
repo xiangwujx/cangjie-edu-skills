@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 2 title and page range verified from official NAP contents. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The expert/novice distinction is domain- and task-dependent; this Skill operationalizes the chapter topic without claiming a verbatim author checklist."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-expert-novice-knowledge-organization
 description: Diagnose whether learners possess organized, retrievable, domain-relevant knowledge rather than isolated facts.
 source_chapters:
   - "Chapter 2, How Experts Differ from Novices, pp. 17–38"
-
+---
 # 专家—新手知识组织诊断
 ## R — Role
 判断学习者是否形成了可理解、可调用、能指导问题表征的领域知识结构。
