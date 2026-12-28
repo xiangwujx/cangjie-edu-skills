@@ -3,7 +3,8 @@ name: cangjie-m117-taxonomy-humility
 description: |
   当你看到有人把"布鲁姆金字塔"当圣经、用动词贴标签、或把分类学当教学设计理论滥用，想批判性使用它时使用。语言信号：「金字塔到底对不对」「分类学是不是万能的」「动词表能自动分级吗」「怎么正确用布鲁姆」。适用于纠正分类学误用、审计目标框架、为修订版/竞争框架留位置；不适用于需要快速套用层级设计目标的场合。英文触发：Bloom's taxonomy critique / pyramid myth / taxonomy is not theory / revised taxonomy / SOLO.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第8节认知迁移体系·模型5「分类的谦卑」；第7节理性批判反思「具名对手四人」「【纠偏】常见误读三则」；第6节金句核验说明
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第8节认知迁移体系·模型5「分类的谦卑」；第7节理性批判反思「具名对手四人」「【纠偏】常见误读三则」；第6节金句核验说明（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [critique, humility, revised-taxonomy, misuse, calibration]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-alignment-audit, cangjie-m117-verb-level-diagnosis, cangjie-m117-level-distribution-audit]
 ---
