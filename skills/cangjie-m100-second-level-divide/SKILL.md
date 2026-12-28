@@ -118,7 +118,6 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-digital-native-
 - composes-with: `cangjie-m100-institutional-assumption-audit`（分化背后查制度）
 - composes-with: `cangjie-m100-hype-cycle-positioning`（幻灭期辨真实收益）
 
-- contrasts-with: `cangjie-m100-digital-native-myth-debunk`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第2节核心立论其六、第4节F6、第5节真问题二、第6节金句⑤、第8节多处佐证）／V2 ✓（可外推到产品选型、成效评估、算法审查等场景）／V3 ✓（"接入弥合后鸿沟才刚开始、算法差异化定制鸿沟"为反直觉判断）
