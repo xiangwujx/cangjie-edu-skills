@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_claim_boundary
 claim_status: author_theory_plus_analyst_operationalization
 tags: [erikson, psychosocial-development, childhood-and-society, identity, culture]
-related_skills: [cangjie-m122-eight-stage-psychosocial-map, cangjie-m122-epigenetic-development-principle, cangjie-m122-historical-relativity-case-reading]
+related_skills: [cangjie-m122-eight-stage-psychosocial-map, cangjie-m122-epigenetic-development-principle, cangjie-m122-historical-relativity-case-reading, stern-four-senses-of-self, cangjie-m84-childhood-model-audit, cangjie-m144-mother-child-attachment-and-moral-development]
 ---
 
 # 心理社会危机重释：把发展冲突理解为转折任务
