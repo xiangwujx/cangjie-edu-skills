@@ -1,15 +1,17 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The audit tool is a library-level synthesis of the author's concluding standard, not a separately named procedure in the original."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-moral-trinity-school-audit
 description: Evaluate school moral education through social intelligence, social power, and social interests across community, methods, and curriculum.
 source_chapters:
   - "Chapters II–V, especially the conclusion of Chapter IV and Chapter V"
-
+---
 # 学校道德教育三位一体审计
 ## R — Role
 从学校共同体、教学方法和课程内容三个方面，检查学校是否培养社会智能、社会行动能力和社会兴趣。
