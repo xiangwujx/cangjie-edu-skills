@@ -3,8 +3,8 @@ name: cangjie-m109-assimilation-typing
 description: |
   当你设计一个新概念/新单元的教学，不确定该用演绎讲解、归纳概括还是并列比较，或想判断学生把新知挂进旧知的方式时使用。语言信号：「该归纳还是演绎」「新旧知识什么关系」「这是类属还是总括」「怎么教这个概念」。适用于概念教学、单元设计、课件结构编排；不适用于范式跃迁式学习（需摧毁旧框架）或纯技能程序训练。英文触发：subordinate learning / superordinate learning / assimilation / concept hierarchy.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 三「推论二·同化」；4.2「同化（Assimilation）与三类学习」；第6章「STEP 2 同化类型判定」；4.3案例1「派生类属与相关类属的分野」（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: David P. Ausubel, *Educational Psychology: A Cognitive View*, Holt, Rinehart and Winston, New York, 1968 single-author first edition, xviii + 685 pages, ISBN 9780030696404 / 0030696402, Library of Congress Control Number 68020077. Exclude the 1978 version that adds Joseph D. Novak and Helen Hanesian, and the 1976 Spanish translation. Source coverage: a third-party hosted 662-page English scan/OCR contains title/copyright pages, Ausubel's January 1968 preface, full 17-chapter contents, body, references and index; core chapters were searched and sampled, not every page proofread. The scan is not publisher-authorized, OCR has recognition errors, and printed pagination differs from scan pages.
+source_chapter:原著正式章节锚点：Chapter 3 “Meaningful Reception Learning and Retention”（pp.83–126）。下位学习分派生/相关，上位学习与组合学习须按原文区分；旧Skill第6章STEP2为错误章节映射，五步分类流程是本库操作化。
 tags: [assimilation, subordinate, superordinate, concept-learning, instructional-path]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-meaning-form-matrix, cangjie-m109-five-step-lesson-loop]
 ---
