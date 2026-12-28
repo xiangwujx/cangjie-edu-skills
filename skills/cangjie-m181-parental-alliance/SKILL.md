@@ -2,8 +2,9 @@
 name: cangjie-m181-parental-alliance
 description: |
   当你和伴侣（或其他成人）在管教上原则不一、一个立规矩一个拆规矩，或你发现孩子会钻空子、操纵成人时使用。语言信号：「他爸爸总拆我台」「孩子知道找谁就行」「我们俩说不到一块去」「规矩对他一套对我一套」。适用于夫妻育儿协商、教师与家长口径统一、管理层一致行动；不适用于高冲突或婚姻濒临破裂、单亲与隔代抚养前提缺席的场景。英文触发：parental alliance / consistent rules / united front / align before discipline.
-source_book: 《父母：挑战》 鲁道夫·德雷克斯
-source_chapter: 2.2理论革新「夫妻育儿同盟论」；4.1父母同盟单元；4.2全书核心概念精释「父母同盟」「双重标准」；5.Q4同盟悖论；6.解决问题逻辑·第六步·同盟协商；7.1论点六；9.1同盟先行律
+source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
+source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_chapter: Part I “The Situation of the Parents”及Part III “The Efficient Methods”，关于父母关系、合作与教养一致性的讨论。父母同盟先行律是本Skill建构。
 tags: [alliance, consistency, cooperation, family-democracy, negotiation]
 related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-attribution-shift]
 ---
@@ -34,13 +35,13 @@ related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, 
 - **问题**：妈妈想停止陪坐催促，爸爸可能继续代管，孩子会利用分歧。
 - **方法论的使用**：第六步·同盟协商——"与爸爸对齐——都不陪坐、都不催促、都不越界"，并将其列为"成人议程"。
 - **结论**：原则一致、细节互补——同盟先于管教（7.2）。
-- **结果**：界限不因找谁而漂移；配合课题分离与界限重建，四周后拖拉减半。
+- **结果**：父母在关键规则上达成共识可减少执行冲突；孩子拖拉是否变化须通过实际数据判断。
 
 ### 案例 2：相互拆台的育儿（4.1 父母同盟单元）
 - **问题**：一个立规矩一个拆规矩，孩子学会钻空子、试探底线、操纵成人。
 - **方法论的使用**：德雷克斯把问题定性为父母分歧的战场——"父母分歧的战场，是孩子离间游戏的天堂"（1.5关系层、4.1）。
 - **结论**：冲突根源被正确命名（权力与成长）后，对抗才转为合作的谈判（1.5关系层）。
-- **结果**：同盟一致让孩子失去离间空间，家庭权威得以维持。
+- **结果**：父母减少相互拆台、提高沟通一致性是设计目标；不应将儿童行为简单解释为“离间”，也不把维持父母权威作为唯一目标。
 
 ---
 
@@ -123,6 +124,13 @@ related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, 
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2夫妻育儿同盟论、4.1父母同盟单元、4.2父母同盟/双重标准、6第六步、7.1论点六、9.1同盟先行律、Q4多处佐证）／V2 ✓（教师与家长、管理层等成人阵营一致场景，9.2已点明）／V3 ✓（"同盟守护原则不是面子""分歧不暴露于孩子"为反直觉判断）
-- **来源文件**：鲁道夫·德雷克斯《父母：挑战》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1948年初版、1958年修订版、作者署名、三部分结构及2023年中文译本书目信息核对通过；七项Skill的操作模型与临床案例仅部分核对。已核对Indiana University图书馆、CiNii Books、Google Books与Library of Congress档案中1948/1958版书目信息，并核对2023年中文译本版权信息。V2 未独立测试（父母自查与家庭互动流程为纸面迁移，非家庭实测）；V3 未系统检验（父母归因、恐惧—控制链、婚姻同盟及课题分离的跨文化适配未完成实证审查）。
+- **原著底本**：Rudolf Dreikurs, *The Challenge of Parenthood*. New York: Duell, Sloan and Pearce, 1948, xvi + 334 pp., LCCN 48005711.
+- **修订版**：*The Challenge of Parenthood*, new and revised edition, Hawthorn Books, 1958, xviii + 334 pp., ISBN 0801511836. 本书与Dreikurs 1964年和Vicki Soltz合著的*Children: The Challenge*（M180）是相关但不同的著作，不能把两书内容和作者署名混为一谈。
+- **中文译本**：①《父母：挑战》，程雨凡译，天地出版社，2023，ISBN 9787545574852，428页；②《父母：挑战》，玉冰译，时代文艺出版社，2023，ISBN 9787538771114。不同中文版本页数存在差异，引用页码须注明译本。
+- **1958年修订版结构**：Part I “The Situation of the Parents”（p.3起）；Part II “The Situation of the Child”（p.24起）；Part III “The Efficient Methods”（p.53起）。具体章节与页码须以1958年修订版或所用中文译本核对。
+- **理论归属规则**：父母自身态度、恐惧、补偿性期待与儿童行为互动、鼓励、家庭合作和有效教养方法来自Dreikurs原著；恐惧清单、归因换边器、投射探测器、溺爱/控制定诊表、勇气复利与家庭课题分离仪均为本Skill建构，不是作者原著正式量表。
+- **后续框架边界**：“相关、尊重、合理、预先告知”等4R检查法与Jane Nelsen后来的Positive Discipline体系相关，不得直接归入1948/1958年Dreikurs原著。Adlerian task separation是思想来源之一，不能称为Dreikurs在本书中首创。
+- **文本核验限制**：已核对版本与目录；未逐页审计1958年修订版。原解析中的临床轶事与“超过一半矫正任务消失”“四周后焦虑减半”等量化结果没有本轮可复核的原始数据，不得作为事实。行为解释必须保留假设性，不能将所有儿童问题归因于父母。
+- **书目核对来源**：Indiana University图书馆1948年初版记录；CiNii Books 1958年修订版记录；Google Books 1958年目录；Library of Congress Rudolf Dreikurs Papers；天地出版社/时代文艺出版社2023年书目。
+- **审计日期**：2026-12-28
