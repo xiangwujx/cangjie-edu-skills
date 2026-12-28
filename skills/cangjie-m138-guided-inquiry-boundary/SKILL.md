@@ -3,6 +3,7 @@ name: cangjie-m138-guided-inquiry-boundary
 description: |
   当你要决定"该直接讲还是让学生自己探究"、争论"发现学习好不好"，或想为探究式学习配上恰当指导时使用。语言信号：「发现学习好不好」「要不要直接讲」「探究还是讲授」「最少指导行不行」「项目式学习为什么效果差」。适用于教学法选择、项目式学习设计、培训方式决策；不适用于纯机械记背或判断"学什么值得"的目的论问题。英文触发：guided inquiry vs direct instruction / minimally guided / discovery learning debate / guidance fading.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 第七节「理性批判」指导vs探究之争；第二节论10；表6-2 J10；表7-1六路反驳；第三节边界三
 tags: [guided-inquiry, direct-instruction, discovery-learning, debate, expertise]
 related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fading, cangjie-m138-design-review-loop, cangjie-m138-three-ledgers-audit]
