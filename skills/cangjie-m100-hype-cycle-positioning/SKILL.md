@@ -3,8 +3,8 @@ name: cangjie-m100-hype-cycle-positioning
 description: |
   当你面对一项教育技术热（慕课、AI 导师、智慧课堂），想判断它现在处于"承诺—试点—幻灭—遗忘—重启"的哪个相位，从而决定观望、捡漏还是入场时使用。语言信号：「现在入场还是再等等」「是不是过热了」「热度过了吗」「这是炒作高峰期吗」。适用于技术投资决策、政策时机判断、选课/采购时机、识别舆论周期；不适用于评估技术本身是否有效的实证研究。英文触发：hype cycle / promise pilot disillusionment / where are we in the cycle / technology buzz phase.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、表格和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节核心立论其三「炒作周期：承诺—试点—幻灭—被遗忘—下一代重启」；第4节F3炒作周期；第5节炒作冷却法第五步；第8节认知迁移「周期定位」（解析文件内部锚点，非原著正式章节）
+source_edition: Neil Selwyn, *Education and Technology: Key Issues and Debates*, third edition, Bloomsbury Academic, London/New York, 2022, 232 pages, ISBN 978-1-350-14554-2 (hardback), 978-1-350-14555-9 (paperback), 978-1-350-14553-5 (ePDF), 978-1-350-14556-6 (eBook). First edition 2011; the 2022 third edition adds AI, automation and sustainability material. Source coverage: Bloomsbury-authorized preview includes copyright page, contents, third-edition preface, “How to Use This Book” and part of Chapter 1 only; Chapters 2–8 continuous text were not read. Supplementary author sources: Selwyn (2004) “Reconsidering Political and Popular Understandings of the Digital Divide,” *New Media & Society*, 6(3), pp.341–362, DOI 10.1177/1461444804042519; Selwyn (2009) “The Digital Native—Myth and Reality,” *Aslib Proceedings*, 61(4), pp.364–379, DOI 10.1108/00012530910973776. These are independent papers, not chapters of the 2022 book.
+source_chapter:无可确认的Selwyn原著章节锚点。旧Skill“承诺—试点—幻灭—被遗忘—下一代重启”五阶段并非2022年第三版目录模型；降为分析者历史比较工具，并入historical-promise-comparison。旧解析文件第2/4/5/8节均为内部锚点。
 tags: [hype-cycle, timing, buzz, disillusionment, investment, edtech]
 related_skills: [cangjie-m100-hundred-year-analogy, cangjie-m100-institutional-assumption-audit, cangjie-m100-three-question-audit, cangjie-m100-second-level-divide]
 ---
