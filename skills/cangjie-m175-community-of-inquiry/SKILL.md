@@ -66,6 +66,7 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 - 英文：community of inquiry / dialogic teaching / public reasoning
 
 ### 与相邻Skill的区分
+- 与M179儒家探究共同体不同：本Skill采用P4C结构，组织共同刺激、学生提问、公共理由检验和探究规范；M179依据“教学相长”“不愤不启”组织师生互为学习者，强调个别化启发时机与双向成全。
 - 与response-chain：共同体是整体探究结构，回应链是可选的发言衔接工具。
 - 与teacher-withdrawal：共同体描述集体探究形态，教师促进者Skill描述教师如何介入。
 - 不要求围圈，不把全体共识作为验收条件。
