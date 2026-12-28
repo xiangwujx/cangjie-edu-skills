@@ -4,6 +4,7 @@ source_book: The Psychology of Moral Development (1984), ch.7
 source_chapter: The Relationship of Moral Judgment to Moral Action (with Daniel Candee)
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Kohlberg与Daniel Candee在第7章讨论道德判断与道德行动的关系，�
 
 ## 验收
 1984年卷集第7章及共同署名研究线索支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 分别记录原则判断、责任判断、行动决定和执行控制。
+- [ ] 不把较高阶段判断当作实际道德行动的充分保证。
+- [ ] 将情境障碍和自我控制条件纳入解释，不把所有知行差距归为动机不足。
