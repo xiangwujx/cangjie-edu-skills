@@ -3,8 +3,8 @@ name: cangjie-m103-substructure-diagnosis
 description: |
   当你面对一个"整体不会"的复杂能力/概念，想找到到底卡在哪个零件，或面对学生"一听就懂、一做就错"却不知缺什么时使用。语言信号：「他整体就是不会」「到底缺在哪一步」「从哪儿开始补」「这能力能不能拆开练」。适用于概念教学诊断、技能培训拆解、学习困难归因、课程序列设计；不适用于本身就是单一原子技能或无需分解的机械记忆。英文触发：substructure / part-whole / diagnostic decomposition / prerequisite skills / component analysis.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 9.1「零件—整体模型」；4.2「亚结构与高层次系统」；4.1第2—3章、第6章；7.1论点二、论点四；六·第一步零件诊断（解析文件内部锚点，非原著正式章节）
+source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
+source_chapter:直接文本锚点：Piaget 1974年法文原著序言pp.5–11（全文已读），包括守恒论证类型和发展水平差异。固定“3–6个零件”及通用零件清单无序言依据，必须根据具体守恒任务识别推理结构。该观点归属Piaget序言。
 tags: [substructure, diagnosis, decomposition, prerequisites, sequencing]
 related_skills: [cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-leverage-concept, cangjie-m103-action-before-verbal]
 ---
