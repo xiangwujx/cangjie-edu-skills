@@ -5,7 +5,7 @@ description: |
 source_book: 《一个称作学校的地方》 约翰·古德莱德
 source_chapter: 解释章「改革无效是因为不触及持久模式」；第5节真问题二；第7节具名对手四批判；第8节应用②「改革评估」
 tags: [reform-audit, root-cause, implementation, critique, persistent-pattern]
-related_skills: [cangjie-m134-simultaneous-renewal, cangjie-m134-sameness-alert, cangjie-m134-goal-focus-audit, cangjie-m134-evaluation-depth-audit]
+related_skills: [cangjie-m134-simultaneous-renewal, cangjie-m134-sameness-alert, cangjie-m134-goal-focus-audit, cangjie-m134-evaluation-depth-audit, cangjie-m68-transformative-intellectual, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership, cangjie-m151-four-foundations-inquiry]
 ---
 
 # 改革触及根本审计：摇动枝叶，还是动了根
