@@ -4,7 +4,7 @@ description: |
   当你学了一个理论却"讲不出来、用不上、没感觉"，想让知识真正进入自己的经验与行动时使用。语言信号：「懂了但说不出来」「知道但没感觉」「怎么真正内化」「理论和实际脱节」。适用于读书笔记、培训转化、概念教学、个人知识体系构建、科普表达；不适用于纯事实记背或不要求迁移的场景。英文触发：living ideas / active wisdom / connect knowledge to experience / internalize / make knowledge alive.
 source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
 source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
-source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起），尤其知识运用、活跃智慧与惰性观念；Essay 6 “The Mathematical Curriculum”（p.116）为学科例证。三重联结模型为本Skill建构。
+source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起），尤其知识运用、活跃智慧与惰性观念；Essay 6 “The Mathematical Curriculum”（p.116）为学科例证。个人经验、情感反应和行动设计是本Skill的可选应用支架。
 tags: [living-ideas, active-wisdom, internalization, experience, transfer]
 related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stages, cangjie-m167-interdisciplinary-integration, cangjie-m167-style-audit]
 ---
@@ -98,13 +98,16 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stage
 - 概念本身尚不正确或来源不可靠时——先验证再内化。
 - 时间极紧、只需一次性转述信息的场合。
 
-### 作者在书中警告的失败模式
+### 原著论点所提示的风险与Skill失效模式
 
 - "往行李箱里装物品"（packing articles in a trunk）——把教育当作物品打包（1.1）。
 - 知识与"感知、情感、希望、欲望"的生命之流断裂，成为惰性知识。
 - 只积累事实而不产生"思想的新组合"（2.2惰性知识定义）。
 
-### 作者的盲点 / 时代局限
+### 批判性评估与时代边界（待全文核验）
+
+> 以下是当前Skill的分析判断；由于1929年全书尚未逐篇全文核验，不将其视为最终的作者缺陷判定。
+
 
 - 概念六的"动态性/关联性/转化性"依赖过程哲学形而上学预设，跨文化或世俗语境中可接受其操作法而悬置其宇宙论。
 - 未提供“运用—检验—新组合”这组要求的标准化效果测评方案。
