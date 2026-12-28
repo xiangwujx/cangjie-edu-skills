@@ -2,9 +2,9 @@
 name: cangjie-m163-evaluation-formula
 description: |
   当你看到一份成绩、排名或评估数据，想分清"事实描述"与"价值判断"、避免"唯分数/唯数据"谬误时使用。语言信号：「分数说明什么」「唯分数有什么问题」「数据自己会说话吗」「评价和打分有什么不一样」。适用于成绩报告、绩效考核、述职评审、政策诊断；不适用于危急时刻需先行动后补记的场合。英文触发：measurement vs evaluation / value judgment / description and judgment / grading vs evaluation.
-source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
-source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
-source_chapter: 第二节 总纲与学术坐标；第六节 核心观点与金句（评价公式，A级逐字核验）；第三节 F1角色框架、F9判断收束框架；第五节 真问题一
+source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
+source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
+source_chapter: 全书关于measurement、evaluation及evaluation process的基础论述。将其概括为“测量描述+价值判断”的公式，是二手中文论述与本Skill的整理，未核实为Gronlund原著逐字公式。
 tags: [evaluation, measurement, value-judgment, description, assessment]
 related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cangjie-m163-behavioral-objective]
 ---
@@ -23,7 +23,7 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ## I — 方法论骨架 (Interpretation)
 
-评价公式把"评价"从一个含混的动词拆成两个可追责的动作：测量回答"有多少"，价值判断回答"有多好"。格朗兰德的全部自觉在于划界——评分只是前半截，没有价值判断的测量只是"数据的裸奔"。这一公式有助于区分测量描述与评价判断；其历史影响范围需由评价学文献另行论证，不以单句概括半部教育评价史。
+评价公式把"评价"从一个含混的动词拆成两个可追责的动作：测量回答"有多少"，价值判断回答"有多好"。本Skill用这一概括强调测量与价值判断的区别；“数据的裸奔”是解析者修辞，不是Gronlund原著引文。这一公式有助于区分测量描述与评价判断；其历史影响范围需由评价学文献另行论证，不以单句概括半部教育评价史。
 
 它对抗的是"唯分数"式僭越：把量的记述冒充为评价的全过程，让排名数据悄悄占据本该由人负责的价值判断位置。作者判断很硬：数据不说话，人才说话；凡省略价值判断环节的评价，无论数据多精密，都只是把未言明的价值判断藏进了分数的权威里。
 
@@ -41,13 +41,13 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 - **问题**：一个学生得了32分，这个数字本身说明什么？
 - **方法论的使用**：先把32分当作量的记述（有多少），再要求对照标准或常模作解释，最后加价值判断（有多好、意味着什么）。
 - **结论**：分数本身不说明价值，只有经参照系解释并加上价值判断才成为评价。
-- **结果**：成为全书第一节的入门例——"唯分数"即把前半截冒充全过程。
+- **结果**：作为本Skill构造的入门示例，说明只报告分数不能自动完成价值判断。
 
 ### 案例 2：易凌云"五唯"诊断（第二节 / 第五节真问题一）
 - **问题**：2020年代中国"破五唯"改革在理论上究竟破的是什么？
 - **方法论的使用**：用公式诊断——"唯分数"=只测量、不判断，让排名数据僭越价值判断的位置；"破五唯"即恢复被省略的价值判断环节。
-- **结论**：格朗兰德公式在诞生半个多世纪后成为教育评价改革的理论弹药。
-- **结果**：一本"老教材"被重新发现——公式的政治哲学内涵被激活。
+- **结论**：该概括可用于分析教育评价改革中的测量与价值判断关系；其历史影响范围须另有文献支持。
+- **结果**：将一项评价学概念用于当代政策讨论；这是后续应用，不是1985年原著的案例结果。
 
 ---
 
@@ -123,8 +123,12 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
-- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
-- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
+- **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
+- **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
+- **目录核验范围**：Google Books可见第五版部分目录条目，包括“Preparing Instructional Objectives”（p.24）；另可确认全书讨论教学目标、课堂测验编制、测验选择、常模/标准参照解释、信度、效度与项目分析等主题。其余章节标题和页码未取得完整可靠目录，不臆造章节编号。
+- **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
+- **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
+- **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **审计日期**：2026-12-28
