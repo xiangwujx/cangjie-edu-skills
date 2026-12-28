@@ -3,7 +3,8 @@ name: cangjie-m83-wonder-archive
 description: |
   当你想长期保护孩子（或自己）的惊奇与提问勇气，把转瞬即逝的哲学问句留下来，或想营造一个"先追问后回答"的家庭/班级发问环境时使用。语言信号：「怎么保护孩子的好奇心」「这些童言童语想记下来」「家里没人认真听他问」「读完就忘了可惜」。适用于亲子记录、班级"问题时光"、研学留"未济之问"、自我惊奇回访；不适用于只重结论、不重过程的应试记录。英文触发：preservation of wonder / question archive / protect curiosity / wonder journal.
 source_book: 《幼童与哲学》 加雷斯·B·马修斯
-source_chapter: 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、论点、Q编号、模型和流程均按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」（解析文件内部锚点，非原著正式章节）
 tags: [wonder, question-archive, environment, curiosity, preservation]
 related_skills: [cangjie-m83-five-six-window, cangjie-m83-invitation-detector, cangjie-m83-playmate-cultivation]
 ---
