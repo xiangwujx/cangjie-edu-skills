@@ -3,7 +3,8 @@ name: cangjie-m76-domination-compass
 description: |
   当你想识别职场、家庭、组织或国际关系中的支配术——谁在消灭你的自主性、拆散团结、制造依附、强加世界观时使用。语言信号：「他们不让我自己决定」「把我们分开管」「都是为我们好」「我们的做法才对」。适用于组织政治分析、职场沟通审计、媒体与话语批判、群体关系诊断；不适用于普通利益冲突或技术性分歧。英文触发：domination / divide and rule / manipulation / cultural invasion / antidialogical action.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 第3章「对话的本质与反对话关系」；第4章「文化行动理论」；4.2 核心概念「反对话行动理论」；9.1 六个终身可用思维模型「支配四方位罗盘」；7.1 论点六
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第3章「对话的本质与反对话关系」；第4章「文化行动理论」；4.2 核心概念「反对话行动理论」；9.1 六个终身可用思维模型「支配四方位罗盘」；7.1 论点六（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [domination, divide-and-rule, manipulation, cultural-invasion, power]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-dialogue-five-conditions, cangjie-m76-liberation-nine-step]
 ---
