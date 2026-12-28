@@ -22,3 +22,5 @@
 | 14 | [learning-how-to-learn-coordinator.md](learning-how-to-learn-coordinator.md) | 《学习如何学习》协调器 |
 
 旧版七项已逐项审查。认知负荷预算不作为本书方法；概念图五步法、元认知修订循环和工具比较均明确区分原著内容与本库操作化。
+
+旧仓库活动目录中的 `cangjie-m130-cognitive-load-budget` 已改标为 `legacy_non_source_method`：保留为独立的工具实施复杂度分析草案，但不属于本书原著Skill集合，不得作为Novak与Gowin的理论或方法触发。
