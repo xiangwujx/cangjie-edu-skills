@@ -3,7 +3,8 @@ name: cangjie-m106-elaboration-generation
 description: |
   当你学了新东西却"记不住、用不上、讲不出来"，想把新知挂到旧知网络上，或想让学习者先自己产出再看答案时使用。语言信号：「记不住新概念」「讲给别人听」「用自己的话解释」「先自己试还是先看答案」「怎么才能记得牢」。适用于自学、课堂讲解、培训中的知识整合、费曼式输出；不适用于完全零基础、无旧知可挂接的内容。英文触发：elaboration / generation effect / elaborative interrogation / self-explanation / activate prior knowledge.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_chapter: 4.2「细化（Elaboration）」「生成效应（Generation Effect）」；第4章「知识的滚雪球效应」；六「科学学习九步闭环」第六步·细化生成；9.2「以教为学」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 4.2「细化（Elaboration）」「生成效应（Generation Effect）」；第4章「知识的滚雪球效应」；六「科学学习九步闭环」第六步·细化生成；9.2「以教为学」（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [elaboration, generation-effect, prior-knowledge, self-explanation, knowledge-network]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficulties, cangjie-m106-science-learning-loop, cangjie-m106-fluency-calibration]
 ---
