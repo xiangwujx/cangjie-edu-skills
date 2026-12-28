@@ -3,7 +3,8 @@ name: cangjie-m70-evidence-weight-audit
 description: |
   当你看到用一个间接指标（注视时长、行为表现、神经信号）直接推出一个强理论结论（"婴儿会算术""有数感"），想审计这个推断是否超载、竞争解释是否被排除时使用。语言信号：「这个结论是不是推过头了」「测的是能力还是表现」「有没有别的解释」「相关不等于因果」。适用于研究评审、数据结论审查、实验设计、AI评测指标反思；不适用于指标与结论同层直接对应的简单测量。英文触发：evidence weight / indirect measure / overinterpretation / performance vs competence / replication.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 5.3「论证结构审计·最脆弱一环」；7.2「前提审计」；7.5「纠偏·误读三」；6.3金句第6条【转述·推断】（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
+source_edition: Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*, Oxford University Press, online publication 2022-08-18, print publication 2022-11-10, print ISBN 978-0-19-061824-7, online ISBN 978-0-19-061825-4, DOI 10.1093/oso/9780190618247.001.0001, 532 pages. Source coverage limit: official book record, full table of contents and selected chapter abstracts were checked; continuous 2022 book text was not read. Supplementary sources Spelke (2000) and Spelke & Kinzler (2007) were checked at bibliographic, abstract and selected-passage level, not as complete page-by-page full-text audits.
+source_chapter: 来源锚点：Spelke 2022官方摘要、章节摘要和目录；补充参照Spelke (2000)与Spelke & Kinzler (2007)的摘要及已核验原文段落。原字段中的5.3、7.2、7.5、6.3均为解析文件内部锚点；未读取2022年全书正文，不能将摘要信息升级为实验细节或原文方法。
 tags: [evidence-weight, indirect-measure, replication, overinterpretation, audit]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-domain-specificity-check, cangjie-m70-building-blocks-lens]
 ---
