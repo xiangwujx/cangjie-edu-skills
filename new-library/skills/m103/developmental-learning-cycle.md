@@ -4,6 +4,7 @@ description: |
   当需要从学习者结构诊断、干预设计到长期效果复核形成完整工作流程时使用。该流程是本库依据原著序言和章节结构综合形成的工作流，不是Inhelder、Sinclair、Bovet或Piaget命名的九步原著方法。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: cross-chapter synthesis; Piaget's original French preface, pp.5–11, plus English translation table of contents
+source_chapters: "Cross-chapter synthesis; original French preface pp.5–11 and English translation table of contents only"
 source_coverage: original_french_preface_plus_translation_contents
 status: provisional_source_limited
 internal_review: passed
