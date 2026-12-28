@@ -23911,10 +23911,10 @@
     },
     {
       "path": "skills/cangjie-m63-connectivism-boundary-guard/SKILL.md",
-      "sha": "9b6eb1783c0bdabc30dda9cfccac299774a396a5",
+      "sha": "4ec80038e8c26ec2f6fefea959d4b3e9747967f7",
       "parsed": {
         "path": "skills/cangjie-m63-connectivism-boundary-guard/SKILL.md",
-        "sha": "9b6eb1783c0bdabc30dda9cfccac299774a396a5",
+        "sha": "4ec80038e8c26ec2f6fefea959d4b3e9747967f7",
         "name": "cangjie-m63-connectivism-boundary-guard",
         "description": "当你想把\"多上网、多连接\"式的学习主张落地，却担心它滑向收藏癖、放任或忽视数字不平等时使用。语言信号：「是不是多连接就行」「自组织是不是就不用管」「新手适不适合开放学习」。适用于教育方案评审、学习理论辨析、政策反思、教学法边界审查；不适用于纯粹的技术工具选型。英文触发：connectivism critique / cognitive load / digital divide / boundary conditions / learning theory limits.",
         "related_skills": [
@@ -23944,10 +23944,10 @@
     },
     {
       "path": "skills/cangjie-m63-decision-trace/SKILL.md",
-      "sha": "d9cffdafc00977dd22555aedbfb0977c5c1d3142",
+      "sha": "11a2da791ebe3345150c49aa546831900f2cf059",
       "parsed": {
         "path": "skills/cangjie-m63-decision-trace/SKILL.md",
-        "sha": "d9cffdafc00977dd22555aedbfb0977c5c1d3142",
+        "sha": "11a2da791ebe3345150c49aa546831900f2cf059",
         "name": "cangjie-m63-decision-trace",
         "description": "当你在信息冲突、价值不确定的情境下必须\"此刻决定信什么、先做什么\"，并想让判断可复盘、可校准时使用。语言信号：「到底该信哪个」「两难怎么决策」「事后总后悔判断失误」。适用于信息素养、危机决策、投资判断、政策取舍、个人成长复盘；不适用于有明确标准答案的确定性计算。英文触发：decision is learning / judgment under uncertainty / decision journal / calibration / trace.",
         "related_skills": [
@@ -23977,10 +23977,10 @@
     },
     {
       "path": "skills/cangjie-m63-know-where-three-step/SKILL.md",
-      "sha": "7bbeec2a6fc81946c356f3a3090ca1349d6f0482",
+      "sha": "4470438194bebec84d93a9fd5d1c297cbaa50da2",
       "parsed": {
         "path": "skills/cangjie-m63-know-where-three-step/SKILL.md",
-        "sha": "7bbeec2a6fc81946c356f3a3090ca1349d6f0482",
+        "sha": "4470438194bebec84d93a9fd5d1c297cbaa50da2",
         "name": "cangjie-m63-know-where-three-step",
         "description": "当你需要判断一个信息源\"凭什么可信\"、并让这条可信连接长期可用时使用。语言信号：「我凭什么信他」「哪里能找到可靠答案」「收藏了却找不到」。适用于信息甄别、专家定位、尽调、信源管理；不适用于纯事实记忆或直接可验证的一次性查询。英文触发：know-where / source credibility / locate verify maintain / trust but verify.",
         "related_skills": [
@@ -24014,10 +24014,10 @@
     },
     {
       "path": "skills/cangjie-m63-network-lens/SKILL.md",
-      "sha": "679d10c487199d9da5160f13db246c9f920f07b5",
+      "sha": "42b8b228179f36f5984511c78d275d321d348128",
       "parsed": {
         "path": "skills/cangjie-m63-network-lens/SKILL.md",
-        "sha": "679d10c487199d9da5160f13db246c9f920f07b5",
+        "sha": "42b8b228179f36f5984511c78d275d321d348128",
         "name": "cangjie-m63-network-lens",
         "description": "当你在信息过载、知识快速过期的领域学习，纠结\"这个知识该记进脑子还是连到外部\"时使用。语言信号：「我该记下来还是收藏链接」「学了很多却用不上」「怎么知道该问谁」。适用于个人知识管理、成人学习、课程设计、专家地图建设；不适用于必须靠肌肉记忆与刻意练习的技能（游泳、发音、外科缝合）。英文触发：connectivism / network lens / know-where / node and connection / learn versus link.",
         "related_skills": [
@@ -24064,10 +24064,10 @@
     },
     {
       "path": "skills/cangjie-m63-pipeline-audit/SKILL.md",
-      "sha": "9e5ccc10c4ebfe695875dbf3d21d544f3469f90b",
+      "sha": "6ca937c1430edf54995e28e6f095b1dc406627de",
       "parsed": {
         "path": "skills/cangjie-m63-pipeline-audit/SKILL.md",
-        "sha": "9e5ccc10c4ebfe695875dbf3d21d544f3469f90b",
+        "sha": "6ca937c1430edf54995e28e6f095b1dc406627de",
         "name": "cangjie-m63-pipeline-audit",
         "description": "当你怀疑自己的信息获取\"管道\"堵了、单一或过期，想诊断来源是否多元、可更新、有过滤时使用。语言信号：「信息源太单一」「订阅了一堆却没更新」「怎么避免被算法喂信息」。适用于信息 diet 审计、团队协作信息流、研报错位、媒体素养；不适用于一次性、低频的知识查询。英文触发：information pipeline / source diversity / filter bubble / information diet / feed audit.",
         "related_skills": [
@@ -24097,10 +24097,10 @@
     },
     {
       "path": "skills/cangjie-m63-self-org-condition-design/SKILL.md",
-      "sha": "f18b6982c834770ec2f016914d43c3dc0044becf",
+      "sha": "e0f4740a5c66715afb1e00b40db2783420600fd1",
       "parsed": {
         "path": "skills/cangjie-m63-self-org-condition-design/SKILL.md",
-        "sha": "f18b6982c834770ec2f016914d43c3dc0044becf",
+        "sha": "e0f4740a5c66715afb1e00b40db2783420600fd1",
         "name": "cangjie-m63-self-org-condition-design",
         "description": "当你要设计一门在线课、工作坊或学习活动，想从\"定内容定顺序\"改为\"给条件让路径自己长出来\"时使用。语言信号：「课程怎么设计」「学生没有主动性」「开放课流失率高」。适用于课程设计、cMOOC、企业培训、项目式学习；不适用于新手需要脚手架的基础技能教学、纯事实传递。英文触发：self-organization / connectivist course design / condition setting / cMOOC / enabling constraints.",
         "related_skills": [
@@ -24130,10 +24130,10 @@
     },
     {
       "path": "skills/cangjie-m63-weak-tie-bridge/SKILL.md",
-      "sha": "4f1322c6f37cc3f639856c2df2e990bf6e2225ab",
+      "sha": "26f2c4bd08ac6018a63d597dac422ea9c6baabec",
       "parsed": {
         "path": "skills/cangjie-m63-weak-tie-bridge/SKILL.md",
-        "sha": "4f1322c6f37cc3f639856c2df2e990bf6e2225ab",
+        "sha": "26f2c4bd08ac6018a63d597dac422ea9c6baabec",
         "name": "cangjie-m63-weak-tie-bridge",
         "description": "当你的圈子信息越来越同质、想跨出同温层获取新信息或在领域交界处找创新点时使用。语言信号：「圈子里都是一样的观点」「想跨领域找灵感」「怎么跳出信息茧房」。适用于研究选题、跨界创新、团队 diversity、个人网络体检；不适用于需要深度信任与高强度协作的核心任务（强连接更合适）。英文触发：weak ties / bridging social capital / cross-domain innovation / homophily / Serendipity.",
         "related_skills": [
@@ -24163,10 +24163,10 @@
     },
     {
       "path": "skills/cangjie-m64-axiom-audit/SKILL.md",
-      "sha": "3635faddff8b00b0f51607744ced05ff2a122a88",
+      "sha": "5cbafcf25999e6b994f2214f0a84943e2f3df09b",
       "parsed": {
         "path": "skills/cangjie-m64-axiom-audit/SKILL.md",
-        "sha": "3635faddff8b00b0f51607744ced05ff2a122a88",
+        "sha": "5cbafcf25999e6b994f2214f0a84943e2f3df09b",
         "name": "cangjie-m64-axiom-audit",
         "description": "当你读到一篇\"逻辑顺畅、义正词严\"却让你无法反驳的雄辩，想找到它真正的起点、判断它是分析还是动员时使用。语言信号：「这话听着对却说不出哪里不对」「它凭什么默认这个前提」「结论好像早就定好了」。适用于读社论、政策辩论、檄文、白皮书、价值观宣言；不适用于证据充分、前提公开的实证研究。英文触发：axiom audit / unargued premise / hidden assumption / premise substitution / rhetorical analysis.",
         "related_skills": [
@@ -24216,10 +24216,10 @@
     },
     {
       "path": "skills/cangjie-m64-binary-pressure-test/SKILL.md",
-      "sha": "835cefde27918c936b87e356f379195e64201527",
+      "sha": "7b86180ab671a4a703ef229ef7f74ea27a762f79",
       "parsed": {
         "path": "skills/cangjie-m64-binary-pressure-test/SKILL.md",
-        "sha": "835cefde27918c936b87e356f379195e64201527",
+        "sha": "7b86180ab671a4a703ef229ef7f74ea27a762f79",
         "name": "cangjie-m64-binary-pressure-test",
         "description": "当你遇到\"不是A就是B\"\"要么支持要么反对\"的二选一叙事，想检验它是否穷尽、是否被偷换成连续谱时使用。语言信号：「非此即彼」「这就是立场问题」「没有中间地带」。适用于文明冲突论、主义之争、公共政策辩论、立场表态分析；不适用于确实只有两种互斥选项的形式逻辑判断。英文触发：false dichotomy / binary framing / either-or / false dilemma / spectrum test.",
         "related_skills": [
@@ -24253,10 +24253,10 @@
     },
     {
       "path": "skills/cangjie-m64-case-representativeness/SKILL.md",
-      "sha": "e32dfb91155cec6fdd04aa1bce9adb24346247da",
+      "sha": "a13215cdf49a358087ec4da26fa1b2129408ca6f",
       "parsed": {
         "path": "skills/cangjie-m64-case-representativeness/SKILL.md",
-        "sha": "e32dfb91155cec6fdd04aa1bce9adb24346247da",
+        "sha": "a13215cdf49a358087ec4da26fa1b2129408ca6f",
         "name": "cangjie-m64-case-representativeness",
         "description": "当一篇论证用一个生动个案推出\"某类人全都如此\"的结论，你想检验这个样本能否代表总体、反证是否被处理时使用。语言信号：「一个人这样就说所有人都这样」「拿个例当证据」「以偏概全」。适用于公共辩论、 Policy 论证、舆论事件分析、数据叙事辨析；不适用于个案本身就是研究对象的质性研究。英文触发：representativeness / generalization / anecdotal evidence / sampling error / cherry picking.",
         "related_skills": [
@@ -24286,10 +24286,10 @@
     },
     {
       "path": "skills/cangjie-m64-freedom-bisection/SKILL.md",
-      "sha": "260f2cb25d2fd0c8e3d95785905d93ac3c42b4f0",
+      "sha": "d889f44603553a0a3fece61b195072963026e6b3",
       "parsed": {
         "path": "skills/cangjie-m64-freedom-bisection/SKILL.md",
-        "sha": "260f2cb25d2fd0c8e3d95785905d93ac3c42b4f0",
+        "sha": "d889f44603553a0a3fece61b195072963026e6b3",
         "name": "cangjie-m64-freedom-bisection",
         "description": "当一项权利/自由被切成\"内心可以、行为不行\"两截，你想识别这种切分并评估它实际还剩多少内容时使用。语言信号：「你可以这么想但别这么做」「心里信就行别表现出来」「这是内心的事」。适用于言论自由、信仰自由、结社自由、表达权限制的政策分析；不适用于权利本就只保护内心活动的心理学讨论。英文触发：freedom bisection / inner versus outer / freedom of conscience / rights restriction / internal-external split.",
         "related_skills": [
@@ -24320,10 +24320,10 @@
     },
     {
       "path": "skills/cangjie-m64-institutional-echo/SKILL.md",
-      "sha": "9a9baa8ab739a0a2e59e5bb2a33e6aaf529261cd",
+      "sha": "8a9a81aa3785d2f698c739e75ebe675344b21ab1",
       "parsed": {
         "path": "skills/cangjie-m64-institutional-echo/SKILL.md",
-        "sha": "9a9baa8ab739a0a2e59e5bb2a33e6aaf529261cd",
+        "sha": "8a9a81aa3785d2f698c739e75ebe675344b21ab1",
         "name": "cangjie-m64-institutional-echo",
         "description": "当你想判断一篇檄文/主张是否不只是\"意见\"而是制度\"预案\"，想追踪它后来是否落地为法令、训令、课程时使用。语言信号：「这篇文章后来真的实施了」「言论变成了制度」「思想怎么变成政策」。适用于思想史与制度史交叉研究、政策文本溯源、舆论影响评估；不适用于没有时间跨度的即时评论。英文触发：institutional echo / policy genealogy / idea to institution / implementation trace / discursive effect.",
         "related_skills": [
@@ -24353,10 +24353,10 @@
     },
     {
       "path": "skills/cangjie-m64-invented-tradition/SKILL.md",
-      "sha": "f219313d4730a4ddf55190e77999b3a7e72d8217",
+      "sha": "11bd0ab088ad65f7fa5d8a64c855ac0bf33bd9b3",
       "parsed": {
         "path": "skills/cangjie-m64-invented-tradition/SKILL.md",
-        "sha": "f219313d4730a4ddf55190e77999b3a7e72d8217",
+        "sha": "11bd0ab088ad65f7fa5d8a64c855ac0bf33bd9b3",
         "name": "cangjie-m64-invented-tradition",
         "description": "当有人用\"自古如此\"\"我们的传统向来这样\"来论证某制度天然正当，你想查它究竟有多\"古\"、是否被近代改造时使用。语言信号：「自古以来就是这么做的」「这是我们的传统」「老祖宗传下来的」。适用于国族叙事、行业惯例、家族传统、组织文化的溯源审查；不适用于确需尊重的活态传统实践本身。英文触发：invented tradition / tradition of invention / customary legitimacy / historical narrative audit.",
         "related_skills": [
@@ -24386,10 +24386,10 @@
     },
     {
       "path": "skills/cangjie-m64-polemic-triage/SKILL.md",
-      "sha": "a30ef9ce34c27f335fa246969d9800288d76dffc",
+      "sha": "9325fc5c98440a3647d472156ecf6838f31549f7",
       "parsed": {
         "path": "skills/cangjie-m64-polemic-triage/SKILL.md",
-        "sha": "a30ef9ce34c27f335fa246969d9800288d76dffc",
+        "sha": "9325fc5c98440a3647d472156ecf6838f31549f7",
         "name": "cangjie-m64-polemic-triage",
         "description": "当你需要在短时间内判断一份文本是\"研究\"还是\"动员/檄文\"，或要系统拆解一篇\"某价值与某群体必然冲突\"的雄辩时使用。语言信号：「这篇文章是客观分析还是带节奏」「怎么快速看穿一篇檄文」「读书会怎么讨论这种文章」。适用于政策辩论、行业白皮书、公共声明、读书会、自我审查写作；不适用于前提公开、证据充分的实证论文。英文触发：polemic detection / rhetorical triage / research versus manifesto / propaganda analysis / critical reading checklist.",
         "related_skills": [
@@ -33042,5 +33042,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M62 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
+  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M64 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
 }
