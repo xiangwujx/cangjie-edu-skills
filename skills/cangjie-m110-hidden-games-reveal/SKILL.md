@@ -3,8 +3,8 @@ name: cangjie-m110-hidden-games-reveal
 description: |
   当学生学了学科表层内容却无法迁移到新情境，你想找出那门学科真正支配应用的深层结构时使用。语言信号：「怎么迁移」「学过不会用」「这科背后的逻辑是什么」「深层结构是什么」。适用于跨学科教学设计、迁移能力培养、教师专业研修；不适用于只需表层事实记忆的场景。英文触发：hidden games / deep structure / transferable structure / disciplinary thinking.
 source_book: 《为未知而教，为未来而学》 戴维·珀金斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列4.1/4.2、六、9.1/9.2、立论与原则编号等按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「隐藏游戏（Hidden Games）」；六「第五步·隐藏游戏显化」；9.1「隐藏游戏显化术」；2.2续作七原则第五（其中4.1/4.2/六/9.1/9.2、立论、模型和步骤编号为解析文件内部锚点，非原著正式章节）
+source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
+source_chapter:非*Future Wise*原著章节。Wiley目录将“Uncover the Hidden Game”列为Perkins 2010年*Making Learning Whole*第5章；不属于2014年*Future Wise*。本Skill从M110撤销来源归属，若继续保留应迁移到M2010来源书目下重新核验。
 tags: [hidden-games, deep-structure, transfer, disciplinary-thinking, strategy]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
 ---
