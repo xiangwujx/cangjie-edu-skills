@@ -3,7 +3,8 @@ name: cangjie-m76-consciousness-ladder
 description: |
   当你想判断一个人或群体对某个不公/困境的理解停在哪个层次——听天由命、归咎个人，还是看出历史可改变——并想推动其上升一级时使用。语言信号：「这就是命」「都是我不够好」「没办法改」「他们觉悟了」。适用于扫盲与教育评估、组织成员意识盘点、社区工作、社会运动与自我反思；不适用于纯技能训练或事实性知识测验。英文触发：conscientization / consciousness levels / magical naive critical / critical awareness / attribution.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 2.2「理论革新」意识三阶段；4.2 核心概念「意识化（Conscientization）」；9.1 六个终身可用思维模型「意识三阶梯」；7.1 论点七
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 2.2「理论革新」意识三阶段；4.2 核心概念「意识化（Conscientization）」；9.1 六个终身可用思维模型「意识三阶梯」；7.1 论点七（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [conscientization, consciousness, attribution, critical-awareness, assessment]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigation, cangjie-m76-praxis-spiral]
 ---
