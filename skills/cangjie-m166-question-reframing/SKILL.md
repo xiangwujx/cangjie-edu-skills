@@ -3,8 +3,8 @@ name: cangjie-m166-question-reframing
 description: |
   当你发现自己的提问只会换来"听懂了""没问题"、想把一个知识核对式的问题改成激发思维的问题时使用。语言信号：「听懂了吗」「为什么」「还有问题吗」「怎么问才有思维」。适用于课堂提问改造、培训互动设计、家庭餐桌对话、会议引导；不适用于需要快速确认信息是否收到的场合。英文触发：question reframing / ask better questions / from comprehension to thinking / Socratic questioning in class。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 第3章“思维课程的开发”（p.103）及第4章“思维课堂的构建”（p.159），尤其课堂提问、对话文化相关内容。提问改造流程与家庭餐桌三问为本Skill迁移。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第3章“思维课程的开发”（pp.103–158）及第4章“思维课堂的构建”（pp.159–208），尤其课堂提问、对话文化相关内容。提问改造流程与家庭餐桌三问为本Skill迁移。
 tags: [question-reframing, thinking-prompts, dialogic-teaching, socratic, classroom-talk]
 related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-thinking-classroom-three, cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-ignition-point]
 ---
