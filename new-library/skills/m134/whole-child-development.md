@@ -1,19 +1,21 @@
 ---
 source_book: John I. Goodlad, A Place Called School: Prospects for the Future (McGraw-Hill, 1984)
 source_edition: "1984 first edition, English, McGraw-Hill, ISBN 0-07-023626-7 / 0-07-023627-5, 396 pages. The 2004 twentieth-anniversary edition is used only to cross-check chapter headings; it adds front/back matter. The full 1984 text was not available for line-by-line verification in this run. Bibliographic data and chapter structure are verified; topic-level framing is additionally checked against ERIC's 1984 abstract."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "Do not attribute every operational step below verbatim to Goodlad; the procedures are library-level operationalizations of the book's verified chapter architecture."
   - "Do not generalize the U.S. elementary/secondary school sample directly to other national systems without contextual validation."
 related_work: "Goodlad's Study of Schooling"
----
-
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1984 bibliographic data, contents/chapter structure and ERIC abstract; continuous 1984 chapter text unavailable"
 name: cangjie-m134-whole-child-development
 description: |
   当学校评价过度集中于学科成绩时，检查学生发展的其他维度及其教育条件。
 source_chapters:
   - "Chapter 3, Beyond Academics"
-
+---
 # 超越学业的学生发展评估
 
 ## R — Role
