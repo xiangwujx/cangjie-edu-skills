@@ -3,7 +3,8 @@ name: cangjie-m113-double-filter
 description: |
   当你手上一堆候选目标/需求，需要筛掉既不符合价值立场又不可行的那些，只留下站得住的目标时使用。语言信号：「这个目标该不该要」「目标太多了怎么筛」「合不合我们的理念」「做得到吗」。适用于课程目标筛选、方案评审、需求取舍、立项决策；不适用于目标来源本身有争议需先溯源，或只需罗列不需取舍的场合。英文触发：educational philosophy filter / psychological filter / screening objectives / feasibility check.
 source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
-source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·双过滤；认知迁移体系·模型2双过滤
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
+source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·双过滤；认知迁移体系·模型2双过滤（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [screening, philosophy-filter, feasibility, objectives, decision]
 related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-two-dimension-objective, cangjie-m113-four-questions-loop]
 ---
