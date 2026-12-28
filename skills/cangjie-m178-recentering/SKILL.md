@@ -2,8 +2,9 @@
 name: cangjie-m178-recentering
 description: |
   当你面对一个复杂情境，不知从哪里下手，想找到那个"牵一发而动全身"的关键点，围绕它重新组织全局时使用。语言信号：「从哪儿入手」「抓重点」「关键在哪里」「面太散了」。适用于解题、分析问题、方案聚焦、写作立意；不适用于关键标准因人而异且无共识的纯偏好决策。英文触发：recentering / find the critical part / reorganize the perceptual field / centering.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 2.2核心立论3；3.1重定中心模型；6.1核心论点3；6.2概念谱系（重定中心）；3.3实操·难题辅导重构法
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 1959增订版第1章“The Area of the Parallelogram”与第2章“The Bridge Problem”。“重定中心”作为通用步骤的流程化表述是本Skill建构，原著并未提供可重复执行的中心识别算法。
 tags: [centering, critical-part, focus, structuraleye, problem-solving]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-restructuring-tutoring, cangjie-m178-reproductive-vs-productive, cangjie-m178-teach-structure-not-recipe]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-restructuring-tu
 
 ## I — 方法论骨架 (Interpretation)
 
-重定中心是韦特海默给出的"结构之眼"：思维的关键动作不是叠加技巧，而是找到情境的中心——那个与情境性质和结构要求相符的关键部分——再围绕它把整个知觉场重新组织。一旦中心找对，其余部分各归其位，问题随之松动。
+本Skill用“重定中心”概括问题解决时重新识别关键关系并组织整体表征的过程；这是一种解释性操作化，不能当作Wertheimer原著给出的可机械执行算法。一旦中心找对，其余部分各归其位，问题随之松动。
 
 它与"手段—目的分析"不同：后者是沿着既定目标一步步缩小差距，重定中心是先改变你看问题的焦点本身。平行四边形课中，"切下三角形移到另一侧拼成矩形"就是对关键部分（可移补的三角形）的重定中心；高斯求和中，中心从"逐项相加"移到"首尾配对"。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-restructuring-tu
 - **问题**：学生面对平行四边形面积，如何找到突破点？
 - **方法论的使用**：把中心定在"可切下的三角形"这一关键部分，围绕它把平行四边形重组为矩形。
 - **结论**：结构之眼重于解题技巧——找到关键部分，底乘高的来历自现。
-- **结果**：见过这一重组的学生能应对变式，成为"看见结构"的标准范例。
+- **结果**：该案例可用于提出迁移测验：学习者能否解释重组原理并处理变式；不能在没有课堂数据时宣称学生已能迁移。
 
 ### 案例 2：难题辅导的重构法（3.3实操其二）
 - **问题**：辅导难题时，直接给步骤为何无效？
@@ -119,6 +120,12 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-restructuring-tu
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2立论3、3.1重定中心模型、6.1论点3、3.3辅导法多处佐证）／V2 ✓（可外推到方案聚焦、写作立意、系统诊断等书中未明说场景）／V3 ✓（"结构之眼重于技巧""中心判准未给出"为反直觉且自曝其短的判断）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
