@@ -49,29 +49,28 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-educational-nov
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 需要从选取材料到复盘记录，规划一节完整P4C课。
+2. 第一次试课冷场，想逐环检查问题出在哪里。
+3. 已有哲学小说或故事，不知道如何组织学生提问和探究。
+4. 想把班会、读书会或研学讨论设计成共同探究。
+5. 需要形成可复用但允许调整的教学流程。
 
-1. 要完整设计一节哲学课/探究课，需要从头到尾的流程。
-2. 第一次试课冷场或失败，想逐环诊断是哪一步出了问题。
-3. 想把班会、研学夜谈、读书会改造成真正的探究。
-4. 手上有教育小说或故事，不知道怎么组织成一堂课。
-5. 想让讨论有始有终、还能沉淀下思维成长的证据。
+### 语言信号
+- 「哲学课怎么上」
+- 「P4C完整流程」
+- 「从选故事到讨论收尾」
+- 「如何复盘一节探究课」
+- 英文：P4C lesson flow / inquiry session design
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与community-of-inquiry：共同体是课堂探究形态，九步流程是本Skill的规划工具。
+- 与response-chain：回应链只是对话中的可选工具。
+- 与three-nature-checkup：三性体检是跨书选用的复盘视角，不是九步流程的强制环节。
 
-- 「哲学课怎么上 / 探究课完整流程」
-- 「从选故事到收尾 / 第一次就冷场」
-- 「围圈、发问、回应链的完整顺序」
-- 英文：P4C lesson flow / philosophy for children lesson plan
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m175-community-of-inquiry` 的区别：共同体是第四环的课堂组织形态，本 skill 是统摄九环的完整流程。
-- 与 `cangjie-m175-three-nature-checkup` 的区别：体检表是第六步的专用工具，本 skill 是把所有工具排成序列。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
