@@ -110,7 +110,7 @@ van Manen强调，教师与儿童之间的教育关系包含责任、关怀和�
 ## 相关 skills
 
 - composes-with: `cangjie-m177-pedagogical-tact`（信任是机智"何为善"的规范性来源）
-- composes-with: `cangjie-m177-tact-seven-questions`（信任是七项作用之上的总检验）
+- composes-with: `cangjie-m177-tact-seven-questions`（信任审计聚焦托付责任，与机智七项作用复盘互补）
 - composes-with: `cangjie-m177-child-world-restraint`（守托付自然导向不打扰）
 - audited-by: `cangjie-m177-dialogue-circle`（共读检验自我审计是否自欺）
 
