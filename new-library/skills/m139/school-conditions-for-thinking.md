@@ -42,3 +42,5 @@ source_chapters:
 - training-thought-purpose
 - activity-based-thinking
 - recitation-as-inquiry
+- cangjie-m140-thinking-in-education
+- cangjie-m140-social-environment-direction
