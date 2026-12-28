@@ -1,9 +1,11 @@
 ---
 name: comenius-pansophic-curriculum-architecture
 source_book: Johannes Amos Comenius, Didactica Magna (1657)
+source_chapters: "Chapters 17–21 and 32; title page and Lectoribus paratext"
 source_sections: Title page; Lectoribus; chapters 17-21 and 32
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Comenius将泛智目标与学校课程、教学顺序、教材、时间安排和
 
 ## 验收
 1657年题名页和作者导言直接支持FUNDAMENTA、VERITAS、SERIES、VIA四项结构；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分题名页的FUNDAMENTA、VERITAS、SERIES、VIA与本库整理出的课程架构。
+- [ ] 不将“最小完备集”或现代知识图谱等术语归为Comenius原著。
+- [ ] 说明泛智理想的历史、宗教和知识论前提及其现代迁移边界。
