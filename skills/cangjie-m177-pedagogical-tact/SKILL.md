@@ -9,7 +9,7 @@ tags: [tact, judgement, relationship, situational, non-recipe]
 related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing, cangjie-m177-child-world-restraint]
 ---
 
-# 教育机智透镜：在关系与情境中即刻判断何为善
+# 教育机智：在关系与情境中判断何为恰当
 
 ## R — 原著依据 (Reading)
 
