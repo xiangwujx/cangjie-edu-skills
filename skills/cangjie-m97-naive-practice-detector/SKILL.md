@@ -3,8 +3,8 @@ name: cangjie-m97-naive-practice-detector
 description: |
   当你或团队"练了很多年却没长进"、怀疑自己在原地踏步、想分辨当前投入是真精进还是机械重复时使用。语言信号：「练了很多年也没提高」「越练越没劲」「只是在重复」「二十年驾龄还不如新手」「我是不是在假努力」。适用于技能复盘、训练审计、自我成长诊断、团队练习制度设计；不适用于从未练过的新手起步阶段，也不用来否定自动化本身的价值。英文触发：naive practice / mindless repetition / plateau audit / autopilot practice / plateau detection。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第1章「有目的的练习」；1.2 立论一「天真练习批判论」；4.2「天真的练习（Naive Practice）」；9.1「天真练习侦测器」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: K. Anders Ericsson and Robert Pool, *Peak: Secrets from the New Science of Expertise*, Houghton Mifflin Harcourt / HarperCollins, United States first edition, 2016-04-05, 336 pages, ISBN 978-0-544-45625-9. The book is a popular synthesis co-written by Ericsson and science writer Robert Pool. Source coverage limit: official bibliographic record and complete nine-chapter contents checked; continuous 2016 book text was not obtained. The underlying Ericsson, Krampe and Tesch-Römer 1993 *Psychological Review* article was read in full, as was Ericsson's 2006 Chapter 38 in *The Cambridge Handbook of Expertise and Expert Performance*. These underlying sources do not substitute for the 2016 book text.
+source_chapter:候选原著章节：Chapter 1 “The Power of Purposeful Practice”（仅据官方目录，2016年书正文未读）。1993年论文全文区分work、play与deliberate practice；重复本身不自动无效，须看目标、注意、反馈和改进。旧解析文件1.2/4.2/9.1为内部锚点。
 tags: [naive-practice, self-audit, automation, deliberate-practice, skill-diagnosis]
 related_skills: [cangjie-m97-plateau-breaking, cangjie-m97-stretch-zone-locator, cangjie-m97-deliberate-practice-loop, cangjie-m97-mental-representation-engine]
 ---
