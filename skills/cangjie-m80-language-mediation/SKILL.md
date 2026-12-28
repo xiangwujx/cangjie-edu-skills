@@ -3,7 +3,8 @@ name: cangjie-m80-language-mediation
 description: |
   当你要向别人解释一个概念、讲解自己的思路，或想弄懂"语言到底在思维里干什么"时使用。语言信号：「说不清楚」「讲出来才懂」「语言只是包装吗」「怎么跟孩子说话」。适用于概念讲解、师生对话、亲子语言互动、写作与表达训练、认知学徒制；不适用于非语言领域（空间、音乐）或非语言任务主导的场景。英文触发：language as psychological tool / mediation / thought and language / verbalize thinking / inner speech.
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 立论一（两条根源论）；第4章「思维和言语的发生之源」；#4.2「心理工具 Psychological Tools」与「思维与语言的交汇」；第7章；#9.1「语言骨骼观」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 立论一（两条根源论）；第4章「思维和言语的发生之源」；#4.2「心理工具 Psychological Tools」与「思维与语言的交汇」；第7章；#9.1「语言骨骼观」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [language, mediation, psychological-tool, thought, expression]
 related_skills: [cangjie-m80-internalization-from-outside-in, cangjie-m80-private-speech-protection, cangjie-m80-concept-formation-stages]
 ---
