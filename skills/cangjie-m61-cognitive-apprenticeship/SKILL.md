@@ -5,7 +5,7 @@ description: |
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
 source_chapter: 3.5「对读四：认知学徒×情境参与——让隐形思维进入可观察实践」；第8章 Collins & Kapur, Cognitive Apprenticeship（pp.156–174）
 tags: [cognitive-apprenticeship, expert-modeling, thinking-visible, tacit-knowledge, situated-learning]
-related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-knowledge-building-version, cangjie-m61-five-variables-lens, cangjie-m61-metacognition-calibration]
+related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-knowledge-building-version, cangjie-m61-five-variables-lens, cangjie-m61-metacognition-calibration, cangjie-m145-cognitive-apprenticeship]
 ---
 
 # 认知学徒决策注释：把专家的隐形思维变成可观察实践
