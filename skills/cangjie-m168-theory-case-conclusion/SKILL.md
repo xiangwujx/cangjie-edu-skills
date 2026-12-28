@@ -6,7 +6,7 @@ source_book: 《儿童心理之研究》 — 陈鹤琴（1925年初版，商务�
 source_edition: 1925 first edition: 商务印书馆，上海，两册；上册10章、下册14章。Wikimedia Commons所存原版扫描：上册345个扫描页、下册421个扫描页（扫描页数不等于书内印刷页数）。可检索到1947年版上册扫描记录，其前13章目录与1925年初版相同。商务印书馆2021年2月重印本（2023年12月第2次印刷，549页，ISBN 978-7-100-19226-2）前13章与1925年初版相同，但下册第14—24章目录不同：2021版为“知识、学习、言语、美感、儿童的绘画、思想、道德问题、男女性的分别、特殊儿童：耳聋和口吃、研究儿童的历史、研究两岁以内儿童之方法”；1925年初版对应章节为“环境与儿童、感觉与知觉、注意、记忆、想象、思维、言语、情绪、意志、个性、研究三岁以内儿童之方法”。这与后期修订文本的结构一致；但未取得2021版版权页，重印底本的具体版次仍待确认，不能直接称为1925年初版影印。当前仓库与用户Library未找到可复核的扫描OCR全文；原版扫描为图像页，当前核验以书目、目录页和已查看的扫描页为依据，不宣称全书逐页正文核验。
 source_chapter: 1925年初版上册第1章（p.1）、第3—4章（pp.54、95）、第7—8章（pp.223、250）及下册第24章“研究三岁以内儿童之方法”（p.400）；2021重印本第24章题为“研究两岁以内儿童之方法”，研究年龄范围不同。理论—个案—结论流程是本Skill的阅读方法提炼，不是作者命名的模型。
 tags: [argument-structure, case-study, theory-testing, triangulation, writing]
-related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-intervention-revalidation-loop, cangjie-m168-environment-enrichment]
+related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-intervention-revalidation-loop, cangjie-m168-environment-enrichment, cangjie-m186-inquiry-improvement-loop]
 ---
 
 # 学说—研究—结论三段式：用一手数据对勘理论
@@ -70,7 +70,7 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 
 - 与 `cangjie-m168-continuous-observation-diary` 的区别：深描产生"研究"一环的原料，本 skill 负责把原料与理论、结论组织成论证。
 - 与 `cangjie-m168-developmental-sequence-mapping` 的区别：程序图是对数据的排序，本 skill 是数据、理论、结论三者的论证组织。
-- 与 `cangjie-m168-environment-enrichment` 的区别：环境说是一项具体理论主张，本 skill 是处理任何理论主张的写作结构。
+- 与 `cangjie-m168-environment-enrichment` 的区别：环境说是一项具体理论主张，本 skill 是处理任何理论主张的写作结构。\n- 跨书路由：若材料与理论需要组织成“理论参照—经验材料—解释结论”的研究论证，使用本Skill；若关键问题是观念是否清楚、证据能支持多大确信、结论应如何降级或更新，转M186知识改进闭环。结构完整不等于证据充分。
 
 ---
 
@@ -124,7 +124,7 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 - composes-with: `cangjie-m168-continuous-observation-diary`（提供"研究"环节原料）
 - composes-with: `cangjie-m168-developmental-sequence-mapping`（提供对勘所需程序图）
 - composes-with: `cangjie-m168-intervention-revalidation-loop`（把结论转为可验证干预）
-- contrasts-with: `cangjie-m168-environment-enrichment`（后者是一项被对勘的具体理论内容）
+- contrasts-with: `cangjie-m168-environment-enrichment`（后者是一项被对勘的具体理论内容）\n- composes-with: `cangjie-m186-inquiry-improvement-loop`（论证结构完成后校准证据强度与确信程度）
 
 ## 审计信息
 
