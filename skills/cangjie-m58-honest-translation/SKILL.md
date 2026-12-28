@@ -3,7 +3,8 @@ name: cangjie-m58-honest-translation
 description: |
   当你要把一个抽象/高深的概念讲给低龄者、外行或新手听，既想让他们听懂、又怕讲歪了原意时使用。语言信号：「怎么给孩子讲明白」「通俗但不失真」「太难了能教吗」「换个说法」。适用于亲子讲解、科普、教学设计、跨层级沟通；不适用于故意曲解或只需照本宣科的场合，也不把"儿童化"当成稀释。英文触发：explain simply without distortion / age-appropriate / translate for a child / intellectual honesty.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 第3章「学习的准备」；一.2三任何论；四.2智育诚实性精释；五.Q1；九.1诚实转换律
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著正式章节锚点：Chapter 3 “Readiness for Learning”。原字段中的一.2、四.2、五.Q1、九.1均为解析文件内部锚点。
 tags: [explanation, simplification, intellectual-honesty, scaffolding, communication]
 related_skills: [cangjie-m58-structure-lens, cangjie-m58-spiral-curriculum, cangjie-m58-guided-discovery]
 ---
