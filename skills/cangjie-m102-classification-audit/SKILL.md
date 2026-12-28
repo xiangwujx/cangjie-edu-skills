@@ -6,7 +6,7 @@ source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
 source_edition: Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, Rowman & Littlefield, 2000 revised edition, *Class, Codes and Control*, Vol. 5, ISBN 0-8476-9575-1 (hardcover), 0-8476-9576-X / 9780847695768 (paperback). First edition 1996. The 2000 revision contains an introduction and 11 chapters; Chapters 4, 9 and 11 are additions/revisions, while other chapters revise earlier papers and volumes. Source coverage: publisher-authorized preview includes bibliographic pages, contents, revised-edition introduction and the original-edition introduction “Democracy and Pedagogic Rights” in continuous text; continuous full text of 2000 Chapters 1–11 was not obtained. Distinct source works include Bernstein (1975), *Class, Codes and Control* Vol. III (1977), “Code, Modalities and the Process of Cultural Reproduction” (1981), Vol. IV (1990), and “Vertical and Horizontal Discourse” (1999); these are not interchangeable with the 2000 book.
 source_chapter:候选原著章节：2000修订版Chapter 1 “Pedagogic Codes and Their Modalities of Practice”；重要前置来源为*Class, Codes and Control* Vol. III（1977）相关章节。2000年Chapter 1连续正文未取得。Classification分析类别边界及其权力关系，不等于组织部门墙或学科数量。旧解析文件F1、4.2、模型1为内部锚点。
 tags: [classification, knowledge-boundaries, silos, integration, curriculum-structure]
-related_skills: [cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-code-switching-awareness, cangjie-m102-device-three-rules]
+related_skills: [cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-code-switching-awareness, cangjie-m102-device-three-rules, cangjie-m102-pedagogic-rights]
 ---
 
 # 分类审计：看见知识边界的强弱，别把地图当墙
