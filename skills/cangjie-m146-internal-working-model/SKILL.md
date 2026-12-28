@@ -3,6 +3,7 @@ name: cangjie-m146-internal-working-model
 description: |
   当你要解释"为什么早期关系会以不同形式反复出现在后来的关系里"，或你想检查一个人对"我值不值得被回应、别人可不可靠、求助会不会有用"的默认假设时使用。用内部工作模型把"性格如何形成"改写为三条可观察的默认设置。语言信号：「为什么每段关系都这样」「他就是不信任人」「说了也没用」「我是不是不值得被爱」。适用于关系咨询、教育观察、自我觉察、组织信任诊断；不适用于给人格定型或做定量测量。英文触发：internal working model / default assumptions / trust / relationship patterns.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
+source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 卷一《依恋》与卷三《丧失》；第二节六句其三；第三节模型二·内部工作模型；表3-1；表6-2 J9；第五节命题网络"形成链/断裂链"
 tags: [internal-working-model, trust, defaults, relationships, self-awareness]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-lens, cangjie-m146-mourning-sequence]
