@@ -6,7 +6,7 @@ source_book: 《教育漫话》 约翰·洛克
 source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 4.2概念三·荣誉心/羞耻感（Esteem & Disgrace）；7.1论点四荣誉机制论；9.2思维模型三荣誉杠杆；附录工具二
 tags: [feedback, motivation, praise, esteem, behavior]
-related_skills: [cangjie-m143-habit-opportunity-design, cangjie-m143-blank-slate-diagnosis, cangjie-m143-rule-minimization, cangjie-m143-seven-step-loop]
+related_skills: [cangjie-m143-habit-opportunity-design, cangjie-m143-blank-slate-diagnosis, cangjie-m143-rule-minimization, cangjie-m143-seven-step-loop, cangjie-m137-interest-diagnosis]
 ---
 
 # 荣誉杠杆：把表扬锚定在行为与品格上

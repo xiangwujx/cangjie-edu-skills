@@ -6,7 +6,7 @@ source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 卷一《依恋》；第二节总纲六句其二；第三节模型一·安全基地；表3-1；第七节三·逐条评断（站得住的其一）
 tags: [secure-base, exploration, relationships, leadership, attachment]
-related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working-model, cangjie-m146-three-conditions-separation]
+related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working-model, cangjie-m146-three-conditions-separation, cangjie-m62-attunement]
 ---
 
 # 安全基地透镜：基地的价值在于允许离开

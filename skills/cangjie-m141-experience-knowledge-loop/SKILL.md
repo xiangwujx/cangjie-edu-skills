@@ -5,7 +5,7 @@ description: |
 source_book: 《经验与教育》 约翰·杜威
 source_chapter: 第五章「教材的组织」；第六章「经验与系统知识」；论6教材即经验结晶、论7经验—知识—经验；第四节表4-1七步设计流程
 tags: [curriculum-design, subject-matter, project-design, reconstruction, instruction]
-related_skills: [cangjie-m141-two-standard-filter, cangjie-m141-collateral-learning-audit, cangjie-m141-either-or-diagnosis, cangjie-m141-growth-audit]
+related_skills: [cangjie-m141-two-standard-filter, cangjie-m141-collateral-learning-audit, cangjie-m141-either-or-diagnosis, cangjie-m141-growth-audit, cangjie-m140-experience-loop]
 ---
 
 # 经验—知识—经验循环：让系统知识带着"来历"进入学习

@@ -5,7 +5,7 @@ description: |
 source_book: 《葛笃德如何教育她的子女》 约翰·海因里希·裴斯泰洛齐
 source_chapter: 2.2理论革新·直观原理（Anschauung）；4.2核心概念·直观释义与边界；4.3案例2直观vs背诵；6.STEP3直观锚定；4.4数字化教学警示
 tags: [intuition, concrete-abstract, senses, visualization, understanding]
-related_skills: [cangjie-m144-element-reduction, cangjie-m144-five-step-loop, cangjie-m144-self-activity-first, cangjie-m144-psychological-order]
+related_skills: [cangjie-m144-element-reduction, cangjie-m144-five-step-loop, cangjie-m144-self-activity-first, cangjie-m144-psychological-order, cangjie-m137-educative-teaching]
 ---
 
 # 直观锚定：让每个符号先有一个可触摸的经验

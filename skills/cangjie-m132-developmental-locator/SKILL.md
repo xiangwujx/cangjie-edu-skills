@@ -5,7 +5,7 @@ description: |
 source_book: 《认知发展》 约翰·H·弗拉维尔、帕特丽夏·H·米勒
 source_chapter: 2.3认知贡献·发展定位器；三、全书思维框架·九环；4.1分章核心论点；9.1六个终身可用思维模型·发展定位器；9.2亲子场景
 tags: [milestones, development, age-norms, baseline, maturity]
-related_skills: [cangjie-m132-indicator-audit, cangjie-m132-constraints-three-factors, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-paradigm-selector]
+related_skills: [cangjie-m132-indicator-audit, cangjie-m132-constraints-three-factors, cangjie-m132-cognitive-diagnosis-loop, cangjie-m132-paradigm-selector, cangjie-m80-zpd-zone-locator]
 ---
 
 # 发展定位器：时间表是参照系，不是判决书

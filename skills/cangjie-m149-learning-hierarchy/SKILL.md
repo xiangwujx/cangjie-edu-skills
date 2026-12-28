@@ -6,7 +6,7 @@ source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Ro
 source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
 source_chapter: 原著主题锚点：智力技能的学习层级与先决能力。解析材料锚点：第三节学习层级模型、表4及第四节层级分析；具体原著页码待逐页复核。
 tags: [hierarchy, prerequisite, sequencing, remediation, intellectual-skills]
-related_skills: [cangjie-m149-task-analysis, cangjie-m149-outcome-classifier, cangjie-m149-transfer-test]
+related_skills: [cangjie-m149-task-analysis, cangjie-m149-outcome-classifier, cangjie-m149-transfer-test, cangjie-m150-prerequisite-tree]
 ---
 
 # 学习层级分析：把"教学顺序"从经验变成可检验的结构
