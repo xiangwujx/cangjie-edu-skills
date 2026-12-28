@@ -3,7 +3,8 @@ name: cangjie-m58-guided-discovery
 description: |
   当你想让学生/他人自己"发现"一个结论，而非直接告知，却又担心放任自流变成无效漫游时使用。语言信号：「怎么引导他自己想出来」「探究式学习」「别直接给答案」「 guided discovery」。适用于课堂教学、研学设计、辅导孩子、培训引导；不适用于时间紧、结论已固定且无需理解的场合，也不把发现法当成纯粹放任。英文触发：guided discovery / inquiry learning / let them find out / scaffold inquiry.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 第2—5章贯穿；一.2动机与发现论；四.2发现学习精释；六.第四/五/六步；九.1发现程序链
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著正式章节锚点：Chapter 2 “The Importance of Structure”、Chapter 3 “Readiness for Learning”、Chapter 4 “Intuitive and Analytic Thinking”、Chapter 5 “Motives for Learning”。原字段中的一.2、四.2、六.第四/五/六步、九.1均为解析文件内部锚点。
 tags: [discovery, inquiry, scaffolding, motivation, teaching]
 related_skills: [cangjie-m58-honest-translation, cangjie-m58-intuition-guard, cangjie-m58-structure-teaching-loop]
 ---
