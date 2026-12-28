@@ -3,8 +3,8 @@ name: cangjie-m110-lifeworthy-audit
 description: |
   当你要决定"教什么、学什么"，怀疑某些内容只是"以防万一"囤积的知识、学生付出大量时间却几乎用不上时使用。语言信号：「学这个有什么用」「什么时候用得上」「该不该教这个」「课程值不值得」。适用于课程设计、研学项目筛选、家长选课、自我学习取舍；不适用于扫盲与基础普及的底线场景、审美德行等不可计算价值。英文触发：lifeworthy / relevance audit / opportunity cost / what's worth teaching.
 source_book: 《为未知而教，为未来而学》 戴维·珀金斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列4.1/4.2、六、9.1/9.2、立论与原则编号等按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 2.4「经典案例：二次方程式听证会」；4.2「生活价值审计（Audit of Lifeworthy Knowledge）」；六「第一步·生活价值审计」；9.1「生活价值审计表」（其中4.1/4.2/六/9.1/9.2、立论、模型和步骤编号为解析文件内部锚点，非原著正式章节）
+source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
+source_chapter:原著正式锚点：Introduction及Chapter 1 “Lifeworthy Learning: Where Knowledge Goes in Learners’ Lives”（p.7，连续样章已读）。生活价值至少涉及出现频率、重要性、是否能随时间拓展，以及在需要时是否可用；不能简化为即时实用性或“使用概率×实用价值”公式。旧解析文件节号和审计表为本库操作化。
 tags: [lifeworthy, audit, opportunity-cost, relevance, curriculum]
 related_skills: [cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps, cangjie-m110-future-wise-lens]
 ---
