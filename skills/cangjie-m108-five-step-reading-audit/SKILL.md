@@ -6,7 +6,7 @@ source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
 source_edition: 《礼记·学记》，古汉语篇章，今本《小戴礼记》四十九篇之一；《礼记》编纂传统归戴圣，但《学记》篇章作者与成篇年代未定，旧题乐正克说不作定论。数字底本：Chinese Text Project《学记》页面说明以《武英殿十三经注疏》本《礼记正义》为底本，并列《阮元校刻十三经注疏》等版本；与中华古籍原文库17段全文对读。James Legge 1885年英译仅作辅助，不替代古汉语原文。原文全文17段已取得并逐段核对；注疏训诂未逐项完成。
 source_chapter:无《学记》原文段落锚点。白文诵读—注疏对读—制度还原—义理提炼—现代审计五步程序不见于《学记》，属于旧解析者自建方法；撤销其作为M108来源Skill的资格。若保留，应迁移为通用古典文本审计工具。
 tags: [textual-audit, hermeneutics, projection, genealogy, citation]
-related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-question-bell-rhythm]
+related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-question-bell-rhythm, cangjie-m86-three-line-reading]
 ---
 
 # 读经五步：别把你的时代投射进原文
@@ -67,6 +67,7 @@ related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remed
 - 与 `cangjie-m108-shanyu-three-rules` 的区别：善喻是教学技艺，本 skill 是引用前的文本审计程序。
 - 与 `cangjie-m108-teaching-learning-growth` 的区别：相长靠输出暴露困，本 skill 靠注疏与制度还原暴露误读。
 - 与 `cangjie-m108-four-faults-remedy` 的区别：四失诊断学习者，本 skill 诊断文本与读者。
+- 跨书路由：若阅读对象是阶段论/发展理论，需要同时审查结构、证据与价值前提，转M86三线并读；若任务是古典文本的训诂、注疏、制度语境与现代转译审计，使用本流程。注意：本五步流程是解析者抽象的通用文本审计工具，不是《学记》原著方法；其作为M108专属Skill的来源归属仍待分类调整。
 
 ---
 
@@ -118,6 +119,7 @@ related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remed
 - audited-by: `cangjie-m108-four-faults-remedy`（四失的现代转译须标边界）
 - composes-with: `cangjie-m108-teaching-learning-growth`（讲前审计，讲中知困）
 - contrasts-with: `cangjie-m108-question-bell-rhythm`（文本审计 vs 现场问答节奏）
+- contrasts-with: `cangjie-m86-three-line-reading`（古典文本来源与诠释审计 vs 阶段理论结构、证据和价值三线阅读）
 
 ## 审计信息
 
