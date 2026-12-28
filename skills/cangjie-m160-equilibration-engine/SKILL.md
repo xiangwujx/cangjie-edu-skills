@@ -4,7 +4,7 @@ description: |
   补充理论Skill：仅当任务明确涉及皮亚杰后续的平衡化理论时使用；不作为1970年四场Woodbridge讲座的直接方法。语言信号：「平衡化」「同化与顺应如何协调」「认知结构如何重组」。适用于个人成长诊断、组织变革类比和学习瓶颈分析；必须说明这是后续理论迁移，不用于把一般矛盾都解释成认知升级。英文触发：equilibration / assimilation / accommodation / cognitive equilibrium.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 无直接章节锚点。1970年讲座仅在p.1出现“equilibrated thought structures”，并在p.56脚注提及“stable equilibrium”；没有系统平衡化过程理论，也没有assimilation/accommodation术语。该Skill须标为后续理论补充。
+source_chapter: 无直接章节锚点。1970年讲座仅在p.1出现“equilibrated thought structures”，并在p.56脚注提及“stable equilibrium”；没有系统平衡化过程理论，也没有技术意义上的assimilation/accommodation配对模型；一般意义的“assimilate”见第一讲p.15。该Skill须标为后续理论补充。
 tags: [equilibration, system-change, cognitive-conflict, diagnosis, self-regulation]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, cangjie-m160-genetic-audit, cangjie-m160-five-step-genesis-loop]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ## R — 来源摘录（解析稿转述，非逐字原文）
 
-> 本书仅在开篇以“equilibrated thought structures”描述逻辑形式化的对象，并在关于物理/心理同一性的脚注中提及某些关系对成人也未达到“stable equilibrium”。全文没有系统定义动态“equilibration”机制，也没有出现assimilation/accommodation术语。因此，本Skill是与Piaget后续平衡化理论相关的补充工具，不是1970年四场讲座的直接蒸馏。
+> 本书仅在开篇以“equilibrated thought structures”描述逻辑形式化的对象，并在关于物理/心理同一性的脚注中提及某些关系对成人也未达到“stable equilibrium”。全文没有系统定义动态“equilibration”机制，也没有提出技术意义上的assimilation/accommodation配对机制；Lecture I p.15虽以一般认识论意义使用“assimilate reality into systems of transformations”，不可与后续理论的同化—顺应模型混为一谈。因此，本Skill是与Piaget后续平衡化理论相关的补充工具，不是1970年四场讲座的直接蒸馏。
 
 — 据解析文本「3.3 机制框架」与「5.2 核心概念表·平衡化」【转述·推断】，锚点：2.2论点④⑥、3.3、5.1论点⑤、7.1模型三、7.2③
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ## I — 方法论骨架 (Interpretation)
 
-本Skill涉及的动态平衡化、同化与顺应协调机制属于Piaget后续理论体系。1970年 *Genetic Epistemology* 的直接重点是知识发生、动作与操作、结构、可逆性、反思抽象和科学知识的形成；它没有系统提出本Skill所用的平衡化机制。
+本Skill涉及的动态平衡化以及同化—顺应配对机制属于Piaget后续理论体系；1970年讲座虽使用一般意义的“assimilate”一词，但没有展开后续的配对模型。1970年 *Genetic Epistemology* 的直接重点是知识发生、动作与操作、结构、可逆性、反思抽象和科学知识的形成；它没有系统提出本Skill所用的平衡化机制。
 
 因此，本Skill可以作为理解Piaget后续理论的补充透镜，但不能将其步骤、术语或因果主张归入1970年四场Woodbridge讲座。若任务仅以该书为依据，应改用“操作结构审计”或“图式协调分析”，不以平衡化解释所有变化。
 
