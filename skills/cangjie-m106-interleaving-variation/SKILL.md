@@ -3,7 +3,8 @@ name: cangjie-m106-interleaving-variation
 description: |
   当你"按题型分章刷、遇到变式就不会"、想把知识迁移到新情境，或设计训练想把不同类型混合起来时使用。语言信号：「一看就会一做就错」「换个题型就不会」「分章刷还是混合刷」「只会做见过的题」「怎么才能举一反三」。适用于备考刷题安排、技能培训、运动训练、教学设计；不适用于初学者刚接触全新概念的起步阶段。英文触发：interleaving / variation practice / mixed practice / transfer / desirable difficulty.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_chapter: 2.3「认知贡献·棒球击球实验」；4.2「穿插与多样化练习（Interleaving & Variation）」；第3章「后刻意练习时代的到来」；六「科学学习九步闭环」第五步·穿插混合
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 2.3「认知贡献·棒球击球实验」；4.2「穿插与多样化练习（Interleaving & Variation）」；第3章「后刻意练习时代的到来」；六「科学学习九步闭环」第五步·穿插混合（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [interleaving, variation, transfer, mixed-practice, discrimination]
 related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-desirable-difficulties, cangjie-m106-science-learning-loop, cangjie-m106-retrieval-practice]
 ---
