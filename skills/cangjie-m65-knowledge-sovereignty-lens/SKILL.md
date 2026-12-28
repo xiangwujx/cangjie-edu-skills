@@ -3,6 +3,7 @@ name: cangjie-m65-knowledge-sovereignty-lens
 description: |
   当你想弄清"为什么讲了很多道理对方却没真正理解"，或要把"灌输/培训/说服"重新设计成"守护对方自主建构"时使用。语言信号：「讲了多少遍就是不懂」「怎么让他真正理解」「说了不听」「培训没效果」。适用于家庭教育、员工培训、知识管理、沟通说服；不适用于纯技能模仿或紧急指令下达场景。英文触发：learning is a sovereign act / knowledge cannot be poured in / applied epistemology / understanding cannot be imposed.
 source_book: 《主权儿童》 亚伦·斯图普尔
+source_edition: Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*, Conjecture Institute, published 2025-01-13, paperback ISBN 978-1-5445-4797-8, eBook ISBN 978-1-5445-4798-5, 210 pages. Source coverage limit: the continuous book text and complete chapter list were not read; currently available evidence is publisher/author publication information and content summary. Skill procedures are legacy-candidate operationalizations, not verified fixed methods from Stupple’s text.
 source_chapter: 一.底层总纲；四.(B)7主权学习；七.核心观点；九.启示一；十.终极一句话总括（解析文件内部锚点，非原著正式章节）
 tags: [epistemology, sovereignty, learning, transfer, parent-child]
 related_skills: [cangjie-m65-win-win-solver, cangjie-m65-voluntary-indicator, cangjie-m65-rule-reflexivity-audit]
