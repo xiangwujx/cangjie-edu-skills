@@ -3,7 +3,8 @@ name: cangjie-m113-two-dimension-objective
 description: |
   当你写出的课程/培训目标含糊空泛（如"理解""掌握""培养素养"），无法据以检验是否达成时使用。语言信号：「目标怎么写」「怎么算达成」「理解到底算不算目标」「目标太虚了」。适用于课程目标表述、教学目标撰写、KPI/学习成果定义、评估标准设计；不适用于目标内容尚未筛选确定，或只需定性描述的场合。英文触发：behavioral objectives / two-dimension objective / observable behavior / behavioral objective taxonomy.
 source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
-source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·二维目标表述；关键核心概念·二维目标表
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
+source_chapter: 第一章「学校应力求达到何种教育目标」；核心立论·二维目标表述；关键核心概念·二维目标表（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [objectives, behavioral, two-dimension, measurable, assessment]
 related_skills: [cangjie-m113-double-filter, cangjie-m113-evaluation-as-contrast, cangjie-m113-objective-three-sources]
 ---
