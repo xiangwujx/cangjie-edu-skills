@@ -2,6 +2,8 @@
 id: illeris2007-learning-type-fit
 name: 学习类型与目标适配
 skill_type: diagnostic
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "Chapter 4 — Different types of learning (2007 English edition contents; edition-specific chapter anchor)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
