@@ -3,8 +3,8 @@ name: cangjie-m104-shared-regulation
 description: |
   当你的小组"分组了却不协作"、各干各的、或组内最自律的人只是独自做了更多活时使用。语言信号：「分组了但不协作」「他怎么不参与」「组长一个人扛」「怎么让团队一起监控进度」。适用于小组学习、团队协作、项目式学习、人机团队设计；不适用于个人独立任务，也不适用于只需分工拼贴的一次性汇报。英文触发：shared regulation / co-regulation / collaborative learning / group monitoring / social shared regulation.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_edition: 当前解析底本的具体版次、卷次编排及页码体系未完整记录；明确列出的原著章号、页码和作者线索按现有材料保留，模型、节次、论点和概念表编号属于解析文件内部锚点。
-source_chapter: 3.6「模型五：自我调节×共同调节×社会共享调节」；第13、34、35章；6.1论点4；6.2社会共享调节概念表（其中2.1/2.2/2.3/2.4/2.5/2.6/3.1—3.6/4.1—4.8/5.1/5.3/6.1/6.2/9.3等为解析文件内部锚点；明确列出的原著章号、页码与作者线索另行保留）
+source_edition: Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman and Peter Reimann (eds.), *International Handbook of the Learning Sciences*, Routledge, 2018, 51 chapters, ISBN 978-1-138-67059-4 (hardback), 978-1-138-67056-3 (paperback), 978-1-315-61757-2 (eBook). This is a multi-author handbook, not a single-author monograph. Source coverage limit: publisher-authorized preview, full contents, editors' notes and chapter-author metadata checked; no continuous chapter text was obtained. Each chapter's claim must be attributed to its chapter author, not automatically to the four editors.
+source_chapter:原著正式章节锚点：Chapter 13协作中的调节（Järvelä等，pp.127–136）；Chapter 34 Group Awareness Tools（Bodemer等，pp.351–358）；Chapter 35 Mobile CSCL（Looi与Wong，pp.359–367）。分别处理调节机制、群体意识工具、移动协作情境，必须拆分。正文未取得。
 tags: [shared-regulation, collaboration, co-regulation, group-processing, team-learning]
 related_skills: [cangjie-m104-scaffolding-fading, cangjie-m104-dialectical-reduction, cangjie-m104-four-gears-loop, cangjie-m104-design-based-research]
 ---
