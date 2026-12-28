@@ -2,8 +2,9 @@
 name: cangjie-m171-eight-criteria-gate
 description: |
   当你要宣称一个新范畴、新能力、新物种"真的成立"，或评审一个待准入的候选（新智能/新指标/新资质）时使用。语言信号：「这算不算一种独立能力」「凭什么把它列进去」「怎么验证它不是凑数的」。适用于学术分类、能力模型立项、人才标准制定、评审新提案；不适用于已成立范畴的日常应用，也不用于只需单一测试即可判定的场合。英文触发：admission criteria / eight criteria / validate a new construct / independent evidence / gate review.
-source_book: 《智能的结构》 霍华德·加德纳
-source_chapter: 第4章（八判据清单）；2.2 核心立论第3条；3.1 八判据鉴定模型；5.1 八判据框架；6.1 核心论点第3条
+source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
+source_edition: Primary texts: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107. *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 (hardback) / 9780465026111 (paperback). Educational application references include *The Unschooled Mind* (Basic Books, 1991) and *Multiple Intelligences: The Theory in Practice* (Basic Books, 1993). The Chinese title 《智能的结构》 (沈致隆译, 浙江人民出版社, 2013, ISBN 9787213056154) translates *Frames of Mind*, not the whole cross-book corpus.
+source_chapter: *Frames of Mind* 第4章“What Is an Intelligence?”的八项判据；*Intelligence Reframed* 1999第4章“Are There Additional Intelligences?”讨论后续候选智能。自然观察智能是后续扩展，不是1983年七种候选智能之一。
 tags: [criteria, validation, construct, evidence, gate-review, classification]
 related_skills: [cangjie-m171-evidence-convergence, cangjie-m171-definition-reset, cangjie-m171-combination-lens, cangjie-m171-self-critique-chapter]
 ---
@@ -32,9 +33,9 @@ related_skills: [cangjie-m171-evidence-convergence, cangjie-m171-definition-rese
 
 ### 案例 1：自然观察者智能的入列（2.2 第8点／2.3 理论革新／5.1）
 - **问题**：自然观察者能力最初并不在七智能清单内，凭什么准入？
-- **方法论的使用**：按第4章八判据程序逐项检验，多数过关后于1990年代获确认入列。
+- **方法论的使用**：把自然观察智能作为后续候选案例，参照Gardner在1999年 *Intelligence Reframed* 对新增候选智能的讨论；不能声称其已按1983年原著第4章程序“多数过关并获正式确认”。
 - **结论**：判据体系是"新智能"的程序性清单，不是拍脑袋的名单。
-- **结果**：判据法被实际用来扩容理论，证明这套门槛可操作、可复用。
+- **结果**：展示Gardner如何在后续著作中讨论新增候选智能；不能据此证明八判据已形成客观、可重复的准入算法。
 
 ### 案例 2：以定义＋判据重划版图（5.3 论证结构审计）
 - **问题**：如何打破 g 因素"用语言逻辑定义智能、再宣称只有这一种智能"的循环？
@@ -118,6 +119,12 @@ related_skills: [cangjie-m171-evidence-convergence, cangjie-m171-definition-rese
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第4章金句4逐字核验、2.2第3条、3.1模型、5.1框架、6.1论点三多处佐证）／V2 ✓（可外推到立项评审、能力模型、新构念论证等书中未明说的场景）／V3 ✓（"判据是清单不是算法、门槛模糊"为反直觉的坦白，非常识性包装）
-- **来源文件**：霍华德·加德纳《智能的结构》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：**V1 未通过，当前条目不应作为一部独立书目验收。**七项Skill的内容与M170《Frames of Mind》主题高度重叠，其中部分依据来自1993年十周年版引言，部分来自Gardner 1999年 *Intelligence Reframed*，另有教育应用内容来自1991/1993年后续著作。原解析文件却统一标为《智能的结构》Y.md，未逐条区分来源，造成跨书混引。已将source_book改为“多元智能理论跨书专题”，并逐项标注可识别的来源边界；在完成每条引文与模型的原始文本映射前，不把它视为独立新书，也不宣称V1全部通过。V2为纸面应用推演；V3为理论边界文本检查，均非实证验证。
+- **核心来源一**：Howard Gardner, *Frames of Mind: The Theory of Multiple Intelligences*. Basic Books, 1983; 10th-anniversary edition, Basic Books, 1993, ISBN 9780465025107. 中文译本《智能的结构》，沈致隆译，浙江人民出版社，2013，ISBN 9787213056154。
+- **核心来源二**：Howard Gardner, *Intelligence Reframed: Multiple Intelligences for the 21st Century*. Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111. “生物心理潜能—文化情境激活”的修订定义来自该书pp.33–34，不能误标为《智能的结构》1993年引言或1983年初版原句。
+- **教育应用来源**：Gardner, *The Unschooled Mind* (Basic Books, 1991)；*Multiple Intelligences: The Theory in Practice* (Basic Books, 1993)。多入口点等教育应用框架须根据具体论点标注对应著作。
+- **与M170的重复关系**：M170已按单一原著 *Frames of Mind* 建立七项Skill；M171七项与M170在定义、八判据、双分离/证据、教育应用、智能画像、符号化和自我批评等主题上高度重合。M171应视为跨书扩展专题，不应计作第二本独立原著。当前保留文件，未擅自删除或合并。
+- **理论边界**：Gardner将多元智能作为理论构想持续修订；1999年提出自然观察智能等候选扩展，不应倒置为1983年原著七种候选智能清单。双重分离支持相对可分离性，不等于日常认知中完全独立；多元智能不等于学习风格、人格类型或固定职业标签。
+- **文本核验限制**：已核对上述著作书目、1993年版目录/引言、1999年版目录与修订定义页码；未完成跨书引文逐条核验。所有未注明来源的“金句”和模型暂按解析者转述处理。
+- **书目核对来源**：Basic Books/Hachette官方书目；Indiana University图书馆目录；Google Books目录；Gardner官方推荐书目。
+- **审计日期**：2026-12-28
