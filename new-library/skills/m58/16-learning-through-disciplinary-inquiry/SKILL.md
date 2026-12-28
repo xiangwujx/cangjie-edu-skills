@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["1", "2", "3"]
 tags: [学科实践, 探究学习, 学习者主体性, 中间语言, 学科思维]
 claim_status: [原著明示, 文本概括, 操作化扩展]
+related_skills: [cangjie-m140-science-as-organised-inquiry, cangjie-m127-life-problem-mathematics-inquiry, bruner-foundational-logical-operations-pre-curriculum]
 ---
 
 # R — Role
