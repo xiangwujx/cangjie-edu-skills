@@ -3,7 +3,8 @@ name: cangjie-m107-viability-over-truth
 description: |
   当你在争论一个观点或方案"对不对""是否符合标准答案"，或面对一堆相互冲突的主张需要可操作的取舍标准时使用。语言信号：「别争对错了，到底管不管用」「这个说法站得住吗」「怎么判断哪套方案更好」「别问真不真，问灵不灵」。适用于方案评审、教学评价、信息甄别、产品决策；不适用于合规、医疗、安全等必须以专业标准与循证为准的场景。英文触发：viability over truth / what works / pragmatic test / survival value / key and lock.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_chapter: 第二章；第八章；第三节框架一结论c；第二节理论革新「钥匙与锁」；第五节原文金句「应该用‘生存力’来代替‘真理’一词」；第七节跨场景模型「生存力优先」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
+source_chapter: 第二章；第八章；第三节框架一结论c；第二节理论革新「钥匙与锁」；第五节原文金句「应该用‘生存力’来代替‘真理’一词」；第七节跨场景模型「生存力优先」（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
 tags: [viability, truth, evaluation, pragmatism, decision-criteria]
 related_skills: [cangjie-m107-construct-audit, cangjie-m107-error-archaeology, cangjie-m107-construct-five-steps, cangjie-m107-second-order-observation]
 ---
