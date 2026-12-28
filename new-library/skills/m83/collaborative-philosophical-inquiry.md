@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
 claim_status: [textual_synthesis, operationalization]
+related_skills: [sato-exploratory-dialogue]
 ---
 
 # 与儿童共同进行哲学探究
