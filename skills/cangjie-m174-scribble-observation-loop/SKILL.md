@@ -66,7 +66,8 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before
 
 ### 与相邻Skill的区分
 - 与four-stage-observation：阶段观察只是流程中的可选分类步骤。
-- 与double-immunity：双重免疫是解释纪律，本Skill调度完整观察流程。\n- 跨书路由：当纵向作品记录出现早期—中期—后期表现变化，并需要检验是否符合U形模式，转M172 U形观察；当问题从形态记录转为儿童如何使用符号表达意义，转M173 symbol-system-lens。
+- 与double-immunity：双重免疫是解释纪律，本Skill调度完整观察流程。
+- 跨书路由：当纵向作品记录出现早期—中期—后期表现变化，并需要检验是否符合U形模式，转M172 U形观察；当问题从形态记录转为儿童如何使用符号表达意义，转M173 symbol-system-lens。
 
 ---
 
@@ -107,7 +108,8 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before
 
 - part-of 关系网络：调度 `cangjie-m174-four-stage-observation`、`cangjie-m174-syntax-before-semantics`、`cangjie-m174-double-immunity`
 - composes-with: `cangjie-m174-oscillation-permission`（第四步的执行）
-- composes-with: `cangjie-m174-scribble-archive`（第五步的执行）\n- routes-to: `cangjie-m172-u-curve-observation`（检验纵向轨迹）、`cangjie-m173-symbol-system-lens`（分析符号使用发展）
+- composes-with: `cangjie-m174-scribble-archive`（第五步的执行）
+- routes-to: `cangjie-m172-u-curve-observation`（检验纵向轨迹）、`cangjie-m173-symbol-system-lens`（分析符号使用发展）
 
 ## 审计信息
 
