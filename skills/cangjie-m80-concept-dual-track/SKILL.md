@@ -113,7 +113,7 @@ related_skills: [cangjie-m80-concept-formation-stages, cangjie-m80-zpd-zone-loca
 
 ## 相关 skills
 
-- audited-by: `cangjie-m80-concept-formation-stages`（概念成长的阶段视角）
+- composes-with: `cangjie-m80-concept-formation-stages`（两类概念关系与形成阶段互补校验）
 - composes-with: `cangjie-m80-zpd-zone-locator`（在 ZPD 中促成会师）
 - composes-with: `cangjie-m80-scaffold-fade-rhythm`（用支架引导会师后撤离）
 
