@@ -1,4 +1,4 @@
-# m81原著书目与文本范围审计（2026-12-27）
+# m81原著书目与文本范围审计（2026-12-28续审）
 
 ## 目标作品
 
@@ -9,69 +9,62 @@
 - 出版社：Работник просвещения。
 - 出版年：1926。
 - 页数：348页。
-- 原著版本：1926年初版；本轮以俄文初版为审计基准。
-- 英文译本：*Educational Psychology*，Robert Silverman译，V. V. Davydov导论，St. Lucie Press 1992/1997版，416页。1997年英文版为英语读者提供的完整译本；2020年CRC Press电子版属于后续发行，不是新的俄语原著版本。
-- Marxists Internet Archive目前仅提供英文译本第12、13章，不是全书原文。
+- 原著版本：1926年初版；以俄文初版为书目和目录基准。
+- 英文译本：*Educational Psychology*，Robert Silverman译，V. V. Davydov导论，St. Lucie Press 1992/1997版，416页。导论、译者说明和编辑材料必须与作者正文分开。
 - 俄罗斯国家图书馆（RSL）和国家电子图书馆（NEB）均有1926年俄文初版记录；RSL条目标明全文开放访问。
-- 莫斯科国立心理教育大学电子图书馆提供俄文全文在线阅读器，标注正文页码1–348；打印/提取页面有每次不超过全文10%的使用限制，应遵守其版权和访问条款。
+- 莫斯科国立心理教育大学电子图书馆提供俄文全文在线阅读器，正文页码1–348；打印/提取页面有每次不超过全文10%的使用限制，应遵守其版权和访问条款。
 
 ## 版本边界
 
 必须区分：
-1. 1926年俄语原著《Педагогическая психология: Краткий курс》。
-2. 1992/1997年Robert Silverman英文译本及V. V. Davydov导论。
-3. 1991年俄文再版/选段及后续文集中的章节重印。
+1. 1926年俄语初版《Педагогическая психология: Краткий курс》。
+2. 1991/1996年俄文再版、选段和编辑导论/注释。
+3. 1992/1997年Robert Silverman英文译本及V. V. Davydov导论。
 4. 后来维果茨基文化历史理论（1930年代）对1926年反射学语法的修订与超越。
+5. 1926年独立文章《Методика рефлексологического и психологического исследования》，不得并入本书19章。
 
-不得把1934年《Мышление и речь》或后期ZPD、符号中介、文化历史理论中的概念倒灌为1926年本书的原著方法。
+## 原著目录（按1926年初版）
 
-## 原著目录（英译本章节标题，按1926年原著19章结构）
+1. Педагогика и психология
+2. Понятие о поведении и реакции
+3. Важнейшие законы высшей нервной деятельности (поведения) человека
+4. Биологический и социальный фактор воспитания
+5. Инстинкты, как предмет, механизм и средство воспитания
+6. Воспитание эмоционального поведения
+7. Психология и педагогика внимания
+8. Закрепление и воспроизведение реакций
+9. Мышление, как особо сложная форма поведения
+10. Психологическое освещение трудового воспитания
+11. Социальное поведение в связи с возрастным развитием детей
+12. Моральное поведение
+13. Эстетическое воспитание
+14. Упражнение и утомляемость
+15. Ненормальное поведение
+16. Темперамент и характер
+17. Проблема одаренности и индивидуальные цели воспитания
+18. Основные формы изучения личности ребенка
+19. Психология и учитель
 
-1. Pedagogics and Psychology
-2. The Concept of Behavior and Reaction
-3. The Most Important Laws of Higher Nervous Activity in Man
-4. Biological and Social Factors in Education
-5. The Instincts as the Subject, Mechanism, and Means of Education
-6. Education of Emotional Behavior
-7. Psychology and Pedagogics of Attention
-8. Reinforcement and Recollection of Reaction
-9. Thinking as an Especially Complex Form of Behavior
-10. Psychological Understanding of Occupational Education
-11. Social Behavior and the Child's Development
-12. Ethical Behavior
-13. Esthetic Education
-14. Exercise and Fatigue
-15. Abnormal Behavior
-16. Temperament and Character
-17. The Problem of Giftedness
-18. Basic Forms of Investigations of the Personality of the Child
-19. Psychology and the Teacher
+## 本轮连续文本补充
 
-英文目录用于章节结构辅助，俄文原著为术语与内容核验主文本。
+本轮取得1991年俄文重印本连续文本（https://sheba.spb.ru/shkola/ped-psih-1991.htm）。该版目录将1926年《教育心理学》正文编排于第33—373页；第5—32页为后期编者导论，第374页起收入1935年相关论文，450页后为评论及参考资料。以上后期材料不归为1926年作者正文。
 
-## 原文可得范围
+本轮选读重印本作者正文第I、II、III、IV、VI、VII、VIII、IX、X、XI、XII、XIII、XIV、XV、XVI、XVII、XVIII、XIX章的部分段落。该重印本为连续文本辅助来源，但未与1926年初版扫描件逐页校勘，故不得标记为“1926初版逐字核验”。
 
-- RSL目录记录明确标注1926年俄文初版348页，并标记全文开放访问。
-- NEB目录记录确认作者、题名、出版社、年份、语言和页数。
-- MSUPE电子图书馆在线全文入口列出原著页码1–348，目录页面可读取；按页面规定，单次打印/提取范围不得超过全文10%。
-- 当前已核对书目、目录、在线全文入口和旧Skill引用的内部结构；后续需按旧Skill所涉及章节分段读取原文。
-- 英文译本可辅助理解，但其导论、译者注和编排不得误归为1926年作者正文。
+## 当前原文覆盖
 
-source_coverage：bibliographic_and_partial_toc。
+- 已确认：1926年初版书目、出版社、出版地、348页、俄语、19章目录。
+- 已直接选读：1991年俄文重印本中上述章节选段。
+- 未完成：1926年初版扫描件逐页校勘；第V章和第IX章尚未获得足以建立独立Skill的连续文本审查。
+- 英文译本可辅助理解，但其导论、译者注和编辑材料不得归为作者正文。
 
-## 旧Skill来源边界初判
-
-- “五步翻译闭环”“记录语法裂缝”“使用前说明书读法”均是后来的解析者建构，不是1926年原著方法。
-- “域外评介立位”可能是对作者批判Thorndike、Gestalt、Dewey等理论的分析者总结，不是作者明示流程。
-- “教学先行”须以1926年原文准确措辞和语境为准；不得套用后期ZPD理论。
-- “刺激史诊断”可与本书反射学/条件反射框架关联，但旧稿中的惩罚—作业恐惧案例未必是原著案例，不能标为作者原例。
-- “心理过程可教化”需核对本书关于注意、记忆、情感、思维和意志的具体论述；不能从章节标题推导“所有心理机能均可教”的无限结论。
-- “版本边界引用”是本库/全库共享的学术审计工具，不属于本书作者方法。
+source_coverage：bibliographic_and_partial_text。
 
 ## 来源链接
 
 - 俄罗斯国家图书馆（RSL）1926年书目与全文开放状态：https://search.rsl.ru/ru/record/01009148967
 - 国家电子图书馆（NEB）1926年俄文初版记录：https://rusneb.ru/catalog/000199_000009_009148967/
 - MSUPE俄文全文在线阅读器：https://psychlib.ru/mgppu/VPp-1926/VPp-348.htm
+- 1991年俄文重印本连续文本：https://sheba.spb.ru/shkola/ped-psih-1991.htm
 - Routledge/CRC Press英文版书目与目录：https://www.routledge.com/link/link/p/book/9781878205155
 - Marxists Internet Archive英文版仅有第12、13章：https://www.marxists.org/archive/vygotsky/works/1926/educational-psychology/
