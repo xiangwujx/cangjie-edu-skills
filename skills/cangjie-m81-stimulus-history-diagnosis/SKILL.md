@@ -3,8 +3,8 @@ name: cangjie-m81-stimulus-history-diagnosis
 description: |
   当面对学生、孩子或团队成员反复出现的问题行为，想找出成因而不是急着责罚、贴"懒/坏"标签时使用。语言信号：「他为什么就是不肯学」「这孩子是不是品行有问题」「这个习惯怎么改」。适用于课堂厌学、恐惧反应、习惯养成、组织行为溯源；不适用于需先处置即时安全风险、或纯粹是技能不会做的场合。英文触发：stimulus history / behavior diagnosis / association history / environment redesign.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
-source_chapter: 1.3「写作的具体处境与思想转折」〔书中案例〕；3.1「课堂联结诊断模型」；3.3「实操方法论」其一、其二；5.3「论证结构审计·最强部分」；6.3 金句4（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
+source_edition: Primary source: Л. С. Выготский, *Педагогическая психология: Краткий курс*, 1926 first Russian edition, Работник просвещения, Москва, 348 pages. Formal English translation: *Educational Psychology*, translated by Robert Silverman, with an introduction by V. V. Davydov, St. Lucie Press, 1992/1997 edition, 416 pages; later 2020 electronic distribution is not a new Russian original edition. Source coverage limit: Russian first-edition bibliographic record and 19-chapter structure verified; continuous authorial Russian text was not obtained/read. The English archive currently exposes only Chapters 12–13, insufficient to claim full-text coverage. Do not import later 1930s cultural-historical theory or 1934 *Thinking and Speech* concepts into the 1926 book.
+source_chapter:中文解析文件内部锚点： 1.3「写作的具体处境与思想转折」〔书中案例〕；3.1「课堂联结诊断模型」；3.3「实操方法论」其一、其二；5.3「论证结构审计·最强部分」；6.3 金句4（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）；这些节次、模型、框架、论点和步骤均非1926年原著正式章节号。原著正式结构为19章，但当前未取得足够连续正文，故不为本Skill指定未经核验的原著章号。
 tags: [diagnosis, association, behavior, environment-design, reflexology]
 related_skills: [cangjie-m81-teachability-design, cangjie-m81-instruction-leads-development, cangjie-m81-foreign-theory-critique, cangjie-m81-five-step-translation-loop]
 ---
