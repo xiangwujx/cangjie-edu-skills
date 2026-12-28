@@ -41,3 +41,6 @@ source_chapters:
 - experience-and-thinking
 - thinking-in-education
 - subject-matter-reorganisation
+- bruner-learning-through-disciplinary-inquiry
+- cangjie-m127-book-of-nature-to-scientific-thinking
+- cangjie-m111-intuition-logic-system3-bridge
