@@ -16,6 +16,11 @@ source_refs:
   - "Merrill 2012, Chapter 1, printed pp.17–18 (problem-centered course/module purpose)."
 
   - "Merrill, M. D. (2006). Hypothesized Performance on Complex Tasks as a Function of Scaled Instructional Strategies, pp.265–281."
+related_skills:
+  - cangjie-m109-problem-solving-training
+  - cangjie-m138-goal-free-problem-design
+  - merrill-problem-centered-component-in-context-sequence
+
 quality_checks:
   - "方法目标与学习产出类型明确"
   - "每个步骤有输入、行动和可检查产出"
