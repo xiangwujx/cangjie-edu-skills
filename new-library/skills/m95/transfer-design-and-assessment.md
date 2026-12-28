@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m109-transfer-facilitation, cangjie-m136-learning-transfer-design]
 ---
 
 # 学习迁移设计与评估
