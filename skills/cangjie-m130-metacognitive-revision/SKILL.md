@@ -3,6 +3,7 @@ name: cangjie-m130-metacognitive-revision
 description: |
   当你写完一份东西觉得"差不多了"却收到平庸评价，或学生/自己画完概念图就交、从不修改，或想让学习真正发生而不是走过场时使用。语言信号：「写完就交了」「改了也没用吧」「怎么知道自己懂没懂」「一次成型行不行」。适用于写作修改、方案打磨、概念图作业设计、个人知识库迭代；不适用于一次性、无需改进的简单任务，也不把修订等同于反复涂改。英文触发：iterative revision / metacognitive dialogue / draft confront revise / learning happens in revision.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 3.2应用启示「图的三次迭代制度」；六.STEP5「元认知对话与迭代修订」；9.6应用启示「修订幅度作为学习度量」；4.2「元认知的操作化」
 tags: [revision, metacognition, iteration, self-dialogue, learning-evidence]
 related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-understanding-as-structure, cangjie-m130-gowin-vee-dissection]
