@@ -3,8 +3,8 @@ name: cangjie-m86-three-line-reading
 description: |
   当你读一套"阶段论/发展论/心理学理论"，发现它极易被读成一张排行榜或等级表，想保持三线并读、不把它简化时使用——结构线、证据线、哲学线同时跟进。语言信号：「别读成排行榜」「这理论怎么读」「结构证据价值分不清」「他在说事实还是主张」。适用于读理论原典、学术审计报告、德育/发展心理学文本；不适用于只需速览结论或纯应用手册。英文触发：three-line reading / structure evidence philosophy / avoid ranking table / read theory critically.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
-source_chapter: 阅读方法说明「五层认知进阶与SQ3R」；表2「五层认知进阶与本书阅读任务」；第9章「完成度自检」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Lawrence Kohlberg, *The Psychology of Moral Development: The Nature and Validity of Moral Stages*, Harper & Row, San Francisco, 1984 first edition, 729 pages, *Essays on Moral Development*, Vol. 2, ISBN 0-06-064761-2. This is an essay/research collection with multiple co-authored chapters: Chapter 3 with Charles Levine and Alexandra Hewer; Chapter 6 with Ann Higgins; Chapter 7 with Daniel Candee; Chapter 8 with Mordecai Nisan; Chapter 9 with John Snarey and Joseph Reimer. Source coverage limit: the full nine-chapter/three-appendix table of contents and bibliographic records were checked; the 1984 volume's continuous text was not read. The original 1976 “Moral Stages and Moralization” text was read in full and confirmed as the source of the 1984 collection's Chapter 2.
+source_chapter:全库共享理论阅读工具，不对应Kohlberg 1984年卷集中的作者方法或单一章节。旧解析文件的“结构线/证据线/哲学线”、五层进阶、SQ3R和第9章完成度自检均为内部阅读框架，不归为原著方法。
 tags: [reading-method, three-lines, critical-reading, theory, anti-ranking]
 related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, cangjie-m86-withdrawal-condition]
 ---
