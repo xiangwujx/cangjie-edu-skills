@@ -3,6 +3,7 @@ name: cangjie-m118-folk-pedagogy-diagnosis
 description: |
   当你推动教学改革/教师研修却收效甚微，想先弄清师生心里那套"教与学"的朴素理论时使用。语言信号：「教改为什么推不动」「老师其实怎么想教学」「示范还是建构」「先诊断再改革」。适用于教师研修、教研诊断、培训设计、反思自己的教学观；不适用于只需直接套用某套教学法的场合。英文触发：folk pedagogy / teacher beliefs / teaching orientations / diagnose before reform.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
+source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
 source_chapter: 第2章「庶民教学观」；二、核心学术价值·2.2；四、关键核心概念·庶民教学观；九、高阶认知启示·庶民教学观诊断仪
 tags: [folk-pedagogy, teacher-beliefs, diagnosis, teaching-orientation, reform]
 related_skills: [cangjie-m118-culture-toolkit-lens, cangjie-m118-culture-nine-step-loop, cangjie-m118-knowing-by-doing, cangjie-m118-narrative-lens]
