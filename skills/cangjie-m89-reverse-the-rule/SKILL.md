@@ -3,8 +3,8 @@ name: cangjie-m89-reverse-the-rule
 description: |
   当你要写一篇有洞察的文章、讲一堂课、做一次分享，想把一条人人相信的常识翻转过来露出被遮住的机制时使用。语言信号：「大家都觉得应该……但其实」「怎么把老生常谈讲出新意」「这个常识哪里不对」「破除误区」。适用于写作立意、教学破题、科普祛魅、产品文案、观点表达；不适用于需要稳妥陈述事实的公文、说明书或没有可翻转常识的场合。英文触发：reverse the rule / counterintuitive reframe / challenge the assumption / common myth / contrarian framing.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
-source_chapter: 第四节「解析本书方法论·一、方法总骨架：场景还原＋反向提法＋临床描述」；第四节表4-1「反向提法」；第四节二、动作二「找被翻转的常识」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
+source_edition: No Winnicott primary-source method identified. “Reverse the rule” is an analyst-created general reasoning tool, not a method in M89 or a verified Winnicott paper. M89 context edition: *The Child, the Family and the Outside World*, Pelican Books, 1964, a 35-piece essay/broadcast collection; only the 2021 Penguin authorized sample through about pp.1–10 was read.
+source_chapter:无Winnicott原著章节锚点。“反转规则”是解析者/本库共享推理工具，不是M89或Winnicott原文方法。旧解析文件第四节及表4-1均为内部锚点。
 tags: [reframe, counterintuitive, writing, teaching, myth-busting]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-holding-before-explanation, cangjie-m89-transitional-space, cangjie-m89-true-false-self-detect]
 ---
