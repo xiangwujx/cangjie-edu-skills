@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_text_and_internal_coherence_with_ocr_limitations
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [ausubel, educational-psychology, learning, instruction]
-related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-meaningful-learning-classification, cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-reward-and-intrinsic-motivation-evidence]
+related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-meaningful-learning-classification, cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-reward-and-intrinsic-motivation-evidence, bruner-learning-interest, cangjie-m137-many-sided-interest-design, cangjie-m140-interest-and-discipline]
 ---
 
 # 学习动机分析：识别认知驱力及其与学习的关系
