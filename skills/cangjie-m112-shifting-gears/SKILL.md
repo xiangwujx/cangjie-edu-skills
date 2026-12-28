@@ -3,7 +3,8 @@ name: cangjie-m112-shifting-gears
 description: |
   当你发出我信息后对方立刻防御、顶撞或沉默，对话从理解滑向对抗，想及时切换到倾听、降温后再回来时使用。语言信号：「我一说他就炸」「越说越僵怎么收场」「刚才不该那么说」。适用于表达受阻、对抗升温、同一对话里双方窗口来回切换；不适用于对方冷静顺畅接受的场合，也不是迂回施压的技巧。英文触发：shifting gears / switch from expressing to listening / defuse conflict / de-escalate / repair the conversation.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 四.2核心概念精释◆换挡；三 第五环立界；六 第四步换挡校准；二.2理论革新
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 四.2核心概念精释◆换挡；三 第五环立界；六 第四步换挡校准；二.2理论革新（其中一.2/二.2/二.4/三/四.1/四.2/六/七.1/八.4等为解析文件内部锚点，非原著正式章节）
 tags: [shifting-gears, de-escalation, repair, listening, dynamic]
 related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-m112-behavior-window, cangjie-m112-no-lose-method]
 ---
