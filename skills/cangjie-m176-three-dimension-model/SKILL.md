@@ -1,7 +1,7 @@
 ---
 name: cangjie-m176-three-dimension-model
 description: |
-  当你在设计思维教育/课程时只抓"批判"，或想理解为什么光有逻辑训练不够、要给思维装上"价值方向"和"可能性"时使用。语言信号：「批判性思维够不够」「只有怀疑没有建设」「冷漠的聪明」「思维的三个维度」。适用于思维课程顶层设计、课程框架搭建、诊断思维教育残缺；不适用于单一逻辑校验任务，也反对把三维分设成三门课。英文触发：three dimensions of thinking / critical creative caring / integrated thinking model / whole thinking.
+  当你需要理解批判性、创造性和关怀性思维如何相互作用，或审查课程是否长期偏重逻辑批判而忽略其他思维维度时使用。语言信号：「思维的三个维度」「只有批判没有创造」「如何把关怀纳入思维教育」。适用于思维课程框架和评价设计；三维是相互作用的分析维度，不是三个独立模块，也不要求每项任务等权。英文触发：transactive dimensions of thinking / critical creative caring thinking / integrated thinking.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.3关于三维思维相互作用的论述（约p.66）；Ch.9 “The Transactive Dimensions of Thinking” (pp.197—204)，以及Ch.10—13对批判性、创造性、关怀性思维和判断的展开。
