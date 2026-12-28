@@ -6,7 +6,7 @@ source_book: 《终身教育引论》 保尔·朗格朗
 source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
 source_chapter: 第一部分之五「关于终身教育战略的建议」（第63页）；第一部分之六「集体的事业」（第75页）；第五节「三个真问题」真问题三；第四节 核心概念「一体化教育组织」「终身教育非实体论」（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [integration, institutional-design, policy, credentialism, principle]
-related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-multi-channel-supply, cangjie-m75-dialogic-closure]
+related_skills: [cangjie-m75-four-forces-audit, cangjie-m75-multi-channel-supply, cangjie-m75-dialogic-closure, cangjie-m69-institution-spectrum-lens, cangjie-m69-radical-monopoly-test, cangjie-m133-five-step-legitimacy-loop, cangjie-m151-four-foundations-inquiry]
 ---
 
 # 一体化原则：改造存量，而非叠加新机构
