@@ -5,7 +5,7 @@ description: |
 source_book: 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰
 source_chapter: 导论；第一章；第5节「五步可复用流程」；第11节「终极一句话总括」；F1 逆向设计
 tags: [backward-design, alignment, curriculum-design, understanding, start-with-end]
-related_skills: [cangjie-m119-six-facets-audit, cangjie-m119-grasps-task-designer, cangjie-m119-whereto-planning, cangjie-m119-big-idea-filter]
+related_skills: [cangjie-m119-six-facets-audit, cangjie-m119-grasps-task-designer, cangjie-m119-whereto-planning, cangjie-m119-big-idea-filter, cangjie-m58-structure-teaching-loop, cangjie-m59-problem-centered, cangjie-m113-four-questions-loop, cangjie-m116-alignment-chain, cangjie-m117-alignment-audit, cangjie-m150-performance-objective, cangjie-m163-assessment-loop]
 ---
 
 # 逆向设计：以终为始的三阶段
