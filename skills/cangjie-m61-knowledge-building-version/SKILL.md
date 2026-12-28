@@ -3,7 +3,8 @@ name: cangjie-m61-knowledge-building-version
 description: |
   当你的小组只是分工拼盘、讨论只停留在"每人发一帖"，或你想让团队的公共知识真正被改进时使用。语言信号：「分组了但没合作」「讨论很热闹没结论」「怎么让想法越来越好」「 wiki/文档怎么真正迭代」。适用于协作学习、知识管理、团队研讨、在线讨论设计、CSCL 平台运营；不适用于只需分工执行的任务或一次性头脑风暴。英文触发：knowledge building / idea improvement / CSCL / collaborative knowledge construction.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 3.6「对读五：知识建构×CSCL——不是把任务分给多人，而是让思想公共演化」；第19章 Scardamalia & Bereiter（pp.385–405）；第20章 CSCL（pp.406–427）
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2022年第三版官方目录，章节正文未读取）：第19章知识建构相关章节与第20章CSCL相关章节。原字段中的3.6为解析文件内部锚点；章节作者与页码应以官方目录为准，不能将解析文件编号冒充原著章节。
 tags: [knowledge-building, CSCL, idea-improvement, collaboration, public-knowledge]
 related_skills: [cangjie-m61-cognitive-apprenticeship, cangjie-m61-metacognition-calibration, cangjie-m61-design-research-loop, cangjie-m61-five-variables-lens]
 ---
