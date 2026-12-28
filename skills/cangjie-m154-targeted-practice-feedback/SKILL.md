@@ -6,7 +6,7 @@ source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第五章（原理五；章首页121，正文121—152）；第二节原理五分条；第五节论点五／核心概念表「目标导向练习」「针对性反馈」；第四节五步流程④练馈；第六节Roediger对读；第七节「对靶练馈」模型（蒸馏材料）
 tags: [practice, feedback, retrieval-practice, gap-feedback, deliberate-practice]
-related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-mapping, cangjie-m154-self-regulated-handover, cangjie-m154-motivation-three-plug]
+related_skills: [cangjie-m154-mastery-three-conditions, cangjie-m154-structure-mapping, cangjie-m154-self-regulated-handover, cangjie-m154-motivation-three-plug, cangjie-m135-feedback-triplet, cangjie-m163-assessment-loop, cangjie-m97-deliberate-practice-loop]
 ---
 
 # 对靶练馈：练习是射箭，反馈是报环数
