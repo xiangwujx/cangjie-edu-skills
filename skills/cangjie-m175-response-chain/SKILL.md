@@ -9,7 +9,7 @@ tags: [response-chain, dialogue, listening, reasoning, facilitation]
 related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-teacher-withdrawal, cangjie-m175-p4c-nine-step-loop]
 ---
 
-# 回应链：把独白接成对话的第一块砖
+# 回应链：让观点相互承接与检验
 
 ## R — 方法来源 (Reading)
 
