@@ -3,8 +3,8 @@ name: cangjie-m87-soul-signal-watch
 description: |
   当你在课堂/培训现场想实时判断"教育是否真的正在发生"，而不只看笔记工整、答案正确或气氛热烈时使用。语言信号：「学生眼睛有没有光」「怎么知道他真的懂了」「课堂气氛很好但我不确定」「他们只是在抄笔记」。适用于课堂即时观察、评课、研学效果判断、亲子沟通质量自检；不适用于纯知识测验或需要量化分数的评估场景。英文触发：soul signal / eyes light up / real understanding vs compliance / live indicator of learning.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
-source_chapter: 六.第六步「灵魂信号」；9.1「灵魂检查表」；4.2「灵魂的教育」；十一「终极一句话总括」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target work: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*, selected, arranged and introduced by Hermann Horn, R. Piper & Co., München, 1977 first edition, 388 pages. The 1981 Deutscher Taschenbuch Verlag (dtv 1617), 387-page edition is an authorized unchanged reprint of the 1977 copyright text; the 1992 Piper edition, 388 pages, is the second edition. The 1983 Chinese title 《甚么是教育》 translates Horn's edited reader, not an education monograph independently authored by Jaspers. Source coverage limit: 1992 edition contents/front matter and 1977/1981/1992 bibliographic records checked; relevant original passages from Jaspers, *Die Idee der Universität* (1923) were read; the 1946 revised edition was cross-checked separately. Other selections in Horn's reader have not all been traced to their original Jaspers works.
+source_chapter:无可确认的Jaspers原始章节或作者方法锚点。“眼睛里有没有光”“灵魂信号”未在已核对的1923年原文和Horn读本目录/前置材料中得到支持；旧解析文件六.第六步、9.1、4.2和十一均为内部锚点。该候选不进入M87 Skill序列。
 tags: [observation, real-time, understanding, signal, soul]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-outsourcing-audit, cangjie-m87-nine-step-loop, cangjie-m87-bildung-soaking]
 ---
