@@ -68,3 +68,10 @@ M126区分规范性、描述性和因果性主张，并匹配哲学论证、历�
 本轮没有把研究设计、研究实施、证据推断、元分析、循证教学和实验验证压缩成一个“循证教育”Skill。它们分属研究范式、系统实施、证据解释、研究综合和教学应用层次。
 
 M104相关手册章节连续正文未取得，跨章节证据审计明确标为分析者综合；M130目标书正文覆盖有限；M135目标书连续正文未取得；M136目标书第7章连续正文未取得；M138依据完整著作但按各章节适用边界使用。M126目标书连续正文未取得，保持来源受限。关联更新不构成来源等级提升。
+
+
+## 五、M136第7章循证教学的版本重复补充
+
+后续核对M136 `evidence-informed-teaching`与M95 `effective-teaching-pedagogical-content-knowledge`发现，两者均对应《How People Learn》第7章“Effective Teaching: Examples in History, Mathematics, and Science”，核心任务均为根据学科内容、学生理解和学习证据调整教学。M95为2000年扩展版，对应章节文本覆盖更完整，M136没有独立决策价值。
+
+**处理：** M136 `evidence-informed-teaching`标记为`superseded`，由M95第7章Skill承接当前工作流；保留M136的1999年版来源追踪。M136当前共10项章节锚定Skill，其中第3、6、7、8章四项被替代，另外六项仍为来源受限候选。README、最终验收记录、SKILL-INDEX和跨书整体验收总索引已同步修订。
