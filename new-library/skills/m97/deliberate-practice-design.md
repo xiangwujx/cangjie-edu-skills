@@ -2,8 +2,10 @@
 name: ericsson-deliberate-practice-design
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson, Krampe & Tesch-Römer (1993); Ericsson (2006)
+source_chapters: "2016 Peak, chapters 4–6 (TOC-level anchors only); primary support: Ericsson, Krampe & Tesch-Römer (1993) and Ericsson (2006)"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -51,3 +53,8 @@ source_coverage: partial_text
 
 ## 验收
 1993年原始论文和2006年Ericsson章节全文直接支持刻意练习的核心条件；《Peak》目录确认相关章节。内部逻辑验收通过。
+
+### quality_checks
+- [ ] 练习目标针对具体表现缺口，任务有明确标准和反馈。
+- [ ] 区分刻意练习、工作、游戏和单纯重复。
+- [ ] 不把固定九步流程或10,000小时门槛归为普遍必要条件。
