@@ -3,7 +3,8 @@ name: cangjie-m103-disequilibrium-design
 description: |
   当你设计教学/培训却只是"讲清楚"，学生当时点头过后依旧，或想让学习者真正重构认知而非被动接受时使用。语言信号：「讲得很清楚了怎么还不会」「怎么让他自己想明白」「要不要制造点认知冲突」「他没觉得哪里不对」。适用于概念转变课堂、纠错教学、科普、培训中的观念更新；不适用于纯技能操作流程或无先前知识的新记背任务。英文触发：cognitive conflict / disequilibrium / accommodation / equilibration / productive conflict.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_chapter: 9.1「失衡设计原则」；4.2「学习图式（Learning Schemes）」；六·第五步冲突植入；1.2立论二（同盟律）；7.1论点七
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 9.1「失衡设计原则」；4.2「学习图式（Learning Schemes）」；六·第五步冲突植入；1.2立论二（同盟律）；7.1论点七（解析文件内部锚点，非原著正式章节）
 tags: [disequilibrium, cognitive-conflict, accommodation, schema, conceptual-change]
 related_skills: [cangjie-m103-action-before-verbal, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-verbal-bubble-test]
 ---
