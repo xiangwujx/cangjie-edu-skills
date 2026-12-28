@@ -1,11 +1,11 @@
 ---
 name: cangjie-m125-teacher-withdrawal
 description: |
-  当你在教学、带团队或陪孩子时忍不住一直讲、一直管、一直插手，想知道"什么时候该介入、什么时候该退出"时使用。语言信号：「我该不该插手」「讲了还是不会」「一放手就乱」「如何培养自律而不是服从」。适用于课堂教学、团队授权、亲子陪伴、教练式辅导；不适用于新手完全无能力、必须手把手示范的安全关键任务。英文触发：teacher withdrawal / fade back / guide on the side / discipline through freedom / minimum intervention.
+  当你已准备好蒙台梭利式的学习环境与教具，需要判断成人何时完成示范、何时退到观察位置，让儿童在可自主操作的环境中形成专注和自我纪律时使用。重点是“环境准备—最小示范—成人退隐”；若是哲学探究讨论中教师如何去中心化、追问和等待，使用 M175。英文触发：Montessori teacher withdrawal / prepared environment / observe without interrupting / discipline through concentration.
 source_book: 《蒙台梭利教学法》 玛丽亚·蒙台梭利
 source_chapter: 四.关键核心概念（二）核心概念8教师的退隐；四.（一）第5—6章纪律的出现/上课的方式；案例3静默游戏；九.（一）操作系统C·退隐智慧
 tags: [withdrawal, minimum-intervention, discipline, autonomy, observation]
-related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error, cangjie-m125-sensitive-period-timing]
+related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-first-loop, cangjie-m125-control-of-error, cangjie-m125-sensitive-period-timing, cangjie-m175-teacher-withdrawal]
 ---
 
 # 教师退隐：最高技艺是知道何时不介入
@@ -48,25 +48,20 @@ related_skills: [cangjie-m125-prepared-environment, cangjie-m125-observation-fir
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 讲了很多遍学生还是不会，想改用演示后退隐。
-2. 团队依赖你的指令，想授权却又怕一放手就乱。
-3. 陪孩子做事总忍不住插手，想培养自律而非服从。
-4. 做教练/辅导，想不替对方给答案而促进其自主。
-5. 想判断某个时刻该介入还是该退后观察。
+1. 蒙台梭利环境和教具已经准备就绪，你需要判断何时示范、何时退隐。
+2. 成人持续插手打断儿童专注，想把角色转为观察者和环境维护者。
+3. 你希望儿童在可自主操作的环境中形成秩序，而不是依赖成人命令。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我该不该插手 / 讲了还是不会」
-- 「一放手就乱 / 怎么培养自律」
-- 「退隐 / 授权 / 不替他做」
-- 英文：withdraw / fade back / guide on the side / when not to intervene
+- 「蒙台梭利教师何时退隐 / 如何准备环境后退出」
+- 「孩子专注时成人该不该插手」
+- 「如何通过环境而不是命令形成纪律」
+- 英文：Montessori teacher withdrawal / prepared environment / observe without interrupting
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m125-prepared-environment` 的区别：环境准备是退隐的前提条件，本 skill 专注退隐的时机判断与干预尺度。
-- 与 `cangjie-m125-observation-first-loop` 的区别：八步闭环覆盖从观察到迭代的全流程，退隐只是其中"最小干预"一步的专项技艺。
-
----
+- 与M175不同：M125依赖准备好的环境和可自主操作的教具；M175处理探究共同体中的教师话语权、追问、等待和讨论促进。
 
 ## E — 可执行步骤 (Execution)
 
