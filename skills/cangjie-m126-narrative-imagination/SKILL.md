@@ -5,7 +5,7 @@ description: |
 source_book: 《培养人性》 玛莎·努斯鲍姆
 source_chapter: 第4节 叙事想象力章（F3）；第5节 五步流程第二步·叙事换位；第6节 金句④叙事想象力、核心论点3；第8节 认知迁移体系「换位阅读」
 tags: [narrative-imagination, empathy, perspective-taking, literature, public-reason]
-related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-circles, cangjie-m126-capability-first-design, cangjie-m126-argument-audit]
+related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-circles, cangjie-m126-capability-first-design, cangjie-m126-argument-audit, cangjie-m118-narrative-lens]
 ---
 
 # 叙事想象力：用文学进入他者处境，给公共理性以体温
@@ -65,6 +65,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-
 
 - 与 `cangjie-m126-concentric-circles` 的区别：想象力解决"能否进入他者处境"（认知），同心圆解决"把关怀推向多远"（伦理范围）。
 - 与 `cangjie-m126-socratic-self-examination` 的区别：省察向内质询自己的信念，想象力向外进入他者的处境。
+- 跨书路由：若任务是把科学定论还原为真实探究故事、分析叙事模式如何生成意义，转M118叙事透镜；若任务是借文学叙事进入他者处境并检验公共判断中的换位效果，使用本Skill。两者都使用叙事材料，但认知目标不同。
 
 ---
 
@@ -114,6 +115,7 @@ related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-concentric-
 - composes-with: `cangjie-m126-concentric-circles`（一个管进入他者，一个管关怀范围）
 - part-of: `cangjie-m126-capability-first-design`（想象是能力框架的一维）
 - audited-by: `cangjie-m126-argument-audit`（核查道德迁移因果链是否成立）
+- contrasts-with: `cangjie-m118-narrative-lens`（叙事意义建构/探究史还原 vs 文学视角采择与他者理解）
 
 ## 审计信息
 
