@@ -13,7 +13,7 @@ related_skills: [cangjie-m164-recapitulation, cangjie-m164-natural-consequence, 
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的五类生活活动—知识需要框架、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「以快乐与兴趣为动力，反对强制与填鸭。」【转述·推断】心理以快乐—痛苦为基础，教学应让学习本身带来满足，而非靠外部强制维持。
 
@@ -128,7 +128,7 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 - **四篇原始文章**：①“What Knowledge is of Most Worth?”，*Westminster Review*, July 1859；②“Intellectual Education”，*North British Review*, May 1854；③“Moral Education”，*British Quarterly Review*, April 1858；④“Physical Education”，*British Quarterly Review*, April 1859。斯宾塞在原序中明确说明四篇最初分别发表，汇编时作了文字修订，并对智育篇作重要增补。
 - **中文译本**：①《教育论》，胡毅、王承绪译，人民教育出版社，1962年全译本；②《教育论：智育、德育和体育》，王占魁译，中国轻工业出版社，2016年，ISBN 9787518412365。另有1880年代以来的早期节译，不能与全译本混同。
 - **正式结构**：四篇依次为“What Knowledge is of Most Worth?”、“Intellectual Education”、“Moral Education”、“Physical Education”。后来的 *Essays on Education and Kindred Subjects* 另收若干教育以外的文章，不能把其第二部分误算为本书四篇教育论述的一部分。
-- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；活动等级表的现代量化、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
+- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；五类生活活动—知识需要框架的现代映射、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
 - **文本核验限制**：Wellcome Collection与Project Gutenberg/Online Library of Liberty提供可访问的原著数字文本及原序/目录；本轮核对了书目、四篇来源、目录和部分段落，但未逐页审计全部文本。中文引文页码与英文原著页码不对应。
 - **书目核对来源**：Wellcome Collection 1861年版本记录；National Library of Ireland目录；Project Gutenberg原序与目录；人民教育出版社译本史料；中国轻工业出版社2016年译本馆藏记录。
 - **审计日期**：2026-12-28
