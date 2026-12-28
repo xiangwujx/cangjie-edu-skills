@@ -3,7 +3,8 @@ name: cangjie-m93-currere-four-stages
 description: |
   当你想把一次反思、一段成长经历或一份教学/职业经验，从"随手写感受"变成可分析、可交付、可复核的自我研究文本时使用。语言信号：「怎么写反思才不空」「这段经历到底塑造了我什么」「我想成为什么样的老师/自己」「落差在哪里、为什么」。适用于教师研修、职业规划、叙事研究、督导与自我研究；不适用于只需提交事实性报告、或纯粹情绪宣泄不需要分析的场合。英文触发：currere / four stages / regressive progressive analytical synthetical / autobiographical method.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 《存在体验课程的方法》（1975）；第二节论4—论8；第三节M1；第四节一与表4-1；附录B「阶段一—阶段四」
+source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
+source_chapter: 《存在体验课程的方法》（1975）；第二节论4—论8；第三节M1；第四节一与表4-1；附录B「阶段一—阶段四」（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
 tags: [currere, autobiography, reflection, self-study, regressive-progressive]
 related_skills: [cangjie-m93-key-scene-rewriting, cangjie-m93-self-political-lens, cangjie-m93-autobiography-triangulation, cangjie-m93-transfer-boundary-audit]
 ---
