@@ -3,7 +3,8 @@ name: cangjie-m76-dialogue-five-conditions
 description: |
   当你准备启动一场深度对话、家庭会议或师生研讨，担心"名义上在对话，实际上仍是操纵"时，用五要素做开场体检。语言信号：「我们一起探讨」「说是对话其实还是我说」「怎么才算真对话」「说错也没关系吗」。适用于师生对话、家庭会议、团队复盘、冲突调解、访谈设计；不适用于强制对话、紧急指令或一方明确拒绝参与的场景。英文触发：dialogue conditions / love humility trust hope / I-thou / dialogical relationship / critical thinking.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 第3章「对话的本质与反对话关系」；4.2 核心概念「对话（Dialogue）」；2.2「理论革新」把爱谦虚信任希望列为对话构成要素；9.1 六个终身可用思维模型「对话五条件仪」；7.1 论点五
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第3章「对话的本质与反对话关系」；4.2 核心概念「对话（Dialogue）」；2.2「理论革新」把爱谦虚信任希望列为对话构成要素；9.1 六个终身可用思维模型「对话五条件仪」；7.1 论点五（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [dialogue, trust, humility, hope, relationship]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-domination-compass, cangjie-m76-thematic-investigation]
 ---
