@@ -1,16 +1,18 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; complete 8-chapter text accessible; Chapters 2–3 reviewed in full text."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "Continuity and interaction are interpenetrating principles; they should not be scored as two unrelated checklist boxes."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-continuity-interaction-criteria
 description: Judge an experience by what it carries forward and by the transaction between learner and objective conditions.
 source_chapters:
   - "Chapter 2, The Need of a Theory of Experience"
   - "Chapter 3, Criteria of Experience"
-
+---
 # 经验连续性与相互作用双标准
 ## R — Role
 判断一次经验如何影响后续经验，以及学习者内部条件与客观环境如何共同构成这次经验。
