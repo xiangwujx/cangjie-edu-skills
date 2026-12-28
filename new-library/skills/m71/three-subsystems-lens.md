@@ -7,6 +7,7 @@ source_coverage: partial_2023_japanese_contents
 claim_status: [operationalization]
 method_provenance: learning_community_model_operationalization
 reviewed_on: 2026-12-27
+related_skills: [sato-vision-leadership, sato-gradual-reform-path, durkheim-pedagogical-culture-for-reform, cangjie-m134-school-wide-system-diagnosis]
 ---
 # R — Role
 
