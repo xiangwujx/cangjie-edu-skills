@@ -3,7 +3,8 @@ name: cangjie-m78-home-conditions-audit
 description: |
   当你审查一个项目、制度或服务是否真的"接住人"、想把"服务量"指标改成"关系质量"指标，或诊断关系为何因换人换班而断裂时使用。语言信号：「服务量上去了人没接住」「一换人就断了」「制度有没有温度」「关系质量怎么衡量」「查连续性」。适用于项目/政策评估、照护体系审查、组织服务设计、家校合作审计；不适用于纯物资发放或一次性交易场景。英文触发：best home four conditions / safety continuity response place / relation quality audit / continuity check / service design.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第二编第7章「处所·家·物品」；2.1「其三：最好的家」；第三节「模型三·四条件」与「迁移五·项目与政策设计」；第四节「动作四：查连续性、动作五：外推检查」；表6-2 J5
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第二编第7章「处所·家·物品」；2.1「其三：最好的家」；第三节「模型三·四条件」与「迁移五·项目与政策设计」；第四节「动作四：查连续性、动作五：外推检查」；表6-2 J5（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [audit, four-conditions, continuity, service-design, relation-quality]
 related_skills: [cangjie-m78-inversion-method, cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-m78-caring-relation]
 ---
