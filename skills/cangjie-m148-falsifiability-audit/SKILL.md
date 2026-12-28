@@ -5,7 +5,7 @@ description: |
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 原著锚点：第1—4章理论基础；第11—13章测验含义、整合与结论。解析材料锚点：第五节框架审计、第七节批判性评析；其中循环定义、文化标准和可证伪性批评属于评析者论证，不应归为斯腾伯格自述。
 tags: [falsifiability, circularity, critical-audit, definition, theory-evaluation]
-related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m148-tacit-knowledge-demo]
+related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m148-tacit-knowledge-demo, cangjie-m88-falsifiability-audit]
 ---
 
 # 可证伪性审计：识破"怎么说都对"的循环定义
