@@ -3,7 +3,8 @@ name: cangjie-m98-cognitive-conflict-design
 description: |
   当你想让学习者"自己发现旧解释不够用"、要设计一个能触发去稳定化的情境、或想避免"冲突太弱没反应、太强就逃避"时使用。语言信号：「怎么让他自己发现问题」「认知冲突」「先制造矛盾再讲」「讲了不信让他试试」。适用于概念教学、课堂导入、科普、培训中的观念更新；不适用于无先前概念的全新记背任务，也不用于价值负载、身份认同高度敏感的领域。英文触发：cognitive conflict / destabilization / cognitive dissonance in learning / disequilibrium / conceptual change trigger。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_chapter: 3.2「变构模型的提出」；六·步骤二「设计认知冲突」；4.2「概念二：变构」；7.2「这些机制从来不是即刻发生的，而是要经过冲突和干扰阶段」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 3.2「变构模型的提出」；六·步骤二「设计认知冲突」；4.2「概念二：变构」；7.2「这些机制从来不是即刻发生的，而是要经过冲突和干扰阶段」（解析文件内部锚点，非原著正式章节）
 tags: [cognitive-conflict, destabilization, disequilibrium, conceptual-change, scenario-design]
 related_skills: [cangjie-m98-prior-conception-diagnosis, cangjie-m98-meaning-forging, cangjie-m98-social-confrontation, cangjie-m98-allosteric-learning-lens]
 ---
