@@ -4,7 +4,7 @@ description: |
   当有人用"效率""中立""科学管理""绩效责任""优化"等说法把一个人/资源分配问题包装成纯技术问题，你想揭开它背后的价值取舍时使用。语言信号：「这只是技术优化」「效率优先」「按数据办事最客观」「标准化管理」。适用于绩效责任批判、系统/流程设计审查、政策话语分析、算法与指标治理反思；不适用于真正价值无涉的工程计算或紧急救火式执行。英文触发：technization critique / efficiency is not neutral / policy as technology / hidden values in metrics。
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
-source_chapter: 第6章“The Ideology of Systems Management”。“效率不是中立的技术词”等表达为本Skill的概括，不是Apple原著逐字引文。
+source_chapter: 第6章“Systems Management and the Ideology of Control”（1990年第二版，pp. 105–122）。“效率不是中立的技术词”等表达为本Skill的概括，不是Apple原著逐字引文。
 tags: [technization, efficiency-critique, neutralization, metrics, system-management]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-curriculum-genealogy, cangjie-m165-crack-resistance, cangjie-m165-steelman-counterexample]
 ---
@@ -23,7 +23,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-curriculum-
 
 技术化批判关注系统管理、目标管理和绩效责任如何把课程组织为可计算、可控制的投入—产出过程。Apple质疑技术管理的中立性；“效率不是中立的技术词，它总在回答为谁省时间”是本Skill的概括性警句，不是Apple原著逐字引文。
 
-它的操作是：遇到一个"技术/效率/优化"的主张，追问四层——它定义了什么目标？目标是谁定的？它省略了什么价值取舍？它让谁省事、谁被计量？解析文本指出，技术化的强判断在后四十年教育改革中被反复验证（第七节三），是全书"站得住"的一条。
+它的操作是：遇到一个"技术/效率/优化"的主张，追问四层——它定义了什么目标？目标是谁定的？它省略了什么价值取舍？它让谁省事、谁被计量？这一判断是对Apple论证的解释与后续应用，不能把后续教育改革的全部发展都当作本书已经验证的结论。
 
 它对抗的是"技术中立"的错觉——把政治问题改写成效率问题，从而免于辩护。但边界必须守住：揭穿"中立"不等于否认"客观"（第三节边界一），指出"哪些内容被选进课程、以什么顺序教"是政治，不等于说数学命题本身是意识形态。这套批判可迁移到指标治理、算法决策、流程优化等任何"用技术语言包装价值选择"的场景。
 
@@ -81,8 +81,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-curriculum-
    - 判停条件：若目标确属价值无涉的纯计算（如 2+2=4），停止批判，承认客观（第三节边界一）。
 4. **指认受益方**：回答"谁省了事、谁背了名、谁被计量？"
    - 完成标准：明确受益方与承担方。
-5. **给出可辩护替代**：不止于揭穿，提出"更民主/更公平"的替代指标或安排（第七节三"揭穿不是终点"）。
-   - 完成标准：产出一个可讨论的替代方案，而非仅否定。
+5. **明确下一步**：若已有证据与行动空间，提出可讨论的替代指标或安排；若尚无充分依据，明确列出需要补充的证据，并转入裂缝实践Skill。
+   - 完成标准：不强迫生成未经论证的“民主/公平”替代方案。
 
 ---
 
