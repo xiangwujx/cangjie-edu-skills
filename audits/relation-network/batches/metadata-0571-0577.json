@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 571,
+    "end": 577,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m138-worked-example-first",
+      "related_skills": [
+        "cangjie-m138-scaffolding-fading",
+        "cangjie-m138-element-interactivity",
+        "cangjie-m138-guided-inquiry-boundary",
+        "cangjie-m138-design-review-loop"
+      ],
+      "blob_sha": "4c712aa8bf9634e555f2c8372ee419a8fd921579"
+    },
+    {
+      "id": "cangjie-m139-attitude-skill-unity",
+      "related_skills": [
+        "cangjie-m139-reflective-thinking-lens",
+        "cangjie-m139-suspended-judgment",
+        "cangjie-m139-inquiry-loop"
+      ],
+      "blob_sha": "5abb05d5475d4f8056a8d167ae3dd08cfe191bfa"
+    },
+    {
+      "id": "cangjie-m139-hypothesis-deduction",
+      "related_skills": [
+        "cangjie-m139-perplexity-first",
+        "cangjie-m139-inquiry-loop",
+        "cangjie-m139-reflective-thinking-lens"
+      ],
+      "blob_sha": "64d425312f1b49a37ea74aa79cfd3a822bc33dc9"
+    },
+    {
+      "id": "cangjie-m139-inquiry-loop",
+      "related_skills": [
+        "cangjie-m139-perplexity-first",
+        "cangjie-m139-hypothesis-deduction",
+        "cangjie-m139-suspended-judgment",
+        "cangjie-m147-inquiry-five-step",
+        "cangjie-m152-intervention-causal-probe",
+        "cangjie-m186-inquiry-improvement-loop"
+      ],
+      "blob_sha": "79900d9c11a584eb065b5ccfce48eeb48bf64548"
+    },
+    {
+      "id": "cangjie-m139-perplexity-first",
+      "related_skills": [
+        "cangjie-m139-reflective-thinking-lens",
+        "cangjie-m139-inquiry-loop",
+        "cangjie-m139-hypothesis-deduction"
+      ],
+      "blob_sha": "794a68cc971e94021cbdd48ce92a28f109d8f5af"
+    },
+    {
+      "id": "cangjie-m139-psychological-logical-bridge",
+      "related_skills": [
+        "cangjie-m139-reflective-thinking-lens",
+        "cangjie-m139-perplexity-first",
+        "cangjie-m139-inquiry-loop"
+      ],
+      "blob_sha": "ab89e4879af4ca93186eb5b1c552d87be4d662a4"
+    },
+    {
+      "id": "cangjie-m139-reflective-thinking-lens",
+      "related_skills": [
+        "cangjie-m139-perplexity-first",
+        "cangjie-m139-suspended-judgment",
+        "cangjie-m139-attitude-skill-unity"
+      ],
+      "blob_sha": "2a83a7558d9f9ce12ad46a48ce4a04392acf6f7a"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
