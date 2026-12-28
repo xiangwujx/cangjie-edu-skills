@@ -13,6 +13,8 @@ related_skills:
   - cangjie-m130-gowin-vee-knowledge-production
   - cangjie-m130-learning-evidence-vs-teaching-activity-audit
   - giordan-epistemic-reflection-and-metacognition
+  - how-people-learn-metacognitive-self-regulation
+  - cangjie-m139-reflective-thinking-definition
 ---
 
 # 元知识反思
