@@ -4,7 +4,7 @@ description: |
   当你想看见一个人（孩子、学生、受访者）"怎么想"，而不是只得到"正确答案"时，用半结构化追问让思维在语言中显形。语言信号：「问了也白问」「他只说答案不说理由」「怎么看出他怎么想的」「顺着问下去」。适用于访谈、诊断性提问、课堂教学、需求挖掘、用户研究；不适用于标准化测验或只需收集确定事实的场合。英文触发：clinical method / clinical interview / probing questions / follow-up why / think aloud.
 source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
 source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators (five chapters); 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp., adding “La mesure du langage égocentrique” after Chapter I. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp.; the added chapter appears as Chapter VI in the English contents. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
-source_chapter: 第I章 “The Functions of Language in Two Children of Six”；第IV章 “Some Peculiarities of Verbal Understanding in the Child between the Ages of Nine and Eleven”；第V章 “The Questions of a Child of Six”；第VI章 “The Measure of Ego-Centric Language in Verbal Communication between the Adult and the Child and in Verbal Exchanges between Children”。临床追问术与九步流程为本Skill建构。
+source_chapter: 前言/Foreword中的临床方法说明；第I章 “The Functions of Language in Two Children of Six”；第IV章 “Some Peculiarities of Verbal Understanding in the Child between the Ages of Nine and Eleven”；第V章 “The Questions of a Child of Six”；第VI章 “The Measure of Ego-Centric Language in Verbal Communication between the Adult and the Child and in Verbal Exchanges between Children”。临床追问术与九步流程为本Skill建构。
 tags: [clinical-method, probing, interview, diagnosis, thinking]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, cangjie-m159-decentering-drill, cangjie-m159-nine-step-listening-loop]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著1923年法文初版为五章；1948年法文第三版修订增补一章，并将其置于原第I章之后；1959年英文第三版由Marjorie与Ruth Gabain翻译，六章章序中将新增章置于第VI章。当前以Piaget基金会法文文本入口及1959年英文第三版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
+> **版本与概念边界：**原著1923年法文初版为五章；1948年法文第三版修订增补一章，并将其置于原第I章之后；1959年英文第三版由Marjorie与Ruth Gabain翻译，六章章序中将新增章置于第VI章。当前以Piaget基金会法文文本入口及1959年英文第三版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释；“去中心化”（decentration）作为皮亚杰后续理论中的概念，不应被写成这本早期著作已系统提出的正式教学程序。
 
 > 「问儿童问题不是为了得到正确答案，而是为了看见思维的结构与裂缝。」【解析文本所载概括，原著逐字核验未完成】
 
@@ -124,7 +124,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-speech-function-lens, ca
 
 ## 审计信息
 
-- **验收状态**：V1 原著书目信息、版本沿革、六章结构及主要概念锚点核对通过；具体案例与统计数据仅部分核对。已核对让·皮亚杰基金会的正式书目：法文初版1923年，法文第三版1948年修订增补；并核对1959年英文第三版的译者、出版信息和目录。中文译本核对为傅统先译、文化教育出版社1980年版。基金会提供法文文本及六章入口；本轮未逐页审计全部正文，也未取得可逐页复核的Y.md。V2 未独立测试（尚无多场景访谈记录、编码一致性与复测）；V3 未系统检验（尚未完成跨年龄、语言、文化及维果茨基等后续理论反例测试）。
+- **验收状态**：V1 书目、版本沿革及1959年英文第三版六章目录已核对；具体案例、样本与统计数据仍为部分核验。1923年法文初版为五章；1948年法文第三版增补一章并置于原第I章之后；1959年英文第三版将新增章置于第VI章，不能混用两版章序。Piaget基金会提供法文原文及章节入口；1926年英文初版译本（Marjorie Warden）可核五章原始结构；1959年Gabain英译第三版目录可核六章结构。本轮未逐页审计1959年英文第三版全本，也未取得可逐页复核的Y.md。V2、V3尚未完成真实多场景访谈、编码一致性、复测及跨年龄/语言/文化实地检验。
 - **法文原著**：Jean Piaget, *Le langage et la pensée chez l'enfant*. Neuchâtel/Paris: Delachaux et Niestlé, 1923, first edition, 318 pp., with a preface by Édouard Claparède and named collaborators. 3rd French edition, revised and enlarged, 1948, 213 pp.
 - **英文参照版**：*The Language and Thought of the Child*, 3rd ed., revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, translated by Marjorie and Ruth Gabain, xxiv + 288 pp. 1959年英文第三版对应法文1948年修订增补文本；英文版初版实际早于此（1926），第二版1932年。
 - **中文译本**：《儿童的语言与思维》，皮亚杰著，傅统先译，文化教育出版社，1980年，322页。图书馆目录将该中文版本记录为从英文版翻译；不能默认其直接依据法文原版。
