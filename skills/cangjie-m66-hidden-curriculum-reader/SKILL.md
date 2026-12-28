@@ -111,6 +111,9 @@ related_skills: [cangjie-m66-language-audit, cangjie-m66-counter-memory, cangjie
 - audited-by: `cangjie-m66-counter-memory`（补上被压掉的历史可能）
 - contrasts-with: `cangjie-m66-voice-resistance-lens`（隐性规训 vs 主体抵抗）
 
+- contrasts-with: `cangjie-m68-hidden-curriculum-lens`（Giroux教师专业判断与批判教育学制度权力分析的侧重点不同）
+- composes-with: `cangjie-m156-hidden-curriculum-awareness`（以课堂经验观察补充制度解释）
+- composes-with: `cangjie-m165-hidden-curriculum-decode`（用事实—解释—替代解释编码日常惯例）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第三节模型四与迁移五、第四节文本细读、第五节隐性课程政治化多处佐证）／V2 ✓（可外推到组织文化、评价体系、班级规则等书中未明说场景）／V3 ✓（"学校教得最成功的是没写出的那部分"为反直觉判据）
