@@ -5,6 +5,7 @@ source_chapters: Chapters 1 and 7
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+related_skills: [cangjie-m132-language-development, cangjie-m139-language-as-sign-system, wellman-language-scaffold]
 claim_status: [original_explicit, operationalization]
 ---
 
