@@ -3,7 +3,8 @@ name: cangjie-m96-meaning-window-alert
 description: |
   当你处在求学、毕业、转岗、退休前后等人生转折点，或担心"再不问就被责任淹没"，想把意义之问放到台面上刻意处理时使用。语言信号：「要不要换方向」「人到中年越来越迷茫」「再不决定就来不及」「转型期想清楚」。适用于人生规划、转型期辅导、中年反思、退休规划；不适用于日常琐碎决策或窗口已完全关闭后的空想。英文触发：meaning window / life transition / window of opportunity / midlife reflection.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_chapter: 第一章「人为什么而活？」（意义时刻/第40页）；第四节 F9「意义时刻」框架；第五节「五步追问闭环·④保卫窗口」；第八节「窗口期警觉」模型
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
+source_chapter: 第一章「人为什么而活？」（意义时刻/第40页）；第四节 F9「意义时刻」框架；第五节「五步追问闭环·④保卫窗口」；第八节「窗口期警觉」模型（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
 tags: [meaning-moment, life-transition, timing, reflection, window]
 related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-inquiry-loop, cangjie-m96-great-conversation, cangjie-m96-end-narrative-triage]
 ---
