@@ -3,8 +3,8 @@ name: cangjie-m92-consultant-parent
 description: |
   当你总在替孩子做决定、盯执行、替他承担后果，想从"老板"转为"顾问"、让孩子练习决定时使用。语言信号：「我不盯着他就不做」「放手会不会毁了他」「到底该不该管」「这事听你的」。适用于亲子决策、作业冲突、兴趣选择、时间管理，也可迁移到带教新人；不适用于涉及安全、健康、法律与重大不可逆后果的事项。英文触发：consultant parent / boss to consultant / autonomy support / let them decide.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第2章、第3章（角色与关系）；2.3「模型二：老板—顾问角色转换模型」；2.4「五步流程·第四步完成角色转换」；2.6「论点三、论点四」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
+source_chapter:无可确认的原著章节锚点。出版社简介将家长角色概括为从管理者转为顾问，但相关章节连续正文未读取；旧Skill所称第2/3章、五步角色转换和“老板—顾问”模型均未由目录/正文核实，暂保留候选。
 tags: [consultant, autonomy, decision, role-shift, letting-go]
 related_skills: [cangjie-m92-decision-boundary, cangjie-m92-stress-control-lens, cangjie-m92-intrinsic-motivation-three, cangjie-m92-non-anxious-presence]
 ---
