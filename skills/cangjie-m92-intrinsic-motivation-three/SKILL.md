@@ -6,7 +6,7 @@ source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰�
 source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
 source_chapter:该Skill的自主、胜任、关系联结三要素来源是Deci与Ryan的自我决定理论，不是Stixrud/Johnson 2018年原著提出的原创模型。M92只可作为相关家庭实践背景，旧解析文件模型三/论点五为内部锚点；应迁移到SDT来源库。
 tags: [motivation, autonomy, competence, relatedness, rewards]
-related_skills: [cangjie-m92-consultant-parent, cangjie-m92-downtime-recovery, cangjie-m92-stress-control-lens, cangjie-m92-decision-boundary]
+related_skills: [cangjie-m92-consultant-parent, cangjie-m92-downtime-recovery, cangjie-m92-stress-control-lens, cangjie-m92-decision-boundary, cangjie-m123-three-needs-audit, cangjie-m123-autonomy-support-five, cangjie-m154-motivation-three-plug, cangjie-m184-self-efficacy-switch]
 ---
 
 # 内在动机三要素：自主、胜任、归属
