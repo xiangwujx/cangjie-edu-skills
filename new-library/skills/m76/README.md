@@ -31,7 +31,6 @@
 - praxis-spiral.md：实践反思迭代
 - thematic-investigation.md：主题调查与共同研究
 
-当前状态：7项均为draft，尚未accepted。
 
 交接契约：../../sources/m76-skill-handoff-contracts-2026-12-27.md
 
@@ -52,3 +51,6 @@
 ## 审计重点
 
 区分原著概念、英译术语、中文译者措辞、解析者模型与本库操作化；不把意识化等级量表化，不把九步闭环归为作者固定方法。
+
+## 2026-12-28结构补充
+七项Skill均已补入claim_status与quality_checks；原著连续正文未读取，仍仅按internal_coherence_only验收。
