@@ -3,7 +3,8 @@ name: cangjie-m73-relationship-rebuild-sevensteps
 description: |
   当一场对话、例会、课堂或团队学习长期低效，你需要从诊断到改造的完整流程，而不只是某一招时使用。语言信号：「例会越开越水」「讨论越来越浅」「改造该从哪一步下手」「系统性改造一个团队/课堂」。适用于部门周会改造、教研重建、团队学习、组织变革落地；不适用于单次快速纠错或只需一个微技巧的场合。英文触发：relationship rebuild / seven-step loop / from diagnosis to public practice / whole-loop change.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 六.解决问题逻辑「关系重建七步法」STEP1–STEP7；三.全书思维框架五环闭环；9.1关系质量过滤器；11.3九十天实践计划
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
+source_chapter: 六.解决问题逻辑「关系重建七步法」STEP1–STEP7；三.全书思维框架五环闭环；9.1关系质量过滤器；11.3九十天实践计划（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [change-management, seven-steps, full-loop, team-learning, diagnosis]
 related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-triple-dialogue-sequencing, cangjie-m73-non-evaluative-observation, cangjie-m73-listening-journal-audit]
 ---
