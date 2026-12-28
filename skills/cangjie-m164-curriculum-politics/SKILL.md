@@ -2,9 +2,9 @@
 name: cangjie-m164-curriculum-politics
 description: |
   当你已排出课程/知识的价值序列，想追问"谁定义这个价值、谁被排除"、或分析STEM优先、学科之争背后的利益时使用。语言信号：「谁的知识最有价值」「为什么是这门课」「谁被排除在外」「课程是谁定的」。适用于课程审计、教育政策分析、学科争论的权力维度审查；不涉及价值排序、只问技术执行的场合。英文触发：who's knowledge is of most worth / curriculum politics / hidden curriculum / power and knowledge.
-source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
-source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 原著锚点：第一篇「What Knowledge is of Most Worth?」关于知识价值与课程选择的论证。Apple 1979、Arnold与Newman属于后续批判性对读，不是Spencer原著内容。
+source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
+source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
+source_chapter: 第一篇“What Knowledge is of Most Worth?”为Spencer的知识价值排序；Apple的课程权力批判属于1979年后续理论参照。五步课程政治审查为本Skill建构。
 tags: [curriculum-politics, critical-audit, power, apple, hidden-curriculum]
 related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority, cangjie-m164-recapitulation]
 ---
@@ -25,7 +25,7 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 课程政治学审查是对斯宾塞自己的价值排序的反思性补充。Michael Apple在1979年《意识形态与课程》中提出对课程知识选择的权力批判，可视为后续批判课程理论的重要发展之一。其“谁的知识最有价值”问题与Spencer的“什么知识最有价值”形成有力对照，但不能说Apple单独“创立”了课程政治学。
 
-机制是"追问排序的元问题"：任何课程价值序列（斯宾塞的五种活动、科学加冕）都要追问——这个排序代表谁的生活？谋生优先于公民闲暇是谁的定义？谁被这个序列排除？它对抗的是把价值预设伪装成客观科学——斯宾塞的等级表看似用生活效用裁决，实则是维多利亚男性家长的价值观编码。
+机制是"追问排序的元问题"：任何课程价值序列（斯宾塞的五种活动、科学加冕）都要追问——这个排序代表谁的生活？谋生优先于公民闲暇是谁的定义？谁被这个序列排除？它对抗的是把价值预设伪装成客观科学——斯宾塞的等级表看似用生活效用裁决，实则包含维多利亚时期男性家长制社会的价值前提，须进一步检验其阶层与性别假设。
 
 关键判断：这不是否定Spencer，而是为其价值排序增加自我审查：排序需公开其价值前提、受益者与被排除者。Arnold与Newman的自由教育论也提供了不同于效用排序的价值依据。
 
@@ -123,8 +123,12 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
-- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
-- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 原著书目信息、四篇文章构成与目录核对通过；具体论点与案例仅部分核对。已核对1861年伦敦汇编本书目（Williams and Norgate，vi + 190页）及四篇文章的原始发表出处。须注意四篇文章的写作/发表时间并非按书中排列顺序：智育篇早于其他篇章，发表于1854年；其余分别发表于1858—1859年。V2 未独立测试（尚无现代课程实施、学习结果与反馈数据）；V3 未系统检验（尚未完成阶层、性别、帝国/殖民语境及现代科学教育反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*. London: Williams and Norgate, 1861, vi + 190 pp. 另有1861年纽约版及其他发行记录；本轮以伦敦汇编本及其原序为主要书目依据。
+- **四篇原始文章**：①“What Knowledge is of Most Worth?”，*Westminster Review*, July 1859；②“Intellectual Education”，*North British Review*, May 1854；③“Moral Education”，*British Quarterly Review*, April 1858；④“Physical Education”，*British Quarterly Review*, April 1859。斯宾塞在原序中明确说明四篇最初分别发表，汇编时作了文字修订，并对智育篇作重要增补。
+- **中文译本**：①《教育论》，胡毅、王承绪译，人民教育出版社，1962年全译本；②《教育论：智育、德育和体育》，王占魁译，中国轻工业出版社，2016年，ISBN 9787518412365。另有1880年代以来的早期节译，不能与全译本混同。
+- **正式结构**：四篇依次为“What Knowledge is of Most Worth?”、“Intellectual Education”、“Moral Education”、“Physical Education”。后来的 *Essays on Education and Kindred Subjects* 另收若干教育以外的文章，不能把其第二部分误算为本书四篇教育论述的一部分。
+- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；活动等级表的现代量化、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
+- **文本核验限制**：Wellcome Collection与Project Gutenberg/Online Library of Liberty提供可访问的原著数字文本及原序/目录；本轮核对了书目、四篇来源、目录和部分段落，但未逐页审计全部文本。中文引文页码与英文原著页码不对应。
+- **书目核对来源**：Wellcome Collection 1861年版本记录；National Library of Ireland目录；Project Gutenberg原序与目录；人民教育出版社译本史料；中国轻工业出版社2016年译本馆藏记录。
+- **审计日期**：2026-12-28
