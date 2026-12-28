@@ -4,6 +4,7 @@ description: |
   当同一种教学干预对不同学习者产生不同效果时，使用本Skill根据学习者当前结构水平判断可能出现的无效、加速或暂时扰动结果，避免把准备度简化为年龄。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Jean Piaget's original French preface, pp.5–11
+source_chapters: "Original French preface, pp.5–11 (front matter; not a numbered chapter)"
 source_coverage: original_french_preface_full_text
 status: accepted
 internal_review: passed
