@@ -125,6 +125,8 @@ related_skills: [cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spec
 - part-of: `cangjie-m102-device-three-rules`（分类是装置分配规则的边界维度）
 - audited-by: `cangjie-m102-pedagogic-rights`（用权利三问检验边界设计是否公正）
 
+- composes-with: `cangjie-m102-code-switching-awareness`（分类边界与语码定位共同分析意义分配及权力关系）
+- composes-with: `cangjie-m102-pedagogic-rights`（分类边界影响知识获得、包容与参与条件）
 ## 审计信息
 
 - **三重验证**：V1 ✓（分类与框限篇、F2语法框架、第4章分类、第8章模型2、第5章五步第2步多处佐证）／V2 ✓（可外推到组织诊断、课程分科、跨学科改革评估等书中未明说场景）／V3 ✓（"边界是地图不是墙""弱分类伴随整合成本"为反直觉判断）
