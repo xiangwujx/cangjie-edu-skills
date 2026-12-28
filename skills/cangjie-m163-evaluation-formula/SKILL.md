@@ -70,15 +70,15 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m163-assessment-loop` 的区别：本 skill 是全书的理论透镜（划清描述与判断的界限），闭环 skill 是把它落实为五步操作流程。
+- 与 `cangjie-m163-assessment-loop` 的区别：本 skill 是区分证据描述与价值判断的理论透镜，闭环 skill 是把它落实为五步操作流程。
 - 与 `cangjie-m163-dual-reference` 的区别：本 skill 管"要不要判断"，双轨参照管"用哪种参照系解释分数"，先后衔接。
 
 ---
 
 ## E — 可执行步骤 (Execution)
 
-1. **分离两栏**：把待评对象的信息分成"量的记述（测量）"与"质的记述（非测量）"两栏，只写事实，不写结论。
-   - 完成标准：两栏内容均为可核查的描述句，不含"好/坏/优秀"等判断词。
+1. **分开描述证据**：把待评对象的信息分为量化测量结果与非测量的质性描述（如作品特征、行为观察、访谈记录），注明来源、时间和条件。
+   - 完成标准：区分证据描述与价值判断；质性材料可以包含对现象的准确描述，但不得把尚未论证的价值结论伪装成事实。
 2. **显性写判断**：单独一行写出价值判断结论，并标注判断所依据的标准。
    - 完成标准：判断句能回答"有多好"而非只是"有多少"。
    - 判停条件：若写不出标准，说明判断环节缺位，不要把测量数据当作结论交付。
@@ -119,7 +119,7 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 - composes-with: `cangjie-m163-assessment-loop`（公式是闭环判断环节的灵魂）
 - composes-with: `cangjie-m163-dual-reference`（判断前先用双轨解释分数）
-- part-of: `cangjie-m163-behavioral-objective`（三段链以目标陈述为起点）
+- part-of: `cangjie-m163-assessment-loop`（三段链以目标陈述为起点）
 
 ## 审计信息
 
