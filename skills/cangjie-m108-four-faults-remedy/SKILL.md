@@ -3,8 +3,8 @@ name: cangjie-m108-four-faults-remedy
 description: |
   当学习者出现"学得多却浅、学得少却自限、容易分心、遇难就停"等偏失，你想诊断其心而非只补知识时使用。语言信号：「他不是不会，是学偏了」「怎么因材施教」「知其心是什么意思」「同一个方法为什么对他没用」。适用于个别辅导、学习诊断、分层教学、团队能力建设；不适用于无先前信息的粗略分组或纯知识查漏。英文触发：four learning faults / diagnose the learner / educate according to aptitude / know the heart / remedial teaching.
 source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_edition: 当前解析底本所据《礼记·学记》的点校本、校勘本及具体版本未记录；经文编号与分段标签按现有解析材料保留，不将分析者分段误作原典正式章次。
-source_chapter: 四失段；经文5；第2节核心立论⑧；第3节F5善喻框架；第4节概念表「长善救失」；第5节真问题三；第8节模型4（其中节次、模型、论点、经文序号及流程编号为解析文件内部锚点；经文原句与传世篇章归属另行保留）
+source_edition: 《礼记·学记》，古汉语篇章，今本《小戴礼记》四十九篇之一；《礼记》编纂传统归戴圣，但《学记》篇章作者与成篇年代未定，旧题乐正克说不作定论。数字底本：Chinese Text Project《学记》页面说明以《武英殿十三经注疏》本《礼记正义》为底本，并列《阮元校刻十三经注疏》等版本；与中华古籍原文库17段全文对读。James Legge 1885年英译仅作辅助，不替代古汉语原文。原文全文17段已取得并逐段核对；注疏训诂未逐项完成。
+source_chapter:原文锚点：第10段“学者有四失，教者必知之……多、寡、易、止”。四失需结合郑玄注、孔颖达疏解释，不可未经注疏核验就固化为现代人格类型。旧解析文件节号、模型和诊断表均为内部锚点。
 tags: [diagnosis, four-faults, remediation, aptitudes, individualized]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-yushi-sunmo, cangjie-m108-question-bell-rhythm, cangjie-m108-five-step-reading-audit]
 ---
