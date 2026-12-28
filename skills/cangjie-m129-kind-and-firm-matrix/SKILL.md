@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-kind-and-firm-matrix
 description: |
-  当你在管教或管理中摇摆于"发火惩罚"和"算了让步"之间，或发现自己对人太软失去边界、太硬又伤了关系时使用。语言信号：「我一发火就后悔」「不处罚他就蹬鼻子上脸」「温柔和严格怎么平衡」「是我太软还是太凶」。适用于亲子管教、团队管理、谈判与自我管理中的姿态校准；不适用于需要立即制止的危险行为（先安全后姿态），也不把坚定当成强硬控制。英文触发：kind and firm / kind and firm together / gentle but firm / authoritative not permissive.
+  当你需要用简·尼尔森《正面管教》的双坐标框架检查自己是否同时做到尊重对方与守住原则，并把回应写成“和善句+坚定句”时使用。语言信号：「我要既和善又坚定」「帮我判断现在是娇纵还是惩罚」「把界限写成两句话」。本Skill是M180德雷克斯坚定原则的后续操作化矩阵；若只需理解原著中的坚定而不强硬原则，使用 M180。英文触发：Positive Discipline kind-and-firm matrix / respectful limit-setting / kind sentence and firm sentence.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 4.2「全书核心概念精释·和善而坚定」；1.2核心立论（立论二·姿态论）；三.第六环回应技术库；九.1和善坚定双坐标；7.1论点三
 tags: [kind-and-firm, boundaries, self-regulation, posture, respect]
-related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-connect-before-correct, cangjie-m129-repair-over-blame]
+related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-connect-before-correct, cangjie-m129-repair-over-blame, cangjie-m180-firm-not-harsh]
 ---
 
 # 和善而坚定双坐标：每一次回应都同时尊重人和原则
@@ -48,26 +48,22 @@ related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-connect-before
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 你刚发完火、想用车票补偿式让步弥补内疚。
-2. 你一直让步，发现对方得寸进尺、边界全失。
-3. 你在"严格管"和"随他去"之间来回横跳。
-4. 团队管理中，你想既保持关系又坚持标准。
-5. 谈判或自我管理中，你需要一个稳定的立场校准器。
+1. 你想用正面管教的双坐标矩阵判断自己当前偏向娇纵、惩罚，还是同时尊重感受与原则。
+2. 你需要把抽象的“和善而坚定”改写成可直接使用的两句回应。
+3. 你已经知道规则，却难以做到尊重表达与一致执行并行。
 
 ### 语言信号（出现这些就应激活）
 
-- 「太软就被欺负 / 太硬就伤关系」
-- 「我发完火又后悔 / 说好不发火结果崩了」
-- 「温柔和严格怎么同时做到」
-- 英文：kind and firm / gentle but firm / warm but consistent
+- 「我要既和善又坚定 / 帮我判断现在是娇纵还是惩罚」
+- 「把界限写成两句话 / 和善句加坚定句」
+- 「正面管教的双坐标矩阵」
+- 英文：Positive Discipline kind-and-firm matrix / respectful limit-setting / kind sentence and firm sentence
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-mistaken-goal-decoder` 的区别：解码器判定对方目的，双坐标校准你自己的姿态；一个看对方，一个看自己。
-- 与 `cangjie-m129-connect-before-correct` 的区别：连接优先处理"先建立情感连接"，双坐标处理"连接后如何既温和又有边界"。
-- 与 `cangjie-m129-repair-over-blame` 的区别：双坐标是日常姿态，4R是姿态失守后的修复程序。
-
----
+- 与M180德雷克斯原著原则不同：M180讲平静、一致地执行边界；本Skill提供双坐标诊断和双句输出。若只问原著理论，优先使用M180。
+- 与 cangjie-m129-mistaken-goal-decoder 的区别：解码器判断行为目的，本Skill校准回应姿态。
+- 与 cangjie-m129-connect-before-correct 的区别：连接优先先修复关系通道，本Skill解决连接之后如何同时表达理解和界限。
 
 ## E — 可执行步骤 (Execution)
 
