@@ -68,7 +68,7 @@ related_skills: [cangjie-m170-criteria-sieve, cangjie-m170-boundary-review, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m170-criteria-sieve` 的区别：双重分离是判据筛子中的一条硬证据，判据筛子是统合多源的整套门槛。
+- 与 `cangjie-m170-criteria-sieve` 的区别：双重分离是判据筛子中的一条重要证据线索，判据筛子是统合多源的整套门槛。
 - 与 `cangjie-m170-boundary-review` 的区别：双重分离提供证据，边界复核登记反例与撤回条件——一个取证，一个设防。
 
 ---
