@@ -1321,14 +1321,13 @@
     ]
   },
   "m168": {
-    "book": "《儿童心理之研究》 陈鹤琴",
+    "book": "《儿童心理之研究》（1925年初版；商务印书馆2021年重印本目录与后期版本结构一致，非1925初版目录的直接复刻）陈鹤琴",
     "skills": [
       "cangjie-m168-continuous-observation-diary",
       "cangjie-m168-developmental-sequence-mapping",
       "cangjie-m168-environment-enrichment",
       "cangjie-m168-intervention-revalidation-loop",
       "cangjie-m168-modeling-imitation-audit",
-      "cangjie-m168-nine-window-observation",
       "cangjie-m168-theory-case-conclusion"
     ]
   },
