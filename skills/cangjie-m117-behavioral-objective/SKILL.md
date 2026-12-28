@@ -1,11 +1,11 @@
 ---
 name: cangjie-m117-behavioral-objective
 description: |
-  当你写教案/培训目标时目标总是"了解""掌握""理解"这类无法观察的模糊词，需要改写成可测的行为时使用。语言信号：「目标怎么写才具体」「掌握到底怎么判断」「怎么让目标可测量」「了解和理解有什么区别」。适用于写教学目标、写培训目标、设计可评分的学习成果；不适用于强调涌现性、无法预设结果的探究性目标。英文触发：behavioral objective / observable behavior / measurable learning outcome / write objectives.
+  当你需要把“了解、掌握、理解”等模糊目标改写成可观察的学生行为，并补足行为内容、条件和达成标准时使用。重点是布卢姆分类学语境中的行为目标可测化；若要保留一般教育意图并同时写出具体学习结果的双层目标，使用 M163。英文触发：Bloom behavioral objective / observable verb / condition and performance standard.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
 source_chapter: 第6节核心论点4「分类对象是意图中的学生行为」；导论「分类的目的与对象」；第5节五步可复用流程·②写行为目标；第8节模型3目标-评估一致性
 tags: [behavioral-objective, measurable, verb, objective-writing, assessment]
-related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-alignment-audit, cangjie-m117-verb-level-diagnosis, cangjie-m117-affective-internalization]
+related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-alignment-audit, cangjie-m117-verb-level-diagnosis, cangjie-m117-affective-internalization, cangjie-m163-behavioral-objective]
 ---
 
 # 行为目标：把"了解掌握"改写成可观察的行为
@@ -48,26 +48,20 @@ related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-alignment-audit, ca
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 写教案/培训目标，满纸"了解、掌握、理解"，苦于无法评估。
-2. 想让目标可以被打分、被检验，需要可观察的行为动词。
-3. 评审课程文件，想指出目标表述"不可测"的问题。
-4. 把"核心素养"翻译成落地、可评的课堂目标。
-5. 发现"教的"与"考的"对不上，想从目标写法找根因。
+1. 教案或培训目标大量使用“了解、掌握、理解”等不可直接观察的词。
+2. 你需要把目标改写为可观察行为，并写明行为对象、条件和标准。
+3. 你需要检查目标与评估任务是否测量同一行为。
 
 ### 语言信号（出现这些就应激活）
 
-- 「目标怎么写才具体 / 怎么让目标可测量」
-- 「掌握、了解怎么判断 / 不可观察」
-- 「行为动词 / 可评分的学习成果」
-- 英文：behavioral objective / observable behavior / measurable outcome / write objectives
+- 「把掌握改成可观察行为 / 目标怎么写得可测」
+- 「行为动词、条件和达成标准怎么写」
+- 「目标与测评是否对齐」
+- 英文：Bloom behavioral objective / observable verb / condition and performance standard
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m117-cognitive-ladder` 的区别：本 skill 写"一条目标怎样才可观察"，阶梯负责"多条目标怎样排成梯度"，先写后排。
-- 与 `cangjie-m117-alignment-audit` 的区别：行为目标聚焦目标本身的表述质量，一致性审计聚焦目标与评估是否对齐。
-- 与 `cangjie-m117-affective-internalization` 的区别：本 skill 主导认知目标的行为化，情感领域另有"内化五级"的专用框架。
-
----
+- 与M163不同：M117将模糊目标改写为行为动词、条件和标准；M163保留一般目标的教育意义，并配置具体学习结果作为评价证据。
 
 ## E — 可执行步骤 (Execution)
 
