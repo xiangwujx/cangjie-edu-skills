@@ -1,7 +1,7 @@
 ---
 name: cangjie-m173-five-question-domain-loop
 description: |
-  当你需要对一个孩子的艺术发展（或多能力发展）做一次完整、可复用的系统评估，而手头只有零散观察时，按"领域分立五问法"一步步走完闭环。语言信号：「怎么系统评估艺术发展」「从哪几步入手」「给我一套检查流程」「完整诊断一遍」。适用于儿童发展评估、课程设计审查、教研诊断的完整流程；不适用于单点快速判断，也不输出笼统的整体分数。英文触发：five-question loop / systematic assessment / domain audit workflow / development checklist.
+  当你需要对一个孩子的艺术发展做结构化评估，想把领域、过程系统、发展变化、符号运作和证据边界放进同一流程时使用。语言信号：「怎么系统评估艺术发展」「从哪几步入手」「给我一套检查流程」。适用于儿童艺术发展观察、课程审查和教研诊断；五问闭环是本Skill整合工具，不是Gardner原著的正式方法，也不输出笼统整体分数。英文触发：five-question loop / systematic assessment / domain audit workflow / development checklist.
 source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
 source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition.
 source_chapter: 综合使用全书“Relationship of Art to Human Development”（pp.1—52）、“The Three Systems in Animals and Infants”（pp.53—87）、“From Mode to Symbol”（pp.88—124）、“The World of Symbols”（pp.125—177）及“Experimental Research on Artistic Development”（pp.178—241）。五问法为Skill整合。
@@ -61,7 +61,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-
 2. 想审查一门综合艺术课程是否假设了跨领域迁移。
 3. 做教研诊断，想按统一流程复查多个案例。
 4. 想给孩子建立一份结构化的发展档案。
-5. 需要向他人讲清"加德纳式评估"的完整步骤。
+5. 需要向他人讲清"M173五问评估"的完整步骤。
 
 ### 语言信号（出现这些就应激活）
 
