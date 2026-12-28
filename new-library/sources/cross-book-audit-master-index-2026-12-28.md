@@ -1,0 +1,100 @@
+# 教育学库跨书整体验收总索引（2026-12-28）
+
+## 一、用途与验收边界
+
+本索引用于登记教育学库跨书主题审计报告，统一追踪方法重叠、理论来源差异、Skill职责边界、触发条件、跨书关联和版本替代。
+
+截至本次索引建立时，GitHub仓库中：
+- 书目目录：87个（M58—M145，M105无正式书目目录）；
+- Skill Markdown文件：845个；
+- 已登记跨书主题审计报告：22份。
+
+**重要边界：** 22份主题审计报告覆盖若干已识别的高关联主题簇，并不代表845个Skill文件已经逐一完成跨书比对，也不代表87本书的原著正文全部可得或已经完整核验。报告中只对实际读取的Skill作具体判断；未覆盖的书目和Skill仍须继续检查。
+
+## 二、跨书主题审计报告目录
+
+### A. 学习机制、认知与教学设计
+
+1. [练习、反馈与学习序列](cross-book-overlap-audit-learning-sequence-feedback-2026-12-28.md)
+   - M106、M108、M109：间隔练习、练习分配、教师回应与反馈、认知准备。
+2. [认知建构与学习者思维推断](cross-book-overlap-audit-cognitive-construction-2026-12-28.md)
+   - M101、M103、M107、M109：核心认知、学习者思维推断、扰动补偿与同化关系。
+3. [先备知识、概念改变与学习迁移](cross-book-overlap-audit-prior-knowledge-transfer-2026-12-28.md)
+   - M60、M61、M95、M98、M109、M130、M132、M136。
+4. [教学指导、支架渐退与学习者自主](cross-book-overlap-audit-guidance-scaffolding-autonomy-2026-12-28.md)
+   - M60、M61、M104、M108、M109、M123、M125、M138、M144。
+5. [元认知、反思与知识生产意识](cross-book-overlap-audit-metacognition-reflection-2026-12-28.md)
+   - M61、M95、M98、M106、M107、M130、M132、M82。
+6. [元认知、认识反思与问题解决](cross-book-overlap-audit-metacognition-problem-solving-2026-12-28.md)
+   - M59、M61、M95、M98、M109、M119、M130、M132、M138、M139。
+7. [思维训练、经验探究与知识运用](cross-book-overlap-audit-thinking-experience-inquiry-2026-12-28.md)
+   - M58、M139、M140、M143及相关M98/M130。
+8. [儿童发展、个体观察与发展性评估](cross-book-overlap-audit-child-development-assessment-2026-12-28.md)
+   - M81、M82、M89、M120、M127、M132、M136、M144。
+
+### B. 课程、评价与研究证据
+
+9. [评价、测量与学习证据](cross-book-overlap-audit-assessment-evidence-2026-12-28.md)
+   - M104、M109、M117、M119、M130、M134。
+10. [课程目标、内容组织与课程一致性](cross-book-overlap-audit-curriculum-objectives-design-2026-12-28.md)
+    - M113、M116、M117、M119、M130、M135、M144。
+11. [教育评价、反馈与教师专业学习](cross-book-overlap-audit-evaluation-feedback-teacher-learning-2026-12-28.md)
+    - M95、M106、M107、M109、M113、M116、M119、M120、M135、M136、M137。
+12. [教育研究设计、证据推断与循证教学](cross-book-overlap-audit-research-evidence-inference-2026-12-28.md)
+    - M104、M126、M130、M135、M136、M138。
+
+### C. 动机、价值、互动与学校制度
+
+13. [学习动机、自主性与行为解释](cross-book-overlap-audit-motivation-autonomy-2026-12-28.md)
+    - M109、M112、M123、M129、M106。
+14. [学习动机、兴趣与自主性支持](cross-book-overlap-audit-motivation-interest-autonomy-2026-12-28.md)
+    - M58、M109、M120、M121、M123、M129、M137、M140。
+15. [价值澄清、道德形成与学校公共责任](cross-book-overlap-audit-values-moral-education-2026-12-28.md)
+    - M85、M114、M126、M137、M140、M142。
+16. [同伴互动、协作调节与共同探究](cross-book-overlap-audit-collaboration-dialogue-2026-12-28.md)
+    - M59、M71、M73、M83、M104、M109、M121、M141、M145。
+17. [提问设计、倾听与探究对话](cross-book-overlap-audit-questioning-dialogue-listening-2026-12-28.md)
+    - M58、M71、M73、M76、M98、M111、M112、M114、M119、M121、M130、M139。
+18. [纪律、行为支持与冲突解决](cross-book-overlap-audit-discipline-behavior-conflict-2026-12-28.md)
+    - M91、M109、M112、M123、M125、M129、M137、M140、M143。
+19. [学习环境、学校系统与家庭社区关系](cross-book-overlap-audit-learning-environment-school-system-2026-12-28.md)
+    - M95、M112、M121、M127、M134、M135、M136、M140、M145。
+20. [学校领导、制度分析与组织改革](cross-book-overlap-audit-school-leadership-institutional-reform-2026-12-28.md)
+    - M58、M69、M71、M90、M91、M134。
+
+### D. 教育技术与语言表达
+
+21. [教育技术、教学媒介与数字公平](cross-book-overlap-audit-educational-technology-digital-equity-2026-12-28.md)
+    - M58、M59、M95、M100、M104、M136。
+22. [语言发展、读写学习与多模态表达](cross-book-overlap-audit-language-literacy-symbols-2026-12-28.md)
+    - M67、M82、M121、M125、M127、M132、M139、M144。
+
+## 三、已确认的版本重复处理
+
+以下为本轮跨书比对中确认并已写回的版本重复，不删除历史来源记录：
+
+| 旧版Skill | 当前承接Skill | 处理 |
+|---|---|---|
+| M60 `scaffolding-gradient`（2014年第二版） | M61 `scaffolding-fading`（2022年第三版） | M60标记`superseded`，保留2014版来源追踪 |
+| M136 `learning-transfer-design`（1999年初版） | M95 `transfer-design-and-assessment`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
+| M136 `teacher-learning-improvement`（1999年初版） | M95 `teacher-learning-professional-community`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
+| M136 `learning-environment-alignment`（1999年初版） | M95 `four-perspective-learning-environment-design`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
+
+M136共10项章节锚定Skill中，当前登记为8项来源受限候选、2项被替代的版本来源记录。M136 README、验收记录和SKILL-INDEX已同步修订。
+
+## 四、跨书审计判定原则
+
+1. 主题相近不等于方法重复。至少比较研究对象、理论机制、输入证据、决策问题、执行输出和适用边界。
+2. 同一工具或流程出现在不同书中，不足以证明理论来源相同。
+3. 同一作者不同著作或同一报告不同版次，必须区分文本变化和方法独立性。
+4. 发现实质重复时，保留来源追踪，明确唯一当前触发入口；不机械删除历史文件。
+5. 跨章节综合和分析者操作化必须明确标注，不能冒充作者提出的正式模型。
+6. 关联字段只建立真实的上下游调用和边界关系，不为增加关联数量而强行连接。
+7. 来源受限状态不会因结构检查、关联补充或跨书报告建立而自动提高。
+
+## 五、后续待办
+
+- 继续覆盖尚未纳入主题簇的Skill和书目，特别是学科专属教学方法、教育史/制度史、语言与数学学习、教师知识与教学判断等。
+- 对已更新的关联字段做有效性复核，排查自指、悬空ID、错误书目ID和过度关联。
+- 检查所有`superseded`文件的README、SKILL-INDEX、触发说明和反向关联是否一致。
+- 最后进行87个书目目录的跨库总复核；在此之前，不宣称845个Skill文件已经完成全量跨书验收。
