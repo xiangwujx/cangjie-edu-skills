@@ -3,6 +3,7 @@ name: cangjie-m139-inquiry-loop
 description: |
   当你要把一次探究、解题、备课或决策组织成完整闭环，并且担心它被做成僵化的五步模板时使用。语言信号：「从问题到结论怎么走完」「五步法怎么用才不死板」「探究怎么收尾」「怎么让结论经受检验」。适用于教学设计、问题式学习、研究项目、复盘与决策日志；不适用于只需执行固定流程或一次性告知答案的场合。英文触发：complete act of thought / five phases / inquiry loop / reflective inquiry cycle.
 source_book: 《我们怎样思维》 约翰·杜威
+source_edition: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
 source_chapter: 第六章「完整思维行为的分析」；第五节「五步可复用流程」；第三节F6完整思维框架；第七节常见误用纠偏
 tags: [inquiry-loop, five-phases, reflective-thinking, problem-solving, anti-linearization]
 related_skills: [cangjie-m139-perplexity-first, cangjie-m139-hypothesis-deduction, cangjie-m139-suspended-judgment]
