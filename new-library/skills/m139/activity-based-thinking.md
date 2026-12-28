@@ -42,3 +42,5 @@ source_chapters:
 - concrete-abstract-transition
 - empirical-scientific-thinking
 - school-conditions-for-thinking
+- cangjie-m140-thinking-in-education
+- cangjie-m140-experience-and-thinking
