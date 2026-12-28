@@ -1,0 +1,91 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 760,
+    "end": 766,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m165-labeling-audit",
+      "related_skills": [
+        "cangjie-m165-selective-tradition-lens",
+        "cangjie-m165-hidden-curriculum-decode",
+        "cangjie-m165-curriculum-genealogy",
+        "cangjie-m165-steelman-counterexample"
+      ],
+      "blob_sha": "14082b112cf3f8759207bbad322e1ce4e5dcc1e6"
+    },
+    {
+      "id": "cangjie-m165-selective-tradition-lens",
+      "related_skills": [
+        "cangjie-m165-curriculum-genealogy",
+        "cangjie-m165-labeling-audit",
+        "cangjie-m165-hidden-curriculum-decode",
+        "cangjie-m165-technization-critique"
+      ],
+      "blob_sha": "db7a51e6145e819978c720d70a4bea8288ce8ac0"
+    },
+    {
+      "id": "cangjie-m165-steelman-counterexample",
+      "related_skills": [
+        "cangjie-m165-selective-tradition-lens",
+        "cangjie-m165-technization-critique",
+        "cangjie-m165-crack-resistance",
+        "cangjie-m165-labeling-audit"
+      ],
+      "blob_sha": "e90b5d43e8fcb38389e98db01d79e2d95f36a5a3"
+    },
+    {
+      "id": "cangjie-m165-technization-critique",
+      "related_skills": [
+        "cangjie-m165-selective-tradition-lens",
+        "cangjie-m165-curriculum-genealogy",
+        "cangjie-m165-crack-resistance",
+        "cangjie-m165-steelman-counterexample"
+      ],
+      "blob_sha": "60a87a01c11c2a57abb06c56a6eed3da39612bbb"
+    },
+    {
+      "id": "cangjie-m166-five-dimension-system",
+      "related_skills": [
+        "cangjie-m166-nine-step-loop",
+        "cangjie-m166-knowledge-base-checkup",
+        "cangjie-m166-teacher-first-self-check",
+        "cangjie-m166-thinking-classroom-three"
+      ],
+      "blob_sha": "0ca88a37368030ddd9a70f71f31f287670ae7a48"
+    },
+    {
+      "id": "cangjie-m166-knowledge-base-checkup",
+      "related_skills": [
+        "cangjie-m166-nine-step-loop",
+        "cangjie-m166-thinking-ignition-point",
+        "cangjie-m166-question-reframing",
+        "cangjie-m166-five-dimension-system"
+      ],
+      "blob_sha": "7832f0ecf105a12519bb3d3ffa948facad5549d6"
+    },
+    {
+      "id": "cangjie-m166-nine-step-loop",
+      "related_skills": [
+        "cangjie-m166-knowledge-base-checkup",
+        "cangjie-m166-thinking-ignition-point",
+        "cangjie-m166-question-reframing",
+        "cangjie-m166-five-dimension-system",
+        "cangjie-m87-nine-step-loop",
+        "cangjie-m103-nine-step-loop"
+      ],
+      "blob_sha": "6668d04160eddc4d0c3e95d21f79eba5edbff429"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
