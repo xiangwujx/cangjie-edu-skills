@@ -6,7 +6,7 @@ source_book: 《生活即教育》（陶行知教育思想选编本，非陶行�
 source_edition: Primary texts: 《小先生》，《生活教育》1934年第1卷第1期（1934-02-16），第3页；《小先生与民众教育》，《生活教育》1934年第1卷第20期（1934-12-01），第630—633页；《以教人者教己》，《乡教丛刊》1928年第2卷第3期（1928-02-12）。2021年长江文艺出版社《生活即教育》为选编本。
 source_chapter: 《小先生》（1934年《生活教育》第1卷第1期，第3页）；《小先生与民众教育》（1934年第1卷第20期，第630—633页）；《以教人者教己》（1928年《乡教丛刊》第2卷第3期）。
 tags: [peer-teaching, learning-by-teaching, knowledge-sharing, scalability, community]
-related_skills: [cangjie-m169-learning-by-doing, cangjie-m169-society-as-school, cangjie-m169-good-life-standard]
+related_skills: [cangjie-m169-learning-by-doing, cangjie-m169-society-as-school, cangjie-m169-good-life-standard, cangjie-m140-experience-loop]
 ---
 
 # 小先生制：即知即传，教是最好的学

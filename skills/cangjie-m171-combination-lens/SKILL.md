@@ -6,7 +6,7 @@ source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*�
 source_edition: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983, 440 pp., ISBN 9780465025084; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107 (catalogued as 440 or 496 pp.); 20th-anniversary ed., Basic Books, 2004, 440 pp. The 2013 Chinese translation 《智能的结构》 (沈致隆译, 浙江人民出版社, ISBN 9787213056154) is based on the 20th-anniversary text and includes the 20th-anniversary introduction plus the 1993 introduction as an appendix; page counts vary by catalogue (470/492). The 2011 third English edition is a separate 30th-anniversary edition, 528 pp., ISBN 9780465024339. Cross-book sources: *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111; *The Unschooled Mind*, Basic Books, 1991, ISBN 9780465088959; *Multiple Intelligences: The Theory in Practice. A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222 (Gardner and Project Zero colleagues).
 source_chapter: 1993年《Frames of Mind》十周年版引言中关于智能组合差异的段落（中文译本附录1相关段落）；组合画像工具为本Skill迁移。
 tags: [individual-differences, profile, strengths, configuration, self-awareness, talent]
-related_skills: [cangjie-m171-multi-channel-design, cangjie-m171-eight-criteria-gate, cangjie-m171-cultural-activation, cangjie-m171-evidence-convergence]
+related_skills: [cangjie-m171-multi-channel-design, cangjie-m171-eight-criteria-gate, cangjie-m171-cultural-activation, cangjie-m171-evidence-convergence, cangjie-m173-three-domains-audit]
 ---
 
 # 组合差异透镜：用配比而非单维高低看人
