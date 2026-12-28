@@ -12,6 +12,9 @@ related_skills:
   - cangjie-m130-gowin-vee-knowledge-production
   - cangjie-m130-vee-based-evaluation
   - cangjie-m130-interview-as-conceptual-assessment
+  - cangjie-m104-learning-evidence-inference-audit
+  - cangjie-m126-claim-evidence-boundary-audit
+  - cangjie-m135-meta-analysis-evidence-appraisal
 ---
 
 # 教育研究知识主张审计
