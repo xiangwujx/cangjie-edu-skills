@@ -4,7 +4,7 @@ description: |
   当你在纠结"教实用技能还是教抽象规则""学校格式和真实实践二选一"、想让学习者既能解题又能实战时使用。语言信号：「学这个有用吗」「考试和实操哪个重要」「要不要教正规做法」「两种教法选哪个」。适用于数学教育、技能培训、课程设计中的格式与实践平衡；不适用于两种格式已明确互补且都已覆盖的场景。英文触发：dual-scenario training / street math vs school math / complementary practices / situated + abstract / authentic task design.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第2章“Missionaries and Cannibals (Indoors)”（pp.21–48）与第3章“Life after School”（pp.49–75）讨论实验任务、学校课程和日常活动；第5—6章（pp.97–144）分析超市算术、Weight Watchers和金钱管理。双场景训练方案为本Skill迁移。
+source_chapter: 第2章“Missionaries and Cannibals (Indoors)”（pp.23–44；https://doi.org/10.1017/CBO9780511609268.003）与第3章“Life after School”（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）讨论实验任务、学校课程和日常活动；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）与第6章（pp.124–144；https://doi.org/10.1017/CBO9780511609268.007）分析超市算术、Weight Watchers和金钱管理。双场景训练方案为本Skill迁移。
 tags: [dual-scenario, street-math, complementary, curriculum, practice]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-transfer-cooling, cangjie-m162-participation-map]
 ---
