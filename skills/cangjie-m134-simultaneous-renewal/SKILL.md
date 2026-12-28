@@ -5,7 +5,7 @@ description: |
 source_book: 《一个称作学校的地方》 约翰·古德莱德
 source_chapter: 前景篇「同时更新与民主学校愿景」；第3节F6更新框架；第5节真问题三；第7节四路批判；第8节模型5同时更新
 tags: [simultaneous-renewal, systemic-change, reform, partnership, implementation]
-related_skills: [cangjie-m134-reform-root-audit, cangjie-m134-sameness-alert, cangjie-m134-goal-focus-audit]
+related_skills: [cangjie-m134-reform-root-audit, cangjie-m134-sameness-alert, cangjie-m134-goal-focus-audit, cangjie-m68-transformative-intellectual, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership, cangjie-m72-collegial-fact-culture, cangjie-m142-school-community]
 ---
 
 # 同时更新：单点改革无效，系统必须共振
