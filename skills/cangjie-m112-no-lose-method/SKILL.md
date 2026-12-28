@@ -3,7 +3,8 @@ name: cangjie-m112-no-lose-method
 description: |
   当双方需求正面冲突、你不想用权力压制（我赢）也不想一味妥协（你赢），想让双方需求都被满足、共创出都能接受的方案时使用。语言信号：「要么听我的要么听你的」「我不想赢了他」「怎么找个都满意的办法」。适用于亲子冲突、夫妻分歧、跨部门资源冲突；不适用于安全/法律/健康的紧急底线情境，也不适用于纯价值观分歧。英文触发：no-lose conflict resolution / method III / win-win / joint problem solving / collaborative solution.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 四.2核心概念精释◆无输家冲突解决；一.2立论四；二.4现实价值案例；六 第六至八步；三 第七/八环
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 四.2核心概念精释◆无输家冲突解决；一.2立论四；二.4现实价值案例；六 第六至八步；三 第七/八环（其中一.2/二.2/二.4/三/四.1/四.2/六/七.1/八.4等为解析文件内部锚点，非原著正式章节）
 tags: [no-lose, win-win, conflict-resolution, collaboration, method-iii]
 related_skills: [cangjie-m112-values-vs-needs, cangjie-m112-behavior-window, cangjie-m112-i-message, cangjie-m112-shifting-gears]
 ---
