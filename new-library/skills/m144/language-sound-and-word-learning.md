@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters VII and related reading discussions reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-language-sound-and-word-learning
 description: Connect sound awareness, object naming, vocabulary, and reading so that words carry understood meanings.
 source_chapters:
   - "Letters VII–IX"
-
+---
 # 语言声音、名称与阅读学习
 ## R — Role
 把语音、对象名称、词汇理解和识字阅读连接起来，避免儿童只记字形而不理解语言。
