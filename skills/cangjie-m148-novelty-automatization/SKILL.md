@@ -5,7 +5,7 @@ description: |
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 原著锚点：第3章「Experience and Intelligence」；第10章相关讨论。解析材料锚点：第三节新异—自动化连续体模型及迁移示例。
 tags: [novelty, automatization, scaffolding, expertise, instruction]
-related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-demo, cangjie-m148-competing-models, cangjie-m148-three-strategies]
+related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-demo, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m138-scaffolding-fading]
 ---
 
 # 新异—自动化连续体：初遇与熟练阶段分别检验不同能力

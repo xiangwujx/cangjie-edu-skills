@@ -6,7 +6,7 @@ source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
 source_edition: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*, John Wiley & Sons, New York, 1949 first edition, approximately 335 pages. Primary text: Max Planck Institute repository scan of the 1949 edition. Source coverage limit: title page, preface, complete table of contents and readable body through approximately printed p.174 (Chapter 8 opening) were read; Chapter 8 later pages and Chapters 9–11 are not fully available in the extracted scan. This is a theoretical neuropsychological work; its hypotheses must not be represented as established modern neuroscience.
 source_chapter:原著正式锚点：Chapter 4 “The First Stage of Perception: Growth of the Assembly”（p.60），涉及反响活动与结构变化。旧解析文件的2.2、3.1、6.1等为内部锚点；“双痕迹”可作解释性简称，不等于现代短时/长时记忆完整机制。
 tags: [memory, consolidation, dual-trace, sleep, reverberation]
-related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit]
+related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit, cangjie-m153-sleep-consolidation]
 ---
 
 # 双痕迹记忆：短时靠回路反荡，长时靠结构改变

@@ -5,7 +5,7 @@ description: |
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 原著锚点：第4章「Components of Intelligence」；第5—8章流体与晶体能力相关实验。解析材料锚点：第三节「三层成分」模型及迁移示例。
 tags: [components, metacomponents, diagnosis, task-analysis, learning]
-related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe, cangjie-m148-novelty-automatization, cangjie-m148-tacit-knowledge-demo]
+related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe, cangjie-m148-novelty-automatization, cangjie-m148-tacit-knowledge-demo, cangjie-m149-task-analysis]
 ---
 
 # 三层成分诊断：把"不行"定位到定问题、做步骤还是学新知
