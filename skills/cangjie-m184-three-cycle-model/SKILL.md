@@ -6,7 +6,7 @@ source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Pers
 source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
 source_chapter: Zimmerman, B. J. (2000). “Attaining Self-Regulation: A Social Cognitive Perspective.” In *Handbook of Self-Regulation*, pp.13–39；并参照本书第二版第1章对社会认知模型的介绍。三循环模型不能笼统归为本书两位编者共同提出。
 tags: [three-cycle, srl, process-diagnosis, forethought, reflection]
-related_skills: [cangjie-m184-how-shift-diagnosis, cangjie-m184-self-efficacy-switch, cangjie-m184-attribution-retrain, cangjie-m184-volition-control, cangjie-m185-handbook-five-steps]
+related_skills: [cangjie-m184-how-shift-diagnosis, cangjie-m184-self-efficacy-switch, cangjie-m184-attribution-retrain, cangjie-m184-volition-control, cangjie-m185-handbook-five-steps, cangjie-m136-metacognition-loop, cangjie-m154-self-regulated-handover, cangjie-m185-regulation-ecology-map]
 ---
 
 # 三循环模型：把"结果"翻译回可干预的过程
