@@ -3,7 +3,8 @@ name: cangjie-m92-decision-boundary
 description: |
   当你想"放手"却不确定哪些事该交给孩子决定、哪些必须守住，需要画一张决定权清单时使用。语言信号：「哪些能让他自己定」「放手到什么程度」「该管到哪一步」「他还没准备好」。适用于划分亲子决定权、团队授权边界、自我可控事务筛选；不适用于安全/法律/不可逆后果的事务（必须成人守门）。英文触发：decision boundary / what to hand over / authority scope / ready or not.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_chapter: 第3章（"这事听你的"·排除未准备选项）；2.3「模型二·转换三步」；2.4「五步流程·第三步划定决定权边界」；2.6「论点四」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第3章（"这事听你的"·排除未准备选项）；2.3「模型二·转换三步」；2.4「五步流程·第三步划定决定权边界」；2.6「论点四」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [decision-boundary, authority, authorization, readiness, reversibility]
 related_skills: [cangjie-m92-consultant-parent, cangjie-m92-stress-control-lens, cangjie-m92-nuts-stressors, cangjie-m92-intrinsic-motivation-three]
 ---
