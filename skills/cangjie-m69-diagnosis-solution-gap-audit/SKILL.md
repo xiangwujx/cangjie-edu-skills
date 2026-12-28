@@ -3,6 +3,7 @@ name: cangjie-m69-diagnosis-solution-gap-audit
 description: |
   当你面对一个"批判很痛快但方案很单薄"的主张（本书、报告、政策建议），想审计它是否诊断强、替代弱、把过渡成本甩给最弱者时使用。语言信号：「说得挺对但怎么落地」「批判有余建设不足」「谁承担代价」「先破还是先立」。适用于书评/方案评审、政策评估、改革路线设计、任何乌托邦式提案的把关；不适用于纯粹的概念批判欣赏或只需执行既定方案的场合。英文触发：diagnosis-solution gap / critique vs blueprint / transition cost / utopia audit / gradual reform.
 source_book: 《去学校化社会》 伊万·伊利奇
+source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第四节「解析本书方法论」表4-3「三处弱点与纠偏」；第五节「框架与论证审计」；第七节「理性批判」；第十节表10-1「四问模板」（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [critique-audit, feasibility, transition-cost, utopia, evaluation]
 related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
