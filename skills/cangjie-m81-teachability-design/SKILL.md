@@ -3,8 +3,8 @@ name: cangjie-m81-teachability-design
 description: |
   当你觉得"注意力、记忆力、意志力这些东西没法教，只能靠天赋或悟性"却需要把它们纳入教学设计时使用。语言信号：「这没法教」「只能靠他自己悟」「注意力是天生的」。适用于课程设计、学习能力训练、自我提升计划、培训项目拆解；不适用于已确认不可教或需要临床干预的场合。英文触发：teachability of mental processes / train attention / teach memory / design for volition.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
-source_chapter: 2.2「核心立论的完整表述」第4条；3.1「心理过程可教模型」；5.1「可教性框架」；6.1「费曼式7条」第3条；6.2「核心概念谱系·心理过程可教」；6.3 金句5（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
+source_edition: Primary source: Л. С. Выготский, *Педагогическая психология: Краткий курс*, 1926 first Russian edition, Работник просвещения, Москва, 348 pages. Formal English translation: *Educational Psychology*, translated by Robert Silverman, with an introduction by V. V. Davydov, St. Lucie Press, 1992/1997 edition, 416 pages; later 2020 electronic distribution is not a new Russian original edition. Source coverage limit: Russian first-edition bibliographic record and 19-chapter structure verified; continuous authorial Russian text was not obtained/read. The English archive currently exposes only Chapters 12–13, insufficient to claim full-text coverage. Do not import later 1930s cultural-historical theory or 1934 *Thinking and Speech* concepts into the 1926 book.
+source_chapter:中文解析文件内部锚点： 2.2「核心立论的完整表述」第4条；3.1「心理过程可教模型」；5.1「可教性框架」；6.1「费曼式7条」第3条；6.2「核心概念谱系·心理过程可教」；6.3 金句5（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）；这些节次、模型、框架、论点和步骤均非1926年原著正式章节号。原著正式结构为19章，但当前未取得足够连续正文，故不为本Skill指定未经核验的原著章号。
 tags: [teachability, attention, memory, volition, curriculum]
 related_skills: [cangjie-m81-instruction-leads-development, cangjie-m81-stimulus-history-diagnosis, cangjie-m81-five-step-translation-loop, cangjie-m81-foreign-theory-critique]
 ---
