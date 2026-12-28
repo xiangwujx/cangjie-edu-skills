@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
----
+claim_status: [original_explicit, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-school-community-moral-formation
 description: Organise school life as a real social institution where learners practise responsibility across multiple social relations.
 source_chapters:
   - "Chapter II, The Moral Training Given by the School Community"
-
+---
 # 学校共同体与品格养成
 ## R — Role
 审查学校是否通过真实共同生活培养学生的社会责任、合作、领导和自我管理。
