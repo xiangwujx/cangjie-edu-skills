@@ -3,7 +3,8 @@ name: cangjie-m59-problem-centered
 description: |
   当你要设计一节课、一门课或一次培训，想避免"知识点排队"、让学生面对真实完整任务时使用。语言信号：「先讲哪个知识点」「知识点怎么串起来」「学生学完不会用」「这节课要交出什么」。适用于备课、课程重排、企业培训、微课改造；不适用于只需记住年代名称的纯陈述性内容，也不适用于教师完全没有任务设计权的统一课堂。英文触发：problem-centered instruction / whole task / authentic task / backward design / performance task.
 source_book: 《首要教学原理》 M. 戴维·梅里尔
-source_chapter: 原理部分「问题中心」；第二节「一、全书核心立论的完整表述」其一；第三节「一、五个可迁移的模型·模型一完整任务」与「三、五组具体迁移·迁移一改一节课、迁移二改一门课」；表3-1、表6-2
+source_edition: M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, first edition, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6. Target-book text coverage is partial: Chapter 1 public excerpt is complete; Chapter 2 is represented only by discontinuous fragments at printed pp.39 and 50; continuous text for Chapters 2–22 is unavailable. Other-year Merrill publications are supplementary cross-checks, not evidence of coverage of the 2012 book.
+source_chapter: 原著理论主题锚点：首要教学原理中的“问题中心”（problem-centered）。本字段所列“原理部分”、第二至第三节及表号均为解析文件内部锚点，不是2012年原著正式章节编号。
 tags: [problem-centered, whole-task, instructional-design, task-design, transfer]
 related_skills: [cangjie-m59-ripple-design, cangjie-m59-five-question-audit, cangjie-m59-activation-interface, cangjie-m59-integration-transfer]
 ---
