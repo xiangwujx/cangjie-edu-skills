@@ -15,6 +15,8 @@ related_skills:
   - cangjie-m132-representation-concept-development
   - cangjie-m132-memory-metamemory-development
   - cangjie-m132-developmental-constraints-analysis
+  - cangjie-m109-problem-solving-training
+  - cangjie-m138-goal-free-problem-design
 ---
 
 # 推理与问题解决发展
