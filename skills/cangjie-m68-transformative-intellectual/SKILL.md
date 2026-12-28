@@ -113,6 +113,7 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 - composes-with: `cangjie-m68-resistance-reading`（据此重设对学生行为的判断）
 - composes-with: `cangjie-m68-educated-hope`（双语言框架中的可能性一端）
 
+- contrasts-with: `cangjie-m66-transformative-intellectual`（M68聚焦制度性去技能化与专业判断空间；M66聚焦教师作为公共知识分子的身份和实践定位）
 ## 审计信息
 
 - **三重验证**：V1 ✓（三.3论点2/5、概念表、四.1模型M3、五.3表6 S4、《教师作为知识分子》）／V2 ✓（可外推到培训者、执行岗位的角色反思）／V3 ✓（"教师是知识分子而非技师""去技能化"为反直觉判断）
