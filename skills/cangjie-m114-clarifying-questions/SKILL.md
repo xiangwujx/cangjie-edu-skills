@@ -3,7 +3,8 @@ name: cangjie-m114-clarifying-questions
 description: |
   当你不想替对方下结论、又想让对话往前走，需要不评判地追问帮对方把想法想清楚时使用。语言信号：「不评判怎么问」「怎么让他说清楚」「追问技巧」「处理迷思/抱怨」。适用于调解、亲子沟通、辅导、群众工作、自我盘问；不适用于对方情绪激动或防御状态，也不适用于涉及底线法纪必须裁决的场合。英文触发：clarifying response / clarifying questions / values clarification / nonjudgmental questioning / active listening.
 source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §3.3 核心论点4；§4.1 模型三·四类澄清追问（对话技术）；§5.3 五步流程·单点追问
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: §3.3 核心论点4；§4.1 模型三·四类澄清追问（对话技术）；§5.3 五步流程·单点追问（解析文件内部锚点，非原著正式章节）
 tags: [clarifying-questions, dialogue, nonjudgmental, facilitation, communication]
 related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-clarifier-boundary, cangjie-m114-value-confusion-symptoms]
 ---
