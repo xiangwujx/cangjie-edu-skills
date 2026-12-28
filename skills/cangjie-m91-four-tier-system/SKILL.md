@@ -3,7 +3,8 @@ name: cangjie-m91-four-tier-system
 description: |
   当你为不同年龄/水平的学习者分层设计课程或路径，想确定"哪个阶段教什么、如何衔接"时使用。语言信号：「不同年龄段怎么分」「先学什么后学什么」「分层教学怎么做」「启蒙到进阶的路径」。适用于学制设计、分龄课程开发、培训分层、自学阶段规划；不适用于成人短期速成或无需分层的单一任务。英文触发：four-tier system / age-graded curriculum / staged pathway / developmental levels.
 source_book: 《大教学论》 夸美纽斯
-source_chapter: 学制章「四级学制：母育—国语—拉丁—大学」；第2章「四级学校」；第二十九至三十一章；第8章「模型1 学段迭代」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
+source_chapter: 学制章「四级学制：母育—国语—拉丁—大学」；第2章「四级学校」；第二十九至三十一章；第8章「模型1 学段迭代」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [staged-pathway, age-graded, levels, articulation, scaffolding]
 related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-class-teaching-system, cangjie-m91-imitate-nature, cangjie-m91-intuition-first]
 ---
