@@ -4,7 +4,7 @@ description: |
   当你面对一份教材、课程表、书单或大纲，想追问它"选了谁、排除了谁、凭什么把某些知识当作基础/正统"时使用。语言信号：「为什么只讲这些」「谁被排除在外」「凭什么叫主科/基础」「这份书单怎么这么理所当然」。适用于课程审议、教材评审、书单与读本编写、研学设计；不适用于纯技术性的难度排序或事实无误性校验，也不把"选择"读成"知识都是假的"。英文触发：selective tradition / legitimate knowledge / whose knowledge / curriculum audit。
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
-source_chapter: 第1章“Analyzing Hegemony”与第4章“History and Social Control”。“选择性传统”概念须同时参照Raymond Williams的理论来源；本Skill的在场/缺席四问为操作化。
+source_chapter: 第1章“On Analyzing Hegemony”（1990年第二版，pp. 1–25）与第4章“Curricular History and Social Control”（pp. 61–81）。“选择性传统”概念须同时参照Raymond Williams的理论来源；本Skill的在场/缺席四问为操作化。
 tags: [selective-tradition, legitimate-knowledge, curriculum-audit, absence, power]
 related_skills: [cangjie-m165-curriculum-genealogy, cangjie-m165-labeling-audit, cangjie-m165-hidden-curriculum-decode, cangjie-m165-technization-critique]
 ---
@@ -23,7 +23,7 @@ related_skills: [cangjie-m165-curriculum-genealogy, cangjie-m165-labeling-audit,
 
 “选择性传统”（selective tradition）概念与Raymond Williams的文化理论相关；Apple在课程与知识选择分析中加以运用和发展。它提示课程从文化资源中选择、组织并赋予部分知识以合法地位，但不能把每项选择都直接判定为压迫。它的操作核心是"在场／缺席"两栏：逐条填出现出了什么、本可出现却没有出现什么。
 
-它对抗的是"这教材编得不好"式的抱怨。阿普尔认为，凡不能落到"谁缺席、凭什么重要、隐性教什么、谁在命名"这四项之一的分析，都只是抱怨而非审查。配套的四问是：谁的知识？凭什么算知识？怎么教才算正规？谁从中受益？四问的共同作用，是把"课程好不好"的评价，改成"课程在宣告什么"的审查。
+它对抗的是"这教材编得不好"式的笼统抱怨。本Skill用"谁缺席、凭什么重要、隐性教什么、谁在命名"四问组织审查；这是一套操作清单，不意味着所有有效课程分析都必须归入这四类。配套的四问是：谁的知识？凭什么算知识？怎么教才算正规？谁从中受益？四问的共同作用，是把"课程好不好"的评价，改成"课程在宣告什么"的审查。
 
 关键边界：揭穿"中立"不等于否认"客观"。数学的 2+2=4 不因阶级而变；指出"哪些数学被选进课程、以什么顺序教"是政治，不等于说数学本身是意识形态。这一透镜可迁移到书单、大纲、读本、研学设计等任何"选与排"的场景。
 
@@ -74,8 +74,8 @@ related_skills: [cangjie-m165-curriculum-genealogy, cangjie-m165-labeling-audit,
 
 1. **锁定文本**：确定要审的具体对象（目录、大纲、书单、考纲、委员会报告）。
    - 完成标准：审查对象是可逐条列举的书面材料，而非印象。
-2. **列在场／缺席两栏**：逐条填入"出现了什么"与"本可出现却没有出现什么"。
-   - 完成标准：两栏均非空，缺席项具体到人群或主题。
+2. **列在场／缺席两栏**：记录实际出现的知识，以及在本次课程范围内有理由期待却未出现的知识或经验。
+   - 完成标准：每个缺席项说明其与目标、学科范围或受影响群体的相关性；不为填满表格而制造缺席。
 3. **追问合法化理由**：对每个"重要/基础"项问"理由是什么？学科的、经济的，还是行政的？"
    - 完成标准：至少一项的理由被写明并可被质疑。
    - 判停条件：若理由可由学科逻辑充分解释，则不判为霸权（第三节边界一）。
