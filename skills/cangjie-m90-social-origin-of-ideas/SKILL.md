@@ -3,8 +3,8 @@ name: cangjie-m90-social-origin-of-ideas
 description: |
   当一种教育理念/改革口号流行起来，你想追问"这个观念是谁的社会需要的反映、为什么是现在"时使用。语言信号：「这理念凭什么现在火」「谁需要这种改革」「这种教育观从哪来的」「为什么大家都这么说」。适用于教改评估、教育观念史梳理、意识形态分析、辨析流行教育口号；不适用于纯技术性教学问题或观念与社会确实无关的情形。英文触发：social origin of ideas / sociology of educational ideas / who needs this reform / ideas reflect social needs.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节「总纲与学术坐标」核心立论⑧；第8节「认知迁移体系」模型2 思想的社会起源；第8节实操方法论② 教改评估（解析文件内部锚点，非原著正式章节）
+source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
+source_chapter:原著主题锚点：两部分26讲中关于教育思想、课程和制度随历史社会条件演变的分析；不是“教育思想是社会的镜子”这一简单定律。旧解析文件第2/8节、模型2及教改评估流程为内部锚点和分析者操作化。
 tags: [sociology-of-ideas, reform-audit, social-needs, genealogy, critique]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-five-step-genealogy, cangjie-m90-teleology-four-critiques, cangjie-m90-school-as-social-organ]
 ---
