@@ -3,7 +3,7 @@ name: cangjie-m182-clown-hat-detector
 description: |
   当你走进一所学校、一场培训或一个会议，感觉"大家都在演"，却说不清哪里不对；或想检查自己的课堂是否已变成取悦评判的表演时使用。语言信号：「都在演」「动作整齐得吓人」「只为了展示给上面看」「答案都在讨好评委」。适用于课堂异化诊断、组织仪式化检查、表演式教育识别；不适用于必要的集体仪式、庆典与安全演练。英文触发：clown hat / ritualized performance / teaching to the audience / schooling as spectacle.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 全书关于学校教育形式化、仪式化与筛选功能的批判，尤其“学校教育的本来面目是一顶小丑帽”相关篇章。三征象检测仪为本Skill操作化，不是作者正式量表。
 tags: [clown-hat, alienation, performance, diagnosis, schooling-critique]
 related_skills: [cangjie-m182-two-tasks-audit, cangjie-m182-public-discourse-gate, cangjie-m182-three-interests-check]
