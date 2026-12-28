@@ -3,7 +3,8 @@ name: cangjie-m85-just-community
 description: |
   当你发现"道理都懂，行为不变"——课堂讲透了、制度却没变，或想用制度而非说教来塑造一个群体的道德氛围时使用。语言信号：「懂道理做不到」「氛围怎么建」「光说教没用」「制度即教育」。适用于班级自治、团队治理、组织文化建设、学校民主管理；不适用于规模过大、权力结构不愿真实分享的场合（会沦为假民主）。英文触发：just community / democratic governance / moral atmosphere / hidden curriculum / rules as curriculum.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第4章「公正团体篇：道德氛围与民主治校」；第3章「F6 氛围框架」；第8章「模型3 公正团体、模型4 道德氛围」；第6章「核心论点4」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 第4章「公正团体篇：道德氛围与民主治校」；第3章「F6 氛围框架」；第8章「模型3 公正团体、模型4 道德氛围」；第6章「核心论点4」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
 tags: [just-community, moral-atmosphere, democratic-governance, hidden-curriculum, institution]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
