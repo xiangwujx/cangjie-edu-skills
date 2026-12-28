@@ -121,7 +121,6 @@ related_skills: [cangjie-m155-community-of-practice, cangjie-m155-participation-
 - part-of: `cangjie-m155-apprenticeship-five-steps`（五步法的核心机制）
 - contrasts-with: `cangjie-m155-situated-learning-lens`（透镜诊断知识是否可迁移）
 
-- contrasts-with: `cangjie-m155-situated-learning-lens`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1 部分核对。已核对剑桥大学出版社1991年原著书目信息、正式目录、各章标题与页码，并据此修正章节归属；可访问的出版社章节摘要可辅助核对核心概念。尚未取得可逐页复核的完整原著正文/LY.md，因此不把未逐页核验的具体论断、案例细节或中文译文措辞标为原文直引。V2 未独立测试（尚无真实共同体观察、参与轨迹记录与干预结果）；V3 未系统检验（尚未完成反例、权力关系、排斥机制与边缘位置失效条件测试）。
