@@ -42,3 +42,5 @@ source_chapters:
 - communication-and-shared-experience
 - embryonic-society-design
 - democratic-education-audit
+- how-people-learn-four-perspective-learning-environment-design
+- cangjie-m145-school-practice-culture-alignment
