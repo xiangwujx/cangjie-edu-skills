@@ -15,6 +15,8 @@ related_skills:
   - cangjie-m125-writing-reading-development-sequence
   - cangjie-m144-language-sound-and-word-learning
   - cangjie-m121-hundred-languages-expression
+  - cangjie-m126-narrative-imagination-judgment
+  - vygotsky-aesthetic-experience-education
 ---
 
 # 阅读作为创造性经验
