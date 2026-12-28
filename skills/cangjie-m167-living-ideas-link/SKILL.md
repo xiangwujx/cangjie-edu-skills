@@ -9,7 +9,7 @@ tags: [living-ideas, active-wisdom, internalization, experience, transfer]
 related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stages, cangjie-m167-interdisciplinary-integration, cangjie-m167-style-audit]
 ---
 
-# 活观念三重联结：让知识接入"生命之流"
+# 活观念联结：让知识接入“生命之流”
 
 ## R — 原著依据 (Reading)
 
@@ -68,7 +68,7 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stage
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m167-inert-ideas-audit` 的区别：审计是诊断"知识是否已死"，本 skill 是治疗"让知识活过来"的三重联结动作。
+- 与 `cangjie-m167-inert-ideas-audit` 的区别：审计是诊断观念是否缺少运用、检验和新组合；本Skill设计相应的激活任务。
 - 与 `cangjie-m167-interdisciplinary-integration` 的区别：学科整合建立学科与学科、与生活的联结，本Skill则检查具体观念是否进入经验、应用、检验或新的思想组合。
 - 与 `cangjie-m167-rhythm-three-stages` 的区别：三阶段安排学习的时间节律，本 skill 处理单个知识点的落地深度。
 
