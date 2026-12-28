@@ -3,7 +3,8 @@ name: cangjie-m102-classification-audit
 description: |
   当你想诊断一个组织或课程里"知识边界"是强是弱——是部门墙林立还是项目制融合，以及评估弱边界的整合成本时使用。语言信号：「部门墙太厚」「该分工还是打通」「学科该分还是合」「边界是墙还是地图」。适用于组织结构诊断、课程分科设计、跨学科整合评估；不适用于只需执行既定分工或边界无关的纯技术任务。英文触发：classification / knowledge boundaries / departmental silos / integration / strong-weak classification.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_chapter: 分类与框限篇（第三、四卷传统）；F2语法框架①；第4章关键核心概念「分类」；第8章模型2分类审计；第5章五步流程第2步
+source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 分类与框限篇（第三、四卷传统）；F2语法框架①；第4章关键核心概念「分类」；第8章模型2分类审计；第5章五步流程第2步（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
 tags: [classification, knowledge-boundaries, silos, integration, curriculum-structure]
 related_skills: [cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-code-switching-awareness, cangjie-m102-device-three-rules]
 ---
