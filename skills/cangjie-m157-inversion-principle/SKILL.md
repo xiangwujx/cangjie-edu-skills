@@ -1,7 +1,7 @@
 ---
 name: cangjie-m157-inversion-principle
 description: |
-  当你想让学习者真正理解而非被动接受、想把"讲给他听"改成"让他把规则写/讲出来"，或要判断一项活动里到底谁在主导思维时使用。语言信号：「让他自己讲清楚」「讲出来才算懂」「到底是孩子在学还是在被教」。适用于编程启蒙、费曼式输出、培养可迁移理解、审视人机/师生权力方向；不适用于纯记忆背诵或以最小成本传递固定信息的场景。英文触发：child teaches computer / inversion / externalize thinking / programming as thinking.
+  当你要把学习者的想法外化为可执行的程序、规则、模型或可检验作品，并判断活动是否由学习者主动建构时使用。语言信号：「让孩子自己编程」「把想法写成机器能执行的规则」「不要只照抄步骤」「孩子究竟在控制计算机还是被计算机操练」。适用于编程启蒙、可执行模型建构及人机/师生学习主体性分析；口头复述或费曼式讲解可作辅助，但不等同于Papert的编程倒转命题。英文触发：child programs the computer / externalize thinking / executable model / programming as thinking.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
 source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 导论「Computers for Children」（1993年第二版p.3）；第1章「Computers and Computer Cultures」（p.19）；第4章「Languages for Computers and for People」（p.95）。“让孩子教计算机”是原著核心主张的转述；本Skill的输出/诊断流程为操作化。
@@ -57,7 +57,7 @@ Papert的建造主义（constructionism）受到Piaget建构主义（constructiv
 
 1. 想让学习者从"听懂"升级为"能讲清、能做出来"。
 2. 设计编程/STEAM 课程，想确保是孩子在创造而非照抄步骤。
-3. 用费曼法、输出式学习，让理解外化成可检验的对象。
+3. 把想法写成程序、规则或可运行模型，使其外化并接受检验；口头讲解只是相邻方法，不自动等同于编程建构。
 4. 判断一个人是否真懂——让他把规则写成可执行的东西。
 5. 审视 AI 时代的人机关系：谁在给谁下指令、谁的思维被外化。
 
