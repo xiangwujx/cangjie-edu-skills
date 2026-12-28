@@ -113,15 +113,13 @@ Lipman在后续著作中发展了批判性、创造性与关怀性思维的讨�
 
 ## 审计信息
 
-- **验收状态**：已修正理论来源，将三性思维归入*Thinking in Education*（1991/2003），并将*Philosophy in the Classroom*限定为课堂探究背景来源。三性体检表与轮转程序属于Skill操作化；V2课堂情境测试与V3实证检验尚未完成。
-- **理论底本**：Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003。批判性、创造性与关怀性思维的三维关系以此书为主要依据。
-- **课堂背景来源**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
-- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
-- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
-- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
-- **理论归属规则**：三性思维理论主要关联Lipman的*Thinking in Education*（1991/2003）；探究共同体、儿童哲学课程、教育小说与教师促进探究等为*Philosophy in the Classroom*的重要主题。回应链句式、九步闭环、三只小猪课堂流程和三性体检表均为蒸馏者建构，不得混写成作者原著程序。
-- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
-- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
-- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
-- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **验收状态**：V1版本、目录和七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表真实课堂效果或长期学习成效。
+- **主要底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*, 2nd ed., Temple University Press, 1980, catalog pagination 231 pp. (publisher listing 240 pp.), ISBN 9780877221838。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；1980年第二版修订扩展。中文译本：《教室里的哲学》，张爱琳、张爱维译，山西教育出版社，1997。
+- **结构锚点**：Part I“The Need for Educational Redesign”；Part II“Aims and Methods of Philosophy for Children”；Part III“Applying Thinking Skills to School Experience”。
+- **理论归属规则**：探究共同体、儿童哲学课程、哲学小说和教师促进探究属于本书主题；回应链句式、九步闭环和教师介入口诀是Skill工具。批判性、创造性、关怀性思维三分法来源于Lipman后续*Thinking in Education*（1991/2003），不得无标注归入1980年原著。
+- **事实核查**：IAPC成立于1974年，不是1969年；*Harry Stottlemeier's Discovery*（1974）是独立P4C课程小说，不是1980年理论书章节。
+- **跨库调用**：未找到可确认适用于P4C或儿童哲学小说的心理学库对应Skill；三性理论按M176后续书目关系衔接。
+- **核验限制**：完成版本、目录和关键概念来源核验，未逐页审计全书；课堂成效需独立实证。
+- **完整审计记录**：[M175原著来源与逻辑审计](../../audits/m175/SOURCE-AND-LOGIC-AUDIT.md)
 - **审计日期**：2026-12-28
