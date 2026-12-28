@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 522,
+    "end": 528,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m131-three-ring-behavior",
+      "related_skills": [
+        "cangjie-m131-enrichment-triad-funnel",
+        "cangjie-m131-flow-connection",
+        "cangjie-m131-defensibility-case",
+        "cangjie-m131-three-real-test"
+      ],
+      "blob_sha": "faa6363793e746b214db2edfa75a8518d8e8fcdd"
+    },
+    {
+      "id": "cangjie-m132-cognitive-diagnosis-loop",
+      "related_skills": [
+        "cangjie-m132-metacognition-os",
+        "cangjie-m132-indicator-audit",
+        "cangjie-m132-developmental-locator",
+        "cangjie-m132-paradigm-selector"
+      ],
+      "blob_sha": "3dc6ea1c21782a8331640561c4ae9ef29e024cf8"
+    },
+    {
+      "id": "cangjie-m132-constraints-three-factors",
+      "related_skills": [
+        "cangjie-m132-developmental-locator",
+        "cangjie-m132-paradigm-selector",
+        "cangjie-m132-cognitive-diagnosis-loop",
+        "cangjie-m132-theory-change-lens"
+      ],
+      "blob_sha": "c614607848430ad534e436ec41d385231885bf89"
+    },
+    {
+      "id": "cangjie-m132-developmental-locator",
+      "related_skills": [
+        "cangjie-m132-indicator-audit",
+        "cangjie-m132-constraints-three-factors",
+        "cangjie-m132-cognitive-diagnosis-loop",
+        "cangjie-m132-paradigm-selector"
+      ],
+      "blob_sha": "25a4252b7095d368216fc0d90b91b8d61fb25b35"
+    },
+    {
+      "id": "cangjie-m132-indicator-audit",
+      "related_skills": [
+        "cangjie-m132-cognitive-diagnosis-loop",
+        "cangjie-m132-developmental-locator",
+        "cangjie-m132-paradigm-selector",
+        "cangjie-m132-metacognition-os"
+      ],
+      "blob_sha": "b4247708a520a348a37de277668d311b861d9e73"
+    },
+    {
+      "id": "cangjie-m132-metacognition-os",
+      "related_skills": [
+        "cangjie-m132-cognitive-diagnosis-loop",
+        "cangjie-m132-indicator-audit",
+        "cangjie-m132-developmental-locator",
+        "cangjie-m132-theory-change-lens"
+      ],
+      "blob_sha": "ff86546226f2465e9ea26699ad810d29f2e1532c"
+    },
+    {
+      "id": "cangjie-m132-paradigm-selector",
+      "related_skills": [
+        "cangjie-m132-cognitive-diagnosis-loop",
+        "cangjie-m132-theory-change-lens",
+        "cangjie-m132-constraints-three-factors",
+        "cangjie-m132-developmental-locator"
+      ],
+      "blob_sha": "46a6b27ada831c3f0f6f15b2b314e99e7db812cd"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
