@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-thinking-teachability
 description: |
-  当面对"学生有知识无思维""不会推理不会提问"，或有人断言"我/孩子天生不擅长思考"、想为思维训练正名时使用。语言信号：「有知识没思维」「他天生不会想」「思维能不能教」「只是没训练过」。适用于课程定位、思维教育立项论证、家长沟通、自我成长信念重建；不适用于只需传授具体知识点的登记性教学，也不把它当成思维速成承诺。英文触发：teachability of thinking / thinking can be taught / thinking as mental muscle / philosophy as gymnastics for the mind.
+  当你要论证思维能力能否通过课程和实践得到培养，或把思维目标落实为教学活动与评价证据时使用。语言信号：「思维能不能教」「怎样把推理纳入课程」「会答题但不会论证」。适用于课程定位、思维教育设计和学习评价；不把所有认知困难归因于训练不足，也不承诺思维速成。英文触发：teachability of thinking / thinking skills in curriculum / philosophy for children.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part I“The Need for Educational Redesign”及Part III“Applying Thinking Skills to School Experience”；思维可教性为对全书教育主张的概括。
