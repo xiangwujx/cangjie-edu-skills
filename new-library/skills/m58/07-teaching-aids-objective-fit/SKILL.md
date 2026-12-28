@@ -2,6 +2,7 @@
 id: bruner-teaching-aids-fit
 book_id: m58
 title: 教学媒介与教育目标匹配
+related_skills: [cangjie-m100-technology-three-aspect-definition, merrill-multimedia-instructional-fit, how-people-learn-technology-supported-learning-design]
 author: Jerome S. Bruner
 source_title: The Process of Education
 source_year: 1960
