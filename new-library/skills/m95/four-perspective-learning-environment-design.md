@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m121-environment-as-third-teacher, cangjie-m121-family-community-partnership, cangjie-m134-school-wide-system-diagnosis, cangjie-m135-school-and-classroom-influences, cangjie-m145-school-practice-culture-alignment]
 ---
 
 # 四种视角的学习环境设计
