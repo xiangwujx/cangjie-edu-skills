@@ -46,3 +46,8 @@ The Chinese catalogue record for the Jiang Wenmin translation *我们怎样思�
 - Language includes intentional signs beyond speech and writing.
 - Information from teachers and books should function as evidence for learners' own judgment, not as dogmatic finality.
 - 1933 revision-only attitude claims are excluded from this 1910 edition set.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m139-core-skill-cross-audit-2026-12-28.md`。
