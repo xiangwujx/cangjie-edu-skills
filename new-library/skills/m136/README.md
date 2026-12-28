@@ -19,7 +19,7 @@ The National Academies Press official record confirms the 1999 title, editors, 3
 
 1. [Learning-science evidence synthesis](learning-science-evidence-synthesis.md) — Chapter 1.
 2. [Expert–novice knowledge organization](expert-novice-knowledge-organization.md) — Chapter 2; superseded as an active workflow by M95 Expanded Edition Chapter 2, retained for 1999-edition source trace.
-3. [Learning transfer design](learning-transfer-design.md) — Chapter 3.
+3. [Learning transfer design](learning-transfer-design.md) — Chapter 3; superseded as an active workflow by M95 Expanded Edition Chapter 3, retained for 1999-edition source trace.
 4. [Child learning and developmental context](child-learning-developmental-context.md) — Chapter 4.
 5. [Mind–brain evidence literacy](mind-brain-evidence-literacy.md) — Chapter 5.
 6. [Learning-environment alignment](learning-environment-alignment.md) — Chapter 6; superseded as an active workflow by M95 Expanded Edition, retained for 1999-edition source trace.
