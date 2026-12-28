@@ -3,7 +3,8 @@ name: cangjie-m111-child-pose
 description: |
   当你在自己的专业领域变得"太懂而行不通"、看不见默认假设，或复盘项目/读经典时需要跳出专家身份问最基本问题时使用。语言信号：「我们一直都是这么做的」「这还用问吗」「怎么跳出固有框架」。适用于复盘项目、经典重读、创新与问题重构、专家盲区自查；不适用于需要专业训练才能判断的技术细节，也不等于放弃专业的无知。英文触发：child's pose / beginner's mind / naive question / challenge assumptions / unlearn.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M5孩童姿态模型；六.2第7章孩童的姿态、第13章装傻；三.2路径；五.3五步流程①
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M5孩童姿态模型；六.2第7章孩童的姿态、第13章装傻；三.2路径；五.3五步流程①（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [beginners-mind, assumptions, unlearning, reframe, curiosity]
 related_skills: [cangjie-m111-mental-image-anchor, cangjie-m111-fear-diagnosis, cangjie-m111-writing-as-thinking]
 ---
