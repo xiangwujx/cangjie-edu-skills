@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+related_skills: [cangjie-m116-curriculum-chain-consistency-audit, cangjie-m117-objective-assessment-alignment-audit, cangjie-m119-big-idea-content-prioritization]
 name: cangjie-m135-curriculum-alignment-and-impact
 description: |
   判断课程安排是否为目标学习提供适当的内容、顺序、深度和练习机会。
