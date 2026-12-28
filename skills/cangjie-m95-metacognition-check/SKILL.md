@@ -3,8 +3,8 @@ name: cangjie-m95-metacognition-check
 description: |
   当学生/学员"以为自己懂了"却不会、学习时不会自我监控、你需要教他们"学会学习"，或自学时想确认理解是否真实时使用。语言信号：「他以为自己懂了」「不知道自己哪里不会」「怎么教会自检」「学完没底」。适用于教学、自学、培训、教练辅导；不适用于纯技能操作流程或无先前知识的机械记背。英文触发：metacognition / self-monitoring / "do I understand" / think about thinking / self-check.
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，4.2、六等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第1章「学习：从猜测到科学」；第4章「儿童是怎样学习的」；第9章「技术支持下的学习」；4.2「元认知」精释；六.第五步「元认知植入（Metacog）」（其中4.2、六等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
+source_chapter:原著正式章节锚点：Chapter 1、Chapter 4及Chapter 9涉及先前知识、预测/监控/反思与技术支持学习。统一“三问量表”是本库操作化，不是委员会给出的固定工具。旧解析文件4.2、六.第五步为内部锚点。
 tags: [metacognition, self-monitoring, self-regulation, learning-strategy, calibration]
 related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conception-probe, cangjie-m95-transfer-audit, cangjie-m95-four-centered-audit]
 ---
