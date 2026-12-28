@@ -3,7 +3,8 @@ name: cangjie-m63-pipeline-audit
 description: |
   当你怀疑自己的信息获取"管道"堵了、单一或过期，想诊断来源是否多元、可更新、有过滤时使用。语言信号：「信息源太单一」「订阅了一堆却没更新」「怎么避免被算法喂信息」。适用于信息 diet 审计、团队协作信息流、研报错位、媒体素养；不适用于一次性、低频的知识查询。英文触发：information pipeline / source diversity / filter bubble / information diet / feed audit.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节一「模型二管道」；第三节二「四问·问句三」；第四节二「动作二验管」；第二节一「核心立论其五」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 6 “Connectivism”及Section 7 “Implications”，涉及个人知识、组织信息流与连接维护。多样性、时效、过滤和流动性四维管道审计是本库操作化，不是原文固定模型。
 tags: [pipeline, information-diet, filter-bubble, source-diversity, audit]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-know-where-three-step, cangjie-m63-weak-tie-bridge, cangjie-m63-connectivism-boundary-guard]
 ---
