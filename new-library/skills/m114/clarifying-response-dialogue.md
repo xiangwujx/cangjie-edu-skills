@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_snippets_and_secondary_evidence_only
 claim_status: original_framework_as_reported_plus_analyst_operationalization
 tags: [raths, harmin, simon, values-clarification, value-education]
-related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-value-indicator-vs-value, cangjie-m114-seven-criteria-valuing-audit]
+related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-value-indicator-vs-value, cangjie-m114-seven-criteria-valuing-audit, cangjie-m112-active-listening, cangjie-m121-listening-as-pedagogical-practice, sato-exploratory-dialogue]
 ---
 
 # 澄清式回应：用非评判问题帮助学习者审视选择
