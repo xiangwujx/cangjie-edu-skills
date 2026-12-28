@@ -10,6 +10,7 @@
 - m116《课程理论》结项记录：见 `audits/m116/COMPLETION-RECORD.md`（现有条件下结项范围与证据边界）
 - m116《课程理论》缺口审查：见 `audits/m116/GAP-ANALYSIS.md`（结项状态、保留限制及证据边界）
 - 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
+- 跨书整体验收：见 `new-library/sources/cross-book-audit-master-index-2026-12-28.md`（35份主题审计报告目录、版本替代记录、审计边界与后续待办）
 
 ## 规模
 
