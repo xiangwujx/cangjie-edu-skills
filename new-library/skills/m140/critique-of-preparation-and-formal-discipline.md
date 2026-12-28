@@ -41,3 +41,5 @@ source_chapters:
 - aims-as-foresight
 - growth-and-habit-development
 - experience-and-thinking
+- cangjie-m125-freedom-based-discipline
+- cangjie-m137-formative-discipline-and-self-regulation
