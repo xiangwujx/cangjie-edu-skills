@@ -111,13 +111,13 @@ Gardner把艺术能力作为认知与知识研究对象，讨论艺术家的技�
 
 ## 审计信息
 
-- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
-- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
-- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
-- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
-- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
-- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
-- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
-- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
-- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **验收状态**：V1版本、目录与七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表真实课堂效果或发展心理学实证。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846。
+- **中文译本**：《艺术·心理·创造力》，齐东海译，中国人民大学出版社，2008，351页，ISBN 9787300096049。
+- **正式结构**：全书五部分：Masters；Artistic Development in Children；On Education and Media: The Transmission of Knowledge；The Breakdown of Mind；The Heights of Creativity。原著并无正式“三支柱”模型。
+- **后续来源边界**：新颖性与领域共同体认可的创造力定义来自Gardner 2006年*Multiple Intelligences: New Horizons*第42页；processfolio来自Project Zero Arts PROPEL及1993年教育实践；Goodman符号理论须保留原始作者归属。
+- **理论归属规则**：“艺术作为认知实验室”“有训练的直觉”“三支柱审计”“零点档案袋”是Skill概括或迁移，不是Gardner在1982年原著中正式命名的模型/流程。U形曲线是特定艺术发展研究中的模式，不是普遍定律。
+- **跨库调用**：检索心理学库与教育学库，未找到可确认适用于艺术发展、创造力评估、符号系统或processfolio的对应Skill；未声称调用未找到的资源。
+- **核验限制**：已核对书目、五部分目录及关键主题来源，未逐页审计全书；桌面测试不代表实证验证。
+- **完整审计记录**：[M172原著来源与逻辑审计](../../audits/m172/SOURCE-AND-LOGIC-AUDIT.md)
 - **审计日期**：2026-12-28
