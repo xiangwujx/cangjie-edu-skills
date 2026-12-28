@@ -1,16 +1,18 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part X and the grammar appendix reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's curriculum is designed primarily for a gentleman's son in seventeenth-century England; its subject priorities are not a universal curriculum."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-learning-through-play-and-practice
 description: Make foundational learning engaging through purposeful play, meaningful use, and gradual progression rather than coercive drilling.
 source_chapters:
   - "Part X"
   - "When Grammar should be taught?"
-
+---
 # 游戏化学习与循序练习
 ## R — Role
 将学习内容组织成有意义、可参与、可持续的练习，避免让儿童过早厌恶知识。
