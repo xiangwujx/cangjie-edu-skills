@@ -3,7 +3,7 @@ name: cangjie-m181-projection-detector
 description: |
   当你对孩子某项要求格外执着、说不清为什么，或嘴上说"为你好"却带着强烈情绪，想查清这到底是孩子的需要还是自己未完成的遗憾时使用。语言信号：「我是为他好啊」「我当年就是没这个机会」「他必须比我强」「我一想到就难受」。适用于亲子要求体检、补偿与投射诊断、把"为你好"还原为真实动机；不适用于孩子确有真实需要或正常提供机会的场合。英文触发：projection detector / whose desire is burning / unfinished dreams / compensation in parenting.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_edition: First edition: *The Challenge of Parenthood*, Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised edition: Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836; Google Books records Duell, Sloan and Pearce for another 1958 issue. This M181 work is distinct from M180 *Children: The Challenge* (1964, by Dreikurs with Vicki Soltz); similar titles must not be merged. Chinese editions include: 花莹莹译, 生活·读书·新知三联书店/生活书店, 2017, ISBN 9787807681922, 464 pp.; 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428/440 pp. (catalog variants); 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp.; 马玉强译, 中国妇女出版社, 2023, ISBN 9787512722088, 350 pp. The direct English base of the Chinese editions is not independently confirmed.
 source_chapter: Part I “The Situation of the Parents”，关于父母期待、未完成愿望与亲子互动的讨论。投射探测器为本Skill工具；具体临床轶事须逐条核对原文。
 tags: [projection, compensation, motivation, self-audit, parenting]
 related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-audit, cangjie-m181-task-separation-home, cangjie-m180-mistaken-goals-translator]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-aud
 
 ## R — 原文 (Reading)
 
-> 「以'为你好'为名的安排，最容易藏进父母自己的人生遗憾。」【原文·短句】「投射的判据是'谁的渴望在燃烧'：孩子的眼睛还是父母的遗憾。」【原文】
+> 「以'为你好'为名的安排，最容易藏进父母自己的人生遗憾。」【原文·短句】「投射的判据是'谁的渴望在燃烧'：孩子的眼睛还是父母的遗憾。」【转述·概括；未逐字核验】
 
-— 据解析文本「7.2 核心短句」与「4.2 补偿与投射」【原文】，锚点：2.2补偿与投射诊断、2.4临床案例、4.1补偿与投射单元、6第四步·投射检测
+— 据解析文本「7.2 核心短句」与「4.2 补偿与投射」【转述·概括；未逐字核验】，锚点：2.2补偿与投射诊断、2.4临床案例、4.1补偿与投射单元、6第四步·投射检测
 
 ---
 
