@@ -5,12 +5,15 @@ description: |
 source_book: John S. Brubacher, On the Philosophy of Higher Education (Jossey-Bass, 1977 first edition)
 source_chapters:
   - Chapter 3, Academic Freedom
-claim_status: provisional_source_limited
+status: provisional_source_limited
+acceptance_scope: internal_coherence_only
+source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 source_edition: "Target: 1977 English first edition, Jossey-Bass, first edition. The 1982 revised edition substantially updates arguments and adds contemporary issues; it is comparison material, not the 1977 text. The Chinese translation first appeared in 1987; later Chinese printings/editions may reflect the 1982 revision, but the exact mapping for the user's copy is not established. The 1977 full scan is access-restricted; accessible evidence includes bibliographic records, table of contents, and later-edition descriptions."
 related_skills:
   - cangjie-m133-academic-autonomy-boundary
-  - cangjie-m133-ethics-of-scholarship
-  - cangjie-m133-higher-education-legitimacy-inquiry
+  - cangjie-m133-higher-learning-philosophical-foundations
+  - cangjie-m133-epistemological-political-foundations-map
 ---
 
 # 学术自由边界分析
