@@ -49,30 +49,28 @@ Lipman在后续著作中发展了批判性、创造性与关怀性思维的讨�
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 复盘一次讨论，想检查理由检验、替代方案和他者处境是否得到适当关注。
+2. 课程只训练批判和纠错，缺少创造性探索。
+3. 讨论提出了很多方案，却没有考虑受影响的人。
+4. 想依据Lipman后续三维思维理论设计复盘问题。
+5. 需要区分三维理论模型与课堂上的具体检查工具。
 
-1. 设计完一堂课或一次讨论，想确认它不只教知识、也不偏废。
-2. 觉得讨论"光讲道理没人情味"或"很热闹但不公平"。
-3. 想给研学任务、班会、读书会做三维 balancing。
-4. 审计自己的一次判断/创作/决策，看批判、创造、关怀各在哪里。
-5. 担心批判性教育养出"冷漠的聪明人"。
+### 语言信号
+- 「只有批评没有新方案」
+- 「有没有考虑受影响的人」
+- 「批判、创造、关怀如何结合」
+- 「这次讨论遗漏了什么」
+- 英文：critical creative caring thinking / three dimensions of thinking / thinking audit
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与p4c-nine-step-loop：九步流程规划整节课，三性体检只在任务相关时用于复盘。
+- 与thinking-teachability：思维可教性讨论课程培养目标，三性体检检查特定任务中的思维维度。
+- 与M176 three-dimension-model：M176解释理论结构，本Skill提供课堂复盘工具；不要求每项任务三维等权或全部覆盖。
 
-- 「光讲道理没人情味 / 冷冰冰地挑错」
-- 「只有批评没有建设 / 很热闹但不公平」
-- 「完整思考 / 三维都到了吗」
-- 英文：critical creative caring / three dimensions of thinking / thinking audit
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m175-p4c-nine-step-loop` 的区别：九步闭环是完整流程，本 skill 是其中第六步"三性轮转"的专用体检工具。
-- 与 `cangjie-m175-thinking-teachability` 的区别：思维可教律回答"能不能教"，本Skill回答"教得全不全"。
-- 与 `cangjie-m176-three-dimension-model` 的区别：M176解释三维思维的理论关系，本Skill提供课堂复盘清单；理论模型与诊断工具相互衔接。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
