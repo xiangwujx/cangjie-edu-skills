@@ -6,7 +6,7 @@ source_book: 《宝宝也是哲学家》 Alison Gopnik
 source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: "因果"乐章 Gopnik, Glymour & Sobel 2004 因果学习；3.1 因果贝叶斯网模型；2.2 立论第2条；6.1 论点第2条；3.3 评估理解靠干预
 tags: [causal-learning, intervention, bayesian-network, root-cause, assessment]
-related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-loop, cangjie-m152-possible-worlds-simulation]
+related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-loop, cangjie-m152-possible-worlds-simulation, cangjie-m147-inquiry-five-step, cangjie-m161-four-factor-attribution]
 ---
 
 # 干预式因果探测：动手改一个变量，才能看见因果模型
@@ -70,6 +70,7 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 
 - 与 `cangjie-m152-theory-theory-lens` 的区别：理论论读出隐性理论，本 skill 用干预检验其中的因果假设。
 - 与 `cangjie-m152-five-step-gopnik-loop` 的区别：本 skill 是五步闭环中"用干预分离因果"这一步的专门展开。
+- 跨书路由：若问题首先是学习发展瓶颈归因，需同时检查成熟、经验、教育/社会传递与平衡化，先用M161建立多因素诊断；若目标是把一个教学主张设计成有停止条件、执行度和反馈回路的实践试点，转M147。M152只在因果假设可安全、合理干预时负责变量干预和因果模型更新。
 
 ---
 
@@ -121,6 +122,8 @@ related_skills: [cangjie-m152-theory-theory-lens, cangjie-m152-five-step-gopnik-
 - composes-with: `cangjie-m152-theory-theory-lens`（先读理论，再干预检验）
 - part-of: `cangjie-m152-five-step-gopnik-loop`（五步中"用干预分离因果"的展开）
 - composes-with: `cangjie-m152-possible-worlds-simulation`（干预前可用可能世界预演预测）
+- composes-with: `cangjie-m161-four-factor-attribution`（学习发展问题先形成多因素归因假设）
+- composes-with: `cangjie-m147-inquiry-five-step`（将因果干预纳入完整实践试点）
 
 ## 审计信息
 
