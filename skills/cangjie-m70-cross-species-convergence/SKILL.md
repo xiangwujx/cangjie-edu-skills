@@ -3,7 +3,8 @@ name: cangjie-m70-cross-species-convergence
 description: |
   当你想论证某个认知能力是否有进化根源（确有先天基础），或想用多个不同被试/证据源汇聚来支撑一个结论时使用。语言信号：「这是不是天生的」「人和动物是不是都有」「多个证据能对上吗」「会不会只是巧合」。适用于认知起源论证、跨物种/跨人群证据整合、多选题源收敛判断、研究设计；不适用于同形可能来自不同机制的场合，也别把行为同构当机制同源。英文触发：cross-species convergence / evolutionary origin / comparative cognition / homologous behavior / convergence of evidence.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（infants and nonhuman primates 逐字核验）；3.1「跨物种汇聚论证模型」；4.3五步流程第4步「跨物种对齐」；6.3金句第4条（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
+source_edition: Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*, Oxford University Press, online publication 2022-08-18, print publication 2022-11-10, print ISBN 978-0-19-061824-7, online ISBN 978-0-19-061825-4, DOI 10.1093/oso/9780190618247.001.0001, 532 pages. Source coverage limit: official book record, full table of contents and selected chapter abstracts were checked; continuous 2022 book text was not read. Supplementary sources Spelke (2000) and Spelke & Kinzler (2007) were checked at bibliographic, abstract and selected-passage level, not as complete page-by-page full-text audits.
+source_chapter: 候选原著主题：第1—10章中涉及人类婴儿与非人灵长类比较的章节（仅据官方目录、摘要及补充研究线索，未据此核验具体章节正文）。原字段中的3.1、4.3、6.3及摘要逐字核验标签均为解析文件内部锚点；行为趋同不自动证明机制同源。
 tags: [cross-species, convergence, evolution, comparative, evidence]
 related_skills: [cangjie-m70-domain-specificity-check, cangjie-m70-combination-flexibility, cangjie-m70-five-step-discovery-loop]
 ---
