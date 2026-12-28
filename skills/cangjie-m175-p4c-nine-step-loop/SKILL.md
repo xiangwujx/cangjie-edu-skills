@@ -2,8 +2,9 @@
 name: cangjie-m175-p4c-nine-step-loop
 description: |
   当你想把"把课堂变成对话"整体落地——从选文本、围圈、发问、回应、辩论到收场与记录，需要一条完整可执行的流程时使用。语言信号：「哲学课怎么上」「探究课完整流程」「从选故事到收尾」「第一次试课就冷场怎么办」。适用于P4C哲学课、探究课、研学围炉夜谈、会议共同体化改造；不适用于只需单点技术（如只练回应链）或纯知识讲授。英文触发：P4C lesson flow / community of inquiry nine steps / philosophy for children lesson plan.
-source_book: 《教室里的哲学》 马修·李普曼
-source_chapter: 6解决问题逻辑·P4C课堂九步闭环；九步实操案例（三只小猪）；5第三至七环；9.2迁移路径
+source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
+source_chapter: 1980年第二版Part II关于P4C课程与教学方法的讨论；九步闭环及“三只小猪”课为蒸馏者建构，原著未提出九步标准程序。
 tags: [p4c, lesson-plan, inquiry, nine-step-loop, facilitation]
 related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-educational-novel, cangjie-m175-teacher-withdrawal]
 ---
@@ -36,13 +37,13 @@ P4C 九步闭环是把《教室里的哲学》的方法论压缩成一套完整�
 - **问题**：小学教师用《三只小猪》上公平课，第一次试课教师问学生答，三分钟冷场。
 - **方法论的使用**：九步改造——围圈、学生先发问并写黑板、回应链接龙、三性轮转、教师只问"你的理由是？"、存疑收场。
 - **结论**：失败源于把共同体上成问答课；九步逐环修复。
-- **结果**：一学期后课堂发言率与作文说理质量显著提升；"存疑成了最好的邀请函"。
+- **结果**：本案例将课堂参与和说理质量设为后续观察指标；没有实际数据，不声称已显著提升。
 
 ### 案例 2：四场景迁移（9.2）
 - **问题**：闭环如何走出哲学课。
 - **方法论的使用**：迁移到课堂、研学、家庭对话、汇报等场景，保留"真实张力—共同文本—回应—三性—存疑"骨架。
 - **结论**：闭环是通用探究流程，不限于学科哲学课。
-- **结果**：成为研学品牌"慎辨线"课程设计的直接方法论祖源。
+- **结果**：九步闭环可作为研学课程设计的迁移尝试；“直接方法论祖源”属于过强的来源判断，改为功能借鉴。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -124,6 +125,14 @@ P4C 九步闭环是把《教室里的哲学》的方法论压缩成一套完整�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（6九步第一至九步、实操案例、5第三至七环、9.2迁移多处佐证）／V2 ✓（可外推到研学夜谈、班会、团队复盘等书中未明说的场景）／V3 ✓（"存疑亦是成果""好答案杀死问题"为反直觉判断）
-- **来源文件**：马修·李普曼《教室里的哲学》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
+- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
+- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
+- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
+- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
+- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
+- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
+- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **审计日期**：2026-12-28
