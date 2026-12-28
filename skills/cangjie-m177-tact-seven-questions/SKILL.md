@@ -2,8 +2,9 @@
 name: cangjie-m177-tact-seven-questions
 description: |
   当你复盘一次课堂冲突、师生互动或亲子对话，想系统检查"我的处理有没有保护到孩子"时使用。语言信号：「这次处理到底好不好」「复盘一下刚才那件事」「我是不是伤到了他」「机智体现在哪些方面」。适用于观课评课、冲突复盘、教研、班主任工作；不适用于快速决策当下（那是教育机智透镜的活）。英文触发：six faces of tact / pedagogical review / protect space / repair rupture.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 机智章（F4机智多面）；第5节五步流程第二步·机智七问；第6节核心论点4；第8节认知迁移体系表
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: “Pedagogical Tact”及“Pedagogical Reflection”相关章节主题。六面/七问复盘清单为本Skill建构，不是van Manen原著明列的固定问题表。
 tags: [review, six-faces, conflict, boundaries, repair]
 related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangjie-m177-kairos-timing]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, c
 
 ## I — 方法论骨架 (Interpretation)
 
-机智七问是范梅南把"机智的多面"（F4）转成可操作的复盘工具：保护空间、增强力量、保持可能、设定界限、修复破裂、用心触碰。它把模糊的"我这次做得好不好"拆成六个可逐一追问的方面，让直觉性的判断获得反思的抓手。
+本Skill把van Manen关于教育机智的若干伦理面向整理为六个复盘问题；“七问”是文件标题与工具名称，实际维度清单为六项，不应误称为作者提出的七项模型。它把模糊的"我这次做得好不好"拆成六个可逐一追问的方面，让直觉性的判断获得反思的抓手。
 
 六面背后的总原则是"以不伤为道"——机智总是"为了不伤害孩子的道而行动"。注意几个反常识处：设限也是机智（不是纵容），"不去打扰"也是行动（克制是阳性力量），修复破裂允许关系不完美。它对抗的是单一维度的评价——只看"学生听没听话"或"课堂热不热闹"。
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（机智章F4、第5节第二步、第6节核心论点4、第8节表多处佐证）／V2 ✓（可外推到亲子复盘、咨询督导等书中未明说场景）／V3 ✓（"设限与不去打扰也是机智"为反直觉判断）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
