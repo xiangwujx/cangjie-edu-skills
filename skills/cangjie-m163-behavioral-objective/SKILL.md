@@ -1,12 +1,12 @@
 ---
 name: cangjie-m163-behavioral-objective
 description: |
-  当你要把空泛的课程/培训目标改写成可观察、可评价的具体学习结果时使用。语言信号：「目标太虚」「怎么知道学会了」「目标怎么写才可执行」「一般目标和具体目标」。适用于课程设计、教学目标撰写、培训大纲、OKR拆解；不适用于探索性、生成性目标无法事先规定的任务。英文触发：behavioral objectives / learning outcomes / general vs specific objectives / observable objectives.
+  当你需要同时保留课程的一般教育目标，并为其配置足以支持评价的具体学习结果时使用。重点是Gronlund的“双层目标陈述”：一般目标说明教育方向，具体结果提供学习证据；不负责把所有目标机械改写成单一行为动词清单，后者使用 M117。英文触发：Gronlund general objectives and specific learning outcomes / two-level objective statement.
 source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
 source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
 source_chapter: 可见目录条目“Preparing Instructional Objectives”（1985年第五版p.24起）；行为目标双层陈述的具体章节范围仍需完整目录/正文复核。Gronlund 1970年独立文章须与本书区分。
 tags: [objective, learning-outcomes, observable, curriculum, specificity]
-related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop]
+related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, cangjie-m117-behavioral-objective]
 ---
 
 # 教学目标双层陈述：一般目标与具体学习结果
@@ -57,25 +57,20 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 写课程大纲/培训方案，目标栏全是"了解、掌握、培养"等空话。
-2. 想知道学生/学员是否真的学会了，却无从验收。
-3. 目标写得过细，变成一长串行为清单，失去方向感。
-4. 要把课程目标拆解成可评分的验收标准。
-5. 做 OKR 或项目计划，需要把意图转成可核查的结果。
+1. 课程目标既要保留教育方向，又要给出可评价的学习表现。
+2. 你担心目标写得过于抽象无法评价，或拆得过细而丢失课程意义。
+3. 你需要区分一般目标与具体学习结果，并检查两层是否对齐。
 
 ### 语言信号（出现这些就应激活）
 
-- 「目标太虚 / 怎么落地 / 怎么知道学会了」
-- 「一般目标和具体目标 / 目标怎么写」
-- 「可观察 / 可测量 / 验收标准」
-- 英文：behavioral objectives / learning outcomes / observable / general vs specific
+- 「一般目标和具体目标怎么同时写」
+- 「怎样既保留教育意义又能评价」
+- 「学习结果如何成为一般目标的证据」
+- 英文：Gronlund general objectives and specific learning outcomes / two-level objective statement
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m163-blueprint-table` 的区别：本 skill 产出"目标"（蓝图的第一维），细目表 skill 把目标与内容交叉分配题量。
-- 与 `cangjie-m163-evaluation-formula` 的区别：描述—判断框架管证据与价值判断的区分，本 skill 管评价起点的目标陈述。
-
----
+- 与M117不同：M163采用一般目标+具体学习结果的双层格式；M117专门把模糊目标转成可观察行为、条件和标准。
 
 ## E — 可执行步骤 (Execution)
 
