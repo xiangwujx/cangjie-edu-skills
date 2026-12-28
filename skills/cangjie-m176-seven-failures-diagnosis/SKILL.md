@@ -1,7 +1,7 @@
 ---
 name: cangjie-m176-seven-failures-diagnosis
 description: |
-  当你的批判性思维/思维教育项目投入很多却效果不彰、想先做体检再开张，或想诊断一场培训为何失败时使用。语言信号：「培训没效果」「思维课流于形式」「先体检再开张」「为什么失败了」。适用于思维教育项目自查、课程方案评审、培训复盘；不适用于诊断单一技能操作问题，也不把批判性思维本身当成病灶。英文触发：seven failures of critical thinking / program diagnosis / thinking education self-check.
+  当你审查思维教育项目或课程，想检查理论基础、教师准备、创造性与价值维度、判断培养、教学法和整合是否存在结构性缺口时使用。语言信号：「思维教育方案缺什么」「为什么项目效果有限」「教师准备是否足够」。七项依据Lipman对当时批判性思维教育运动的历史性批评，应用到当前项目时必须重新收集证据。英文触发：seven deficiencies / critical thinking movement / thinking education program audit.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), “Introduction to the Second Edition” (pp.5—6)，作者明确列举批判性思维教育运动的七项不足。
