@@ -7,6 +7,7 @@ source_coverage: partial_2022_abstracts_plus_2000_2007_articles
 claim_status: [original_explicit, operationalization]
 method_provenance: theory_operationalization
 reviewed_on: 2026-12-27
+related_skills: [baillargeon-core-cognition-system-analysis, cangjie-m132-developmental-constraints-analysis, cangjie-m70-building-blocks-lens]
 ---
 # R — Role
 
