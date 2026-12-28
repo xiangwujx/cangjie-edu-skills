@@ -2,9 +2,9 @@
 name: cangjie-m162-transfer-cooling
 description: |
   当你或他人默认"培训考过了就等于会用了""学会就能迁移到岗位"，想检验这种声称是否成立时使用。语言信号：「考过了应该没问题吧」「学完就能用」「怎么一到实际就傻眼」「这个证书有用吗」。适用于培训效果评估、证书价值审计、教学设计的目标重述、绩效归因；不适用于已明确需要跨场景迁移且已设计过对应训练的情形，也不否定一切迁移。英文触发：transfer myth / training transfer / far transfer / learned but not used / assessment validity.
-source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
-source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 原著锚点：第2章「Missionaries and cannibals (indoors)」关于学习迁移实验的文化；第3章「Life after school」小节「From transfer of learning to situational specificity」；迁移降温是本Skill对原著批评的操作化。
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
+source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
+source_chapter: 第2章（pp.21–48）关于学习迁移实验的文化；第3章（pp.49–75）小节“From Transfer of Learning to Situational Specificity”；第5—7章（pp.97–169）关于情境特异性与日常数学实践。迁移降温是本Skill对原著批评的操作化。
 tags: [transfer, assessment-audit, training, evidence, boundary-conditions]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-participation-map]
 ---
@@ -122,8 +122,13 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
-- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
-- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
+- **验收状态**：V1 原著书目信息、正式目录、章节标题与主要案例锚点核对通过；各Skill的迁移模型和个别案例仅部分核对。已核对Cambridge University Press 1988年版书目信息、232页、硬精装/平装ISBN及八章目录，并查阅出版社各章摘要。尚未完成全书逐页审计，也未取得可逐页复核的Y.md。V2 未独立测试（尚无跨场景任务表现、观察记录和复测数据）；V3 未系统检验（尚未完成不同文化、阶层、工具条件及反例场景测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*. Cambridge: Cambridge University Press, 1988, 232 pp. Hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268.
+- **译本情况**：已核对日文译本《日常生活の認知行動：ひとは日常生活でどう計算し、実践するか》，新曜社，1995，武藤隆、山下清美、中野茂、中村美代子等译。此次检索未在权威中文馆藏目录中确认该书的正式中文译本；不把相近主题的中文著作误当作本书译本。
+- **正式目录与页码**：Chapter 1 “Introduction: Psychology and Anthropology I”（pp.1–20）；Chapter 2 “Missionaries and Cannibals (Indoors)”（pp.21–48）；Chapter 3 “Life after School”（pp.49–75）；Chapter 4 “Psychology and Anthropology II”（pp.76–94）；Chapter 5 “Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；Chapter 6 “Out of Trees of Knowledge into Fields for Activity”（pp.124–144）；Chapter 7 “Through the Supermarket”（pp.145–169）；Chapter 8 “Outdoors: A Social Anthropology of Cognition in Practice”（pp.170–190）。
+- **理论归属规则**：Lave在第1章以“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的合法边缘性参与、Wenger 1998的实践共同体三维框架属于后续著作，不能倒置归入1988年本书。双场景训练、等价性检查、参与图谱、问题解构与迁移降温均为蒸馏者建构。
+- **案例归属规则**：本书的成人数学项目、超市购物、Weight Watchers饮食管理与金钱管理材料，须与Nunes、Schliemann与Carraher等后续街头数学研究以及本Skill构造的培训/测量示例区分。不能把后续研究成果倒置为Lave 1988年的原著发现。
+- **文本核验限制**：已核对书目、目录及出版社公开章节摘要；未完成全书逐页核验。凡涉及样本数量、具体计算成功率、跨情境表现差值或个体能力变化，必须定位原文页码后才能作为确证。
+- **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
