@@ -2,8 +2,9 @@
 name: cangjie-m178-s1-s2-restructuring
 description: |
   当你面对一个模糊、断裂、看似无解的问题，想把它从一团乱麻重组成"各部分各就其位"的清晰结构时使用。语言信号：「这问题一团乱麻」「想不通卡住了」「怎么把关系理顺」「换个角度看就通了」。适用于解题、诊断复杂问题、方案设计、创意突破；不适用于信息充分只需按标准流程执行的常规任务。英文触发：S1 to S2 restructuring / bad gestalt to good gestalt / Aha insight / reorganize the field.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 2.2核心立论4；3.1 S1—S2重构模型；6.1核心论点4；5.1 S1—S2框架；1.3高斯求和案例
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 原著关于坏格式塔向好格式塔重组的论述，以及第1章平行四边形面积、第2章桥梁问题等案例。S1→S2符号框架是解析者建构，非Wertheimer原著的正式符号系统。
 tags: [restructuring, gestalt, insight, problem-solving, S1-S2]
 related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recentering, cangjie-m178-aha-incubation, cangjie-m178-three-principles]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recenteri
 
 ## I — 方法论骨架 (Interpretation)
 
-S1→S2 是全书的核心语法：问题始于一个模糊、断裂、盲目的"坏格式塔"（S1），思维的任务是把它重组为各部分本质相依、目的贯通的"好格式塔"（S2）。顿悟（Aha!）就是好格式塔的自行涌现——答案不是拼出来的，是重组后"看见"的。
+本Skill用S1表示问题的初始、未组织表征，用S2表示经过结构重组后的较好表征；S1→S2是解析者为便于教学而建立的符号框架，不是Wertheimer原著的正式符号系统。顿悟（Aha!）就是好格式塔的自行涌现——答案不是拼出来的，是重组后"看见"的。
 
 机制上，它把"解题"重新定义为"重看"：不是往旧框架里塞更多尝试，而是改变各部分的组织方式，让原先无关的元素显出本质联系。高斯求和（1+2+…+10）是范例：把线性相加重组成"5 对 11"，结构一变，答案自现。
 
@@ -34,7 +35,7 @@ S1→S2 是全书的核心语法：问题始于一个模糊、断裂、盲目的
 - **问题**：1+2+3+…+10（或到 100）逐个相加既慢又易错。
 - **方法论的使用**：把线性序列重组为配对结构——1+10、2+9……变成 5 对 11，结构清晰后答案自现。
 - **结论**：顿悟＝好格式塔的涌现，不是算得快。
-- **结果**：与平行四边形并列，成为全书"重组出结构"的两大核心教学案例之一。
+- **结果**：高斯求和案例可作为结构重组的说明性例子；其在不同版本中的出处和细节须按具体文本核验。
 
 ### 案例 2：爱因斯坦相对论十段重构（1.3、2.4理论革新）
 - **问题**：伟大发现的过程能否被拆解与教学？
@@ -119,6 +120,12 @@ S1→S2 是全书的核心语法：问题始于一个模糊、断裂、盲目的
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2立论4、3.1重构模型、6.1论点4、5.1框架、高斯与爱因斯坦案例多处佐证）／V2 ✓（可外推到战略、创作、谈判等书中未明说的重构场景）／V3 ✓（"答案不是拼出来而是重组后看见""描述了重构却未测量"为反直觉判断）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
