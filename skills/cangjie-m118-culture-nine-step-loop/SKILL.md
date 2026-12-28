@@ -3,6 +3,7 @@ name: cangjie-m118-culture-nine-step-loop
 description: |
   当你想完整设计一节文化化的课/一个研学项目，把立境、诊断、备课、叙事、协作、行动、可能性、意义、复盘串成一条链时使用。语言信号：「怎么完整设计一个文化课」「从立意到复盘怎么走」「研学项目怎么架构」「九步闭环」。适用于课程整体设计、研学课程架构、教师研修全流程、文化教育落地；不适用于单点技法训练或只需几分钟的微设计。英文触发：culture education loop / nine-step design / culturally situated curriculum / design from meaning to reflection.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
+source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
 source_chapter: 六、解决问题逻辑「文化教育九步闭环」；九、高阶认知启示·9.2从书本到方法论的迁移路径；活字印刷九步改造案例
 tags: [design-loop, culturally-situated, nine-steps, curriculum-architecture, reflection]
 related_skills: [cangjie-m118-culture-toolkit-lens, cangjie-m118-folk-pedagogy-diagnosis, cangjie-m118-three-time-curriculum, cangjie-m118-narrative-lens]
