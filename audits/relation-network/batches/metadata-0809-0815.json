@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 809,
+    "end": 815,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m172-three-pillar-audit",
+      "related_skills": [
+        "cangjie-m172-u-curve-observation",
+        "cangjie-m172-symbol-system-analysis",
+        "cangjie-m172-zero-point-portfolio",
+        "cangjie-m172-disciplined-intuition"
+      ],
+      "blob_sha": "2f7a94f0e75ce71aed96ac68a9f0db3cec2f203e"
+    },
+    {
+      "id": "cangjie-m172-u-curve-observation",
+      "related_skills": [
+        "cangjie-m172-zero-point-portfolio",
+        "cangjie-m172-three-pillar-audit",
+        "cangjie-m172-novel-appropriate-test",
+        "cangjie-m172-art-as-lab",
+        "cangjie-m174-four-stage-observation"
+      ],
+      "blob_sha": "fa42ab1a7d2143db7f7ea5de8fc8662b39d4e2c0"
+    },
+    {
+      "id": "cangjie-m172-zero-point-portfolio",
+      "related_skills": [
+        "cangjie-m172-u-curve-observation",
+        "cangjie-m172-three-pillar-audit",
+        "cangjie-m172-art-as-lab",
+        "cangjie-m172-novel-appropriate-test"
+      ],
+      "blob_sha": "4d044310c6a387e9146ad843b2fdda2163e60d54"
+    },
+    {
+      "id": "cangjie-m173-cross-cultural-symbol-audit",
+      "related_skills": [
+        "cangjie-m173-symbol-system-lens",
+        "cangjie-m173-three-domains-audit",
+        "cangjie-m173-five-question-domain-loop"
+      ],
+      "blob_sha": "12efe567e079e632c71aa7721c14fb7602bd2e94"
+    },
+    {
+      "id": "cangjie-m173-domain-transfer-test",
+      "related_skills": [
+        "cangjie-m173-three-domains-audit",
+        "cangjie-m173-stage-mapping-audit",
+        "cangjie-m173-five-question-domain-loop"
+      ],
+      "blob_sha": "e3b9123e24b80ff8d2694e4e1b60b8da6eb301df"
+    },
+    {
+      "id": "cangjie-m173-five-question-domain-loop",
+      "related_skills": [
+        "cangjie-m173-three-domains-audit",
+        "cangjie-m173-domain-transfer-test",
+        "cangjie-m173-stage-mapping-audit"
+      ],
+      "blob_sha": "f7295f9a2ddcf3c1785637ec86fe909c846de198"
+    },
+    {
+      "id": "cangjie-m173-orthogenetic-lens",
+      "related_skills": [
+        "cangjie-m173-stage-mapping-audit",
+        "cangjie-m173-symbol-system-lens",
+        "cangjie-m173-five-question-domain-loop"
+      ],
+      "blob_sha": "bf1584b430f22b0a0cd344da7978d7e0ba67daad"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
