@@ -11,12 +11,12 @@
 - m116《课程理论》缺口审查：见 `audits/m116/GAP-ANALYSIS.md`（结项状态、保留限制及证据边界）
 - 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
 - 跨书整体验收：见 `new-library/sources/cross-book-audit-master-index-2026-12-28.md`（36份主题审计报告目录、版本替代记录、审计边界与后续待办）
-- 结构与元数据核验：见 `new-library/sources/education-library-structure-metadata-audit-2026-12-28.md`（128个书目、907张Skill的目录一致性，以及来源版本字段和替代状态修订）
+- 结构与元数据核验：见 `new-library/sources/education-library-structure-metadata-audit-2026-12-28.md`（128个书目、907张Skill的阶段性目录一致性检查；当前908节点状态见 `audits/relation-network/FULL-GRAPH-CLOSURE-STRUCTURE-AUDIT-2026-12-28.md`）
 
 ## 规模
 
 - 书籍：128 本（编号段 m58–m186，m105 未登记）
-- Skill：当前 catalog.json 与 SKILL-INDEX.md 均登记 907 个 Skill；以实际文件核验结果为最终依据。
+- Skill：当前 catalog.json 与 SKILL-INDEX.md 均登记 908 个 Skill；以实际文件核验结果为最终依据。
 - 蒸馏日期：2026-12-18（末本 m186 补入于 2026-12-22，本索引 2026-12-23 校数）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
