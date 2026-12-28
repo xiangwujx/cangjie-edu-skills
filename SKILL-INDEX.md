@@ -1,6 +1,6 @@
 # SKILL-INDEX · 教育学
 
-- 册数 **128**，skill 总数 **906**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
+- 册数 **128**，skill 总数 **907**。本文件由 `tools/mkindex2.py` 从 `catalog.json` 自动生成，勿手改。
 - 命名规则：`cangjie-<册号>-<语义 slug>`；册号与书名见下表，slug 与其册号见字母索引。
 
 ## 按册索引
@@ -66,7 +66,7 @@
 | m157 | 《头脑风暴：儿童、计算机与强大的观念》 西蒙·派珀特（Seymour Papert） | 7 | cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-gear-model, cangjie-m157-inversion-principle, cangjie-m157-microworld-design, cangjie-m157-powerful-ideas-audit, cangjie-m157-proteus-choice |
 | m158 | 《爱弥儿》 让-雅克·卢梭（Jean-Jacques Rousseau） | 7 | cangjie-m158-capacity-desire-ratio, cangjie-m158-consequence-feedback-loop, cangjie-m158-negative-education, cangjie-m158-pollution-source-diagnosis, cangjie-m158-premise-audit, cangjie-m158-three-educations-audit, cangjie-m158-window-timing |
 | m159 | 《儿童的语言和思维》 让·皮亚杰 | 7 | cangjie-m159-clinical-probe, cangjie-m159-decentering-drill, cangjie-m159-monologue-respect, cangjie-m159-nine-step-listening-loop, cangjie-m159-retell-test, cangjie-m159-speech-function-lens, cangjie-m159-understanding-explanation-gap |
-| m160 | 《发生认识论原理》 让·皮亚杰 | 7 | cangjie-m160-conflict-design, cangjie-m160-convergence-decision, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governance |
+| m160 | 《发生认识论原理》 让·皮亚杰 | 8 | cangjie-m160-conflict-design, cangjie-m160-convergence-decision, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governance, cangjie-m160-operation-structure-audit |
 | m161 | 《教育科学与儿童心理学》 让·皮亚杰 | 7 | cangjie-m161-action-symbol-ladder, cangjie-m161-disequilibrium-engine, cangjie-m161-four-factor-attribution, cangjie-m161-image-vs-operation, cangjie-m161-maturity-training-match, cangjie-m161-reinvention-principle, cangjie-m161-structure-diagnosis |
 | m162 | 《实践中的认知：日常生活中的心灵、数学与文化》 让·莱夫 | 7 | cangjie-m162-distributed-cognition, cangjie-m162-dual-scenario-training, cangjie-m162-equivalence-check, cangjie-m162-participation-map, cangjie-m162-problem-deconstruction, cangjie-m162-situation-audit, cangjie-m162-transfer-cooling |
 | m163 | 《教育测量与评价》 诺曼·爱德华·格朗兰德 | 7 | cangjie-m163-assessment-loop, cangjie-m163-behavioral-objective, cangjie-m163-blueprint-table, cangjie-m163-dual-reference, cangjie-m163-evaluation-formula, cangjie-m163-item-type-match, cangjie-m163-quality-triad |
@@ -198,7 +198,7 @@ naive-practice-detector → m97；name-first → m84；naming-method → m115；
 
 ### O
 
-objective-three-sources → m113；observation-first-loop → m125；official-secret-lens → m111；opt-out-legitimacy → m65；organization-three-principles → m113；orthogenetic-lens → m173；oscillation-permission → m174；ought-from-is → m85；outcome-classifier → m149；output-loop → m115；outsourcing-audit → m87
+objective-three-sources → m113；observation-first-loop → m125；official-secret-lens → m111；operation-structure-audit → m160；opt-out-legitimacy → m65；organization-three-principles → m113；orthogenetic-lens → m173；oscillation-permission → m174；ought-from-is → m85；outcome-classifier → m149；output-loop → m115；outsourcing-audit → m87
 
 ### P
 
