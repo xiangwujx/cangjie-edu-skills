@@ -2,9 +2,9 @@
 name: cangjie-m162-dual-scenario-training
 description: |
   当你在纠结"教实用技能还是教抽象规则""学校格式和真实实践二选一"、想让学习者既能解题又能实战时使用。语言信号：「学这个有用吗」「考试和实操哪个重要」「要不要教正规做法」「两种教法选哪个」。适用于数学教育、技能培训、课程设计中的格式与实践平衡；不适用于两种格式已明确互补且都已覆盖的场景。英文触发：dual-scenario training / street math vs school math / complementary practices / situated + abstract / authentic task design.
-source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
-source_edition: Cambridge University Press, 1988, ISBN 9780521357340 (hardback) / 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 原著锚点：第2章「Missionaries and cannibals (indoors)」与第3章「Life after school」讨论实验任务、学校课程和日常活动中的学习迁移；第5—6章分析超市算术实践。双场景训练方案为本Skill迁移。
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
+source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
+source_chapter: 第2章“Missionaries and Cannibals (Indoors)”（pp.21–48）与第3章“Life after School”（pp.49–75）讨论实验任务、学校课程和日常活动；第5—6章（pp.97–144）分析超市算术、Weight Watchers和金钱管理。双场景训练方案为本Skill迁移。
 tags: [dual-scenario, street-math, complementary, curriculum, practice]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-transfer-cooling, cangjie-m162-participation-map]
 ---
@@ -35,17 +35,17 @@ Lave的研究显示，数学活动的表现与具体实践情境、目标、工�
 
 > **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
-### 案例 1：慧俪轻体厨房的分数换算（第4节 单元表）
+### 案例 1：Weight Watchers饮食管理中的测量与数量实践（原著第6章相关材料）
 - **问题**：减肥厨房中的配料计算，与试卷上的分数题，是同一回事吗？
 - **方法论的使用**：对比两种实践——厨房中是目标导向的近似换算（够用即止），试卷中是完整程序、正确答案；再把两者并置教学。
 - **结论**：两种算术各有正当性，不应以一方否定另一方。
-- **结果**：揭示"目标导向的近似是能力而非缺陷"，支持双场景并置。
+- **结果**：显示数量实践会随目标、工具和活动组织而变化；双场景训练仍是本Skill提出的教学迁移，不是原著验证过的标准方案。
 
-### 案例 2：努内斯互补修正（第7节 纠偏/具名对手）
+### 案例 2：Nunes等人对街头数学与学校数学的后续研究（外部补充，不是Lave 1988年原著案例）
 - **问题**：日常算术优于学校算术的对立叙事是否过强？
 - **方法论的使用**：引入"街头数学"研究——日常策略灵活、学校支持新问题，软化为分工互补。
 - **结论**：排斥学校算术会让学徒失去抽象工具，对立应改为互补。
-- **结果**：双场景训练把"两种数学"从对立改写为"交替并用"的课程设计原则。
+- **结果**：为讨论学校数学与日常数学的关系提供后续研究参照；不能将其研究结果倒置为Lave 1988年的发现。
 
 ---
 
@@ -120,10 +120,19 @@ Lave的研究显示，数学活动的表现与具体实践情境、目标、工�
 - composes-with: `cangjie-m162-transfer-cooling`（双场景训练为迁移降温提供证据）
 - composes-with: `cangjie-m162-participation-map`（真实任务中安排参与）
 
+## 外部研究参照
+
+- Nunes, T., Schliemann, A. D., & Carraher, D. W. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press.（后续研究，不属于Lave 1988年原著。）
+
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
-- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
-- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
+- **验收状态**：V1 原著书目信息、正式目录、章节标题与主要案例锚点核对通过；各Skill的迁移模型和个别案例仅部分核对。已核对Cambridge University Press 1988年版书目信息、232页、硬精装/平装ISBN及八章目录，并查阅出版社各章摘要。尚未完成全书逐页审计，也未取得可逐页复核的Y.md。V2 未独立测试（尚无跨场景任务表现、观察记录和复测数据）；V3 未系统检验（尚未完成不同文化、阶层、工具条件及反例场景测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*. Cambridge: Cambridge University Press, 1988, 232 pp. Hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268.
+- **译本情况**：已核对日文译本《日常生活の認知行動：ひとは日常生活でどう計算し、実践するか》，新曜社，1995，武藤隆、山下清美、中野茂、中村美代子等译。此次检索未在权威中文馆藏目录中确认该书的正式中文译本；不把相近主题的中文著作误当作本书译本。
+- **正式目录与页码**：Chapter 1 “Introduction: Psychology and Anthropology I”（pp.1–20）；Chapter 2 “Missionaries and Cannibals (Indoors)”（pp.21–48）；Chapter 3 “Life after School”（pp.49–75）；Chapter 4 “Psychology and Anthropology II”（pp.76–94）；Chapter 5 “Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；Chapter 6 “Out of Trees of Knowledge into Fields for Activity”（pp.124–144）；Chapter 7 “Through the Supermarket”（pp.145–169）；Chapter 8 “Outdoors: A Social Anthropology of Cognition in Practice”（pp.170–190）。
+- **理论归属规则**：Lave在第1章以“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的合法边缘性参与、Wenger 1998的实践共同体三维框架属于后续著作，不能倒置归入1988年本书。双场景训练、等价性检查、参与图谱、问题解构与迁移降温均为蒸馏者建构。
+- **案例归属规则**：本书的成人数学项目、超市购物、Weight Watchers饮食管理与金钱管理材料，须与Nunes、Schliemann与Carraher等后续街头数学研究以及本Skill构造的培训/测量示例区分。不能把后续研究成果倒置为Lave 1988年的原著发现。
+- **文本核验限制**：已核对书目、目录及出版社公开章节摘要；未完成全书逐页核验。凡涉及样本数量、具体计算成功率、跨情境表现差值或个体能力变化，必须定位原文页码后才能作为确证。
+- **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
