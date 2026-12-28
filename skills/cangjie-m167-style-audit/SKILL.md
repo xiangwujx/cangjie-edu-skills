@@ -2,8 +2,9 @@
 name: cangjie-m167-style-audit
 description: |
   当你写完方案、论文、代码或做完设计，觉得"能用但啰嗦"，想在正确之外追求简洁优雅时使用。语言信号：「太啰嗦了」「能不能更简洁」「有没有冗余」「怎么改得漂亮」。适用于写作、演讲、代码与设计评审、解决方案优化、成果打磨；不适用于以覆盖全面为首要目标的初稿阶段或以正确性尚未达标为前提的场景。英文触发：style / simplicity / elegance / no redundancy / concise without waste.
-source_book: 《教育的目的》 阿尔弗雷德·诺思·怀特海
-source_chapter: 4.2概念四：风格（Style）；3.6第八至十章（超越层）；六.步骤六「风格化评估」；9.4认知模型四「风格化输出原则」；7.1论点七；2.5层级价值（伦理-美学层）
+source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 8, “The Organisation of Thought”（1929年英文版p.153起）；Essay 9, “The Anatomy of Some Scientific Ideas”（p.180）；Essay 10, “Space, Time and Relativity”（p.232）。风格审计表与跨领域评价规则为本Skill迁移。
 tags: [style, elegance, simplicity, restraint, quality-audit]
 related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cangjie-m167-freedom-discipline-calibration, cangjie-m167-living-ideas-link]
 ---
@@ -20,9 +21,9 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cang
 
 ## I — 方法论骨架 (Interpretation)
 
-怀特海把风格抬到"人类精神世界的最终道德归宿"的位置：它是"所有心智品质中最严肃的"，本质是"对力量的约束形式"，包含一种"不容忍冗余知识的道德"——与惰性知识形成美学对立。风格有两个实践要素：达成（attainment）与克制（restraint）。它对抗的是两种极端：笨拙的堆砌，以及为简洁而牺牲必要内容的空洞。
+Whitehead在后几篇文章中讨论思想组织、科学观念与风格，强调表达与思想的节制、力量和形式品质。本Skill把这些论述归纳为“风格审计”；“不容忍冗余知识的道德”是解释性概括，不作为原著逐字引文。风格有两个实践要素：达成（attainment）与克制（restraint）。它对抗的是两种极端：笨拙的堆砌，以及为简洁而牺牲必要内容的空洞。
 
-关键边界要拿捏：怀特海的 style 是客观的、有普遍标准的，区别于主观任意的"个人风格"；它是能力的"形式化"与"审美化"，区别于单纯的专业技能。同时，7.1把风格与宗教性并列为教育终极目标，说明这不是装饰性技巧，而是思维的道德。迁移到写作、演讲、代码、设计、决策时，操作化为一条问题："能否用更少的元素达成同样的效果？是否存在可删除而不损害核心的部分？"
+关键边界要拿捏：Whitehead所说的style不能简化为主观装饰或个人偏好，但本书并未提供可普遍量化的客观评分标准；本Skill只把风格作为正确性与充分性达标后的审查维度。同时，7.1把风格与宗教性并列为教育终极目标，说明这不是装饰性技巧，而是思维的道德。迁移到写作、演讲、代码、设计、决策时，操作化为一条问题："能否用更少的元素达成同样的效果？是否存在可删除而不损害核心的部分？"
 
 必须注意的限制：8.3明确指出怀特海未给出风格培养的具体路径与客观评价标准，且风格与"正确性"的关系未澄清——一个错误但优雅的解答是否比正确但笨拙的更有风格？因此本 skill 只作为"正确性达标之后"的打磨工具，不能替代正确性检验。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cang
 - **问题**：如何识别"风格"而非"繁复"？
 - **方法论的使用**：以三组对照呈现——欧几里得证明的简洁优雅 vs 冗长繁琐的推导；海明威"冰山理论"（省略不必要修饰）vs 巴洛克式繁复堆砌；苹果产品极简主义 vs 功能堆砌的电子产品。
 - **结论**：风格体现为以更少元素达成同一效果，是"达成与克制"的统一。
-- **结果**：风格被确立为跨学科同质的品质，而非某一领域的专属技巧。
+- **结果**：提出跨领域比较风格的分析假设；不同学科的正确性、简洁性和表达规范仍需分别判断。
 
 ### 案例 2：物理解法的风格化评估（六.步骤六「风格化评估」）
 - **问题**：评价只看"答案正确"，如何区分解法高下？
@@ -122,6 +123,12 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2概念四案例矩阵、六.步骤六物理解法、9.4风格审计、7.1论点七、2.5伦理-美学层多处佐证）／V2 ✓（可外推到代码评审、设计减法、演讲打磨等书中未明说场景）／V3 ✓（"风格是最严肃的心智品质""优雅优先于笨拙的正确"为反直觉判断）
-- **来源文件**：阿尔弗雷德·诺思·怀特海《教育的目的》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
+- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
+- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
+- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
+- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
+- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
+- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **审计日期**：2026-12-28
