@@ -98,6 +98,12 @@ related_skills: [cangjie-m164-natural-play, cangjie-m164-interest-principle, can
 
 ## 审计信息
 
-- **验收状态**：初稿完成，待V2/V3桌面测试与交叉调用验收。
+- **验收状态**：V1 书目与可读文本见证核验完成；V2 桌面情境测试通过；V3 边界反例测试通过；九项Skill交叉调用与触发识别桌面测试通过。以上均为逻辑桌面测试，不代表1861年伦敦版逐页校勘、真实课堂效果或现代健康主张的实证验证。
 - **原著文本范围**：依据第四篇“Physical Education”及可访问的1911年重印本；不把19世纪健康建议当作当代医学结论。
+- **本轮审计记录**：
+  - [原著来源与方法逻辑审计](../../audits/m164/SOURCE-AND-LOGIC-AUDIT.md)
+  - [V2桌面情境测试](../../audits/m164/V2-DESK-SCENARIO-TEST.md)
+  - [V3边界与反例测试](../../audits/m164/V3-BOUNDARY-COUNTEREXAMPLE-TEST.md)
+  - [九项Skill交叉调用测试](../../audits/m164/CROSS-SKILL-INTEGRATION-TEST.md)
+  - [触发识别测试](../../audits/m164/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
