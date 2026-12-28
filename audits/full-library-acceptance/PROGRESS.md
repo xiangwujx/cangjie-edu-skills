@@ -1149,3 +1149,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 七项Skill的审计信息已同步更新，严格区分桌面测试/概念性审查与真实经验验证。
 
 **章节锚点措辞复核：**进一步清理七项Skill中将解析文本内部主题简称为“表扬章/权力章/隐性课程章/时间结构章”的表述，统一标明其为解析者主题分类而非原著正式章节；将概括性句子改为解析者提问/转述，避免与原著直接引文混淆。五章正式目录仍为章节映射唯一依据。
+
+
+## 七十二、M157《Mindstorms》七项Skill来源与逻辑审查
+
+进入M157，按教育学方法论框架调用L1学习机制、L2内容结构、L3教学支架、L4评价反馈与L5制度文化五层检查。
+
+**来源核对：**确认1980年初版230页、1993年第二版ISBN 9780465046744及正式八章目录、2020年Basic Books revised paperback重印版288页并附Mitchel Resnick新导言。1993年版第6章题名为 *Powerful Ideas in Mid-Size Bites*，1980年版为 *Mind-Size Bites*。MIT Media Lab确认家属授权公开1993年全文，但本轮官方PDF链接无法打开；1980年初版全文扫描可检索，已针对前言、导论、第1、3、4、5、6、7章关键段落核对；1993年第二版只核对目录和可得节选，未宣称全书逐页完成。
+
+**实质修订：**七项Skill统一补全版本页数与ISBN；将constructionism从《Mindstorms》已核实正文术语中分离（其明确理论文本见Papert与Harel 1991年 *Constructionism*）；将Proteus比喻的主要锚点纠正至前言；将调试的来源锚点补入第1章pp.22–23；修正body-syntonic与gear-model的职责边界；区分编程建构与费曼式口头输出。
+
+**V2/V3：**新增合成场景测试和概念性反例审查。桌面测试验证七项Skill的调用与交接逻辑；概念性边界审查检查身体类比、个体模型、编程外化、调试、微世界、强大观念和技术塑造的失效条件。两项均不代表真实学习者经验效度或跨年龄/学科实地验证。
+
+详情见 `audits/m157/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
