@@ -115,6 +115,7 @@ related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, c
 - composes-with: `cangjie-m104-air-epistemic-audit`（判断标准需脚手架教给学生）
 - audited-by: `cangjie-m104-design-based-research`（用迭代验证撤架时机）
 
+- contrasts-with: `cangjie-m61-scaffolding-fading`（M104关注协作与认知责任分配中的支架，M61聚焦学习科学中的支架配置与渐退）
 ## 审计信息
 
 - **三重验证**：V1 ✓（3.5脚手架×样例×问题解决、2.5现实启发、第17—22章、6.1论点3、6.2概念表多处佐证）／V2 ✓（可外推到带新人、AI辅助判断等书中未明说场景）／V3 ✓（"指导多少看认知责任分配而非指导量""探究不等于低指导"为反直觉判断）
