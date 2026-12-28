@@ -3,7 +3,8 @@ name: cangjie-m75-dialogic-closure
 description: |
   当你完成一个方案/计划/课程却想用封闭结论收尾，或需要定期修订却总在"交付即结束"处停住时使用。语言信号：「方案定稿了」「结束就结束了」「要不要再复盘」「谁来挑毛病」。适用于团队复盘、咨询交付、课程收尾、个人季度回顾、政策评估；不适用于需限时收口的紧急决策或一次性告知任务。英文触发：dialogic closure / open dialogue / ongoing revision / never graduate / reflective review.
 source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第二部分之六「与作者的谈话」（第136页）；第三节 F8对话落地框架；第五节「五步可复用流程」⑤在对话中修正；第八节「跨场景思维模型五条」⑤对话式收束
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第二部分之六「与作者的谈话」（第136页）；第三节 F8对话落地框架；第五节「五步可复用流程」⑤在对话中修正；第八节「跨场景思维模型五条」⑤对话式收束（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [dialogue, review, revision, closure, lifelong]
 related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-learn-to-learn, cangjie-m75-integration-principle]
 ---
