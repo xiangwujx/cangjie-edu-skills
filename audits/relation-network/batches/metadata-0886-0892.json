@@ -1,0 +1,95 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 886,
+    "end": 892,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m183-trial-error-reframe",
+      "related_skills": [
+        "cangjie-m183-whole-utterance-trial",
+        "cangjie-m183-forest-before-trees",
+        "cangjie-m183-nine-step-creative-loop",
+        "cangjie-m183-liberation-audit"
+      ],
+      "blob_sha": "bf51c7b85db5e154e1ae876eddefc21ff4a781a5"
+    },
+    {
+      "id": "cangjie-m183-whole-utterance-trial",
+      "related_skills": [
+        "cangjie-m183-dual-capacity-lens",
+        "cangjie-m183-forest-before-trees",
+        "cangjie-m183-nine-step-creative-loop",
+        "cangjie-m183-trial-error-reframe"
+      ],
+      "blob_sha": "3deb0b7cafee4d8f1fb56ad81d6eec6bfd719373"
+    },
+    {
+      "id": "cangjie-m184-attribution-retrain",
+      "related_skills": [
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m184-self-efficacy-switch",
+        "cangjie-m184-how-shift-diagnosis",
+        "cangjie-m184-volition-control"
+      ],
+      "blob_sha": "38bc22e481b750c216dda12748953967df173cbd"
+    },
+    {
+      "id": "cangjie-m184-choice-conditions",
+      "related_skills": [
+        "cangjie-m184-self-efficacy-switch",
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m184-theory-comparison-matrix",
+        "cangjie-m184-volition-control",
+        "cangjie-m123-autonomy-support-five",
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m154-motivation-three-plug"
+      ],
+      "blob_sha": "b25116aa0d4fb5f7a257d6ba3040556d9a0c7454"
+    },
+    {
+      "id": "cangjie-m184-how-shift-diagnosis",
+      "related_skills": [
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m184-attribution-retrain",
+        "cangjie-m184-volition-control",
+        "cangjie-m184-self-efficacy-switch"
+      ],
+      "blob_sha": "5041045f7017609578623407a7128fd677537525"
+    },
+    {
+      "id": "cangjie-m184-self-efficacy-switch",
+      "related_skills": [
+        "cangjie-m184-attribution-retrain",
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m184-choice-conditions",
+        "cangjie-m184-how-shift-diagnosis",
+        "cangjie-m92-intrinsic-motivation-three",
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m154-motivation-three-plug"
+      ],
+      "blob_sha": "afc47274f037baf61bf5ba4133d3a0eb1cc4a687"
+    },
+    {
+      "id": "cangjie-m184-theory-comparison-matrix",
+      "related_skills": [
+        "cangjie-m184-choice-conditions",
+        "cangjie-m184-how-shift-diagnosis",
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m184-self-efficacy-switch"
+      ],
+      "blob_sha": "72d420ba21bae14557ff0af881d29baa29eb131e"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
