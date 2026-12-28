@@ -4,7 +4,7 @@ description: |
   当你发现某个人或群体被一个标签（"差生""薄弱校""基础差""文化剥夺"）命名后就改变了处境和自我理解，想审查命名本身而非只改措辞时使用。语言信号：「他就是差生」「这学校是薄弱校」「基础太差没办法」「贴标签」。适用于评价用语改革、学生/员工分类审查、政策话语分析、诊断性反馈设计；不适用于真正需要医学/心理诊断的临床判断，也不把一切分类都读成压迫。英文触发：labeling / deficit labeling / naming as classification / categorization politics。
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
-source_chapter: 第7章“Common Sense Categories and the Politics of Labeling”。命名—分类—处置—自我认同四步链为本Skill的分析模型，不是Apple原著正式流程。
+source_chapter: 第7章“Commonsense Categories and the Politics of Labeling”（1990年第二版，pp. 123–153）。命名—分类—处置—自我理解四步链为本Skill的分析模型，不是Apple原著正式流程。
 tags: [labeling, categorization, deficit-discourse, naming, evaluation-language]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curriculum-decode, cangjie-m165-curriculum-genealogy, cangjie-m165-steelman-counterexample]
 ---
@@ -34,7 +34,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 ### 案例 1："文化剥夺"的来历审查（第7章／金句J5／表6-2）
 - **问题**：贫困家庭儿童被称"文化不足"，似乎问题在孩子身上。
 - **方法论的使用**：追问标签来历——"文化剥夺"是把剥夺的后果说成被剥夺者的缺陷；查这个词何时出现、由谁使用、替代了哪个旧词（第四节动作三）。
-- **结论**：所谓"不足"是标签，不是事实（表1-2）。
+- **结论**：标签可能把阶段性表现、资源差异或学习机会不足固化为个人本质；具体困难仍须单独评估，不能仅凭标签推断或否认。
 - **结果**：使"命名"本身成为可审查的对象，而非把差异当缺陷。
 
 ### 案例 2：评价用语的禁用词表（第三节·迁移四，分析者重建）
@@ -76,11 +76,11 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
    - 完成标准：标签词来自真实文书或话语，而非臆造。
 2. **查命名史**：看标签何时出现、由谁使用、替代了哪个旧词（第四节动作三）。
    - 完成标准：每个关键标签有可查的使用者与来历。
-3. **画后果链**：命名→分类→处置→自我认同，逐环追问发生了什么。
-   - 完成标准：能指出标签导致了哪些分班/分流/处分及自我认同变化。
-   - 判停条件：若标签有真实诊断功能（如临床诊断），停在此步，不判为压迫（表5-3）。
-4. **写替代表**：把标签词换成"尚未掌握 X""缺少 Y 的机会"的条件式表述。
-   - 完成标准：产出禁用词表＋替代表，一一对应。
+3. **查实际后果**：追踪命名是否影响分班、分流、资源、评价、处分或当事人自我理解。
+   - 完成标准：制度处置以文件和记录支持；自我认同变化须有访谈、自述或其他直接证据，没有证据就标记未知。
+   - 判停条件：若属于必要且有依据的诊断分类，继续审查其用途、程序和后果，不自动判为压迫。
+4. **写描述性替代表**：把笼统人格标签改为具体、可核查的表现与条件描述，并把原因假设单独列出。
+   - 完成标准：替代表不预设原因，不抹去真实困难，也不把“缺少机会”当作未经验证的唯一解释。
 5. **保留真实困难**：检查替代表是否仍承认真实障碍，避免滑向"一切都是标签"。
    - 完成标准：替代表既归因为条件，又不否认困难存在。
 
