@@ -3,7 +3,8 @@ name: cangjie-m98-prior-conception-diagnosis
 description: |
   当你要教新内容却不知道学生"究竟怎么想"、想在设计教学前诊断先有概念、或要把模糊的"前概念"变成可分析的认知变量时使用。语言信号：「学生到底怎么理解」「先有概念」「前概念是什么」「他为什么会这么想」「从零开始教吧」。适用于备课前诊断、概念教学、纠正性反馈、用户认知研究；不适用于确认纯粹的信息缺口（不知道某事实），也不用于无先前经验的新领域。英文触发：prior conceptions / conception diagnosis / preconceptions / diagnostic assessment / conceptual inventory。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_chapter: 2.3「概念体（Conception）的操作性定义」；4.2「概念一：先有概念/概念体」；六·步骤一「诊断先有概念」；7.1 论点二
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 2.3「概念体（Conception）的操作性定义」；4.2「概念一：先有概念/概念体」；六·步骤一「诊断先有概念」；7.1 论点二（解析文件内部锚点，非原著正式章节）
 tags: [prior-conception, conception-diagnosis, diagnostic, conceptual-variable, learner-starting-point]
 related_skills: [cangjie-m98-allosteric-learning-lens, cangjie-m98-cognitive-conflict-design, cangjie-m98-meaning-forging, cangjie-m98-social-confrontation, cangjie-m60-preconception-diagnosis, cangjie-m95-prior-conception-probe, cangjie-m109-anchor-diagnosis]
 ---
