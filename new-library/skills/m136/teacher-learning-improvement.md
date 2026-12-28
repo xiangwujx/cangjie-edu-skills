@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 8 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "This Skill operationalizes teacher learning as professional learning; do not treat its steps as a verbatim source model."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-teacher-learning-improvement
 description: Design teacher professional learning around subject knowledge, learner evidence, practice, and reflection.
 source_chapters:
   - "Chapter 8, Teacher Learning, pp. 178–193"
-
+---
 # 教师专业学习改进
 ## R — Role
 将教师发展从一次性培训转向围绕教学实践和学生学习证据的持续专业学习。
