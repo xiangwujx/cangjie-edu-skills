@@ -3,8 +3,8 @@ name: cangjie-m89-non-deprivation-handoff
 description: |
   当你负责入园、转学、住院、换岗、机构接手，担心对方（孩子/新人/学生）在新环境"从头再来、丢了原来的本事"时使用。语言信号：「一切归零重新来」「到了新地方就得守新规矩」「他以前那套没用了」「先让他适应我们的规矩」。适用于入园/入学衔接、住院与机构照护、组织交接与并购整合、转岗 onboarding；不适用于对方原有习惯本身有害、或必须彻底重建的紧急纠正场景。英文触发：non-deprivation / continuity of care / transition handoff / onboarding / don't strip achievements.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
-source_chapter: 第三部「孩子与大千世界」；第二节「总纲」其L7（机构须不剥夺已有成就）；第三节「认知迁移建构」迁移五；第六节表6-2「J10」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
+source_edition: M89 anthology edition: D. W. Winnicott, *The Child, the Family and the Outside World*, Pelican Books, 1964. Chapter 34 reprints “Aspects of Juvenile Delinquency” (originally published 1946); the 1956 “The Antisocial Tendency” is a separate later paper and must not be conflated. Direct text coverage of the 1964 anthology is only the 2021 Penguin authorized sample through about pp.1–10; Chapter 34 itself was not read.
+source_chapter:M89正式锚点：Part Three, Chapter 34 “Aspects of Juvenile Delinquency”（p.224），原文发表于1946年；Chapter 35 “Roots of Aggression”（p.230）。1956年“The Antisocial Tendency”是另一篇文本，不能合并成同一章节。旧解析文件第三部、模型、迁移步骤、表格均为内部锚点。
 tags: [continuity, transition, handoff, institution, onboarding]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-good-enough-care, cangjie-m89-transitional-space, cangjie-m89-alone-in-presence]
 ---
