@@ -3,7 +3,8 @@ name: cangjie-m60-design-based-iteration
 description: |
   当你要在真实场景中边做边改、把每次实践变成可提炼原则的研究时使用。语言信号：「怎么边做边改」「教研怎么出成果」「试点怎么迭代」「从实践中提炼原则」。适用于课程试点、教研课题、产品与制度试点、培训迭代；不适用于只需一次性执行的任务，也不适用于追求大样本统计结论的场景。英文触发：design-based research / design experiment / iterative design / action research / design principles.
 source_book: 《剑桥学习科学手册》 R. 基思·索耶
-source_chapter: 第三节F3方法框架（第8章基于设计的研究）；第五节五步流程⑤做设计研究；第八节跨场景思维模型④设计研究式迭代；第二节核心立论其四（境脉化的设计原则）；第七节前提审计
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第8章 “Design-Based Research: A Methodological Toolkit for Engineering Change”。原字段中的第三节F3、第五节、第八节、第二节和第七节均为解析文件内部锚点；本Skill为研究方法的操作化，不代表已读取第8章正文。
 tags: [design-based-research, iteration, design-principles, practitioner-research, evidence]
 related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-context-first-design, cangjie-m60-evidence-weighting, cangjie-m60-deep-learning-target]
 ---
