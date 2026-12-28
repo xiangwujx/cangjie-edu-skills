@@ -11,6 +11,9 @@ related_skills:
   - cangjie-m127-child-context-before-intervention
   - cangjie-m127-whole-child-development-check
   - cangjie-m127-family-school-child-support
+  - vygotsky-child-study-method-selection
+  - cangjie-m136-child-learning-developmental-context
+  - winnicott-infant-as-person-observation
 ---
 
 # 研究具体的儿童
