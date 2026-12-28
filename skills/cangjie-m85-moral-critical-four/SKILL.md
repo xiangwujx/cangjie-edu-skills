@@ -3,7 +3,8 @@ name: cangjie-m85-moral-critical-four
 description: |
   当你面对一套道德教育方案、德育课程或"科学证明的价值观"，想做一次完整的四面拷问而不是只看它自洽时使用——用关怀、话语、实证、品格四路批判审计它。语言信号：「这套方案靠谱吗」「有没有盲点」「关怀呢」「科学证明就对吗」。适用于德育方案评估、课程体系审查、伦理项目评审、理论批判性阅读；不适用于只需快速执行的成熟流程，也不把批判当全盘否定。英文触发：four critiques / care ethics critique / discursive ethics / character education critique.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第7章「理性批判反思·具名对手四人」；第3章「论证结构审计」；第8章「实操方法论⑤ 批判使用」；第10章「延伸路线图」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 第7章「理性批判反思·具名对手四人」；第3章「论证结构审计」；第8章「实操方法论⑤ 批判使用」；第10章「延伸路线图」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
 tags: [critical-audit, care-ethics, character-education, four-critiques, evaluation]
 related_skills: [cangjie-m85-ought-from-is, cangjie-m85-reversibility-test, cangjie-m85-just-community]
 ---
