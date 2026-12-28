@@ -3,6 +3,7 @@ name: cangjie-m138-three-ledgers-audit
 description: |
   当你拿到一份课件、讲义、教材或教学内容，想诊断"学生为什么学不会、是内容难还是呈现浪费了工作记忆"时使用。语言信号：「讲得清楚反而学不会」「课件好不好」「学生把力气花在哪」「负荷高还是难度高」。适用于课件审查、教材评审、教学设计诊断、微课制作；不适用于判断"值不值得学"的目的论问题或纯动机问题。英文触发：three load ledgers / intrinsic extraneous germane load / cognitive load audit / why clear teaching fails.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 第二节「总纲与学术坐标」三本账；负荷分类章；表2-1论3/论4/论5；第三节M1三本账模型
 tags: [cognitive-load, three-ledgers, audit, working-memory, instructional-design]
 related_skills: [cangjie-m138-element-interactivity, cangjie-m138-presentation-integrity, cangjie-m138-design-review-loop, cangjie-m138-worked-example-first]
