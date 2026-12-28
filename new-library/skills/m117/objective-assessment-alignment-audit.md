@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_scope_and_claim_boundary
 claim_status: original_taxonomy_claims_plus_later_frameworks_and_analyst_operationalization
 tags: [bloom, krathwohl, taxonomy, educational-objectives, assessment]
-related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-taxonomy-scope-and-limits]
+related_skills: [cangjie-m117-cognitive-taxonomy-1956, cangjie-m117-affective-domain-taxonomy-1964, cangjie-m117-taxonomy-scope-and-limits, cangjie-m119-assessment-evidence-validity]
 ---
 
 # 目标—教学—评价一致性审查：跨理论核对课程证据
