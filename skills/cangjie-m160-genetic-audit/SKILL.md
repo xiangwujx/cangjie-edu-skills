@@ -6,7 +6,7 @@ source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970�
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
 source_chapter: 第一场Woodbridge讲座（1970版p.1起）关于发生认识论的研究对象、科学知识的历史/社会发生及心理起源；结论（p.77）补充。个人知识来源审计是本Skill现代迁移，不是原著规定的审计程序。
 tags: [genetic, origin-tracing, epistemology, belief-audit, construction]
-related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesis-loop, cangjie-m160-equilibration-engine, cangjie-m160-convergence-decision]
+related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesis-loop, cangjie-m160-equilibration-engine, cangjie-m160-convergence-decision, cangjie-m160-operation-structure-audit]
 ---
 
 # 发生审计：追问"怎么来的"，比"是什么"更能揭示本质
