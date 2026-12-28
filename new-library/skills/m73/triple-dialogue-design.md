@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 claim_status: [operationalization]
+related_skills: [sato-exploratory-dialogue, cangjie-m121-listening-as-pedagogical-practice, cangjie-m130-interview-as-conceptual-assessment]
 ---
 # R — Role
 检查学习设计是否给学习者留下与学习对象直接接触、与他人交流、形成个人理解的机会。
