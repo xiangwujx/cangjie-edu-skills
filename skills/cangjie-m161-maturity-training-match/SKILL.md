@@ -4,7 +4,7 @@ description: |
   当你想提前灌输超纲内容、或纠结"该等一等还是现在就教"、担心拔苗助长时使用。语言信号：「能不能提前教」「这么小能学会吗」「教了那么多怎么没用」「要不要等他长大点」。适用于课程难度定档、超前训练评估、教学时机决策、教材编排；不适用于成熟结构已具备、只需正常练习巩固的场合，也不作为消极等待的借口。英文触发：maturity vs training / readiness / teach ahead of development / pacing instruction / stage matching.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
-source_chapter: Part I, Chapter 2, “Advances in Child and Adolescent Psychology”；Part II, Chapter 2, “Education Principles and Psychological Data”，关于成熟、经验与教学的关系。阶段匹配流程为本Skill的教学迁移。
+source_chapter: Part I, Chapter 2, pp.55–64（发展阶段、成熟与练习、经验和社会传递）；Part II, Chapter 2（教育原则与心理学数据）。阶段匹配流程为本Skill的教学迁移。
 tags: [readiness, stage-matching, pacing, over-acceleration, timing]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attribution, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attr
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述（法文版页码9–195）；第二部分《新教学方法及其心理学基础》原文发表于1939年，后收入1969年法文版（页码197–264），并非1935年。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「认知的成熟决定训练的效果；在结构尚未具备时，训练只是一种模仿的记忆。」【解析稿转述；原著页码待核】
 
@@ -35,11 +35,11 @@ Piaget讨论成熟与学习/训练的相互关系，强调训练效果受已有�
 
 > **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
-### 示例 1：守恒任务与教学时机（解析稿应用示例，非已核原著教学实录）
-- **问题**：在守恒结构形成前教运算，儿童是否真能学会？
-- **方法论的使用**：以守恒实验为证——儿童判断被知觉外观劫持，无法可逆运算，此时教运算只能靠记忆模仿。
-- **结论**：该示例提示应检查理解结构与任务要求是否匹配；不能据此断言所有超前教学都低效或有害。
-- **结果**：说明守恒任务可用于研究儿童推理方式；它本身不能推出全球数学教育发生了统一转向。
+### 示例 1：长度判断与发展准备（第一部分p.65；原著案例）
+- **问题**：儿童已确认两根木条等长，但一根稍微伸出时，为什么又判断它更长？
+- **方法论的使用**：原著指出，5—6岁儿童可能把“更长”理解为伸得更远，而非长度测量关系；教学需结合其当前的序列关系和测量结构安排任务。
+- **结论**：成熟为操作打开可能性，但经验、任务表述与操作协调共同影响学习表现。
+- **结果**：提供发展准备与任务要求不匹配的原著例子；不能把某个年龄段作为统一教学门槛。
 
 ### 示例 2：分数教学的降阶决策（蒸馏者构造示例）
 - **问题**：学生背得出分子分母，却判断不了 1/2 与 1/3 谁大。
