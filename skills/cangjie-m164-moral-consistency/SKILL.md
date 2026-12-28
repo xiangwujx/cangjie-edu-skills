@@ -4,7 +4,7 @@ description: |
   当成人要求孩子诚实、自制或守规矩，却发现自己的规则、威胁、承诺与实际行为不一致时使用。语言信号：「威胁不兑现」「说到做不到」「同样行为处罚不一」「如何以身作则」。适用于家庭管教、课堂规则执行、承诺兑现与成人示范审查。英文触发：adult modeling / moral consistency / consistent rule enforcement / follow-through.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
-source_chapter: 第三篇“Moral Education”，关于成人命令与惩罚的一致性、虚假威胁、规则反复及培养儿童自我管理的论述。
+source_chapter: 第三篇“Moral Education”（1861伦敦版，pp. 105–143），关于成人命令与惩罚的一致性、虚假威胁、规则反复及培养儿童自我管理的论述。
 tags: [moral-consistency, honesty, adult-modeling, rule-enforcement]
 related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-principle, cangjie-m164-curriculum-politics]
 ---
