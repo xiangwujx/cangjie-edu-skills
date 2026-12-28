@@ -5,7 +5,7 @@ description: |
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
 source_chapter: 3「全书思维框架·第一环研究孩子（第1—2章）」；4.1「分篇论点·研究孩子」；6「心灵教育九步闭环·第一步研究孩子」；6「九步闭环实操·季娜案例」
 tags: [individualization, case-study, observation, onboarding, relationships]
-related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-five-education-lens, cangjie-m127-joy-calibration]
+related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-five-education-lens, cangjie-m127-joy-calibration, cangjie-m73-non-evaluative-observation, cangjie-m121-documentation-trace, cangjie-m168-continuous-observation-diary]
 ---
 
 # 研究孩子：一切教育从认识这个具体的人开始
