@@ -117,7 +117,6 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 - contrasts-with: `cangjie-m175-teacher-withdrawal`（一个讲课堂结构，一个讲教师节律）
 - contrasts-with: `cangjie-m179-confucian-inquiry-community`（P4C公共理由检验 vs 儒家教学相长与启发时机）
 
-- contrasts-with: `cangjie-m175-teacher-withdrawal`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1版本、目录和七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表真实课堂效果或长期学习成效。
