@@ -4,6 +4,7 @@ description: |
   当两个认知结构可能通过某种逻辑中介发生影响时，使用本Skill分析迁移通道是否真实存在、方向是否对称，以及影响究竟来自概念本身还是共享的逻辑操作。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Jean Piaget's original French preface, pp.7–9; English translation Chapters 7–8 as supplementary reference
+source_chapters: "Original French preface, pp.7–9; English translation Chapters 7–8 as supplementary references"
 source_coverage: original_french_preface_full_text_plus_translation_toc
 status: accepted
 internal_review: passed
