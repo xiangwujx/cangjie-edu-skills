@@ -3,8 +3,8 @@ name: cangjie-m88-bridging-construction
 description: |
   当你面对一堆分离的现象，想建构一个能统一解释它们的最小实体/理论，或想知道如何做"从现象到机制"的理论创新时使用。语言信号：「怎么用一套东西解释很多现象」「核心机制是什么」「从现象到理论怎么走」「最小模型」。适用于理论建模、研究设计、产品机制提炼、跨领域解释框架构建；不适用于只需描述现象或套用现成流程的场景。英文触发：bridge construction / theoretical modeling / unifying explanation / minimal mechanism.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
-source_chapter: 4.1「应用了哪些方法·桥接式理论建构」；4.2「问题—分析—解决的推理路径」；4.3「五步可复用流程（Hebb 式解题闭环）」；5.3「推理引擎」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
+source_edition: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*, John Wiley & Sons, New York, 1949 first edition, approximately 335 pages. Primary text: Max Planck Institute repository scan of the 1949 edition. Source coverage limit: title page, preface, complete table of contents and readable body through approximately printed p.174 (Chapter 8 opening) were read; Chapter 8 later pages and Chapters 9–11 are not fully available in the extracted scan. This is a theoretical neuropsychological work; its hypotheses must not be represented as established modern neuroscience.
+source_chapter:原著正式锚点：Preface及Chapter 1 “The Problem and the Line of Attack”（p.1）。Hebb确实尝试桥接神经生理学与行为心理学；旧解析文件的4.1—5.3及“五步最小实体法”均为内部锚点和分析者流程，不是原著方法。
 tags: [theory-building, modeling, unification, mechanism, reasoning]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivation, cangjie-m88-falsifiability-audit, cangjie-m88-phase-sequence-attention]
 ---
