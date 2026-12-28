@@ -28,3 +28,8 @@ The 1984 bibliographic record is corroborated by ERIC, WorldCat, Google Books, a
 - Do not conflate the 2004 anniversary edition with the original 1984 text.
 - Do not generalize findings from U.S. elementary and secondary schools without contextual validation.
 - Upgrade claim status only after the original edition's relevant chapters have been checked directly.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m134-core-skill-cross-audit-2026-12-28.md`。
