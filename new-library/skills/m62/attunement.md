@@ -6,6 +6,7 @@ acceptance_scope: internal_coherence_only
 source_coverage: partial_1985_metadata_only
 candidate_chapters: ["The Sense of a Subjective Self: II. Affect Attunement"]
 reviewed_on: 2026-12-27
+related_skills: [winnicott-infant-as-person-observation, cangjie-m144-mother-child-attachment-and-moral-development, cangjie-m112-active-listening, cangjie-m121-listening-as-pedagogical-practice]
 ---
 # R — Role
 
