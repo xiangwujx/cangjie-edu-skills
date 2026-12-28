@@ -3,8 +3,8 @@ name: cangjie-m109-forgetting-rediagnosis
 description: |
   当学生或自己"学了又忘、背了还是混"，你想判断遗忘的真正机制再决定复习处方时使用。语言信号：「学了又忘」「背了还是记不住」「复习怎么安排」「为什么会混淆」。适用于复习计划设计、错题归因、个人知识库整理；不适用于程序性技能遗忘或痕迹衰退主导的简单记忆任务。英文触发：forgetting / obliterative subsumption / memory decay / interference / consolidation.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 2.2「遗忘的同化理论」；3.1案例2「遗忘曲线的再解释」；4.2「模糊性同化（Obliterative Subsumption）与保持」；7.2核心短句4（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: David P. Ausubel, *Educational Psychology: A Cognitive View*, Holt, Rinehart and Winston, New York, 1968 single-author first edition, xviii + 685 pages, ISBN 9780030696404 / 0030696402, Library of Congress Control Number 68020077. Exclude the 1978 version that adds Joseph D. Novak and Helen Hanesian, and the 1976 Spanish translation. Source coverage: a third-party hosted 662-page English scan/OCR contains title/copyright pages, Ausubel's January 1968 preface, full 17-chapter contents, body, references and index; core chapters were searched and sampled, not every page proofread. The scan is not publisher-authorized, OCR has recognition errors, and printed pagination differs from scan pages.
+source_chapter:原著正式章节锚点：Chapter 3 “Meaningful Reception Learning and Retention”（pp.83–126），讨论保持、遗忘与同化性模糊化等理论。删除“遗忘不是学习失败，而是同化代价”等伪引文和单因解释；旧解析文件9.4年度审计为内部工具。
 tags: [forgetting, subsumption, retention, discriminability, review-strategy]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-advance-organizer, cangjie-m109-five-step-lesson-loop]
 ---
