@@ -1,15 +1,17 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Dewey's psychological account is an early twentieth-century framework; do not present it as a contemporary validated personality model."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-habit-judgment-responsiveness
 description: Develop character as an organised capacity for effective action, intelligent judgment, and emotional responsiveness.
 source_chapters:
   - "Chapter V, The Psychological Aspect of Moral Education"
-
+---
 # 习惯、判断与情感回应的品格结构
 ## R — Role
 把品格理解为能够在具体情境中发动行动、作出判断并回应他人需要的动态力量系统。
