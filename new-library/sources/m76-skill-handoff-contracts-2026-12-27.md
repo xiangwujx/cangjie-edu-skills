@@ -64,3 +64,6 @@
 - 九步法已降为本库协调器，避免与其他专项Skill重叠。
 
 复审结论：七项均有独立决策问题；不需合并。意识化不量表化，“五条件”和“九步法”不归为原著固定模型。
+
+## 2026-12-28结构补充
+七项Skill已补入claim_status与按功能定制的quality_checks；R/I/A1/A2/E/B结构复核通过。原著连续正文未读取，source_coverage保持bibliographic_and_partial_toc。
