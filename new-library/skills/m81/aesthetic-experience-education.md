@@ -5,6 +5,7 @@ source_chapters: XIII
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+related_skills: [cangjie-m124-aesthetic-dual-role-guard, cangjie-m121-hundred-languages-expression, cangjie-m126-narrative-imagination-judgment, cangjie-m127-reading-as-creative-experience]
 claim_status: [textual_synthesis, operationalization]
 ---
 
