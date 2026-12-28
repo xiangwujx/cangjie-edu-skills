@@ -3,8 +3,8 @@ name: cangjie-m103-transitional-window
 description: |
   当你面对"要不要教、何时教、教谁"的抉择，纠结该等孩子成熟些还是现在就训练，或发现同一方法对有些人有效对有些人无效时使用。语言信号：「现在教是不是太早」「他还没准备好吧」「怎么同样的课有人会有人不会」「该等待还是催一催」。适用于教学设计、培训对象筛选、带教资源分配、判断学习黄金窗；不适用于无结构的纯记忆任务或只需统一流程的场景。英文触发：transitional period / readiness / zone of proximal development / teachable moment / adaptive instruction.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「过渡期（Transitional Period）」；1.2立论一（结构约束律）；7.1论点一；1.4终极命题；六·第二步窗口定位（解析文件内部锚点，非原著正式章节）
+source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
+source_chapter:直接文本锚点：Piaget 1974年法文原著序言pp.5–11（全文已读）。同一实验因素可能因发展水平不同产生无效、正向加速或暂时负向扰动；不能写成“只有过渡期儿童受益”。该观点归属Piaget序言。
 tags: [transitional-period, readiness, diagnosis, adaptive-instruction, teachable-moment]
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-nine-step-loop, cangjie-m103-action-before-verbal, cangjie-m103-leverage-concept]
 ---
