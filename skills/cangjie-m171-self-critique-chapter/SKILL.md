@@ -63,13 +63,13 @@ Waterhouse（2006）等学者对多元智能理论的实证支持提出批评；
 
 - 「这份方案有没有自曝弱点 / 会不会是自卖自夸」
 - 「理论哪里会被推翻 / 最脆弱的一环是什么」
-- 「怎么写局限才显得可信」
+- 「如何准确披露局限与未决问题」
 - 英文：self-critique / state limitations / steelman objections / falsifiability / disclose limitations
 
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m171-eight-criteria-gate` 的区别：判据准入是"设立门槛让别人过"，自设批评章是"让自己过审查"，一个是审人、一个是审己。
-- 与 `cangjie-m171-evidence-convergence` 的区别：证据会师堆正面证据，自设批评章主动找反证，方向相反、共同服务于信用。
+- 与 `cangjie-m171-evidence-convergence` 的区别：证据会师堆正面证据，自设批评章主动找反证，方向相反、共同提高论证的可复核性。
 
 ---
 
