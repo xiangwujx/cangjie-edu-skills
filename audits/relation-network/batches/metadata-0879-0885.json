@@ -1,0 +1,90 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 879,
+    "end": 885,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m182-three-interests-check",
+      "related_skills": [
+        "cangjie-m182-two-tasks-audit",
+        "cangjie-m182-experience-ladder-triangle",
+        "cangjie-m182-subject-experience-thinking"
+      ],
+      "blob_sha": "67da939b50d3025a8ad61d2a2b5b213194c56ad5"
+    },
+    {
+      "id": "cangjie-m182-two-tasks-audit",
+      "related_skills": [
+        "cangjie-m182-three-interests-check",
+        "cangjie-m182-knowledge-triage",
+        "cangjie-m182-clown-hat-detector"
+      ],
+      "blob_sha": "4669d0bb003b7753ab4823cb0634605c458b33b7"
+    },
+    {
+      "id": "cangjie-m183-dual-capacity-lens",
+      "related_skills": [
+        "cangjie-m183-whole-utterance-trial",
+        "cangjie-m183-nine-step-creative-loop",
+        "cangjie-m183-liberation-audit",
+        "cangjie-m183-tacit-guardian"
+      ],
+      "blob_sha": "6bd113a335ae2e7e52b31a70dde3553775b90aa8"
+    },
+    {
+      "id": "cangjie-m183-forest-before-trees",
+      "related_skills": [
+        "cangjie-m183-whole-utterance-trial",
+        "cangjie-m183-dual-capacity-lens",
+        "cangjie-m183-nine-step-creative-loop",
+        "cangjie-m183-tacit-guardian",
+        "cangjie-m182-experience-ladder-triangle"
+      ],
+      "blob_sha": "278df893bb0bbfdb7fca67017652e1737d114bf6"
+    },
+    {
+      "id": "cangjie-m183-liberation-audit",
+      "related_skills": [
+        "cangjie-m183-dual-capacity-lens",
+        "cangjie-m183-nine-step-creative-loop",
+        "cangjie-m183-tacit-guardian",
+        "cangjie-m183-trial-error-reframe"
+      ],
+      "blob_sha": "9ad818c2b11121e6d3ffb6aea1a70dae30c1cddd"
+    },
+    {
+      "id": "cangjie-m183-nine-step-creative-loop",
+      "related_skills": [
+        "cangjie-m183-dual-capacity-lens",
+        "cangjie-m183-forest-before-trees",
+        "cangjie-m183-whole-utterance-trial",
+        "cangjie-m183-trial-error-reframe",
+        "cangjie-m183-liberation-audit",
+        "cangjie-m183-tacit-guardian"
+      ],
+      "blob_sha": "43972ff0bd2385b944fa484ba63796f53674f5f0"
+    },
+    {
+      "id": "cangjie-m183-tacit-guardian",
+      "related_skills": [
+        "cangjie-m183-dual-capacity-lens",
+        "cangjie-m183-liberation-audit",
+        "cangjie-m183-nine-step-creative-loop",
+        "cangjie-m183-forest-before-trees"
+      ],
+      "blob_sha": "ff84f731f5425b3aac39c6582556f4da813dc14a"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
