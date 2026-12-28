@@ -285,20 +285,31 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 
 ## m81 — Л. С. Выготский, *Педагогическая психология: Краткий курс* (1926)
 
-原著语言：俄语。Москва：Работник просвещения，1926年，348页。目标文本为俄语初版；英文1992/1997译本及1991/1996俄文再版仅辅助对照。RSL记录确认原文全文可在Viewer开放阅读，MSUPE提供在线全文入口；当前已核对书目与19章目录，尚未读取足够连续正文。source_coverage为bibliographic_and_partial_toc。
+原著语言：俄语。Москва：Работник просвещения，1926年，348页。书目与19章目录按1926年初版核对。RSL标注初版全文开放，MSUPE提供在线阅读器；本轮另取得1991年俄文重印本连续文本，并选读作者正文第I、II、III、IV、VI、VII、VIII、IX、X、XI、XII、XIII、XIV、XV、XVI、XVII、XVIII、XIX章选段。1991年版的编者导论、后附1935年文章及编辑评论均与1926年正文分开；尚未对1926年初版扫描件逐页校勘。source_coverage为bibliographic_and_partial_text。
 
-旧版7项候选中，4项元方法降为全库共享工具，3项作者方法候选待原文核验。按19章目录扫描新增候选，不设七项上限。
+**当前状态：11项核心Skill通过内部逻辑与职责交叉验收。** 这不代表348页原著初版全文已完整可得或逐页核验。旧版四项元方法降为全库共享工具；stimulus-history-diagnosis重建为reaction-conditions-analysis；instruction-leads-development不接受为作者方法，禁止倒灌后期ZPD；teachability-design拆分为情绪、注意、记忆等独立功能。
+
+| 序号 | Skill文件 | 核心功能 | 原著章节 |
+|---:|---|---|---|
+| 1 | [reaction-conditions-analysis.md](skills/m81/reaction-conditions-analysis.md) | 行为反应条件分析 | II–IV |
+| 2 | [social-environment-organization.md](skills/m81/social-environment-organization.md) | 社会环境组织与学习者主动性 | IV、XI |
+| 3 | [emotional-behavior-coordination.md](skills/m81/emotional-behavior-coordination.md) | 情绪行为协调 | VI |
+| 4 | [attention-orienting-organization.md](skills/m81/attention-orienting-organization.md) | 注意定向组织 | VII |
+| 5 | [memory-consolidation-association.md](skills/m81/memory-consolidation-association.md) | 记忆巩固与经验联结 | VIII |
+| 6 | [labor-education-type-diagnosis.md](skills/m81/labor-education-type-diagnosis.md) | 劳动教育类型辨析 | X |
+| 7 | [age-social-adaptation-analysis.md](skills/m81/age-social-adaptation-analysis.md) | 年龄与社会适应情境分析 | XI |
+| 8 | [aesthetic-experience-education.md](skills/m81/aesthetic-experience-education.md) | 审美经验教育 | XIII |
+| 9 | [exercise-fatigue-regulation.md](skills/m81/exercise-fatigue-regulation.md) | 练习与疲劳调节 | XIV |
+| 10 | [specific-aptitude-goal-design.md](skills/m81/specific-aptitude-goal-design.md) | 特定能力与个别教育目标 | XVI–XVII |
+| 11 | [child-study-method-selection.md](skills/m81/child-study-method-selection.md) | 儿童研究方法选择 | XVIII |
 
 - 来源审计：`sources/m81-vygotsky-pedagogical-psychology-source-audit-2026-12-27.md`
 - 旧候选审计：`sources/m81-legacy-candidate-audit-2026-12-27.md`
 - 候选扩展：`sources/m81-method-candidate-expansion-2026-12-27.md`
 - 职责交接：`sources/m81-skill-handoff-contracts-2026-12-27.md`
-
+- 当前状态：`sources/m81-current-status-2026-12-27.md`
 - 阶段验收：`sources/m81-stage-acceptance-2026-12-27.md`
-- 旧Skill交叉审计：`sources/m81-legacy-skill-cross-audit-2026-12-27.md`
-
-- 最终验收：`sources/m82-final-acceptance-2026-12-27.md`
-
+- 交叉审计：`sources/m81-legacy-skill-cross-audit-2026-12-27.md`
 
 ## m83 — Gareth B. Matthews, *Philosophy and the Young Child* (1980)
 
