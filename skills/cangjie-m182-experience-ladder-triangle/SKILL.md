@@ -3,7 +3,7 @@ name: cangjie-m182-experience-ladder-triangle
 description: |
   当你要教一个抽象概念却直接上公式定义、学生听不懂；或反过来学生只有体验却跟不上符号，想安排"经验—抽象—想象"的学习次序时使用。语言信号：「先讲概念还是先举例」「他没概念怎么教」「讲了定义还是不懂」「怎么让他真的理解」。适用于概念课设计、备课流程、项目式学习与自我学习设计；不适用于纯事实记忆或抽象能力尚未发展到对应阶段的低龄儿童。英文触发：experience before abstraction / ladder to the universal / cat in the gallery / imagination feeds abstraction.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于“经验世界”“通往普遍世界的云梯”及想象、抽象能力关系的论述。经验—抽象—想象三角为本Skill重建，不是作者正式命名模型。
 tags: [experience-first, abstraction, imagination, learning-sequence, concept-teaching]
 related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-three-interests-check, cangjie-m182-subject-experience-thinking, cangjie-m183-forest-before-trees]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-three-interests-che
 
 ## R — 原文 (Reading)
 
-> 「猫在画廊里看画——鉴赏之前，先有经验世界。」【原文·短句】「在看不见摸不到的世界里思考——抽象是通往普遍世界的云梯。」【原文·短句】
+> 「猫在画廊里看画——鉴赏之前，先有经验世界。」【目录标题；逐字页码待核】「在看不见摸不到的世界里思考——抽象是通往普遍世界的云梯。」【目录标题；逐字页码待核】
 
-— 据解析文本「7.2 核心短句」与「4.2 经验世界／抽象能力」【原文】，锚点：3第四环、4.1篇二之二/三、6第四/五/六步、9.1三角模型
+— 据解析文本「7.2 核心短句」与「4.2 经验世界／抽象能力」【转述·概括；未逐字核验】，锚点：3第四环、4.1篇二之二/三、6第四/五/六步、9.1三角模型
 
 ---
 
