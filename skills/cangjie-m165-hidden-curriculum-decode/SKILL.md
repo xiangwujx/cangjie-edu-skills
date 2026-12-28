@@ -1,12 +1,12 @@
 ---
 name: cangjie-m165-hidden-curriculum-decode
 description: |
-  当你想读懂一所学校、一个组织或一套日常安排"没写进规则却在教什么"——作息、排队、评分、表扬、等待方式在悄悄教哪些规则时使用。语言信号：「学校到底在教什么」「规则没写但人人都懂」「孩子怎么变得守时顺从」「那些没写出来的规矩」。适用于课堂/班级文化诊断、组织文化审查、育儿与培训环境设计；不适用于只看显性的课程文本或规章制度条文本身，也不把一切常规都读成压迫。英文触发：hidden curriculum / unintended learning / school culture / implicit rules。
+  当你要观察学校、班级或组织中的重复日常安排——如排队、评分、表扬、等待、举手和分组——并判断它们可能传递什么未明言规范时使用。重点是微观日常实践及其社会化效应，解释必须以情境证据支持；若问题是学校制度把学分、证书和升级当成教育本身，使用 M69。英文触发：daily routines hidden curriculum / implicit norms / school socialization practices.
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
 source_chapter: 第5章“The Hidden Curriculum and the Nature of Conflict”（1990年第二版，pp. 82–104）；隐性课程的早期经典讨论另参照Jackson 1968 *Life in Classrooms*。日常规则解码链为本Skill建构。
 tags: [hidden-curriculum, implicit-rules, school-culture, routine, socialization]
-related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-audit, cangjie-m165-crack-resistance, cangjie-m165-curriculum-genealogy]
+related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-audit, cangjie-m165-crack-resistance, cangjie-m165-curriculum-genealogy, cangjie-m69-hidden-curriculum-decode]
 ---
 
 # 隐性课程解码：读出"没写在课表上"的那套规则
@@ -51,26 +51,20 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-au
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 想诊断一个班级/学校真正教出了什么品性，而不只看课程表。
-2. 设计组织或家庭的日常安排，想意识到它在"悄悄教"什么。
-3. 孩子变得守时、顺从、爱竞争，想知道是哪些日常动作塑造的。
-4. 文件制度写得很好，却落不了地，想找出日常层面的阻力。
-5. 想找到"官方说法"与"真实实践"之间的裂缝作为改变入口。
+1. 你想分析课堂或组织日常安排在无明文要求时，持续训练了哪些行为习惯。
+2. 你怀疑排队、评分、表扬、等待或分组方式传递了特定规范。
+3. 你需要把观察到的日常事实与对其隐性意义的解释分开，并寻找替代解释。
 
 ### 语言信号（出现这些就应激活）
 
-- 「学校/公司到底在教什么 / 那些没写出来的规矩」
-- 「孩子怎么变得守时顺从 / 人人都在卷」
-- 「制度写了但没人遵守 / 潜规则」
-- 英文：hidden curriculum / implicit rules / unintended learning / school culture
+- 「这些日常规则在教孩子什么 / 规则没写却人人遵守」
+- 「评分、排队和表扬在传递什么价值」
+- 「怎样观察学校的隐性规范」
+- 英文：daily routines hidden curriculum / implicit norms / school socialization practices
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m165-selective-tradition-lens` 的区别：选择性传统审"写在纸面上的清单"；本 skill 审"没写出来的日常规则"。
-- 与 `cangjie-m165-labeling-audit` 的区别：隐性课程看"日常动作教什么"；标签政治看"命名如何处置人"，后者是日常链的末端。
-- 与 `cangjie-m165-crack-resistance` 的区别：本 skill 描述日常秩序如何再生产；裂缝 skill 寻找秩序偏离之处作为反抗入口。
-
----
+- 与M69不同：M165从日常惯例追踪规范传递；M69分析学校制度、证书和教育商品化的宏观信念。
 
 ## E — 可执行步骤 (Execution)
 
