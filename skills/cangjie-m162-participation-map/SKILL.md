@@ -4,7 +4,7 @@ description: |
   当你要带新人、设计学徒制或团队融入，想让学习者真正进入实践共同体、而不是只积累知识时使用。语言信号：「新人怎么带」「怎么让他真正融入团队」「什么时候让他上手」「学徒该怎么安排」。适用于师徒制、团队融入、组织学习、课程中的实践环节设计；不适用于共同体缺位且无法搭建的情境，也不用于只需要传递信息的纯讲授。英文触发：legitimate peripheral participation / LPP / community of practice / apprenticeship / onboarding.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第3章“Life after School”（pp.49–75）与第7—8章（pp.145–190）关于活动参与、社会组织和实践结构的讨论。合法边缘性参与（LPP）是Lave与Wenger 1991年后续理论，不是本书1988年的正式模型。
+source_chapter: 第3章“Life after School”（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）与第7章（pp.145–169；https://doi.org/10.1017/CBO9780511609268.008）、第8章（pp.170–190；https://doi.org/10.1017/CBO9780511609268.009）关于活动参与、社会组织和实践结构的讨论。合法边缘性参与（LPP）是Lave与Wenger 1991年后续理论，不是本书1988年的正式模型。
 tags: [LPP, community-of-practice, apprenticeship, onboarding, identity]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognition, cangjie-m162-dual-scenario-training, cangjie-m162-transfer-cooling]
 ---
