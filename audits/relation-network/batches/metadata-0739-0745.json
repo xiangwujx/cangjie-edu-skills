@@ -1,0 +1,91 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 739,
+    "end": 745,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m162-situation-audit",
+      "related_skills": [
+        "cangjie-m162-transfer-cooling",
+        "cangjie-m162-equivalence-check",
+        "cangjie-m162-distributed-cognition",
+        "cangjie-m162-problem-deconstruction"
+      ],
+      "blob_sha": "72332722c49527922e29a2ea1882be299175d1ce"
+    },
+    {
+      "id": "cangjie-m162-transfer-cooling",
+      "related_skills": [
+        "cangjie-m162-situation-audit",
+        "cangjie-m162-equivalence-check",
+        "cangjie-m162-dual-scenario-training",
+        "cangjie-m162-participation-map"
+      ],
+      "blob_sha": "8cdc0a7364f85d3203a242c922b2eaade098f7dc"
+    },
+    {
+      "id": "cangjie-m163-assessment-loop",
+      "related_skills": [
+        "cangjie-m163-evaluation-formula",
+        "cangjie-m163-behavioral-objective",
+        "cangjie-m163-blueprint-table",
+        "cangjie-m163-quality-triad",
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m116-alignment-chain",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m119-backward-design",
+        "cangjie-m150-performance-objective"
+      ],
+      "blob_sha": "c0958fb961b7ac91a9c6a78b1e377236862c512b"
+    },
+    {
+      "id": "cangjie-m163-behavioral-objective",
+      "related_skills": [
+        "cangjie-m163-blueprint-table",
+        "cangjie-m163-evaluation-formula",
+        "cangjie-m163-assessment-loop",
+        "cangjie-m117-behavioral-objective"
+      ],
+      "blob_sha": "a5c56454a324fe75dc15e430adffe0ade4d242cb"
+    },
+    {
+      "id": "cangjie-m163-blueprint-table",
+      "related_skills": [
+        "cangjie-m163-behavioral-objective",
+        "cangjie-m163-item-type-match",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "b1b627f718a1870e64840e6e53d2fd7191995841"
+    },
+    {
+      "id": "cangjie-m163-dual-reference",
+      "related_skills": [
+        "cangjie-m163-evaluation-formula",
+        "cangjie-m163-assessment-loop",
+        "cangjie-m163-behavioral-objective"
+      ],
+      "blob_sha": "ac4a16e42ff360ef19571de14d39d6f7d0b42568"
+    },
+    {
+      "id": "cangjie-m163-evaluation-formula",
+      "related_skills": [
+        "cangjie-m163-assessment-loop",
+        "cangjie-m163-dual-reference",
+        "cangjie-m163-behavioral-objective"
+      ],
+      "blob_sha": "28a66a364e27ad3c3a6385c1d77c9668b8304ecc"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
