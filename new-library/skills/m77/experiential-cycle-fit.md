@@ -2,6 +2,8 @@
 id: illeris2007-experiential-cycle-fit
 name: 经验学习循环适配审查
 skill_type: learning-design
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "2017 English second edition, Figure 5.1 (Kolb model; attributed to David Kolb, not Illeris; edition-specific anchor)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
