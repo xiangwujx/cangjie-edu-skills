@@ -117,6 +117,8 @@ related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cang
 - composes-with: `cangjie-m112-shifting-gears`（遭遇防御或窗口变化时换挡）
 - audited-by: `cangjie-m112-no-lose-method`（倾听是冲突共创的前置）
 
+- composes-with: `cangjie-m73-listening-first-protocol`（把主动倾听技术嵌入课堂对话次序）
+- composes-with: `cangjie-m79-engrossment-listening`（将技术性回应与专注接收结合）
 ## 审计信息
 
 - **三重验证**：V1 ✓（四.2积极倾听、一.2立论二、三 第三环、六 第三步、七.1论点四多处佐证）／V2 ✓（可外推到夫妻、职场、朋友沟通）／V3 ✓（"目的不是给答案而是让对方自己找到""说出即疗愈"为反直觉判断）
