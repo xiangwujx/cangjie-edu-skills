@@ -3,7 +3,8 @@ name: cangjie-m85-dilemma-interview
 description: |
   当你想诊断一个人的道德推理、设计一场讨论、或把"谁对谁错"的争吵转成"凭什么"的追问时使用——用一个义务冲突的两难故事逼出理由，再按结构而非答案评分。语言信号：「怎么真正了解一个人的想法」「别吵对错问理由」「设计道德两难」「结构评分」。适用于德育访谈、伦理培训、冲突调解、研究编码；不适用于只需事实核对或没有价值冲突的场合，也不把两难当人格测验。英文触发：dilemma interview / moral judgment interview / structure not content scoring / Heinz dilemma.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第4章「方法论篇：两难故事与结构评分」；第3章「F2 方法论框架」；第6章「核心论点·两难故事法」；第8章「实操方法论④ 自我两难访谈」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 第4章「方法论篇：两难故事与结构评分」；第3章「F2 方法论框架」；第6章「核心论点·两难故事法」；第8章「实操方法论④ 自我两难访谈」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
 tags: [dilemma, moral-interview, structure-scoring, value-conflict, diagnosis]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-plus-one-dialogue, cangjie-m85-reversibility-test]
 ---
