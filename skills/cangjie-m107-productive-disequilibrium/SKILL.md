@@ -3,7 +3,8 @@ name: cangjie-m107-productive-disequilibrium
 description: |
   当你想让人真正学会而不是"听懂就算"，需要设计一个让旧方法必然失灵的小任务时使用。语言信号：「怎么让他发现自己的方法不行」「设计一个反例」「别把困难都抹平」「要制造一点认知冲突」。适用于课堂导入、培训任务设计、产品新手引导、纠正根深蒂固的直觉；不适用于学习者已崩溃或基础技能尚需直接操练的场景。英文触发：productive disequilibrium / cognitive conflict / design a failing task / accommodation / pose a disconfirming situation.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_chapter: 第四节③设（情境制造）；第三节框架四结论c（失衡是学习的引擎）；第三、四章（皮亚杰同化—顺应）；第七节实操③情境设计；第一节制度线「新数学改革失败」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
+source_chapter: 第四节③设（情境制造）；第三节框架四结论c（失衡是学习的引擎）；第三、四章（皮亚杰同化—顺应）；第七节实操③情境设计；第一节制度线「新数学改革失败」（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
 tags: [disequilibrium, accommodation, task-design, cognitive-conflict, teaching]
 related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-viability-over-truth, cangjie-m107-construct-audit]
 ---
