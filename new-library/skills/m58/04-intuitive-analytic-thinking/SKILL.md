@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["4"]
 tags: [直觉思维, 分析思维, 猜想, 论证, 反馈]
 claim_status: [原著明示, 文本概括, 操作化扩展]
+related_skills: [cangjie-m139-empirical-scientific-thinking, cangjie-m139-reflective-thinking-definition, cangjie-m140-thinking-in-education]
 ---
 
 # R — Role
