@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_snippets_and_secondary_evidence_only
 claim_status: original_framework_as_reported_plus_analyst_operationalization
 tags: [raths, harmin, simon, values-clarification, value-education]
-related_skills: [cangjie-m114-value-indicator-vs-value, cangjie-m114-clarifying-response-dialogue, cangjie-m114-value-action-pattern-verification]
+related_skills: [cangjie-m114-value-indicator-vs-value, cangjie-m114-clarifying-response-dialogue, cangjie-m114-value-action-pattern-verification, kohlberg-value-education-anti-indoctrination]
 ---
 
 # 七项价值形成审查：按选择、珍视、行动三过程核验
