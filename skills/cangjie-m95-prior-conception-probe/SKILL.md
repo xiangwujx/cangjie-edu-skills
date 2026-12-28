@@ -4,8 +4,8 @@ description: |
   当你需要用开放任务、预测、图示或原话解释，先把学习者已有的朴素理解外显出来，并判断哪些经验可作为新学习资源、哪些错误需要调整时使用。重点是前概念的引出与资源辨别，不负责设计完整的认知冲突重建流程或细分心智模型参数。英文触发：elicit prior conceptions / prior knowledge probe / learner's own explanation / resources and misconceptions.
 
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，4.2、六等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第1章「学习：从猜测到科学」；第3章「学习与迁移」；第7章「有效教学」；4.2「前概念」精释；六.第一步「前概念探针（Elicit）」（其中4.2、六等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
+source_chapter:原著正式章节锚点：Chapter 1 “Learning: From Speculation to Science”（p.3），并联系Chapter 3迁移和Chapter 7有效教学。先前知识/前概念重要有原文依据；“探不出就不开始新授”是解析者硬规则，原著允许诊断、讲授和指导结合。旧解析文件4.2、六.第一步为内部锚点。
 tags: [prior-knowledge, misconception, diagnosis, elicitation, teaching]
 related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-evidence-teaching-loop, cangjie-m95-metacognition-check, cangjie-m95-four-centered-audit]
 ---
