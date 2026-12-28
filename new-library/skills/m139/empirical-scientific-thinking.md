@@ -42,3 +42,5 @@ source_chapters:
 - inference-control
 - judgment-and-fact-interpretation
 - observation-and-information
+- cangjie-m140-thinking-in-education
+- cangjie-m140-theory-of-knowledge-and-experience
