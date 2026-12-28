@@ -125,6 +125,7 @@ related_skills: [cangjie-m153-illusion-of-competence, cangjie-m153-chunking, can
 - contrasts-with: `cangjie-m153-memory-palace`（一个促理解，一个助记忆）
 - composes-with: `cangjie-m153-dual-mode-switch`（比喻常在发散期浮现）
 
+- contrasts-with: `cangjie-m153-memory-palace`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1 部分核对。已核对2014年英文版书目信息、作者官网节选中的版权页与全书目录，并用可检索英文文本辅助定位相关章节和部分页码；官网节选仅覆盖前言、目录及第1—2章，后续章节的定位仍需在正式印本或授权电子版复核。当前R栏未把未核验短句标为原著直接引文。中文译本逐页对应尚未核验。
