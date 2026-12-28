@@ -1,19 +1,21 @@
 ---
 source_book: John Hattie, Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement (Routledge, 2009)
 source_edition: "2009 first edition, English, Routledge, ISBN 978-0-415-47618-8 (paperback) / 978-0-415-47617-1 (hardback). Publisher confirms 392 pages and chapter structure. Full original text was not available for line-by-line verification in this run; chapter anchors and scope are verified from the publisher and national library catalogues."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The book synthesizes meta-analyses about achievement in school-aged learners; do not generalize automatically to all educational outcomes."
   - "Effect sizes are comparative summaries, not universal causal constants or direct prescriptions."
   - "Operational procedures below are library-level implementations, not quotations or claims of verbatim author protocols."
----
-
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
 name: cangjie-m135-meta-analysis-evidence-appraisal
 description: |
   评价教育干预效果时，审查元分析证据的来源、质量、异质性与适用范围。
 source_chapters:
   - "Chapter 2, The nature of the evidence: A synthesis of meta-analyses"
-
+---
 # 教育证据综合与元分析质量审查
 
 ## R — Role
