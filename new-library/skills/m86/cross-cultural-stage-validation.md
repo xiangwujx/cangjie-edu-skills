@@ -4,6 +4,7 @@ source_book: The Psychology of Moral Development (1984), chs.8-9
 source_chapters: Turkey longitudinal study; Israel longitudinal study
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ source_coverage: partial_text
 
 ## 验收
 1982年土耳其原始研究和1985年以色列纵向研究提供来源线索；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 分开判断阶段顺序、发展速度与道德内容，不把三者合并为单一“普遍性”结论。
+- [ ] 使用可比访谈、评分规则和纵向证据，并记录翻译、抽样及社会文化条件。
+- [ ] 不把不同文化中的词语相似或一次测验分数相同当作结构普遍性的充分证据。
