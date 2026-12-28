@@ -11,7 +11,7 @@ acceptance_scope: claim_scope_only_not_whole_book
 claim_status: author_argument_summary_plus_operational_extension
 source_book_role: target_book_primary_text_partial
 tags: [educational-technology, definition, artefacts, practices, context]
-related_skills: [cangjie-m100-six-level-context-audit, cangjie-m100-edtech-political-economy-audit]
+related_skills: [cangjie-m100-six-level-context-audit, cangjie-m100-edtech-political-economy-audit, how-people-learn-technology-supported-learning-design, cangjie-m136-technology-affordance-evaluation, merrill-multimedia-instructional-fit, bruner-teaching-aids-fit]
 ---
 
 # 教育技术三方面界定：器物、实践与情境
