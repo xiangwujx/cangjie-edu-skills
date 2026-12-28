@@ -115,12 +115,11 @@ Gardner在《Frames of Mind》第4章及《Intelligence Reframed》中，结合�
 
 ## 审计信息
 
-- **验收状态**：**V1 未通过，当前条目不应作为一部独立书目验收。**七项Skill的内容与M170《Frames of Mind》主题高度重叠，其中部分依据来自1993年十周年版引言，部分来自Gardner 1999年 *Intelligence Reframed*，另有教育应用内容来自1991/1993年后续著作。原解析文件却统一标为《智能的结构》Y.md，未逐条区分来源，造成跨书混引。已将source_book改为“多元智能理论跨书专题”，并逐项标注可识别的来源边界；在完成每条引文与模型的原始文本映射前，不把它视为独立新书，也不宣称V1全部通过。V2为纸面应用推演；V3为理论边界文本检查，均非实证验证。
-- **核心来源一**：Howard Gardner, *Frames of Mind: The Theory of Multiple Intelligences*. Basic Books, 1983; 10th-anniversary edition, Basic Books, 1993, ISBN 9780465025107. 中文译本《智能的结构》，沈致隆译，浙江人民出版社，2013，ISBN 9787213056154。
-- **核心来源二**：Howard Gardner, *Intelligence Reframed: Multiple Intelligences for the 21st Century*. Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111. “生物心理潜能—文化情境激活”的修订定义来自该书pp.33–34，不能误标为《智能的结构》1993年引言或1983年初版原句。
-- **教育应用来源**：Gardner, *The Unschooled Mind* (Basic Books, 1991)；*Multiple Intelligences: The Theory in Practice* (Basic Books, 1993)。多入口点等教育应用框架须根据具体论点标注对应著作。
-- **与M170的重复关系**：M170已按单一原著 *Frames of Mind* 建立七项Skill；M171七项与M170在定义、八判据、双分离/证据、教育应用、智能画像、符号化和自我批评等主题上高度重合。M171应视为跨书扩展专题，不应计作第二本独立原著。当前保留文件，未擅自删除或合并。
-- **理论边界**：Gardner将多元智能作为理论构想持续修订；1999年提出自然观察智能等候选扩展，不应倒置为1983年原著七种候选智能清单。双重分离支持相对可分离性，不等于日常认知中完全独立；多元智能不等于学习风格、人格类型或固定职业标签。
-- **文本核验限制**：已核对上述著作书目、1993年版目录/引言、1999年版目录与修订定义页码；未完成跨书引文逐条核验。所有未注明来源的“金句”和模型暂按解析者转述处理。
-- **书目核对来源**：Basic Books/Hachette官方书目；Indiana University图书馆目录；Google Books目录；Gardner官方推荐书目。
+- **专题性质**：M171是跨书综合Skill组，不是一部独立原著；不作为新增书目计数。
+- **验收状态**：V1七项来源映射与理论归属核验通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上不代表真实课堂效果或心理测量实证。
+- **核心来源**：Gardner, *Frames of Mind* (1983/1993/2004/2011版本与引言)；*The Unschooled Mind* (1991)；*Multiple Intelligences: The Theory in Practice* (1993)；*Intelligence Reframed* (1999)；Gardner (2013) “Multiple Intelligences Are Not Learning Styles”；Waterhouse (2006)及Gardner/Moran (2006)学术争论。
+- **版本边界**：2013年中文《智能的结构》依据二十周年纪念版，含二十周年导言及十周年导言附录；2011年英文第三版另含三十周年导言。1993版与2013中文译本页数目录有差异，已在source_edition中保留，不混用页码。
+- **关键归属规则**：1983年定义与1999年修订定义分开；八项迹象不是多数票算法；证据会聚不设固定来源数量；多通道教学不等于学习风格匹配；组合画像不等于固定标签；理论自审流程是Skill迁移，不推断作者写作动机。
+- **跨库调用**：检索心理学Skill仓库后，未找到可确认适用于构念效度、心理测量或神经心理证据会聚的对应Skill；未声称调用未找到的资源。
+- **完整审计记录**：[M171跨书来源与逻辑审计](../../audits/m171/CROSS-BOOK-SOURCE-AND-LOGIC-AUDIT.md)
 - **审计日期**：2026-12-28
