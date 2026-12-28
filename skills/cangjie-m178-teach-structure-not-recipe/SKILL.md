@@ -3,8 +3,8 @@ name: cangjie-m178-teach-structure-not-recipe
 description: |
   当你要设计一节课、一份教程或一次讲解，想让学习者"看见公式/规则的来历"而非死记步骤时使用。语言信号：「先讲公式还是先讲为什么」「学生只会套题怎么办」「怎么讲才能让他真懂」「教结构还是教套路」。适用于学科教学、写教程、做培训、知识讲解；不适用于纯操作性软件步骤或需要标准一致性认证的流程。英文触发：teach structure not procedure / explain the origin / teach for transfer / insight-based teaching.
 source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
-source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
-source_chapter: 第1章“The Area of the Parallelogram”及相关教学讨论。将其归纳为“教结构、不教程序”是本Skill的教育学提炼；不意味着步骤、练习和程序性知识在教学中没有价值。
+source_edition: Original edition: Harper & Brothers, New York, 1945, 224 pp., edited by Solomon E. Asch. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; the 1959 edition adds three chapters absent from the 1945 first edition: “The Bridge Problem,” “Plus Three, Minus Three,” and “The Square of a Binomial, Learning Arithmetic.” Later reprints include Harper & Row 1971 and the University of Chicago Press Phoenix edition 1982 (reprint of the enlarged edition). Springer/Birkhäuser 2020 reprints the 1945 first edition with a new introduction by Viktor Sarris; it is not the 1959 enlarged edition. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 1945年初版第1章“The Area of the Parallelogram”（p.14起），1959增订版相应章节从p.13起。将其归纳为“教结构、不教程序”是本Skill的教育学提炼；不意味着步骤、练习和程序性知识在教学中没有价值。
 tags: [teaching, structure, transfer, insight, curriculum]
 related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recentering, cangjie-m178-restructuring-tutoring, cangjie-m178-aha-incubation]
 ---
@@ -76,12 +76,12 @@ related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recenteri
 2. **设计"看见来历"的演示**：找一个最小演示（切拼、配对、移补），让结构在该演示中自行显现。
    - 完成标准：演示让结论"可见"，而非教师口述。
    - 判停条件：若演示仍需靠记忆结论才能理解，重-design。
-3. **结论后置**：先让学习者经历演示与重组，再给出公式/规则命名。
-   - 完成标准：结论出现在结构被看见之后。
+3. **连接演示与结论**：让学习者先参与演示与重组，再明确命名公式/规则；必要时可先给目标结论，但必须补足结构来历。
+   - 完成标准：学习者能说明演示如何支持结论，而不只复述结论。
 4. **配一道变式**：给一道表面不同、结构相同的变式题，检验是否真迁移。
    - 完成标准：按预先设定的样本、任务和达标标准记录学习者能否独立解释结构并完成变式；不以未定义的“多数”作为通用阈值。
-5. **教学自检三问**：逐条回答书中三问，确认教的是结构。
-   - 完成标准：三问均有肯定回答，否则回到第2步。
+5. **教学自检三问**：检查学生是否看见公式来历、变式是否检验结构、课堂是否出现可解释的理解变化。
+   - 完成标准：每一问都有课堂证据；不把“顿悟时刻”设为所有课程的必要条件。
 
 ---
 
