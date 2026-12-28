@@ -3,7 +3,8 @@ name: cangjie-m95-evidence-teaching-loop
 description: |
   当你面对"教了却没学会"的完整改进、要从零设计一堂循证课、想把学习科学三大发现落成可复用流程，或需要一套"探针—迁移—复盘"的闭环时使用。语言信号：「教了没学会怎么系统改」「有没有完整的教学流程」「循证教学九步」「怎么让每节课都落地」。适用于课程设计、家教辅导、培训改造、教学复盘；不适用于单次快速答疑或纯知识问答。英文触发：evidence-based teaching / How People Learn framework / teaching loop / iterative instructional design.
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
-source_chapter: 六「解决问题逻辑：循证教学九步闭环」；第三节「全书思维框架」；七.1「7条底层论点」；9.2「从书本到方法论的迁移路径」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，4.2、六等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 六「解决问题逻辑：循证教学九步闭环」；第三节「全书思维框架」；七.1「7条底层论点」；9.2「从书本到方法论的迁移路径」（其中4.2、六等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [evidence-based, teaching-loop, instructional-design, iterative, nine-steps]
 related_skills: [cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-four-centered-audit]
 ---
