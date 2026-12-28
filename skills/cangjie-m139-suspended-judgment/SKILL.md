@@ -3,7 +3,7 @@ name: cangjie-m139-suspended-judgment
 description: |
   当证据还不充分但团队/自己已经急着拍板、表态或站队，或你想训练"先别下结论"的批判习惯时使用。语言信号：「先别急着下结论」「证据还不够」「我可能想错了」「大家别急着投票」。适用于评审、谈判、投资决策、招聘面试、课堂讨论与自我决策；不适用于有硬性时限必须按时收口的场合。英文触发：suspended judgment / critical thinking / withhold conclusion / provisional judgment.
 source_book: 《我们怎样思维》 约翰·杜威
-source_edition: Mixed source editions: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition, Chapter 8 for judgment as interpretation and suspended judgment; and the 1933 Revised Edition, Part I, for the open-mindedness connection. Do not merge the 1933 attitude discussion into the 1910 text. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
+source_edition: "Mixed source editions: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition, Chapter 8 for judgment as interpretation and suspended judgment; and the 1933 Revised Edition, Part I, for the open-mindedness connection. Do not merge the 1933 attitude discussion into the 1910 text. See `new-library/sources/m139-final-acceptance-2026-12-28.md`."
 source_chapter: 第八章「判断：事实的解释」；第六章（悬置判断金句）；1933年版第一部分态度论「虚心」；第五节五步②悬置判断
 tags: [suspended-judgment, critical-thinking, open-mindedness, decision, provisional]
 related_skills: [cangjie-m139-reflective-thinking-lens, cangjie-m139-perplexity-first, cangjie-m139-attitude-skill-unity]
