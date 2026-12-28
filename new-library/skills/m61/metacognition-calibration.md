@@ -6,6 +6,7 @@ acceptance_scope: internal_coherence_only
 source_coverage: partial_2022_frontmatter_only
 candidate_chapters: [5]
 reviewed_on: 2026-12-27
+related_skills: [how-people-learn-metacognitive-self-regulation, cangjie-m132-metacognitive-monitoring]
 ---
 # R — Role
 
