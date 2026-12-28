@@ -4,7 +4,7 @@ description: |
   当你要把真实困境改写成"题目/需求/指标"、或怀疑考核题目本身制造了它想测的问题时使用。语言信号：「这不就是一道题吗」「把需求写清楚」「为什么实际遇到的和题目不一样」「指标达标却没解决问题」。适用于教学设计、需求定义、考核命题、产品指标设定与教育评价批判；不适用于本就需要抽象题目训练的场合。英文触发：problem framing / constructed task / school epistemology / school knowledge critique / measurement critique.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第2章“Missionaries and Cannibals (Indoors)”（pp.21–48）讨论实验室问题任务的历史与文化；第3章“Life after School”（pp.49–75）讨论学校与日常活动的断裂；第5—7章（pp.97–169）对比日常算术实践。
+source_chapter: 第2章“Missionaries and Cannibals (Indoors)”（pp.23–44；https://doi.org/10.1017/CBO9780511609268.003）讨论实验室问题任务的历史与文化；第3章“Life after School”（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）讨论学校与日常活动的断裂；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）至第7章（pp.145–169；https://doi.org/10.1017/CBO9780511609268.008）对比日常算术实践。
 tags: [problem-framing, school-epistemology, measurement-critique, task-design, constructed-difficulty]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-distributed-cognition]
 ---
