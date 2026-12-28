@@ -2,9 +2,9 @@
 name: cangjie-m161-reinvention-principle
 description: |
   当你想直接告诉对方答案、代他做好、或纠结"讲明白"与"让他自己想出来"之间如何取舍时使用。语言信号：「我直接告诉你吧」「讲了他还是不会自己做」「要不要手把手教」「怎么让他真正理解」。适用于亲子陪伴、带团队、教学、知识产品设计；不适用于时间极紧必须直接交付答案、或对方已具备结构只需示范标准动作的场合。英文触发：reinvention / construct yourself / guided discovery / don't tell the answer / active learning.
-source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
-source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 原著锚点：第二部分第1章「The Genesis of the New Methods」及第2章「Education Principles and Psychological Data」关于主动教学法与学习者活动的讨论。再发明原则是对原著立场的操作化，不等于拒绝一切直接教学。
+source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
+source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
+source_chapter: Part II, Chapter 1, “The Genesis of the New Methods”及Chapter 2, “Education Principles and Psychological Data”，关于主动教学法与学习者活动的讨论。再发明原则是对原著立场的操作化，不等于拒绝一切直接教学。
 tags: [reinvention, active-learning, construction, guidance, autonomy]
 related_skills: [cangjie-m161-maturity-training-match, cangjie-m161-disequilibrium-engine, cangjie-m161-action-symbol-ladder, cangjie-m161-image-vs-operation]
 ---
@@ -39,13 +39,13 @@ Piaget强调学习者应主动参与知识的建构与再发现，教师不宜�
 - **问题**：20世纪初"活动教学法"多出于人道主义直觉，缺乏科学支撑。
 - **方法论的使用**：皮亚杰以发生认识论论证主体活动在认知建构中的作用；“科学地基”“力学必然”等措辞是解析稿的强化概括，不能视为实验已证明的普遍因果定律。
 - **结论**：教育科学由此获得区别于一般教学技艺的独立研究对象。
-- **结果**：为探究学习、项目化学习奠定元理论基础。
+- **结果**：为重视学习者主动建构的教学设计提供理论参照；不能据此声称Piaget直接创立或实证验证了所有探究式、项目式教学模式。
 
 ### 示例 2：分数概念中的亲手折剪（蒸馏者构造示例）
 - **问题**：直接讲 1/2 > 1/3，学生背下结论却不会判断。
 - **方法论的使用**：让学生亲手折、剪、拼，记录"分的份数越多，每份越小"，自己发现规律后再引入符号。
 - **结论**：结论必须由学习者从自己的操作中长出，而非由教师给出。
-- **结果**：形成"操作→发现→符号"的完整建构链。
+- **结果**：形成一个由操作、探索到表达的教学示例；不同学科与任务可能需要不同顺序和直接指导。
 
 ---
 
@@ -122,8 +122,12 @@ Piaget强调学习者应主动参与知识的建构与再发现，教师不宜�
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
-- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
-- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 原著书目信息、两部分文本构成与目录锚点核对通过；各Skill具体论点和案例仅部分核对。已核对法文原著 *Psychologie et pédagogie*（Denoël, 1969）、Derek Coltman英译本（Orion Press, 1970，186页）及两种中文译本书目信息。英文版由两篇相隔约30年的文本构成：第一部分“Education and Teaching since 1935”源自Piaget 1965年发表的教育论述；第二部分“The New Methods: Their Psychological Foundations”写于1935年。尚未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无教学干预与学习者表现记录）；V3 未系统检验（尚未完成跨学段、学科、文化环境及反例条件测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*. Paris: Denoël, 1969.
+- **英文参照版**：*Science of Education and the Psychology of the Child*, translated from the French by Derek Coltman, New York: Orion Press, 1970, 186 pp., ISBN 9780670621729. 后续Longman版为同一译本的再版。
+- **中文译本**：①《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页；②《教育科学与儿童心理学》，杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985。两种中文版本的页码和具体措辞不得混用；引用时须注明采用版本。
+- **正式结构**：Part I, “Education and Teaching since 1935”（重刊Piaget 1965年教育论述，含八个主题章节）；Part II, “The New Methods: Their Psychological Foundations”（1935年写作的论文，含“Genesis of the New Methods”与“Education Principles and Psychological Data”两章）。本轮按英文版目录定位；不把Skill内部编号当作原著章节。
+- **理论归属规则**：Piaget的成熟、经验、社会传递、平衡化等发展因素，以及主动方法、动作与运算结构等论述，按原著语境解释。动作—表象—符号三表征模式通常归于Bruner；任何跨理论整合须明确标注。七步流程、四因素归因盘、三探针量表、教学诊断程序均为蒸馏者建构。
+- **文本核验限制**：已核对书目、两部分文本来源、目录与部分可检索正文；未完成全书逐页核验。液体守恒等经典任务如非本书直接案例，须标明来自Piaget其他研究或后续教材，不能挪作本书原著案例。
+- **书目核对来源**：NLM Catalog；Indiana University图书馆目录；CiNii Books；文化教育出版社1981年译本馆藏记录；教育科学出版社2018年译本馆藏记录。
+- **审计日期**：2026-12-28
