@@ -1,11 +1,11 @@
 ---
 name: cangjie-m68-transformative-intellectual
 description: |
-  当你是教师/培训者/专业者，在标准化、问责、流程化的体制里感到自己只是"执行者/技师"，想重新拿回"教什么、为何教、为谁教"的判断权时使用。语言信号：「我只是个教书匠/执行者」「流程规定了我没法判断」「教师到底该有什么角色」「怎么保有专业判断」。适用于教师专业发展、教研共同体、培训者角色反思、领导力培养；不适用于把结构问题完全个人化、或要求每位教师都当"公共斗士"的场合。英文触发：transformative intellectual / teacher as intellectual / deskilling / professional judgment / organic intellectual.
+  当你要分析标准化、问责制和技术理性如何把教师去技能化、切断目的与手段，并寻找在制度约束中恢复专业判断的可行空间时使用。重点是制度结构、课程权力和批判实践；若只是个人职业身份定位或角色反思，使用 M66。英文触发：teacher deskilling / institutional constraints on professional judgment / critical pedagogy and teacher agency.
 source_book: 《批判教育学》 亨利·吉鲁
 source_chapter: 三.3论点2/论点5；三.3概念表（transformative intellectual）；四.1模型M3；五.3表6 S4；表7前提审计；《教师作为知识分子》
 tags: [teacher-role, professional-judgment, deskilling, agency, intellectual]
-related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-educated-hope]
+related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-educated-hope, cangjie-m66-transformative-intellectual]
 ---
 
 # 转化性知识分子：在体制内重设"判断者"角色
@@ -50,25 +50,20 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 教师/培训者感到自己只是流程执行者，想找回判断权。
-2. 设计教师专业发展或教研活动，想超越"操作培训"。
-3. 反思"我为什么教这个、为谁教"。
-4. 在标准化/问责压力下想保有专业自主。
-5. 培养团队的批判意识与公共发声能力。
+1. 教师工作被标准流程、问责指标和技术理性切割，难以参与目的判断。
+2. 你需要分析课程内容、评价制度和组织权力如何限制教师专业自主。
+3. 你要提出兼顾制度约束、资源条件和专业能动性的替代行动。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我只是执行者 / 教书匠 / 流程规定死了」
-- 「教师该有什么角色 / 怎么保有判断」
-- 「专业自主 / 去技能化 / 为谁教」
-- 英文：teacher as intellectual / transformative intellectual / deskilling / professional judgment
+- 「教师为什么越来越像技术员 / 谁决定教什么」
+- 「标准化如何压缩教师判断 / 教师去技能化」
+- 「怎样在制度约束中恢复专业判断」
+- 英文：teacher deskilling / institutional constraints on professional judgment / critical pedagogy and teacher agency
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m68-resistance-reading` 的区别：后者诊断学生行为，本 skill 重构教师自身角色。
-- 与 `cangjie-m68-educated-hope` 的区别：本 skill 定义"谁是行动者"，希望模型提供"为何持续行动"的动力。
-
----
+- 与M66的区别：M68从制度、课程和权力结构解释专业判断受限；M66从个人身份和角色认同出发，定位教师可承担的公共判断。
 
 ## E — 可执行步骤 (Execution)
 
