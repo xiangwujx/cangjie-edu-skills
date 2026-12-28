@@ -6,7 +6,7 @@ source_book: 《后现代课程观》 小威廉姆·E·多尔
 source_edition: William E. Doll Jr., *A Post-Modern Perspective on Curriculum*, Teachers College Press, New York, 1993 first edition, 215 pages, ISBN 0-8077-3225-7 (hardcover) / 0-8077-3226-5 (paperback). Source coverage limit: official bibliographic record, seven-chapter contents and secondary reviews/excerpts were checked; no continuous 1993 book text was read. The four Rs are a set of curriculum criteria/principles, not a four-step instructional procedure. Later Doll works (2002 and 2012) are separate texts and cannot be silently substituted.
 source_chapter:原著正式章节锚点：Chapter 2 “Curriculum Carryovers”讨论Tyler rationale及课程传统。Tyler四问的直接原始来源是Ralph W. Tyler 1949年*Basic Principles of Curriculum and Instruction*；Doll对其作后现代批判，不是四问的提出者。旧解析文件F3、五步流程和重构矩阵为内部锚点。
 tags: [tyler-rationale, critique, control, curriculum, paradigm, document-audit]
-related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-self-organization-boundary, cangjie-m99-rigor-anchor]
+related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-self-organization-boundary, cangjie-m99-rigor-anchor, cangjie-m116-curriculum-theory-construction]
 ---
 
 # 泰勒四问体检：识别课程文件里的控制预设

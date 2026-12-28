@@ -6,7 +6,7 @@ source_book: 《核心认知及其超越：物理知识与数量知识的获得�
 source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
 source_chapter:原著正式锚点：Part I “The Acquisition of Physical Knowledge”（Baillargeon执笔，pp.33–49）。区分PR、OT、OR；核心概念包括force/internal energy，核心原则为persistence、inertia、gravity。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
 tags: [core-cognition, innate-principles, naive-physics, initial-repertoire, violation-of-expectation]
-related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibration, cangjie-m101-dual-system-number, cangjie-m101-domain-split-design]
+related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibration, cangjie-m101-dual-system-number, cangjie-m101-domain-split-design, cangjie-m136-deep-knowledge-triad]
 ---
 
 # 核心认知透镜：看见"初始表征库"里先天装了什么

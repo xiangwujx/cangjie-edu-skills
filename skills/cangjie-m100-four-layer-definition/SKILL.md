@@ -6,7 +6,7 @@ source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
 source_edition: Neil Selwyn, *Education and Technology: Key Issues and Debates*, third edition, Bloomsbury Academic, London/New York, 2022, 232 pages, ISBN 978-1-350-14554-2 (hardback), 978-1-350-14555-9 (paperback), 978-1-350-14553-5 (ePDF), 978-1-350-14556-6 (eBook). First edition 2011; the 2022 third edition adds AI, automation and sustainability material. Source coverage: Bloomsbury-authorized preview includes copyright page, contents, third-edition preface, “How to Use This Book” and part of Chapter 1 only; Chapters 2–8 continuous text were not read. Supplementary author sources: Selwyn (2004) “Reconsidering Political and Popular Understandings of the Digital Divide,” *New Media & Society*, 6(3), pp.341–362, DOI 10.1177/1461444804042519; Selwyn (2009) “The Digital Native—Myth and Reality,” *Aslib Proceedings*, 61(4), pp.364–379, DOI 10.1108/00012530910973776. These are independent papers, not chapters of the 2022 book.
 source_chapter:原著正式锚点：2022年第三版Chapter 1部分连续正文。Selwyn采用三方面：artefacts/devices、activities/practices、context；旧Skill“四层：器物、知识、活动、制度系统”属于错误归属。知识是活动/实践的重要组成，不是作者框架独立第四层。旧解析文件第2/4/5/6/8节均为内部锚点。
 tags: [definition, artifact, activity, system, edtech, framing]
-related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-analogy, cangjie-m100-institutional-assumption-audit, cangjie-m100-second-level-divide]
+related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-analogy, cangjie-m100-institutional-assumption-audit, cangjie-m100-second-level-divide, cangjie-m157-debugging-culture]
 ---
 
 # 教育技术四分定义：技术不止于设备

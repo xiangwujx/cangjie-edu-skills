@@ -6,7 +6,7 @@ source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
 source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
 source_chapter:原著正式章节锚点：Chapter 3 “Piaget's Constructivist Theory of Knowing”（pp.53–75，目录确认，正文未读）。同化、顺应、平衡化的理论来源归Piaget，von Glasersfeld作建构主义解释；“生产性失衡”不是已核实的作者独立方法。旧解析文件第三/四节、第一/三章和第七节模型均为内部锚点。
 tags: [disequilibrium, accommodation, task-design, cognitive-conflict, teaching]
-related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-viability-over-truth, cangjie-m107-construct-audit]
+related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-viability-over-truth, cangjie-m107-construct-audit, cangjie-m98-cognitive-conflict-design]
 ---
 
 # 生产性失衡：别抹平困难，让他撞上自己的边界
