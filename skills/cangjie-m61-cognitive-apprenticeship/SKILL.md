@@ -3,7 +3,8 @@ name: cangjie-m61-cognitive-apprenticeship
 description: |
   当你要把专家头脑里"看不见"的判断过程教给别人，或发现学员只会照步骤模仿、遇到新情况就不会时使用。语言信号：「专家怎么想的教不出来」「只会照做不会判断」「怎么把经验传下去」「隐性知识怎么显形」。适用于师徒带教、专业训练、写作/研究/诊断教学、复盘专家决策；不适用于纯操作动作模仿或标准化流程执行。英文触发：cognitive apprenticeship / expert modeling / making thinking visible / decision annotations.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 3.5「对读四：认知学徒×情境参与——让隐形思维进入可观察实践」；第8章 Collins & Kapur, Cognitive Apprenticeship（pp.156–174）
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2022年第三版官方目录，章节正文未读取）：第8章 “Cognitive Apprenticeship”，作者Allan Collins与Manu Kapur。原字段中的3.5为解析文件内部锚点，不是原著章节编号。
 tags: [cognitive-apprenticeship, expert-modeling, thinking-visible, tacit-knowledge, situated-learning]
 related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-knowledge-building-version, cangjie-m61-five-variables-lens, cangjie-m61-metacognition-calibration, cangjie-m145-cognitive-apprenticeship]
 ---
