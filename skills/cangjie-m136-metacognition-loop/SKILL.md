@@ -3,6 +3,7 @@ name: cangjie-m136-metacognition-loop
 description: |
   当学生学完不自测、以为懂了其实没懂，或你想教"对思维的思维"、让学习者接管自己的学习时使用。语言信号：「以为懂了其实不会」「怎么让学生自己检查」「元认知怎么教」「监控自己的学习」。适用于形成性评估常态化、学科教学中的自我监控、认知导师式反馈、成人自学；不适用于低龄无监控能力者或纯记背任务。英文触发：metacognition / self-monitoring / formative assessment / thinking about thinking / self-regulation.
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
+source_edition: "National Research Council, *How People Learn: Brain, Mind, Experience, and School*, John D. Bransford, Ann L. Brown, and Rodney R. Cocking (eds.), National Academy Press, 1999, DOI 10.17226/6160. Target edition: original 1999 edition; official contents and bibliographic record verified, continuous chapter text not accessible. Do not substitute the 2000 Expanded Edition or the separate *Bridging Research and Practice* report. See `new-library/sources/m136-final-acceptance-2026-12-28.md`."
 source_chapter: 一.2「三大发现·元认知发现」；四.2「元认知释义与边界」；六 STEP5「元认知与反馈回路」；6.1案例2「认知导师」
 tags: [metacognition, self-monitoring, formative-assessment, self-regulation, feedback-loop]
 related_skills: [cangjie-m136-four-lens-design, cangjie-m136-transfer-bridging, cangjie-m136-prior-knowledge-diagnosis, cangjie-m136-evidence-grading, cangjie-m154-self-regulated-handover, cangjie-m184-three-cycle-model, cangjie-m185-regulation-ecology-map]
