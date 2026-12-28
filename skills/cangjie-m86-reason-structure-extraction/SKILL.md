@@ -3,7 +3,8 @@ name: cangjie-m86-reason-structure-extraction
 description: |
   当一群人各执一词、你只想听"谁对谁错"却越吵越僵时，改用"提取理由结构"——让各方说"为什么"，追问理由的适用范围，把回答分出怕罚/关系/秩序/原则四类。语言信号：「各执一词」「都在说对方错」「同答不同理」「他到底凭什么」。适用于冲突调解、道德分歧梳理、质性访谈编码、团队讨论引导；不适用于只需事实裁定或对方拒绝给出理由的场合。英文触发：reason structure / same answer different reasons / extract the why / moral reasoning coding.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 五步流程第二步「提取理由结构」；第3章（一）「模型二 结构化整体」；第4章（一）「作者实际使用的方法·临床访谈」；表9
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 五步流程第二步「提取理由结构」；第3章（一）「模型二 结构化整体」；第4章（一）「作者实际使用的方法·临床访谈」；表9（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [reason-structure, conflict, same-answer-different-reason, interview, coding]
 related_skills: [cangjie-m86-stage-not-label, cangjie-m86-conflict-restoration-five-step, cangjie-m86-judgment-action-gap]
 ---
