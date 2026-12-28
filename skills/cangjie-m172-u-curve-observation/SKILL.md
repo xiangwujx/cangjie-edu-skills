@@ -69,7 +69,8 @@ U形曲线用于讨论某些儿童艺术表现的非线性变化：早期自发�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m172-zero-point-portfolio` 的区别：U形观察是单次定位判断，零点档案是长期追踪记录；一个是快照、一个是连续电影。
-- 与 `cangjie-m172-three-pillar-audit` 的区别：U形观察聚焦"发展臂位"，三支柱审计检查课程覆盖发展/创造/知识哪几柱。\n- 与M174四阶段观察的区别：本Skill检验表现轨迹是否呈U形及其替代解释；M174描述涂鸦、形式、物象和写实尝试等形态类别。曲线形态与发展类别是两个分析维度，不能互相推断。
+- 与 `cangjie-m172-three-pillar-audit` 的区别：U形观察聚焦"发展臂位"，三支柱审计检查课程覆盖发展/创造/知识哪几柱。
+- 与M174四阶段观察的区别：本Skill检验表现轨迹是否呈U形及其替代解释；M174描述涂鸦、形式、物象和写实尝试等形态类别。曲线形态与发展类别是两个分析维度，不能互相推断。
 
 ---
 
@@ -111,7 +112,8 @@ U形曲线用于讨论某些儿童艺术表现的非线性变化：早期自发�
 - composes-with: `cangjie-m172-zero-point-portfolio`（长期档案追踪臂位变化）
 - composes-with: `cangjie-m172-three-pillar-audit`（结合课程覆盖检查）
 - contrasts-with: `cangjie-m172-novel-appropriate-test`（发展诊断 vs 作品检验）
-- audited-by: `cangjie-m172-art-as-lab`（U形是艺术实验室的第一成果）\n- contrasts-with: `cangjie-m174-four-stage-observation`（纵向轨迹假说 vs 绘画形态描述框架）
+- audited-by: `cangjie-m172-art-as-lab`（U形是艺术实验室的第一成果）
+- contrasts-with: `cangjie-m174-four-stage-observation`（纵向轨迹假说 vs 绘画形态描述框架）
 
 ## 审计信息
 
