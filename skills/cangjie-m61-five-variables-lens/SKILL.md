@@ -3,7 +3,8 @@ name: cangjie-m61-five-variables-lens
 description: |
   当你拿到一份旧教案、一次培训或一个自學计划，想判断它是否真的按学习科学设计、而不是只换了媒介或堆了活动时使用。语言信号：「这份教案怎么改」「为什么课上得很热闹却没学会」「线上化以后效果反而差了」「学习设计从哪几个变量下手」。适用于备课改造、培训设计、教育产品评审、自学规划；不适用于只需照本宣科的一次性讲解或纯 administrative 流程。英文触发：learning design variables / five-variable model / deeper learning audit / redesign a lesson.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
-source_chapter: 3.1「总模型：先前知识×指导×参与×反思×情境」；3.9「日常实操：把一个旧教案改造成学习科学设计」；1.3「时代症候：学校制度早于学习科学」
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 跨章节综合：五变量透镜（先前知识、指导、参与、反思、情境）是本库对多章主题的分析综合，不是第三版原著中正式命名的单一模型。原字段中的3.1、3.9、1.3均为解析文件内部锚点，不是原著章节编号；第三版正文未读取。
 tags: [learning-design, five-variables, deeper-learning, transfer, lesson-redesign]
 related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-concept-change-loop, cangjie-m61-metacognition-calibration, cangjie-m61-design-research-loop]
 ---
