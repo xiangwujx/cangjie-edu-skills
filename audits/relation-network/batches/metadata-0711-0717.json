@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 711,
+    "end": 717,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m158-window-timing",
+      "related_skills": [
+        "cangjie-m158-negative-education",
+        "cangjie-m158-consequence-feedback-loop",
+        "cangjie-m158-capacity-desire-ratio",
+        "cangjie-m158-pollution-source-diagnosis"
+      ],
+      "blob_sha": "971f3beb3b257a2b56998f4d83f061910ea93aa2"
+    },
+    {
+      "id": "cangjie-m159-clinical-probe",
+      "related_skills": [
+        "cangjie-m159-retell-test",
+        "cangjie-m159-speech-function-lens",
+        "cangjie-m159-decentering-drill",
+        "cangjie-m159-nine-step-listening-loop"
+      ],
+      "blob_sha": "80b0138592695312f60d79ceda4f7ff12fabf3d4"
+    },
+    {
+      "id": "cangjie-m159-decentering-drill",
+      "related_skills": [
+        "cangjie-m159-clinical-probe",
+        "cangjie-m159-speech-function-lens",
+        "cangjie-m159-nine-step-listening-loop",
+        "cangjie-m159-understanding-explanation-gap"
+      ],
+      "blob_sha": "f4cbc1f61b14d5b7b40ab12f2c3dc634a1a5c464"
+    },
+    {
+      "id": "cangjie-m159-monologue-respect",
+      "related_skills": [
+        "cangjie-m159-speech-function-lens",
+        "cangjie-m159-understanding-explanation-gap",
+        "cangjie-m159-nine-step-listening-loop",
+        "cangjie-m159-decentering-drill"
+      ],
+      "blob_sha": "228bd3765db773ced326c222a3a8518203f43494"
+    },
+    {
+      "id": "cangjie-m159-nine-step-listening-loop",
+      "related_skills": [
+        "cangjie-m159-speech-function-lens",
+        "cangjie-m159-retell-test",
+        "cangjie-m159-clinical-probe",
+        "cangjie-m159-decentering-drill",
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m112-active-listening"
+      ],
+      "blob_sha": "fd402dfe98cae4633b6c6840608da79147637caf"
+    },
+    {
+      "id": "cangjie-m159-retell-test",
+      "related_skills": [
+        "cangjie-m159-speech-function-lens",
+        "cangjie-m159-clinical-probe",
+        "cangjie-m159-understanding-explanation-gap",
+        "cangjie-m159-nine-step-listening-loop"
+      ],
+      "blob_sha": "b2797f5f06ffff70d9f5a722fe146250e04905e4"
+    },
+    {
+      "id": "cangjie-m159-speech-function-lens",
+      "related_skills": [
+        "cangjie-m159-retell-test",
+        "cangjie-m159-monologue-respect",
+        "cangjie-m159-clinical-probe",
+        "cangjie-m159-nine-step-listening-loop",
+        "cangjie-m182-subject-experience-thinking"
+      ],
+      "blob_sha": "c844fc8bcf9a32c7d726677eec651be114ece7e0"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
