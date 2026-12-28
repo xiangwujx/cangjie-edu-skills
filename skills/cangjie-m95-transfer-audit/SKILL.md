@@ -6,14 +6,14 @@ source_book: 《人是如何学习的：大脑、心理、经验及学校》 安
 source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
 source_chapter:原著正式章节锚点：Chapter 3 “Learning and Transfer”（p.51）。原文将迁移视为动态过程，单次远迁移测试可能低估迁移；不能把迁移设为唯一终审。旧解析文件4.2、六.第七步和7.1为内部锚点；迁移检验流程是本库操作化。
 tags: [transfer, assessment, far-transfer, schema, evaluation]
-related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowledge, cangjie-m95-evidence-teaching-loop, cangjie-m95-metacognition-check]
+related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowledge, cangjie-m95-evidence-teaching-loop, cangjie-m95-metacognition-check, cangjie-m136-transfer-bridging, cangjie-m59-integration-transfer]
 ---
 
 # 迁移终审：用新情境检验"是否真的学会"
 
 ## R — 原文 (Reading)
 
-> 「学习的质量很大程度上就是迁移的质量。迁移不会自动发生——'教了=会了=能用了'是教育的最大幻觉；每一单元结束需问：学生在新情境中能用它吗？」【原文】
+> 「学习的质量很大程度上取决于迁移表现。迁移不会自动发生；教学需要关注学习者能否在新情境中调用所学。」【转述·推断】
 
 — 据解析文本「4.2 迁移精释」与「第3章 学习与迁移」【原文】，锚点：六.第七步迁移检验、7.1论点四、2.2迁移的科学条件
 
@@ -21,11 +21,9 @@ related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowle
 
 ## I — 方法论骨架 (Interpretation)
 
-迁移终审把"学会"的判定权，从"能否复述课堂内容"移交给"能否在新情境中调用"。它对抗的是教育中根深蒂固的幻觉：教了等于会了、会了等于能用了。本书判断，我们无法预测学生未来面对什么情境，所以学校唯一能教的，就是能在一切情境中迁移的东西——理解深度、大概念与元认知。
+迁移终审把"学会"的判定权，从"能否复述课堂内容"移交给"能否在新情境中调用"。它对抗的是教育中根深蒂固的幻觉：教了等于会了、会了等于能用了。本书将迁移视为动态过程，强调初始学习质量、知识组织、情境多样性和学习者监控会影响迁移。迁移可表现为近迁移、远迁移，也可能出现零迁移或负迁移；这些分类用于分析迁移表现，不应简化为单一的能力等级。远迁移涉及跨情境调用，不能仅凭表面相似性判断，但其发生条件与证据强度需要具体研究支持。
 
-迁移有四种形态：近迁移（表面相似）、远迁移（深层图式共享）、零迁移（完全不会用）、负迁移（错误套用）。真正珍贵的是远迁移，其条件不是表面重叠，而是共享的解决问题图式——这正是大概念的价值所在。此外，初始学习质量、情境多样性、元认知监控都决定迁移品质。
-
-作者同时给出冷静的边界：迁移不会自动发生，学校与日常生活的双向迁移都极其有限，这是教学的核心难题；本书也诚实承认远迁移的证据在心理学界始终薄弱，存在被乐观估计的风险。
+作者同时强调迁移具有情境依赖性，学校与日常生活之间的迁移并不自动发生。单次远迁移测验可能低估迁移，因为迁移是动态过程；因此不能把一次远迁移测试或迁移表现设为学习质量的唯一终审。应结合多种任务、时间点和情境证据判断学习者是否形成可调用的知识。
 
 可迁移到培训效果评估、招聘考核、课程迭代：任何"教学/培训"，都应以一个陌生情境中的表现作为验收标准，而非以满意度或当堂正确率。
 
