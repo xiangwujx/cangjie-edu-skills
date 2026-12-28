@@ -2,6 +2,7 @@
 name: cangjie-m110-understanding-performance
 description: |
   当你想判断学生是否真的理解、或要设计一个能"考出理解"的任务，而不是只会复述时使用。语言信号：「怎么算学会了」「怎么考出理解」「只会复述怎么办」「怎么设计表现性任务」。适用于教学目标设定、表现性评价设计、理解性课堂；不适用于纯记忆性内容与标准化事实测验。英文触发：performance of understanding / teaching for understanding / authentic assessment / demonstrate understanding.
+  边界：本Skill聚焦设计真实表现任务，让学习者展示理解并迁移运用；若需要用六个侧面诊断一份回答、作品或表现究竟体现了哪些理解维度，使用M119。
 source_book: 《为未知而教，为未来而学》 戴维·珀金斯
 source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
 source_chapter:非*Future Wise*原著章节。Performances of Understanding属于Perkins参与的Teaching for Understanding框架；六侧面理解表现也与Wiggins/McTighe的Understanding by Design体系相关，不是2014年书原创模型。撤销M110来源归属，后续应在相应框架原始来源中核验。

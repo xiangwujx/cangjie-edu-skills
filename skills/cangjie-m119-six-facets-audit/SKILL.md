@@ -2,6 +2,7 @@
 name: cangjie-m119-six-facets-audit
 description: |
   当你或学生说"我理解了/他懂了"却说不出理解体现在哪里，或想检验一份自评、作业、面试回答是否空洞时使用。语言信号：「他到底懂没懂」「理解怎么衡量」「会做题算理解吗」「换个情境就不会了」「说不清自己懂什么」。适用于评估设计、面试考察、述职答辩、学习自评、作业反馈；不适用于纯技能操作步骤考核或无理解目标的机械记忆测验。英文触发：six facets of understanding / facets of understanding / demonstrate understanding / understanding rubric / show what you know.
+  边界：本Skill聚焦用六个侧面分析和评价理解证据；若需要从零设计一个能引出解释、应用、观点等理解表现的真实任务，使用M110。
 source_book: 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰
 source_chapter: 六侧面章；第4节「分单元核心论点提取」与「F3 理解六侧面」；第6节金句②；第12节行动指引
 tags: [six-facets, understanding, assessment, rubric, self-audit]
