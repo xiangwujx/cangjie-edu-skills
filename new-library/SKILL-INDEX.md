@@ -1439,7 +1439,7 @@ Routledge 2009年初版，9项Skill。出版社书目、篇幅、研究综合范
 
 ## m136 — National Research Council, *How People Learn: Brain, Mind, Experience, and School* (1999)
 
-1999年原版，10项章节锚定Skill。官方书目、十章目录和页码已核；在线阅读器正文加载失败，未取得连续正文。8项provisional_source_limited；第6章学习环境设计和第8章教师学习Skill因与M95扩展版相同工作流重复，均标记superseded，仅保留1999年版来源追踪。清单见[skills/m136/README.md](skills/m136/README.md)；验收见[sources/m136-final-acceptance-2026-12-28.md](sources/m136-final-acceptance-2026-12-28.md)。
+1999年原版，10项章节锚定Skill。官方书目、十章目录和页码已核；在线阅读器正文加载失败，未取得连续正文。6项provisional_source_limited；第3章学习迁移、第6章学习环境、第7章循证教学和第8章教师学习Skill因与M95扩展版相同章节工作流重复，均标记superseded，仅保留1999年版来源追踪。清单见[skills/m136/README.md](skills/m136/README.md)；验收见[sources/m136-final-acceptance-2026-12-28.md](sources/m136-final-acceptance-2026-12-28.md)。
 
 
 ## m137 — Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet* (1806)
