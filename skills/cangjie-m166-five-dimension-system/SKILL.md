@@ -3,8 +3,8 @@ name: cangjie-m166-five-dimension-system
 description: |
   当你要把"培养思维"这种口号落地成一个完整工程、检查思维教育的某个环节是否缺位时使用。语言信号：「发展思维怎么落地」「口号喊了没用」「只改课堂够不够」「从哪几个层面系统推进」。适用于学校思维教育规划、课程改革顶层设计、教师培训体系搭建、培训项目整体架构；不适用于单点课堂技巧改进或只需一节课的方案。英文触发：five-dimensional system / thinking education framework / from slogan to system / whole-system design。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 第三版第1—5章整体结构，尤其第1章“我们怎样思维”（p.21）、第2章“关于思维的研究及若干结论”（p.53）、第3章“思维课程的开发”（p.103）、第4章“思维课堂的构建”（p.159）和第5章“改变教师的思维”（p.209）。五维系统是本Skill对五章结构的解释性重建，不是作者明确命名的“五维操作系统”。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第1—5章整体结构（第1章pp.21–52；第2章pp.53–102；第3章pp.103–158；第4章pp.159–208；第5章pp.209–228）。五维系统是本Skill对五章结构的解释性重建，不是作者明确命名的“五维操作系统”。
 tags: [five-dimensions, system-design, thinking-education, framework, top-level]
 related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-knowledge-base-checkup, cangjie-m166-teacher-first-self-check, cangjie-m166-thinking-classroom-three]
 ---
