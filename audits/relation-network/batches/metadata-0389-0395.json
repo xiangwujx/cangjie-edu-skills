@@ -1,0 +1,90 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 389,
+    "end": 395,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m114-seven-criteria-test",
+      "related_skills": [
+        "cangjie-m114-value-indicators-split",
+        "cangjie-m114-clarifying-questions",
+        "cangjie-m114-verifiable-action",
+        "cangjie-m124-complete-person-audit",
+        "cangjie-m126-three-capabilities-audit",
+        "cangjie-m142-two-ideas-distinction",
+        "cangjie-m79-care-education-four"
+      ],
+      "blob_sha": "f79d32bd18a7373d3bb5036d13cae40c2444d451"
+    },
+    {
+      "id": "cangjie-m114-value-confusion-symptoms",
+      "related_skills": [
+        "cangjie-m114-value-indicators-split",
+        "cangjie-m114-clarifying-questions",
+        "cangjie-m114-seven-criteria-test"
+      ],
+      "blob_sha": "d972b8789bfeed63eef6b347880374eee43c7f76"
+    },
+    {
+      "id": "cangjie-m114-value-indicators-split",
+      "related_skills": [
+        "cangjie-m114-seven-criteria-test",
+        "cangjie-m114-value-confusion-symptoms",
+        "cangjie-m114-concept-surgery"
+      ],
+      "blob_sha": "fc3dd2a4d632dc79306f745d29ee5017961345f9"
+    },
+    {
+      "id": "cangjie-m114-verifiable-action",
+      "related_skills": [
+        "cangjie-m114-seven-criteria-test",
+        "cangjie-m114-clarifying-questions",
+        "cangjie-m114-clarifier-boundary"
+      ],
+      "blob_sha": "7b0bf81fe3dc8029cbbf6a138844522aaf26ba77"
+    },
+    {
+      "id": "cangjie-m115-isolation-method",
+      "related_skills": [
+        "cangjie-m115-learning-fit-diagnosis",
+        "cangjie-m115-trial-match-learning",
+        "cangjie-m115-output-loop"
+      ],
+      "blob_sha": "bafab7d1bed9d9ba932237ecf34c22140533cf30"
+    },
+    {
+      "id": "cangjie-m115-learning-fit-diagnosis",
+      "related_skills": [
+        "cangjie-m115-mismatch-attribution",
+        "cangjie-m115-trial-match-learning",
+        "cangjie-m115-isolation-method"
+      ],
+      "blob_sha": "ea4755a6ee26e03217236134c16613a991ee00c0"
+    },
+    {
+      "id": "cangjie-m115-mismatch-attribution",
+      "related_skills": [
+        "cangjie-m115-learning-fit-diagnosis",
+        "cangjie-m115-trial-match-learning",
+        "cangjie-m115-need-verify"
+      ],
+      "blob_sha": "2c890e1aa3b2498bbe345c451b75604a1a8a27df"
+    }
+  ],
+  "audit_flags": [
+    "M114 seven-criteria-test has 7 outgoing references including cross-book targets; validate the exact relation semantics and whether these are all justified.",
+    "M115 mismatch-attribution points to cangjie-m115-need-verify; confirm target exists in catalog and is active, not a retired or missing skill."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
