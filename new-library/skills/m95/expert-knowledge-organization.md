@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 2, How Experts Differ from Novices
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +49,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第2章直接支持专家知识的核心概念组织、模式识别和知识提取特征；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 检查学习者能否识别核心概念和有意义模式，而不只统计记忆事实数量。
+- [ ] 要求解释概念关系并用于问题表征或新问题。
+- [ ] 不把专家知识结构简化为固定的概念数量或单一图谱模板。
