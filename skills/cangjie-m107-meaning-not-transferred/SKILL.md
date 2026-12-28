@@ -3,8 +3,8 @@ name: cangjie-m107-meaning-not-transferred
 description: |
   当你反复"讲清楚了"对方却没懂，或以为发完文档、邮件、需求就完成了沟通时使用。语言信号：「我明明讲清楚了」「你听懂了吗」「发了文档怎么还是做错了」「为什么我说的是这个他听成那个」。适用于团队沟通、教学讲解、需求传达、科普写作；不适用于合同、操作手册等必须追求精确形式传递的场景。英文触发：meaning cannot be transferred / communication as coordination / listener reconstructs / tell me in your own words.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第七章「语言、意义与沟通」；第五节论点三「语言不搬运意义」；第三节框架三（不可传递律）；第四节枢纽问题三段式；第七节实操①「输出检验」与第五节消化一问（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:原著正式章节锚点：Chapter 7 “On Language, Meaning, and Communication”（pp.129–145，目录确认，正文未读）。作者序言确认语言与沟通是独立论述层；“语言不搬运意义”可作为建构主义解释性概括，但旧Skill中的绝对化金句和输出检验程序未由原文核实。旧解析文件第五/七节、框架和模型编号均为内部锚点。
 tags: [communication, meaning, transfer, reconstruction, coordination]
 related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-construct-audit, cangjie-m107-viability-over-truth]
 ---
