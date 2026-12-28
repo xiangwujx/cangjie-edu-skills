@@ -2,8 +2,9 @@
 name: cangjie-m174-scribble-observation-loop
 description: |
   当你需要对一幅幼儿涂鸦或一段儿童绘画发展做一次完整、可复用的观察解读，而手头只有零散直觉时，按"涂鸦观察法五步"走完闭环。语言信号：「怎么完整看懂儿童画」「给我一套观察流程」「从哪几步解读涂鸦」「系统解读一遍」。适用于家长、幼儿教师、研究者的完整涂鸦解读流程；不适用于单点快速判断，也不输出"像不像/天才/垃圾"的整体标签。英文触发：scribble observation loop / five-step drawing analysis / systematic interpretation / child drawing workflow.
-source_book: 《艺术般的涂鸦》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·五步可复用流程（涂鸦观察法）；第8节认知迁移体系「实操方法论」；第6节金句①②⑦；第12节行动指引与验证清单
+source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
+source_edition: 1st ed., Basic Books, New York, 1980, 280 pp., ISBN 0465004512. Paperback reprint, Basic Books, 1982, ISBN 9780465004553. Chinese translation: *艺术涂抹：论儿童绘画的意义*, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. Important external source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969.
+source_chapter: 全书关于儿童涂鸦观察、形态描述、符号与意义解释的讨论。五步观察闭环为本Skill建构，不是Gardner原著明列的研究程序。
 tags: [workflow, observation-loop, five-steps, systematic, interpretation]
 related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before-semantics, cangjie-m174-double-immunity]
 ---
@@ -118,6 +119,12 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-syntax-before
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节五步可复用流程第一步至第五步、第8节实操方法论、第6节金句①②⑦多处佐证）／V2 ✓（可外推到学生作品点评、用户初稿分析、成长记录等书中未明说场景）／V3 ✓（"先看形态秩序再谈意义""拒绝两种通货膨胀"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术般的涂鸦》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1980年英文原著、1982年平装本及1994年中文译本书目信息核对通过；凯洛格四阶段模型的来源归属已纠正；其余模型与案例仅部分核对。V2 未独立测试（观察流程、作品档案和家长点评仅为纸面迁移）；V3 未系统检验（四阶段跨文化普遍性、艺术发展与年龄/能力关系、意义指派的先后顺序未完成实证审查）。
+- **原著底本**：Howard Gardner, *Artful Scribbles: The Significance of Children's Drawings*. New York: Basic Books, 1980, 280 pp., ISBN 0465004512.
+- **平装再版**：Basic Books, 1982, ISBN 9780465004553.
+- **中文译本**：《艺术涂抹：论儿童绘画的意义》，霍华德·加德纳著，兰金仁、高金利译，中国商业出版社，1994，ISBN 9787504428387。
+- **关键外部来源**：Rhoda Kellogg, *Analyzing Children's Art*. Palo Alto: National Press Books, 1969. “放置—形状—设计—图像”四阶段分类及大量儿童画档案主要归于Kellogg；Gardner在本书中分析并借助其研究，不应把四阶段模型或“百万张档案”的原始采集工作归为Gardner原创。
+- **理论归属规则**：儿童涂鸦、图像形成、符号实践、艺术活动与意义解释等为Gardner本书讨论；四阶段形态分类源自Kellogg；符号系统理论的重要来源包括Nelson Goodman。双重免疫、涂鸦观察五步法、阶段定位卡、成长档案和句法—语义观察流程均为本Skill建构。
+- **文本核验限制**：已核对版本信息及Kellogg/Gardner的基本来源边界；本轮未逐页核验全书。解析材料内部的“第1节—第6节”编号不是Gardner原著章节编号。四阶段序列不应作为固定年龄标准或所有儿童必经的普遍阶梯。
+- **书目核对来源**：Basic Books书目；Howard Gardner官方履历；中国商业出版社1994年译本馆藏记录；Kellogg 1969年原著书目。
+- **审计日期**：2026-12-28
