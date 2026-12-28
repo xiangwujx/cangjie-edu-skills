@@ -62,7 +62,7 @@ related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-a
 - 「画画好是不是音乐也好 / 艺术天赋怎么评估」
 - 「单项差是不是整体不行 / 用一把尺子量艺术」
 - 「会不会唱歌不等于会不会画画 / 各领域不同步」
-- 英文：domain-specific / three domains / uneven profile / artistic assessment
+- 英文：domain-specific / working art domains / domain-specific development / uneven profile / artistic assessment
 
 ### 与相邻 skill 的区分
 
