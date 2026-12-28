@@ -27,7 +27,7 @@ related_skills: [cangjie-m180-act-dont-talk, cangjie-m129-solution-focus-3r1h]
 
 作者反复警告：含羞辱、报复或权力展示的后果即刻退化为惩罚。Q3 进一步追问：何种结果算"自然"、何处需成人介入，判据本身由成人书写——后果教育会不会只是把惩罚洗白成"客观规律"？这要求使用者高度自觉。
 
-边界：后果不等于惩罚；自然后果不适用于涉及健康、安全或重大损害的情境。Jane Nelsen后续Positive Discipline框架提出相关性、尊重、合理性等检查标准；这属于后续发展，不是Dreikurs与Soltz 1964年原著原样提出的4R模型。它可迁移到团队管理：让自然后果与相关后果代替扣罚来建立责任。
+边界：后果不等于惩罚；自然后果不适用于涉及健康、安全或重大损害的情境。Jane Nelsen后续Positive Discipline框架提出相关（Related）、尊重（Respectful）、合理（Reasonable）、事先告知（Revealed in advance）四项检查标准；这属于后续发展，不是Dreikurs与Soltz 1964年原著原样提出的4R模型。它可迁移到团队管理：让自然后果与相关后果代替扣罚来建立责任。
 
 ---
 
