@@ -3,7 +3,8 @@ name: cangjie-m60-evidence-weighting
 description: |
   当你要读研究报告、评估一个教学法主张、或在多种证据间做决策却不知谁更可信时使用。语言信号：「这个研究可信吗」「案例和实验哪个算数」「效应量多大」「不同研究结论矛盾」。适用于读文献、教学主张评估、政策判断、决策取证；不适用于只需执行既定方案的场合，也不适用于无证据可查的纯偏好之争。英文触发：evidence weighting / evidence-based / effect size / research literacy / triangulation.
 source_book: 《剑桥学习科学手册》 R. 基思·索耶
-source_chapter: 第八节跨场景思维模型⑤证据加权；第三节论证结构审计（证据链异质）；第七节与哈蒂对读、具名对手表；第三节F3方法框架（第12—13章评价与学习分析）
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第12章评价设计、第13章教育数据挖掘与学习分析。原字段中的第二节、第三节、第七节、第八节均为解析文件内部锚点；证据分类框架属于本Skill的分析综合，不冒充原著统一证据权重模型。
 tags: [evidence, weighting, research-literacy, triangulation, effect-size]
 related_skills: [cangjie-m60-design-based-iteration, cangjie-m60-learning-design-loop, cangjie-m60-context-first-design, cangjie-m60-deep-learning-target]
 ---
