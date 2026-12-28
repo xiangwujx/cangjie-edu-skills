@@ -2,8 +2,9 @@
 name: cangjie-m176-three-dimension-model
 description: |
   当你在设计思维教育/课程时只抓"批判"，或想理解为什么光有逻辑训练不够、要给思维装上"价值方向"和"可能性"时使用。语言信号：「批判性思维够不够」「只有怀疑没有建设」「冷漠的聪明」「思维的三个维度」。适用于思维课程顶层设计、课程框架搭建、诊断思维教育残缺；不适用于单一逻辑校验任务，也反对把三维分设成三门课。英文触发：three dimensions of thinking / critical creative caring / integrated thinking model / whole thinking.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 1.2立论一·三维思维论；4.2三维思维精释；2.2理论革新；7.1论点二；9.1三维检核表
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第9章“The Transactive Dimensions of Thinking”（pp.197–204）；第10章批判性思维、第11章创造性思维、第12章关怀性思维与第13章判断力进一步展开三维关系。
 tags: [three-dimensions, critical-thinking, creative-thinking, caring-thinking, integrated-model]
 related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-tentative, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-philosophy-concept-toolkit]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-te
 
 ## I — 方法论骨架 (Interpretation)
 
-三维思维模型是本书的题眼：思维是批判、创造、关怀三种心灵行为相互渗透、彼此交融的整体。李普曼给每一维一个明确的功能定位——批判性思维是防御性的：决定不相信什么（对己对人）；创造性思维是生产性的：打破旧平衡、发现新问题、拓展可能性；关怀性思维是价值性的：情感是思维的背景与框架，让思维有温度有方向。
+三维思维模型是本书的题眼：思维是批判、创造、关怀三种心灵行为相互渗透、彼此交融的整体。本Skill把三维功能概括为：批判性思维审查理由与标准，创造性思维生成新可能，关怀性思维关注价值、关系与重要性。这是对Lipman论述的教学化整理，不应当作作者给三维规定的排他性功能定义。
 
 它对抗的是"把思维教育化约为批判性技能训练"——这正是七因诊断的第三条与第七条揭示的病根：无创造板块、无价值板块，三维度未整合。李普曼的判据很硬：三维缺一，思维即残缺——只有批判是冷漠的怀疑论，只有创造是危险的幻想，只有关怀是无力的善意。
 
@@ -36,13 +37,13 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-te
 - **问题**：20 世纪 90 年代批判性思维运动式微——会议少了、期刊挣扎、理论无人深化。
 - **方法论的使用**：李普曼用三维模型定位病根——运动只抓批判一片，丢了创造（无板块）与关怀（无价值板块），三维度未整合成整体。
 - **结论**：思维教育失败的根因是单维化，不是批判性思维本身错了。
-- **结果**：第二版新增创造性思维（第七章）与关怀性思维（第八章）两翼，重建三维一体的蓝图。
+- **结果**：2003年第二版新增并系统展开第11章创造性思维与第12章关怀性思维；其与1991年第一版的具体差异须按版本目录核对，不将章节编号误作“第七章/第八章”。
 
 ### 案例 2："校园公平"三维思维课（6 九步闭环案例）
 - **问题**：班会课原方案是"宣读校规＋批评典型"，一节思维零参与的教导课。
 - **方法论的使用**：用公平这一真问题同时承载三维——批判（插队规则的标准）、创造（更好的排队设计）、关怀（被插队者感受与插队苦衷）。
 - **结论**：真问题能让三维在同一任务中交融，而非分科教学。
-- **结果**：没教任何知识，却训练了判断、创造与关怀的交融——"判断、创造与关怀的交融时刻，就是教育本身"。
+- **结果**：该案例为本Skill构造的课堂示例；不能作为已经发生的真实教学结果或Lipman原著引文。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -119,6 +120,13 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-te
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论一、4.2精释、2.2、7.1论点二、9.1多处佐证）／V2 ✓（可外推到课程框架、评价体系、自我成长等书中未明说的场景）／V3 ✓（"情感是思维的背景""分设课程重蹈覆辙"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
