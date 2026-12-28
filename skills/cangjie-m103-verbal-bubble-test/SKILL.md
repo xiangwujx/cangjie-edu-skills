@@ -3,8 +3,8 @@ name: cangjie-m103-verbal-bubble-test
 description: |
   当你怀疑"当场答对、背出规则"只是假象，想知道学员是不是真会、会不会过几天就忘、换个情境就不会，或要检验培训/教学的真实效果时使用。语言信号：「当场都会回去就不会」「背得挺熟一换题就懵」「怎么判断是真懂还是假懂」「培训效果怎么验收」。适用于培训验收、概念获得判定、自我学习审计、延迟测验设计；不适用于只需即时操作的流程性任务或无迁移要求的记背。英文触发：verbal bubble / delayed posttest / far transfer / deceptive learning / spurious correctness.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 9.1「言语泡沫警报」与「三重迁移终审」；4.2「远迁移与延迟泛化」；2.4案例；7.1论点三；六·第六至八步（即时/延迟/远迁移检验）（解析文件内部锚点，非原著正式章节）
+source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
+source_chapter:直接文本锚点：Piaget 1974年法文原著序言pp.5–11（全文已读），提出获得稳定性、是否造成发展偏离、能否成为后续自主建构起点三个研究问题。该Skill应更名为acquisition-stability-audit；问题属于Piaget序言，不是三位作者正文。
 tags: [delayed-transfer, far-transfer, verbal-bubble, assessment, genuine-understanding]
 related_skills: [cangjie-m103-action-before-verbal, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-leverage-concept]
 ---
