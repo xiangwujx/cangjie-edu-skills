@@ -117,6 +117,7 @@ related_skills: [cangjie-m96-end-narrative-triage, cangjie-m96-triple-expulsion-
 - composes-with: `cangjie-m96-triple-expulsion-diagnosis`（先考据"过去"，再诊断"如何失去"）
 - contrasts-with: `cangjie-m96-meaning-inquiry-loop`（历史叙事鉴别 vs 个人意义追问）
 
+- contrasts-with: `cangjie-m96-great-conversation`（历史叙事考据与经典文本对话的任务不同）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第一节、第七节前提审计②、适用短板①、第八节④多处佐证）／V2 ✓（可外推到改革叙事评估、评论写作等场景）／V3 ✓（"1950年代大学远非人人可进入"为反直觉判断）
