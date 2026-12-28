@@ -2,8 +2,8 @@
 name: cangjie-m143-blank-slate-diagnosis
 description: |
   当你想判断一个人（含自己）的问题时，脑中冒出"他天生就这样""这人没救了"，或你需要把失败从性格归因改写为可修正的经验结构时使用。语言信号：「他天生就是这种人」「朽木不可雕」「我天生没毅力」「为什么他就是改不了」。适用于教育诊断、团队绩效归因、自我复盘、行为矫正的起点；不适用于确实涉及先天特质或临床诊断的场景。英文触发：blank slate / tabula rasa / nature vs nurture / rewrite the attribution / growth diagnosis.
-source_book: 《教育漫话》 约翰·洛克
-source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
+source_book: 《人类理解论》（白板概念来源）与《教育漫话》（教育影响命题） 约翰·洛克
+source_edition: "John Locke, *An Essay Concerning Human Understanding*, first edition, 1689, for the no-innate-ideas/tabula-rasa epistemological claim; and *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition, for the claim about education's influence on persons. This Skill combines two distinct works; do not attribute the tabula-rasa thesis to *Some Thoughts Concerning Education*. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 4.2概念一·白板（Tabula Rasa）；7.1论点一教育决定论；9.2思维模型一白板校准；八.理性批判反思②理论内部张力
 tags: [attribution, diagnosis, blank-slate, experience, reframe]
 related_skills: [cangjie-m143-four-tier-priority, cangjie-m143-seven-step-loop, cangjie-m143-habit-opportunity-design, cangjie-m143-honor-lever]
