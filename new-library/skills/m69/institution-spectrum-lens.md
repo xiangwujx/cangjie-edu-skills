@@ -8,6 +8,7 @@ claim_status: [original_explicit, operationalization]
 method_provenance: chapter_4_concept_operationalization
 source_chapters: ["4. Institutional Spectrum"]
 reviewed_on: 2026-12-27
+related_skills: [cangjie-m134-school-wide-system-diagnosis, cangjie-m71-three-subsystems-lens, durkheim-comparative-education-institution-analysis]
 ---
 # R — Role
 
