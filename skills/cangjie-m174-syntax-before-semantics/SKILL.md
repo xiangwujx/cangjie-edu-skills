@@ -2,8 +2,9 @@
 name: cangjie-m174-syntax-before-semantics
 description: |
   当你想理解儿童（或初学者）是先掌握形式的组织规则还是先表达意义，或困惑"孩子画圆却没说这是太阳"、想设计"先玩形式再谈含义"的活动时使用。语言信号：「先会画圆还是先会说太阳」「先理解规则还是先表达意思」「句法和语义哪个先」「怎么教孩子画」。适用于儿童艺术教学、启蒙活动设计、符号学习分析；不适用于已是成人的熟练表达，也不把"先句法"当作教学禁令。英文触发：syntax before semantics / scribble grammar / form before meaning / children's drawing.
-source_book: 《艺术般的涂鸦》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」·核心立论其二；第4节（一）符号单元；第5节涂鸦观察法·第二步；第6节金句②③；符号章【转述·推断：归属】
+source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
+source_edition: 1st ed., Basic Books, New York, 1980, 280 pp., ISBN 0465004512. Paperback reprint, Basic Books, 1982, ISBN 9780465004553. Chinese translation: *艺术涂抹：论儿童绘画的意义*, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. Important external source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969.
+source_chapter: 全书关于儿童绘画中的符号形式、形态操作与意义指派的讨论；Goodman符号系统理论为重要外部来源。句法先于语义是本Skill提出的分析假设，不作为普遍发展定律。
 tags: [syntax-first, symbol, form-before-meaning, child-art, grammar]
 related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-double-immunity, cangjie-m174-scribble-observation-loop]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-double-immuni
 
 ## R — 原文 (Reading)
 
-> 「儿童先掌握符号的句法，然后才指派符号的语义——画圆，远早于把圆叫作太阳。」【转述·推断】
+> 「在部分儿童绘画发展材料中，形态操作可能先于稳定的对象指认；这是一项待检验的分析假设。」【转述·推断】
 
 — 据解析文本「第6节 核心观点与金句②③」与「第2节 核心立论其二」【转述·推断】，锚点：符号章、第4节符号单元、第5节涂鸦观察法第二步
 
@@ -20,7 +21,7 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-double-immuni
 
 ## I — 方法论骨架 (Interpretation)
 
-加德纳从凯洛格档案中提炼出本书"最富生产力的命题"：符号先于语义——儿童先掌握符号的句法（形态的操作规则），很久以后才指派语义（"这是妈妈/太阳"）。涂鸦首先是符号实践，其次才是再现尝试。
+本Skill将Gardner对Kellogg儿童画档案的讨论与Goodman符号系统理论结合，提出“形态操作可能先于稳定的语义指派”的观察假设。不能将其推广为所有儿童、所有符号学习都必然遵循的普遍先后律。涂鸦首先是符号实践，其次才是再现尝试。
 
 机制是"区分操作规则与意义指派"：看孩子先会"怎么画"（圆、十字、重复、对称的操作），还是先会"画什么"（把形状指认为事物）。它对抗"画什么先于怎么画"的常识——成人总问"你画的是什么"，但对儿童而言，先有句法的自发发生，才有语义的后来附加。加德纳借古德曼的符号论为这一命题提供理论支撑。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-double-immuni
 - **问题**：儿童是先会指认事物还是先会画基本形状？
 - **方法论的使用**：对照档案，指出儿童画圆的能力远早于把圆叫作"太阳"的语义指派。
 - **结论**：句法的掌握先于语义的指派。
-- **结果**：符号先于语义成为儿童画研究中最富生产力的命题之一。
+- **结果**：为观察形态操作与对象指认的时间关系提供研究问题；是否普遍成立须由不同样本、媒介和文化情境验证。
 
 ### 案例 2：涂鸦观察法第二步·句法检查（第5节）
 - **问题**：解读涂鸦时先看什么？
@@ -116,6 +117,12 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-double-immuni
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2节核心立论其二、第4节符号单元、第5节第二步、第6节金句②③多处佐证）／V2 ✓（可外推到符号启蒙、书写教学、AI识别等书中未明说场景）／V3 ✓（"画圆早于画太阳""句法先于语义"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术般的涂鸦》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1980年英文原著、1982年平装本及1994年中文译本书目信息核对通过；凯洛格四阶段模型的来源归属已纠正；其余模型与案例仅部分核对。V2 未独立测试（观察流程、作品档案和家长点评仅为纸面迁移）；V3 未系统检验（四阶段跨文化普遍性、艺术发展与年龄/能力关系、意义指派的先后顺序未完成实证审查）。
+- **原著底本**：Howard Gardner, *Artful Scribbles: The Significance of Children's Drawings*. New York: Basic Books, 1980, 280 pp., ISBN 0465004512.
+- **平装再版**：Basic Books, 1982, ISBN 9780465004553.
+- **中文译本**：《艺术涂抹：论儿童绘画的意义》，霍华德·加德纳著，兰金仁、高金利译，中国商业出版社，1994，ISBN 9787504428387。
+- **关键外部来源**：Rhoda Kellogg, *Analyzing Children's Art*. Palo Alto: National Press Books, 1969. “放置—形状—设计—图像”四阶段分类及大量儿童画档案主要归于Kellogg；Gardner在本书中分析并借助其研究，不应把四阶段模型或“百万张档案”的原始采集工作归为Gardner原创。
+- **理论归属规则**：儿童涂鸦、图像形成、符号实践、艺术活动与意义解释等为Gardner本书讨论；四阶段形态分类源自Kellogg；符号系统理论的重要来源包括Nelson Goodman。双重免疫、涂鸦观察五步法、阶段定位卡、成长档案和句法—语义观察流程均为本Skill建构。
+- **文本核验限制**：已核对版本信息及Kellogg/Gardner的基本来源边界；本轮未逐页核验全书。解析材料内部的“第1节—第6节”编号不是Gardner原著章节编号。四阶段序列不应作为固定年龄标准或所有儿童必经的普遍阶梯。
+- **书目核对来源**：Basic Books书目；Howard Gardner官方履历；中国商业出版社1994年译本馆藏记录；Kellogg 1969年原著书目。
+- **审计日期**：2026-12-28
