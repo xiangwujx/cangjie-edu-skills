@@ -4,12 +4,12 @@
 
 本索引用于登记教育学库跨书主题审计报告，统一追踪方法重叠、理论来源差异、Skill职责边界、触发条件、跨书关联和版本替代。
 
-截至本次索引建立时，GitHub仓库中：
-- 书目目录：87个（M58—M145，M105无正式书目目录）；
-- Skill Markdown文件：845个；
-- 已登记跨书主题审计报告：27份。
+截至2026-12-28本轮更新后，GitHub仓库中：
+- 书目目录：128个（M58—M186，M105未登记）；
+- Skill Markdown文件：907个；
+- 跨书主题审计报告：35份（原有27份，新增8份）。
 
-**重要边界：** 22份主题审计报告覆盖若干已识别的高关联主题簇，并不代表845个Skill文件已经逐一完成跨书比对，也不代表87本书的原著正文全部可得或已经完整核验。报告中只对实际读取的Skill作具体判断；未覆盖的书目和Skill仍须继续检查。
+**重要边界：** 35份主题审计报告覆盖若干已识别的高关联主题簇，并不代表907个Skill文件已经逐一完成跨书比对，也不代表128本书的原著正文全部可得或已经完整核验。报告中只对实际读取的Skill作具体判断；未覆盖的书目和Skill仍须继续检查。
 
 ## 二、跨书主题审计报告目录
 
@@ -121,3 +121,22 @@ M136共10项章节锚定Skill中，当前登记为5项来源受限候选、5项�
 
 27. [婴幼儿经验、核心知识与语言思维发展](cross-book-overlap-audit-infant-experience-core-knowledge-language-2026-12-28.md)
     - M62、M70、M80、M84、M89、M122、M132、M144。
+
+### H. 2026-12-28补充审计：深化职责边界与关联网络
+
+28. [先备知识、概念改变与迁移（深化审计）](cross-book-audit-prior-knowledge-transfer-concept-change-2026-12-28.md)
+    - M60、M61、M95、M98、M109、M130、M132、M136；重点修正前概念探针、概念改变和迁移方法的理论归属。
+29. [支架、指导与自主学习（深化审计）](cross-book-audit-scaffolding-guidance-self-regulation-2026-12-28.md)
+    - M60、M61、M80、M82、M104、M136、M138、M154、M184、M185；区分ZPD、支架渐退、认知责任和自我/社会调节。
+30. [课程设计、目标对齐与评价（深化审计）](cross-book-audit-curriculum-design-alignment-assessment-2026-12-28.md)
+    - M58、M59、M113、M116、M117、M119、M135、M150、M163；纠正布卢姆分类学与建设性对齐的理论归属。
+31. [动机、自主支持与自我效能（深化审计）](cross-book-audit-motivation-autonomy-self-efficacy-2026-12-28.md)
+    - M92、M123、M154、M184；区分基本心理需要、学习投入条件和任务自我效能。
+32. [课堂观察、过程记录与反馈（深化审计）](cross-book-audit-observation-documentation-feedback-2026-12-28.md)
+    - M73、M121、M127、M135、M154、M168、M177；删除一项缺乏可核验证据的效果断言。
+33. [教师专业身份、专业学习与学校变革](cross-book-audit-teacher-professionalism-school-change-2026-12-28.md)
+    - M66、M68、M71、M72、M134、M177；区分个人专业身份、制度性专业判断、同僚学习和系统改革。
+34. [教育目的、价值澄清与伦理实践](cross-book-audit-educational-aims-values-ethics-2026-12-28.md)
+    - M79、M114、M124、M126、M140、M142；区分规范性教育目的、价值持有程序、关怀关系和道德共同体。
+35. [教育制度、学习环境与组织治理](cross-book-audit-educational-institutions-environments-governance-2026-12-28.md)
+    - M69、M71、M75、M133、M134、M140、M151；区分制度性垄断、终身教育整合、大学合法性和学校生态。
