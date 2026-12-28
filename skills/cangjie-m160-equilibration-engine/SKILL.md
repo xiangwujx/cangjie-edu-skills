@@ -1,10 +1,10 @@
 ---
 name: cangjie-m160-equilibration-engine
 description: |
-  当你想理解一个系统/信念/团队为何停滞或升级、需要诊断"是什么在推动变化"、或想解释"平静其实是停滞"时使用。语言信号：「为什么一直没进步」「舒服区待久了」「矛盾反而带来了突破」「系统怎么进化的」。适用于个人成长诊断、组织变革分析、学习瓶颈分析、系统思维；不适用于只需静态快照或需立即止损的危机处置。英文触发：equilibration / assimilation accommodation / cognitive conflict / disequilibrium / self-regulation.
+  补充理论Skill：仅当任务明确涉及皮亚杰后续的平衡化理论时使用；不作为1970年四场Woodbridge讲座的直接方法。语言信号：「平衡化」「同化与顺应如何协调」「认知结构如何重组」。适用于个人成长诊断、组织变革类比和学习瓶颈分析；必须说明这是后续理论迁移，不用于把一般矛盾都解释成认知升级。英文触发：equilibration / assimilation / accommodation / cognitive equilibrium.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 四场Woodbridge讲座中关于认知活动、操作、可逆性与知识结构形成的讨论；1970版各讲起始页为1、21、41、59，结论p.77。平衡化的完整理论脉络还需参照Piaget其他著作，不能把后续理论全部归入本书。
+source_chapter: 无直接章节锚点。1970年讲座仅在p.1出现“equilibrated thought structures”，并在p.56脚注提及“stable equilibrium”；没有系统平衡化过程理论，也没有assimilation/accommodation术语。该Skill须标为后续理论补充。
 tags: [equilibration, system-change, cognitive-conflict, diagnosis, self-regulation]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, cangjie-m160-genetic-audit, cangjie-m160-five-step-genesis-loop]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ## R — 来源摘录（解析稿转述，非逐字原文）
 
-> 「平衡化是矛盾解除与更高整合的过程——既是发展动力也是有效性的担保：一个结构走向平衡，即获得逻辑地位。」【转述·推断】（据3.3机制框架概括，非单句直引）
+> 本书仅在开篇以“equilibrated thought structures”描述逻辑形式化的对象，并在关于物理/心理同一性的脚注中提及某些关系对成人也未达到“stable equilibrium”。全文没有系统定义动态“equilibration”机制，也没有出现assimilation/accommodation术语。因此，本Skill是与Piaget后续平衡化理论相关的补充工具，不是1970年四场讲座的直接蒸馏。
 
 — 据解析文本「3.3 机制框架」与「5.2 核心概念表·平衡化」【转述·推断】，锚点：2.2论点④⑥、3.3、5.1论点⑤、7.1模型三、7.2③
 
@@ -21,13 +21,9 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ## I — 方法论骨架 (Interpretation)
 
-平衡化是皮亚杰认知发展理论中的调节机制：主体以既有图式同化新对象，也会因经验抵抗而顺应、调整图式；平衡化描述同化与顺应之间的协调及结构重组。它解释认知结构如何变化，不自动证明变化后的结构为真，也不构成所有知识系统必然进步的普遍定律。
+本Skill涉及的动态平衡化、同化与顺应协调机制属于Piaget后续理论体系。1970年 *Genetic Epistemology* 的直接重点是知识发生、动作与操作、结构、可逆性、反思抽象和科学知识的形成；它没有系统提出本Skill所用的平衡化机制。
 
-平衡化描述认知结构在同化、顺应与协调过程中处理扰动并形成相对稳定的新结构。它不意味着每次矛盾都会带来“升级”，也不能以冲突或不适作为认知进步的证据；稳定状态也不必然代表停止学习。结构协调本身不等于内容为真。
-
-判断是：认知结构变化需要同时考察主体已有图式、经验约束和调整过程。它与库恩范式、拉卡托斯研究纲领可以作比较，但三者分析单位与历史语境不同，不能视为同一机制。可迁移到学习瓶颈分析；组织变革等跨域应用属于蒸馏者迁移，须独立验证。
-
-关键边界：平衡化解释力过强、预测力弱——任何结果都能事后归因为"达到了更高平衡"，这是体系的阿喀琉斯之踵（3.6）。它是诊断透镜，不是可操作的预测公式。
+因此，本Skill可以作为理解Piaget后续理论的补充透镜，但不能将其步骤、术语或因果主张归入1970年四场Woodbridge讲座。若任务仅以该书为依据，应改用“操作结构审计”或“图式协调分析”，不以平衡化解释所有变化。
 
 ---
 
@@ -35,7 +31,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 > **案例归属规则：**Piaget在讲座中的理论论证、他引用的实验研究、解析者的哲学化重建和本Skill构造的教学/组织应用必须分别标明。不能把后续发展心理学研究或蒸馏流程倒置为1970年讲座的原始内容。
 
-### 案例 1：平衡化作为发展机制（解析稿理论归纳，非独立实证案例）
+### 案例 1：后续平衡化理论的关联说明（非1970年讲座案例）
 - **问题**：发展的动力与有效性的担保从何而来？
 - **方法论的使用**：把同化—顺应—平衡化确立为机制骨架——平衡化是认知结构调整的重要机制，但不是有效性或真理的担保。
 - **结论**：智慧即平衡化的过程而非状态；逻辑是平衡化的形式化。
@@ -74,6 +70,8 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 ---
 
 ## E — 可执行步骤 (Execution)
+
+> 以下步骤属于后续平衡化理论的应用迁移，不是1970年讲座的原著方法。
 
 1. **描述系统现状**：写下当前信念/团队/学习系统的"平衡状态"。
    - 完成标准：明确当前稳定靠什么维持。
