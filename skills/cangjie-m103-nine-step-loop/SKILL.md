@@ -1,11 +1,11 @@
 ---
 name: cangjie-m103-nine-step-loop
 description: |
-  当你面对一个完整的"要不要教、何时教、怎么教、教完怎么验"的教学/培训决策，想要一套端到端可执行流程时请使用。语言信号：「这节课怎么系统设计」「培训怎么落地」「教完怎么知道有没有效」「从诊断到评估一条龙」。适用于课程设计、培训开发、教学诊断与迭代、适应性教学；不适用于单一知识点讲解或只需一次性告知答案的场合。英文触发：instructional design loop / adaptive instruction / diagnose-design-test / teaching workflow / formative iteration.
+  当教学设计的核心问题是学习者的概念结构尚未形成，需要依次完成零件诊断、发展窗口定位、杠杆概念选择、动作干预，以及即时、延迟和远迁移检验时使用。它是认知发展与概念形成的实验型教学闭环；若要审查教育是否发生精神相遇，使用 M87；若要把常规课整体改造成思维课，使用 M166。英文触发：conceptual development instruction loop / component diagnosis / delayed transfer test.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
 source_chapter: 六「解决问题逻辑：可复用的完整思维解题闭环」九步；三「全书思维框架」九环；9.2从书本到方法论的迁移路径
 tags: [instructional-design, workflow, diagnosis, iteration, adaptive-instruction]
-related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-leverage-concept, cangjie-m103-verbal-bubble-test]
+related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-leverage-concept, cangjie-m103-verbal-bubble-test, cangjie-m87-nine-step-loop, cangjie-m166-nine-step-loop]
 ---
 
 # 九步闭环：把教学做成"结构工程学的持续校准"
@@ -48,25 +48,21 @@ related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 要系统设计一节课/一个培训项目，从诊断到评估一条龙。
-2. 教学/培训效果不佳，想按环节排查是哪一步出了问题。
-3. 想把零散的教学技巧整合成可复用的标准流程。
-4. 设计适应性教学路径，需要"诊断—干预—检验—调参"的完整框架。
-5. 做带教或自我学习，想用统一闭环管理多个概念。
+1. 学习者能复述概念，却不能解释其组成、因果关系或新情境中的应用。
+2. 你需要依据发展窗口决定是否适合介入某个上游概念。
+3. 你要设计动作、冲突和检验，并确认学习是否经受延迟与远迁移测试。
 
 ### 语言信号（出现这些就应激活）
 
-- 「这节课怎么系统设计 / 从哪到哪」
-- 「培训怎么落地 / 怎么知道有没有效」
-- 「教完就完了吗 / 效果怎么验收迭代」
-- 英文：instructional design loop / adaptive instruction / diagnose-design-test / teaching workflow
+- 「学生为什么总是理解不了这个概念」
+- 「先教哪个零件 / 如何找杠杆概念」
+- 「教完怎么做延迟和迁移检验」
+- 英文：conceptual development instruction loop / component diagnosis / delayed transfer test
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m103-substructure-diagnosis` 等专项 skill 的区别：那些是闭环中单一步的专项能力，本 skill 是把它们串成工作流的总装框架。
-- 与 `cangjie-m103-transitional-window` 的区别：窗口是九步中第二步，本 skill 覆盖全部九步并管理步与步之间的衔接与回退。
-
----
+- 与M87不同：M103检验概念发展和学习迁移，不评价师生关系或教育的存在性意义。
+- 与M166不同：M103按概念结构与发展窗口组织教学实验；M166围绕思维目标重构整堂课和课堂文化。
 
 ## E — 可执行步骤 (Execution)
 
