@@ -41,3 +41,5 @@ source_chapters:
 - experience-and-thinking
 - science-as-organised-inquiry
 - individual-and-world-relation
+- cangjie-m139-empirical-scientific-thinking
+- cangjie-m139-reflective-thinking-definition
