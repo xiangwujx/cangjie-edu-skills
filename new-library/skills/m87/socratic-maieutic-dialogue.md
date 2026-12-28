@@ -4,6 +4,7 @@ source_book: Karl Jaspers, Die Idee der Universität (1923)
 source_chapter: Erziehung (Bildung), Sokratische Erziehung
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Jaspers将苏格拉底式教育描述为共同追求真理、持续提问和承�
 
 ## 验收
 1923年《Die Idee der Universität》原文直接支持助产式教育、平等自由和抵制大师崇拜；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 围绕真实问题开展澄清、追问、理由比较和观点修正。
+- [ ] 让学生承担自己的判断，不以教师权威预设唯一答案。
+- [ ] 不把精神助产解释为教师永远不能提供知识或答案。
