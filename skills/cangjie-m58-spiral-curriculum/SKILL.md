@@ -3,7 +3,8 @@ name: cangjie-m58-spiral-curriculum
 description: |
   当你要把一个核心概念安排到多个学段/多个层次反复出现，或想让学习由浅入深逐层加深时使用。语言信号：「怎么由浅入深」「这个主题不同年级怎么排」「螺旋上升」「学习进阶」。适用于课程设计、单元序列、自学路径规划、内容分阶；不适用于一次性讲清即结束的内容，也不把机械重复伪装成螺旋。英文触发：spiral curriculum / learning progression / revisit concepts / increasing depth.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 第3章「学习的准备」；一.2螺旋课程；四.2螺旋课程精释；六.第三步/第九步；九.1螺旋检核表
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著正式章节锚点：Chapter 3 “Readiness for Learning”。原字段中的一.2、四.2、六.第三步/第九步、九.1均为解析文件内部锚点。
 tags: [spiral, curriculum, progression, sequencing, depth]
 related_skills: [cangjie-m58-structure-lens, cangjie-m58-honest-translation, cangjie-m58-structure-teaching-loop]
 ---
