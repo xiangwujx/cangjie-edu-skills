@@ -3,45 +3,47 @@ name: cangjie-m173-stage-mapping-audit
 description: |
   当你想把某个通用发展阶段理论（如皮亚杰阶段、年龄常模）直接套用到艺术或某具体领域，或发现"画圆就被判为前运算"这类机械贴标签时使用。语言信号：「画成这样就说明他在前运算阶段吗」「按年龄该到这一步了」「用发展阶段解释一切」「阶段论怎么套用」。适用于教研、发展评估、课程目标设定前的理论审查；不适用于否定一切发展顺序，也不用于纯知识记忆任务。英文触发：stage mapping / Piagetian stage / mechanistic application / developmental norm critique.
 source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
-source_edition: 1st ed., John Wiley & Sons, 1973. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; this is a separate publication, not the 1994 second edition of *The Arts and Human Development*.
-source_chapter: 全书对艺术发展与一般心理发展阶段关系的讨论。将“避免把Piaget一般阶段机械映射到艺术发展”概括为审查原则，是本Skill的解释性重建，需与原著具体论证对照。
+source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition. External related article: Gardner, H. (1979), “Developmental Psychology after Piaget: An Approach in Terms of Symbolization,” *Human Development*, 22, 73—88.
+source_chapter: *The Arts and Human Development* (1973/1994), “The Relationship of Art to Human Development”及“Developmental Research”部分；补充参照Gardner (1979), “Developmental Psychology after Piaget: An Approach in Terms of Symbolization,” *Human Development*, 22, 73—88。
 tags: [stage-critique, piaget, developmental-norm, anti-mechanistic, audit]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-five-question-domain-loop]
 ---
 
 # 阶段审查：认知阶段是参照，不是主宰
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「认知阶段是参照而非主宰——不能把皮亚杰的阶段直接映射为艺术阶段（画圆≠前运算的证据）。」【转述·推断】
+Gardner在《The Arts and Human Development》中以Piaget的发展心理学为重要起点，同时讨论艺术活动和符号发展的特点，指出单以逻辑—理性思维描述人类发展会遗漏艺术创造、感知和表达等过程。
 
-— 据解析文本「第6节 核心观点与金句③」与「第4节 阶段单元」【转述·推断】，锚点：第5节五问法第三步、第7节纠偏误读一、阶段章
+【据原著论述转述；非逐字引文】
+
+— 本Skill的“阶段映射审查”是对这一问题意识的操作化，不等于Gardner反对Piaget或否定所有阶段理论。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-本Skill将Gardner对艺术发展与一般认知阶段关系的讨论概括为：不能未经证据就把某一一般阶段标签直接映射到艺术表现。该概括需按原著具体段落核实，不等于Gardner反对或接受某一完整阶段理论。用一般认知阶段去直接解释艺术能力（画圆=前运算阶段的证据），是双重失误——艺术的特殊性被抹平，皮亚杰的框架被滥用。
+Gardner并非简单拒绝Piaget。他把Piaget的发展心理学作为重要起点，同时认为仅以逻辑—理性思维为中心，难以完整解释艺术活动、符号使用和创造过程。原著尝试把发展研究扩展到音乐、文学和图画艺术等领域。
 
-机制是"审查映射的合法性"：每当有人用一个通用阶段标签去解释某领域的具体表现时，追问三件事——这个阶段理论来自哪个领域？它在该领域的映射证据何在？该领域是否有自身的内在顺序？它对抗的是"阶段万能论"——把一条发展标尺套到所有符号系统上。加德纳的判断是：艺术有自身的内在顺序，认知阶段只能作松散参照；领域不同步恰恰是阶段映射失败的证据。
+本Skill据此审查“通用阶段理论是否可以直接解释具体艺术表现”：先看阶段理论原本研究什么，再检查它映射到艺术领域的证据，最后判断是否存在领域内的表现顺序和其他解释。比如，儿童画出一个圆形不能单独证明其处于某一Piaget阶段；还需了解任务要求、绘画经验、符号意图和发展背景。
 
-这一步是"防御性工具"，用于在使用任何阶段/常模之前先做合法性审查，可迁移到教育评估、课程目标设定、心理测评的场景。
+关键边界：阶段理论可以提供参照，但映射必须有证据；本Skill反对机械套用，不反对发展顺序或阶段研究本身。
 
 ---
 
-## A1 — 解析稿中的论证示例（非原著实证案例）
+## A1 — 原著依据与迁移 (Past Application)
 
-### 论证例 1：画圆≠前运算证据（解析稿中的反例说明）
-- **问题**：能否用皮亚杰阶段直接解释儿童画？
-- **方法论的使用**：指出把"画圆"当作前运算阶段的证据是机械映射，混淆了艺术表现与认知阶段指标。
-- **结论**：认知阶段与艺术能力的关系是松散的、领域依赖的。
-- **结果**：确立"阶段是参照非主宰"的立场，并澄清"加德纳反对阶段论"是误读——他承认各领域内在顺序。
+### 案例 1：从一般认知发展扩展到艺术发展
+- **问题**：一般认知阶段理论能否充分描述艺术活动。
+- **方法论的使用**：Gardner以Piaget为重要起点，同时研究艺术参与、符号发展和不同艺术过程。
+- **结论**：艺术发展需要专门的领域材料，不能只用逻辑—理性任务概括。
+- **结果**：本Skill据此建立阶段映射审查；不把Gardner描述为反对Piaget。
 
-### 论证例 2：领域不同步与阶段映射（解析稿的理论重建）
-- **问题**：艺术发展有普遍阶段吗？
-- **方法论的使用**：追踪儿童音乐、绘画、叙事发展，检验同步性假设，发现各符号系统遵循自身的组织化节律。
-- **结论**：有内在顺序但无跨领域统一阶段。
-- **结果**：领域发展不同步可作为检验简单阶段映射的线索，但不能单独证明领域完全独立。
+### 案例 2：画圆是否证明某一认知阶段（本Skill反例）
+- **问题**：能否凭一项绘画表现给儿童贴阶段标签。
+- **方法论的使用**：检查任务、符号意图、训练经历和领域内发展证据。
+- **结论**：单一表现不足以证明跨领域阶段归属。
+- **结果**：该例是Skill生成的审查反例，不是Gardner原著中的实证案例。
 
 ---
 
@@ -71,41 +73,34 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 
 ## E — 可执行步骤 (Execution)
 
-1. **识别阶段标签**：找出待审查的断言中使用的阶段/常模标签及其来源理论。
-   - 完成标准：明确"谁在用哪个阶段理论解释什么"。
-2. **追问映射证据**：检查该理论从原领域到本领域的映射是否有实证支持。
-   - 完成标准：映射证据被明确为"有/无/薄弱"。
-   - 判停条件：若只有权威断言、无证据，判为机械映射。
-3. **寻找领域内在顺序**：考察本领域是否有自身的组织化节律（而非借用外部阶段）。
-   - 完成标准：能描述至少一条领域内的顺序线索。
-4. **区分顺序与阶段**：把"有顺序"与"有跨领域统一阶段"分开表述。
-   - 完成标准：结论不否认顺序，也不承认统一阶段。
-5. **给出参照化结论**：把阶段标签改写为"松散参照"，保留领域差异。
-   - 完成标准：输出中不再出现阶段决定论的断言。
+1. **识别阶段模型**：说明使用的是哪一种阶段理论、年龄常模或发展序列。
+   - 完成标准：理论来源与原始研究对象明确。
+2. **界定待解释表现**：说明具体艺术任务、媒介和行为。
+   - 完成标准：不以“艺术能力”作笼统对象。
+3. **检查映射证据**：核对阶段指标是否在该艺术领域中经过验证。
+   - 完成标准：证据标记为充分、有限或缺失。
+4. **寻找领域内证据**：检查该艺术领域自身的符号、任务和发展顺序。
+   - 完成标准：至少有具体作品或任务表现支撑。
+5. **给出有限结论**：说明阶段理论可作何种参照、不能解释什么。
+   - 完成标准：不从单一作品或年龄直接推断阶段。
 
 ---
 
-## B — 边界 (Boundary) ★
+## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
+- 阶段模型已在目标领域经过充分验证，且任务只需按标准执行。
+- 只需描述单一作品的审美特点。
+- 没有阶段理论或常模被用于解释表现。
 
-- 纯知识记忆任务（如背单词），阶段/常模本就适用。
-- 已在本领域内经过严格验证的阶段模型。
-- 时间极紧、只需常识性判断的场合。
-
-### 作者在书中警告的失败模式
-
-- 把结构映射为阶段——用一般认知阶段直接替代艺术发展描述。
-- "加德纳反对阶段论"的误读——他反对机械映射，不反对发展顺序。
-
-### 作者的盲点 / 时代局限
-
-- 皮亚杰框架的借用与边界本身复杂（师生之辩），加德纳未彻底解决合法性。
-- 螺旋式/U形曲线的完整形态在本书仅是雏形（正式提出在后作）。
+### 理论边界与蒸馏者审计提示
+- Gardner以Piaget为重要起点，不应把他写成反Piaget立场。
+- 原著对逻辑—理性发展框架的扩展，不等于否定所有阶段理论。
+- “画圆=前运算”是Skill构造的反例，不是原著实验结论。
+- 阶段映射必须由目标领域证据支持，不能凭权威或年龄直接推断。
 
 ### 容易混淆的邻近方法论
-
-- 与维果茨基最近发展区不同：本书聚焦阶段映射的合法性，非社会中介下的潜能评估。
+- 与最近发展区不同：本Skill审查阶段理论跨领域映射的证据，不评估社会支持下的潜在表现。
 
 ---
 
