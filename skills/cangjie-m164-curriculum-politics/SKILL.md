@@ -2,7 +2,8 @@
 name: cangjie-m164-curriculum-politics
 description: |
   当你已排出课程/知识的价值序列，想追问"谁定义这个价值、谁被排除"、或分析STEM优先、学科之争背后的利益时使用。语言信号：「谁的知识最有价值」「为什么是这门课」「谁被排除在外」「课程是谁定的」。适用于课程审计、教育政策分析、学科争论的权力维度审查；不涉及价值排序、只问技术执行的场合。英文触发：who's knowledge is of most worth / curriculum politics / hidden curriculum / power and knowledge.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第5节 五步流程⑤课程政治学审查；第7节 具名对手（阿普尔、阿诺德、纽曼）；第8节 对读二（霍布斯鲍姆）；第3节 论证结构审计
 tags: [curriculum-politics, critical-audit, power, apple, hidden-curriculum]
 related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority, cangjie-m164-recapitulation]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 # 课程政治学审查：谁的知识最有价值
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「课程从来不是中性的生活翻译而是权力的编码；'谁的知识最有价值？'完成了对'什么知识最有价值？'的釜底抽薪。」【转述·推断】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：阿普尔的标题反转（第7节 具名对手）
 - **问题**：斯宾塞"什么知识最有价值"的提问本身是否有盲点？
@@ -93,12 +98,12 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 - 法规已强制规定的课程（审查空间有限）。
 - 需要快速决策、无力展开权力分析的紧急情境。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把价值预设伪装成客观科学——等级表的家长制编码。
 - 只排序不审查——忽略谁受益谁被排除。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 斯宾塞本人未见课程政治学（阿普尔1979在其后一个多世纪）。
 - 自由放任意识形态——教育服务竞争的国家中立性幻觉。
@@ -118,6 +123,8 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第7节阿普尔对手、第5节流程⑤、第3节审计、第8节对读二多处佐证）／V2 ✓（可外推到教育政策分析、评价标准审计、学科争议分析等书中未明说场景）／V3 ✓（"课程是权力编码非中性翻译""谁的知识反转什么知识"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
