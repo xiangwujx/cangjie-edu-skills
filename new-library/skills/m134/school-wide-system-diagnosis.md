@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1984 bibliographic data, contents/chapter structure and ERIC abstract; continuous 1984 chapter text unavailable"
+related_skills: [cangjie-m134-school-goals-and-tradeoffs, cangjie-m134-school-comparison-and-context, cangjie-m134-incremental-school-improvement, cangjie-m134-school-system-redesign, how-people-learn-four-perspective-learning-environment-design]
 name: cangjie-m134-school-wide-system-diagnosis
 description: |
   当学校改进陷入单点修补时，检查目标、课程、教学、组织、社区关系与资源配置之间的联动。
