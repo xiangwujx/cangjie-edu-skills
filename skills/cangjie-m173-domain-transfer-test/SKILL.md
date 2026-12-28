@@ -2,8 +2,9 @@
 name: cangjie-m173-domain-transfer-test
 description: |
   当你想知道一项能力或训练能否"迁移"到另一个领域，或怀疑"音乐训练能提升绘画/数学"这类跨领域假设时使用。语言信号：「学音乐会画画吗」「这个训练能迁移吗」「一通百通吗」「领域内还是跨领域」。适用于课程设计、训练方案评估、能力归因分析；不适用于已确认领域内的技能进阶，也不把迁移当作必然。英文触发：transfer of training / domain-specific vs domain-general / far transfer / cross-domain effect.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·真问题二「领域分立有多彻底」；第5节领域分立五问法·第二步；第8节认知迁移体系「领域测试」；三领域章【转述·推断：归属】
+source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
+source_edition: 1st ed., John Wiley & Sons, 1973. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; this is a separate publication, not the 1994 second edition of *The Arts and Human Development*.
+source_chapter: 全书对音乐、图形艺术、文学等领域发展表现的比较。领域内迁移与跨领域迁移的五问测试是本Skill的经验研究设计，不是Gardner原著中的正式测验程序。
 tags: [transfer, domain-specificity, training-design, attribution, cross-domain]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-audit, cangjie-m173-five-question-domain-loop]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-au
 
 ## I — 方法论骨架 (Interpretation)
 
-领域分立并不等于领域隔绝。加德纳明确区分两件事：领域间的发展"不同步"（常态），与领域内的迁移（未被否认）。"领域测试"就是把一个含混的"一通百通"假设拆成可检验的问题：这项能力是只在领域内生效，还是能跨域产生影响？
+领域分立并不等于领域隔绝。本Skill将领域发展不同步与迁移可能性分开讨论；这是一种分析性区分，具体迁移程度须由不同领域任务的经验数据回答。"领域测试"就是把一个含混的"一通百通"假设拆成可检验的问题：这项能力是只在领域内生效，还是能跨域产生影响？
 
 机制是"把迁移假设经验化"：先判定能力属于哪个领域，再检验它在邻近领域是否产生可测效应，最后追问程度而非假设有无。它对抗的是两种粗糙判断——"一通百通"的迁移迷信，以及"领域分立=绝不迁移"的禁令式误解。加德纳的立场是描述性的：不同步是发现，不是禁止迁移的规范；迁移程度是经验问题，需要数据回答。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-au
 - **问题**：领域分立有多彻底？音乐训练能否帮助绘画？
 - **方法论的使用**：区分"领域内迁移"与"跨领域迁移"，主张用迁移效应研究检验跨领域训练的效果，而非从"不同步"直接推断。
 - **结论**：领域内迁移未被否认；跨领域迁移的程度是经验问题。
-- **结果**：把"领域分立有多彻底"从立场之争转为可研究的经验问题。
+- **结果**：把领域差异与迁移程度转化为可检验的研究问题；本案例为设计示例，不是已完成的实证研究。
 
 ### 案例 2：领域一般性的反驳（第7节·领域一般性阵营）
 - **问题**：一般认知能力（工作记忆、加工速度）是否跨领域运作？
@@ -116,6 +117,13 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-stage-mapping-au
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节真问题二、第5节五问法第二步、第7节领域一般性阵营、第8节领域测试多处佐证）／V2 ✓（可外推到培训归因、跨学科课程、能力评估等书中未明说场景）／V3 ✓（"不同步≠不迁移""迁移程度是经验问题"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术与人的发展》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1973年原著、1994年第二版与1988年中文译本书目信息核对通过；全书目录、各Skill具体章节归属及部分论断仅部分核对。已核对Gardner官方履历所列1973年Wiley初版、1994年Basic Books第二版，并核对1988年中文译本馆藏记录。V2 未独立测试（五问流程与跨文化工具仅为纸面设计）；V3 未系统检验（领域独立性、文化可得性、发展阶段与跨领域迁移未完成实证审查）。
+- **原著底本**：Howard Gardner, *The Arts and Human Development: A Psychological Study of the Artistic Process*. New York: John Wiley & Sons, 1973.
+- **第二版**：Basic Books, 1994, 432 pp., ISBN 9780465004409.
+- **中文译本**：《艺术与人的发展》，（美）H.加德纳著，兰金仁译，光明日报出版社，1988，469页，ISBN 7-80014-195-0。
+- **相近书名辨析**：Gardner另有 *Art Education and Human Development*（J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793），这是另一部独立出版物，不能与1973年 *The Arts and Human Development* 或其1994年第二版混同。
+- **研究范围**：本书从心理发展角度讨论艺术过程，涉及音乐、图形艺术、文学等领域的表现与发展；不应将这几个研究领域直接解释为完全独立、互不迁移的智能模块。
+- **理论归属规则**：正发生原则来自Heinz Werner的发展心理学；符号系统理论的重要来源包括Nelson Goodman。Gardner将这些理论资源用于艺术发展研究，但不应把概念首创权全部归给Gardner。三领域分立审查、跨文化符号清单、五问法、阶段映射审查与迁移测试为本Skill操作化。
+- **文本核验限制**：已核对版本与中文馆藏书目；本轮未取得可逐页核验的完整英文第二版及完整目录。因此，Skill中的“第2节”“第5节”“第8节”等编号属于解析材料内部结构，不是原著章节编号；不把这些编号作为原著引文定位。
+- **书目核对来源**：Howard Gardner官方履历；Basic Books 1994年版书目；中国图书馆馆藏记录；Getty Publications 1990年独立出版物记录。
+- **审计日期**：2026-12-28
