@@ -6,7 +6,7 @@ source_book: 《社会中的心理》 列夫·维果茨基
 source_edition: Target edition: L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes*, Harvard University Press, 1978, 159 pages, edited by Michael Cole, Vera John-Steiner, Sylvia Scribner and Ellen Souberman, ISBN 0-674-57629-2. This is an English edited anthology, not a book compiled by Vygotsky himself. Its chapters combine different source texts (1930 unpublished manuscript, c.1931 manuscript/1960–1983 Russian collection, 1933 lecture/1966 article, 1935 posthumous collection) and editorial insertions. Source coverage limit: the 1978 Editors' Preface, relevant 1931/1935 Russian source texts and 1933 lecture's 1966 Russian publication were consulted; the 1930 source text for Chapters 1–4 remains textually disputed and is not treated as an authenticated original Russian manuscript.
 source_chapter: 第6章「学习与发展」；第三节「模型三：最近发展区/迁移一」；第四节三「弱点二：概念的测量缺口」；第五节「教-1」；第六节 J5/J7、误用表；第六节金句「今天在合作中能做到的，明天就能独立做到」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）；所列章号为1978年编辑集本目录章号，不等同单一俄文原著章节；第1—4章1930年源稿作者归属及原始文本存在争议，须按章节来源追踪表区分作者文本与编辑插入。解析文件内部节次/模型编号仍为内部锚点。
 tags: [zpd, calibration, assessment, assisted-performance, measurement]
-related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-mediation-boundary-guard, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-triangle]
+related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-mediation-boundary-guard, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-triangle, cangjie-m80-zpd-zone-locator, cangjie-m80-scaffold-fade-rhythm, cangjie-m60-scaffolding-gradient, cangjie-m61-scaffolding-fading]
 ---
 
 # ZPD 校准：把"跳一跳"还原成可测的可教区间
