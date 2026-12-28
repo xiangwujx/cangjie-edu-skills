@@ -12,6 +12,7 @@ related_skills:
   - cangjie-m127-study-the-child-as-individual
   - cangjie-m127-child-context-before-intervention
   - cangjie-m127-whole-child-development-check
+  - cangjie-m121-family-community-partnership
 ---
 
 # 家校协作理解儿童
