@@ -8,7 +8,7 @@ claim_status: [operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["聴き合う関係から探究と協同へ―新型コロナの制約を超えて"]
 reviewed_on: 2026-12-27
-related_skills: [matthews-collaborative-philosophical-inquiry]
+related_skills: [matthews-collaborative-philosophical-inquiry, sato2000-triple-dialogue-design, freire1968-dialogue-conditions-review, cangjie-m121-listening-as-pedagogical-practice, cangjie-m112-active-listening, cangjie-m139-recitation-as-inquiry]
 ---
 # R — Role
 
