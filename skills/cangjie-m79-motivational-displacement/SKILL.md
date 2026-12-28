@@ -3,7 +3,8 @@ name: cangjie-m79-motivational-displacement
 description: |
   当你想帮助一个人、却发现帮助反而变成施舍、控制或让对方难堪时使用。语言信号：「我是为他好」「帮了反而不领情」「怎么帮才不伤自尊」「我的关心像施舍」。适用于助人、教育引导、亲子支持、管理中的赋能；不适用于对方明确拒绝帮助或你自身已耗竭的场合。英文触发：motivational displacement / helping without domination / other's motive becomes mine / hidden help.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: 关怀者章「动机位移（motivational displacement）」；#2核心立论③；#3F3动机位移框架；#8认知迁移体系「模型3动机位移」
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: 关怀者章「动机位移（motivational displacement）」；#2核心立论③；#3F3动机位移框架；#8认知迁移体系「模型3动机位移」（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [motivation, helping, displacement, empowerment, care]
 related_skills: [cangjie-m79-engrossment-listening, cangjie-m79-care-completion-check, cangjie-m79-ethical-care-recall]
 ---
