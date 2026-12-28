@@ -3,7 +3,8 @@ name: cangjie-m114-value-confusion-symptoms
 description: |
   当你看到一个人或群体言行无常、冷漠或从众，想判断这是"品行问题"还是"价值未成型"，从而找到对症入口时使用。语言信号：「人心散了」「冷漠从众」「反复无常」「这人是态度问题吗」。适用于团队/群体状态诊断、德育观察入口、组织文化判断；不适用于直接做道德评判或贴标签，也不用于临床心理诊断。英文触发：value confusion / value indicators / apathy / conformity / symptom diagnosis.
 source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §2.2 论证链·诊断；§3.3 核心论点6；§4.1 模型四·价值混乱的八种症状（诊断入口）
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: §2.2 论证链·诊断；§3.3 核心论点6；§4.1 模型四·价值混乱的八种症状（诊断入口）（解析文件内部锚点，非原著正式章节）
 tags: [diagnosis, symptoms, value-confusion, observation, organizational-culture]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-seven-criteria-test]
 ---
