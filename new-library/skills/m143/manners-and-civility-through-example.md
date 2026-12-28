@@ -1,15 +1,17 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part IV reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's social etiquette reflects a class-stratified society; contemporary use should distinguish mutual respect from status performance."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-manners-and-civility-through-example
 description: Teach manners through adult example, social practice, and respect rather than endless verbal correction.
 source_chapters:
   - "Part IV"
-
+---
 # 礼仪与文明行为的示范养成
 ## R — Role
 帮助学习者在真实交往中形成尊重、克制和得体表达。
