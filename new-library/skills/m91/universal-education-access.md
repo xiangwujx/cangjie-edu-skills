@@ -4,6 +4,7 @@ source_book: Johannes Amos Comenius, Didactica Magna (1657)
 source_chapters: 8-10; 27-31
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Comenius主张男女青年都应进入学校，并以母育、国语、拉丁和
 
 ## 验收
 1657年题名页和第8–10、27–31章直接支持普遍教育目标与制度路径；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分普遍受教育机会与要求每个人掌握全部人类知识。
+- [ ] 说明原著普遍教育主张中的知识、道德和虔敬目标及其17世纪宗教背景。
+- [ ] 不把历史性年龄、性别和学段安排直接复制为现代准入标准。
