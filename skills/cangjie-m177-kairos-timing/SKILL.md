@@ -9,7 +9,7 @@ tags: [kairos, timing, presence, thoughtfulness, intervention]
 related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-questions, cangjie-m177-dialogue-circle]
 ---
 
-# 时机扫描：捕捉过时不候的教育时刻
+# 时机扫描：判断教育行动的恰当时点
 
 ## R — 原著依据 (Reading)
 
