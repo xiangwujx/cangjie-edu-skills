@@ -47,27 +47,26 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-anecdote-writing, c
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 想提醒或纠正孩子，犹豫当场说还是私下说。
+2. 复盘一次沟通失败，怀疑内容正确但时机不当。
+3. 孩子主动表达或情绪松动，成人需要判断是否立即回应。
+4. 设计课堂提问或干预，选择介入时点。
+5. 需要在立即行动、稍后沟通和暂缓之间作判断。
 
-1. 想批评或提醒一个孩子，犹豫当场说还是私下说。
-2. 复盘一次沟通失败，怀疑是"内容对但时机错"。
-3. 发现一个教育契机（孩子主动开口、情绪松动），要不要立刻介入。
-4. 设计课堂提问或干预，选择插入的时点。
-5. 组织谈话、坏消息告知前，斟酌最佳时机。
+### 语言信号
+- 「现在说还是等一下」
+- 「时机不对」
+- 「当场还是课后」
+- 「教育时刻」
+- 英文：pedagogical moment / timing / right moment to act / kairos
 
-### 语言信号（出现这些就应激活）
-
-- 「现在说还是等一下 / 错过那个机会了」
-- 「时机不对 / 什么时候介入最好 / 当场还是课后」
-- 「教育时机 / 那个瞬间 / 在场」
-- 英文：kairos / pedagogical moment / timing / right moment to act
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m177-pedagogical-tact` 的区别：透镜问"该不该做、何为善"，时机扫描问"何时做最好"。
-- 与 `cangjie-m177-tact-seven-questions` 的区别：七问审计行动的六个伦理面，时机扫描只审计时间维度（早/晚/课后）。
+### 与相邻Skill的区分
+- 与pedagogical-tact：教育机智判断何种行动恰当，时机扫描聚焦何时行动。
+- 与tact-seven-questions：七问复盘行动的七项作用，时机扫描分析行动时点。
+- Kairos是Skill借用的概念参照，不是已核实的原著术语。
 
 ---
 
