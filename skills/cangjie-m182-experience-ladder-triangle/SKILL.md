@@ -6,7 +6,7 @@ source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
 source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
 source_chapter: 关于“经验世界”“通往普遍世界的云梯”及想象、抽象能力关系的论述。经验—抽象—想象三角为本Skill重建，不是作者正式命名模型。
 tags: [experience-first, abstraction, imagination, learning-sequence, concept-teaching]
-related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-three-interests-check, cangjie-m182-subject-experience-thinking]
+related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-three-interests-check, cangjie-m182-subject-experience-thinking, cangjie-m183-forest-before-trees]
 ---
 
 # 经验—抽象—想象三角：猫先看画，再给云梯
@@ -68,7 +68,7 @@ related_skills: [cangjie-m182-knowledge-triage, cangjie-m182-three-interests-che
 
 - 与 `cangjie-m182-knowledge-triage` 的区别：分诊器按知识类型决定"讲还是做"，本 skill 安排"做之后怎么上梯子"的流程次序。
 - 与 `cangjie-m182-three-interests-check` 的区别：三趣向体检诊断"哪根断了"，本 skill 是诊断之后的设计流程。
-- 与 `cangjie-m182-subject-experience-thinking` 的区别：本 skill 管认知次序，主体经验关注"思考是否属于学生自己"。
+- 与 `cangjie-m182-subject-experience-thinking` 的区别：本 skill 管认知次序，主体经验关注"思考是否属于学生自己"。\n- 与 `cangjie-m183-forest-before-trees` 的区别：森林律只判断是否需要先呈现完整整体、再进入分析；本Skill进一步规定经验如何转化为抽象、再由想象回照经验的三环次序。
 
 ---
 
