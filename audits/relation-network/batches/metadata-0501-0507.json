@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 501,
+    "end": 507,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m129-connect-before-correct",
+      "related_skills": [
+        "cangjie-m129-mistaken-goal-decoder",
+        "cangjie-m129-kind-and-firm-matrix",
+        "cangjie-m129-encouragement-not-praise",
+        "cangjie-m127-connect-before-correct"
+      ],
+      "blob_sha": "a55d2a943f86b93920b326a7fd51caff153ff571"
+    },
+    {
+      "id": "cangjie-m129-democratic-meeting-ritual",
+      "related_skills": [
+        "cangjie-m129-solution-focus-3r1h",
+        "cangjie-m129-encouragement-not-praise",
+        "cangjie-m129-connect-before-correct",
+        "cangjie-m181-parental-alliance"
+      ],
+      "blob_sha": "b012668f88a83204022ad845ab901cd755bd3359"
+    },
+    {
+      "id": "cangjie-m129-encouragement-not-praise",
+      "related_skills": [
+        "cangjie-m129-connect-before-correct",
+        "cangjie-m129-solution-focus-3r1h",
+        "cangjie-m129-mistaken-goal-decoder",
+        "cangjie-m180-encouragement-refill"
+      ],
+      "blob_sha": "8d84ad54fd8b91b095735895b848614298d80490"
+    },
+    {
+      "id": "cangjie-m129-kind-and-firm-matrix",
+      "related_skills": [
+        "cangjie-m129-mistaken-goal-decoder",
+        "cangjie-m129-connect-before-correct",
+        "cangjie-m129-repair-over-blame",
+        "cangjie-m180-firm-not-harsh"
+      ],
+      "blob_sha": "24b5ff31f46499429c340f0c735558bb1c6a31a3"
+    },
+    {
+      "id": "cangjie-m129-mistaken-goal-decoder",
+      "related_skills": [
+        "cangjie-m129-kind-and-firm-matrix",
+        "cangjie-m129-connect-before-correct",
+        "cangjie-m129-solution-focus-3r1h",
+        "cangjie-m180-mistaken-goals-translator"
+      ],
+      "blob_sha": "28ac07a812e932d91bc359da3f219a444e8b19cd"
+    },
+    {
+      "id": "cangjie-m129-repair-over-blame",
+      "related_skills": [
+        "cangjie-m129-kind-and-firm-matrix",
+        "cangjie-m129-solution-focus-3r1h",
+        "cangjie-m129-connect-before-correct",
+        "cangjie-m181-courage-model"
+      ],
+      "blob_sha": "55b94212e14ccad1eb1ac9d9ca032e28b634ed33"
+    },
+    {
+      "id": "cangjie-m129-solution-focus-3r1h",
+      "related_skills": [
+        "cangjie-m129-mistaken-goal-decoder",
+        "cangjie-m129-repair-over-blame",
+        "cangjie-m129-democratic-meeting-ritual",
+        "cangjie-m180-natural-logical-consequences"
+      ],
+      "blob_sha": "07e16841d971beae79bc4d0bbd80fc3efd7a19c8"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
