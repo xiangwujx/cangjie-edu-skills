@@ -122,7 +122,7 @@ related_skills: [cangjie-m184-three-cycle-model, cangjie-m184-self-efficacy-swit
 
 ## 审计信息
 
-- **验收状态**：V1 1989年初版、2001年第二版、编者署名、第二版章节结构与各章作者核对通过；七项Skill的跨文献模型、操作化工具与案例仅部分核对。已核对Lawrence Erlbaum Associates 2001年第二版版权页、目录、ISBN与章节作者。V2 未独立测试（自我调节策略、选择权设计与意志控制工具为纸面迁移，非学习者实测）；V3 未系统检验（不同理论的兼容性、跨文化效度、任务选择权的必要性及意志资源模型的争议未完成实证审查）。
+- **验收状态**：V1 1989年初版、2001年第二版、2009年重印及编者/章节作者信息通过；七项Skill的本书章节、外部文献与Skill操作化已分源。未取得全书逐页正文。V2合成学习场景、V3理论边界审查及跨Skill桌面交接测试已完成；跨文化效度与真实学习者效果验证未完成。
 - **原著底本**：*Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk. 2nd ed., Mahwah, NJ: Lawrence Erlbaum Associates, 2001, x + 322 pp., ISBN 0805835601 / 080583561X.
 - **版本沿革**：初版1989年，书名为*Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*；第二版2001年改题为*Theoretical Perspectives*，重新评估多种理论并增补信息加工观点；Routledge 2009为第二版重印，不是第三版。
 - **编者与章节作者**：Zimmerman与Schunk是编者，不是全书每章的共同作者。第二版各章分别由Zimmerman、Mace等、McCombs、Schunk、Winne、Corno、McCaslin与Hickey等作者撰写；引用时必须标注具体章节作者。
