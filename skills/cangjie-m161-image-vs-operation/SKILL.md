@@ -4,7 +4,7 @@ description: |
   当你分不清对方是"看懂了直观演示"还是"真的能逻辑运算"、或想把教学从看图/听讲升级到真正理解时使用。语言信号：「看图他都懂，做题就不会」「演示看明白了」「是不是只会死记」「怎么判断真懂假懂」。适用于直观教学评估、图表/演示设计、数学与逻辑教学诊断；不适用于本就只需识别图像或记忆外观的任务。英文触发：image vs operation / figurative vs operative / intuitive image / reversible operation / visual understanding trap.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
-source_chapter: Part II, Chapter 2, “Education Principles and Psychological Data”，关于认知发展与心理学基础的讨论。图像/表象与运算是Piaget理论中的概念区分；本Skill教学辨析工具为操作化。
+source_chapter: Part II, Chapter 2, “Education Principles and Psychological Data”，作为认知发展与心理学基础的相关文本锚点；“表象/形象方面”（figurative）与“运算方面”（operative）的明确概念区分属于Piaget更广泛的理论体系，本书此处是否直接使用该术语尚待逐页核验。本Skill教学辨析工具为操作化。
 tags: [image-operation, representation, intuition, reversibility, understanding-test]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle, cangjie-m161-maturity-training-match]
 ---
