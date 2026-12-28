@@ -11,6 +11,9 @@ related_skills:
   - cangjie-m128-truth-and-honesty-dialogue
   - cangjie-m128-trust-building-in-relationship
   - cangjie-m128-mutual-learning-reflection-archive
+  - cangjie-m112-active-listening
+  - cangjie-m121-family-community-partnership
+  - cangjie-m129-class-family-meeting-problem-solving
 ---
 
 # 家庭对话圈
