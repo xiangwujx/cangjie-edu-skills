@@ -9,13 +9,13 @@ tags: [design-based-research, iteration, evidence, mechanism, scaling]
 related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-metacognition-calibration, cangjie-m61-knowledge-building-version]
 ---
 
-# 问设证释改返六步闭环：让每次改进都能被反驳和复用
+# 问设证释改返六步研究改进闭环（本库综合）：让每次改进都能被反驳和复用
 
 ## R — 原文 (Reading)
 
 > 「第一步'问'：把实践困扰改成学习问题，写清对象、场景、目标与公平约束。第二步'设'：形成设计猜想，说明环境安排为何会引发目标认知和互动。第三步'证'：预先配置结果、过程、实施和差异性证据，并明确竞争解释。第四步'释'：比较证据与猜想，区分理论失败、执行失败和测量失败。第五步'改'：修改支持、任务、工具或评价，进入下一轮。第六步'返'：把可迁移机制、边界和成本返回给教师、研究者与政策，而不是只返回一个'有效／无效'标签。」【转述·推断】
 
-— 据解析文本「4.7 六步闭环」与「4.2 设计研究」【转述·推断】，锚点：4.7六步、第9章pp.177–195、4.2四份档案
+— 据解析文本「4.7 六步闭环」与「4.2 设计研究」【转述·推断】，锚点：4.7与4.2解析文件内部锚点；第9章为官方目录候选映射，正文未读取
 
 ---
 
@@ -66,7 +66,7 @@ related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loo
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m61-five-variables-lens` 的区别：五变量回答"设计该改什么"，六步闭环回答"如何验证改动有效并迭代"。
+- 与 `cangjie-m61-five-variables-lens` 的区别：五变量回答"设计该改什么"，本库综合的六步闭环回答"如何验证改动有效并迭代"。
 - 与 `cangjie-m61-concept-change-loop` 的区别：概念转变是课堂内的教学干预，六步闭环是研究/改进层面的元流程。
 
 ---
@@ -94,7 +94,7 @@ related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loo
 
 ### 不要在以下情况使用此 skill
 
-- 一次性交付、不再迭代的项目——六步闭环的成本无法回收。
+- 一次性交付、不再迭代的项目——本库综合的六步流程成本无法回收。
 - 纯理论推演或文献综述，没有真实情境的实施。
 - 只有单一结果指标、无法取得过程与实施数据的场合。
 
@@ -111,8 +111,8 @@ related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loo
 
 ### 容易混淆的邻近方法论
 
-- 与"行动研究"不同：六步闭环额外要求明确竞争解释、负面结果和机制边界的返回。
-- 与"A/B 测试"不同：A/B 测试优化单一指标，六步闭环同时处理机制、实施、差异与公平。
+- 与"行动研究"不同：本库综合的六步流程额外要求明确竞争解释、负面结果和机制边界的返回。
+- 与"A/B 测试"不同：A/B 测试优化单一指标，本库综合的六步流程同时处理机制、实施、差异与公平。
 
 ---
 
