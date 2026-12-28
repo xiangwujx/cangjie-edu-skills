@@ -1,0 +1,96 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 564,
+    "end": 570,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m137-three-means-audit",
+      "related_skills": [
+        "cangjie-m137-deduction-chain-audit",
+        "cangjie-m137-educative-teaching",
+        "cangjie-m137-near-far-goals",
+        "cangjie-m137-four-stage-cognition"
+      ],
+      "blob_sha": "76a7e62c6d393b2db87cb9578e5a4b2d80afc9a6"
+    },
+    {
+      "id": "cangjie-m138-design-review-loop",
+      "related_skills": [
+        "cangjie-m138-three-ledgers-audit",
+        "cangjie-m138-element-interactivity",
+        "cangjie-m138-worked-example-first",
+        "cangjie-m138-scaffolding-fading",
+        "cangjie-m58-structure-teaching-loop",
+        "cangjie-m95-evidence-teaching-loop",
+        "cangjie-m137-educative-teaching"
+      ],
+      "blob_sha": "4c333222027d0ee0a3d60ba7d8700bfa35697d20"
+    },
+    {
+      "id": "cangjie-m138-element-interactivity",
+      "related_skills": [
+        "cangjie-m138-three-ledgers-audit",
+        "cangjie-m138-scaffolding-fading",
+        "cangjie-m138-worked-example-first",
+        "cangjie-m138-design-review-loop"
+      ],
+      "blob_sha": "604f373809b4c7c7253d33d342d5ee0ca0fa18c2"
+    },
+    {
+      "id": "cangjie-m138-guided-inquiry-boundary",
+      "related_skills": [
+        "cangjie-m138-worked-example-first",
+        "cangjie-m138-scaffolding-fading",
+        "cangjie-m138-design-review-loop",
+        "cangjie-m138-three-ledgers-audit"
+      ],
+      "blob_sha": "2c8a1798377843a1d1c3c617c91eed8b6ce75d65"
+    },
+    {
+      "id": "cangjie-m138-presentation-integrity",
+      "related_skills": [
+        "cangjie-m138-three-ledgers-audit",
+        "cangjie-m138-element-interactivity",
+        "cangjie-m138-design-review-loop",
+        "cangjie-m138-worked-example-first"
+      ],
+      "blob_sha": "f72784a907828ec672f6f9b0d9f8cfa5987cda1b"
+    },
+    {
+      "id": "cangjie-m138-scaffolding-fading",
+      "related_skills": [
+        "cangjie-m138-worked-example-first",
+        "cangjie-m138-element-interactivity",
+        "cangjie-m138-guided-inquiry-boundary",
+        "cangjie-m138-design-review-loop",
+        "cangjie-m61-scaffolding-fading",
+        "cangjie-m104-scaffolding-fading",
+        "cangjie-m60-scaffolding-gradient",
+        "cangjie-m80-zpd-zone-locator"
+      ],
+      "blob_sha": "f991d4fc2c047803a54b01a3cfbc546de5b529d0"
+    },
+    {
+      "id": "cangjie-m138-three-ledgers-audit",
+      "related_skills": [
+        "cangjie-m138-element-interactivity",
+        "cangjie-m138-presentation-integrity",
+        "cangjie-m138-design-review-loop",
+        "cangjie-m138-worked-example-first"
+      ],
+      "blob_sha": "e4c1d4acc86cb08ee3fa9f0723809123d80ccd5b"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
