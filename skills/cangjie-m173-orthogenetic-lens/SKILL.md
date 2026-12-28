@@ -1,7 +1,7 @@
 ---
 name: cangjie-m173-orthogenetic-lens
 description: |
-  当你需要描述一项能力、一个作品或一个孩子"如何生长"，却只有"进步/退步"这样的粗糙词汇，或想把发展理解为从混沌到分化的组织化过程时使用。语言信号：「他到底怎么长起来的」「从乱到有章法」「发展就是越来越复杂吗」「怎么用一句话描述进步」。适用于发展描述、作品分析、成长叙事、评估反馈；不适用于只需静态评价结果，也不把分化等同于价值高低。英文触发：orthogenetic principle / from globule to differentiation / development description / organization.
+  当你需要描述一项能力或作品如何从相对整体、未分化状态逐渐形成不同功能并建立层级整合时使用。语言信号：「从整体到分化」「从乱到有章法」「发展就是越来越复杂吗」。适用于发展描述、作品分析和成长反馈；正发生原则来自Heinz Werner，Gardner将其用于艺术发展分析，不把分化等同于价值高低。英文触发：orthogenetic principle / relative globality / differentiation / hierarchical integration.
 source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
 source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition. External primary source: Werner, H. (1957), *The Comparative Psychology of Mental Development*, International Universities Press, p.126.
 source_chapter: Gardner, *The Arts and Human Development*中“Relationship of Art to Human Development”（pp.1—52）、“From Mode to Symbol”（pp.88—124）与“The World of Symbols”（pp.125—177）相关讨论；理论原始来源为Heinz Werner, *The Comparative Psychology of Mental Development* (1957), p.126。
@@ -9,7 +9,7 @@ tags: [orthogenetic, development, differentiation, werner, description]
 related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-lens, cangjie-m173-five-question-domain-loop]
 ---
 
-# 正发生透镜：从混溶到分化的组织化
+# 正发生透镜：从相对整体性到分化的组织化
 
 ## R — 理论原始来源 (Reading)
 
@@ -61,8 +61,8 @@ related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-le
 
 - 「他到底怎么长起来的 / 从乱到有章法」
 - 「发展就是越来越复杂吗 / 怎么用一句话描述进步」
-- 「从混溶到分化 / 组织化程度」
-- 英文：orthogenetic / from globule to differentiation / organization / development description
+- 「从相对整体性到分化 / 组织化程度」
+- 英文：orthogenetic / from relative globality to differentiation / organization / development description
 
 ### 与相邻 skill 的区分
 
