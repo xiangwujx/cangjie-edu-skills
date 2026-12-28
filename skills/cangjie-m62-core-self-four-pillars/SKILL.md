@@ -3,7 +3,8 @@ name: cangjie-m62-core-self-four-pillars
 description: |
   当一个人（孩子或成人）显得"散了""失控""没有自己"，你想知道具体是哪一块在动摇、该先补哪里时使用。语言信号：「他好像没有主见」「怎么都捏不拢」「是哪出了问题」「从哪里补起」。适用于婴幼儿心理健康观察、教育个案分析、咨询中的自我功能评估、自我照护；不适用于医学诊断或需要标准化量表的场景。英文触发：core self / four pillars / agency coherence affectivity history / which pillar is wobbly.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第二节「总纲与学术坐标」一「核心自我有四根柱子」；第三节「认知迁移建构」模型二「核心自我四柱」；第四节「五项技术动作」动作四「查柱」
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第二节“总纲与学术坐标”、第三节模型二、第四节动作四。1985年原著正式章节与正文内容尚未直接核验；“四根柱子”是解析文件对核心自我四个体验维度的组织标签，不冒充原著章节名。
 tags: [core-self, four-pillars, agency, coherence, self-assessment]
 related_skills: [cangjie-m62-four-selves-map, cangjie-m62-attunement, cangjie-m62-rig-interaction-format, cangjie-m62-recognition-conditions-audit]
 ---
