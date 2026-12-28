@@ -3,7 +3,7 @@ name: cangjie-m182-three-interests-check
 description: |
   当你发现孩子（或自己）的生活被单一轴心如分数、绩效劫持，活得机械、没劲、只会应付，想诊断被斩断的是哪一根时使用。语言信号：「他只会读书什么都不会」「除了分数对什么都没兴趣」「每天都像在应付」「活得很没劲」。适用于家庭教育体检、课程设计、自我成长状态诊断；不适用于短期应急或把三趣向当成精确测量工具的场合。英文触发：three primordial interests / survival interaction creation / check for imbalance / whole person education.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于“孩子为了什么去学校”及“维生、互动、创造”三种原始趣向的论述。三趣向体检仪为本Skill工具。
 tags: [three-interests, whole-person, diagnosis, motivation, education-philosophy]
 related_skills: [cangjie-m182-two-tasks-audit, cangjie-m182-experience-ladder-triangle, cangjie-m182-subject-experience-thinking]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m182-two-tasks-audit, cangjie-m182-experience-ladder-tr
 
 ## R — 原文 (Reading)
 
-> 「人存在于世界有三种原始趣向——维生（活下去）、互动（与世界往来）、创造（让世界因我而不同）；教育必须接续而非斩断这三种趣向。」【原文】
+> 「人存在于世界有三种原始趣向——维生、创造与互动（顺序依据出版社内容简介；括号内解释为Skill阐释）；教育必须接续而非斩断这三种趣向。」【转述·概括；未逐字核验】
 
-— 据解析文本「1.2 核心立论·立论一」与「4.2 维生·互动·创造」【原文】，锚点：2.2三支架、4.1篇一、6第二步·趣向体检、7.1论点一、9.1三趣向体检仪
+— 据解析文本「1.2 核心立论·立论一」与「4.2 维生·互动·创造」【转述·概括；未逐字核验】，锚点：2.2三支架、4.1篇一、6第二步·趣向体检、7.1论点一、9.1三趣向体检仪
 
 ---
 
