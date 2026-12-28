@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: selected_chapter_themes_only
 claim_status: original_claims_as_reported_plus_analyst_operationalization
 tags: [bessis, mathematica, mathematics-learning, intuition, perception]
-related_skills: [cangjie-m111-perceptual-approach-diagnosis, cangjie-m111-mental-image-construction, cangjie-m111-intuition-logic-system3-bridge]
+related_skills: [cangjie-m111-perceptual-approach-diagnosis, cangjie-m111-mental-image-construction, cangjie-m111-intuition-logic-system3-bridge, bruner-early-probabilistic-reasoning, bruner-foundational-logical-operations-pre-curriculum, cangjie-m140-science-as-organised-inquiry]
 ---
 
 # 系统3：训练直觉与逻辑之间的连接
