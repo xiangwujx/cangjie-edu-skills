@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: bibliographic_structure_and_claim_boundary_only
 claim_status: author_textual_topics_plus_analyst_synthesis_and_literature_review
 tags: [shi-liangfang, curriculum-theory, curriculum-design, curriculum-research]
-related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-analysis-coordinator]
+related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-curriculum-definition-comparison, cangjie-m116-curriculum-analysis-coordinator, cangjie-m113-curriculum-evaluation-and-revision, cangjie-m109-learning-evaluation-validity, cangjie-m119-assessment-evidence-validity]
 ---
 
 # 课程评价模式比较：按评价问题选择分析框架
