@@ -3,7 +3,8 @@ name: cangjie-m66-voice-resistance-lens
 description: |
   当你困惑"谁的声音被当成正常、谁的被当成问题"，或想重新看待学生/下属的"不配合"时使用。语言信号：「他就是在捣乱」「这不就是叛逆吗」「凭什么他说了算」「为什么他的表达被嘲笑」。适用于课堂话语分析、学生抵抗解读、组织异见评估、边缘群体表达审视；不适用于需要即时制止的破坏行为或纯纪律处分。英文触发：voice / resistance / whose voice counts / alternative meaning production.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第二节·对话者二葛兰西；第三节·模型三文化政治；第六节·概念表声音/抵抗/霸权；第六节·金句式表述（转述）；第七节·抵抗的浪漫化
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
+source_chapter: 第二节·对话者二葛兰西；第三节·模型三文化政治；第六节·概念表声音/抵抗/霸权；第六节·金句式表述（转述）；第七节·抵抗的浪漫化（解析文件内部锚点，非原著正式章节）
 tags: [voice, resistance, hegemony, cultural-politics, interpretation]
 related_skills: [cangjie-m66-hidden-curriculum-reader, cangjie-m66-language-audit, cangjie-m66-transformative-intellectual]
 ---
