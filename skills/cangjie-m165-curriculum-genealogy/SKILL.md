@@ -2,8 +2,9 @@
 name: cangjie-m165-curriculum-genealogy
 description: |
   当你想把某个"一直如此"的课程、常识或分类追到它的制度起点，弄清它何时、由谁、凭什么被定为"正统/基础"时使用。语言信号：「一直都是这么教的」「自古以来就这样」「这个基础是谁定的」「它是怎么变成常识的」。适用于课程史研究、教材来历审查、概念/术语的谱系梳理、组织惯例溯源；不适用于只需解决当下技术问题或对象没有可查历史的场合。英文触发：curriculum genealogy / historicize the obvious / origin of commonsense / derive the categories。
-source_book: 《意识形态与课程》 迈克尔·W.阿普尔
-source_chapter: 第四节「解析本书方法论」课程文本分析＋历史回溯＋概念批判；第4章「课程史与社会控制」；第三节·迁移三"来历注"
+source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
+source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
+source_chapter: 第4章“History and Social Control”；并参照第1章“Analyzing Hegemony”。课程史回溯清单与“来历注”工具为蒸馏者建构。
 tags: [genealogy, curriculum-history, historicization, concept-critique, origins]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curriculum-decode, cangjie-m165-labeling-audit, cangjie-m165-technization-critique]
 ---
@@ -34,13 +35,13 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 - **问题**：当下被当作"基础""通识"的内容，看上去像自古如此。
 - **方法论的使用**：把"经典""基础""通识"追到具体年代（十人委员会、社会效率运动、生活适应运动）与具体委员会，查首次入文件的年代与推动者。
 - **结论**：课程史是"'正统'被反复重新定义的历史"（金句 J9，转述）。
-- **结果**：解析文本评为"全书论证最强处"，使"理所当然"第一次有了日期。
+- **结果**：提供课程观念历史化的分析路径；“使理所当然第一次有了日期”是蒸馏者修辞，不是Apple原著的自我评价。
 
 ### 案例 2：读本/教材的"来历注"（第三节·迁移三，分析者重建）
 - **问题**：知识点以"自古以来"的面目出现，遮蔽了它的历史条件。
 - **方法论的使用**：每单元后加"来历注"——这个知识点在什么历史条件下被定为"基础"？
 - **结论**：让知识带上履历，而非以永恒真理的面目出现。
-- **结果**：可测指标是"每单元来历注的条数"（表3-2）。
+- **结果**：可统计教材是否标注概念来源；注释数量只是过程指标，不能单独代表课程的历史解释质量。
 
 ---
 
@@ -120,6 +121,12 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四节方法骨架、表4-1、第4章、第五节三、金句J9多处）／V2 ✓（可外推到术语谱系、组织惯例溯源、知识社会学等解析文本未明说场景）／V3 ✓（"让理所当然第一次有了日期"为反直觉判断）
-- **来源文件**：迈克尔·W.阿普尔《意识形态与课程》LY.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 版本沿革、中文译本对应关系、八章结构及主要概念锚点核对通过；各Skill的迁移模型和具体案例仅部分核对。已核对1979年英文初版、1990年英文第二版、2004年第三版及2001年中文译本。中文译本包含“第二版序言”，目录为八章结构，与1990年第二版对应；不应误标为1979年初版的逐字直译。尚未完成英文原著逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（迁移案例仅作文本推演）；V3 未系统检验（反例与理论边界为文本分析，非实证测试）。
+- **原著底本**：Michael W. Apple, *Ideology and Curriculum*. 1st ed., London: Routledge & Kegan Paul, 1979.
+- **英文版本**：2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp.; 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback).
+- **中文译本**：《意识形态与课程》，迈克尔·W.阿普尔著，黄忠敬译，华东师范大学出版社，2001，ISBN 9787561727713。馆藏目录及中文目录包含第二版序言，故本轮以1990年第二版作为中文译本对应底本。
+- **八章结构**：1 “Analyzing Hegemony”；2 “Ideology and Cultural and Economic Reproduction”；3 “Economics and Control in Everyday School Life”；4 “History and Social Control”；5 “Hidden Curriculum and the Nature of Conflict”；6 “The Ideology of Systems Management”；7 “Common Sense Categories and the Politics of Labeling”；8 “Beyond Ideological Reproduction”。
+- **理论归属规则**：霸权分析、文化/经济再生产、隐性课程、系统管理意识形态、常识分类与标签政治、超越意识形态再生产等为Apple本书讨论主题。隐性课程概念的早期经典来源应同时参照Philip W. Jackson；“选择性传统”概念与Raymond Williams的理论脉络相关，Apple是重要运用者和发展者，不应称为概念首创者。七项Skill中的裂缝扩展流程、课程谱系追溯表、日常解码表、标签四步链、最强论证与六路反驳、技术化审计口诀均为蒸馏者建构。
+- **文本核验限制**：已核对版本、目录与部分可检索章节内容；尚未完成英文第二版逐页核验。中文译本引文页码须按2001年版单独核对；不得把解析者的警句、表格和模型标成Apple原句或原著表格。
+- **书目核对来源**：英国国家书目（OBNB）1990年第二版记录；Routledge 2004年第三版版权页/书目页；华东师范大学出版社及高校图书馆2001年中文译本MARC记录。
+- **审计日期**：2026-12-28
