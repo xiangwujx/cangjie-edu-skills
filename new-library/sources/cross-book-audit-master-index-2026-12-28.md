@@ -78,13 +78,13 @@
 25. [数学学习中的直觉、形式化与生活问题](cross-book-overlap-audit-mathematics-intuition-formalization-2026-12-28.md)
     - M58、M111、M127、M140、M143。
 
-## 三、已确认的版本重复处理
+## 三、版本替代与待确认候选
 
-以下为本轮跨书比对中确认并已写回的版本重复，不删除历史来源记录：
+以下记录区分已确认的版本替代与证据不足的候选，不删除历史来源记录：
 
 | 旧版Skill | 当前承接Skill | 处理 |
 |---|---|---|
-| M60 `scaffolding-gradient`（2014年第二版） | M61 `scaffolding-fading`（2022年第三版） | M60标记`superseded`，保留2014版来源追踪 |
+| M60 `scaffolding-gradient`（2014年第二版） | M61 `scaffolding-fading`（2022年第三版） | **候选，未确认替代**：M60活动Skill为一般支持梯度，M61活动Skill聚焦项目/探究任务中的认知工作保留；两版第3章正文均未连续读取。M60暂保留活动入口，旧版来源记录改标`supersession_candidate`，待章节级对读。 |
 | M136 `expert-novice-knowledge-organization`（1999年初版） | M95 `expert-knowledge-organization`与`conditionalized-knowledge`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 | M136 `learning-transfer-design`（1999年初版） | M95 `transfer-design-and-assessment`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 | M136 `teacher-learning-improvement`（1999年初版） | M95 `teacher-learning-professional-community`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
@@ -108,7 +108,7 @@ M136共10项章节锚定Skill中，当前登记为5项来源受限候选、5项�
 - 继续覆盖尚未纳入主题簇的Skill和书目，特别是学科专属教学方法、教育史/制度史、语言与数学学习、教师知识与教学判断等。
 - 对已更新的关联字段做有效性复核，排查自指、悬空ID、错误书目ID和过度关联。
 - 检查所有`superseded`文件的README、SKILL-INDEX、触发说明和反向关联是否一致。
-- 最后进行87个书目目录的跨库总复核；在此之前，不宣称845个Skill文件已经完成全量跨书验收。
+- 最后进行128个书目目录的跨库总复核；在此之前，不宣称907个Skill文件已经完成全量跨书验收。
 
 
 ### F. 教育机会与公平
