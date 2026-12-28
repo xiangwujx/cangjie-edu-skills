@@ -2,8 +2,9 @@
 name: cangjie-m173-symbol-system-lens
 description: |
   当你想理解孩子与艺术（或任何表达形式）的相遇本质上是什么，或需要把"画画、唱歌、讲故事"看作不同"语言"来分析时使用。语言信号：「艺术能力到底是什么」「画图唱歌讲故事是一回事吗」「儿童怎么进入艺术」「这是什么符号系统」。适用于课程规划、艺术启蒙、跨符号比较、符号素养分析；不适用于纯技能训练步骤，也不把艺术简化为情感宣泄。英文触发：symbol system / Goodman / art as symbol / notation / multiple languages.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」·核心立论其三；第4节（二）核心概念「符号能力」；第6节金句④；第5节领域分立五问法·第四步；符号章【转述·推断：归属】
+source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
+source_edition: 1st ed., John Wiley & Sons, 1973. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; this is a separate publication, not the 1994 second edition of *The Arts and Human Development*.
+source_chapter: 全书关于艺术形式、符号能力与艺术理解的讨论；符号理论的重要来源是Nelson Goodman。图画、音乐、叙事是说明性领域，不等于穷尽全部符号系统。
 tags: [symbol-system, goodman, art-as-symbol, notation, multiple-languages]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-cross-cultural-symbol-audit]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 
 ## I — 方法论骨架 (Interpretation)
 
-加德纳借古德曼的符号理论，给艺术能力一个理论身份：艺术能力不是神秘天赋，也不是单纯情感流露，而是符号能力的领域形态。儿童画图、唱歌、讲故事，是在与三套不同的符号系统相遇——每套有自己的"句法"（组织规则）和"语义"（指称方式）。
+Gardner借助Nelson Goodman等人的符号理论讨论艺术表达与理解；符号理论的概念来源不能全部归于Gardner。艺术活动可涉及符号能力，但不能因此把所有艺术能力还原为单一符号机制。儿童画图、唱歌、讲故事可作为不同艺术表征形式的例子；它们各有组织规则和意义方式，但并不意味着只有三套符号系统或每个领域仅对应一种符号系统。
 
 机制是"把艺术当作语言来分析"：追问一种艺术形式的符号元件、组合规则、指称功能。它对抗的是"表现主义情感论"——把艺术还原为内心情绪的流露；也对抗"艺术不可分析"的神秘化。加德纳用符号理论作工具，把艺术纳入发展科学，同时保留各领域的特殊性（三领域是三套不同符号系统，故发展不同步）。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 - **问题**：音乐、图形、文学为何发展不同步？
 - **方法论的使用**：把它们界定为三种独立的符号系统，各有自己的符号元件与组织规则。
 - **结论**：符号系统的不同解释了领域发展的不同步。
-- **结果**：古德曼符号理论成为全书工具，艺术被纳入"符号能力"的科学框架。
+- **结果**：提供用符号理论分析艺术表达的路径；Goodman是重要外部理论来源，Gardner的贡献在于将其与发展心理学问题结合。
 
 ### 案例 2：符号清单（第5节·五问法第四步）
 - **问题**：评估孩子发展时如何盘点和符号相关的条件？
@@ -117,6 +118,13 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2节核心立论其三、第4节核心概念、第6节金句④、第5节五问法第四步多处佐证）／V2 ✓（可外推到数字媒介、图表、代码等书中未明说场景）／V3 ✓（"艺术是符号能力而非情感宣泄"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术与人的发展》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1973年原著、1994年第二版与1988年中文译本书目信息核对通过；全书目录、各Skill具体章节归属及部分论断仅部分核对。已核对Gardner官方履历所列1973年Wiley初版、1994年Basic Books第二版，并核对1988年中文译本馆藏记录。V2 未独立测试（五问流程与跨文化工具仅为纸面设计）；V3 未系统检验（领域独立性、文化可得性、发展阶段与跨领域迁移未完成实证审查）。
+- **原著底本**：Howard Gardner, *The Arts and Human Development: A Psychological Study of the Artistic Process*. New York: John Wiley & Sons, 1973.
+- **第二版**：Basic Books, 1994, 432 pp., ISBN 9780465004409.
+- **中文译本**：《艺术与人的发展》，（美）H.加德纳著，兰金仁译，光明日报出版社，1988，469页，ISBN 7-80014-195-0。
+- **相近书名辨析**：Gardner另有 *Art Education and Human Development*（J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793），这是另一部独立出版物，不能与1973年 *The Arts and Human Development* 或其1994年第二版混同。
+- **研究范围**：本书从心理发展角度讨论艺术过程，涉及音乐、图形艺术、文学等领域的表现与发展；不应将这几个研究领域直接解释为完全独立、互不迁移的智能模块。
+- **理论归属规则**：正发生原则来自Heinz Werner的发展心理学；符号系统理论的重要来源包括Nelson Goodman。Gardner将这些理论资源用于艺术发展研究，但不应把概念首创权全部归给Gardner。三领域分立审查、跨文化符号清单、五问法、阶段映射审查与迁移测试为本Skill操作化。
+- **文本核验限制**：已核对版本与中文馆藏书目；本轮未取得可逐页核验的完整英文第二版及完整目录。因此，Skill中的“第2节”“第5节”“第8节”等编号属于解析材料内部结构，不是原著章节编号；不把这些编号作为原著引文定位。
+- **书目核对来源**：Howard Gardner官方履历；Basic Books 1994年版书目；中国图书馆馆藏记录；Getty Publications 1990年独立出版物记录。
+- **审计日期**：2026-12-28
