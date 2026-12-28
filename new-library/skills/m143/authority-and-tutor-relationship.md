@@ -1,16 +1,18 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Parts II–III and VI reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's hierarchical tutor model reflects the education of a privileged male pupil; contemporary use must reject coercion and class exclusivity."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-authority-and-tutor-relationship
 description: Adapt adult authority as a developmental relationship that gradually shifts from guidance to respectful friendship and independent judgment.
 source_chapters:
   - "Part III"
   - "Part VI"
-
+---
 # 教育权威与导师关系
 ## R — Role
 设计教育者与学习者之间的权威关系，使其随学习者理解和判断能力增长而变化。
