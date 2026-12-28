@@ -2,8 +2,9 @@
 name: cangjie-m173-stage-mapping-audit
 description: |
   当你想把某个通用发展阶段理论（如皮亚杰阶段、年龄常模）直接套用到艺术或某具体领域，或发现"画圆就被判为前运算"这类机械贴标签时使用。语言信号：「画成这样就说明他在前运算阶段吗」「按年龄该到这一步了」「用发展阶段解释一切」「阶段论怎么套用」。适用于教研、发展评估、课程目标设定前的理论审查；不适用于否定一切发展顺序，也不用于纯知识记忆任务。英文触发：stage mapping / Piagetian stage / mechanistic application / developmental norm critique.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·真问题一；第5节领域分立五问法·第三步；第7节纠偏·误读一；第4节阶段单元；阶段章【转述·推断：归属】
+source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
+source_edition: 1st ed., John Wiley & Sons, 1973. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; this is a separate publication, not the 1994 second edition of *The Arts and Human Development*.
+source_chapter: 全书对艺术发展与一般心理发展阶段关系的讨论。将“避免把Piaget一般阶段机械映射到艺术发展”概括为审查原则，是本Skill的解释性重建，需与原著具体论证对照。
 tags: [stage-critique, piaget, developmental-norm, anti-mechanistic, audit]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-five-question-domain-loop]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 
 ## I — 方法论骨架 (Interpretation)
 
-加德纳的核心纠偏是：他反对的是阶段论的"机械映射"，而非发展顺序本身。用一般认知阶段去直接解释艺术能力（画圆=前运算阶段的证据），是双重失误——艺术的特殊性被抹平，皮亚杰的框架被滥用。
+本Skill将Gardner对艺术发展与一般认知阶段关系的讨论概括为：不能未经证据就把某一一般阶段标签直接映射到艺术表现。该概括需按原著具体段落核实，不等于Gardner反对或接受某一完整阶段理论。用一般认知阶段去直接解释艺术能力（画圆=前运算阶段的证据），是双重失误——艺术的特殊性被抹平，皮亚杰的框架被滥用。
 
 机制是"审查映射的合法性"：每当有人用一个通用阶段标签去解释某领域的具体表现时，追问三件事——这个阶段理论来自哪个领域？它在该领域的映射证据何在？该领域是否有自身的内在顺序？它对抗的是"阶段万能论"——把一条发展标尺套到所有符号系统上。加德纳的判断是：艺术有自身的内在顺序，认知阶段只能作松散参照；领域不同步恰恰是阶段映射失败的证据。
 
@@ -40,7 +41,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 - **问题**：艺术发展有普遍阶段吗？
 - **方法论的使用**：追踪儿童音乐、绘画、叙事发展，检验同步性假设，发现各符号系统遵循自身的组织化节律。
 - **结论**：有内在顺序但无跨领域统一阶段。
-- **结果**：领域不同步既是阶段映射失败的证据，又是领域独立的理由，二者互为表里。
+- **结果**：领域发展不同步可作为检验简单阶段映射的线索，但不能单独证明领域完全独立。
 
 ---
 
@@ -116,6 +117,13 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-len
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节真问题一、五问法第三步、第7节纠偏误读一、第4节阶段单元、金句③多处佐证）／V2 ✓（可外推到课程目标设定、心理测评、教研审查等书中未明说场景）／V3 ✓（"阶段是参照非主宰""反对机械映射不等于反对顺序"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术与人的发展》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1973年原著、1994年第二版与1988年中文译本书目信息核对通过；全书目录、各Skill具体章节归属及部分论断仅部分核对。已核对Gardner官方履历所列1973年Wiley初版、1994年Basic Books第二版，并核对1988年中文译本馆藏记录。V2 未独立测试（五问流程与跨文化工具仅为纸面设计）；V3 未系统检验（领域独立性、文化可得性、发展阶段与跨领域迁移未完成实证审查）。
+- **原著底本**：Howard Gardner, *The Arts and Human Development: A Psychological Study of the Artistic Process*. New York: John Wiley & Sons, 1973.
+- **第二版**：Basic Books, 1994, 432 pp., ISBN 9780465004409.
+- **中文译本**：《艺术与人的发展》，（美）H.加德纳著，兰金仁译，光明日报出版社，1988，469页，ISBN 7-80014-195-0。
+- **相近书名辨析**：Gardner另有 *Art Education and Human Development*（J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793），这是另一部独立出版物，不能与1973年 *The Arts and Human Development* 或其1994年第二版混同。
+- **研究范围**：本书从心理发展角度讨论艺术过程，涉及音乐、图形艺术、文学等领域的表现与发展；不应将这几个研究领域直接解释为完全独立、互不迁移的智能模块。
+- **理论归属规则**：正发生原则来自Heinz Werner的发展心理学；符号系统理论的重要来源包括Nelson Goodman。Gardner将这些理论资源用于艺术发展研究，但不应把概念首创权全部归给Gardner。三领域分立审查、跨文化符号清单、五问法、阶段映射审查与迁移测试为本Skill操作化。
+- **文本核验限制**：已核对版本与中文馆藏书目；本轮未取得可逐页核验的完整英文第二版及完整目录。因此，Skill中的“第2节”“第5节”“第8节”等编号属于解析材料内部结构，不是原著章节编号；不把这些编号作为原著引文定位。
+- **书目核对来源**：Howard Gardner官方履历；Basic Books 1994年版书目；中国图书馆馆藏记录；Getty Publications 1990年独立出版物记录。
+- **审计日期**：2026-12-28
