@@ -5,7 +5,7 @@ description: |
 source_book: 《论教育之宗旨》 王国维
 source_chapter: 美育段「美育双重地位句」；第2节总纲·美育枢纽；第3节F4-F5美育目的/手段框架；第8节认知迁移·美育双重地位守护
 tags: [aesthetic-education, dual-role, purpose-means, safeguard]
-related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design, cangjie-m124-mindful-guard]
+related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design, cangjie-m124-mindful-guard, cangjie-m126-capability-first-design, cangjie-m126-narrative-imagination, cangjie-m79-care-education-four]
 ---
 
 # 美育双重地位守护：既要封顶，也要辅德翼智
