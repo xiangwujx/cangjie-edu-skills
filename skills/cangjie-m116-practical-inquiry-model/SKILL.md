@@ -5,6 +5,7 @@ source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
 source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第三编第九章
+tags: [curriculum-inquiry, practical-inquiry, deliberation, value-conflict]
 source_chapter_status: 第九章目录已核；施良方1994年一手论文已核实践范式与集体审议论述；第九章正文仍待逐段对照
 source_page_anchor_1996: "第九章：p.192；第一至四节：p.192、194、198、206"
 source_page_anchor_2020: 未核验；不得沿用1996版页码
