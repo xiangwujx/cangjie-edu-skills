@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-teacher-withdrawal
 description: |
-  当你带讨论/带团队时忍不住一直讲、抢着给答案，或相反地完全撒手不管导致讨论跑题时使用。语言信号：「我一讲学生就不说了」「我该不该介入」「什么时候该闭嘴」「问题我也不确定」。适用于教师、主持人、团队 leader、家长的引导节奏把控；不适用于需要明确示范标准动作的技能教学，也不把退位当成缺席。英文触发：teacher withdrawal / facilitator silence / fade back / let the dialogue continue.
+  当教师或主持人容易垄断答案，或相反地放任讨论失去方向，需要调整介入节奏时使用。语言信号：「我一讲学生就不说了」「什么时候该追问」「什么时候该等待」「怎样做探究促进者」。适用于教师、主持人和家长；“退位”指去中心化，不是缺席或放弃责任。英文触发：teacher as facilitator / teacher decentering / facilitation / wait and intervene.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part II关于课程、教学方法和有助于儿童探究的教师行为。教师去中心化是Skill概括。
