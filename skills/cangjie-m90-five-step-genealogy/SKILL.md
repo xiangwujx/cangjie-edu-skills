@@ -3,7 +3,8 @@ name: cangjie-m90-five-step-genealogy
 description: |
   当你要完整分析一个教育制度/学校形态的历史演进，而不只是罗列年代时使用。语言信号：「这个制度怎么一步步变成今天这样」「梳理它的来龙去脉」「做个教育史分析」「它为什么会变成现在这样」。适用于教育史分析、制度演进研究、写综述或案例分析、理解某教育形态的当下成因；不适用于只需当下横断面描述或没有历史资料的情形。英文触发：educational genealogy / five-step historical analysis / institutional evolution / how did it become / history of education.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_chapter: 第5节「问题与操作化」本书专属五步可复用流程；第3节「全书思维框架」；第8节实操方法论① 教育史分析
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第5节「问题与操作化」本书专属五步可复用流程；第3节「全书思维框架」；第8节实操方法论① 教育史分析（解析文件内部锚点，非原著正式章节）
 tags: [genealogy, historical-analysis, institution, five-steps, education-history]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-social-origin-of-ideas, cangjie-m90-discipline-vs-whole, cangjie-m90-teleology-four-critiques]
 ---
