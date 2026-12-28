@@ -3,7 +3,8 @@ name: cangjie-m78-inversion-method
 description: |
   当你设计社会政策、组织制度或服务体系，习惯从"理想目标/国家该管什么"出发却屡屡失效，想换个起点时使用。语言信号：「先画蓝图再落地」「政策怎么设计」「制度把人当数字」「从理想国出发」「换个思路重来」。适用于公共政策、组织制度设计、服务体系建设、教育目的重构；不适用于需要统一强制标准或紧急动员的场合。英文触发：inversion method / starting at home / from family to society / policy design / relational starting point.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 引论「始于家庭」；第一节「倒置法」；第三节「模型三：倒置」；2.2「论证骨架·倒置」；表5-1引论行
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 引论「始于家庭」；第一节「倒置法」；第三节「模型三：倒置」；2.2「论证骨架·倒置」；表5-1引论行（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [inversion, policy-design, family-model, starting-point, social-policy]
 related_skills: [cangjie-m78-home-conditions-audit, cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-m78-relational-self]
 ---
