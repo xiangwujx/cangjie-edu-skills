@@ -124,6 +124,8 @@ related_skills: [cangjie-m102-classification-audit, cangjie-m102-framing-audit, 
 - part-of: `cangjie-m102-device-three-rules`（语码是装置微观层）
 - audited-by: `cangjie-m102-pedagogic-rights`（用教学权利检验评价标准是否公正）
 
+- composes-with: `cangjie-m102-framing-audit`（语码调节原则与教学沟通控制权互补，但概念不可互换）
+- composes-with: `cangjie-m102-pedagogic-rights`（语码定位与知识获得、参与权的分配相互关联）
 ## 审计信息
 
 - **三重验证**：V1 ✓（语码篇、F1语码框架、第4章语码、第6章核心论点1、第7章拉波夫批判多处佐证）／V2 ✓（可外推到方言/网络语言评价、沟通风格切换、评价标准审计等书中未明说场景）／V3 ✓（"语码是差异不是缺陷""语言把人定位在阶级中"为反直觉判断）
