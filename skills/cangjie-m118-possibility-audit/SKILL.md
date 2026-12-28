@@ -3,6 +3,7 @@ name: cangjie-m118-possibility-audit
 description: |
   当你上完一节课/做完一次教育设计，想检验它是否让学生看见"事情可以是别的样子"，而不只是接受现实时使用。语言信号：「这课有没有打开想象」「学生只会接受现状」「怎么培养可能性意识」「教育目标是知识还是眼界」。适用于总结课的意义收尾、创新教育、公民素养设计、研学立意审计；不适用于纯技能操练或只需准确复现的场合。英文触发：sense of possibility / imagine otherwise / possibility audit / educational aims.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
+source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
 source_chapter: 第3章「教育目标的复杂性」；二、核心学术价值·2.2；四、关键核心概念·可能性的意识；三、全书思维框架·第三环
 tags: [possibility, imagination, educational-aims, audit, agency]
 related_skills: [cangjie-m118-culture-toolkit-lens, cangjie-m118-three-time-curriculum, cangjie-m118-culture-nine-step-loop, cangjie-m118-narrative-lens]
