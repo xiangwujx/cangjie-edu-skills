@@ -2,9 +2,9 @@
 name: cangjie-m163-item-type-match
 description: |
   当你要决定"用选择题还是问答题"、纠结客观题与主观题孰优、或想让每种题型只在它能测的范围内发言时使用。语言信号：「客观题好还是主观题好」「用什么题型考」「选择题测得出能力吗」「论文题怎么评分」。适用于命题、面试题库设计、问卷设计、评估方式选择；不适用于目标本身转向真实/表现性任务需另设评价的情形。英文触发：objective vs essay items / item type selection / selected-response / constructed-response.
-source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
-source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
-source_chapter: 第三节 全书思维框架（F4题型框架）；第四节 关键核心概念（选择类/构造类试题单元）；第五节 真问题二；第六节 金句4
+source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
+source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
+source_chapter: 全书关于课堂测验题型、选择题、构造反应题及测验编制的相关章节；本轮未取得完整目录，具体章节编号/页码不臆造。题型—证据匹配表为本Skill整理。
 tags: [item-type, objective-items, essay, evidence, validity]
 related_skills: [cangjie-m163-blueprint-table, cangjie-m163-quality-triad, cangjie-m163-assessment-loop]
 ---
@@ -41,13 +41,13 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-quality-triad, cangj
 - **问题**：客观题如何避免"送分"或"误导"？
 - **方法论的使用**：以匹配题与多项选择题的正反范例说明编制规则——规避题干暗示、选项线索、表述歧义。
 - **结论**：客观题的客观性来自编制规范，而非题型本身。
-- **结果**：形成客观题避错清单，成为命题培训标准内容。
+- **结果**：形成一份供命题培训使用的检查清单；其效果需在具体命题工作中检验。
 
 ### 案例 2：论文题评分细则表（构造类试题单元 / 第四节）
 - **问题**：论文题评分主观，如何保证公平？
 - **方法论的使用**：制定评分细则表，明确评分维度与等级描述，约束评分者自由裁量。
 - **结论**：构造题效度面广，但必须以评分细则换取评分者信度。
-- **结果**：评分细则表范例进入教材，成为论文题命题的配套规程。
+- **结果**：演示评分细则如何辅助构造反应题评分；此为应用示例，不声称是第五版中的原著案例。
 
 ---
 
@@ -124,8 +124,12 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-quality-triad, cangj
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
-- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
-- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
+- **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
+- **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
+- **目录核验范围**：Google Books可见第五版部分目录条目，包括“Preparing Instructional Objectives”（p.24）；另可确认全书讨论教学目标、课堂测验编制、测验选择、常模/标准参照解释、信度、效度与项目分析等主题。其余章节标题和页码未取得完整可靠目录，不臆造章节编号。
+- **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
+- **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
+- **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **审计日期**：2026-12-28
