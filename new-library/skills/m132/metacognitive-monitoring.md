@@ -1,7 +1,7 @@
 ---
 name: cangjie-m132-metacognitive-monitoring
 description: |
-  当学习者需要判断自己是否理解、记住或掌握某项内容时使用，检查其元认知知识、监控判断和策略选择是否与实际表现一致。
+  当学习者需要判断自己是否记住、提取或掌握某项材料时使用，重点审查记忆与元记忆判断、学习策略选择及其和实际记忆表现的一致性。
 source_book: John H. Flavell, Patricia H. Miller, and Scott A. Miller, Cognitive Development, 4th ed. (Prentice Hall, 2002)
 source_chapters:
   - Chapter 7, Memory
@@ -16,6 +16,8 @@ related_skills:
   - cangjie-m132-memory-metamemory-development
   - cangjie-m132-measurement-indicator-validity
   - cangjie-m132-cognitive-development-diagnostic-synthesis
+  - sawyer3-metacognition-calibration
+  - how-people-learn-metacognitive-self-regulation
 ---
 
 # 元认知监控与校准
@@ -36,7 +38,7 @@ related_skills:
 - 使用的策略和监控行为。
 
 ## A2 — Applicability
-适用于学习反思、记忆策略和形成性评价。初学者可能缺少足够知识基础，监控判断需配合外部反馈。
+重点适用于记忆与元记忆判断、复习策略选择和记忆保持监测。一般学科任务中的广义元认知校准，优先调用M61；计划、监控、评估和策略调节的完整自我调节流程，调用M95。初学者的监控判断需配合外部反馈。
 
 ## E — Execution
 1. 让学习者预测自己能完成什么。
