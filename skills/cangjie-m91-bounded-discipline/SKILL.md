@@ -3,8 +3,8 @@ name: cangjie-m91-bounded-discipline
 description: |
   当你管理课堂/团队纪律，想用最小强制维持边界、以赞扬奖励替代体罚与羞辱时使用。语言信号：「怎么立规矩」「总得罚一下吧」「表扬还是批评」「管不住怎么办」。适用于课堂管理、团队规则、家庭教育中的边界设定；不适用于无惩戒幻境的放任场合，也不把节制误解为取消一切后果。英文触发：bounded discipline / praise over punishment / minimal coercion / positive reinforcement.
 source_book: 《大教学论》 夸美纽斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
-source_chapter: 错误与纪律章「节制体罚，以赞扬与奖励为主」；第4章「F6 纪律框架」；第8章「模型5 节制的纪律」；第二十六至二十八章（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Johannes Amos Comenius, *Didactica Magna, universale omnes omnia docendi artificium exhibens*, first publicly printed in 1657 in Amsterdam as Part I of *Opera didactica omnia*, printed by Christophorus Cunradus and Gabriel a Roy with support from Laurentius de Geer. The Latin text was formed/revised c.1633–1638; the earlier Czech *Didaktika* (c.1628–1632) is a conceptual predecessor, not a verbatim source text. Source coverage: CAMENA's 1657 scan and Latin transcription, title page, author's preface, complete 33-chapter contents and relevant passages in Chapters 1, 13–17, 21 and 26–32 were checked/read; the full 33 chapters were not read page by page. 1957 facsimile and 1986 *Opera Omnia* 15/I are comparison editions, not the first publication.
+source_chapter:原著正式章节锚点：Chapter 26 “De disciplina scholastica”（学校纪律）。原文认为纪律是学校必要条件，反对喧闹和滥用鞭笞，但仍保留惩戒、道德和宗教目的；不能改写成现代无惩罚教育。旧解析文件F6、模型5和“赞扬奖励为主”均为内部概括，须保留17世纪语境。
 tags: [discipline, praise, minimal-coercion, boundary, reward]
 related_skills: [cangjie-m91-class-teaching-system, cangjie-m91-teach-less-learn-more, cangjie-m91-intuition-first, cangjie-m91-imitate-nature]
 ---
