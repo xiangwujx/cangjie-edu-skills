@@ -3,7 +3,8 @@ name: cangjie-m99-four-r-audit
 description: |
   当你设计或审查一个课程单元、一门课、一份教学方案，想检验它是否"够丰富、能回归、有关联、真严谨"，而不是只看目标是否达成时使用。语言信号：「这个单元设计得好不好」「怎么审计一门课」「除了目标达成还能评什么」「课程是不是太单薄」。适用于课程单元审计、教学竞赛打磨、培训方案评审、自学计划体检；不适用于按标准答案验收的刚性考核，也不把它当成可量化的评分量表。英文触发：curriculum audit / four Rs / richness recursion relations rigor / course unit review.
 source_book: 《后现代课程观》 小威廉姆·E·多尔
-source_chapter: 第5节「五步可复用流程：4R课程审计法」；4R章（F4丰富性/F5回归性/F6关联性/F7严密性）；第4节「全书核心概念」表；第6节金句①⑦
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节分类、F编号、模型、表格、步骤、论点和案例均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第5节「五步可复用流程：4R课程审计法」；4R章（F4丰富性/F5回归性/F6关联性/F7严密性）；第4节「全书核心概念」表；第6节金句①⑦（解析文件内部锚点，非原著正式章节）
 tags: [curriculum-design, audit, richness, recursion, rigor, postmodern]
 related_skills: [cangjie-m99-track-to-conversation, cangjie-m99-recursion-design, cangjie-m99-rigor-anchor, cangjie-m99-relation-weaving]
 ---
