@@ -3,6 +3,7 @@ name: cangjie-m124-mindful-guard
 description: |
   当你明白美育/感情教育重要，却总让它被作业和绩效挤占、想用日常小行动守住它时使用。语言信号：「没时间搞艺术」「美育总排最后」「想每天留点审美时间」「道理都懂就是做不到」。适用于个人日常审美习惯、家庭美育守护、防止目的被手段吞噬；不适用于需要制度设计的方案层面（那用双重地位守护）。英文触发：daily aesthetic practice / attentiveness as guardianship / small daily beauty / 留意即守护。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 结论「不可不留意」；第8节认知迁移·留意即守护；第8节实操方法论·美育守护
 tags: [daily-practice, attentiveness, aesthetic, habit]
 related_skills: [cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-complete-person-audit, cangjie-m124-five-step-purpose-design]
