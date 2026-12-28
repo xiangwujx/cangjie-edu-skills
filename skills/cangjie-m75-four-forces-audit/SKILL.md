@@ -3,7 +3,8 @@ name: cangjie-m75-four-forces-audit
 description: |
   当你要推动一项变革却卡在"明明该做却推不动"，想搞清谁在帮、谁在挡、阻力从何而来时使用。语言信号：「推不动」「阻力太大」「到底谁在反对」「光有热情不够」。适用于组织变革、政策倡导、课程革新、个人转型的阻力分析；不适用于 purely 技术性故障排查或无利益相关方的个人习惯养成。英文触发：force field analysis / change resistance / stakeholder forces / drivers and barriers.
 source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之二「起作用的力量」（第31页）；第三节 F2力量框架；第二节 核心立论「四种力量论」；第五节「五步可复用流程」②盘点力量
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第一部分之二「起作用的力量」（第31页）；第三节 F2力量框架；第二节 核心立论「四种力量论」；第五节「五步可复用流程」②盘点力量（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [force-field, resistance, change-management, stakeholders, advocacy]
 related_skills: [cangjie-m75-challenge-inventory, cangjie-m75-integration-principle, cangjie-m75-dialogic-closure]
 ---
