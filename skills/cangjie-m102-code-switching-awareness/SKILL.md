@@ -3,7 +3,8 @@ name: cangjie-m102-code-switching-awareness
 description: |
   当你想判断某种语言/沟通形式是被当作"缺陷"还是"差异"，或需要在不同场合调整自己的表达编码时使用。语言信号：「他说话是不是不行」「这是语言缺陷吗」「怎么在不同场合换说法」「学校奖励哪种表达」。适用于语言社会学分析、教育公平诊断、自我表达切换训练、评审评价标准；不适用于纯语言能力测评或无阶级/情境维度的技术沟通。英文触发：restricted code / elaborated code / code switching / language deficit / positioning device.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_chapter: 语码篇（五卷第一、二卷传统）；F1语码框架；第4章关键核心概念「语码」；第6章核心论点1；第8章模型1语码自觉
+source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 语码篇（五卷第一、二卷传统）；F1语码框架；第4章关键核心概念「语码」；第6章核心论点1；第8章模型1语码自觉（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
 tags: [code, restricted-elaborated, difference-not-deficit, positioning, code-switching]
 related_skills: [cangjie-m102-classification-audit, cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-device-three-rules]
 ---
