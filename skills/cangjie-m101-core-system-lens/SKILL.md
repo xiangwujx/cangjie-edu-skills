@@ -1,7 +1,7 @@
 ---
 name: cangjie-m101-core-system-lens
 description: |
-  当你想知道一个人（尤其婴儿或新手）在未受教育前"天生带什么"来理解世界，或要判断某种直觉是不是先天核心时使用。语言信号：「婴儿天生懂什么」「这是本能还是学的」「他的直觉从哪来」「初始概念是什么」。适用于发展心理学分析、设计符合直觉的教学起点、识别朴素物理/数量直觉；不适用于社会文化完全塑造的能力或无先前结构的新任务。英文触发：core cognition / innate principles / initial representational repertoire / naive physics / violation-of-expectation.
+  当你想知道一个人（尤其婴儿或新手）在未受教育前"天生带什么"来理解世界，或要判断某种直觉是不是先天核心时使用。语言信号：「婴儿天生懂什么」「这是本能还是学的」「他的直觉从哪来」「初始概念是什么」。适用于发展心理学分析、设计符合直觉的教学起点、识别物理域初始表征；数量域请使用专门的双系统分析；不适用于社会文化完全塑造的能力或无先前结构的新任务。英文触发：core cognition / innate principles / initial representational repertoire / naive physics / violation-of-expectation.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
 source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
 source_chapter:原著正式锚点：Part I “The Acquisition of Physical Knowledge”（Baillargeon执笔，pp.33–49）。区分PR、OT、OR；核心概念包括force/internal energy，核心原则为persistence、inertia、gravity。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
@@ -74,14 +74,14 @@ related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibr
 
 ## E — 可执行步骤 (Execution)
 
-1. **界定域**：确定要考察的是物理域还是数量域，或其他候选核心域。
+1. **界定域**：确定要考察的是物理域还是数量域，仅限本章物理域；数量域转交专门分析。
    - 完成标准：明确写出"考察 X 域的初始表征"。
 2. **列举候选先天原则**：列出该域可能存在的约束原则（物理域：内聚、连续、接触）。
    - 完成标准：候选原则可被清晰表述为"X 应满足 Y"。
 3. **设计违反预期测试**：构造一个违背该原则、且可用注视/反应测量的事件。
    - 完成标准：测试事件与原则一一对应，有明确指标（如注视时长）。
    - 判停条件：若只能靠口头报告、无行为指标，标注"解释间隙"风险，不可直接断定有先天表征。
-4. **区分核心与习得**：判断预期是否跨文化、早期即出现、无需训练——筛出核心候选。
+4. **区分核心与习得**：在物理域内结合跨文化、早期出现及无需相关训练等证据评估核心候选；单一行为指标不足以确认先天性。
    - 完成标准：给出"核心/习得/未定"三分类。
 5. **标注"不必为真"**：说明该核心是日常尺度的近似，不是科学真理。
    - 完成标准：明确写出适用尺度与失效尺度。
@@ -102,7 +102,7 @@ related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibr
 
 - 把核心认知当"成人概念"——核心认知不必为真，只是日常尺度的近似系统（6.2）。
 - 把注视时间当表征的直接透射，忽略绩效—表征间隙（3.1边界、7.2前提审计其三）。
-- 默认物理域两域可代表全部概念发展（7.2前提审计其二）。
+- 将物理域证据外推至数量域或所有概念发展；本章Part I只支持物理知识分析。（7.2前提审计其二）。
 
 ### 作者的盲点 / 时代局限
 
