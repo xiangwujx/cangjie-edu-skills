@@ -117,6 +117,7 @@ related_skills: [cangjie-m120-nine-step-anxiety-loop, cangjie-m120-predictive-en
 - composes-with: `cangjie-m120-time-limited-patience`（刻模前先处理对抗情绪）
 - composes-with: `cangjie-m120-process-feedback`（刻模后用过程语法反馈）
 
+- contrasts-with: `cangjie-m120-predictive-engine`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（4.1 第2月、4.2 规则三次律、7.2 核心短句、9.1 三次刻模律、六 第六步多处佐证）／V2 ✓（可外推到自我管理、团队例程、流程固化等书中明说场景）／V3 ✓（"一致性比完美性重要""三次即可内化"为反直觉判断）
