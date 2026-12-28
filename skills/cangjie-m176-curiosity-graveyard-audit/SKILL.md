@@ -9,7 +9,7 @@ tags: [curiosity, wonder, diagnosis, education-critique, self-check]
 related_skills: [cangjie-m176-three-dim-nine-step-loop, cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-tentative]
 ---
 
-# 好奇心坟场：对抗"上学即变钝"的诊断
+# 好奇心审查：学校教育是否提供探究机会
 
 ## R — 原著依据 (Reading)
 
