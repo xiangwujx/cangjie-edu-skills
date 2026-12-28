@@ -11,6 +11,8 @@ related_skills:
   - cangjie-m126-world-citizenship-concentric-circles
   - cangjie-m126-socratic-self-examination
   - cangjie-m126-claim-evidence-boundary-audit
+  - cangjie-m127-reading-as-creative-experience
+  - vygotsky-aesthetic-experience-education
 ---
 
 # 叙事想象力与判断
