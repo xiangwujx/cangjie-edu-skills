@@ -3,7 +3,8 @@ name: cangjie-m63-weak-tie-bridge
 description: |
   当你的圈子信息越来越同质、想跨出同温层获取新信息或在领域交界处找创新点时使用。语言信号：「圈子里都是一样的观点」「想跨领域找灵感」「怎么跳出信息茧房」。适用于研究选题、跨界创新、团队 diversity、个人网络体检；不适用于需要深度信任与高强度协作的核心任务（强连接更合适）。英文触发：weak ties / bridging social capital / cross-domain innovation / homophily / Serendipity.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第五节二「命题网络·建-3弱连接」；第三节一「模型一网络·桥是否跨出同温层」；第三节三「迁移五·研究与综述」；第五节三「论证链强度审计」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 5 “Networks, Small Worlds, Weak Ties”。弱连接桥接概念来自论文；强连接/弱连接的完整功能分工及具体桥接步骤属于外部理论补充和本库操作化。
 tags: [weak-ties, bridging, innovation, cross-domain, homophily]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m63-self-org-condition-design, cangjie-m63-connectivism-boundary-guard]
 ---
