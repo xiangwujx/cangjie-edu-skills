@@ -2,6 +2,7 @@
 name: cangjie-m136-four-lens-design
 description: |
   当你要设计一节课、一次培训、一场会议或一个学习社群，想避免"只灌输/只迁就/只测验/只热闹"的残缺时使用。语言信号：「怎么设计这堂课」「培训怎么安排」「只有讲授太枯燥」「评课从哪看」。适用于课堂设计、培训复盘、会议/社群设计、听评课量表；不适用于目标无法量化或时间预算极度受限的场景。英文触发：four lenses / learner-centered knowledge-centered assessment-centered community-centered / learning environment design / lesson design.
+  边界：聚焦学习环境的四中心设计；若已有课程或项目，需要诊断四中心是否失衡，使用M95。
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 三.1案例1「四视角框架解剖·分数课」；2.2「四视角操作坐标系」；四.2「四视角学习环境释义与边界」；9.4案例2「企业培训复盘」
 tags: [four-lenses, learning-environment, lesson-design, assessment-centered, community]

@@ -2,6 +2,7 @@
 name: cangjie-m98-cognitive-conflict-design
 description: |
   当你想让学习者"自己发现旧解释不够用"、要设计一个能触发去稳定化的情境、或想避免"冲突太弱没反应、太强就逃避"时使用。语言信号：「怎么让他自己发现问题」「认知冲突」「先制造矛盾再讲」「讲了不信让他试试」。适用于概念教学、课堂导入、科普、培训中的观念更新；不适用于无先前概念的全新记背任务，也不用于价值负载、身份认同高度敏感的领域。英文触发：cognitive conflict / destabilization / cognitive dissonance in learning / disequilibrium / conceptual change trigger。
+  边界：聚焦如何设计反常现象、冲突情境并控制冲突强度；若重点是课堂教学中旧图式失衡后的任务组织，使用M103；若重点是同化、顺应与结构重组机制，使用M161。
 source_book: 《学习的本质》 安德烈·焦尔当
 source_edition: André Giordan, *Apprendre!*, Belin, Paris, 1998 first French edition, Débats series, 254 pages, ISBN 2-7011-2456-5 / 9782701124568. The 2016 Belin second edition (342 pages, ISBN 978-2-7011-9711-1) is a later revision and is not conflated with the 1998 edition. The 2015 Chinese translation *学习的本质* (translated by 杭零, East China Normal University Press) predates the 2016 French edition and is auxiliary only. Source coverage limit: 1998 French bibliographic record and contents checked; continuous 1998 book text was not obtained. Separately, Giordan's author-hosted French paper *Le modèle allostérique et les théories contemporaines* was read in relevant sections; it is an independent theoretical text, not the 1998 book itself. The allosteric model predates 1998 (research begun 1987; further publications 1989/1992).
 source_chapter:候选原著章节：1998年书Chapter 9及Chapter 14；直接理论依据为Giordan独立论文*Le modèle allostérique et les théories contemporaines*第3.2–3.4节（全文相关部分已读）。认知失衡需结合多源材料、真实对峙、形式化和新关系，不是单次制造冲突。旧解析文件3.2/4.2/六/7.2均为内部锚点。

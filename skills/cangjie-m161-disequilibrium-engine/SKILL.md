@@ -2,6 +2,7 @@
 name: cangjie-m161-disequilibrium-engine
 description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
+  边界：聚焦认知结构经同化、顺应和平衡化发生变化的机制解释；若任务是设计课堂冲突情境或教学介入，分别使用M98或M103。
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969 (Part I reprints Piaget's 1965 text; Part II reprints the 1939 essay *Les méthodes nouvelles, leurs bases psychologiques*; French pagination pp.9–195 and 197–264). English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985. Page anchors in this Skill refer to the 1969 French edition unless otherwise stated; English pagination differs.
 source_chapter: Part I, Chapter 2, pp.63–64（教育/社会传递与平衡化、自我调节及克服失衡）；Part II, Chapter 2, pp.259–260（同化与顺应的协调）。认知冲突教学流程为本Skill迁移。
