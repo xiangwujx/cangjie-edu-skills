@@ -3,7 +3,8 @@ name: cangjie-m87-maieutic-questioning
 description: |
   当你要引导学生/学员自己想明白，而不是把答案讲给他听，或想设计一场"提问而不告知"的探究时使用。语言信号：「怎么问才能让他自己想明白」「我一讲他就懂但不讲就不会」「别直接给答案」「精神助产」。适用于苏格拉底式教学、研学提问、教练式辅导、亲子启发；不适用于需要精确传递标准答案或安全操作规范的场景。英文触发：Socratic questioning / maieutics / ask don't tell / facilitated discovery.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 4.2「核心概念精释·精神助产术」；六.第三/四步「真问题点燃·精神助产」；论点三、四；7.2「核心短句」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
+source_chapter: 4.2「核心概念精释·精神助产术」；六.第三/四步「真问题点燃·精神助产」；论点三、四；7.2「核心短句」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [socratic, questioning, facilitation, maieutics, discovery]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-authority-yielding, cangjie-m87-nine-step-loop, cangjie-m87-soul-signal-watch]
 ---
