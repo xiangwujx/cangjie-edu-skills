@@ -3,6 +3,7 @@ name: cangjie-m146-three-conditions-separation
 description: |
   当你需要安排一次分离（入园入学、住院探视、寄养转学），希望提高安排的可预期性、可理解性和重逢确定性时使用。用"三可"——可预期、可解释、可重逢——检查分离安排是否会让对方从抗议滑向绝望与疏离。语言信号：「分离焦虑」「怎么做告别」「放下就走别回头」「哭会不会惯坏」。适用于入园入学、住院探视、寄养搬迁、组织交接；不适用于危险撤离、突发不可控分离或成人自愿独处。英文触发：separation anxiety / reunion / predictable separation / transitional object.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
+source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 卷二《分离：焦虑与愤怒》；第二节总纲六句其四、其六（J10 分离须可预期、可解释、可重逢）；第三节迁移一·入园入学交接、迁移二·住院探视
 tags: [separation, three-conditions, reunion, transition, caregiving]
 related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questions, cangjie-m146-secure-base-lens]
