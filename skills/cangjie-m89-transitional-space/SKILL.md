@@ -3,7 +3,8 @@ name: cangjie-m89-transitional-space
 description: |
   当你想保护孩子的游戏/幻想/依恋物、或为创意与探索保留一块"不必正确"的空间时使用。语言信号：「他就是离不开那条旧毯子」「别总纠正他玩的方式」「这有什么好幻想的」「要给他自由探索的空间吗」。适用于育儿（过渡物）、游戏与艺术教育、创意团队的心理安全区、设计"允许试错"的环境；不适用于需要精确执行的安全规程或事实纠错。英文触发：transitional space / transitional object / potential space / not-me / play and creativity.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_chapter: 第二节「总纲与学术坐标」其四（过渡现象）；第三节「认知迁移建构」模型三：过渡地带；第六节表6-1「过渡现象/过渡性客体」；附录A「transitional phenomena」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
+source_chapter: 第二节「总纲与学术坐标」其四（过渡现象）；第三节「认知迁移建构」模型三：过渡地带；第六节表6-1「过渡现象/过渡性客体」；附录A「transitional phenomena」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
 tags: [transitional-space, play, creativity, intermediate-zone, psychological-safety]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-holding-before-explanation, cangjie-m89-reverse-the-rule]
 ---
