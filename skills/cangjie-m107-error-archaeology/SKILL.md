@@ -3,7 +3,8 @@ name: cangjie-m107-error-archaeology
 description: |
   当学生、用户、同事反复犯同一个"错误"，你想知道他到底怎么想，而不是只把答案改对时使用。语言信号：「这题讲了还是错」「他为什么这么想」「这个错误背后是什么逻辑」「别急着改，先看看他怎么想的」。适用于错题诊断、用户可用性测试、谈判与对手建模、辅导与亲子沟通；不适用于生死攸关需先止损的操作错误。英文触发：error archaeology / misconception as fossil / diagnostic error / reconstruct internal logic.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_chapter: 第四节「五步可复用流程」①察（错误考古）；第三节框架四结论b；第十章；第四节核心论点四「错误不是缺口，是作品」；第七节跨场景模型「错误考古」；第七节实操②「错误周报」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
+source_chapter: 第四节「五步可复用流程」①察（错误考古）；第三节框架四结论b；第十章；第四节核心论点四「错误不是缺口，是作品」；第七节跨场景模型「错误考古」；第七节实操②「错误周报」（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
 tags: [error, diagnosis, misconception, archaeology, modeling]
 related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-construct-five-steps, cangjie-m107-construct-audit, cangjie-m107-productive-disequilibrium]
 ---
