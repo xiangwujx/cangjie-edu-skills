@@ -3,8 +3,8 @@ name: cangjie-m145-cognitive-apprenticeship
 description: |
   当你要设计能让学习者进入真实学科实践、在活动和社会互动中理解知识工具及其文化用法的学习环境时使用。重点是情境认知、真实活动和文化参与；若需要把专家隐性推理拆成示范、指导、支架、表达、反思和探索六项教学动作，使用 M61 的认知学徒决策注释。英文触发：situated cognition / authentic activity / enculturation / knowledge in use.
 source_book: 《情境认知与学习文化》 约翰·西里·布朗、阿兰·柯林斯、保罗·杜吉德
-source_chapter: 第5节第四步·六件套设计；第2节核心立论其六；第4节 F7 认知学徒制；教学含义节【转述·推断：节次】；第7节真问题三
-tags: [cognitive-apprenticeship, scaffolding, modeling, reflection, pedagogy]
+source_chapter: Brown, Collins & Duguid (1989), “Situated Cognition and the Culture of Learning”：Situated Knowledge and Learning；Learning and Tools；Learning and Enculturation；Authentic Activity；Activities of Students, Practitioners, and Just Plain Folks；Structuring Activity；Learning Through Cognitive Apprenticeship。
+tags: [situated-cognition, authentic-activity, enculturation, cognitive-tools, learning-culture]
 related_skills: [cangjie-m145-tacit-expert-interview, cangjie-m145-concept-as-tool, cangjie-m145-culture-contrast, cangjie-m61-cognitive-apprenticeship]
 ---
 
