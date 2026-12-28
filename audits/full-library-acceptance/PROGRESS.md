@@ -545,7 +545,7 @@ M60与M95原触发范围偏宽，已分别收窄为“概念转变设计”与�
 
 ### 3. 累计统计口径待对账
 
-本轮对话采用用户确认的累计基线：修改192张、结构抽查181张；加上 M186 修改7张并复核7张、M58/M59修改并复核14张、M60/M61修改并复核14张、M62/M63修改并复核14张、M64/M65修改并复核14张、M66/M67修改并复核14张、M68/M69修改并复核14张、M70/M71修改并复核14张、M76/M77修改并复核14张、M80/M81修改并复核14张、M82/M83修改并复核14张、M84/M85修改并复核14张、M86/M87修改并复核14张，当前对话口径为修改353张、结构抽查384张。M72/M73另完成14张结构抽查，并对M72/M73/M79/M112/M121/M159等8张跨书倾听关系Skill补齐正文关系说明；M74 definition-waypoint另修复1处已登记但正文缺失的关联。由于这些关系文件可能已计入历史唯一修改集，暂不重复增加修改累计数。仓库历史进度的连续记录依次为：第41节修改269/抽查258；第42—43节修改283/抽查272；后续M97/M98/M99记录更新为修改304/抽查293（当前文件中最新累计值）。对话口径与仓库历史口径尚未完成逐条流水对账，数字相同或接近不代表统计范围相同。本文件保留各阶段历史记录，不将修改数或抽查数解释为全库通过数；后续须以可追溯的逐书流水统一累计统计。
+本轮对话采用用户确认的累计基线：修改192张、结构抽查181张；加上 M186 修改7张并复核7张、M58/M59修改并复核14张、M60/M61修改并复核14张、M62/M63修改并复核14张、M64/M65修改并复核14张、M66/M67修改并复核14张、M68/M69修改并复核14张、M70/M71修改并复核14张、M76/M77修改并复核14张、M80/M81修改并复核14张、M82/M83修改并复核14张、M84/M85修改并复核14张、M86/M87修改并复核14张、M88/M89修改并复核14张，当前对话口径为修改367张、结构抽查398张。M72/M73另完成14张结构抽查，并对M72/M73/M79/M112/M121/M159等8张跨书倾听关系Skill补齐正文关系说明；M74 definition-waypoint另修复1处已登记但正文缺失的关联。由于这些关系文件可能已计入历史唯一修改集，暂不重复增加修改累计数。仓库历史进度的连续记录依次为：第41节修改269/抽查258；第42—43节修改283/抽查272；后续M97/M98/M99记录更新为修改304/抽查293（当前文件中最新累计值）。对话口径与仓库历史口径尚未完成逐条流水对账，数字相同或接近不代表统计范围相同。本文件保留各阶段历史记录，不将修改数或抽查数解释为全库通过数；后续须以可追溯的逐书流水统一累计统计。
 
 ### 4. 全库验收状态
 
@@ -920,3 +920,25 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 ### 57. 元数据抽样范围更新（二十二）
 
 新增M113/M114/M115/M116/M117共46张样本；累计抽查423张。M116发现的11张缺少tags问题已全部补齐并复核；其余样本的必需字段、RIA++六段和关联ID均通过本轮抽查。
+
+
+## 五十九、M88 / M89原著版本与旧候选来源迁移复核
+
+对根目录 M88《The Organization of Behavior》与 M89《The Child, the Family and the Outside World》共14张 Skill 逐份复核，补正来源版本和章节锚点，并修复跨书关系清单。
+
+**结构与关联检查：**14/14必需字段齐全；name与目录slug一致；R/I/A1/A2/E/B六段和审计信息存在；source_edition/source_chapter均已登记；related_skills目标可解析，无重复ID；A2显式提及的Skill均已登记；frontmatter与正文关系清单14/14一致。M88 falsifiability-audit与M148同名审计工具补齐双向职责区分；M89 true-false-self-detect补齐holding-before-explanation和transitional-space关联。
+
+**来源版本修订：**
+
+- M88：明确Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*, John Wiley & Sons, 1949初版。直接文本覆盖扉页、前言、目录及正文约至印刷页174（第8章开头）；第8章后半及第9—11章正文未完整取得。Cell assembly、Hebb突触假说、反响活动/结构改变、phase sequence均按1949年理论假说表述，不升级为现代神经科学定论；“fire together, wire together”不是Hebb原句。falsifiability-audit降为共享科学审查工具。
+- M89：明确D. W. Winnicott, *The Child, the Family and the Outside World*, Pelican Books, 1964，35篇文章/广播稿合集；大量材料最初发表于1957年两册作品。直接文本仅为2021年Penguin授权样章版权页、完整目录、导言及前两篇部分正文（约pp.1–10）。
+
+**旧候选来源纠正：**
+
+- alone-in-presence迁移到1958年“The Capacity to Be Alone”；holding-before-explanation迁移到1960年“The Theory of the Parent-Infant Relationship”；transitional-space迁移到1951年“Transitional Objects and Transitional Phenomena”；true-false-self-detect迁移到1960年“Ego Distortion in Terms of True and False Self”。这些概念不归入M89目录。
+- good-enough-care仅保留M89第1—2篇对普通照护者自然自信和婴儿个体观察的支持，不把后来的完整“good-enough mother”理论倒灌。
+- non-deprivation-handoff区分M89第34篇1946年“Aspects of Juvenile Delinquency”与1956年“The Antisocial Tendency”；reverse-the-rule降为共享分析工具。
+
+修订后重新读取M88/M89全部14张，版本、章节来源、结构和关联检查14/14通过。
+
+**结论限制：**M88保留第8章后半及第9—11章未读限制；M89保留除前两篇部分正文外其余33篇未读限制。旧候选的来源迁移不得写成M89本书原文方法。
