@@ -2,8 +2,9 @@
 name: cangjie-m176-six-misconceptions-purifier
 description: |
   当你发现别人（或自己）把"教思维"误解成"讲思维知识""教批判""技能操练"，或反思性教学没带来反思性学习时使用。语言信号：「讲了思维知识就会想了吗」「教思维不等于教批判」「练几个技能就够了吗」「概念先理清」。适用于思维教学方案净化、概念澄清、教研、课程评审；不适用于流程执行或事实记忆任务。英文触发：six misconceptions / purify concepts / teaching thinking misconceptions / thinking vs knowledge.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 1.3范式定位·六大误解；4.2六大误解精释；5第三环·六种重大误解的驳斥；9.1六误解清除剂
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第3章“Obstacles and Misconceptions in Teaching for Thinking”（pp.64–80），其中明确讨论六项关于思维教学的误解。六误解清除步骤为本Skill操作化。
 tags: [misconceptions, concept-purification, teaching-thinking, reflective-teaching, critical-thinking]
 related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-three-dimension-model, cangjie-m176-judgment-tentative]
 ---
@@ -36,7 +37,7 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-three-dimen
 - **问题**：班会课原方案是"宣读校规＋批评典型"，教师以为在"教"，实则测试"为学习而教"（信息传递），思维零参与。
 - **方法论的使用**：六误解清首先确认原方案犯第六误解——为学习而教≠为思维而教；改造为真问题承载三维探究。
 - **结论**：教学可以高效地传递知识，却完全不培养思维。
-- **结果**：改造后的课"没教任何知识，却训练了思维的三维"，散会后孩子追问"明天还讨论吗"。
+- **结果**：该对话是教学设计示例；没有课堂记录时不报告学生已产生上述反应或已实现三维训练。
 
 ### 案例 2："教关于思维≠教思维"（4.2 边界界定）
 - **问题**：有人主张开设"思维课"来讲授逻辑与思维知识。
@@ -118,6 +119,13 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-three-dimen
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.3范式定位、4.2精释、5第三环、9.1清除剂多处佐证）／V2 ✓（可外推到教研、方案评审等书中未明说的场景）／V3 ✓（"教学可以高效地让学生毫无思维"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
