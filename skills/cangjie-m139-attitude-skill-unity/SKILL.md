@@ -3,6 +3,7 @@ name: cangjie-m139-attitude-skill-unity
 description: |
   当你要评价一个人（或自己）会不会思考、发现技巧越熟练偏见反而越强、或想为思维品质设计可观察的评价量规时使用。语言信号：「他很聪明但总有偏见」「怎么评价思维品质」「态度比方法重要吗」「虚心不是没主见吗」。适用于人才评价、自我修养、导师带教、评审文化设计；不适用于短期技能考核和纯操作流程培训。英文触发：attitude and skill unity / open-mindedness / whole-heartedness / responsibility in thinking.
 source_book: 《我们怎样思维》 约翰·杜威
+source_edition: John Dewey, *How We Think*, Revised Edition, D. C. Heath & Co., 1933. This Skill specifically uses the revised edition's Part I discussion of open-mindedness, whole-heartedness, and responsibility; these additions are not attributed to the 1910 first edition. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
 source_chapter: 1933年修订版第一部分态度论（虚心、专心致志、责任心）；第二节核心立论其五；第八节态度—技能合一观；第五节真问题三
 tags: [attitude, open-mindedness, responsibility, thinking-assessment, intellectual-virtue]
 related_skills: [cangjie-m139-reflective-thinking-lens, cangjie-m139-suspended-judgment, cangjie-m139-inquiry-loop]
