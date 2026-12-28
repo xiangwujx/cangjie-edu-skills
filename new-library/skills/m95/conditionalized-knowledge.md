@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 2, How Experts Differ from Novices
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +49,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第2章直接支持知识的适用条件与专家判断；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 明确知识适用的条件、限制和例外。
+- [ ] 同时使用适用与不适用案例检查条件化理解。
+- [ ] 不把专家知识解释为任何情境都能机械套用的规则。
