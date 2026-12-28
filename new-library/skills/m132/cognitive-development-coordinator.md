@@ -26,6 +26,9 @@ related_skills:
   - cangjie-m132-language-development
   - cangjie-m132-conceptual-change-approach-boundary
   - cangjie-m132-cognitive-development-diagnostic-synthesis
+  - vygotsky-child-study-method-selection
+  - cangjie-m127-study-the-child-as-individual
+  - cangjie-m136-child-learning-developmental-context
 ---
 
 # 认知发展协调器
