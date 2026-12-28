@@ -1,7 +1,7 @@
 ---
 name: cangjie-m176-curiosity-graveyard-audit
 description: |
-  当孩子上学后从活泼好奇变得被动消极、你想诊断教育/环境如何耗尽了探究天性，或想守护好奇心时使用。语言信号：「上学后就不爱问了」「孩子变钝了」「眼睛不亮了」「好奇心没了」。适用于家长观察、学校自检、课程复盘、教育目标反思；不适用于责怪个别教师或单纯归咎学生。英文触发：death of wonder / curiosity graveyard / why children stop asking / preserve curiosity.
+  当你观察到学生主动提问或探索减少，想审查课程、课堂互动和学校制度是否提供了足够的探究机会时使用。语言信号：「上学后不爱问了」「课堂为什么没有学生问题」「如何保护好奇心」。适用于学校自查、课程复盘和家长观察；“好奇心坟场”是本Skill的诊断隐喻，不预设学校必然导致好奇心下降。英文触发：curiosity audit / schooling without thinking / preserve wonder / student inquiry.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.1 “The Reflective Model of Educational Practice”及“Schooling without Thinking”相关段落，约pp.12—13。
