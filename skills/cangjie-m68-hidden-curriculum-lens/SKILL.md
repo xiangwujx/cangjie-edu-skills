@@ -3,8 +3,9 @@ name: cangjie-m68-hidden-curriculum-lens
 description: |
   当你要从批判教育学角度分析学校日常中的隐性课程如何产生规训、身份塑造和权力效果，并区分制度性后果与有意操控时使用。重点是解释隐性课程的权力机制，并联系抵抗与知识政治；不负责课堂生活的现象学记录，也不替代对具体惯例的证据编码。英文触发：Giroux critical pedagogy / hidden curriculum / institutional discipline / power and resistance.
 
-source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3论点3；三.3概念表（hidden curriculum）；四.1模型M2；五.3表6 S2；《抵抗的教育理论》《教师作为知识分子》
+source_book: 亨利·A.吉鲁批判教育学相关著作（跨书综合；目录主登记《批判教育学》）
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill的论据跨引《抵抗的教育理论》《教师作为知识分子》等著作，不能把解析文件的内部编号当作单一原著版次或章节。
+source_chapter: 解析文件中的“三.3论点3”“四.1模型M2”“五.3表6 S2”均为内部分析锚点；对应原著章节与页码尚待逐本核验。
 tags: [hidden-curriculum, implicit-learning, discipline, school-culture, diagnosis]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-ideological-critique, cangjie-m66-hidden-curriculum-reader, cangjie-m156-hidden-curriculum-awareness, cangjie-m165-hidden-curriculum-decode]
 ---
