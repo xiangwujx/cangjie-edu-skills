@@ -1,7 +1,7 @@
 ---
 name: cangjie-m171-combination-lens
 description: |
-  当你评估一个人（或自己/孩子/团队成员）时总想排个"从高到低"的单一名次，或纠结"短板要不要补、长板够不够"时使用。语言信号：「他到底算聪明还是不聪明」「短板要不要死磕」「怎么看出每个人的不同」。适用于人才识别、自我评价、团队配置、教育个性化；不适用于需要单一资格线筛选的场合（如执照考试）。英文触发：combination of intelligences / profile not score / strengths-based / individual differences / non-linear ranking.
+  当你需要描述一个人在不同能力领域中的表现组合，而不想用单一总分或固定类型概括时使用。语言信号：「如何看每个人的能力特点」「优势与基础短板如何平衡」「怎样设计个别化发展机会」。适用于教育支持、个人发展与团队协作；不用于招聘筛选、固定标签或标准化资格判断。英文触发：combination of intelligences / profile not score / individual differences / strengths and development needs.
 source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
 source_edition: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983, 440 pp., ISBN 9780465025084; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107 (catalogued as 440 or 496 pp.); 20th-anniversary ed., Basic Books, 2004, 440 pp. The 2013 Chinese translation 《智能的结构》 (沈致隆译, 浙江人民出版社, ISBN 9787213056154) is based on the 20th-anniversary text and includes the 20th-anniversary introduction plus the 1993 introduction as an appendix; page counts vary by catalogue (470/492). The 2011 third English edition is a separate 30th-anniversary edition, 528 pp., ISBN 9780465024339. Cross-book sources: *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111; *The Unschooled Mind*, Basic Books, 1991, ISBN 9780465088959; *Multiple Intelligences: The Theory in Practice. A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222 (Gardner and Project Zero colleagues).
 source_chapter: 1993年《Frames of Mind》十周年版引言中关于智能组合差异的段落（中文译本附录1相关段落）；组合画像工具为本Skill迁移。
