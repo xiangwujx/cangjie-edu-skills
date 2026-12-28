@@ -3,7 +3,8 @@ name: cangjie-m109-anchor-diagnosis
 description: |
   当你要教、要讲、要培训之前，想先探明对方"已经知道了什么"并据此施教时使用。语言信号：「学生基础怎么样」「他们已经懂什么」「为什么讲了没用」「怎么做学情诊断」。适用于备课学情分析、培训需求分析、用户研究、面试评估；不适用于完全零基础的全新领域或只需单向告知的场合。英文触发：prior knowledge / learner diagnosis / readiness / cognitive structure audit.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_chapter: 1.2「核心立论」；第6章「STEP 1 锚定诊断」；4.2「认知结构三变量」；9.4「个人三性年度审计」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 1.2「核心立论」；第6章「STEP 1 锚定诊断」；4.2「认知结构三变量」；9.4「个人三性年度审计」（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [diagnosis, prior-knowledge, schema, readiness, three-properties]
 related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typing, cangjie-m109-forgetting-rediagnosis, cangjie-m109-five-step-lesson-loop, cangjie-m60-preconception-diagnosis, cangjie-m95-prior-conception-probe, cangjie-m98-prior-conception-diagnosis]
 ---
