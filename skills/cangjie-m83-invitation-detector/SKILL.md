@@ -3,8 +3,8 @@ name: cangjie-m83-invitation-detector
 description: |
   当孩子（或学生）抛出一个让你措手不及、"答不上来"或看着像胡思乱想的问题，你需要判断它究竟是要一个知识答案，还是一封邀请你进入哲学对话的请帖时使用。语言信号：「孩子问了个怪问题」「这算不算胡思乱想」「我该怎么接」「这是正经问题还是瞎问」。适用于亲子对话、课堂提问处理、判断哪些追问值得认真对待；不适用于明确的事实查询（如"太阳几点落山"）和纯流程操作问题。英文触发：philosophical invitation / spot a philosophical question / child's why / question vs answer.
 source_book: 《幼童与哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、论点、Q编号、模型和流程均按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 2.3「认知贡献·请帖识别器」；4.2「问题请帖（The Invitation of Questions）」；6「哲学玩伴九步闭环·第一步请帖识别」；7.1论点四（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *Philosophy and the Young Child*, Harvard University Press, Cambridge, MA, 1980 first edition, 115 pages, ISBN 0-674-66605-4. The 1982 paperback (ISBN 0-674-66606-2) is a paperback issue of the same work, not a new edition. Source coverage limit: bibliographic records, the complete nine-chapter table of contents and partial Google Books preview were checked; the complete 1980 text was not read. Secondary scholarship directly quotes pp.83–85 on adult defensiveness and shared inquiry; this is not a substitute for continuous primary text.
+source_chapter:中文解析文件内部锚点： 2.3「认知贡献·请帖识别器」；4.2「问题请帖（The Invitation of Questions）」；6「哲学玩伴九步闭环·第一步请帖识别」；7.1论点四（解析文件内部锚点，非原著正式章节）；1980年原著正式目录只有九章，现有章号、节次、模型和流程均未由连续原著正文核实；不得将其视为Matthews原著章节或固定方法。
 tags: [invitation-detection, philosophical-question, child-wonder, diagnosis, listening]
 related_skills: [cangjie-m83-probe-over-answer, cangjie-m83-underestimation-alert, cangjie-m83-playmate-cultivation]
 ---
