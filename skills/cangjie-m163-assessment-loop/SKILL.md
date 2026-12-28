@@ -6,7 +6,7 @@ source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5t
 source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
 source_chapter: 全书关于教学目标、测量计划、课堂测验编制、结果解释与教学改进的内容。Google Books可见“Preparing Instructional Objectives”（p.24）等部分目录条目；本Skill五步闭环为蒸馏者整合，未确认其对应某一原著章节。
 tags: [assessment-loop, workflow, backward-design, feedback, five-steps]
-related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-objective, cangjie-m163-blueprint-table, cangjie-m163-quality-triad]
+related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-objective, cangjie-m163-blueprint-table, cangjie-m163-quality-triad, cangjie-m113-four-questions-loop, cangjie-m116-alignment-chain, cangjie-m117-alignment-audit, cangjie-m119-backward-design, cangjie-m150-performance-objective]
 ---
 
 # 五步命题—评价闭环：从定目标到判断回馈
