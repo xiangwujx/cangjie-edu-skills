@@ -20,7 +20,7 @@ related_skills: [cangjie-m109-meaningful-learning-classification, cangjie-m109-p
 
 作者讨论学习准备、环境经验、认知发展以及具体—抽象维度，主张课程安排需要考虑学习者的认知发展和经验条件。
 
-原著定位：Chapter 5; Chapter 6; Chapter 9，pp.175–224。本Skill负责把该理论主题转化为可判断、可执行的教育分析工具。
+原著定位：Chapter 5, “Cognitive Development and Readiness,” pp.175–224。本Skill负责把该理论主题转化为可判断、可执行的教育分析工具。
 
 ## I — 方法论原则
 
