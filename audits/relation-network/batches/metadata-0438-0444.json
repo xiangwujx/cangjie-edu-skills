@@ -1,0 +1,93 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 438,
+    "end": 444,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m120-mechanism-translator",
+      "related_skills": [
+        "cangjie-m120-nine-step-anxiety-loop",
+        "cangjie-m120-variance-bandwidth",
+        "cangjie-m120-time-limited-patience",
+        "cangjie-m120-predictive-engine"
+      ],
+      "blob_sha": "9ab4e2bfe496a9f9fbe2d7a09e3599332f1654c4"
+    },
+    {
+      "id": "cangjie-m120-nine-step-anxiety-loop",
+      "related_skills": [
+        "cangjie-m120-mechanism-translator",
+        "cangjie-m120-variance-bandwidth",
+        "cangjie-m120-three-times-imprinting",
+        "cangjie-m120-time-limited-patience"
+      ],
+      "blob_sha": "d81d6d22f21386b6436df405a2a2f8761cbfff62"
+    },
+    {
+      "id": "cangjie-m120-predictive-engine",
+      "related_skills": [
+        "cangjie-m120-three-times-imprinting",
+        "cangjie-m120-mechanism-translator",
+        "cangjie-m120-nine-step-anxiety-loop",
+        "cangjie-m120-variance-bandwidth"
+      ],
+      "blob_sha": "867872a15884c40bfbef420abcdff2ee34dd2154"
+    },
+    {
+      "id": "cangjie-m120-process-feedback",
+      "related_skills": [
+        "cangjie-m120-nine-step-anxiety-loop",
+        "cangjie-m120-three-times-imprinting",
+        "cangjie-m120-time-limited-patience",
+        "cangjie-m120-mechanism-translator"
+      ],
+      "blob_sha": "764ae9263fbbccaa11c596d49d9c7a6b4181e8a0"
+    },
+    {
+      "id": "cangjie-m120-three-times-imprinting",
+      "related_skills": [
+        "cangjie-m120-nine-step-anxiety-loop",
+        "cangjie-m120-predictive-engine",
+        "cangjie-m120-time-limited-patience",
+        "cangjie-m120-process-feedback"
+      ],
+      "blob_sha": "6aabc08d858d81762317bc05e48aeabf182ff820"
+    },
+    {
+      "id": "cangjie-m120-time-limited-patience",
+      "related_skills": [
+        "cangjie-m120-nine-step-anxiety-loop",
+        "cangjie-m120-mechanism-translator",
+        "cangjie-m120-variance-bandwidth",
+        "cangjie-m120-process-feedback"
+      ],
+      "blob_sha": "21360ab81a34a5b98050308ac8204bee591919e4"
+    },
+    {
+      "id": "cangjie-m120-variance-bandwidth",
+      "related_skills": [
+        "cangjie-m120-mechanism-translator",
+        "cangjie-m120-nine-step-anxiety-loop",
+        "cangjie-m120-time-limited-patience",
+        "cangjie-m120-predictive-engine"
+      ],
+      "blob_sha": "b57251f3a55a5d01711e5d4d1be9441472028f85"
+    }
+  ],
+  "audit_flags": [
+    "M120 seven-node cluster is highly interconnected; verify distinct responsibilities and identify whether process-feedback is an actual feedback dependency or a related method.",
+    "Reciprocal references are widespread in M120; do not label them execution cycles without relation-type evidence."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
