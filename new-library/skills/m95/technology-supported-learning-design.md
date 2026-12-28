@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m100-technology-three-aspect-definition, cangjie-m100-digital-divide-beyond-access, cangjie-m136-technology-affordance-evaluation, cangjie-m104-group-awareness-tool-design, merrill-multimedia-instructional-fit, bruner-teaching-aids-fit]
 ---
 
 # 技术支持学习设计
