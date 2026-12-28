@@ -3,7 +3,8 @@ name: cangjie-m86-withdrawal-condition
 description: |
   当你在观点/立场/认识之间分不清——哪些是自己真正相信的、哪些只是偏好，或想让一个主张变得可检验、可被证据修正时使用——给每条立场附上"可观察的撤回条件"。语言信号：「凭什么信」「什么情况下我会改主意」「立场还是认识」「怎么算可证伪」。适用于读书笔记、决策复盘、研究假设、观点审计、认知偏误自查；不适用于无需论证的审美偏好或纯执行任务。英文触发：withdrawal condition / falsifiability / what would change my mind / stance vs knowledge.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 第3章（四）「我的暂定认识框架」；表6 我的暂定认识框架；第9章「完成度自检·第十项」；第十章「极简现场提问模板·第八问」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 第3章（四）「我的暂定认识框架」；表6 我的暂定认识框架；第9章「完成度自检·第十项」；第十章「极简现场提问模板·第八问」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [withdrawal-condition, falsifiability, epistemic-humility, stance-vs-knowledge, review]
 related_skills: [cangjie-m86-three-line-reading, cangjie-m86-six-fallacy-audit, cangjie-m86-judgment-action-gap]
 ---
