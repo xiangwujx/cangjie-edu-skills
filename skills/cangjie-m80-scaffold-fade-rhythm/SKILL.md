@@ -3,10 +3,10 @@ name: cangjie-m80-scaffold-fade-rhythm
 description: |
   当你要教别人一项技能、带新人或陪孩子做事，纠结"帮多少、什么时候退"时使用。语言信号：「教了就不会放手」「一帮到底」「什么时候该退」「扶着走还是自己走」。适用于教学、亲子协助、师徒带教、职场带新人、自我技能习得；不适用于对方已完全独立或任务根本不在其能力区间的场合。英文触发：scaffolding / fading / teach-less-help / gradual release / from we to you.
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: #6「ZPD教学九步闭环·第三步支架设计／第五步协同操作／第七步支架撤离／第八步独立验证」；#4.2「教学走在发展前面」；#9.1「脚手架节律」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary source: Л. С. Выготский, *Мышление и речь: Психологические исследования*, 1934 first Russian edition, Государственное социально-экономическое издательство (ОГИЗ—СОЦЭКГИЗ), Москва—Ленинград; signed for print 1934-12-07, print run 10,000. V. Kolbanovsky edited the volume and wrote the editor's foreword; the foreword and editorial introduction are not Vygotsky's authorial chapters. Source coverage limit: directly read the 1934 Russian edition's title/printing pages, editor foreword/introduction, main passages of Chapters 1–5, and major parts of Chapter 7; Chapter 6 authorial text is not fully verified. Later Russian reprints, English translations and 1935 related papers are not substituted for the 1934 first edition.
+source_chapter: #6「ZPD教学九步闭环·第三步支架设计／第五步协同操作／第七步支架撤离／第八步独立验证」；#4.2「教学走在发展前面」；#9.1「脚手架节律」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；正式章号依据1934年俄语初版七章目录；#4.2/#6/#9.1等为解析文件内部锚点。第6章作者正文未完整核验，相关主张仅作待核线索。
 tags: [scaffolding, fading, zpd, gradual-release, teaching]
-related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protection, cangjie-m80-language-mediation]
+related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protection, cangjie-m80-language-mediation, cangjie-m80-internalization-from-outside-in]
 ---
 
 # 脚手架节律：搭建—协同—撤离—独立
@@ -117,6 +117,7 @@ related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protec
 - audited-by: `cangjie-m80-internalization-from-outside-in`（支架是内化的外部条件）
 - composes-with: `cangjie-m80-private-speech-protection`（撤离时保护内在声音）
 
+- composes-with: `cangjie-m80-language-mediation`（支架与言语/符号中介的关系需按现代教育学工具使用，不归为1934年原著固定方法）
 ## 审计信息
 
 - **三重验证**：V1 ✓（立论三、#6第五/七步、#9.1脚手架节律、#4.2教学走在发展前面多处佐证）／V2 ✓（可外推到带新人、自我学技能等书中未明说场景）／V3 ✓（"撤离本身即教学，不会撤的脚手架是围栏"为反直觉判断）
