@@ -1,6 +1,7 @@
 ---
 name: noddings-starting-point-inversion
 source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
+source_chapters: "Introduction; Part III, Chapters 11–14 (publisher summary and TOC-level support; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
