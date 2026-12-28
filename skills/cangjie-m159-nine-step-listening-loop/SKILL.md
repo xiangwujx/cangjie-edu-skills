@@ -1,7 +1,8 @@
 ---
 name: cangjie-m159-nine-step-listening-loop
 description: |
-  当你面对"理解先于教育"的完整场景——亲子沟通、幼儿教学、任何要先听懂再回应对象的场合，需要一套从分类到反思的端到端流程时使用。语言信号：「怎么听懂孩子」「先听懂再教」「完整沟通流程」「每次都急着纠正」。适用于亲子对话、课堂教学设计、倾听式管理、沟通复盘；不适用于只需单次快速应答或纯事务性通知的场合。英文触发：listen before teach / nine-step listening loop / understand first / child-centered listening.
+  当你需要依据皮亚杰儿童语言与思维发展理论，观察儿童言语的自我中心/社会化功能、复述能力、观点采择和思维成熟过程，并据此安排追问、等待与复查时使用。重点是儿童语言发展诊断，不是通用的亲子沟通或成人倾听流程。英文触发：Piaget child language and thought / egocentric speech / socialized speech / clinical method.
+
 source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
 source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
 source_chapter: 全书第I—VI章涉及言语功能、儿童思维、逻辑、两种思维、言语理解与儿童提问。九步倾听闭环是蒸馏者对全书方法的整合，不是原著目录或程序。
@@ -55,25 +56,22 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 想系统改善亲子沟通，而非零碎地"多听少说"。
-2. 设计一堂"真讨论"的课，需要完整流程。
-3. 团队沟通总在误读中打转，想建立倾听机制。
-4. 需要复盘一次失败的对话，找出哪一步漏了。
-5. 想把本书理论落成可执行的日常动作清单。
+1. 你观察儿童说话，想区分自我中心言语、社会化言语及不同言语功能。
+2. 儿童能复述结论，却无法解释理由或理解他人的观点。
+3. 你需要通过临床追问、复述和观点采择观察儿童思维发展。
+4. 你要安排延迟观察，判断儿童的语言和思维表现是否发生变化。
 
 ### 语言信号（出现这些就应激活）
 
-- 「怎么才能真正听懂孩子 / 先听懂再教」
-- 「每次都急着纠正 / 对话总是鸡同鸭讲」
-- 「完整的倾听流程 / 从听懂到教懂」
-- 英文：listen before teach / understand first / nine-step loop / child-centered listening
+- 「儿童这句话属于哪种言语功能」
+- 「怎样判断儿童是否理解他人的观点」
+- 「自我中心言语与社会化言语如何区分」
+- 英文：Piaget child language and thought / egocentric speech / socialized speech / clinical method
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m159-speech-function-lens` 的区别：分类器是单点诊断工具，九步闭环是端到端流程——前者是后者的第一步零件。
-- 与 `cangjie-m159-retell-test` 的区别：复述检验是闭环中的一个探针（第四步），九步闭环统筹全部环节——局部 vs 全局。
-
----
+- 与M121倾听教学法不同：本Skill诊断儿童言语功能和思维发展；M121倾听儿童多模态表达，并通过文档记录支持探究生成。
+- 与M112积极倾听不同：本Skill面向儿童语言与认知发展观察；M112面向他人倾诉困扰时的情绪解码和自主解题支持。
 
 ## E — 可执行步骤 (Execution)
 
