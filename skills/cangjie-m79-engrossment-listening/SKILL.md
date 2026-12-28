@@ -115,6 +115,9 @@ related_skills: [cangjie-m79-motivational-displacement, cangjie-m79-relation-fir
 - part-of: `cangjie-m79-relation-first-lens`（关系建立的具体技术）
 - audited-by: `cangjie-m79-care-completion-check`（倾听是否被对方确认）
 
+- composes-with: `cangjie-m72-listening-base`（教师专业倾听的基础姿态）
+- composes-with: `cangjie-m73-listening-first-protocol`（将专注接收落实为课堂对话程序）
+- composes-with: `cangjie-m112-active-listening`（补充复述、澄清和回应等沟通技术）
 ## 审计信息
 
 - **三重验证**：V1 ✓（关怀者章、F2框架、#8模型2、#6核心论点2多处佐证）／V2 ✓（可外推到咨询、护理、冲突调解等书中未明说场景）／V3 ✓（"接收对方现实而非套用框架"为反直觉判断，悬搁自我投射）
