@@ -44,3 +44,6 @@ source_chapters:
 - cognitive-load-measurement
 - cognitive-architecture-load-analysis
 - evidence-synthesis-and-boundary-check
+- cangjie-m104-design-based-research
+- cangjie-m135-meta-analysis-evidence-appraisal
+- cangjie-m136-evidence-informed-teaching
