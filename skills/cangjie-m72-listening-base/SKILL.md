@@ -119,6 +119,9 @@ Q3 的自我追问提醒另一层边界：倾听谁？儿童的声音由成人�
 - composes-with: `cangjie-m72-classroom-event-research`（倾听到的学生事件成为研究素材）
 - composes-with: `cangjie-m72-collegial-fact-culture`（同僚议课也需先倾听事实）
 
+- composes-with: `cangjie-m73-listening-first-protocol`（把倾听儿童的专业姿态落实为课堂互动次序）
+- composes-with: `cangjie-m79-engrossment-listening`（将倾听姿态深化为专注接收对方经验）
+- composes-with: `cangjie-m121-listening-four-moves`（把倾听原则转为可观察的四项互动动作）
 ## 审计信息
 
 - **三重验证**：V1 ✓（1.2立论二、4.2倾听、2.3倾听体检表、六.三倾听本位、九.1倾听本位律、7.2核心短句多处佐证）／V2 ✓（可外推到亲子沟通、辅导咨询、会议主持等书中未明说场景）／V3 ✓（"好老师都是很安静的老师""嘴巴耳朵比例即专业水准"反转"能说会道=好老师"的常识）
