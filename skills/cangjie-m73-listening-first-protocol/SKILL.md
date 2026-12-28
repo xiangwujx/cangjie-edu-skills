@@ -120,6 +120,9 @@ related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-moist-classroo
 - audited-by: `cangjie-m73-listening-journal-audit`（用日志量化等待/复述/串联）
 - part-of: `cangjie-m73-relationship-rebuild-sevensteps`（七步法 STEP2）
 
+- composes-with: `cangjie-m72-listening-base`（专业倾听姿态为课堂协议提供基础）
+- composes-with: `cangjie-m79-engrossment-listening`（补充专注接收对方经验的关系维度）
+- composes-with: `cangjie-m112-active-listening`（借用主动倾听技术，但保留课堂对话的情境边界）
 ## 审计信息
 
 - **三重验证**：V1 ✓（概念二、六.STEP2、9.2模型二/三、附录工具二多处锚定）／V2 ✓（可外推到会议、面试、亲子、谈判等场景）／V3 ✓（"被动的能动性""倾听远比发言重要"为反直觉判断）
