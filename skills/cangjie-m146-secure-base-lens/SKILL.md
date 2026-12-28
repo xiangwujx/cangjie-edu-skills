@@ -3,6 +3,7 @@ name: cangjie-m146-secure-base-lens
 description: |
   当你要判断一段关系（亲子、团队、伴侣）是在"把人留住"还是在"让人敢走远"，或你想反驳"独立＝不需要别人""黏人＝溺爱"这类二分时使用。用安全基地透镜检查：这个地方能否回头确认、能否求援、能否歇一下。语言信号：「到底是独立还是黏人」「怎么才能让他敢放手去做」「是不是管得太紧」「一离开就慌」。适用于育儿、团队管理、领导力、关系咨询、自我觉察；不适用于需要切断的危险关系或纯粹的 physically 依赖场景。英文触发：secure base / exploration / attachment system / independence vs attachment.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
+source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 卷一《依恋》；第二节总纲六句其二；第三节模型一·安全基地；表3-1；第七节三·逐条评断（站得住的其一）
 tags: [secure-base, exploration, relationships, leadership, attachment]
 related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working-model, cangjie-m146-three-conditions-separation]
