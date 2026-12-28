@@ -3,7 +3,8 @@ name: cangjie-m72-classroom-event-research
 description: |
   当你想从课堂/工作现场的真实片段中学习，而不是凭印象写反思、或把意外当失误掩盖时使用。语言信号：「课后写反思只写感受」「课堂意外怎么处理」「怎么从事实中学习」「描述而不是评判」。适用于教师课后研究、复盘会、案例研究、组织学习；不适用于需要即时处置的危机现场或纯结果数据考核。英文触发：classroom event / learn from facts / describe before judge / reflective practice / incident analysis.
 source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
-source_chapter: 2.2理论革新「把课堂事件确立为教师学习的核心素材」；4.2核心概念精释「课堂事件」「反思性实践者」；六.四事件研究；九.1「事件研究法」；五.Q7
+source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840（当前解析底本未单独标明版本）。
+source_chapter: 2.2理论革新「把课堂事件确立为教师学习的核心素材」；4.2核心概念精释「课堂事件」「反思性实践者」；六.四事件研究；九.1「事件研究法」；五.Q7（其中“4.2/六/七/九/五”等为解析文件内部锚点，非原著章节；明确列出的原著章节号与章节标题另行保留）
 tags: [event-research, facts-first, reflection, case-study, describe-not-judge]
 related_skills: [cangjie-m72-collegial-fact-culture, cangjie-m72-listening-base, cangjie-m72-craft-body-practice, cangjie-m72-five-direction-learning]
 ---
