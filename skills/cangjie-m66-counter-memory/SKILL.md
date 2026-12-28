@@ -3,7 +3,8 @@ name: cangjie-m66-counter-memory
 description: |
   当你觉得"现在这样做是唯一可能"，想恢复历史上被淘汰的替代方案来打开想象时使用。语言信号：「一直都是这么做的」「没有别的办法了」「以前的那一套过时了」「为什么只有现在这种」。适用于教育改革史梳理、组织方案溯源、被忽视传统的再发现、制度批判；不适用于需要即时执行的当下决策或纯技术迭代。英文触发：counter-memory / recovered alternatives / forgotten traditions / why now seems inevitable.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第四节·反记忆；第四节·五项技术动作·找被淘汰方案；第六节·J9反记忆；第二节·对话者六福柯
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
+source_chapter: 第四节·反记忆；第四节·五项技术动作·找被淘汰方案；第六节·J9反记忆；第二节·对话者六福柯（解析文件内部锚点，非原著正式章节）
 tags: [counter-memory, alternatives, history, genealogy, critique]
 related_skills: [cangjie-m66-hidden-curriculum-reader, cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate]
 ---
