@@ -3,8 +3,8 @@ name: cangjie-m180-encouragement-refill
 description: |
   当儿童明显气馁、失去归属感或不敢继续尝试，你需要依据德雷克斯的鼓励观恢复其勇气与参与意愿时使用。重点是回应气馁和归属需要，不是逐句审查赞扬语言；若用户需要把“赞扬”改写为具体过程反馈，优先使用 M129《正面管教》的鼓励语言审计。英文触发：Dreikurs encouragement / discouraged child / restore courage and belonging.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第3章“鼓励”及第4章“四个错误目标”。鼓励补水流程为本Skill整理；不把所有问题行为都归因于气馁。
+source_edition: First edition: New York, 1964, x + 335 pp.; catalogue records vary between Duell, Sloan and Pearce and Hawthorn Books/Hawthorn-Dutton. Later English reissues include E.P. Dutton (1987) and Plume/Penguin (first Plume printing 1990, 335 pp.). The chapter numbering in the 1990 Plume contents (e.g., Ch.18 “Action! Not Words,” Ch.31 “Listen,” Ch.38 “Talk with Them, Not to Them”) differs from early-edition discussion outlines (which list “Action, Not Words” as Ch.20). Current chapter anchors follow the 1990 Plume contents unless stated otherwise. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, 440 pp., ISBN 9787513940535. The direct English base of the Chinese editions is not independently confirmed.
+source_chapter: 1990 Plume版第3章“Encouragement”（p.36起）及第4章“The Child's Mistaken Goals”（p.57起）。鼓励补水流程为本Skill整理；不把所有问题行为都归因于气馁。
 tags: [encouragement, discouragement, self-esteem, feedback, adler]
 related_skills: [cangjie-m129-encouragement-not-praise]
 ---
@@ -13,9 +13,9 @@ related_skills: [cangjie-m129-encouragement-not-praise]
 
 ## R — 原文 (Reading)
 
-> 「孩子需要鼓励，就像植物需要水——一个行为不良的孩子，是一个气馁的孩子；鼓励是持续的过程，重点在于给予孩子自尊和成就感。」【原文】
+> 「孩子需要鼓励，就像植物需要水——一个行为不良的孩子，是一个气馁的孩子；鼓励是持续的过程，重点在于给予孩子自尊和成就感。」【转述·概括；未逐字核验】
 
-— 据解析文本「1.2 立论一」与「4.2 鼓励」【原文】，锚点：4.2鼓励（第3章）、六.第三步、1.2立论一、五.Q1
+— 据解析文本「1.2 立论一」与「4.2 鼓励」【转述·概括；未逐字核验】，锚点：4.2鼓励（第3章）、六.第三步、1.2立论一、五.Q1
 
 ---
 
