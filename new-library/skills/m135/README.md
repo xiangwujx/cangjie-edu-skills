@@ -27,3 +27,8 @@ The Routledge first-edition record confirms the title, 2009 copyright, 392-page 
 - Keep the original 2009 synthesis separate from later expanded editions and updated Visible Learning datasets.
 - Effect-size ranks are not universal causal laws or context-free teaching prescriptions.
 - Upgrade claim status only after direct inspection of the relevant 2009 chapters and appendices.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m135-core-skill-cross-audit-2026-12-28.md`。
