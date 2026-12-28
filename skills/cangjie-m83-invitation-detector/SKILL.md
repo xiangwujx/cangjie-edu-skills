@@ -6,7 +6,7 @@ source_book: 《幼童与哲学》 加雷斯·B·马修斯
 source_edition: Gareth B. Matthews, *Philosophy and the Young Child*, Harvard University Press, Cambridge, MA, 1980 first edition, 115 pages, ISBN 0-674-66605-4. The 1982 paperback (ISBN 0-674-66606-2) is a paperback issue of the same work, not a new edition. Source coverage limit: bibliographic records, the complete nine-chapter table of contents and partial Google Books preview were checked; the complete 1980 text was not read. Secondary scholarship directly quotes pp.83–85 on adult defensiveness and shared inquiry; this is not a substitute for continuous primary text.
 source_chapter:中文解析文件内部锚点： 2.3「认知贡献·请帖识别器」；4.2「问题请帖（The Invitation of Questions）」；6「哲学玩伴九步闭环·第一步请帖识别」；7.1论点四（解析文件内部锚点，非原著正式章节）；1980年原著正式目录只有九章，现有章号、节次、模型和流程均未由连续原著正文核实；不得将其视为Matthews原著章节或固定方法。
 tags: [invitation-detection, philosophical-question, child-wonder, diagnosis, listening]
-related_skills: [cangjie-m83-probe-over-answer, cangjie-m83-underestimation-alert, cangjie-m83-playmate-cultivation]
+related_skills: [cangjie-m83-probe-over-answer, cangjie-m83-underestimation-alert, cangjie-m83-playmate-cultivation, cangjie-m175-three-nature-checkup]
 ---
 
 # 请帖识别器：分清"要答案"和"邀你玩"的提问

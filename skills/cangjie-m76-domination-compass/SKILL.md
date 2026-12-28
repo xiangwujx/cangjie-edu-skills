@@ -6,7 +6,7 @@ source_book: 《被压迫者教育学》 保罗·弗莱雷
 source_edition: Primary source identity: Paulo Freire, *Pedagogia do Oprimido*, Portuguese original manuscript written in 1968; later Portuguese publication by Paz e Terra, Brazil, 1974 (the exact printing used by the legacy Skill set is not authenticated). Early English translation: *Pedagogy of the Oppressed*, translated by Myra Bergman Ramos, Herder & Herder / Seabury Press, 1970, explicitly translated from the 1968 Portuguese manuscript. Source coverage limit: Portuguese manuscript/edition, 1970 English text and Chinese translation continuous texts were not read; only bibliographic and common four-chapter structure records were checked.
 source_chapter: 第3章「对话的本质与反对话关系」；第4章「文化行动理论」；4.2 核心概念「反对话行动理论」；9.1 六个终身可用思维模型「支配四方位罗盘」；7.1 论点六（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；章号仅按通行四章结构概要作候选定位，葡萄牙语指定版的精确章标题和页码尚未逐项核验。
 tags: [domination, divide-and-rule, manipulation, cultural-invasion, power]
-related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-dialogue-five-conditions, cangjie-m76-liberation-nine-step]
+related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-dialogue-five-conditions, cangjie-m76-liberation-nine-step, cangjie-m68-knowledge-politics-audit]
 ---
 
 # 支配四方位罗盘：识别一切支配术的方位

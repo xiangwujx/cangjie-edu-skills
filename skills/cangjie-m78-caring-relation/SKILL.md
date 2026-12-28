@@ -6,7 +6,7 @@ source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
 source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
 source_chapter: 第一编第1章「关怀」；2.1「全书的枢轴·其一」；第三节「模型一：关怀关系」；附录A「caring relation / engrossment / motivational displacement」（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [caring-relation, engrossment, response, diagnosis, ethics-of-care]
-related_skills: [cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-m78-home-conditions-audit, cangjie-m78-concept-rebuttal]
+related_skills: [cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-m78-home-conditions-audit, cangjie-m78-concept-rebuttal, cangjie-m79-care-education-four]
 ---
 
 # 关怀关系四环节：把"我为你好"改写成"关系完成了没有"

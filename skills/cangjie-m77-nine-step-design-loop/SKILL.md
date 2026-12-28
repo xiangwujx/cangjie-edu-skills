@@ -6,7 +6,7 @@ source_book: 《我们如何学习》 克努兹·伊列雷斯
 source_edition: Primary target: Knud Illeris, Danish *Læring*, second revised edition, Roskilde Universitetsforlag, 2006, 297 pages, ISBN 978-87-7867-335-0; first Danish edition 1999. Formal English translation: *How We Learn: Learning and Non-learning in School and Beyond*, translated by Margaret Malone, Routledge, 2007 first English edition; revised English second edition, Routledge, 2017, ISBN 978-1-138-68981-7. Source coverage limit: continuous Danish 1999/2006 text and English 2007 text were not read; 2017 English preview provides the preface, contents, Chapter 1 complete and part of Chapter 2 only. The chapter numbers below follow the 2017 English second-edition table of contents, not verified Danish original chapter numbering.
 source_chapter: 第六节「解决问题逻辑·全视角学习设计九步闭环」；9.2「从书本到方法论的迁移路径」；2.3「三大认知工具」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；上述章号依据2017年英文第二版目录，非已核验的丹麦语原著章号；解析文件内部编号继续视为内部锚点。
 tags: [instructional-design, nine-step, loop, course-redesign, whole-view]
-related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-learning-type-diagnostic, cangjie-m77-kolb-cycle-check, cangjie-m77-nonlearning-detective]
+related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-learning-type-diagnostic, cangjie-m77-kolb-cycle-check, cangjie-m77-nonlearning-detective, cangjie-m60-learning-design-loop]
 ---
 
 # 九步闭环：从零设计或系统改造一门学习
