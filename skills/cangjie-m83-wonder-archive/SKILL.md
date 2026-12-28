@@ -3,8 +3,8 @@ name: cangjie-m83-wonder-archive
 description: |
   当你想长期保护孩子（或自己）的惊奇与提问勇气，把转瞬即逝的哲学问句留下来，或想营造一个"先追问后回答"的家庭/班级发问环境时使用。语言信号：「怎么保护孩子的好奇心」「这些童言童语想记下来」「家里没人认真听他问」「读完就忘了可惜」。适用于亲子记录、班级"问题时光"、研学留"未济之问"、自我惊奇回访；不适用于只重结论、不重过程的应试记录。英文触发：preservation of wonder / question archive / protect curiosity / wonder journal.
 source_book: 《幼童与哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、论点、Q编号、模型和流程均按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *Philosophy and the Young Child*, Harvard University Press, Cambridge, MA, 1980 first edition, 115 pages, ISBN 0-674-66605-4. The 1982 paperback (ISBN 0-674-66606-2) is a paperback issue of the same work, not a new edition. Source coverage limit: bibliographic records, the complete nine-chapter table of contents and partial Google Books preview were checked; the complete 1980 text was not read. Secondary scholarship directly quotes pp.83–85 on adult defensiveness and shared inquiry; this is not a substitute for continuous primary text.
+source_chapter:中文解析文件内部锚点： 4.2「惊奇存续（The Preservation of Wonder）」；6「哲学玩伴九步闭环·第七步记录存档、第八步环境守护」；9.2「从书本到方法论的迁移路径」（解析文件内部锚点，非原著正式章节）；1980年原著正式目录只有九章，现有章号、节次、模型和流程均未由连续原著正文核实；不得将其视为Matthews原著章节或固定方法。
 tags: [wonder, question-archive, environment, curiosity, preservation]
 related_skills: [cangjie-m83-five-six-window, cangjie-m83-invitation-detector, cangjie-m83-playmate-cultivation]
 ---
