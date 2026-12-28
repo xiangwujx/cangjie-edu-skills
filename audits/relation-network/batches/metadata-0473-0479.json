@@ -1,0 +1,94 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 473,
+    "end": 479,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m125-control-of-error",
+      "related_skills": [
+        "cangjie-m125-prepared-environment",
+        "cangjie-m125-observation-first-loop",
+        "cangjie-m125-teacher-withdrawal",
+        "cangjie-m125-sensory-foundation-first"
+      ],
+      "blob_sha": "c606758b96c6ff3c7d562eef6d3edd845a0c06f8"
+    },
+    {
+      "id": "cangjie-m125-environment-mismatch-diagnosis",
+      "related_skills": [
+        "cangjie-m125-observation-first-loop",
+        "cangjie-m125-prepared-environment",
+        "cangjie-m125-teacher-withdrawal",
+        "cangjie-m125-sensitive-period-timing"
+      ],
+      "blob_sha": "345319ee5affa062026dc258436f9e5e770ae69e"
+    },
+    {
+      "id": "cangjie-m125-observation-first-loop",
+      "related_skills": [
+        "cangjie-m125-environment-mismatch-diagnosis",
+        "cangjie-m125-prepared-environment",
+        "cangjie-m125-teacher-withdrawal",
+        "cangjie-m125-control-of-error"
+      ],
+      "blob_sha": "26e9d66d059d91579364bffb75d79103d7bc1dbf"
+    },
+    {
+      "id": "cangjie-m125-prepared-environment",
+      "related_skills": [
+        "cangjie-m125-environment-mismatch-diagnosis",
+        "cangjie-m125-control-of-error",
+        "cangjie-m125-teacher-withdrawal",
+        "cangjie-m125-observation-first-loop"
+      ],
+      "blob_sha": "eb7bb82c2c763672182ddd801edfe9bb4a7e6174"
+    },
+    {
+      "id": "cangjie-m125-sensitive-period-timing",
+      "related_skills": [
+        "cangjie-m125-observation-first-loop",
+        "cangjie-m125-environment-mismatch-diagnosis",
+        "cangjie-m125-sensory-foundation-first",
+        "cangjie-m125-teacher-withdrawal"
+      ],
+      "blob_sha": "db620936a33203aac8b317f985c65d2573b12ecc"
+    },
+    {
+      "id": "cangjie-m125-sensory-foundation-first",
+      "related_skills": [
+        "cangjie-m125-sensitive-period-timing",
+        "cangjie-m125-control-of-error",
+        "cangjie-m125-prepared-environment",
+        "cangjie-m125-observation-first-loop"
+      ],
+      "blob_sha": "486b39be0a8185e14607c9706706374b10a71641"
+    },
+    {
+      "id": "cangjie-m125-teacher-withdrawal",
+      "related_skills": [
+        "cangjie-m125-prepared-environment",
+        "cangjie-m125-observation-first-loop",
+        "cangjie-m125-control-of-error",
+        "cangjie-m125-sensitive-period-timing",
+        "cangjie-m175-teacher-withdrawal"
+      ],
+      "blob_sha": "5550c79b40edfec55d882c5d09a24f95219d74ba"
+    }
+  ],
+  "audit_flags": [
+    "M125 six-method cluster is densely reciprocal; distinguish prerequisites, complementary Montessori principles and actual invocation dependencies.",
+    "M125 teacher-withdrawal links to M175 teacher-withdrawal; check whether the shared concept is same method, comparative treatment or duplicate trigger."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
