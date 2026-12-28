@@ -6,7 +6,7 @@ source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教�
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.1关于反思性教育核心概念，Ch.4关于规范性概念（约pp.98—105），Ch.8 “Thinking Skills”中关于概念形成、概念分析及探究/推理/信息组织/翻译技能的讨论。
 tags: [philosophy-curriculum, conceptual-analysis, concepts-as-tools, critical-literacy, interdisciplinary]
-related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop]
+related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop, cangjie-m175-educational-novel, cangjie-m175-community-of-inquiry]
 ---
 
 # 哲学概念工具箱：从规范性概念到分析实践
