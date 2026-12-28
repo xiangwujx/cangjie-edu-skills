@@ -99,7 +99,6 @@ related_skills: [cangjie-m186-innateness-premise-audit, cangjie-m186-idea-constr
 
 - composes-with: `cangjie-m186-association-error-audit`
 - contrasts-with: `cangjie-m186-language-meaning-audit`
-- contrasts-with: `cangjie-m186-innateness-premise-audit`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1 1690年原著出版信息、四卷结构、各Skill的Book/Chapter定位及两种主要中文译本书目信息核对通过；个别案例的版本增补关系已标注。已核对Nidditch校勘本、2017年胡景钊校勘全译本馆藏记录及1959年关文运译本MARC信息。V2 未独立测试（教育理念审查、概念教学与研究设计迁移为纸面推演）；V3 未系统检验（先天结构、认知科学、现代语言哲学与科学知识边界未完成跨学科实证审查）。
