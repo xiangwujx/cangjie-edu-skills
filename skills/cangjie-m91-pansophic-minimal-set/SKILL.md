@@ -3,7 +3,8 @@ name: cangjie-m91-pansophic-minimal-set
 description: |
   当你设计一门课程/一套知识体系，面对"什么都想教"却时间有限，想确定那份"最小完备集"时使用。语言信号：「到底该教哪些」「内容太多教不完」「这门课的核心清单」「什么必须学什么可以砍」。适用于课程设计、培训大纲、自学路线图、知识产品选题；不适用于知识边界尚未探明的前沿探索，也不把"最小集"当成压缩到越少越好的竞赛。英文触发：minimal complete set / what to teach / curriculum scope / essential knowledge.
 source_book: 《大教学论》 夸美纽斯
-source_chapter: 副题「把一切事物教给一切人类的全部艺术」；第8章「认知迁移体系·模型1 泛智的谦卑」；第一至三章（教育目的与普及可能）
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
+source_chapter: 副题「把一切事物教给一切人类的全部艺术」；第8章「认知迁移体系·模型1 泛智的谦卑」；第一至三章（教育目的与普及可能）（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [pansophy, curriculum-design, minimal-set, scope, transfer]
 related_skills: [cangjie-m91-imitate-nature, cangjie-m91-intuition-first, cangjie-m91-teach-less-learn-more, cangjie-m91-four-tier-system]
 ---
