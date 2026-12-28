@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 599,
+    "end": 605,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m142-two-ideas-distinction",
+      "related_skills": [
+        "cangjie-m142-two-ethics-paradox",
+        "cangjie-m142-school-community",
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m142-indirect-morality-guard",
+        "cangjie-m79-care-education-four",
+        "cangjie-m114-seven-criteria-test",
+        "cangjie-m126-three-capabilities-audit"
+      ],
+      "blob_sha": "15d5de78f9db0fdb877a022d14a3c638eada3feb"
+    },
+    {
+      "id": "cangjie-m143-autonomy-handover",
+      "related_skills": [
+        "cangjie-m143-four-tier-priority",
+        "cangjie-m143-habit-opportunity-design",
+        "cangjie-m143-rule-minimization",
+        "cangjie-m143-seven-step-loop"
+      ],
+      "blob_sha": "83c293dad1b05a9b07464655b5bf6d3383090c80"
+    },
+    {
+      "id": "cangjie-m143-blank-slate-diagnosis",
+      "related_skills": [
+        "cangjie-m143-four-tier-priority",
+        "cangjie-m143-seven-step-loop",
+        "cangjie-m143-habit-opportunity-design",
+        "cangjie-m143-honor-lever"
+      ],
+      "blob_sha": "aee0a9f4050c39dae7963ba7adf51515f356f3f8"
+    },
+    {
+      "id": "cangjie-m143-four-tier-priority",
+      "related_skills": [
+        "cangjie-m143-seven-step-loop",
+        "cangjie-m143-blank-slate-diagnosis",
+        "cangjie-m143-rule-minimization",
+        "cangjie-m143-autonomy-handover"
+      ],
+      "blob_sha": "0f5b497826778a859aad837e1bb0315ee496f6ac"
+    },
+    {
+      "id": "cangjie-m143-habit-opportunity-design",
+      "related_skills": [
+        "cangjie-m143-honor-lever",
+        "cangjie-m143-blank-slate-diagnosis",
+        "cangjie-m143-rule-minimization",
+        "cangjie-m143-seven-step-loop"
+      ],
+      "blob_sha": "938a76eaa1f08e0decfb625469879891711f12f7"
+    },
+    {
+      "id": "cangjie-m143-honor-lever",
+      "related_skills": [
+        "cangjie-m143-habit-opportunity-design",
+        "cangjie-m143-blank-slate-diagnosis",
+        "cangjie-m143-rule-minimization",
+        "cangjie-m143-seven-step-loop"
+      ],
+      "blob_sha": "0bc0ee933caee37812b1b3268d7229d5363e3cdf"
+    },
+    {
+      "id": "cangjie-m143-rule-minimization",
+      "related_skills": [
+        "cangjie-m143-four-tier-priority",
+        "cangjie-m143-honor-lever",
+        "cangjie-m143-autonomy-handover",
+        "cangjie-m143-seven-step-loop"
+      ],
+      "blob_sha": "f4a1a7c00842650a53871c99d684100f68754a93"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
