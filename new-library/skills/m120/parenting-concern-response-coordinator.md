@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_identity_and_claim_boundary_only
 claim_status: book_context_plus_analyst_operationalization
 tags: [ikeya-yuji, child-development, neuroscience, parenting, evidence-check]
-related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-individual-development-variation, cangjie-m120-neuroscience-claim-audit]
+related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-individual-development-variation, cangjie-m120-neuroscience-claim-audit, cangjie-m112-parent-self-modification, cangjie-m128-ferrucci-parenting-coordinator, cangjie-m127-family-school-child-support]
 ---
 
 # 育儿困扰响应协调器：观察、核验、回应与复盘
