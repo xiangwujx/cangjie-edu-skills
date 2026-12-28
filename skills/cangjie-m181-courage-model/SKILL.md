@@ -3,7 +3,7 @@ name: cangjie-m181-courage-model
 description: |
   当父母需要克服面子和完美主义，公开承认自己的错误、示范不完美中的勇气，并以此建立可信赖的权威时使用。重点是父母的勇气示范和自我成长，不提供冲突后的完整修复程序；若用户需要按步骤承认、和好并解决关系裂痕，使用 M129 的4R修复Skill。英文触发：parental courage / model imperfection / admit mistakes to children / trustworthy authority.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_edition: First edition: *The Challenge of Parenthood*, Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised edition: Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836; Google Books records Duell, Sloan and Pearce for another 1958 issue. This M181 work is distinct from M180 *Children: The Challenge* (1964, by Dreikurs with Vicki Soltz); similar titles must not be merged. Chinese editions include: 花莹莹译, 生活·读书·新知三联书店/生活书店, 2017, ISBN 9787807681922, 464 pp.; 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428/440 pp. (catalog variants); 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp.; 马玉强译, 中国妇女出版社, 2023, ISBN 9787512722088, 350 pp. The direct English base of the Chinese editions is not independently confirmed.
 source_chapter: Part III “The Efficient Methods”（p.53起），关于鼓励、父母示范、承认错误与亲子关系修复的讨论。勇气复利模型为本Skill建构。
 tags: [courage, apology, modeling, humility, growth]
 related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift, cangjie-m181-task-separation-home, cangjie-m181-fear-inventory-audit, cangjie-m129-repair-over-blame]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift,
 
 ## R — 原文 (Reading)
 
-> 「向孩子承认'我错了'、接受'我不完美的父母也配爱孩子'、在众人面前不因面子推翻原则——父母的勇气示范，是孩子勇气的第一模板；成长中的父母，胜过完美的雕像。」【原文】
+> 「向孩子承认'我错了'、接受'我不完美的父母也配爱孩子'、在众人面前不因面子推翻原则——父母的勇气示范，是孩子勇气的第一模板；成长中的父母，胜过完美的雕像。」【转述·概括；未逐字核验】
 
-— 据解析文本「4.2 父母的勇气」【原文】，锚点：4.1父母成长单元、6第八步·勇气示范、7.1论点七、7.2核心短句、9.1勇气复利
+— 据解析文本「4.2 父母的勇气」【转述·概括；未逐字核验】，锚点：4.1父母成长单元、6第八步·勇气示范、7.1论点七、7.2核心短句、9.1勇气复利
 
 ---
 
