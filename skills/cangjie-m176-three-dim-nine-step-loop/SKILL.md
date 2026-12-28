@@ -6,7 +6,7 @@ source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教�
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: 综合*Thinking in Education* (2003, 2nd ed.)第二版导言pp.5—6、Ch.1、Ch.3、Ch.4、Ch.8—13。九步闭环为Skill整合。
 tags: [three-dimensions, nine-step-loop, lesson-design, self-check, inquiry]
-related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconceptions-purifier, cangjie-m176-judgment-tentative]
+related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconceptions-purifier, cangjie-m176-judgment-tentative, cangjie-m175-p4c-nine-step-loop, cangjie-m175-community-of-inquiry, cangjie-m175-thinking-teachability]
 ---
 
 # 思维教育九步整合流程：从诊断到复盘
