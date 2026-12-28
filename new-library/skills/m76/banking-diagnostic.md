@@ -2,6 +2,8 @@
 id: freire1968-banking-diagnostic
 name: 银行式教育关系诊断
 skill_type: diagnostic
+source_book: "Paulo Freire, Pedagogia do Oprimido (1968 Portuguese manuscript; later Portuguese edition used for bibliographic comparison)"
+source_chapters: "Chapter 2 — Banking education and problem-posing education (TOC-level mapping; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
