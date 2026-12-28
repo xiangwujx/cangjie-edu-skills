@@ -1,0 +1,88 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 830,
+    "end": 836,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m175-teacher-withdrawal",
+      "related_skills": [
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-response-chain",
+        "cangjie-m175-p4c-nine-step-loop",
+        "cangjie-m125-teacher-withdrawal"
+      ],
+      "blob_sha": "62525b5f2ebabbe5c46b46a9d536644d3f9687cc"
+    },
+    {
+      "id": "cangjie-m175-thinking-teachability",
+      "related_skills": [
+        "cangjie-m175-educational-novel",
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-p4c-nine-step-loop",
+        "cangjie-m175-three-nature-checkup"
+      ],
+      "blob_sha": "ee36bc5a9ab0920af77fbb23aa30d7ecf934631b"
+    },
+    {
+      "id": "cangjie-m175-three-nature-checkup",
+      "related_skills": [
+        "cangjie-m175-p4c-nine-step-loop",
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-thinking-teachability"
+      ],
+      "blob_sha": "5574928f9eba78fb5d489f4b6f06aa533b8e0c3d"
+    },
+    {
+      "id": "cangjie-m176-curiosity-graveyard-audit",
+      "related_skills": [
+        "cangjie-m176-three-dim-nine-step-loop",
+        "cangjie-m176-seven-failures-diagnosis",
+        "cangjie-m176-judgment-tentative",
+        "cangjie-m175-community-of-inquiry"
+      ],
+      "blob_sha": "eef1cec39af32993605ef0fe18e7088e53125ebb"
+    },
+    {
+      "id": "cangjie-m176-judgment-tentative",
+      "related_skills": [
+        "cangjie-m176-three-dimension-model",
+        "cangjie-m176-three-dim-nine-step-loop",
+        "cangjie-m176-curiosity-graveyard-audit",
+        "cangjie-m175-community-of-inquiry"
+      ],
+      "blob_sha": "fd5fd760faeec8c1b668d5255aa9fb266571c330"
+    },
+    {
+      "id": "cangjie-m176-philosophy-concept-toolkit",
+      "related_skills": [
+        "cangjie-m176-three-dimension-model",
+        "cangjie-m176-six-misconceptions-purifier",
+        "cangjie-m176-three-dim-nine-step-loop",
+        "cangjie-m175-educational-novel",
+        "cangjie-m175-community-of-inquiry"
+      ],
+      "blob_sha": "8133b66391001f707430987dc019d7da29a6c94f"
+    },
+    {
+      "id": "cangjie-m176-seven-failures-diagnosis",
+      "related_skills": [
+        "cangjie-m176-three-dimension-model",
+        "cangjie-m176-six-misconceptions-purifier",
+        "cangjie-m176-three-dim-nine-step-loop"
+      ],
+      "blob_sha": "ac07632c0b9a8af58ee4cf2db1495a444aaf6004"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
