@@ -5,7 +5,7 @@ description: |
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
 source_chapter: 四.2核心概念精释◆无输家冲突解决；一.2立论四；二.4现实价值案例；六 第六至八步；三 第七/八环
 tags: [no-lose, win-win, conflict-resolution, collaboration, method-iii]
-related_skills: [cangjie-m112-values-vs-needs, cangjie-m112-behavior-window, cangjie-m112-i-message]
+related_skills: [cangjie-m112-values-vs-needs, cangjie-m112-behavior-window, cangjie-m112-i-message, cangjie-m112-shifting-gears]
 ---
 
 # 无输家六步：把冲突从权力战场改为联合解题室
