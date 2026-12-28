@@ -3,7 +3,8 @@ name: cangjie-m96-end-narrative-triage
 description: |
   当你读到"大学无用论""人文已死论""某某行业/教育终结了"这类终结叙事，想快速判断它诊断的是哪种终结、怀念的是谁的过去、方案由谁执行时使用。语言信号：「大学没用了」「人文已死」「某某终结了」「这行完了」。适用于阅读公共论战、写评论、辨析改革主张；不适用于需要直接行动或纯情绪安慰的场合。英文触发：end-of-college narrative / humanities dead / decline narrative / "the end of" critique / triage.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_chapter: 第八节「实操方法论·给普通读者的思维升级」；第七节「时代边界·三种终结叙事」；第七节「具名对手」表；第十二节总括
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
+source_chapter: 第八节「实操方法论·给普通读者的思维升级」；第七节「时代边界·三种终结叙事」；第七节「具名对手」表；第十二节总括（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
 tags: [critical-reading, decline-narrative, debate, triage, higher-education]
 related_skills: [cangjie-m96-golden-age-audit, cangjie-m96-triple-expulsion-diagnosis, cangjie-m96-inverted-pyramid-audit, cangjie-m96-great-conversation]
 ---
