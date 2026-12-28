@@ -2,8 +2,9 @@
 name: cangjie-m185-regulation-ecology-map
 description: |
   当一个人"很努力却没效果"、团队协作低效，或你要判断该自己扛还是借他人之力时使用。语言信号：「他很努力但没效果」「要不要找人帮忙」「为什么协作没效率」「该不该请导师/同伴」。适用于学习失败诊断、调节资源盘点、协作脚手架设计、求助决策；不适用于独立性要求极高的场景（如保密岗位），也不把共调节当成推卸责任。英文触发：co-regulation / shared regulation / regulation ecology / help-seeking / scaffolding.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: 第5章「自我、共与社会共享调节」（第65—84页，哈德温、耶尔韦莱、米勒）；第三节框架二「社会转向框架」；第四节五诀·察；第七节模型「调节生态图」；第五节论点二「调节是社会的」
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: 第5章“Self-Regulated, Co-Regulated, and Socially Shared Regulation of Learning”（pp.65–84，Hadwin、Järvelä、Miller），关于自我调节、共调节与社会共享调节的层级关系。调节生态图为本Skill建构。
 tags: [co-regulation, shared-regulation, ecology, help-seeking, diagnosis]
 related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-calibration-check, cangjie-m185-handbook-five-steps, cangjie-m185-measurement-scaling]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-calibration-ch
 
 ## I — 方法论骨架 (Interpretation)
 
-社会转向框架把调节从个体私事改写为人际现象：自我调节、共调节、社会共享调节构成三层级——自我（我调我）、共调节（你调我／我借你的调节）、社会共享调节（我们共同调我们的）。核心动作是**分析单位升维**：从个体心智升到人际系统，从"谁在调节"到"调节如何在主体间流转"。
+第5章区分自我调节、共调节与社会共享调节：个体独立调节、他人支持下的调节、群体共同调节。三者是可交互的调节形式，不宜视为严格单向升级的固定等级。核心动作是**分析单位升维**：从个体心智升到人际系统，从"谁在调节"到"调节如何在主体间流转"。
 
 它对抗的是"孤胆调节者"神话——把调节当成个人修行，失败就归咎于自制力不足。手册的判断正相反：会借力的调节者比孤胆调节者走得更远；高手不是什么都自己管，而是知道谁来管哪一段。调节可以"借"（求助）、可以"分"（分工监控）、可以"合"（共同计划）。
 
@@ -103,7 +104,7 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-calibration-ch
 ### 作者的盲点 / 时代局限
 
 - 三概念（自我／共／共享）边界操作化至今未稳，Moreno 等 2016 综述批评其"清晰性不足"。
-- 2011 版未及"人机共调节"——AI 导师作为第四元成为 2020 年代新前沿。
+- 2011年版未讨论生成式AI情境下的人机共调节；将AI视为可能的支持资源是后续研究议题，不应称为原著已提出的第四种调节层级。
 
 ### 容易混淆的邻近方法论
 
@@ -120,6 +121,13 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-calibration-ch
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5章第65—84页、第三节框架二、第四节「察」、第七节调节生态图、第五节论点二、纠偏二多处佐证）／V2 ✓（可外推到团队诊断、求助决策、能力画像等书中未明说场景）／V3 ✓（"会借力的调节者走得更远""努力无果先查社会分布"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
