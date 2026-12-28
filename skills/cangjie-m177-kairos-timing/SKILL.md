@@ -2,8 +2,9 @@
 name: cangjie-m177-kairos-timing
 description: |
   当你要判断"什么时候该说、什么时候该做、什么时候该沉默"，或复盘一个被抓住/错过的教育时机时使用。语言信号：「现在说还是等一下」「错过那个机会了」「时机不对」「什么时候介入最好」。适用于课堂介入、批评与表扬时机、亲子沟通、组织谈话；不适用于内容本身已错但需要判断对错的场景。英文触发：kairos / pedagogical moment / timing / right moment to act.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 时机与思想性章（F5，章题转述·推断）；第5节五步流程第三步·时机扫描；第6节核心论点5；第8节认知迁移表
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: “The Pedagogical Moment”章节主题，讨论教育行动的时机与情境。Kairos是本Skill借用的古典概念参照，除非英文原文定位到该词，不作为作者术语。
 tags: [kairos, timing, presence, thoughtfulness, intervention]
 related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-questions, cangjie-m177-dialogue-circle]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-anecdote-writing, c
 
 ## I — 方法论骨架 (Interpretation)
 
-Kairos 是古希腊语中的"恰当的时刻"，与按课表推进的 clock time 根本不同。范梅南借它指出：教育的机遇如 kairos——过时不候。同一个动作，早一秒是打断，晚一秒是错过；机智的核心不只是"做什么"，更是"什么时候做"。思想性（thoughtfulness）就是对时机与情境的高度在场与敏感，与"无思想性的程序执行"相对。
+Kairos在古典语境中指恰当时机；本Skill用它对照教育时机与钟表时间。除非能在英文原著定位到该词，不将“Kairos”归为van Manen原文术语。同一个动作，早一秒是打断，晚一秒是错过；机智的核心不只是"做什么"，更是"什么时候做"。本Skill将thoughtfulness概括为对情境、儿童和行动后果的敏感反思；不将其简化为单纯的时间敏感性。
 
 "时机扫描"是五步机智训练法的第三步：那个时刻可曾有过别的时机——早一秒、晚一秒、课后？它把时间维度引入复盘，对抗"只评内容不评时机"的盲区。它同时也是一种克制伦理：最好的介入有时是等待，是给孩子自己处理的空间。解析文本坦承 kairos 与制度课表存在"结构性张力"——课表按钟点走，教育时机按意义走。
 
@@ -119,6 +120,12 @@ Kairos 是古希腊语中的"恰当的时刻"，与按课表推进的 clock time
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（F5时机与思想性、金句④⑤、第5节第三步、第8节表多处佐证）／V2 ✓（可外推到批评/表扬时机、坏消息告知、谈判等书中未明说场景）／V3 ✓（"早一秒是打断、晚一秒是错过""等待也是行动"为反直觉判断）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
