@@ -70,7 +70,8 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 
 - 与 `cangjie-m168-continuous-observation-diary` 的区别：深描产生"研究"一环的原料，本 skill 负责把原料与理论、结论组织成论证。
 - 与 `cangjie-m168-developmental-sequence-mapping` 的区别：程序图是对数据的排序，本 skill 是数据、理论、结论三者的论证组织。
-- 与 `cangjie-m168-environment-enrichment` 的区别：环境说是一项具体理论主张，本 skill 是处理任何理论主张的写作结构。\n- 跨书路由：若材料与理论需要组织成“理论参照—经验材料—解释结论”的研究论证，使用本Skill；若关键问题是观念是否清楚、证据能支持多大确信、结论应如何降级或更新，转M186知识改进闭环。结构完整不等于证据充分。
+- 与 `cangjie-m168-environment-enrichment` 的区别：环境说是一项具体理论主张，本 skill 是处理任何理论主张的写作结构。
+- 跨书路由：若材料与理论需要组织成“理论参照—经验材料—解释结论”的研究论证，使用本Skill；若关键问题是观念是否清楚、证据能支持多大确信、结论应如何降级或更新，转M186知识改进闭环。结构完整不等于证据充分。
 
 ---
 
@@ -124,7 +125,8 @@ related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-develop
 - composes-with: `cangjie-m168-continuous-observation-diary`（提供"研究"环节原料）
 - composes-with: `cangjie-m168-developmental-sequence-mapping`（提供对勘所需程序图）
 - composes-with: `cangjie-m168-intervention-revalidation-loop`（把结论转为可验证干预）
-- contrasts-with: `cangjie-m168-environment-enrichment`（后者是一项被对勘的具体理论内容）\n- composes-with: `cangjie-m186-inquiry-improvement-loop`（论证结构完成后校准证据强度与确信程度）
+- contrasts-with: `cangjie-m168-environment-enrichment`（后者是一项被对勘的具体理论内容）
+- composes-with: `cangjie-m186-inquiry-improvement-loop`（论证结构完成后校准证据强度与确信程度）
 
 ## 审计信息
 
