@@ -3,7 +3,8 @@ name: cangjie-m66-critical-possibility-gate
 description: |
   当你写完一条批判却停在"然后呢"，或列出愿景却没人能落地，想给每个"还能怎样"加一道可执行闸门时使用。语言信号：「批判完了然后呢」「光有愿景不落地」「第一步是什么」「这个方案成本谁担」。适用于方案评审、政策评议、教研发言、个人改变的起步；不适用于纯批判性文本解读或不需要行动的建议。英文触发：critique must lead to action / first step / possibility with cost / from vision to plan.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第三节·迁移边界三·可能语言须有成本核算；第四节·动作五写可能句；第五节·可能语言须有第一步；第七节·可能空转
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
+source_chapter: 第三节·迁移边界三·可能语言须有成本核算；第四节·动作五写可能句；第五节·可能语言须有第一步；第七节·可能空转（解析文件内部锚点，非原著正式章节）
 tags: [action, first-step, cost-accounting, possibility, decision]
 related_skills: [cangjie-m66-two-languages, cangjie-m66-transformative-intellectual, cangjie-m66-language-audit]
 ---
