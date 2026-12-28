@@ -3,7 +3,8 @@ name: cangjie-m79-care-critique-audit
 description: |
   当你遇到一个"关怀教育/关怀话语"方案，想检查它的盲区、权力结构与认识论漏洞时使用。语言信号：「这个关怀方案靠谱吗」「关怀是不是女性负担」「谁在做关怀劳动」「客观知识还要不要」。适用于德育方案评估、组织关怀政策审视、关怀理论研究与自我纠偏；不适用于只需快速执行已验证方案的场合。英文触发：critique of care / politics of care / gender critique / epistemology of care / four critiques.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: #7理性批判反思「〔批判〕具名对手（四人）」；#8认知迁移体系「实操方法论⑤批判使用」；#4关键核心概念（完成性边界）
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: #7理性批判反思「〔批判〕具名对手（四人）」；#8认知迁移体系「实操方法论⑤批判使用」；#4关键核心概念（完成性边界）（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [critique, politics-of-care, gender, epistemology, audit]
 related_skills: [cangjie-m79-care-education-four, cangjie-m79-relation-first-lens, cangjie-m79-care-completion-check]
 ---
