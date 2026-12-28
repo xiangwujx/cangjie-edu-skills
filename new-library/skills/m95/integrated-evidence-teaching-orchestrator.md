@@ -1,9 +1,11 @@
 ---
 name: how-people-learn-integrated-evidence-teaching-orchestrator
 source_book: National Research Council, How People Learn: Expanded Edition (2000)
+source_chapters: "Chapters 1–11 (cross-chapter synthesis; not a committee-named model)"
 source_basis: Cross-chapter synthesis of chapters 1-11
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 author_model: false
 ---
@@ -63,3 +65,8 @@ author_model: false
 
 ## 验收
 跨章节综合的每个环节均可回指2000年扩展版相关章节；已明确标记为本库综合而非作者原模型；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将协调器明确标记为本库跨章节综合，不归为NRC委员会原模型。
+- [ ] 根据具体问题调用相关专项Skill，不要求每节课执行固定九步/十一步闭环。
+- [ ] 每轮改进都以学生理解证据和教学目标为依据。
