@@ -3,7 +3,8 @@ name: cangjie-m81-instruction-leads-development
 description: |
   当你在纠结"要不要等孩子/学生成熟了再教""教学该追随发展还是拉动发展"时使用。语言信号：「是不是还太小」「等大一点自然就会」「早点教会不会揠苗助长」。适用于课程时序安排、早期教育决策、技能培训起点选择；不适用于已确认存在成熟上限或安全禁忌的任务。英文触发：instruction leads development / readiness / maturism / teach ahead of development.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 2.2「核心立论的完整表述」第3条；3.1「教学先行模型」；5.1「四个底层框架及其结论」；6.1「费曼式7条」第2条；6.3 金句6；2.3「四维价值」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
+source_chapter: 2.2「核心立论的完整表述」第3条；3.1「教学先行模型」；5.1「四个底层框架及其结论」；6.1「费曼式7条」第2条；6.3 金句6；2.3「四维价值」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
 tags: [instruction, development, timing, teaching, decision]
 related_skills: [cangjie-m81-stimulus-history-diagnosis, cangjie-m81-teachability-design, cangjie-m81-use-before-manual-reading, cangjie-m81-version-boundary-citation]
 ---
