@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapters: 2 and 6
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Hebb指出，视觉模式识别在初期可能依赖局部线索，随着经验�
 
 ## 验收
 1949年第2、6章原文支持经验塑造知觉组织及迁移的主题；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分初始识别表现、经验形成的知觉组织和跨情境迁移。
+- [ ] 通过变化视角、背景或任务检验是否真正泛化。
+- [ ] 不从早期视觉案例推出所有能力都存在统一关键期。
