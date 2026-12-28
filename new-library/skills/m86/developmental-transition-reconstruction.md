@@ -2,7 +2,7 @@
 name: kohlberg-developmental-transition-reconstruction
 source_book: Lawrence Kohlberg and Ann Higgins, The Psychology of Moral Development (1984)
 source_chapters: [6]
-claim_status: author_summary_plus_operational_extension
+claim_status: [textual_synthesis, operationalization]
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
@@ -47,3 +47,8 @@ source_coverage: bibliographic_and_partial_preview
 
 ## 职责交接
 阶段序列的总体有效性交给moral-stage-sequence-validity；跨文化样本交给cross-cultural-stage-validation。
+
+### quality_checks
+- [ ] 先排除测量版本、评分者、访谈议题和样本变化造成的表面阶段波动。
+- [ ] 将“倒退”作为待检验解释，区分过渡状态、substage/moral type B重释与真实结构变化。
+- [ ] 对仅由章节概述支持的主张标注证据限制，不扩写成已核验的完整理论。
