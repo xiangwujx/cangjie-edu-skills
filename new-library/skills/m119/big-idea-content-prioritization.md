@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_text_claim_check_and_internal_logic
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wiggins, mctighe, understanding-by-design, backward-design, curriculum-design]
-related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-essential-question-design, cangjie-m119-understanding-as-transfer]
+related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-essential-question-design, cangjie-m119-understanding-as-transfer, cangjie-m130-concept-map-curriculum-planning]
 ---
 
 # 大概念与内容优先级：用三层嵌套圈筛选课程内容
