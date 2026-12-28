@@ -6,7 +6,7 @@ source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis 
 source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第二至五章「四类基础」（哲学/历史/心理/社会）；第三节 M1「四基础」模型与操作化；表2-1 论2—论5；表3-2 课程标准审读
 tags: [four-foundations, inquiry, blind-spots, whose-knowledge, audit]
-related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment, cangjie-m69-institution-spectrum-lens, cangjie-m75-integration-principle, cangjie-m133-five-step-legitimacy-loop, cangjie-m134-reform-root-audit]
+related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment, cangjie-m69-institution-spectrum-lens, cangjie-m75-integration-principle, cangjie-m133-five-step-legitimacy-loop, cangjie-m134-reform-root-audit, cangjie-m116-critical-inquiry-model, cangjie-m165-curriculum-genealogy]
 ---
 
 # 四基础追问：用四维理由照亮方案盲区
@@ -70,6 +70,7 @@ related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-eleme
 
 - 与 `cangjie-m151-definition-spectrum` 的区别：谱系先定"谈什么对象"，四基础追问"对象的理由"。
 - 与 `cangjie-m151-design-six-elements` 的区别：四基础查"为什么"，六要素查"怎么组织"；一个问理由，一个问结构。
+- 跨书路由：若要从价值、历史、心理和社会四类基础审读方案，使用本Skill；若核心问题转向课程知识的权力、意识形态与不平等机制，转M116批判探究；若要追踪课程常识进入制度文件的历史节点，转M165课程史谱系。四基础审读不替代权力机制分析或史料追踪。
 
 ---
 
@@ -119,6 +120,7 @@ related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-eleme
 - composes-with: `cangjie-m151-definition-spectrum`（先定对象再追问理由）
 - composes-with: `cangjie-m151-design-six-elements`（理由审完再审组织）
 - audited-by: `cangjie-m151-assessment-alignment`（把四维修补转成决策规则）
+- routes-to: `cangjie-m116-critical-inquiry-model`（课程权力与不平等分析）、`cangjie-m165-curriculum-genealogy`（制度化历史证据）
 
 ## 审计信息
 
