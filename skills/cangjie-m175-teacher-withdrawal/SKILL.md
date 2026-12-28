@@ -1,12 +1,12 @@
 ---
 name: cangjie-m175-teacher-withdrawal
 description: |
-  当教师或主持人容易垄断答案，或相反地放任讨论失去方向，需要调整介入节奏时使用。语言信号：「我一讲学生就不说了」「什么时候该追问」「什么时候该等待」「怎样做探究促进者」。适用于教师、主持人和家长；“退位”指去中心化，不是缺席或放弃责任。英文触发：teacher as facilitator / teacher decentering / facilitation / wait and intervene.
+  当哲学探究或对话活动中，教师需要从答案垄断者转为促进者，依据讨论状态在示范、追问、澄清、等待和必要保护之间调整介入节奏时使用。重点是探究共同体中的话语权去中心化；若任务是蒙台梭利环境准备后的成人退隐和儿童自主操作，使用 M125。英文触发：P4C teacher facilitation / inquiry dialogue / teacher decentering / wait and intervene.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part II关于课程、教学方法和有助于儿童探究的教师行为。教师去中心化是Skill概括。
 tags: [teacher-withdrawal, facilitation, silence, timing, questioning]
-related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain, cangjie-m175-p4c-nine-step-loop]
+related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain, cangjie-m175-p4c-nine-step-loop, cangjie-m125-teacher-withdrawal]
 ---
 
 # 教师去中心化：探究促进者的介入节奏
@@ -50,24 +50,21 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain,
 ## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
-1. 教师连续给答案，学生不再提出自己的想法。
-2. 讨论跑题或陷入僵局，不确定何时追问、澄清或等待。
-3. 主持人想让参与者承担更多探究责任。
-4. 家长想减少直接评判，邀请孩子说明理由。
-5. 需要判断教师的介入是在促进思考还是替代思考。
 
-### 语言信号
-- 「我一讲学生就不说了」
-- 「什么时候该追问」
-- 「什么时候该等待」
-- 「怎样做探究促进者」
-- 英文：teacher as facilitator / teacher decentering / facilitation
+1. 探究讨论中教师一讲就占据话语中心，学生不再提出问题或回应彼此。
+2. 讨论失去方向，需要在追问、澄清、反例、等待和保护参与者之间调节。
+3. 你希望教师去中心化，但不把沉默或缺席误当成学生自主。
 
-### 与相邻Skill的区分
-- 与response-chain：回应链关注参与者之间如何接续观点，教师促进者关注教师如何支持和调节讨论。
-- 与community-of-inquiry：共同体是集体结构，教师促进者是其中的专业角色。
+### 语言信号（出现这些就应激活）
 
----
+- 「P4C讨论中教师什么时候追问或等待」
+- 「怎样从讲授者变成探究促进者」
+- 「如何维护讨论方向而不垄断答案」
+- 英文：P4C teacher facilitation / inquiry dialogue / teacher decentering / wait and intervene
+
+### 与相邻 skill 的区分
+
+- 与M125不同：M175处理探究共同体中的对话和教师话语权；M125处理蒙台梭利准备环境中的成人退隐和儿童自主操作。
 
 ## E — 可执行步骤 (Execution)
 
