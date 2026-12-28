@@ -949,12 +949,12 @@
     },
     {
       "path": "skills/cangjie-m100-four-layer-definition/SKILL.md",
-      "sha": "ab6f9712943c2959d38f84eb578a80ffe3c56fe8",
+      "sha": "41b439b58fca35a3fee86d12b94ed0722da9db53",
       "parsed": {
         "path": "skills/cangjie-m100-four-layer-definition/SKILL.md",
-        "sha": "ab6f9712943c2959d38f84eb578a80ffe3c56fe8",
+        "sha": "41b439b58fca35a3fee86d12b94ed0722da9db53",
         "name": "cangjie-m100-four-layer-definition",
-        "description": "当讨论教育技术时大家只盯着设备/硬件、把\"技术\"等同于 gadgets，你想重新界定讨论对象、避免以偏概全时使用。语言信号：「技术不就是设备吗」「我们该买什么硬件」「讨论设备就够了」「技术到底指什么」。适用于产品评估、教育信息化规划、政策分析、写技术评论前的对象界定；不适用于具体硬件参数选型。英文触发：four layers of educational technology / technology as artifact knowledge activity system / more than devices / redefine edtech.",
+        "description": "当讨论教育技术时大家只盯着设备/硬件、把\"技术\"等同于 gadgets，你想重新界定讨论对象、避免以偏概全时使用。语言信号：「技术不就是设备吗」「我们该买什么硬件」「讨论设备就够了」「技术到底指什么」。适用于产品评估、教育信息化规划、政策分析、写技术评论前的对象界定；不适用于具体硬件参数选型。英文触发：artefacts devices activities practices context / more than devices / educational technology context.",
         "related_skills": [
           "cangjie-m100-three-question-audit",
           "cangjie-m100-hundred-year-analogy",
@@ -962,13 +962,8 @@
           "cangjie-m100-second-level-divide",
           "cangjie-m157-debugging-culture"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m100-three-question-audit"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 讨论教育技术时大家只谈设备，你想扩大讨论视野。\n2. 做教育信息化规划，想避免\"采购即改革\"的误区。\n3. 评估一个方案，想判断它究竟改变了哪一层。\n4. 写技术评论前，想先界定\"技术\"指什么。\n5. 判断为何\"买了设备却没效果\"——问题可能在活动/系统层。\n\n### 语言信号（出现这些就应激活）\n\n- 「技术不就是设备吗 / 该买什么硬件」\n- 「讨论设备就够了 / 技术到底指什么」\n- 「四分定义 / 器物知识活动系统」\n- 英文：four layers of edtech / more than devices / technology as artifact knowledge activity system\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m100-three-question-audit` 的区别：四分定义界定\"技术是什么/动哪层\"，三问解剖\"谁得利谁埋单\"。\n- 与 `cangjie-m100-institutional-assumption-audit` 的区别：四分定位层次，制度假设审计查落空机制。\n\n---",
+        "relations": [],
+        "trigger": "1. 讨论教育技术时大家只谈设备，你想扩大讨论视野。\n2. 做教育信息化规划，想避免\"采购即改革\"的误区。\n3. 评估一个方案，想判断它如何改变器物、实践与情境。\n4. 写技术评论前，想先界定\"技术\"指什么。\n5. 判断为何\"买了设备却没效果\"——问题可能出在实际活动或情境条件。\n\n### 语言信号（出现这些就应激活）\n\n- 「技术不就是设备吗 / 该买什么硬件」\n- 「讨论设备就够了 / 技术到底指什么」\n- 「器物、活动与情境 / 技术不止是设备」\n- 英文：artefacts devices activities practices context / more than devices / educational technology context\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m100-three-question-audit` 的区别：本Skill界定技术分析对象，三问审查利益结构。\n- 与 `cangjie-m100-institutional-assumption-audit` 的区别：本Skill分析器物、实践与情境，制度假设审计进一步检查技术承诺依赖的条件。",
         "source_book": "《教育与技术：关键议题与争论》 尼尔·塞尔温",
         "tags": [
           "definition",
@@ -22962,10 +22957,10 @@
     },
     {
       "path": "skills/cangjie-m59-guided-fading/SKILL.md",
-      "sha": "92e109b2575faf908be0a77a18b1e439564604a4",
+      "sha": "c392bc4ac324f572b81277630a0b072212797bec",
       "parsed": {
         "path": "skills/cangjie-m59-guided-fading/SKILL.md",
-        "sha": "92e109b2575faf908be0a77a18b1e439564604a4",
+        "sha": "c392bc4ac324f572b81277630a0b072212797bec",
         "name": "cangjie-m59-guided-fading",
         "description": "当你安排练习与上手指导、想避免\"无指导练习把错误练熟\"或\"扶太多替代了任务\"时使用。语言信号：「练习怎么安排」「要不要一直扶着」「反馈只有对错」「什么时候放手」。适用于带新人、教练辅导、课堂练习设计、在线分支练习；不适用于学习者已完全掌握无需指导的环节，也不适用于只需一次性告知结果的场景。英文触发：guided practice / scaffolding fading / feedback / gradually release / coaching.\n边界：聚焦首要教学原理中示范后的引导练习、反馈和逐步撤除；若要按学习者诊断结果标定一般支架强度与撤除梯度，使用M60。",
         "related_skills": [
@@ -22974,13 +22969,8 @@
           "cangjie-m59-integration-transfer",
           "cangjie-m59-five-question-audit"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m59-demonstration"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 设计课堂练习，担心变成\"刷题\"。\n2. 带新人/徒弟，纠结\"扶多少、什么时候放手\"。\n3. 学生练了很多遍仍在重复同一个错误。\n4. 设计在线分支练习与即时反馈提示。\n5. 教练辅导中想让被辅导者逐步独立。\n\n### 语言信号（出现这些就应激活）\n\n- 「练习怎么安排 / 要不要一直扶着」\n- 「什么时候放手 / 扶多了还是扶少了」\n- 「反馈只有对错 / 反复错同一个地方」\n- 英文：guided practice / scaffolding fading / feedback / gradually release\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m59-demonstration` 的区别：示范解决\"看见怎么做\"，本 skill 解决\"做时扶多少、何时撤\"。\n- 与 `cangjie-m59-integration-transfer` 的区别：应用是在指导下做题，整合是去掉指导后在真实场景用。\n\n---",
+        "relations": [],
+        "trigger": "1. 设计课堂练习，担心变成\"刷题\"。\n2. 带新人/徒弟，纠结\"扶多少、什么时候放手\"。\n3. 学生练了很多遍仍在重复同一个错误。\n4. 设计在线分支练习与即时反馈提示。\n5. 教练辅导中想让被辅导者逐步独立。\n\n### 语言信号（出现这些就应激活）\n\n- 「练习怎么安排 / 要不要一直扶着」\n- 「什么时候放手 / 扶多了还是扶少了」\n- 「反馈只有对错 / 反复错同一个地方」\n- 英文：guided practice / scaffolding fading / feedback / gradually release\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m59-demonstration` 的区别：示范解决\"看见怎么做\"，本 skill 解决\"做时扶多少、何时撤\"。\n- 与 `cangjie-m59-integration-transfer` 的区别：应用是在指导下做题，整合是去掉指导后在真实场景用。",
         "source_book": "《首要教学原理》 M. 戴维·梅里尔",
         "tags": [
           "guided-practice",
@@ -25116,10 +25106,10 @@
     },
     {
       "path": "skills/cangjie-m68-border-crossing-pedagogy/SKILL.md",
-      "sha": "2a8fc8a074da79a090c916547c1ed630e3a23a0b",
+      "sha": "f3484e31dd43517be35b3ca9025dac12227d163d",
       "parsed": {
         "path": "skills/cangjie-m68-border-crossing-pedagogy/SKILL.md",
-        "sha": "2a8fc8a074da79a090c916547c1ed630e3a23a0b",
+        "sha": "f3484e31dd43517be35b3ca9025dac12227d163d",
         "name": "cangjie-m68-border-crossing-pedagogy",
         "description": "当你的课堂/培训面对文化、城乡、民族或经验差异，想让学习者从自己的经验出发进入并改写\"主流知识\"，而不是被主流知识抹平或被简单同化时使用。语言信号：「学生经验和教材接不上」「怎么处理文化差异」「是不是在强加主流视角」「让他进入又改写」。适用于多元文化课堂、通识教育、城乡/民族差异教学、跨文化培训；不适用于没有差异张力的同质保真教学，也不把\"边界\"当作放弃系统知识的借口。英文触发：border pedagogy / cultural difference / crossing borders / decentering canon / multicultural education.",
         "related_skills": [
@@ -25127,13 +25117,8 @@
           "cangjie-m68-educated-hope",
           "cangjie-m68-transformative-intellectual"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-knowledge-politics-audit"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 课堂/培训里学生经验与教材接不上，想搭建通道。\n2. 面对城乡、民族、移民等文化差异，想不抹平也不同化。\n3. 设计通识或多元文化课程，想\"去中心化经典\"。\n4. 培训中想让学员带本地经验进入政策/主流文本。\n5. 反思课堂是否隐含某一文化的立场。\n\n### 语言信号（出现这些就应激活）\n\n- 「学生经验和教材接不上 / 文化差异怎么处理」\n- 「是不是在强加主流视角 / 去中心化经典」\n- 「让他进入又改写 / 被同化」\n- 英文：border pedagogy / crossing borders / cultural difference / decentering canon\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-knowledge-politics-audit` 的区别：后者审计知识选择，本 skill 提供\"进入—改写\"的教学程序。\n- 与 `cangjie-m68-educated-hope` 的区别：本 skill 处理文化差异的操作，希望模型提供穿越边界所需的动力与联盟。\n\n---",
+        "relations": [],
+        "trigger": "1. 课堂/培训里学生经验与教材接不上，想搭建通道。\n2. 面对城乡、民族、移民等文化差异，想不抹平也不同化。\n3. 设计通识或多元文化课程，想\"去中心化经典\"。\n4. 培训中想让学员带本地经验进入政策/主流文本。\n5. 反思课堂是否隐含某一文化的立场。\n\n### 语言信号（出现这些就应激活）\n\n- 「学生经验和教材接不上 / 文化差异怎么处理」\n- 「是不是在强加主流视角 / 去中心化经典」\n- 「让他进入又改写 / 被同化」\n- 英文：border pedagogy / crossing borders / cultural difference / decentering canon\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-knowledge-politics-audit` 的区别：后者审计知识选择，本 skill 提供\"进入—改写\"的教学程序。\n- 与 `cangjie-m68-educated-hope` 的区别：本 skill 处理文化差异的操作，希望模型提供穿越边界所需的动力与联盟。",
         "source_book": "《批判教育学》 亨利·吉鲁",
         "tags": [
           "border-pedagogy",
@@ -25148,10 +25133,10 @@
     },
     {
       "path": "skills/cangjie-m68-educated-hope/SKILL.md",
-      "sha": "d9db614406ba6997476920545777b7c552dacb39",
+      "sha": "a0f16761e20266f25ef8ebdc95368139423fc47c",
       "parsed": {
         "path": "skills/cangjie-m68-educated-hope/SKILL.md",
-        "sha": "d9db614406ba6997476920545777b7c552dacb39",
+        "sha": "a0f16761e20266f25ef8ebdc95368139423fc47c",
         "name": "cangjie-m68-educated-hope",
         "description": "当你做完了批判与诊断，却陷入\"看透了一切但什么都做不了\"的犬儒，或需要在改革、社区行动、教师互助中维持有依据的行动意愿时使用。语言信号：「批判完又怎样」「看透了但没用」「是不是太理想主义」「怎么不陷入犬儒」。适用于教育改革、社区行动、团队互助、批判之后的建设；不适用于用\"希望\"掩盖资源与制度困境，也不适用于盲目乐观的鸡汤场合。英文触发：educated hope / critical hope / anti-cynicism / Bloch / possibility.",
         "related_skills": [
@@ -25159,13 +25144,8 @@
           "cangjie-m68-border-crossing-pedagogy",
           "cangjie-m68-ideological-critique"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-transformative-intellectual"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 做完批判/诊断后，团队陷入无力与犬儒。\n2. 推进改革或社区行动，需要维持有依据的行动意愿。\n3. 想避免\"看透一切但什么都不做\"的状态。\n4. 需要在\"批判现实\"与\"提出替代\"之间保持平衡。\n5. 面对\"是不是太理想主义\"的质疑，想给出有依据的回应。\n\n### 语言信号（出现这些就应激活）\n\n- 「批判完又怎样 / 看透了但没用」\n- 「是不是太理想主义 / 怎么不犬儒」\n- 「希望 / 可能性 / 行动理由」\n- 英文：educated hope / critical hope / anti-cynicism / possibility / praxis\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-transformative-intellectual` 的区别：后者定义\"谁是行动者\"，本 skill 提供\"为何持续行动\"的动力。\n- 与 `cangjie-m68-ideological-critique` 的区别：后者是解构工具，本 skill 是解构之后的建设与动员。\n\n---",
+        "relations": [],
+        "trigger": "1. 做完批判/诊断后，团队陷入无力与犬儒。\n2. 推进改革或社区行动，需要维持有依据的行动意愿。\n3. 想避免\"看透一切但什么都不做\"的状态。\n4. 需要在\"批判现实\"与\"提出替代\"之间保持平衡。\n5. 面对\"是不是太理想主义\"的质疑，想给出有依据的回应。\n\n### 语言信号（出现这些就应激活）\n\n- 「批判完又怎样 / 看透了但没用」\n- 「是不是太理想主义 / 怎么不犬儒」\n- 「希望 / 可能性 / 行动理由」\n- 英文：educated hope / critical hope / anti-cynicism / possibility / praxis\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-transformative-intellectual` 的区别：后者定义\"谁是行动者\"，本 skill 提供\"为何持续行动\"的动力。\n- 与 `cangjie-m68-ideological-critique` 的区别：后者是解构工具，本 skill 是解构之后的建设与动员。",
         "source_book": "《批判教育学》 亨利·吉鲁",
         "tags": [
           "educated-hope",
@@ -25180,10 +25160,10 @@
     },
     {
       "path": "skills/cangjie-m68-hidden-curriculum-lens/SKILL.md",
-      "sha": "156e3a0fa5f327ac510fdb6ce4668e50bcfa6d37",
+      "sha": "801a6ecbede9baa1a79a6ee59c7bd50b76e9f26b",
       "parsed": {
         "path": "skills/cangjie-m68-hidden-curriculum-lens/SKILL.md",
-        "sha": "156e3a0fa5f327ac510fdb6ce4668e50bcfa6d37",
+        "sha": "801a6ecbede9baa1a79a6ee59c7bd50b76e9f26b",
         "name": "cangjie-m68-hidden-curriculum-lens",
         "description": "当你要从批判教育学角度分析学校日常中的隐性课程如何产生规训、身份塑造和权力效果，并区分制度性后果与有意操控时使用。重点是解释隐性课程的权力机制，并联系抵抗与知识政治；不负责课堂生活的现象学记录，也不替代对具体惯例的证据编码。英文触发：Giroux critical pedagogy / hidden curriculum / institutional discipline / power and resistance.",
         "related_skills": [
@@ -25194,17 +25174,8 @@
           "cangjie-m156-hidden-curriculum-awareness",
           "cangjie-m165-hidden-curriculum-decode"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-knowledge-politics-audit"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-resistance-reading"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 你需要解释学校日常安排如何在非明文要求下塑造服从、竞争、身份和权力关系。\n2. 你要区分隐性影响是制度运行的非预期后果，还是有证据支持的有意控制。\n3. 你希望把隐性课程分析与教师专业自主、知识政治和学生抵抗联系起来。\n4. 你需要对学校或组织中的规训机制作批判性解释，而不止记录日常现象。\n\n### 语言信号（出现这些就应激活）\n\n- 「日常安排怎样塑造服从、竞争和身份」\n- 「隐性课程是制度后果还是有意操控」\n- 「规训如何形成，抵抗空间在哪里」\n- 英文：Giroux critical pedagogy / hidden curriculum / institutional discipline / power and resistance\n\n### 与相邻 skill 的区分\n\n- 与M66不同：本Skill分析规训、身份和权力机制；M66从教师专业身份出发，把隐性规则转化为公开审议的教育选择。\n- 与M156不同：本Skill作批判教育学解释；M156依据Jackson的课堂经验描述学生在学校中的实际感受和日常处境。\n- 与M165不同：本Skill解释权力机制；M165对具体惯例作证据化观察和替代解释检验。",
+        "relations": [],
+        "trigger": "1. 你需要解释学校日常安排如何在非明文要求下塑造服从、竞争、身份和权力关系。\n2. 你要区分隐性影响是制度运行的非预期后果，还是有证据支持的有意控制。\n3. 你希望把隐性课程分析与教师专业自主、知识政治和学生抵抗联系起来。\n4. 你需要对学校或组织中的规训机制作批判性解释，而不止记录日常现象。\n\n### 语言信号（出现这些就应激活）\n\n- 「日常安排怎样塑造服从、竞争和身份」\n- 「隐性课程是制度后果还是有意操控」\n- 「规训如何形成，抵抗空间在哪里」\n- 英文：Giroux critical pedagogy / hidden curriculum / institutional discipline / power and resistance\n\n### 与相邻 skill 的区分\n\n- 与M66不同：本Skill分析规训、身份和权力机制；M66从教师专业身份出发，把隐性规则转化为公开审议的教育选择。\n- 与M156不同：本Skill作批判教育学解释；M156依据Jackson的课堂经验描述学生在学校中的实际感受和日常处境。\n- 与M165不同：本Skill解释权力机制；M165对具体惯例作证据化观察和替代解释检验。\n\n## E — 可执行步骤 (Execution)\n\n1. **观察日常安排**：列出作息、评价、分班、语言规范、奖惩等日常运作。\n   - 完成标准：产出可观察的日常事实清单，而非印象判断。\n2. **提出价值信号假设**：对相关安排问“它可能传递什么态度、身份或行为期待”。\n   - 完成标准：只对有依据的安排提出解释假设；允许某些安排暂时没有可识别的隐性价值信号。\n3. **区分后果与意图**：判断该信号是制度性后果还是有意设计。\n   - 完成标准：产出\"安排—信号—后果/意图\"三栏。\n   - 判停条件：若开始把一切归为阴谋，回到\"多为制度性后果\"校准。\n4. **核对实际经验并比较目标**：结合学生观察、访谈、作品或行为记录，检查隐性信号是否被学习者实际经历，再与显性课程目标比较。\n   - 完成标准：报告已证实的落差、尚待验证的解释和未发现明显落差的情况。\n5. **给出反思建议**：提出把隐性变显性、可讨论的具体做法。\n   - 完成标准：建议可操作、可评估。",
         "source_book": "亨利·A.吉鲁批判教育学相关著作（跨书综合；目录主登记《批判教育学》）",
         "tags": [
           "hidden-curriculum",
@@ -25219,10 +25190,10 @@
     },
     {
       "path": "skills/cangjie-m68-ideological-critique/SKILL.md",
-      "sha": "8ac71c6cd4a00bf330bf466424363295678b566b",
+      "sha": "70ccac519968be717594c2bac3dde55904bdfada",
       "parsed": {
         "path": "skills/cangjie-m68-ideological-critique/SKILL.md",
-        "sha": "8ac71c6cd4a00bf330bf466424363295678b566b",
+        "sha": "70ccac519968be717594c2bac3dde55904bdfada",
         "name": "cangjie-m68-ideological-critique",
         "description": "当你想把看似中性的词（教学、课程、纪律、教师、违纪）重新命名为政治词，揭示它背后的利益与权力、指出旧名的政治后果，从而提出新范畴时使用。语言信号：「这个词的中性说法掩盖了什么」「凭什么叫违纪不叫抵抗」「换个说法就不一样」「谁受益谁被排除」。适用于文本/政策分析、概念重构、话语分析、课程与制度批判；不适用于纯术语定义或需要维持日常稳定沟通的场合，也不以修辞替代论证。英文触发：ideological critique / reconceptualization / discourse analysis / rearticulation / critical pedagogy.",
         "related_skills": [
@@ -25230,13 +25201,8 @@
           "cangjie-m68-hidden-curriculum-lens",
           "cangjie-m68-educated-hope"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-knowledge-politics-audit"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 分析政策/文本，想揭示中性说法掩盖的利益。\n2. 质疑某个术语的分类（如\"违纪\"\"差生\"\"低效\"）。\n3. 想通过重新命名提出新范畴。\n4. 做话语分析，追踪意义如何被争夺。\n5. 需要把批判做成有论证的分析，而非情绪宣言。\n\n### 语言信号（出现这些就应激活）\n\n- 「这个词掩盖了什么 / 换个说法就不一样」\n- 「凭什么叫违纪不叫抵抗」\n- 「谁受益谁被排除 / 重新定义」\n- 英文：ideological critique / reconceptualization / reframing / discourse / rearticulation\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-knowledge-politics-audit` 的区别：后者是审计框架，本 skill 是\"重读+重命名\"的具体技术。\n- 与 `cangjie-m68-educated-hope` 的区别：本 skill 是解构端，希望模型负责解构后的建设。\n\n---",
+        "relations": [],
+        "trigger": "1. 分析政策/文本，想揭示中性说法掩盖的利益。\n2. 质疑某个术语的分类（如\"违纪\"\"差生\"\"低效\"）。\n3. 想通过重新命名提出新范畴。\n4. 做话语分析，追踪意义如何被争夺。\n5. 需要把批判做成有论证的分析，而非情绪宣言。\n\n### 语言信号（出现这些就应激活）\n\n- 「这个词掩盖了什么 / 换个说法就不一样」\n- 「凭什么叫违纪不叫抵抗」\n- 「谁受益谁被排除 / 重新定义」\n- 英文：ideological critique / reconceptualization / reframing / discourse / rearticulation\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-knowledge-politics-audit` 的区别：后者是审计框架，本 skill 是\"重读+重命名\"的具体技术。\n- 与 `cangjie-m68-educated-hope` 的区别：本 skill 是解构端，希望模型负责解构后的建设。",
         "source_book": "《批判教育学》 亨利·吉鲁",
         "tags": [
           "ideological-critique",
@@ -25251,10 +25217,10 @@
     },
     {
       "path": "skills/cangjie-m68-knowledge-politics-audit/SKILL.md",
-      "sha": "910f869381ecb08aa572a0330fefbdec715a196a",
+      "sha": "b489dccc8f114ec8a1aaa7a41dcc3eb335df3212",
       "parsed": {
         "path": "skills/cangjie-m68-knowledge-politics-audit/SKILL.md",
-        "sha": "910f869381ecb08aa572a0330fefbdec715a196a",
+        "sha": "b489dccc8f114ec8a1aaa7a41dcc3eb335df3212",
         "name": "cangjie-m68-knowledge-politics-audit",
         "description": "当你面对一套课程、教材、培训内容或评价标准，想追问\"它到底在传递谁的知识、谁的经验被静音\"，而不是把它当作中立信息清单时使用。语言信号：「教材为什么选这些不选那些」「这个内容是谁的立场」「凭什么说这是标准答案」「谁被代表谁被忽略」。适用于课程审查、教材评估、干部/企业培训内容设计、公共文化项目；不适用于纯技术性知识核对或需要快速执行既定流程的场合，也不把一切选择都读成阴谋。英文触发：cultural politics / knowledge audit / whose knowledge / curriculum politics / hidden agenda.",
         "related_skills": [
@@ -25262,25 +25228,8 @@
           "cangjie-m68-ideological-critique",
           "cangjie-m68-border-crossing-pedagogy"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-hidden-curriculum-lens"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-border-crossing-pedagogy"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-ideological-critique"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-transformative-intellectual"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 审查教材、课程大纲、培训内容，想知道它隐含了什么立场。\n2. 设计课程或培训，想让被忽略的经验进入。\n3. 面对\"这是标准/客观\"的说法，想追问选择过程。\n4. 评估评价指标（什么算\"好学生/好员工\"）的价值倾向。\n5. 做公众文化项目，想识别谁的声音被静音。\n\n### 语言信号（出现这些就应激活）\n\n- 「教材为什么选这些不选那些 / 谁的知识」\n- 「这是谁立场 / 凭什么算标准答案」\n- 「谁被代表 / 谁被忽略 / 谁受益」\n- 英文：whose knowledge / cultural politics / curriculum politics / knowledge audit\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-hidden-curriculum-lens` 的区别：本 skill 审\"明面课程的选择\"，隐藏课程透镜审\"没写出来的规训\"。\n- 与 `cangjie-m68-ideological-critique` 的区别：本 skill 是审计框架，意识形态批判是把中性词重读为政治词的具体技术。\n\n---",
+        "relations": [],
+        "trigger": "1. 审查教材、课程大纲、培训内容，想知道它隐含了什么立场。\n2. 设计课程或培训，想让被忽略的经验进入。\n3. 面对\"这是标准/客观\"的说法，想追问选择过程。\n4. 评估评价指标（什么算\"好学生/好员工\"）的价值倾向。\n5. 做公众文化项目，想识别谁的声音被静音。\n\n### 语言信号（出现这些就应激活）\n\n- 「教材为什么选这些不选那些 / 谁的知识」\n- 「这是谁立场 / 凭什么算标准答案」\n- 「谁被代表 / 谁被忽略 / 谁受益」\n- 英文：whose knowledge / cultural politics / curriculum politics / knowledge audit\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-hidden-curriculum-lens` 的区别：本 skill 审\"明面课程的选择\"，隐藏课程透镜审\"没写出来的规训\"。\n- 与 `cangjie-m68-ideological-critique` 的区别：本 skill 是审计框架，意识形态批判是把中性词重读为政治词的具体技术。",
         "source_book": "《批判教育学》 亨利·吉鲁",
         "tags": [
           "cultural-politics",
@@ -25295,10 +25244,10 @@
     },
     {
       "path": "skills/cangjie-m68-resistance-reading/SKILL.md",
-      "sha": "fd77644b514bdd45c0f85edf1c6be8087689251a",
+      "sha": "2e104856be61c7c38eed940b58de0cdf1eccd16b",
       "parsed": {
         "path": "skills/cangjie-m68-resistance-reading/SKILL.md",
-        "sha": "fd77644b514bdd45c0f85edf1c6be8087689251a",
+        "sha": "2e104856be61c7c38eed940b58de0cdf1eccd16b",
         "name": "cangjie-m68-resistance-reading",
         "description": "当你面对学生/下属的\"问题行为\"（逃课、嘲讽、消极、不配合），想判断它究竟是政治性的能动表达、习惯性逃避还是自毁，而不是一律贴上\"违纪/懒惰\"标签时使用。语言信号：「这算反抗还是违纪」「他为什么就是不配合」「问题行为背后是什么意思」「别急着处罚先看动机」。适用于课堂行为分析、学生/员工行为诊断、组织异议解读；不适用于把一切违纪都美化成政治反抗，也不适用于纯粹安全事故处理。英文触发：resistance / student behavior / deviance vs resistance / agency / counter-school culture.",
         "related_skills": [
@@ -25306,13 +25255,8 @@
           "cangjie-m68-transformative-intellectual",
           "cangjie-m68-knowledge-politics-audit"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-hidden-curriculum-lens"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 面对学生/下属的反复\"不配合\"，想理解动机而非直接处罚。\n2. 判断某行为是能动表达、逃避还是自毁。\n3. 分析组织中的异议、消极抵抗culture。\n4. 讨论\"反抗还是违纪\"这类价值判断。\n5. 设计对问题行为的回应方式。\n\n### 语言信号（出现这些就应激活）\n\n- 「这算反抗还是违纪 / 别急着处罚」\n- 「他为什么就是不配合 / 行为背后什么意思」\n- 「问题行为 / 消极抵抗」\n- 英文：resistance / deviance / counter-school culture / agency / behavior meaning\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-hidden-curriculum-lens` 的区别：后者看规训如何塑造，本 skill 看对象如何回应规训。\n- 与 `cangjie-m68-transformative-intellectual` 的区别：本 skill 诊断学生行为，后者重构教师角色。\n\n---",
+        "relations": [],
+        "trigger": "1. 面对学生/下属的反复\"不配合\"，想理解动机而非直接处罚。\n2. 判断某行为是能动表达、逃避还是自毁。\n3. 分析组织中的异议、消极抵抗culture。\n4. 讨论\"反抗还是违纪\"这类价值判断。\n5. 设计对问题行为的回应方式。\n\n### 语言信号（出现这些就应激活）\n\n- 「这算反抗还是违纪 / 别急着处罚」\n- 「他为什么就是不配合 / 行为背后什么意思」\n- 「问题行为 / 消极抵抗」\n- 英文：resistance / deviance / counter-school culture / agency / behavior meaning\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m68-hidden-curriculum-lens` 的区别：后者看规训如何塑造，本 skill 看对象如何回应规训。\n- 与 `cangjie-m68-transformative-intellectual` 的区别：本 skill 诊断学生行为，后者重构教师角色。",
         "source_book": "《批判教育学》 亨利·吉鲁",
         "tags": [
           "resistance",
@@ -25327,10 +25271,10 @@
     },
     {
       "path": "skills/cangjie-m68-transformative-intellectual/SKILL.md",
-      "sha": "17fa315785af77d8ba504e327dee4495e5010737",
+      "sha": "f36818864c3a79057df5c92b1f96616fe9b851cc",
       "parsed": {
         "path": "skills/cangjie-m68-transformative-intellectual/SKILL.md",
-        "sha": "17fa315785af77d8ba504e327dee4495e5010737",
+        "sha": "f36818864c3a79057df5c92b1f96616fe9b851cc",
         "name": "cangjie-m68-transformative-intellectual",
         "description": "当你要分析标准化、问责制和技术理性如何把教师去技能化、切断目的与手段，并寻找在制度约束中恢复专业判断的可行空间时使用。重点是制度结构、课程权力和批判实践；若只是个人职业身份定位或角色反思，使用 M66。英文触发：teacher deskilling / institutional constraints on professional judgment / critical pedagogy and teacher agency.",
         "related_skills": [
@@ -25344,17 +25288,8 @@
           "cangjie-m134-reform-root-audit",
           "cangjie-m134-simultaneous-renewal"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-knowledge-politics-audit"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m68-educated-hope"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 教师工作被标准流程、问责指标和技术理性切割，难以参与目的判断。\n2. 你需要分析课程内容、评价制度和组织权力如何限制教师专业自主。\n3. 你要提出兼顾制度约束、资源条件和专业能动性的替代行动。\n\n### 语言信号（出现这些就应激活）\n\n- 「教师为什么越来越像技术员 / 谁决定教什么」\n- 「标准化如何压缩教师判断 / 教师去技能化」\n- 「怎样在制度约束中恢复专业判断」\n- 英文：teacher deskilling / institutional constraints on professional judgment / critical pedagogy and teacher agency\n\n### 与相邻 skill 的区分\n\n- 与M66的区别：M68从制度、课程和权力结构解释专业判断受限；M66从个人身份和角色认同出发，定位教师可承担的公共判断。",
+        "relations": [],
+        "trigger": "1. 教师工作被标准流程、问责指标和技术理性切割，难以参与目的判断。\n2. 你需要分析课程内容、评价制度和组织权力如何限制教师专业自主。\n3. 你要提出兼顾制度约束、资源条件和专业能动性的替代行动。\n\n### 语言信号（出现这些就应激活）\n\n- 「教师为什么越来越像技术员 / 谁决定教什么」\n- 「标准化如何压缩教师判断 / 教师去技能化」\n- 「怎样在制度约束中恢复专业判断」\n- 英文：teacher deskilling / institutional constraints on professional judgment / critical pedagogy and teacher agency\n\n### 与相邻 skill 的区分\n\n- 与M66的区别：M68从制度、课程和权力结构解释专业判断受限；M66从个人身份和角色认同出发，定位教师可承担的公共判断。\n\n## E — 可执行步骤 (Execution)\n\n1. **识别去技能化信号**：列出工作流程中你失去目的发问权的地方。\n   - 完成标准：产出\"流程环节—我是否发问过目的\"清单。\n2. **重设三问**：对每个关键任务问\"教什么、为何教、为谁教\"。\n   - 完成标准：能写出每个任务的目的性判断，而非仅执行步骤。\n   - 判停条件：若发现目的已由不可动摇的上级设定，标明边界，不把结构问题个人化。\n3. **盘点权责边界**：分清\"能决定什么、不能决定什么\"。\n   - 完成标准：产出角色与权责清单（S4阶段产出）。\n4. **评估替代行动空间**：在职责、权限和资源允许时，提出一个可行的制度内替代方案；若暂无行动空间，明确记录限制和需争取的条件。\n   - 完成标准：行动建议与岗位权限相符，不把结构性问题转化为个人必须承担的道德任务。\n5. **寻找共同体支持**：确认是否有教研共同体、时间、制度支持。\n   - 完成标准：若支持不足，明确降级方案，避免角色成空话或道德负担。",
         "source_book": "《批判教育学》 亨利·吉鲁",
         "tags": [
           "teacher-role",
@@ -25369,10 +25304,10 @@
     },
     {
       "path": "skills/cangjie-m69-concept-reversal-audit/SKILL.md",
-      "sha": "f655469f6b8f8bf88a8781d3c3b228bf0df691e7",
+      "sha": "c57ae70067642fbb1e317854d145132f126cf1c0",
       "parsed": {
         "path": "skills/cangjie-m69-concept-reversal-audit/SKILL.md",
-        "sha": "f655469f6b8f8bf88a8781d3c3b228bf0df691e7",
+        "sha": "c57ae70067642fbb1e317854d145132f126cf1c0",
         "name": "cangjie-m69-concept-reversal-audit",
         "description": "当你面对一个被奉为天经地义的等式（\"X就是Y\"），想判断它是真洞见还是制度自我证明，或想给一个制度批判找\"反转常识\"的锋利切口时使用。语言信号：「这不就是天经地义吗」「学校就是教育」「它凭什么垄断这个定义」「把常识倒过来看」。适用于制度批判、产品定位反思、行业默认假设审计、写评论文章；不适用于只是换个说法的文字游戏或需要正面建设方案的场合。英文触发：concept reversal / question the default / deschooling / institutional critique / take the common sense apart.",
         "related_skills": [
@@ -25380,17 +25315,8 @@
           "cangjie-m69-institution-spectrum-lens",
           "cangjie-m69-diagnosis-solution-gap-audit"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m69-hidden-curriculum-decode"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m69-institution-spectrum-lens"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 面对一个\"行业默认\"（如\"读书就是上学\"\"学习必须上课\"），想拆开它是否只是制度安排。\n2. 写评论、做诊断，想找一个能戳破自我证明的锋利切口。\n3. 产品/组织反思：我们的核心定义是不是把手段当成了目的？\n4. 讨论陷入\"怎么做得更好\"，你想把问题升级为\"为什么只有这种算数\"。\n5. 想审计一个口号，判断它是洞见还是包装。\n\n### 语言信号（出现这些就应激活）\n\n- 「这不就是天经地义吗 / 学校就是教育」\n- 「它凭什么垄断这个定义 / 为什么只有这种算数」\n- 「把常识倒过来看 / 先别急着改良」\n- 英文：concept reversal / question the default / institutional critique / deschooling\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m69-hidden-curriculum-decode` 的区别：反转审计拆\"定义等式\"，隐性课程解码查\"未明言却在教的东西\"；先反转再解码。\n- 与 `cangjie-m69-diagnosis-solution-gap-audit` 的区别：反转负责制造诊断锋利度，诊断—方案落差审计负责检验反转后给出的替代是否可落地。\n\n---",
+        "relations": [],
+        "trigger": "1. 面对一个\"行业默认\"（如\"读书就是上学\"\"学习必须上课\"），想拆开它是否只是制度安排。\n2. 写评论、做诊断，想找一个能戳破自我证明的锋利切口。\n3. 产品/组织反思：我们的核心定义是不是把手段当成了目的？\n4. 讨论陷入\"怎么做得更好\"，你想把问题升级为\"为什么只有这种算数\"。\n5. 想审计一个口号，判断它是洞见还是包装。\n\n### 语言信号（出现这些就应激活）\n\n- 「这不就是天经地义吗 / 学校就是教育」\n- 「它凭什么垄断这个定义 / 为什么只有这种算数」\n- 「把常识倒过来看 / 先别急着改良」\n- 英文：concept reversal / question the default / institutional critique / deschooling\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m69-hidden-curriculum-decode` 的区别：反转审计拆\"定义等式\"，隐性课程解码查\"未明言却在教的东西\"；先反转再解码。\n- 与 `cangjie-m69-diagnosis-solution-gap-audit` 的区别：反转负责制造诊断锋利度，诊断—方案落差审计负责检验反转后给出的替代是否可落地。",
         "source_book": "《去学校化社会》 伊万·伊利奇",
         "tags": [
           "concept-reversal",
@@ -33012,5 +32938,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs and parsed metadata refreshed after M101 method remediation; graph node and edge structure remains 908 nodes and existing validated relations, with retired M101 dual-case node retained only as a no-trigger migration record."
+  "sha_refresh_note": "Node SHAs and parsed metadata refreshed after M59, M68, M69, M100, and M101 Skill repairs. Tree/catalog/index/network counts remain 908; no node or path additions/removals in this refresh."
 }
