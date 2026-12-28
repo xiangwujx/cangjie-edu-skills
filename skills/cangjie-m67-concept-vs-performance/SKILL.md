@@ -3,7 +3,7 @@ name: cangjie-m67-concept-vs-performance
 description: |
   当你面对一场"是不是真的会/懂"的争论——比如"是不懂还是没发挥好""是能力没到还是任务设计有问题""不同研究结论矛盾如何整合"，需要把争论改写成可测量、可比较的问题时使用。语言信号：「是真不懂还是没发挥好」「结论互相矛盾怎么整合」「先测什么再谈教」「任务效度靠谱吗」。适用于研究设计、诊断性评估、元分析式整合、政策争论澄清；不适用于只需执行既定流程或一次性判断的场合。英文触发：concept vs performance / task validity / meta-analysis / operationalize debate / measurement-first.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 4.3五步可复用流程（Wellman式解题闭环）；4.2问题—分析—解决；5.3论证结构审计（推理引擎）；9终极一句话总括；7.4前提审计
+source_chapter: 4.3五步可复用流程（Wellman式解题闭环）；4.2问题—分析—解决；5.3论证结构审计（推理引擎）；9终极一句话总括；7.4前提审计（解析文件内部锚点，非原著正式章节）
 tags: [diagnosis, task-validity, meta-analysis, operationalization, measurement-first]
 related_skills: [cangjie-m67-theory-theory-lens, cangjie-m67-theory-of-mind-window, cangjie-m67-five-task-scale]
 ---
