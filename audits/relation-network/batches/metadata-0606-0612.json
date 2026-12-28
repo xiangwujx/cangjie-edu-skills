@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 606,
+    "end": 612,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m143-seven-step-loop",
+      "related_skills": [
+        "cangjie-m143-four-tier-priority",
+        "cangjie-m143-blank-slate-diagnosis",
+        "cangjie-m143-habit-opportunity-design",
+        "cangjie-m143-autonomy-handover"
+      ],
+      "blob_sha": "b29afb2e80bbf8dc882f46219c58febd4df27959"
+    },
+    {
+      "id": "cangjie-m144-element-reduction",
+      "related_skills": [
+        "cangjie-m144-five-step-loop",
+        "cangjie-m144-intuition-anchoring",
+        "cangjie-m144-psychological-order",
+        "cangjie-m144-ruins-test"
+      ],
+      "blob_sha": "3c6e1407da0dd77efedbb8e4e0214d0f169ff668"
+    },
+    {
+      "id": "cangjie-m144-five-step-loop",
+      "related_skills": [
+        "cangjie-m144-element-reduction",
+        "cangjie-m144-intuition-anchoring",
+        "cangjie-m144-self-activity-first",
+        "cangjie-m144-head-heart-hand-audit"
+      ],
+      "blob_sha": "3c938f698c1171bbcd71a9c6619210c3dd8688d1"
+    },
+    {
+      "id": "cangjie-m144-head-heart-hand-audit",
+      "related_skills": [
+        "cangjie-m144-five-step-loop",
+        "cangjie-m144-self-activity-first",
+        "cangjie-m144-element-reduction",
+        "cangjie-m144-ruins-test"
+      ],
+      "blob_sha": "1884b08de5719451b1877648eb3b215b916215ee"
+    },
+    {
+      "id": "cangjie-m144-intuition-anchoring",
+      "related_skills": [
+        "cangjie-m144-element-reduction",
+        "cangjie-m144-five-step-loop",
+        "cangjie-m144-self-activity-first",
+        "cangjie-m144-psychological-order"
+      ],
+      "blob_sha": "ff7af2a527438131625178eb103f5c956637c1f9"
+    },
+    {
+      "id": "cangjie-m144-psychological-order",
+      "related_skills": [
+        "cangjie-m144-element-reduction",
+        "cangjie-m144-intuition-anchoring",
+        "cangjie-m144-five-step-loop",
+        "cangjie-m144-self-activity-first"
+      ],
+      "blob_sha": "b825590306b8d5cea27519893701b9801f063301"
+    },
+    {
+      "id": "cangjie-m144-ruins-test",
+      "related_skills": [
+        "cangjie-m144-five-step-loop",
+        "cangjie-m144-element-reduction",
+        "cangjie-m144-head-heart-hand-audit",
+        "cangjie-m144-self-activity-first"
+      ],
+      "blob_sha": "d464d8e9f336099fa16cb979a11a9605b5a67e4a"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
