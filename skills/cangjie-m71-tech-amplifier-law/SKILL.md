@@ -3,7 +3,7 @@ name: cangjie-m71-tech-amplifier-law
 description: |
   当你要给课堂/组织引入新技术（平板、AI、平台、ICT），纠结"技术能不能提升效果"，或发现上了设备反而更糟时使用。语言信号：「电脑能提升学力吗」「上了设备反而更差」「要不要引入AI/新技术」「技术该怎么用」。适用于教育技术选型、数字化改革、AI工具引入、技术评估；不适用于纯粹工具操作教学或与文化/关系无关的效率工具采购。英文触发：technology amplifies culture / ICT in education / GIGA school / tech before culture / tool adoption.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「ICT与学习革命」；2.2理论革新（正面回答"电脑可以提升学力吗"）；七.1论点五；七.2核心短句；九.1「技术放大器定律」；五.Q5
+source_chapter: 4.2核心概念精释「ICT与学习革命」；2.2理论革新（正面回答"电脑可以提升学力吗"）；七.1论点五；七.2核心短句；九.1「技术放大器定律」；五.Q5（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
 tags: [technology, ICT, culture-first, GIGA, adoption-sequence]
 related_skills: [cangjie-m71-three-principles-lens, cangjie-m71-gradual-reform-path, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership]
 ---
