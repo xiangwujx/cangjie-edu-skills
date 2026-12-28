@@ -3,7 +3,7 @@ name: cangjie-m71-gradual-reform-path
 description: |
   当你想推动一场改革却不知从哪起步，或急于求成跳过共识阶段导致返工时使用。语言信号：「改革从哪开始」「为什么推不动」「要不要全校/全公司一起铺开」「怎么让改革持续」。适用于学校改革、组织变革、班级建设、社区项目的阶段规划；不适用于单点一次性任务或纯技术升级。英文触发：gradual reform / philosophy consensus first / culture change / reform stages / nine-step loop.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「渐进式改革路径」；1.2立论四（文化重塑论）；六「学习共同体建设九步闭环」；三.第八环闭环；九.1「渐进改革三段论」
+source_chapter: 4.2核心概念精释「渐进式改革路径」；1.2立论四（文化重塑论）；六「学习共同体建设九步闭环」；三.第八环闭环；九.1「渐进改革三段论」（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
 tags: [change-management, reform-stages, consensus-first, culture-change, sequencing]
 related_skills: [cangjie-m71-three-principles-lens, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership, cangjie-m71-exploratory-dialogue]
 ---
