@@ -3,7 +3,8 @@ name: cangjie-m103-nine-step-loop
 description: |
   当教学设计的核心问题是学习者的概念结构尚未形成，需要依次完成零件诊断、发展窗口定位、杠杆概念选择、动作干预，以及即时、延迟和远迁移检验时使用。它是认知发展与概念形成的实验型教学闭环；若要审查教育是否发生精神相遇，使用 M87；若要把常规课整体改造成思维课，使用 M166。英文触发：conceptual development instruction loop / component diagnosis / delayed transfer test.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_chapter: 六「解决问题逻辑：可复用的完整思维解题闭环」九步；三「全书思维框架」九环；9.2从书本到方法论的迁移路径
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 六「解决问题逻辑：可复用的完整思维解题闭环」九步；三「全书思维框架」九环；9.2从书本到方法论的迁移路径（解析文件内部锚点，非原著正式章节）
 tags: [instructional-design, workflow, diagnosis, iteration, adaptive-instruction]
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-leverage-concept, cangjie-m103-verbal-bubble-test, cangjie-m87-nine-step-loop, cangjie-m166-nine-step-loop]
 ---
