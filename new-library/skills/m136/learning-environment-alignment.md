@@ -4,15 +4,21 @@ source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 6 tit
 claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The four-perspective alignment tool below operationalizes the chapter's learning-environment design topic; it is not asserted to reproduce an exact source checklist."
-status: provisional_source_limited
+status: superseded
+superseded_by: how-people-learn-four-perspective-learning-environment-design
+supersession_reason: "M95 Expanded Edition Chapter 6 provides the same four-perspective learning-environment alignment workflow using the expanded report. M136 is retained as a bibliographic trace to the 1999 first edition; do not trigger as an independent workflow."
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
-name: cangjie-m136-learning-environment-alignment
+name: cangjie-m136-learning-environment-alignment (1999 edition source record)
 description: Audit whether a learning environment aligns learner, knowledge, assessment, and community dimensions.
 source_chapters:
   - "Chapter 6, The Design of Learning Environments, pp. 117–142"
 ---
+# 1999版来源记录：学习环境四维对齐审查
+
+本文件对应《How People Learn》1999年初版第6章。四种视角的学习环境审查统一调用M95扩展版；本文件仅保留初版来源与版本追踪，不作为独立工作流触发。
+
 # 学习环境四维对齐审查
 ## R — Role
 审查学习环境是否同时支持学习者理解、学科知识建构、有效评价和共同体参与。
