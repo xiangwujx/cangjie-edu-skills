@@ -2,8 +2,9 @@
 name: cangjie-m177-dialogue-circle
 description: |
   当你写完一篇教学轶事/复盘，想检验它是否只是"你的一家之言"、是否经得起同事共读，或想为个人的教育体验找到公共可理解性时使用。语言信号：「这只是我的感受吗」「让同事一起看看」「怎么验证我的反思靠不靠谱」「教研怎么做才不空洞」。适用于教研组、读书会、家长共读、质性研究效度检验；不适用于需要统计代表性或快速定论的场合。英文触发：dialogue circle / interpretive validity / public understandability / shared reading.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 方法章（F8现象学方法，章题转述·推断）；第5节五步流程第五步·对话圈；第5节真问题二；第8节应用·家校共读
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: 关于现象学反思、轶事解释与公共讨论的章节主题。将同事共读称为“对话圈”并作为验证程序，是本Skill的应用设计，不是作者原著正式命名的标准方法。
 tags: [dialogue, validity, interpretation, community, publicness]
 related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-trust-audit, cangjie-m177-kairos-timing, cangjie-m177-pedagogical-tact]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-trust-audit, cangji
 
 ## I — 方法论骨架 (Interpretation)
 
-对话圈是范梅南为现象学教育学设计的公共验证机制：把轶事文本交给共同体（同事/家长/学生）共读，检验"这是不是我们共同经验"，意义结构在可理解性中被确认。它回应一个尖锐质疑——轶事方法生产的是"好的故事"还是"可靠的知识"？范梅南的答案是：其效度是解释学的而非统计的，公共性来自对话而非样本。
+本Skill提出把轶事文本交由同事共同阅读，以检查描述是否清晰、解释是否有依据、是否存在其他理解。该“对话圈”是应用设计，不能说成van Manen原著规定的正式验证机制。它回应一个尖锐质疑——轶事方法生产的是"好的故事"还是"可靠的知识"？本Skill采用解释学讨论作为轶事反思的一种质量检查；它不能替代经验研究、资料来源核验或适当的研究设计。
 
 它与五步机智训练法的关系是收尾环节：轶事写作→机智七问→时机扫描→信任审计→对话圈。前四步是个人反思，对话圈把私人文本投入公共空间，防止自我合理化。解析文本坦承它与《理解课程》currere 的公共化难题同构——私人生产的文本缺少累积机制，对话圈中的权力结构（谁的解读被接受）也需要警惕。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-trust-audit, cangji
 - **问题**：轶事反思生产"好故事"而非"可靠知识"，如何公共验证？
 - **方法论的使用**：以对话圈让轶事在共同体中经受"是不是我们共同经验"的检验，效度取解释学路径。
 - **结论**：公共性来自可理解性中的确认，而非统计推广。
-- **结果**：确立对话圈为 F8 方法的第三环，与轶事回收、反思写作合称方法三部曲。
+- **结果**：形成“轶事—个人反思—同伴讨论”的应用流程；三环结构是本Skill建构，不是作者原著正式程序。
 
 ### 案例 2：家校共读一篇轶事（第8节应用）
 - **问题**：家校之间如何检验"公共可理解性"的真实边界？
@@ -119,6 +120,12 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-trust-audit, cangji
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节真问题二、F8现象学方法、第5节第五步、第8节应用多处佐证）／V2 ✓（可外推到叙事医学、质性研究、组织复盘等书中未明说场景）／V3 ✓（"效度是解释学而非统计的""好故事不等于可靠知识"为反直觉判断）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
