@@ -2,46 +2,50 @@
 name: cangjie-m172-zero-point-portfolio
 description: |
   当你想评估一个学习者的成长却只有一次性测评，或想给孩子/学生建立长期艺术成长记录时使用。语言信号：「一次考试能说明什么」「怎么记录长期成长」「别用一次作品给孩子定性」。适用于家校共育、艺术成长档案、教育研究、长期能力追踪；不适用于需要即时选拔的一次性考核。英文触发：longitudinal observation / portfolio / longitudinal record / process over one-shot assessment / project zero documentation.
-source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
-source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
-source_chapter: Part II“Artistic Development in Children”与Part III“On Education and Media: The Transmission of Knowledge”。长期成长档案是本Skill的现代教育评价迁移，不是本书中已确认的标准化portfolio程序。
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；补充实践来源：*Multiple Intelligences: The Theory in Practice: A Reader* (1993)与Project Zero Arts PROPEL；中文译本：《艺术·心理·创造力》（齐东海译，2008）。
+source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049. Supplementary education source: Howard Gardner et al., *Multiple Intelligences: The Theory in Practice: A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222; Project Zero Arts PROPEL documentation.
+source_chapter: 1982原著Part II与Part III仅提供艺术发展和教育媒介背景；processfolio的直接来源是Project Zero的Arts PROPEL项目及1993年*Multiple Intelligences: The Theory in Practice*相关教育实践。
 tags: [portfolio, longitudinal, observation, documentation, assessment, growth]
 related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-three-pillar-audit, cangjie-m172-art-as-lab, cangjie-m172-novel-appropriate-test]
 ---
 
 # 零点式成长档案：用长期观察替代一次性测评
 
-## R — 原文 (Reading)
+## R — 原著与项目依据 (Reading)
 
-> 「为孩子建艺术成长观察档案——长期记录而非一次性测评。」【转述·推断】
+> “The portfolio (or processfolio) traces the development of examples of student work through each stage of the creative process.”
 
-— 据解析文本「第5节 零点观察法第五步」「第8节 零点式档案」，锚点：F8教育含义框架、第8节实操方法论⑤【转述·推断：章节归属】
+【Project Zero Arts PROPEL项目说明】
+
+— “零点档案袋”是本Skill的中文操作标签；Gardner与Project Zero教育实践中使用的是portfolio/processfolio。该工具属于Arts PROPEL等后续教育项目，不是1982年《Art, Mind, and Brain》中的标准化程序。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-本Skill把长期观察档案作为现代艺术教育评价迁移：连续记录作品、过程和学习者解释，避免仅凭单次作品定性。该档案模板不是Gardner在本书中明列的标准化方法；U形曲线也不能用于给每个孩子预判阶段。
+Project Zero的Arts PROPEL项目使用portfolio/processfolio记录学生作品从创作过程到完成阶段的变化。它不只是收集最终成品，还保留草稿、修改、反思和阶段性作品，使评价能够进入学习过程，并支持教师与学生讨论创作选择。
 
-机制是"连续记录→轨迹识别→保护决策"：按学期/周期持续采集作品与观察，串成时间线，才能看出 U 形的臂位变化、塌陷的时点与回升的迹象。它对抗的是"一次性测评崇拜"——把某次分数当成稳定能力的代理，忽略情境、发展阶段与偶然性。
+本Skill把processfolio迁移为长期艺术成长档案。“零点档案袋”是本Skill的工作名称，不是Gardner原著正式术语；其直接来源是Arts PROPEL及后续教育评价实践，而不是1982年《Art, Mind, and Brain》本身。
 
-加德纳的边界提醒：档案法描述性强、操作弱——它告诉你"要长期看"，但记录什么、怎么看、看多久需自行设计。解析也提示回升率极低、机制未明，档案法恰是积累这类机制证据的途径。迁移到家校共育与企业人才发展，这套方法把评价从"点"改成"线"，是U形观察得以成立的证据基础。
+档案的价值在于提供时间序列和过程证据，但它不自动保证评价客观。记录维度、采集频率、作品选择、反馈标准和隐私边界都需要设计。三次或更多时间点可以作为本Skill的实务建议，不是Gardner规定的固定门槛。
+
+关键边界：档案记录不能替代明确的学习目标和评价标准，也不能单凭作品序列推断U形发展轨迹。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 后续教育实践 (Past Application)
 
-### 案例 1：零点项目的长期观察基地（第8节 实操⑤／F8）
-- **问题**：一次性测评能否捕捉艺术发展的真实轨迹？
-- **方法论的使用**：模仿零点项目法，建长期观察基地，拒绝一次性测评。
-- **结论**：成长是轨迹，需连续记录才能识别 U 形臂位。
-- **结果**：长期记录有助于保存发展过程材料；其是否提高评价质量，需在具体课程和研究项目中检验。
+### 案例 1：Arts PROPEL的processfolio
+- **问题**：如何在艺术学习中同时支持创作和评价。
+- **方法论的使用**：Arts PROPEL把作品集/过程档案用于追踪学生作品在创作各阶段的发展，并结合production、perception与reflection。
+- **结论**：过程档案可以记录作品形成、修改和反思，不只保存最终成品。
+- **结果**：这是Project Zero后续教育项目的实践，不是1982年原著的标准化档案程序。
 
-### 案例 2：家长建 U 形观察档案（第8节 实操①）
-- **问题**：家长如何落地成长记录？
-- **方法论的使用**：为孩子建艺术成长观察档案，每学期记录臂位变化。
-- **结论**：长期记录比单次评价更能保护原生自发。
-- **结果**：形成家校共育的具体做法——每学期一次臂位记录。
+### 案例 2：长期成长档案（本Skill迁移示例）
+- **问题**：如何避免用一次作品给学习者定性。
+- **方法论的使用**：按周期保存草稿、作品、反馈、学习者反思和最终成果。
+- **结论**：纵向材料有助于描述变化，但评价仍依赖明确标准。
+- **结果**：形成可追溯的过程档案；采集频率由任务和课程决定。
 
 ---
 
@@ -71,41 +75,34 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-three-pillar-aud
 
 ## E — 可执行步骤 (Execution)
 
-1. **定记录周期**：确定采集频率（如每学期一次）与记录的维度。
-   - 完成标准：周期与维度明确写入档案模板。
-2. **采基线样本**：收集早期作品与表现，作为 U 形左臂基线。
-   - 完成标准：至少一份可追溯的早期样本。
-3. **连续采集**：按周期追加作品与观察，保留时间标记。
-   - 完成标准：形成不少于三个时间点的时间线。
-   - 判停条件：样本不足三个时间点时，只能描述、不能谈"趋势"。
-4. **串轨迹识别**：在时间线上标注臂位变化与塌陷/回升迹象。
-   - 完成标准：产出一份"成长轨迹"文字报告。
-5. **注明描述性边界**：写明档案描述性强、操作弱，需自行设计记录标准。
-   - 完成标准：附一句边界声明。
+1. **确定档案目标**：明确档案用于学习反馈、发展观察、展示还是研究。
+   - 完成标准：用途与评价对象清楚。
+2. **制定采集规则**：确定作品类型、采集周期、选择标准和保存方式。
+   - 完成标准：学习者知道哪些材料会被保存及其用途。
+3. **保留过程材料**：收集草稿、修改稿、最终作品、反思和反馈。
+   - 完成标准：不仅保存“最好作品”，也保留能说明过程的材料。
+4. **建立时间线**：为材料标注时间、任务、媒介和支持条件。
+   - 完成标准：可以追溯作品形成的背景；三次以上采样可作为实务建议而非硬门槛。
+5. **定期回顾与反馈**：学习者、教师或导师共同比较变化并确定下一步目标。
+   - 完成标准：反馈对应学习目标，不把档案分数化为固定能力标签。
 
 ---
 
-## B — 边界 (Boundary) ★
+## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
+- 需要即时选拔的单次考核。
+- 没有保存、反馈和回顾条件，只是收集文件。
+- 档案内容涉及敏感信息，却没有明确的访问和保存规则。
 
-- 需要即时选拔的一次性考核（升学、招聘硬门槛）。
-- 时间跨度不足、无法积累多个时间点的场景。
-- 只需快速判断、无长期追踪条件的项目。
-
-### 作者在书中警告的失败模式
-
-- 一次测评定终身——忽略发展阶段与情境。
-- 把档案法当万能——描述性强、操作弱，记录标准需自建。
-
-### 作者的盲点 / 时代局限
-
-- 回升率极低、机制未明，档案法能积累证据但未给出解释框架。
-- 1982年未见数字化成长档案工具。
+### 理论边界与蒸馏者审计提示
+- Processfolio来自Arts PROPEL等后续教育实践，不是1982年《Art, Mind, and Brain》的标准方法。
+- Portfolio/processfolio不是天然标准化的评价工具；标准、采样和解释需要另行设计。
+- 档案不自动证明成长、创造力或U形曲线；仍须结合任务目标和多源证据。
+- “三次采样”是本Skill的实务建议，不是Gardner规定。
 
 ### 容易混淆的邻近方法论
-
-- 与"档案袋评价（portfolio assessment）"不同：后者是标准化评价工具，本 skill 强调长期观察记录的理念与 U 形轨迹识别。
+- 与只收集最佳成品的作品集不同：processfolio强调过程、修改和反思；与标准化测验也不同，不直接产生可跨人比较的统一分数。
 
 ---
 
