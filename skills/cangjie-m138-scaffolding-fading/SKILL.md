@@ -5,7 +5,7 @@ description: |
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_chapter: 效应群章「专长逆转与指导渐减」；第三节M4渐撤支架模型；表6-1专长逆转效应；表4-1渐撤支架步骤
 tags: [expertise-reversal, fading, scaffolding, adaptivity, instruction]
-related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop, cangjie-m61-scaffolding-fading, cangjie-m104-scaffolding-fading]
+related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop, cangjie-m61-scaffolding-fading, cangjie-m104-scaffolding-fading, cangjie-m60-scaffolding-gradient, cangjie-m80-zpd-zone-locator]
 ---
 
 # 专长逆转与渐撤支架：支架必须随专长水平撤除
