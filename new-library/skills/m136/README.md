@@ -23,7 +23,7 @@ The National Academies Press official record confirms the 1999 title, editors, 3
 4. [Child learning and developmental context](child-learning-developmental-context.md) — Chapter 4.
 5. [Mind–brain evidence literacy](mind-brain-evidence-literacy.md) — Chapter 5.
 6. [Learning-environment alignment](learning-environment-alignment.md) — Chapter 6; superseded as an active workflow by M95 Expanded Edition, retained for 1999-edition source trace.
-7. [Evidence-informed teaching](evidence-informed-teaching.md) — Chapter 7.
+7. [Evidence-informed teaching](evidence-informed-teaching.md) — Chapter 7; superseded as an active workflow by M95 Expanded Edition, retained for 1999-edition source trace.
 8. [Teacher learning improvement](teacher-learning-improvement.md) — Chapter 8; superseded as an active workflow by M95 Expanded Edition, retained for 1999-edition source trace.
 9. [Technology affordance evaluation](technology-affordance-evaluation.md) — Chapter 9.
 10. [Learning research agenda design](learning-research-agenda-design.md) — Chapter 10.
