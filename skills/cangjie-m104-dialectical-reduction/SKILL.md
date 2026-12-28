@@ -3,7 +3,8 @@ name: cangjie-m104-dialectical-reduction
 description: |
   当你面对一个模糊的学习/协作问题（如"学生不发言""学习不好"），想判断它到底出在个人认知、互动、制度还是文化层，或想避免用单一原因草率解释时使用。语言信号：「问题到底出在哪一层」「他是不想还是不会」「沉默是不是就是不努力」「只看分数够不够」。适用于学习困难诊断、课堂/组织问题归因、研究问题定位；不适用于已经明确单一层次、需要立即执行的问题。英文触发：dialectical reduction / multi-level analysis / levels of analysis / competing explanations / units of analysis.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_chapter: 2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链
+source_edition: 当前解析底本的具体版次、卷次编排及页码体系未完整记录；明确列出的原著章号、页码和作者线索按现有材料保留，模型、节次、论点和概念表编号属于解析文件内部锚点。
+source_chapter: 2.3「理论革新：以'辩证还原'代替单层万能解释」；5.1框架一（多层系统框架）；导论第1—2页；6.1论点1；2.2跨学科推断链（其中2.1/2.2/2.3/2.4/2.5/2.6/3.1—3.6/4.1—4.8/5.1/5.3/6.1/6.2/9.3等为解析文件内部锚点；明确列出的原著章号、页码与作者线索另行保留）
 tags: [multi-level, diagnosis, reduction, competing-explanations, systems]
 related_skills: [cangjie-m104-four-gears-loop, cangjie-m104-evidence-chain-budget, cangjie-m104-shared-regulation, cangjie-m104-scaffolding-fading]
 ---
