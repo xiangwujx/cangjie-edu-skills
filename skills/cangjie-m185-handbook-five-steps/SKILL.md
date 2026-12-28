@@ -2,8 +2,9 @@
 name: cangjie-m185-handbook-five-steps
 description: |
   当你要系统设计一个学习干预、教研或培训方案，想按完整流程走一遍并检查缺角时使用。语言信号：「怎么系统搭一个方案」「从哪一步开始」「方案总觉得不完整」「教研/培训体系怎么设计」。适用于干预设计、教研、培训体系搭建、教练与家长辅导；不适用于只要一个即兴教学技巧的场合——手册是地图不是扳手。英文触发：five-step workflow / intervention design / instructional design cycle / define-scan-select-diagnose.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: 第四节「五步可复用流程·手册五诀」；第三节「递进式闭环逻辑链条」；第九节哲学收束；第七节实操方法论
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: 全书28章及五部分结构；界、循、择、察、辨五步是解析者对全书内容的整合工作流，不是Zimmerman与Schunk原著提出的五步模型。
 tags: [workflow, intervention-design, five-steps, srl, systems-thinking]
 related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-four-part-reading, cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecology-map]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-four-part-read
 
 手册的思维引擎是**整合方法论**：它不输出新理论，而输出理论、应用、方法与差异之间的接线图。全书一条弧线——奠基（定义与地图）→机制（认知、发展、动机）→社会化（人际形式）→落地（学科应用）→体检（如何知道）→边界（对谁、在何种文化）→回环（方法证据重新设定理论）。五诀正是这条弧线压缩成的可执行闭环。
 
-五步各有分工：**界**（界定定义）——是自我、共还是共享？认知、动机还是情感？定义不一争论必空；**循**（循四段检索）——理论给坐标、证据给信心、未来给课题、实践给动作；**择**（择测量尺度）——按问题时间尺度选方法；**察**（察社会层级）——先查调节的社会分布，是缺自我调节还是缺可借资源；**辨**（辨差异参数）——干预前查情绪、性别、文化三参数。
+本Skill把全书内容整理为五步阅读与诊断工作流：界定概念、四段检读、选择测量、检查社会调节层级、辨析差异参数。五步是解析者整合流程，不是手册原著提出的统一干预程序。
 
 它对抗的是"技巧包式"干预：任何方案都应能在四部结构中找到自己的位置与缺角——有方法无理论？有理论无应用？有应用无差异考量？作者判断：手册是地图不是扳手，无理论诉求的即时技巧寻找不该用它。哲学收束把调节压成一个闭环——定向（目标与信念）—控制（策略与意志）—反思（判断与归因），并让闭环在自我、他人与工具之间流转。
 
@@ -122,6 +123,13 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-four-part-read
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四节五诀五步、第三节递进式闭环链条、第九节哲学收束、第七节实操多处佐证）／V2 ✓（可外推到培训体系、教练辅导、家长辅导等书中已列及可延伸场景）／V3 ✓（"手册是地图不是扳手""四部看完答案才刚开头"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
