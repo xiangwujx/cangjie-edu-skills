@@ -3,8 +3,8 @@ name: cangjie-m102-device-three-rules
 description: |
   当你想解剖一个知识体系/课程"是怎么被生产出来的"——谁决定谁能学什么、知识如何被转译、如何被认证，或要审计官方知识的生产线时使用。语言信号：「知识是谁定的」「谁能学到什么」「怎么被认证为合法」「官方知识怎么来的」。适用于课程社会学分析、知识体系审计、评价标准溯源、教育政策评估；不适用于单一课堂互动或纯操作执行。英文触发：educational device / distribution rules / recontextualization rules / evaluation rules / official knowledge.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 教育装置篇（第四卷《教学话语的结构》）；F3装置框架；核心立论⑦；第6章核心论点5；第4章关键核心概念「教育装置」（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
+source_edition: Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, Rowman & Littlefield, 2000 revised edition, *Class, Codes and Control*, Vol. 5, ISBN 0-8476-9575-1 (hardcover), 0-8476-9576-X / 9780847695768 (paperback). First edition 1996. The 2000 revision contains an introduction and 11 chapters; Chapters 4, 9 and 11 are additions/revisions, while other chapters revise earlier papers and volumes. Source coverage: publisher-authorized preview includes bibliographic pages, contents, revised-edition introduction and the original-edition introduction “Democracy and Pedagogic Rights” in continuous text; continuous full text of 2000 Chapters 1–11 was not obtained. Distinct source works include Bernstein (1975), *Class, Codes and Control* Vol. III (1977), “Code, Modalities and the Process of Cultural Reproduction” (1981), Vol. IV (1990), and “Vertical and Horizontal Discourse” (1999); these are not interchangeable with the 2000 book.
+source_chapter:候选原著章节：2000修订版Chapter 2 “The Pedagogic Device”（目录定位，连续正文未取得）；直接前置来源是1990年*Class, Codes and Control* Vol. IV Chapter 5，2000年Chapter 2据此修订。分配、重构、评价规则具有层级关系，不是简单线性三步流程。旧解析文件F2、模型2、五步均为内部锚点。
 tags: [device, distribution-rules, recontextualization, evaluation-rules, official-knowledge]
 related_skills: [cangjie-m102-classification-audit, cangjie-m102-pedagogic-rights, cangjie-m102-horizontal-vertical-discourse, cangjie-m102-code-switching-awareness]
 ---
