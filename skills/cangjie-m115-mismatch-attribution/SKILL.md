@@ -3,7 +3,8 @@ name: cangjie-m115-mismatch-attribution
 description: |
   当你或学生反复学不好、把失败归为"我很笨/不够努力"、想找到可改的杠杆时使用。语言信号：「我是不是不适合学这个」「明明很努力就是没效果」「是不是我的方法错了」「怎么从失败里找原因」。适用于成人自学受挫、培训项目低效复盘、孩子学习的自我否定；不适用于能力确需补足（阅读障碍/数学焦虑）或纯粹执行固定流程的场合。英文触发：attribution retraining / method mismatch / self-blame / learning fit / unblame.
 source_book: 《学会学习》 斋藤孝
-source_chapter: 一.2核心立论·立论一；4.2错配归因（Misattribution Correction）；2.4错配诊断经典案例；六.第一步归因解绑；七.1论点一
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列一.2/二.2/三/四.1/4.1/4.2/六/七/八/九等结构与跨书案例线索按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 一.2核心立论·立论一；4.2错配归因（Misattribution Correction）；2.4错配诊断经典案例；六.第一步归因解绑；七.1论点一（其中节次、模型、论点、流程与Part编号为解析文件内部锚点；明确列出的跨书作者/篇名线索另行保留）
 tags: [attribution, self-efficacy, diagnosis, learning-fit, reframe]
 related_skills: [cangjie-m115-learning-fit-diagnosis, cangjie-m115-trial-match-learning, cangjie-m115-need-verify]
 ---
