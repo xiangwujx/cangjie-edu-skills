@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["5"]
 tags: [学习动机, 兴趣, 求知, 内在动机, 外部动机]
 claim_status: [原著明示, 文本概括, 操作化扩展]
+related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m109-motivation-cognitive-drive, cangjie-m137-many-sided-interest-design, cangjie-m140-interest-and-discipline]
 ---
 
 # R — Role
