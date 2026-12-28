@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapter: Chapter 4, The First Stage of Perception: Growth of the Assembly
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Hebb用这一假说解释细胞集合如何在重复刺激中形成，以及一�
 
 ## 验收
 1949年第4章原文直接支持假说表述；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 明确A对B的功能关系、反复/持续参与及后续效率变化三个条件。
+- [ ] 将突触生长等机制保留为原著提出的可能解释，不写成唯一已证实机制。
+- [ ] 不把“fire together, wire together”当作Hebb原文引句。
