@@ -4,6 +4,7 @@ source_book: Johannes Amos Comenius, Didactica Magna (1657)
 source_chapters: 27-31
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Comenius将母育学校对应早期家庭教育，国语学校对应普遍基础
 
 ## 验收
 1657年第27–31章直接支持四级学校结构；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 准确区分母育学校、国语学校、拉丁学校和大学四级结构。
+- [ ] 说明各级学校的年龄、课程与历史宗教/语言条件。
+- [ ] 不将17世纪方案直接作为现代学制的普遍处方。
