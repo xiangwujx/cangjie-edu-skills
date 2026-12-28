@@ -1174,10 +1174,10 @@
     },
     {
       "path": "skills/cangjie-m101-bootstrapping-bridge/SKILL.md",
-      "sha": "e50fe00e30b323576e9bbc5f8fd766af74ed45aa",
+      "sha": "aa5ff2583cd9a3cc6425b1e4fd53d78ffcd3e9dc",
       "parsed": {
         "path": "skills/cangjie-m101-bootstrapping-bridge/SKILL.md",
-        "sha": "e50fe00e30b323576e9bbc5f8fd766af74ed45aa",
+        "sha": "aa5ff2583cd9a3cc6425b1e4fd53d78ffcd3e9dc",
         "name": "cangjie-m101-bootstrapping-bridge",
         "description": "当学习者已有粗略直觉，却要获得精确符号概念（整数、分数、数词系统），且\"讲了定义还是不会用\"时使用。语言信号：「数概念怎么教」「符号阶段能跳过吗」「有直觉但到不了精确」「怎么从模糊到精确」。适用于数学概念教学、符号系统引入、从近似量到精确量的跨越设计；不适用于直觉类精细校准或纯技能操作流程。英文触发：bootstrapping / number words / symbolic scaffolding / conceptual discontinuity / exact integer.",
         "related_skills": [
@@ -1186,13 +1186,8 @@
           "cangjie-m101-domain-split-design",
           "cangjie-m101-logic-triad-audit"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-dual-system-number"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 教数概念、分数或任何精确符号系统，学生\"有感觉但到不了精确\"。\n2. 想设计\"从近似量到精确量\"的过渡脚手架。\n3. 判断教学能不能跳过符号阶段直接进入精确概念。\n4. 解释为什么孩子会数数却不理解整数概念。\n5. 设计从日常经验到形式化记号的概念引入路径。\n\n### 语言信号（出现这些就应激活）\n\n- 「数概念怎么教 / 符号阶段能跳过吗」\n- 「有直觉但到不了精确 / 会数数不懂整数」\n- 「怎么从模糊到精确 / 搭脚手架」\n- 英文：bootstrapping / number words / symbolic scaffolding / exact integer / discontinuity\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-within-core-calibration` 的区别：校准走连续支线、调准直觉；自举走断裂支线、跨越到新系统。直觉类用校准，符号概念类用自举。\n- 与 `cangjie-m101-dual-system-number` 的区别：双系统 skill 辨识\"起点是什么\"；自举 skill 处理\"如何跨越到终点\"。\n- 与 `cangjie-m101-logic-triad-audit` 的区别：审计工具核对三段论齐备；自举专填数量域的\"学习机制\"一格。\n\n---",
+        "relations": [],
+        "trigger": "1. 教数概念、分数或任何精确符号系统，学生\"有感觉但到不了精确\"。\n2. 想设计\"从近似量到精确量\"的过渡脚手架。\n3. 判断教学能不能跳过符号阶段直接进入精确概念。\n4. 解释为什么孩子会数数却不理解整数概念。\n5. 设计从日常经验到形式化记号的概念引入路径。\n\n### 语言信号（出现这些就应激活）\n\n- 「数概念怎么教 / 符号阶段能跳过吗」\n- 「有直觉但到不了精确 / 会数数不懂整数」\n- 「怎么从模糊到精确 / 搭脚手架」\n- 英文：bootstrapping / number words / symbolic scaffolding / exact integer / discontinuity\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-within-core-calibration` 的区别：校准走连续支线、调准直觉；自举走断裂支线、跨越到新系统。直觉类用校准，符号概念类用自举。\n- 与 `cangjie-m101-dual-system-number` 的区别：双系统 skill 辨识\"起点是什么\"；自举 skill 处理\"如何跨越到终点\"。\n- 与 `cangjie-m101-logic-triad-audit` 的区别：审计工具核对三段论齐备；自举专填数量域的\"学习机制\"一格。",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
           "bootstrapping",
@@ -1207,12 +1202,12 @@
     },
     {
       "path": "skills/cangjie-m101-core-system-lens/SKILL.md",
-      "sha": "86efe1673ad93f93d6525bd13ad9487a06e267d2",
+      "sha": "4eb2c755447ad467cbe3c61984595988a439f6e4",
       "parsed": {
         "path": "skills/cangjie-m101-core-system-lens/SKILL.md",
-        "sha": "86efe1673ad93f93d6525bd13ad9487a06e267d2",
+        "sha": "4eb2c755447ad467cbe3c61984595988a439f6e4",
         "name": "cangjie-m101-core-system-lens",
-        "description": "当你想知道一个人（尤其婴儿或新手）在未受教育前\"天生带什么\"来理解世界，或要判断某种直觉是不是先天核心时使用。语言信号：「婴儿天生懂什么」「这是本能还是学的」「他的直觉从哪来」「初始概念是什么」。适用于发展心理学分析、设计符合直觉的教学起点、识别朴素物理/数量直觉；不适用于社会文化完全塑造的能力或无先前结构的新任务。英文触发：core cognition / innate principles / initial representational repertoire / naive physics / violation-of-expectation.",
+        "description": "当你想知道一个人（尤其婴儿或新手）在未受教育前\"天生带什么\"来理解世界，或要判断某种直觉是不是先天核心时使用。语言信号：「婴儿天生懂什么」「这是本能还是学的」「他的直觉从哪来」「初始概念是什么」。适用于发展心理学分析、设计符合直觉的教学起点、识别物理域初始表征；数量域请使用专门的双系统分析；不适用于社会文化完全塑造的能力或无先前结构的新任务。英文触发：core cognition / innate principles / initial representational repertoire / naive physics / violation-of-expectation.",
         "related_skills": [
           "cangjie-m101-logic-triad-audit",
           "cangjie-m101-within-core-calibration",
@@ -1220,21 +1215,8 @@
           "cangjie-m101-domain-split-design",
           "cangjie-m136-deep-knowledge-triad"
         ],
-        "relations": [
-          {
-            "type": "part-of",
-            "target": "cangjie-m101-logic-triad-audit"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-logic-triad-audit"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-within-core-calibration"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 想知道婴儿/幼儿/新手在不教之前\"天然懂什么\"。\n2. 判断某个直觉（如\"物体不会穿墙\"）是先天核心还是后天习得。\n3. 设计教学起点：先摸清学习者的朴素物理/数量直觉。\n4. 解释\"为什么孩子会有某个看似错误却顽固的预期\"。\n5. 评审一个\"先天 vs 后天\"主张，需要识别初始表征假说。\n\n### 语言信号（出现这些就应激活）\n\n- 「婴儿天生懂什么 / 这是本能还是学的」\n- 「他的直觉从哪来 / 初始概念是什么」\n- 「为什么孩子总觉得…… / 朴素物理」\n- 英文：core cognition / innate principles / naive physics / initial repertoire / violation-of-expectation\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-within-core-calibration` 的区别：本 skill 只\"识别\"初始核心里有什么；校准 skill 处理\"核心系统内如何精细化学习\"。\n- 与 `cangjie-m101-dual-system-number` 的区别：核心系统透镜覆盖物理域的先天原则；数量双系统专门处理\"对象档案＋模拟数量\"的数量域初始表征。\n- 与 `cangjie-m101-logic-triad-audit` 的区别：透镜填三段论的\"初始库\"一格；审计工具检查三格是否齐备。\n\n---",
+        "relations": [],
+        "trigger": "1. 想知道婴儿/幼儿/新手在不教之前\"天然懂什么\"。\n2. 判断某个直觉（如\"物体不会穿墙\"）是先天核心还是后天习得。\n3. 设计教学起点：先摸清学习者的朴素物理/数量直觉。\n4. 解释\"为什么孩子会有某个看似错误却顽固的预期\"。\n5. 评审一个\"先天 vs 后天\"主张，需要识别初始表征假说。\n\n### 语言信号（出现这些就应激活）\n\n- 「婴儿天生懂什么 / 这是本能还是学的」\n- 「他的直觉从哪来 / 初始概念是什么」\n- 「为什么孩子总觉得…… / 朴素物理」\n- 英文：core cognition / innate principles / naive physics / initial repertoire / violation-of-expectation\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-within-core-calibration` 的区别：本 skill 只\"识别\"初始核心里有什么；校准 skill 处理\"核心系统内如何精细化学习\"。\n- 与 `cangjie-m101-dual-system-number` 的区别：核心系统透镜覆盖物理域的先天原则；数量双系统专门处理\"对象档案＋模拟数量\"的数量域初始表征。\n- 与 `cangjie-m101-logic-triad-audit` 的区别：透镜填三段论的\"初始库\"一格；审计工具检查三格是否齐备。",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
           "core-cognition",
@@ -1249,76 +1231,72 @@
     },
     {
       "path": "skills/cangjie-m101-domain-split-design/SKILL.md",
-      "sha": "e6ed184d7c476efd8afe4dddc26da3439a51e6b3",
+      "sha": "9540cd343837dcd33038e65153e80a2f7818a0a5",
       "parsed": {
         "path": "skills/cangjie-m101-domain-split-design/SKILL.md",
-        "sha": "e6ed184d7c476efd8afe4dddc26da3439a51e6b3",
+        "sha": "9540cd343837dcd33038e65153e80a2f7818a0a5",
         "name": "cangjie-m101-domain-split-design",
-        "description": "当你要为不同性质的学习目标选择教学策略——判断该\"校准直觉\"还是该\"搭符号桥\"，避免用一种方法教所有内容时使用。语言信号：「直觉类的能早教吗」「概念类的怎么教」「两种内容能用一套教法吗」「教学策略怎么选」。适用于课程与教学设计、早教方案、区分直觉训练与符号概念教学；不适用于目标性质未查明或单一策略已够用的场合。英文触发：domain-split / calibration vs bootstrapping / intuitive targets / conceptual targets / teaching strategy selection.",
+        "description": "当不同知识目标可能涉及系统内表征丰富化或新表征资源建构时，使用本Skill比较物理知识与数量知识两个案例，选择合适的学习机制假设。它是跨案例综合工具，不是作者提出的普遍教学分类。适用于学习机制分析与教学设计前置判断；不适用于仅凭学科名称直接决定教法。",
         "related_skills": [
           "cangjie-m101-within-core-calibration",
           "cangjie-m101-bootstrapping-bridge",
           "cangjie-m101-logic-triad-audit",
-          "cangjie-m101-dual-case-juxtaposition"
+          "cangjie-m101-core-system-lens",
+          "cangjie-m101-dual-system-number"
         ],
         "relations": [
           {
             "type": "composes-with",
             "target": "cangjie-m101-within-core-calibration"
+          },
+          {
+            "type": "composes-with",
+            "target": "cangjie-m101-bootstrapping-bridge"
+          },
+          {
+            "type": "audited-by",
+            "target": "cangjie-m101-logic-triad-audit"
           }
         ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 设计课程/培训方案，面对一组性质不同的学习目标。\n2. 判断某项内容能否早教、该用什么策略教。\n3. 发现\"用同一方法教不同内容，有的有效有的无效\"。\n4. 评审一个\"万能教学法\"主张。\n5. 把发展理论转化为教育干预时，需要标注机制归属。\n\n### 语言信号（出现这些就应激活）\n\n- 「直觉类的能早教吗 / 概念类的怎么教」\n- 「两种内容能用一套教法吗 / 策略怎么选」\n- 「为什么这个方法教 A 有效、教 B 无效」\n- 英文：domain-split / calibration vs bootstrapping / intuitive targets / conceptual targets / teaching strategy selection\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-within-core-calibration` 的区别：校准 skill 是被路由到的\"直觉类\"执行路径；本 skill 是上层的分类与路由决策。\n- 与 `cangjie-m101-bootstrapping-bridge` 的区别：自举 skill 是被路由到的\"概念类\"执行路径；本 skill 决定何时该走自举。\n- 与 `cangjie-m101-dual-case-juxtaposition` 的区别：并置 skill 处理\"怎么论证框架\"，本 skill 处理\"怎么选择教法\"——前者是写作结构，后者是教学决策。\n\n---",
+        "trigger": "",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
-          "domain-split",
-          "teaching-strategy",
-          "calibration-vs-bootstrapping",
-          "curriculum-design",
-          "early-education"
+          "domain-specific-learning",
+          "within-system-learning",
+          "conceptual-discontinuity",
+          "mechanism-selection"
         ],
-        "has_a2": true,
+        "has_a2": false,
         "has_related_field": true
       }
     },
     {
       "path": "skills/cangjie-m101-dual-case-juxtaposition/SKILL.md",
-      "sha": "c4896998046ffafc727abc39f1e52ab2abade3ff",
+      "sha": "889aefadda30f2ccbff4490d27cd77725ba29801",
       "parsed": {
         "path": "skills/cangjie-m101-dual-case-juxtaposition/SKILL.md",
-        "sha": "c4896998046ffafc727abc39f1e52ab2abade3ff",
+        "sha": "889aefadda30f2ccbff4490d27cd77725ba29801",
         "name": "cangjie-m101-dual-case-juxtaposition",
-        "description": "当你要写一个综述、论证一个框架能容纳多种现象，或需要用两个立场互补的案例划清框架边界时使用。语言信号：「怎么写综述」「两个案例够不够」「怎么显示框架边界」「立场不同硬凑一致吗」。适用于综述写作、框架论证、对比案例设计、保留真实分歧的合著；不适用于单一案例深度研究或只需一个明确结论的场合。英文触发：dual-case juxtaposition / contrasting cases / framework boundary / review writing / productive tension.",
-        "related_skills": [
-          "cangjie-m101-logic-triad-audit",
-          "cangjie-m101-within-core-calibration",
-          "cangjie-m101-bootstrapping-bridge",
-          "cangjie-m101-domain-split-design"
-        ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-logic-triad-audit"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 写一篇综述或文献回顾，想用两个互补案例撑起框架。\n2. 论证某框架能容纳多种（甚至相反）现象。\n3. 做对比案例研究，想让边界从张力中显现。\n4. 组织合著/多方观点，想保留真实分歧而非硬凑一致。\n5. 评审一篇综述，检查它是否只挑了同质案例、抹平了分歧。\n\n### 语言信号（出现这些就应激活）\n\n- 「怎么写综述 / 文献回顾怎么组织」\n- 「两个案例够不够 / 怎么显示框架边界」\n- 「立场不同硬凑一致吗 / 保留分歧」\n- 英文：dual-case / contrasting cases / framework boundary / review writing / productive tension\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-logic-triad-audit` 的区别：三段论审计是清单内容（填什么），双案例并置是用以交付清单的写作结构（怎么呈现）。\n- 与 `cangjie-m101-domain-split-design` 的区别：分域决策是教学策略路由（校准 vs 自举），双案例并置是写作/论证结构；前者处理\"教什么\"，后者处理\"怎么论证\"。\n- 与 `cangjie-m101-within-core-calibration` 的区别：校准 skill 处理单一连续支线的训练；本 skill 处理把连续与断裂两条支线并置呈现。\n\n---",
+        "description": "已退役：本Skill原有“双案例并置法”没有原著依据，且其有效内容已并入 cangjie-m101-domain-split-design。不得再作为独立方法触发；遇到物理知识与数量知识的机制比较任务时，改用 domain-split-design。",
+        "related_skills": [],
+        "relations": [],
+        "trigger": "",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
-          "dual-case",
-          "juxtaposition",
-          "framework-boundary",
-          "review-writing",
-          "productive-tension"
+          "retired",
+          "superseded",
+          "no-trigger"
         ],
-        "has_a2": true,
+        "has_a2": false,
         "has_related_field": true
       }
     },
     {
       "path": "skills/cangjie-m101-dual-system-number/SKILL.md",
-      "sha": "40d06451d65c7a357b6360cfa086f800cbb7f1b2",
+      "sha": "057a9137a7a0b4fe9048e9cf5cff76450630957c",
       "parsed": {
         "path": "skills/cangjie-m101-dual-system-number/SKILL.md",
-        "sha": "40d06451d65c7a357b6360cfa086f800cbb7f1b2",
+        "sha": "057a9137a7a0b4fe9048e9cf5cff76450630957c",
         "name": "cangjie-m101-dual-system-number",
         "description": "当你要判断一个人的数量直觉来自哪套系统——是精确数小集合、还是近似大数量感，或要解释\"能分辨几个 vs 会估算多少\"的差异时使用。语言信号：「他是怎么数数的」「小集合和大数量一样吗」「数感是哪来的」「近似和精确怎么回事」。适用于数量认知诊断、婴幼儿数量能力评估、设计数量教学起点；不适用于语言符号系统与精确整数概念本身的获得了（那走自举）。英文触发：object files / approximate number system / numerosity / subitizing / quantity representation.",
         "related_skills": [
@@ -1327,13 +1305,8 @@
           "cangjie-m101-domain-split-design",
           "cangjie-m101-logic-triad-audit"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-bootstrapping-bridge"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 诊断学习者的数量能力：是靠精确追踪小集合，还是粗略估计大集合。\n2. 解释\"能分辨 3 个 vs 会估算一堆\"的差异。\n3. 设计数量教学起点：先练精确小集合，还是先练近似量感。\n4. 评审一个\"数感天生/单一\"的主张。\n5. 分析婴幼儿或动物的数量行为来自哪套系统。\n\n### 语言信号（出现这些就应激活）\n\n- 「他是怎么数数的 / 小集合和大数量一样吗」\n- 「数感是哪来的 / 近似和精确怎么回事」\n- 「能分辨几个 / 会估算多少」\n- 英文：object files / approximate number system / subitizing / numerosity / quantity representation\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-bootstrapping-bridge` 的区别：本 skill 辨识\"数量起点是什么\"；自举 skill 处理\"如何跨越到精确整数\"。\n- 与 `cangjie-m101-core-system-lens` 的区别：核心透镜覆盖物理域的先天原则；本 skill 专用于数量域的双系统初始表征。\n- 与 `cangjie-m101-logic-triad-audit` 的区别：审计工具核对三段论齐备；本 skill 具体填数量域的\"初始库\"一格。\n\n---",
+        "relations": [],
+        "trigger": "1. 诊断学习者的数量能力：是靠精确追踪小集合，还是粗略估计大集合。\n2. 解释\"能分辨 3 个 vs 会估算一堆\"的差异。\n3. 设计数量教学起点：先练精确小集合，还是先练近似量感。\n4. 评审一个\"数感天生/单一\"的主张。\n5. 分析婴幼儿或动物的数量行为来自哪套系统。\n\n### 语言信号（出现这些就应激活）\n\n- 「他是怎么数数的 / 小集合和大数量一样吗」\n- 「数感是哪来的 / 近似和精确怎么回事」\n- 「能分辨几个 / 会估算多少」\n- 英文：object files / approximate number system / subitizing / numerosity / quantity representation\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-bootstrapping-bridge` 的区别：本 skill 辨识\"数量起点是什么\"；自举 skill 处理\"如何跨越到精确整数\"。\n- 与 `cangjie-m101-core-system-lens` 的区别：核心透镜覆盖物理域的先天原则；本 skill 专用于数量域的双系统初始表征。\n- 与 `cangjie-m101-logic-triad-audit` 的区别：审计工具核对三段论齐备；本 skill 具体填数量域的\"初始库\"一格。",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
           "object-files",
@@ -1348,29 +1321,19 @@
     },
     {
       "path": "skills/cangjie-m101-logic-triad-audit/SKILL.md",
-      "sha": "8d849140e447a157b676545793a9579a804a9e09",
+      "sha": "6bbe32542381e9c2bedfd4cd1cceb0a670a9ae9a",
       "parsed": {
         "path": "skills/cangjie-m101-logic-triad-audit/SKILL.md",
-        "sha": "8d849140e447a157b676545793a9579a804a9e09",
+        "sha": "6bbe32542381e9c2bedfd4cd1cceb0a670a9ae9a",
         "name": "cangjie-m101-logic-triad-audit",
-        "description": "当你面对一个关于\"人如何获得某种能力/知识\"的发展理论、学习方案或教育主张，想判断它是否逻辑完整、缺哪一块时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.",
+        "description": "当你评估一个关于概念或能力如何发展的解释，想检查它是否交代初始表征资源、起点与终点差异及学习机制时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.",
         "related_skills": [
           "cangjie-m101-core-system-lens",
           "cangjie-m101-bootstrapping-bridge",
-          "cangjie-m101-dual-case-juxtaposition",
           "cangjie-m101-domain-split-design"
         ],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-core-system-lens"
-          },
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-dual-case-juxtaposition"
-          }
-        ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 评审一个学习/发展理论，想知道它逻辑上是否站得住。\n2. 设计培训或学习方案，检查是否漏掉了\"起点—差距—路径\"中的某一段。\n3. 写文献综述，需要一个能把各家理论摆在同一张表上的框架。\n4. 面对\"先天还是后天\"的争论，想跳出站队、找到可讨论的共同结构。\n5. 检查自己的论证：是否只说了\"人一开始怎样\"或\"要努力学\"，却没说清差距和机制。\n\n### 语言信号（出现这些就应激活）\n\n- 「这理论说得通吗 / 逻辑上完整吗 / 它少了什么环节」\n- 「先天还是后天 / 白板还是天生 / 是宿命还是可教」\n- 「怎么评估一个学习理论 / 用什么框架审方案」\n- 英文：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-core-system-lens` 的区别：三段论审计检查\"理论是否齐备三件\"，核心系统透镜只负责填好其中\"初始库\"这一件。\n- 与 `cangjie-m101-domain-split-design` 的区别：审计工具判定理论合格与否；分域决策在合格之后决定\"用校准还是自举\"的教学策略。\n- 与 `cangjie-m101-dual-case-juxtaposition` 的区别：三段论是清单内容，双案例并置是交付清单的写作结构。\n\n---",
+        "relations": [],
+        "trigger": "1. 评审一个学习/发展理论，想知道它逻辑上是否站得住。\n2. 设计培训或学习方案，检查是否漏掉了\"起点—差距—路径\"中的某一段。\n3. 写文献综述，需要一个能把各家理论摆在同一张表上的框架。\n4. 面对\"先天还是后天\"的争论，想跳出站队、找到可讨论的共同结构。\n5. 检查自己的论证：是否只说了\"人一开始怎样\"或\"要努力学\"，却没说清差距和机制。\n\n### 语言信号（出现这些就应激活）\n\n- 「这理论说得通吗 / 逻辑上完整吗 / 它少了什么环节」\n- 「先天还是后天 / 白板还是天生 / 是宿命还是可教」\n- 「怎么评估一个学习理论 / 用什么框架审方案」\n- 英文：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-core-system-lens` 的区别：三段论审计检查\"理论是否齐备三件\"，核心系统透镜只负责填好其中\"初始库\"这一件。\n- 与 `cangjie-m101-domain-split-design` 的区别：审计工具判定理论合格与否；分域决策在合格之后决定\"用校准还是自举\"的教学策略。\n- 已退役的双案例并置Skill不再参与调用；本Skill只审查概念发展解释的逻辑构成。",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
           "theory-audit",
@@ -1385,12 +1348,12 @@
     },
     {
       "path": "skills/cangjie-m101-within-core-calibration/SKILL.md",
-      "sha": "80527bb5a81c5f004a929b1c7b8da41cae487b72",
+      "sha": "c0cb7fd835c3ae48ab02bf07dc1c238090e96a53",
       "parsed": {
         "path": "skills/cangjie-m101-within-core-calibration/SKILL.md",
-        "sha": "80527bb5a81c5f004a929b1c7b8da41cae487b72",
+        "sha": "c0cb7fd835c3ae48ab02bf07dc1c238090e96a53",
         "name": "cangjie-m101-within-core-calibration",
-        "description": "当你想培养的是\"直觉类\"能力（物理预期、估算、感知判断），想知道它能否早早训练、如何在核心系统内部精细化而不是替换时使用。语言信号：「直觉能练吗」「能不能早点教」「怎么把估计练准」「要改掉他的直觉吗」。适用于早教设计、直觉/感知类技能训练、校准已有核心系统；不适用于精确符号概念（整数、分数）的获得，那需要跨越式自举。英文触发：within-core learning / calibration / intuitive physics / early training / perceptual refinement.",
+        "description": "当学习者在同一物理事件类别中观察到不同结果，却尚未识别决定结果的关键条件，或教学只提供反馈而未促成解释时，使用解释性变量学习机制。核心步骤是对比结果、识别条件、依据已有知识形成解释；不使用固定三级训练梯度。",
         "related_skills": [
           "cangjie-m101-core-system-lens",
           "cangjie-m101-bootstrapping-bridge",
@@ -1403,20 +1366,27 @@
             "target": "cangjie-m101-core-system-lens"
           },
           {
-            "type": "composes-with",
+            "type": "contrasts-with",
+            "target": "cangjie-m101-bootstrapping-bridge"
+          },
+          {
+            "type": "part-of",
             "target": "cangjie-m101-domain-split-design"
+          },
+          {
+            "type": "audited-by",
+            "target": "cangjie-m101-logic-triad-audit"
           }
         ],
-        "trigger": "### 用户会在什么情境下需要这个 skill？\n\n1. 想训练估算、感知判断、物理直觉等\"直觉类\"能力。\n2. 判断某项能力能否早教、从多大开始训练。\n3. 面对学习者已有的粗略直觉，想调准而非推翻。\n4. 设计感知/运动类技能的精细化训练方案。\n5. 评审一个\"直觉不可教\"或\"必须彻底纠正直觉\"的主张。\n\n### 语言信号（出现这些就应激活）\n\n- 「直觉能练吗 / 能不能早点教」\n- 「怎么把估计练准 / 精细化训练」\n- 「要改掉他的直觉吗 / 调准而非推翻」\n- 英文：within-core learning / calibration / intuitive physics / early training / perceptual refinement\n\n### 与相邻 skill 的区分\n\n- 与 `cangjie-m101-bootstrapping-bridge` 的区别：校准处理\"连续、系统内精细化\"；自举处理\"断裂、跨系统新表征\"。直觉类用校准，符号概念类用自举。\n- 与 `cangjie-m101-core-system-lens` 的区别：透镜只识别核心里有什么；校准处理识别后如何在系统内训练。\n- 与 `cangjie-m101-domain-split-design` 的区别：分域决策是上层路由，决定\"该走校准还是自举\"；本 skill 是被路由到的其中一条路径。\n\n---",
+        "trigger": "",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
           "within-core-learning",
-          "calibration",
-          "intuitive-physics",
-          "early-education",
-          "refinement"
+          "explanation-based-learning",
+          "variable-identification",
+          "physical-reasoning"
         ],
-        "has_a2": true,
+        "has_a2": false,
         "has_related_field": true
       }
     },
@@ -33042,5 +33012,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M67 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
+  "sha_refresh_note": "Skill blob SHAs and parsed metadata refreshed after M101 method remediation; graph node and edge structure remains 908 nodes and existing validated relations, with retired M101 dual-case node retained only as a no-trigger migration record."
 }
