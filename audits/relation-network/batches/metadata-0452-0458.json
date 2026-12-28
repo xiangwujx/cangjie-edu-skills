@@ -1,0 +1,95 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 452,
+    "end": 458,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m122-configuration-comparison",
+      "related_skills": [
+        "cangjie-m122-history-relativity",
+        "cangjie-m122-zone-mode-form",
+        "cangjie-m122-read-situation-four-questions",
+        "cangjie-m122-crisis-reframe"
+      ],
+      "blob_sha": "e44c4e88d8d9de391c94c84eda475c89f44a78fb"
+    },
+    {
+      "id": "cangjie-m122-crisis-reframe",
+      "related_skills": [
+        "cangjie-m122-eight-stage-map",
+        "cangjie-m122-history-relativity",
+        "cangjie-m122-identity-seam",
+        "cangjie-m122-read-situation-four-questions"
+      ],
+      "blob_sha": "0d0a4cbdb3a113b36352eb2acdc4af0e9ae92ef8"
+    },
+    {
+      "id": "cangjie-m122-eight-stage-map",
+      "related_skills": [
+        "cangjie-m122-crisis-reframe",
+        "cangjie-m122-identity-seam",
+        "cangjie-m122-zone-mode-form",
+        "cangjie-m122-read-situation-four-questions"
+      ],
+      "blob_sha": "5ca81f060a3a589a82b906a6f304c95dd39a59c3"
+    },
+    {
+      "id": "cangjie-m122-history-relativity",
+      "related_skills": [
+        "cangjie-m122-crisis-reframe",
+        "cangjie-m122-configuration-comparison",
+        "cangjie-m122-read-situation-four-questions",
+        "cangjie-m122-zone-mode-form",
+        "cangjie-m94-winner-history-audit",
+        "cangjie-m165-curriculum-genealogy"
+      ],
+      "blob_sha": "ecdf93aa85f8d46fa42b9168ea39c9a132c4bb46"
+    },
+    {
+      "id": "cangjie-m122-identity-seam",
+      "related_skills": [
+        "cangjie-m122-crisis-reframe",
+        "cangjie-m122-eight-stage-map",
+        "cangjie-m122-read-situation-four-questions",
+        "cangjie-m122-configuration-comparison"
+      ],
+      "blob_sha": "fe114744bb2e956a553f6bc8be2b4c3f1ac22ddc"
+    },
+    {
+      "id": "cangjie-m122-read-situation-four-questions",
+      "related_skills": [
+        "cangjie-m122-crisis-reframe",
+        "cangjie-m122-history-relativity",
+        "cangjie-m122-zone-mode-form",
+        "cangjie-m122-configuration-comparison"
+      ],
+      "blob_sha": "3f164a6ba66d875f2fc411d23b1d3bd62c0f0704"
+    },
+    {
+      "id": "cangjie-m122-zone-mode-form",
+      "related_skills": [
+        "cangjie-m122-configuration-comparison",
+        "cangjie-m122-eight-stage-map",
+        "cangjie-m122-history-relativity",
+        "cangjie-m122-read-situation-four-questions"
+      ],
+      "blob_sha": "ed20a49d587be2bf6af440160ad09279fba754db"
+    }
+  ],
+  "audit_flags": [
+    "M122 cluster forms a dense reciprocal network around crisis reframing, history relativity, identity and situation-reading; verify whether these are sequential stages, alternative lenses or overlapping triggers.",
+    "M122 history-relativity links to M94 and M165; confirm cross-book purpose and prevent broad history-related matching."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
