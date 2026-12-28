@@ -1,0 +1,96 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 837,
+    "end": 843,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m176-six-misconceptions-purifier",
+      "related_skills": [
+        "cangjie-m176-seven-failures-diagnosis",
+        "cangjie-m176-three-dimension-model",
+        "cangjie-m176-judgment-tentative"
+      ],
+      "blob_sha": "194d20250e6dcb6ec3688882f92f5c24d6bc7034"
+    },
+    {
+      "id": "cangjie-m176-three-dim-nine-step-loop",
+      "related_skills": [
+        "cangjie-m176-seven-failures-diagnosis",
+        "cangjie-m176-six-misconceptions-purifier",
+        "cangjie-m176-judgment-tentative",
+        "cangjie-m175-p4c-nine-step-loop",
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-thinking-teachability"
+      ],
+      "blob_sha": "afcb94c94eb1c48d0ca2cf6c39cf4cd7ffffbe20"
+    },
+    {
+      "id": "cangjie-m176-three-dimension-model",
+      "related_skills": [
+        "cangjie-m176-seven-failures-diagnosis",
+        "cangjie-m176-judgment-tentative",
+        "cangjie-m176-three-dim-nine-step-loop",
+        "cangjie-m176-philosophy-concept-toolkit",
+        "cangjie-m175-three-nature-checkup",
+        "cangjie-m175-community-of-inquiry"
+      ],
+      "blob_sha": "cf9694dd7723a8ba308976632a20f9bd2870a5a0"
+    },
+    {
+      "id": "cangjie-m177-anecdote-writing",
+      "related_skills": [
+        "cangjie-m177-pedagogical-tact",
+        "cangjie-m177-dialogue-circle",
+        "cangjie-m177-tact-seven-questions",
+        "cangjie-m177-kairos-timing",
+        "cangjie-m73-non-evaluative-observation",
+        "cangjie-m121-documentation-trace",
+        "cangjie-m127-study-the-child",
+        "cangjie-m168-continuous-observation-diary"
+      ],
+      "blob_sha": "2d17f07df4ba246dc50fd779830f219a3da90a0f"
+    },
+    {
+      "id": "cangjie-m177-child-world-restraint",
+      "related_skills": [
+        "cangjie-m177-pedagogical-tact",
+        "cangjie-m177-trust-audit",
+        "cangjie-m177-kairos-timing",
+        "cangjie-m177-anecdote-writing"
+      ],
+      "blob_sha": "8105fc174a8c81fb0bfc312e590fe4b5a3b9b4db"
+    },
+    {
+      "id": "cangjie-m177-dialogue-circle",
+      "related_skills": [
+        "cangjie-m177-anecdote-writing",
+        "cangjie-m177-trust-audit",
+        "cangjie-m177-kairos-timing",
+        "cangjie-m177-pedagogical-tact"
+      ],
+      "blob_sha": "e00d6bb318abe1abd709376f6ea5743e31960b12"
+    },
+    {
+      "id": "cangjie-m177-kairos-timing",
+      "related_skills": [
+        "cangjie-m177-pedagogical-tact",
+        "cangjie-m177-anecdote-writing",
+        "cangjie-m177-tact-seven-questions",
+        "cangjie-m177-dialogue-circle"
+      ],
+      "blob_sha": "39b6ee3918e02c248aa7f1a036c2b547758d3f31"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
