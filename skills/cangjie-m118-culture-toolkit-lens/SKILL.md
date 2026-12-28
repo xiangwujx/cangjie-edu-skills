@@ -3,6 +3,7 @@ name: cangjie-m118-culture-toolkit-lens
 description: |
   当你设计一门课/一场教育，却只盯着课程、标准与测验，想追问"这背后是哪种文化、谁的目标"时使用。语言信号：「教育到底为了什么」「这只是刷题吗」「不同文化怎么教」「标准答案之外还有什么」。适用于课程定位、教育哲学反思、跨文化教学设计、研学主题立意；不适用于纯技法训练或只需按既定流程执行的场合。英文触发：culture shapes mind / cultural toolkit / what is education for / cultural lens.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
+source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
 source_chapter: 第1章「文化、心智与教育」；一、底层总纲·1.1/1.2；四、关键核心概念·文化形塑心灵；九、高阶认知启示·文化立境器
 tags: [culture, mind, education-philosophy, toolkit, situated]
 related_skills: [cangjie-m118-folk-pedagogy-diagnosis, cangjie-m118-three-time-curriculum, cangjie-m118-possibility-audit, cangjie-m118-culture-nine-step-loop]
