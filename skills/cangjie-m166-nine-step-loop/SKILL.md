@@ -1,12 +1,12 @@
 ---
 name: cangjie-m166-nine-step-loop
 description: |
-  当你有一节"标准件"课要完整改造成思维课，或要系统推进课程开发/课堂改造/教师更新、需要一个可从头走到尾的操作流程时使用。语言信号：「一节标准件课怎么改」「思维课完整怎么做」「从备课到复盘的流程」「改造走不下去」。适用于一堂课的改造、教研流程设计、思维教育项目落地；不适用于只需单点技巧（只改一个提问）或纯知识传递目标。英文触发：nine-step loop / thinking lesson redesign / from checkup to culture / complete thinking-teaching workflow。
+  当你要把以知识讲授和标准答案为中心的常规课，系统改造成以学生思维生长为中心的课堂，并同步设计提问、等待、教师自检、习惯和文化复盘时使用。它是思维教育的课堂改造流程；若任务是概念发展与迁移检验，使用 M103；若是审查教育是否发生精神相遇，使用 M87。英文触发：thinking lesson redesign / thinking-centered classroom / teacher reflection and culture.
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
 source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
 source_chapter: 第三版第1—5章整体。九步闭环是解析者整合流程，不是第三版原书明列的九步模型。
 tags: [nine-step, workflow, lesson-redesign, thinking-loop, implementation]
-related_skills: [cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-ignition-point, cangjie-m166-question-reframing, cangjie-m166-five-dimension-system]
+related_skills: [cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-ignition-point, cangjie-m166-question-reframing, cangjie-m166-five-dimension-system, cangjie-m87-nine-step-loop, cangjie-m103-nine-step-loop]
 ---
 
 # 九步闭环：把一节"标准件"课改造成思维课的完整流程
@@ -51,26 +51,21 @@ related_skills: [cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-igni
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 手上有一节"标准件"课，想完整改造，不知从哪步开始。
-2. 做过单点改进但效果不稳，想要一个从头到尾的流程。
-3. 做教研/教研活动设计，需要一个可复用的改造模板。
-4. 推进思维教育项目，需要"诊断—改造—复盘"的完整闭环。
-5. 想把一个理念从备课一路落到文化复盘。
+1. 你要把一堂以讲解、记忆和标准答案为主的课改造成思维课。
+2. 课堂已有学科内容，但学生缺少提出问题、说明理由、比较证据和自主判断的机会。
+3. 你需要把课堂提问、等待时间、教师角色和长期思维文化纳入同一改造流程。
 
 ### 语言信号（出现这些就应激活）
 
-- 「一节标准件课怎么改 / 思维课完整怎么做」
-- 「从备课到复盘的流程 / 改造走不下去」
-- 「九步闭环 / 从体检到文化复盘」
-- 英文：nine-step loop / thinking lesson redesign / complete thinking-teaching workflow
+- 「把这节标准件课改成思维课」
+- 「怎样让学生真正思考，而不只是记答案」
+- 「从提问改造到课堂文化如何形成」
+- 英文：thinking lesson redesign / thinking-centered classroom / teacher reflection and culture
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m166-knowledge-base-checkup` 的区别：体检只是九步的第一步；九步是全流程。
-- 与 `cangjie-m166-thinking-ignition-point` 的区别：点火处是第二步的深挖；本 skill 统筹全序列，点火处只是其中一环。
-- 与 `cangjie-m166-five-dimension-system` 的区别：五维是静态战略结构；九步是动态操作时序。
-
----
+- 与M87不同：M166是思维教学设计和课堂文化改造，不以精神相遇作为总评标准。
+- 与M103不同：M166围绕思维能力和课堂结构改造；M103围绕概念结构形成、发展窗口和迁移检验。
 
 ## E — 可执行步骤 (Execution)
 
