@@ -2,8 +2,9 @@
 name: cangjie-m175-response-chain
 description: |
   当你的课堂/会议/群聊里大家轮流发言却互不相接，像一串独白而非一场对话时使用。语言信号：「你说的和我说的接不上」「大家各讲各的」「发言里全是独白」「怎么让发言真的对上」。适用于课堂讨论、会议、家庭对话、线上讨论区；不适用于需要依次汇报各自独立进展的场合，也不当成僵化形式强求。英文触发：response chain / building on others' ideas / dialogic response / link your reply.
-source_book: 《教室里的哲学》 马修·李普曼
-source_chapter: 4.2回应链精释；6第五步·回应链（Chain）；9.1回应链对话术；11终极一句话总括
+source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
+source_chapter: 1980年第二版Part II关于教师行为、课堂讨论与探究方法的论述；回应链句式模板及发言轮次规则为本Skill操作化，不是Lipman原著的固定话术。
 tags: [response-chain, dialogue, listening, reasoning, facilitation]
 related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-teacher-withdrawal, cangjie-m175-p4c-nine-step-loop]
 ---
@@ -20,9 +21,9 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-teacher-withdra
 
 ## I — 方法论骨架 (Interpretation)
 
-回应链是探究共同体的发言规则，也是把独白接成对话的最小可操作动作。它的句式模板是"我同意/不同意刚才某某的观点，因为……"——一个句式同时强制了三件事：你必须听前一个人说了什么（听）、你必须表明立场（判断）、你必须给理由（推理）。
+回应链是本Skill为促进相互倾听与理由回应而设计的发言结构。句式“我同意/不同意……因为……”是操作模板，不是Lipman原著固定话术；也不能保证每次发言都真正理解了前一位同学。
 
-它对抗的是皮亚杰式的"集体独白"：大家依次发言，看似热闹，实则每个人的话都不接别人的话。回应链把个体思维接入公共推理的轨道，使思维从"各说各的"变成"彼此碰撞、互相修正"。李普曼把它视为"制度化矫正集体独白"的机制。
+它对抗的是皮亚杰式的"集体独白"：大家依次发言，看似热闹，实则每个人的话都不接别人的话。回应链把个体思维接入公共推理的轨道，使思维从"各说各的"变成"彼此碰撞、互相修正"。本Skill将回应链视为减少彼此无关发言的一种课堂结构；不把它归为Lipman原著正式命名的“制度化矫正集体独白”机制。
 
 机制的关键在于"形式先行"：初期回应链会显得僵硬、机械，但这是共同体成形的必经之痛——熟练后形式退隐，真正的对话浮现。李普曼明确边界：形式先行不是目的；若停在形式，就只是礼貌的轮流表态。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-teacher-withdra
 - **问题**：教师问、学生答，三分钟冷场，发言彼此不相接。
 - **方法论的使用**：规定发言必须回应同学——一个孩子说"我不同意小雨，因为狼可以吃饱肚子而不吃小猪"。
 - **结论**：回应链把独白接成对话，是共同体成形的关键一步。
-- **结果**：发言率上升，一学期后作文说理质量显著提升，"思维自己会走路"。
+- **结果**：将发言回应质量和理由完整性设为评估指标；无实际课堂数据时不报告显著提升。
 
 ### 案例 2：四场景通用对话术（9.1、9.2）
 - **问题**：会议、家庭、网络发言常变成各说各的。
@@ -117,6 +118,14 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-teacher-withdra
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2回应链精释、6第五步、9.1对话术、11终括多处佐证）／V2 ✓（可外推到会议、家庭、网络发言等书中未明说的场景）／V3 ✓（"回应链把独白编织成对话""形式先行是必经之痛"为反直觉判断）
-- **来源文件**：马修·李普曼《教室里的哲学》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
+- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
+- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
+- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
+- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
+- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
+- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
+- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **审计日期**：2026-12-28
