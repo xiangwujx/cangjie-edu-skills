@@ -6,7 +6,7 @@ source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第七章（原理七；章首页188，正文188—216）；第二节原理七分条；第五节论点六；第四节五步流程⑤放；附录F「Exam Wrappers」pp. 251–254；第七节「移交循环」模型（蒸馏材料）
 tags: [self-regulated-learning, exam-wrapper, metacognition, scaffold-fading, autonomy]
-related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-motivation-three-plug, cangjie-m154-development-climate-fit]
+related_skills: [cangjie-m154-targeted-practice-feedback, cangjie-m154-prior-knowledge-probe, cangjie-m154-motivation-three-plug, cangjie-m154-development-climate-fit, cangjie-m136-metacognition-loop, cangjie-m184-three-cycle-model, cangjie-m185-regulation-ecology-map]
 ---
 
 # 移交循环：自主不是放任，是把诊断钥匙交到学生手里
