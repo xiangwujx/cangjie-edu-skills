@@ -1,7 +1,7 @@
 ---
 name: cangjie-m171-definition-reset
 description: |
-  当你发现某个权威定义是循环论证、用测量工具反过来定义被测量的东西，或某领域把"能测到的"误当"存在的全部"时使用。语言信号：「这不就是循环定义吗」「凭什么用分数定义人」「测不到的就等于不存在吗」。适用于概念澄清、打破指标霸权、学术范式批判、组织重新定义核心目标；不适用于定义本身清晰且无争议的场合。英文触发：redefine the metric / circular definition / definition power / operationalization critique / g factor.
+  当你发现某个权威定义是循环论证、用测量工具反过来定义被测量的东西，或某领域把"能测到的"误当"存在的全部"时使用。语言信号：「这不就是循环定义吗」「凭什么用分数定义人」「测不到的就等于不存在吗」。适用于概念澄清、打破指标霸权、学术范式批判、组织重新定义核心目标；不适用于定义本身清晰且无争议的场合。英文触发：redefine the metric / circular definition / definition power / operationalization critique.
 source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
 source_edition: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983, 440 pp., ISBN 9780465025084; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107 (catalogued as 440 or 496 pp.); 20th-anniversary ed., Basic Books, 2004, 440 pp. The 2013 Chinese translation 《智能的结构》 (沈致隆译, 浙江人民出版社, ISBN 9787213056154) is based on the 20th-anniversary text and includes the 20th-anniversary introduction plus the 1993 introduction as an appendix; page counts vary by catalogue (470/492). The 2011 third English edition is a separate 30th-anniversary edition, 528 pp., ISBN 9780465024339. Cross-book sources: *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111; *The Unschooled Mind*, Basic Books, 1991, ISBN 9780465088959; *Multiple Intelligences: The Theory in Practice. A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222 (Gardner and Project Zero colleagues).
 source_chapter: *Frames of Mind* (1983), Chapter 4, p.63，智能工作定义；*Intelligence Reframed* (1999), pp.33—34，修订定义。
@@ -64,7 +64,7 @@ Gardner在1983年《Frames of Mind》第4章把智能定义为解决问题或创
 - 「这不就是循环定义吗 / 自己定义自己」
 - 「测不到的就等于不存在吗 / 唯分数论」
 - 「凭什么用这个指标定义人 / 指标绑架目标」
-- 英文：circular definition / redefine the metric / operationalization critique / g factor
+- 英文：circular definition / redefine the metric / operationalization critique
 
 ### 与相邻 skill 的区分
 
