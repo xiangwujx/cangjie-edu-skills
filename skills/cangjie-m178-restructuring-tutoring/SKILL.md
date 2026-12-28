@@ -2,8 +2,9 @@
 name: cangjie-m178-restructuring-tutoring
 description: |
   当你辅导别人解一道难题、对方卡住时，想避免直接给步骤、转而引导他自己重看问题结构时使用。语言信号：「我讲了他还是不会」「要不要直接告诉他答案」「怎么点拨而不代做」「辅导时怎么问」。适用于一对一辅导、教练、家长陪读、同事带教；不适用于对方已理解只需熟练练习，或时间紧必须直接给方案时。英文触发：restructuring tutoring / don't give the steps / help them re-see / scaffolding insight.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 3.3实操方法论·其二；3.1重定中心模型；6.1核心论点6；2.4初学者导读·向非专业者讲平行四边形
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 第1章“The Area of the Parallelogram”及第2章“The Bridge Problem”中的结构重组案例。“先帮助学习者重新看问题”是本Skill的辅导迁移，不是Wertheimer原著的标准教学程序。
 tags: [tutoring, scaffolding, questioning, insight, restructuring]
 related_skills: [cangjie-m178-recentering, cangjie-m178-teach-structure-not-recipe, cangjie-m178-reproductive-vs-productive, cangjie-m178-aha-incubation]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-recentering, cangjie-m178-teach-structure-not-reci
 
 ## I — 方法论骨架 (Interpretation)
 
-韦特海默的辅导原则与教学宪章一脉相承：别给步骤，先帮对方重看问题。因为步骤是再生产的（可照抄但不可迁移），而"看见结构"才是创造的关键。辅导的核心动作是提问而非告知——"这几块之间是什么关系？"——引导对方自己完成重定中心。
+本Skill将Wertheimer的结构重组思想迁移为辅导原则：在直接给步骤前，先检查学习者如何表征问题、哪些关系尚未看见。程序指导并非总无效；基础知识不足或常规练习阶段仍可能需要明确步骤。辅导的核心动作是提问而非告知——"这几块之间是什么关系？"——引导对方自己完成重定中心。
 
 机制是：辅导者不提供答案路径，而是提供"重看"的支点——一个恰当的问题、一个新的排列、一次对关键部分的提示。对方在自己的重组中"看见"答案，这个答案才是他的、可迁移的。这与"脚手架"相通，但目标更窄：脚手架帮完成任务，重构辅导帮发生"看见"。
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m178-recentering, cangjie-m178-teach-structure-not-reci
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.3其二、3.1重定中心模型、6.1论点6、2.4导读多处佐证）／V2 ✓（可外推到教练、家长陪读、同事带教等书中未明说场景）／V3 ✓（"别给步骤""中心要由学习者自己看见"为反直觉判断）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
