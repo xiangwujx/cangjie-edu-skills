@@ -46,3 +46,6 @@ source_chapters:
 - learning-environment-alignment
 - mind-brain-evidence-literacy
 - evidence-informed-teaching
+- cangjie-m100-technology-three-aspect-definition
+- how-people-learn-technology-supported-learning-design
+- merrill-multimedia-instructional-fit
