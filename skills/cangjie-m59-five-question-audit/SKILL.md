@@ -3,7 +3,8 @@ name: cangjie-m59-five-question-audit
 description: |
   当你想检验一节课、一门课或一份教学设计"教得到不到位"，而不是纠结它属于哪个教学流派时使用。语言信号：「这节课设计得好不好」「怎么评估教学效果」「要不要按步骤走完五条」「讲了但学生没学会」。适用于听评课、教案自检、教学评审、培训质量诊断；不适用于只需罗列流程步骤或执行固定教案的场合。英文触发：five principles audit / instructional audit / evaluate teaching quality / design checklist.
 source_book: 《首要教学原理》 M. 戴维·梅里尔
-source_chapter: 第二节「二、五条原理与三项判据」与「一、全书核心立论的完整表述」其六；第三节「二、模型的操作化：五问」；第六节「二、五条原理逐条审计」；表2-2、表6-2
+source_edition: M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, first edition, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6. Target-book text coverage is partial: Chapter 1 public excerpt is complete; Chapter 2 is represented only by discontinuous fragments at printed pp.39 and 50; continuous text for Chapters 2–22 is unavailable. Other-year Merrill publications are supplementary cross-checks, not evidence of coverage of the 2012 book.
+source_chapter: 原著理论主题锚点：首要教学原理及其五项原理/判据。本字段所列第二节、第三节、第六节及表号均为解析文件内部锚点，不是2012年原著正式章节编号。
 tags: [audit, diagnostic, five-questions, criteria-not-steps, evaluation]
 related_skills: [cangjie-m59-problem-centered, cangjie-m59-demonstration, cangjie-m59-guided-fading, cangjie-m59-integration-transfer]
 ---
