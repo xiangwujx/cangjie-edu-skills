@@ -3,7 +3,7 @@ name: cangjie-m139-hypothesis-deduction
 description: |
   当你有一堆解释却不知道哪个更可信、想让观点"可证伪"、或发现团队只在归纳例子而从不做演绎预测时使用。语言信号：「每个假设问一句它会预言什么」「怎么验证这个想法」「有没有反例」「归纳和演绎哪个更管用」。适用于研究设计、产品迭代、诊断排错、复盘论证与科学教学；不适用于纯价值判断或无法取得检验数据的命题。英文触发：hypothesis testing / deduction / falsifiable prediction / induction and deduction.
 source_book: 《我们怎样思维》 约翰·杜威
-source_edition: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
+source_edition: "John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`."
 source_chapter: 第六章「完整思维行为的分析」；第七章「系统推理：归纳和演绎」；第五节五步④；第八节假设—演绎检验环
 tags: [hypothesis, deduction, induction, falsifiability, reasoning]
 related_skills: [cangjie-m139-perplexity-first, cangjie-m139-inquiry-loop, cangjie-m139-reflective-thinking-lens]
