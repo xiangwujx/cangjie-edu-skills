@@ -3,8 +3,8 @@ name: cangjie-m99-self-organization-boundary
 description: |
   当你要组织一场研讨/项目式学习/共创，想"放手让学生自组织"又怕放成放任自流、空谈或活动主义，想知道该设哪些边界条件时使用。语言信号：「自组织是不是就是放手讨论」「怕放成一锅粥」「放手又不管怎么设计」「助产士该做什么」。适用于项目式学习、研讨式教学、开放工作坊主持；不适用于需要直接讲授的新手入门或刚性流程。英文触发：self-organization boundary / facilitator as midwife / structured freedom / conditions for emergence / avoid activity-ism.
 source_book: 《后现代课程观》 小威廉姆·E·多尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节分类、F编号、模型、表格、步骤、论点和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 结论章「教师作为助产士；自组织中的共舞」；4R章（F4-F7 自组织四要素）；第7节纠偏三「自组织课堂不是放手讨论」；第8节认知迁移「自组织边界」；第1节案例（严密性重定义）（解析文件内部锚点，非原著正式章节）
+source_edition: William E. Doll Jr., *A Post-Modern Perspective on Curriculum*, Teachers College Press, New York, 1993 first edition, 215 pages, ISBN 0-8077-3225-7 (hardcover) / 0-8077-3226-5 (paperback). Source coverage limit: official bibliographic record, seven-chapter contents and secondary reviews/excerpts were checked; no continuous 1993 book text was read. The four Rs are a set of curriculum criteria/principles, not a four-step instructional procedure. Later Doll works (2002 and 2012) are separate texts and cannot be silently substituted.
+source_chapter:跨章节候选锚点：Chapter 3 “Piaget and the Living Systems”讨论生命系统/自组织，Chapter 4 “Prigogine and Chaotic Order”讨论耗散结构/混沌，Chapter 7将四R组织为课程矩阵。自组织边界模型是解析者综合，不是Doll的单一章节公式。旧解析文件F1/F4/F5及模型为内部锚点。
 tags: [self-organization, facilitation, boundary, project-based, midwife, emergence]
 related_skills: [cangjie-m99-track-to-conversation, cangjie-m99-four-r-audit, cangjie-m99-rigor-anchor, cangjie-m99-recursion-design]
 ---
