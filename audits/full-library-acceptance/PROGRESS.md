@@ -1314,3 +1314,14 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成触发路由、V2合成学校场景、V3概念性边界及跨Skill交接桌面测试。初版全文逐页核验、真实课堂和学校制度效果验证未完成。
 
 详情见 `audits/m182/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
+
+
+## 八十四、M183《童年與解放》版本沿革与七项Skill审计
+
+**版本纠正：**确认1994年初版（原名《人與世界》）、1995年第二版记录、2004年左岸扩写版、2013年教改二十周年纪念版及2023年复刻版。作者2023年明确说明复刻版基本依据2004年左岸版；因此不能把2023复刻版直接等同于2013纪念版。2009年简体版的逐页对应关系仍待核。
+
+**目录与来源：**核对2013纪念版目录；明确“九步创意闭环”“解放审计三问”“默会守护者”等属于Skill建构，Polanyi的默会知识命题不得归为黄武雄原创。整句—取代—试误属于作者解释性主张，不能写成已证实的普遍语言习得定律。
+
+**测试：**已完成触发路由、V2合成学习场景、V3概念性边界与跨Skill交接桌面测试。2004/2013正文逐页核验、语言习得实证复核与真实课堂效果验证未完成。
+
+详情见 `audits/m183/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
