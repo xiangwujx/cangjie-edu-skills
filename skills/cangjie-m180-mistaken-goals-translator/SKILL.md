@@ -1,12 +1,12 @@
 ---
 name: cangjie-m180-mistaken-goals-translator
 description: |
-  当你需要依据德雷克斯原著中的“四种错误目标”理解儿童反复出现的问题行为，尤其想检验成人自身感受和第一反应是否提供了诊断线索时使用。语言信号：「他反复这样做可能在寻求什么」「我为什么总被激怒」「这是求关注、争权力还是气馁」。本Skill提供理论框架和假设形成，不直接给出完整的正面管教干预方案；若需要把诊断转成具体回应步骤，使用 M129 的正面管教应用版。英文触发：Dreikurs mistaken goals / four goals hypothesis / interpret recurring child behavior.
+  当你需要依据德雷克斯原著中的“四种错误目标”理解儿童反复出现的问题行为，并把成人在互动中的即时感受作为形成假设的线索时使用。重点是解释儿童行为目的，不负责诊断父母长期的焦虑、未完成愿望或投射；若问题是“我究竟在怕什么/把什么期待投给孩子”，使用 M181 对应自我审计Skill。本Skill提供理论框架和假设形成，不直接给出完整的正面管教干预方案；若需要把诊断转成具体回应步骤，使用 M129。英文触发：Dreikurs mistaken goals / four goals hypothesis / interpret recurring child behavior.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第4章“四个错误目标”，并参照第3章“鼓励”。四目标是解释行为的假设框架，不是基于单一行为的诊断标签。
 tags: [diagnosis, mistaken-goals, behavior, motivation, adler]
-related_skills: [cangjie-m129-mistaken-goal-decoder]
+related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-audit, cangjie-m181-projection-detector]
 ---
 
 # 错误目的翻译器：每个烦人行为都是一封加密的求助信
@@ -51,8 +51,8 @@ related_skills: [cangjie-m129-mistaken-goal-decoder]
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 儿童反复出现问题行为，你需要先形成一个谨慎的目的假设，而不是立刻开出处方。
-2. 你想理解成人自身的烦恼、愤怒、受伤或绝望如何成为观察线索。
+1. 儿童反复出现问题行为，你需要形成一个谨慎的目的假设，而不是立刻开出处方。
+2. 你想理解成人在互动中的愤怒、受伤或无力感如何成为观察线索。
 3. 你要区分行为背后的四类假设，并检查是否存在多重目的。
 4. 你需要厘清德雷克斯原著中的理论框架及其适用边界。
 
@@ -65,9 +65,8 @@ related_skills: [cangjie-m129-mistaken-goal-decoder]
 
 ### 与相邻 skill 的区分
 
-- 与M129正面管教应用版的区别：本Skill负责形成和检验四目标解释假设；M129负责把假设转成具体回应、观察和复判步骤。若用户明确要求正面管教干预方案，优先调用M129。
-- 与 cangjie-m180-encouragement-refill 的区别：本Skill负责解释假设，鼓励补水负责在确认存在气馁时提供支持。
-- 与 cangjie-m180-mind-your-own-business 的区别：本Skill解释行为目的，后者判断成人是否过度介入儿童之间的具体冲突。
+- 与M181归因换边不同：本Skill解释儿童行为目的；M181先审查父母自身的互动方式、恐惧和投射。成人的情绪反应可作为诊断线索，但不能据此把父母的焦虑直接等同于儿童的错误目标。
+- 与M129正面管教应用版不同：本Skill负责形成解释假设；M129负责把假设转成回应、观察和复判步骤。
 
 ## E — 可执行步骤 (Execution)
 
