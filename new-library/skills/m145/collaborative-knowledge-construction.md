@@ -44,5 +44,7 @@ source_sections:
 - [ ] 个体学习得到独立检验。
 ### related_skills
 - distributed-cognition-and-environmental-support
+- merrill-structured-peer-interaction
+- cangjie-m104-collaborative-regulation-analysis
 - cognitive-apprenticeship-design
 - activity-concept-culture-triad
