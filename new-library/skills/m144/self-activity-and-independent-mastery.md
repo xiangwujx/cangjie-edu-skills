@@ -40,5 +40,7 @@ source_chapters:
 - [ ] 能独立处理新任务。
 ### related_skills
 - psychological-order-of-instruction
+- sawyer3-scaffolding-fading
+- cangjie-m125-teacher-presentation-withdrawal
 - practice-derived-pedagogical-method
 - form-measurement-and-drawing
