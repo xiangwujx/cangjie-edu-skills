@@ -7,7 +7,7 @@ source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文�
 source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
 source_chapter: 全书第I—VI章涉及言语功能、儿童思维、逻辑、两种思维、言语理解与儿童提问。九步倾听闭环是蒸馏者对全书方法的整合，不是原著目录或程序。
 tags: [listening, workflow, understanding-first, parenting, teaching-loop]
-related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-decentering-drill]
+related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-decentering-drill, cangjie-m121-listening-four-moves, cangjie-m112-active-listening]
 ---
 
 # 听懂九步闭环：理解先于教育的端到端流程
@@ -120,6 +120,8 @@ related_skills: [cangjie-m159-speech-function-lens, cangjie-m159-retell-test, ca
 - part-of: `cangjie-m159-clinical-probe`（第五步临床追问）
 - part-of: `cangjie-m159-decentering-drill`（第六步观点采择）
 
+- composes-with: `cangjie-m121-listening-four-moves`（四项动作是九步倾听流程的可调用微技能）
+- composes-with: `cangjie-m112-active-listening`（主动倾听提供复述、澄清与回应技术）
 ## 审计信息
 
 - **验收状态**：V1 原著书目信息、版本沿革、六章结构及主要概念锚点核对通过；具体案例与统计数据仅部分核对。已核对让·皮亚杰基金会的正式书目：法文初版1923年，法文第三版1948年修订增补；并核对1959年英文第三版的译者、出版信息和目录。中文译本核对为傅统先译、文化教育出版社1980年版。基金会提供法文文本及六章入口；本轮未逐页审计全部正文，也未取得可逐页复核的Y.md。V2 未独立测试（尚无多场景访谈记录、编码一致性与复测）；V3 未系统检验（尚未完成跨年龄、语言、文化及维果茨基等后续理论反例测试）。
