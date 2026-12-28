@@ -130,7 +130,7 @@ related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, ca
 
 ## 审计信息
 
-- **验收状态**：V1 书目与五卷结构通过；核心论断及章节锚点部分核对。BnF确认1762年初版为La Haye/Jean Neaulme名义出版（实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态四册，作品结构五卷（Livres I–V）；2009年GF Flammarion/André Charrak版为841页现代法文参考版。当前可访问的MiMoText/roman18法文数字文本源自1780—1789年Du Peyrou与Moultou《全集》第4、5卷，并非1762年初版OCR，只能作为后期法文文本见证。BnF/Gallica可查1762年初版扫描，但本轮未完成四册逐页核验；亦未取得可逐页复核的LY.md。未核实的引文、页码及现代迁移效果不标为原著事实。V2、V3尚未完成真实教育实践、多年龄段、历史语境、性别秩序、阶层条件与现代发展研究的系统测试。
+- **验收状态**：V1 书目与五卷结构通过；核心论断及章节锚点部分核对。BnF确认1762年初版为La Haye/Jean Neaulme名义出版（实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态四册，作品结构五卷（Livres I–V）；2009年GF Flammarion/André Charrak版为841页现代法文参考版。当前可访问的MiMoText/roman18法文数字文本源自1780—1789年Du Peyrou与Moultou《全集》第4、5卷，并非1762年初版OCR，只能作为后期法文文本见证。BnF/Gallica可查1762年初版扫描，但本轮未完成四册逐页核验；亦未取得可逐页复核的LY.md。未核实的引文、页码及现代迁移效果不标为原著事实。V2已完成合成桌面场景测试，仅验证七项Skill的分工和交接逻辑；V3已完成概念性反例与边界审查。两者均不代表真实教育实践、多年龄段、历史语境、性别秩序、阶层条件与现代发展研究的系统验证。
 - **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
 - **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
 - **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
