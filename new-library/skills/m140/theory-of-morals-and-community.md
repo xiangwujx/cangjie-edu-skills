@@ -42,3 +42,6 @@ source_chapters:
 - democratic-education-audit
 - growth-and-habit-development
 - philosophy-of-education-audit
+- cangjie-m142-school-community-moral-formation
+- cangjie-m142-moral-ideas-into-conduct
+- cangjie-m137-character-formation-through-action
