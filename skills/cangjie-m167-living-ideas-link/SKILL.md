@@ -124,7 +124,7 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stage
 ## 相关 skills
 
 - composes-with: `cangjie-m167-inert-ideas-audit`（先诊断惰性，再用药）
-- composes-with: `cangjie-m167-rhythm-three-stages`（综合阶段以三重联结落地）
+- composes-with: `cangjie-m167-rhythm-three-stages`（综合阶段强调运用、检验与新组合）
 - composes-with: `cangjie-m167-interdisciplinary-integration`（学科联结与个人联结互补）
 - audited-by: `cangjie-m167-style-audit`（联结后的表达仍需简洁无冗余）
 
