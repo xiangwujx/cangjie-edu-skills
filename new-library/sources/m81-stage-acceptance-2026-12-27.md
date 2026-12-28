@@ -1,49 +1,67 @@
-# m81阶段验收报告（2026-12-27）
+# m81阶段验收报告（2026-12-28续审）
 
 ## 一、目标作品
 
 Л. С. Выготский, *Педагогическая психология: Краткий курс*，1926年俄语初版。Москва：Работник просвещения，348页。
 
-英文辅助对照：Robert Silverman译 *Educational Psychology*，1992/1997版；V. V. Davydov导论、译者说明与编辑材料单独标注。1991/1996俄文再版也含编辑导论/注释，不能与1926年正文混同。
-
 ## 二、来源范围
 
-已确认1926年初版书目、出版社、出版地、348页、俄语和19章目录。RSL记录明确标注原文全文可在Viewer开放阅读；MSUPE也提供俄文全文在线阅读器，但单次打印/提取不得超过全书10%。
+1926年初版书目、出版信息和19章目录已核实。RSL条目标明全文开放，MSUPE提供俄文在线阅读器，单次打印/提取不超过全书10%。
 
-本轮实际读取范围仍以书目、目录和在线全文入口为主，尚未成功取得足够连续的1926年作者正文。另查到的《Методика рефлексологического и психологического исследования》是维果茨基1926年的独立文章，不属于本书19章，不能混用。
+本轮取得1991年俄文重印本连续文本。该版将1926年《教育心理学》正文编排于第33—373页；前置编者导论、后附1935年文章和编辑评论不归入1926年作者正文。本轮对第I、II、III、IV、VI、VII、VIII、IX、X、XI、XII、XIII、XIV、XV、XVI、XVII、XVIII、XIX章作选段阅读。尚未对1926年初版扫描件逐页校勘，因此不能宣称初版全文已完成逐字核验。
 
-source_coverage：bibliographic_and_partial_toc。
+source_coverage：bibliographic_and_partial_text。
 
-## 三、旧七项Skill处理结果
+## 三、旧七项Skill处理
 
-**7项完成逻辑与来源边界审计：4项降为全库共享工具，3项保留待原文核验。**
-
-| 旧Skill | 最终处理 | 说明 |
+| 旧Skill | 最终处理 | 理由 |
 |---|---|---|
-| five-step-translation-loop | shared_tool | 解析者构造的理论翻译五步法，不是作者方法 |
+| five-step-translation-loop | shared_tool | 分析者设计的理论转译程序，不是作者方法 |
 | foreign-theory-critique | shared_tool | 作者评介学派不等于作者提出固定批判流程 |
-| instruction-leads-development | pending_source | 需1926年原文核验，不倒灌后期ZPD |
-| stimulus-history-diagnosis | pending_source | 可能关联行为/反应章节；旧稿案例可能来自另一篇文章 |
-| teachability-design | pending_source | 不将情感、注意、记忆、思维等不同章节合并成“所有心理过程都可教” |
+| instruction-leads-development | rejected_as_author_skill | 不能由环境与年龄论述推导后期ZPD或成熟“教学先行”命题 |
+| stimulus-history-diagnosis | rebuilt | 重建为reaction-conditions-analysis，基于第II—IV章 |
+| teachability-design | decomposed | 拆分情绪、注意、记忆等不同功能，不保留“所有心理过程皆可教”的总Skill |
 | use-before-manual-reading | shared_tool | 思想史阅读策略，不是作者方法 |
-| version-boundary-citation | shared_tool | 全库来源审计规范，不是作者方法 |
+| version-boundary-citation | shared_tool | 全库来源与版本审计规范 |
 
-## 四、新增候选扫描
+## 四、核心Skill验收结果
 
-已建立19章目录级方法候选池，覆盖行为与反应、条件反射、生物/社会因素、本能、情感、注意、记忆、思维、劳动教育、社会行为、道德、审美、练习与疲劳、异常行为、气质与性格、天赋、儿童人格研究和教师心理。
+**11/11项通过内部逻辑与职责交叉验收。**
 
-这些只是候选主题。没有连续正文支持时不建立accepted Skill，不按章节数量机械拆分。
+| Skill | 原著章节 | 独立功能 |
+|---|---|---|
+| reaction-conditions-analysis | II–IV | 分析行为反应的触发、经验和抑制条件 |
+| social-environment-organization | IV、XI | 组织社会环境并保留学习者主动性 |
+| emotional-behavior-coordination | VI | 使情绪与整体行为、规则和目标协调 |
+| attention-orienting-organization | VII | 组织目标定向并减少无关干扰 |
+| memory-consolidation-association | VIII | 区分重复痕迹与经验联结，设计巩固 |
+| labor-education-type-diagnosis | X | 区分劳动作为对象、手段或教育基础 |
+| age-social-adaptation-analysis | XI | 将社会适应置于动态环境和年龄阶段中判断 |
+| exercise-fatigue-regulation | XIV | 协调技能练习、表现变化和疲劳恢复 |
+| aesthetic-experience-education | XIII | 防止艺术教育被道德说教或知识工具化 |
+| specific-aptitude-goal-design | XVI–XVII | 依据领域特异表现制定个别教育目标 |
+| child-study-method-selection | XVIII | 比较观察、实验与自然实验的适用条件 |
 
-## 五、验收结论
+各Skill均明确输入、适用条件、步骤、产出、停止条件和职责交接。执行步骤属于本库现代操作化，不冒充作者提出的固定流程。
+
+## 五、未建立Skill的章节与原因
+
+- 第V章本能：本轮未提炼出独立于反应条件分析和情绪行为协调的稳定决策功能。
+- 第IX章思维：选读文本不足以建立独立且边界清楚的方法Skill，保留候选。
+- 第XII章道德行为：社会历史分析包含鲜明时代政治立场，不将其规范判断直接转为现代教育工具。
+- 第XV章异常行为：当时的医学/缺陷分类不宜迁移为现代诊断方法。
+- 第XVI章气质与性格：历史概念仅作为个体差异分析背景，避免固定类型化。
+- 第XIX章教师心理：作者明言相关研究材料零散，尚未形成科学体系。
+
+## 六、最终验收边界
 
 - 书目、版本和目录识别：通过。
-- 旧七项Skill来源归属和职责分类：通过。
-- 四项共享工具的重分类：通过。
-- 三项作者方法候选：待1926年原文核验。
-- 新增目录候选：已登记，未做内容级验收。
-- 当前accepted的m81专属Skill：0项。未将证据不足的候选伪装成作者方法。
+- 旧Skill职责和来源归属：通过。
+- 新建11项Skill内部逻辑及交叉职责：通过。
+- 原著正文：后期俄文重印本选段已读；1926年初版扫描件未逐页校勘。
+- 现代有效性：未验收，不将历史理论等同于当代科学共识。
 
-本轮按内部逻辑自洽范围完成阶段验收，不继续无限追查在线阅读器的技术访问问题。若后续取得俄文正文，再从候选池继续蒸馏；Skill数量不设上限。
+本轮只完成内部逻辑和来源边界范围的阶段验收，不代表348页原著正文全部可得或已完整核验。
 
 验收范围：internal_coherence_only。
-source_coverage：bibliographic_and_partial_toc。
+source_coverage：bibliographic_and_partial_text。
