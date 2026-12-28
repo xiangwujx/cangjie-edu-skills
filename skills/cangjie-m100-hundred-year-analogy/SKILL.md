@@ -3,7 +3,8 @@ name: cangjie-m100-hundred-year-analogy
 description: |
   当你看到一个"某技术将彻底革命教育"的宣言、产品发布或政策热口号，想用历史记忆给它降温、判断它是不是又一次炒作时使用。语言信号：「这个技术要革命教育」「这次不一样吧」「历史上是不是发生过」「又是新瓶装旧酒」。适用于评估教育科技宣言、写评论开场、投资/采购初筛、识别炒作话术；不适用于评估技术本身的技术性能细节。英文触发：hundred-year analogy / hype history / this time is different / broadcast television teaching machine / educational technology promises.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
-source_chapter: 第1节案例「百年对照：广播/电视/教学机器」；第2节核心立论其二「百年承诺史」；第4节F2百年承诺史；第7节纠偏二；第8节认知迁移「百年对照」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、表格和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第1节案例「百年对照：广播/电视/教学机器」；第2节核心立论其二「百年承诺史」；第4节F2百年承诺史；第7节纠偏二；第8节认知迁移「百年对照」（解析文件内部锚点，非原著正式章节）
 tags: [hype-history, analogy, promises, calibration, skepticism, edtech]
 related_skills: [cangjie-m100-hype-cycle-positioning, cangjie-m100-institutional-assumption-audit, cangjie-m100-three-question-audit, cangjie-m100-four-layer-definition]
 ---
