@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; Chapter 5 text accessible and reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-freedom-of-intelligence
 description: Develop freedom as the power of observation, judgment, and purposeful action rather than mere freedom of movement.
 source_chapters:
   - "Chapter 5, The Nature of Freedom"
-
+---
 # 理智自由与自我控制
 ## R — Role
 判断学习者是否获得了观察、判断、形成目的并执行选择的能力。
