@@ -4,12 +4,12 @@ description: |
   当你要识别一个行动如何被重复、推广、分解并与其他行动协调成更复杂的结构时使用。语言信号：「这套做法能否迁移到新情境」「哪些子步骤组成一个整体」「一个动作如何变成稳定的操作」。适用于技能分析、概念形成、操作流程设计与学习任务分解；不适用于只需记忆事实或没有行动结构的任务。英文触发：scheme / action coordination / generalization / structure / operation.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Full-text witness used in this audit: W. W. Norton, The Norton Library, first published 1971, 84 pp., SBN 393 00596 8, copyright ©1970 Columbia University Press; this is a reprint, not the 1970 Columbia first printing. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 第二讲pp.21–23关于操作与结构的定义；第三讲pp.42–43关于scheme（可重复、可推广的行动）及scheme之间的协调。图式讣告和学习周期治理为本Skill建构，不是Piaget原著工具。
-tags: [schema, assimilation, accommodation, unlearning, learning-plan]
+source_chapter: 第二讲pp.21–23关于操作与结构的定义；第三讲pp.42–43关于scheme（可重复、可推广的行动）及scheme之间的协调。子scheme关系图为本Skill建构，不是Piaget原著工具。
+tags: [scheme, action-coordination, generalization, operation-structure, learning-transfer]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy, cangjie-m160-operation-structure-audit]
 ---
 
-# 图式治理：同化是消费，顺应是生产
+# 动作图式治理（Scheme Governance）
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -68,12 +68,12 @@ Piaget在本书中把scheme界定为行动中可重复、可推广的部分。�
 - 「学不进去 / 听了就忘 / 吸收不了」
 - 「旧观念死活不改 / 换不过弯」
 - 「该更新认知了 / 推翻之前的想法」
-- 英文：schema / assimilation / accommodation / unlearn / cognitive restructuring
+- 英文：scheme / action coordination / generalization / operation / structure
 
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m160-conflict-design` 的区别：图式治理管"哪些旧图式要改造"的规划与诊断，冲突设计是促成改造的强介入手段——一个定对象，一个给催化。
-- 与 `cangjie-m160-equilibration-engine` 的区别：图式治理聚焦图式这个单元的消费/生产，平衡化引擎聚焦改造背后的动力——一个管单元，一个管引擎。
+- 与 `cangjie-m160-equilibration-engine` 的区别：本Skill分析scheme的可重复性、推广与协调；平衡化引擎属于Piaget后续理论补充，讨论更大尺度的结构调整。
 
 ---
 
@@ -118,10 +118,10 @@ Piaget在本书中把scheme界定为行动中可重复、可推广的部分。�
 
 ## 相关 skills
 
-- composes-with: `cangjie-m160-conflict-design`（冲突促成顺应）
+- composes-with: `cangjie-m160-conflict-design`（反例教学迁移可用来检验行动结构，但不是本书原有机制）
 - composes-with: `cangjie-m160-five-step-genesis-loop`（五步闭环第二步"图式盘点"）
 - contrasts-with: `cangjie-m160-equilibration-engine`（单元 vs 引擎）
-- composes-with: `cangjie-m160-knowledge-dichotomy`（分类后判同化/顺应）
+- composes-with: `cangjie-m160-knowledge-dichotomy`（先识别知识类型，再分析其行动与操作基础）
 
 ## 审计信息
 
