@@ -9,7 +9,7 @@ tags: [self-critique, credibility, limitations, falsifiability, audit, honesty]
 related_skills: [cangjie-m171-eight-criteria-gate, cangjie-m171-definition-reset, cangjie-m171-evidence-convergence, cangjie-m171-combination-lens]
 ---
 
-# 自设批评章：把理论弱点写进正文的信用工程
+# 自设批评章：把理论弱点写进正文的论证可复核性
 
 ## R — 原著依据 (Reading)
 
@@ -17,7 +17,7 @@ related_skills: [cangjie-m171-eight-criteria-gate, cangjie-m171-definition-reset
 
 Gardner, *Frames of Mind* (1983), Chapter 11, “A Critique of the Theory of Multiple Intelligences”，其中包括“Disconfirming the Theory”一节，明确讨论候选智能删除、理论修订与整体拒绝的条件。
 
-— “自我批评章”是本Skill对原著理论批评与否证结构的概括，不是Gardner的原文术语，也不能据此推断作者写作动机是“信用工程”。
+— “自我批评章”是本Skill对原著理论批评与否证结构的概括，不是Gardner的原文术语，也不能据此推断作者写作动机是“论证可复核性”。
 
 ---
 
