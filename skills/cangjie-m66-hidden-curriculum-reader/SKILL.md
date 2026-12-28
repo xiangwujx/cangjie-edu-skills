@@ -4,7 +4,8 @@ description: |
   当你从教师作为知识分子的立场，想把学校或组织日常中未写出的规则识别出来，并将其转化为可公开审议的教育选择时使用。重点是把日常生活读作文化文本，辨认显性目标与隐性规则的冲突；不负责制度性去技能化分析或对隐性规范进行完整的权力—抵抗理论解释。英文触发：Giroux teacher as intellectual / hidden curriculum as cultural text / public deliberation of implicit rules.
 
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第三节·模型四隐性课程；第四节·文本细读；第三节·迁移五制度文本审查；第五节·隐性课程的政治化
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（书目锚点；当前解析底本的具体版次未记录）
+source_chapter: Chapter 4, “Social Education in the Classroom: The Dynamics of the Hidden Curriculum”；教师作为转化型知识分子的相关论述见Chapter 11。解析文件中的“第三节/第四节/第五节”是内部分析锚点，不是原著章节编号。
 tags: [hidden-curriculum, text-reading, organizational-culture, diagnosis, education]
 related_skills: [cangjie-m66-language-audit, cangjie-m66-counter-memory, cangjie-m66-voice-resistance-lens, cangjie-m68-hidden-curriculum-lens, cangjie-m156-hidden-curriculum-awareness, cangjie-m165-hidden-curriculum-decode]
 ---
