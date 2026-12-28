@@ -3,21 +3,21 @@ name: cangjie-m169-learning-by-doing
 description: |
   当你要设计一个技能/项目学习任务，或发现"听懂了却不会做、知识停在纸上"时使用。语言信号：「一听就懂一做就废」「光讲不练」「怎么才能真的学会」「做个项目来学」。适用于项目式学习(PBL)、技能培训、课程作业设计、职场上手新技能；不适用于抽象概念尚无先行组织者的初识阶段、高风险技能的独立操作。英文触发：learning by doing / project-based learning / teaching-learning-doing unity / hands-on.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：第5章“教学做合一”、第4章概念表、第8章应用模型。原始文献线索包括陶行知“教学做合一”相关演讲/文章及《教学做合一讨论集》；晓庄学校实践、小先生制为历史实践材料，须分别核对来源。
+source_edition: Primary text: 1927-11-02演讲《教学做合一》，原载1928-01-15《乡教丛刊》第2卷第1期；后收入《中国教育改造》（1928）及《教学做合一讨论集》（1932）。补充文本：《教学做合一下之教科书》，《中华教育界》1931年第19卷第4期，第9—19页。2021年选编本中的《教学合一》不是同一篇文章。
+source_chapter: 《教学做合一》（1927年11月2日演讲；1928年1月15日《乡教丛刊》第2卷第1期）；《教学做合一下之教科书》（1931年《中华教育界》第19卷第4期）。
 tags: [learning-by-doing, pbl, skill-acquisition, task-design, unity-of-doing]
 related_skills: [cangjie-m169-society-as-school, cangjie-m169-life-audit, cangjie-m169-little-teacher]
 ---
 
 # 教学做合一：做是学的中心
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「教学做合一——做是学的中心，先生与学生共做。」【转述·推断】
->
-> 「做中学不是全部——高风险技能的教学仍需分解训练。」【转述·推断】
+> “教学做是一件事，不是三件事。我们要在做上教，在做上学。”
 
-— 据解析文本「第5章 真问题三」与「第8章 模型2 做中学」，锚点：教学做合一、真问题三、第8章模型2、姊妹篇
+【原著引文】
+
+— 陶行知，1927年11月2日在晓庄学校寅会发表演讲《教学做合一》，原载1928年1月15日《乡教丛刊》第2卷第1期；后收入《中国教育改造》（1928）及《教学做合一讨论集》（1932）。另有《教学做合一下之教科书》，原载1931年《中华教育界》第19卷第4期，第9—19页。2021年选编本目录中的《教学合一》是另一篇早期文章，不可与1927年《教学做合一》混同。
 
 ---
 
