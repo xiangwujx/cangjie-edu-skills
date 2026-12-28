@@ -120,7 +120,7 @@ Piaget在本书中把scheme界定为行动中可重复、可推广的部分。�
 
 - composes-with: `cangjie-m160-conflict-design`（反例教学迁移可用来检验行动结构，但不是本书原有机制）
 - composes-with: `cangjie-m160-five-step-genesis-loop`（五步闭环第二步"图式盘点"）
-- contrasts-with: `cangjie-m160-equilibration-engine`（单元 vs 引擎）
+- contrasts-with: `cangjie-m160-equilibration-engine`（scheme协调分析 vs 后续理论的动态平衡化补充）
 - composes-with: `cangjie-m160-knowledge-dichotomy`（先识别知识类型，再分析其行动与操作基础）
 
 ## 审计信息
