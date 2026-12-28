@@ -13,6 +13,7 @@ related_skills:
   - cangjie-m130-concept-map-learning-evaluation
   - cangjie-m130-interview-as-conceptual-assessment
   - cangjie-m130-educational-research-knowledge-claim-audit
+  - cangjie-m104-learning-evidence-inference-audit
 ---
 
 # 学习证据与教学活动审计
