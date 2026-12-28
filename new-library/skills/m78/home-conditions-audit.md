@@ -1,6 +1,7 @@
 ---
 name: noddings-home-conditions-audit
 source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
+source_chapters: "Introduction; Chapter 7; Chapters 11–14 (TOC-level anchors only; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
