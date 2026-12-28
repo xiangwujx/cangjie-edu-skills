@@ -4,7 +4,7 @@ description: |
   当你要为科学/实科教育辩护、拆解"古典学科更训练心智"的说法、或校准通识中科学的权重时使用。语言信号：「科学为什么最重要」「学古典还有用吗」「形式训练说对不对」「通识课怎么配比」。适用于课程辩护、通识课设计、科学教育论证、回应"无用之用"论；不适用于需平衡人文与科学的完整课程决策（须配阿诺德视角）。英文触发：what knowledge is of most worth / science first / formal discipline critique / liberal education.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
-source_chapter: 第一篇「What Knowledge is of Most Worth?」：科学知识的实用价值、心智训练价值及古典课程批判。
+source_chapter: 第一篇“What Knowledge is of Most Worth?”（1861伦敦版，pp. 1–55）：科学知识的实用价值、心智训练价值及古典课程批判。
 tags: [science, curriculum, formal-discipline, utility, classical-critique]
 related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
 ---
