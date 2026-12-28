@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-theory-of-morals-and-community
 description: Analyse moral development through social participation, consequences, habits, and shared responsibility.
 source_chapters:
   - "Chapter XXVI, Theories of Morals, pp. 402–434"
-
+---
 # 道德教育与共同生活
 ## R — Role
 将道德教育放在具体行为、社会关系和共同后果中分析，避免把道德缩减为内在意志或外部规则。
