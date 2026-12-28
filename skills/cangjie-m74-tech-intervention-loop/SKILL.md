@@ -114,7 +114,7 @@ related_skills: [cangjie-m74-structure-before-tool, cangjie-m74-balanced-design,
 
 ## 相关 skills
 
-- part-of: `cangjie-m74-structure-before-tool`（闭环第一步的闸门）
+- routes-to: `cangjie-m74-structure-before-tool`（闭环第一步先调用结构先于工具的闸门）
 - composes-with: `cangjie-m74-balanced-design`（闭环第三步的设计方法）
 - audited-by: `cangjie-m74-experiment-touchstone`（闭环第五步的检验工具）
 - composes-with: `cangjie-m74-dual-subject-configuration`（第三、四步的双主配置）
