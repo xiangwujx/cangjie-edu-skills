@@ -9,7 +9,7 @@ tags: [norm-referenced, criterion-referenced, score-interpretation, mastery, per
 related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, cangjie-m163-behavioral-objective]
 ---
 
-# 双轨分数解释：跟别人比是排名，跟目标比才是教学
+# 双轨分数解释：常模参照与标准参照各回答什么
 
 ## R — 原著依据与解析转述（Reading）
 
