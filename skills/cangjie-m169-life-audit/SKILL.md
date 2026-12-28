@@ -3,7 +3,7 @@ name: cangjie-m169-life-audit
 description: |
   当你在学一个知识/上一门课，想判断"它到底有没有用、在生活里落到哪里"，或想把零散的自学变成自觉的成长审计时使用。语言信号：「学这个有什么用」「考完就忘了」「我到底从生活里学到了什么」「知识和生活脱节」。适用于自学复盘、课程价值评估、非正式学习自觉化、双减/素养政策的个人解读；不适用于只需按考纲冲刺应试、或纯记忆型任务。英文触发：life audit / informal learning / where does this apply in life / learning transfer.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Primary references: ①《新教育评论》1925年12月第1卷第1期生活教育论述；②《生活即教育——答操振球问》，全集收录本；③《生活教育》，《生活教育》1934年第1卷第1期。2021年长江文艺出版社《生活即教育》为选编本。答操振球问的初刊信息及不同全集版本卷页差异仍待核。
+source_edition: Primary references: ①《生活即教育》，《新教育评论》1925年12月第1卷第1期相关论述；②《生活即教育——答操振球问》，《陶行知全集》收录本；③《生活教育》，《生活教育》1934年第1卷第1期。2021年长江文艺出版社《生活即教育》为选编本。答操振球问的初刊信息及不同全集版本卷页差异仍待核。
 source_chapter: 《新教育评论》1925年第1卷第1期生活教育论述；《生活即教育——答操振球问》；《生活教育》1934年第1卷第1期。答操振球问的初刊与全集版本页码仍待核。
 tags: [life-audit, informal-learning, transfer, reflection, relevance-check]
 related_skills: [cangjie-m169-good-life-standard, cangjie-m169-learning-by-doing, cangjie-m169-lifelong-education]
