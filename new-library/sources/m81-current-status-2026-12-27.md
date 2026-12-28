@@ -1,35 +1,58 @@
-# m81当前审计状态（2026-12-27）
+# m81当前审计状态（2026-12-28续审）
 
 ## 目标作品
 
 Л. С. Выготский, *Педагогическая психология: Краткий курс*，1926年俄语初版，Москва：Работник просвещения，348页。
 
-## 已完成
+## 来源进展
 
-1. 确认1926年俄语初版书目、出版社、出版地、页数和语言。
-2. 确认RSL与NEB均有初版书目记录；RSL标明全文开放。
-3. 确认MSUPE电子图书馆提供俄文全文在线阅读器，正文页码1–348，单次提取/打印不超过全文10%。
-4. 区分1926年俄文原著、1992/1997年Robert Silverman英文译本、V. V. Davydov导论和2020年电子再发行。
-5. 读取旧版七项m81 Skill全文；发现其source_chapter大量使用解析文本内部编号（1.2、4.3、7.3、6.1等），并将若干解析者自创方法标为“原文”。
+1. 1926年初版书目、出版社、出版地、页数和19章目录已确认。
+2. RSL记录明确标注全文开放；MSUPE提供俄文全文阅读器，单次打印/提取不超过全书10%。
+3. 另取得1991年俄文重印本连续文本。该版将1926年《教育心理学》正文编排于第33—373页；前置导论、后附1935年文章及编辑评论均与作者正文分层。
+4. 本轮选读1991年重印本中第I、II、III、IV、VI、VII、VIII、IX、X、XI、XII、XIII、XIV、XV、XVI、XVII、XVIII、XIX章选段。
+5. 尚未对1926年初版扫描件逐页校勘；重印本只能作为连续文本辅助来源，不能声称已完成初版逐字核验。
 
-## 旧七项初步判断
+source_coverage：bibliographic_and_partial_text。
 
-- five-step-translation-loop：分析者创造的五步闭环，不属于作者原著方法。
-- foreign-theory-critique：作者确实评介域外心理学理论，但旧稿的“引用—批判—回译”固定流程属于分析者重构。
-- instruction-leads-development：需核对1926年原文，不能倒灌1930年代ZPD和“教学走在发展前面”的成熟表述。
-- stimulus-history-diagnosis：可与条件反射/刺激—反应框架关联，但旧稿中的作业恐惧案例和“环境联结史”口号须核对是否原著内容。
-- teachability-design：可能有原著支撑，但需区分各章对注意、记忆、情感、思维等心理过程的具体论述。
-- use-before-manual-reading：分析者的思想史阅读方法，不是作者方法。
-- version-boundary-citation：全库共享的版本与引文审计工具，不是作者方法。
+## 三项旧作者方法候选复核
 
-## 当前来源覆盖
+- `instruction-leads-development`：不接受。第IV、XI章支持个人经验、社会环境与年龄阶段的关系，但不能据此将后期ZPD或成熟的“教学走在发展前面”理论倒灌到1926年文本。
+- `stimulus-history-diagnosis`：有条件重建。第II—III章讨论反应、刺激、条件反射与抑制，第IV章讨论先天基础、个人经验和社会环境。重建为`reaction-conditions-analysis`；不保留“环境决定论”及未核实的惩罚—作业恐惧案例。
+- `teachability-design`：原总Skill不成立。第VI、VII、VIII章分别讨论情绪、注意、记忆，拆分为独立功能；不推导“所有心理过程均可教”的普遍结论。
 
-source_coverage：bibliographic_and_partial_toc。原文在线入口已确认；旧Skill所涉章节尚需分段核验。
+## 新建核心Skill
 
-## 阶段验收结论
+已建立11项：
+1. reaction-conditions-analysis
+2. social-environment-organization
+3. emotional-behavior-coordination
+4. attention-orienting-organization
+5. memory-consolidation-association
+6. labor-education-type-diagnosis
+7. age-social-adaptation-analysis
+8. exercise-fatigue-regulation
+9. aesthetic-experience-education
+10. specific-aptitude-goal-design
+11. child-study-method-selection
 
-m81已完成内部逻辑和来源边界审计。旧七项中4项降为全库共享工具，3项作者方法候选待1926年俄文正文核验。当前没有足够证据建立accepted作者方法Skill。source_coverage为bibliographic_and_partial_toc；原文全文在RSL Viewer开放，但本轮未成功读取足够连续章节正文。
+## 目录候选的处理
+
+- 第X章劳动教育：三种劳动教育形态具有不同目标和评价对象，建立独立辨析Skill。
+- 第XI章社会适应：区分适应眼前环境与理解环境内部动态冲突，并纳入年龄因素。
+- 第XII章道德行为：保留历史分析，不将其鲜明的时代政治规范直接转为现代教育Skill。
+- 第XIII章审美教育：建立独立Skill，聚焦艺术经验不被道德说教或知识工具化。
+- 第XV章异常行为：不建立现代诊断Skill，避免将过时分类迁移到当前实践。
+- 第XVI—XVII章个体差异与天赋：合并为特定能力与个别教育目标，不建立固定类型标签。
+- 第XVIII章儿童研究：观察、实验、自然实验的比较与选择构成独立方法Skill。
+- 第XIX章教师心理：作者明确承认材料零散、尚未形成科学体系，不建立作者方法Skill。
+
+## 当前验收状态
+
+- 书目、版本、目录：通过。
+- 旧七项来源归属和职责重分类：通过。
+- 新建11项Skill的内部逻辑和交叉职责：通过。
+- 原著正文：已取得后期俄文重印本的选段连续文本；1926年初版扫描件尚未逐页校勘。
+- 现代有效性：不作为本轮验收范围。
 
 验收范围：internal_coherence_only。
-最终报告：m81-stage-acceptance-2026-12-27.md。
-交叉审计：m81-legacy-skill-cross-audit-2026-12-27.md。
+source_coverage：bibliographic_and_partial_text。
