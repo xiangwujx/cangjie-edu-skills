@@ -3,8 +3,8 @@ name: cangjie-m107-construct-five-steps
 description: |
   当你要把"讲清楚"改成一套可执行的教与带流程，或需要设计一节课、一次辅导、一次用户引导时使用。语言信号：「我该怎么教才有用」「不要直接给答案」「设计一个让他自己想出来的任务」「讲和练怎么排」。适用于课程设计、辅导带教、亲子引导、产品新手引导；不适用于标准程序型合规培训与紧急指令。英文触发：construct five steps / facilitate not transmit / inquiry teaching / let them construct / scaffold by questions.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第四节「五步可复用流程（本书专属思维解题闭环）」察、询、设、促、验；第九、十章；第四节枢纽问题「提出—分析—解决」三段式；第七节实操③情境设计（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:无原著章节/方法依据。五步“察、询、设、促、验”未见于1995年原著目录、序言或第1章开头预览，撤销作者归属，不作为独立M107 Skill保留。旧解析文件第4节、第9/10章映射均非原著章节。
 tags: [teaching-flow, facilitation, inquiry, five-steps, curriculum-design]
 related_skills: [cangjie-m107-error-archaeology, cangjie-m107-productive-disequilibrium, cangjie-m107-viability-over-truth, cangjie-m107-meaning-not-transferred]
 ---
