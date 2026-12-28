@@ -1,16 +1,18 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The article draws on distributed cognition research and examples; this Skill operationalises them and should not imply that all cognition is externalised."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-distributed-cognition-and-environmental-support
 description: Design tasks so that tools, artifacts, people, and environmental structure support reasoning rather than treating cognition as isolated mental processing.
 source_sections:
   - "Activities of Students, Practitioners, and Just Plain Folks"
   - "Structuring Activity"
-
+---
 # 分布式认知与环境支撑
 ## R — Role
 分析复杂任务的认知工作如何分布在学习者、工具、材料、同伴和环境结构之间。
