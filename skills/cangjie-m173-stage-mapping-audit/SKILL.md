@@ -67,7 +67,7 @@ Gardner并非简单拒绝Piaget。他把Piaget的发展心理学作为重要起�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m173-three-domains-audit` 的区别：自查处理"领域间横向差异"，本 skill 处理"阶段论纵向套用"，方向不同。
-- 与 `cangjie-m173-orthogenetic-lens` 的区别：正发生透镜提供"从混沌到分化"的替代描述框架，本 skill 负责审查旧阶段框架的滥用，一破一立。
+- 与 `cangjie-m173-orthogenetic-lens` 的区别：正发生透镜提供"相对整体性—分化—层级整合"的描述框架，本 skill 负责审查旧阶段框架的滥用，一破一立。
 
 ---
 
