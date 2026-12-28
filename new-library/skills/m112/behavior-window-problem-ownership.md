@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_and_model_scope_with_edition_limits
 claim_status: original_book_claims_plus_later_gti_model_material_and_operational_extension
 tags: [gordon, parent-effectiveness-training, communication, family-education]
-related_skills: [cangjie-m112-active-listening, cangjie-m112-confrontive-i-message, cangjie-m112-no-lose-conflict-resolution]
+related_skills: [cangjie-m112-active-listening, cangjie-m112-confrontive-i-message, cangjie-m112-no-lose-conflict-resolution, cangjie-m129-mistaken-goals-belief-decoder, cangjie-m129-positive-discipline-coordinator]
 ---
 
 # 行为窗口与问题归属：先判断谁受到困扰
