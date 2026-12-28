@@ -6,7 +6,7 @@ source_book: 《我们怎样思维》 约翰·杜威
 source_edition: "John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded. See `new-library/sources/m139-final-acceptance-2026-12-28.md`."
 source_chapter: 第六章「完整思维行为的分析」；第五节「五步可复用流程」；第三节F6完整思维框架；第七节常见误用纠偏
 tags: [inquiry-loop, five-phases, reflective-thinking, problem-solving, anti-linearization]
-related_skills: [cangjie-m139-perplexity-first, cangjie-m139-hypothesis-deduction, cangjie-m139-suspended-judgment]
+related_skills: [cangjie-m139-perplexity-first, cangjie-m139-hypothesis-deduction, cangjie-m139-suspended-judgment, cangjie-m147-inquiry-five-step, cangjie-m152-intervention-causal-probe, cangjie-m186-inquiry-improvement-loop]
 ---
 
 # 完整思维闭环：五阶段是流动的分析单位，不是教案模板
@@ -67,6 +67,7 @@ related_skills: [cangjie-m139-perplexity-first, cangjie-m139-hypothesis-deductio
 
 - 与 `cangjie-m139-perplexity-first` 的区别：困惑驱动只管第①步的起点质量；本 skill 管整条弧线是否闭合。
 - 与 `cangjie-m139-hypothesis-deduction` 的区别：假设—演绎是第④⑤环的专项技术；本 skill 决定何时进入、何时回溯。
+- 跨书路由：若要把教育/培训主张转成可停止、可比较并能反馈研究的试点，转M147；若核心问题是操纵变量以区分因果假设，转M152；若要评估知识主张的证据等级、观念清晰度与合理确信程度，转M186。三者分别补充实践研究设计、因果干预和知识论证审查，不替代杜威对完整思维行为的过程分析。
 
 ---
 
@@ -117,6 +118,7 @@ related_skills: [cangjie-m139-perplexity-first, cangjie-m139-hypothesis-deductio
 - part-of: `cangjie-m139-perplexity-first`（闭环第①步的专项设计）
 - composes-with: `cangjie-m139-hypothesis-deduction`（闭环第④⑤环的推理技术）
 - composes-with: `cangjie-m139-suspended-judgment`（保护闭环的开放性）
+- routes-to: `cangjie-m147-inquiry-five-step`（将实践主张转为可检验试点）、`cangjie-m152-intervention-causal-probe`（需识别因果方向时）、`cangjie-m186-inquiry-improvement-loop`（需审查知识证据与确信程度时）
 
 ## 审计信息
 
