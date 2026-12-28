@@ -1,7 +1,7 @@
 ---
 name: cangjie-m172-novel-appropriate-test
 description: |
-  当你要评审一个创意/创新提案，纠结"这算不算真创新"，或想同时避免"陈词滥调"和"离谱空想"两个极端时使用。语言信号：「这算不算真创新」「太保守还是太离谱」「怎么评审创意方案」。适用于创新评审、头脑风暴筛选、创作自查、产品创意评估；不适用于纯执行类方案或只需合规检查的场合。英文触发：novel and appropriate / creativity criteria / creative evaluation / idea screening / Boden creativity.
+  当你要评审创意或创新作品，想分别判断其领域新颖性和价值认可时使用。语言信号：「这算不算有创造力」「相对已有作品新在哪里」「领域共同体为何接受或拒绝」。适用于创作评议、创新研究和产品创意评估；不提供机械评分或即时市场预测。英文触发：novel within a domain / acceptable within an appropriate community / creativity evaluation.
 source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；补充定义来源：*Multiple Intelligences: New Horizons in Theory and Practice* (2006)；中文译本：《艺术·心理·创造力》（齐东海译，2008）。
 source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049. Additional primary source: Howard Gardner, *Multiple Intelligences: New Horizons in Theory and Practice*, Basic Books, 2006, 320 pp., ISBN 9780465047680; creativity definition at p.42.
 source_chapter: *Art, Mind, and Brain* Part V “The Heights of Creativity” for creativity cases; formal novelty/community-acceptance definition from *Multiple Intelligences: New Horizons* (2006), Chapter “Beyond Intelligence: Other Valued Human Capacities,” p.42.
