@@ -3,7 +3,8 @@ name: cangjie-m108-five-step-reading-audit
 description: |
   当你要引用一部经典、一份权威文本或任何古老方法论，怕读到的是自己的时代投射时使用。语言信号：「这句话到底原意是什么」「我引用它会不会断章取义」「古人的话能直接用到今天吗」「怎么防止过度诠释」。适用于读经、文献综述、政策引用、方法论转译、写作前的来源审计；不适用于只需快速查一句原文的场景。英文触发：five-step reading audit / avoid presentism / read the sources / textual genealogy / interpretive audit.
 source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_chapter: 第5节「本书专属五步可复用流程（学记读经程序）」；第7节实操①⑤；第3节论证结构审计；第7节前提审计与四家诠释立场；第1节思想转折
+source_edition: 当前解析底本所据《礼记·学记》的点校本、校勘本及具体版本未记录；经文编号与分段标签按现有解析材料保留，不将分析者分段误作原典正式章次。
+source_chapter: 第5节「本书专属五步可复用流程（学记读经程序）」；第7节实操①⑤；第3节论证结构审计；第7节前提审计与四家诠释立场；第1节思想转折（其中节次、模型、论点、经文序号及流程编号为解析文件内部锚点；经文原句与传世篇章归属另行保留）
 tags: [textual-audit, hermeneutics, projection, genealogy, citation]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-question-bell-rhythm]
 ---
