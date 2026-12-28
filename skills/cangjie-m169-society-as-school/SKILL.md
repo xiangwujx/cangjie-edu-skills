@@ -4,7 +4,7 @@ description: |
   当你要把学习从教室搬到真实现场、想拆除"课堂与社会的墙"、或设计需要真实情境与多方互动的学习时使用。语言信号：「课堂太脱离现实」「带学生走出校门」「真实场景里学」「社会就是大课堂」。适用于现场教学、社区/企业研学、社会实践课程、成人情境学习设计；不适用于需要安静、可控、系统知识密集传授的场景（系统传递仍需学校）。英文触发：society as school / learning in real settings / community-based learning / break the classroom walls.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
 source_edition: Primary text: 1930-01-16全国乡村教师讨论会演讲/问答《社会即学校》，原载1930年3月《乡村教师》第9期；《陶行知全集》（川版第2卷）及2005年版第2卷第560页收录相关文本。2021年长江文艺出版社《生活即教育》为选编本。
-source_chapter: 1930年1月16日全国乡村教师讨论会演讲/问答《社会即学校》，《乡村教师》1930年第9期；全集川版第2卷及2005年版第2卷第560页。
+source_chapter: 1930年全国乡村教师讨论会演讲《生活即教育》中“社会即学校”论述，《乡村教师》第9期；另参照《社会即学校》问答，全集收录本第2卷第560页。
 tags: [society-as-school, real-world-learning, community, field-study, deinstitutionalization]
 related_skills: [cangjie-m169-learning-by-doing, cangjie-m169-life-audit, cangjie-m169-little-teacher]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m169-learning-by-doing, cangjie-m169-life-audit, cangji
 
 【原著引文】
 
-— 陶行知，1930年1月16日在全国乡村教师讨论会发表相关演讲/问答，原载1930年3月《乡村教师》第9期；同一期刊载《社会即学校》相关问答，署名“操振球问，陶知行答”。《陶行知全集》（川版第2卷）及2005年版第2卷第560页有相关收录。
+— 陶行知，1930年1月16日在全国乡村教师讨论会发表相关演讲/问答，相关演讲《生活即教育》中包含“社会即学校”论述，原载《乡村教师》第9期（1930年）；另有《社会即学校》相关问答收录于《陶行知全集》，其初刊期号仍待逐项核定。《陶行知全集》（川版第2卷）及2005年版第2卷第560页有相关收录。
 
 ---
 
