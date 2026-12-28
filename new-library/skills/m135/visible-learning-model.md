@@ -1,19 +1,21 @@
 ---
 source_book: John Hattie, Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement (Routledge, 2009)
 source_edition: "2009 first edition, English, Routledge, ISBN 978-0-415-47618-8 (paperback) / 978-0-415-47617-1 (hardback). Publisher confirms 392 pages and chapter structure. Full original text was not available for line-by-line verification in this run; chapter anchors and scope are verified from the publisher and national library catalogues."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The book synthesizes meta-analyses about achievement in school-aged learners; do not generalize automatically to all educational outcomes."
   - "Effect sizes are comparative summaries, not universal causal constants or direct prescriptions."
   - "Operational procedures below are library-level implementations, not quotations or claims of verbatim author protocols."
----
-
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
 name: cangjie-m135-visible-learning-model
 description: |
   设计教学时，让教师看见学习过程，也让学生理解目标、标准、进展与下一步。
 source_chapters:
   - "Chapter 3, The argument: Visible teaching and visible learning"
-
+---
 # 可见教学与可见学习模型
 
 ## R — Role
