@@ -54,8 +54,7 @@ related_skills: [cangjie-m186-knowledge-boundary-map, cangjie-m186-language-mean
 - 英文：improvement of knowledge / particulars before maxims / clear ideas / inquiry loop
 
 ### 与相邻 skill 的区分
-- 与 `cangjie-m186-knowledge-boundary-map` 的区别：知识边界图判定当前能确知到哪一步；本 skill 在此基础上安排证据补充、概率判断和下一轮探究。
-- 与 `cangjie-m186-knowledge-boundary-map` 的区别：知识边界图标出已知与未知；本 skill 组织从未知到更可靠认识的步骤。
+- 与 `cangjie-m186-knowledge-boundary-map` 的区别：知识边界图判定当前能确知到哪一步、标出已知与未知；本Skill在此基础上安排证据补充、个别事实比较、归纳推理和下一轮探究。
 - 与 `cangjie-m186-language-meaning-audit` 的区别：语言审计澄清词义；本 skill 将澄清后的观念投入证据和推理检验。
 
 ## E — 可执行步骤 (Execution)
