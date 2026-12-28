@@ -3,7 +3,8 @@ name: cangjie-m87-authority-yielding
 description: |
   当你身为教师/管理者/家长，发现别人对你"绝对服从、言听计从"，或你想把权威从"服从"改造成"唤醒责任与敬畏"时使用。语言信号：「他们太听我的话了」「怎么避免崇拜式服从」「我是不是太权威了」「把权威还给真理」。适用于师生关系、团队领导、亲子教养、教练关系；不适用于需要明确权责与纪律的紧急指挥场景。英文触发：true authority / authority yielding / resist idolization / authority of truth.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_chapter: 第10章「作为教育源泉的真正权威」；4.2「核心概念精释·真正的权威」；六.第五步「权威让渡」；论点四；五.Q5「权威悖论」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
+source_chapter: 第10章「作为教育源泉的真正权威」；4.2「核心概念精释·真正的权威」；六.第五步「权威让渡」；论点四；五.Q5「权威悖论」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [authority, humility, responsibility, relation, socratic]
 related_skills: [cangjie-m87-type-diagnosis, cangjie-m87-maieutic-questioning, cangjie-m87-nine-step-loop, cangjie-m87-bildung-soaking]
 ---
