@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-critique-of-preparation-and-formal-discipline
 description: Audit educational plans that sacrifice present learning to remote future preparation or assume generic mental faculties.
 source_chapters:
   - "Chapter V, Preparation, Unfolding, and Formal Discipline, pp. 63–80"
-
+---
 # 反预备主义与形式训练审查
 ## R — Role
 检查教育安排是否把当下经验变成遥远未来的单一准备，或假设能力可以脱离内容普遍训练。
