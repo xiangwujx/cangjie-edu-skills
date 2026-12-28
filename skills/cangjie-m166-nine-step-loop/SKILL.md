@@ -124,6 +124,7 @@ related_skills: [cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-igni
 - part-of: `cangjie-m166-question-reframing`（第五步提问改造）
 - composes-with: `cangjie-m166-five-dimension-system`（九步是五维的动态展开）
 
+- contrasts-with: `cangjie-m87-nine-step-loop`（M166九步聚焦知识库检查、问题重构和方法整合；M87旧九步为教育读本迁移工具）
 ## 审计信息
 
 - **验收状态**：V1 出版沿革、2022年第三版目录与页码核验完成；V2桌面情境测试通过；V3边界反例测试通过；七项Skill交叉调用与触发识别桌面测试通过。以上为书目/目录与逻辑桌面测试，不代表2022年第三版正文逐页核验或真实课堂效果验证。
