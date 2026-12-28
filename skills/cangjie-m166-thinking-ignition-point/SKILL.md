@@ -3,8 +3,8 @@ name: cangjie-m166-thinking-ignition-point
 description: |
   当你设计一节课/一个任务，想知道"思维在哪里点燃"——如何把知识转化为思维的那一刻放大，而不是把发现过程讲掉时使用。语言信号：「思维从哪儿开始」「怎么把知识变成思维」「这个知识点藏着什么思维方法」「公式/结论是怎么来的」。适用于备课中的转化定位、学科渗透设计、知识点背后的思维方法显化、研学课找思维点；不适用于纯记忆性内容或没有思维张力的材料。英文触发：thinking ignition point / locate the thinking / knowledge-to-thinking / thinking moment in lesson。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 第3章“思维课程的开发”（p.103）及第4章“思维课堂的构建”（p.159）。思维点火处是本Skill的教学设计概念化，不是作者原著中已验证的单一心理机制。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第3章“思维课程的开发”（pp.103–158）及第4章“思维课堂的构建”（pp.159–208）。思维点火处是本Skill的教学设计概念化，不是作者原著中已验证的单一心理机制。
 tags: [ignition-point, knowledge-thinking-wisdom, subject-integration, thinking-moment, lesson-design]
 related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-knowledge-base-checkup, cangjie-m166-five-dimension-system, cangjie-m166-thinking-classroom-three]
 ---
