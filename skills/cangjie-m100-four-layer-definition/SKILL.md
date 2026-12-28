@@ -1,7 +1,7 @@
 ---
 name: cangjie-m100-four-layer-definition
 description: |
-  当讨论教育技术时大家只盯着设备/硬件、把"技术"等同于 gadgets，你想重新界定讨论对象、避免以偏概全时使用。语言信号：「技术不就是设备吗」「我们该买什么硬件」「讨论设备就够了」「技术到底指什么」。适用于产品评估、教育信息化规划、政策分析、写技术评论前的对象界定；不适用于具体硬件参数选型。英文触发：four layers of educational technology / technology as artifact knowledge activity system / more than devices / redefine edtech.
+  当讨论教育技术时大家只盯着设备/硬件、把"技术"等同于 gadgets，你想重新界定讨论对象、避免以偏概全时使用。语言信号：「技术不就是设备吗」「我们该买什么硬件」「讨论设备就够了」「技术到底指什么」。适用于产品评估、教育信息化规划、政策分析、写技术评论前的对象界定；不适用于具体硬件参数选型。英文触发：artefacts devices activities practices context / more than devices / educational technology context.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
 source_edition: Neil Selwyn, *Education and Technology: Key Issues and Debates*, third edition, Bloomsbury Academic, London/New York, 2022, 232 pages, ISBN 978-1-350-14554-2 (hardback), 978-1-350-14555-9 (paperback), 978-1-350-14553-5 (ePDF), 978-1-350-14556-6 (eBook). First edition 2011; the 2022 third edition adds AI, automation and sustainability material. Source coverage: Bloomsbury-authorized preview includes copyright page, contents, third-edition preface, “How to Use This Book” and part of Chapter 1 only; Chapters 2–8 continuous text were not read. Supplementary author sources: Selwyn (2004) “Reconsidering Political and Popular Understandings of the Digital Divide,” *New Media & Society*, 6(3), pp.341–362, DOI 10.1177/1461444804042519; Selwyn (2009) “The Digital Native—Myth and Reality,” *Aslib Proceedings*, 61(4), pp.364–379, DOI 10.1108/00012530910973776. These are independent papers, not chapters of the 2022 book.
 source_chapter:原著正式锚点：2022年第三版Chapter 1部分连续正文。Selwyn采用三方面：artefacts/devices、activities/practices、context；旧Skill“四层：器物、知识、活动、制度系统”属于错误归属。知识是活动/实践的重要组成，不是作者框架独立第四层。旧解析文件第2/4/5/6/8节均为内部锚点。
@@ -15,7 +15,7 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-an
 
 > 「教育技术不是设备：它分器物、知识、活动、系统四层——设备话语漏掉了四分之三。」【转述·推断】
 
-— 据解析文本「第6节 核心论点1」与「第2节核心立论其一」【转述·推断】，锚点：第2节核心立论其一、第4节F1、第5节第二步、第6节核心论点1、第8节"四分定义"
+— 据解析文本「第6节 核心论点1」与「第2节核心立论其一」【转述·推断】，锚点：第2节核心立论其一、第4节F1、第5节第二步、第6节核心论点1、第8节相关定义分析（解析文件内部锚点）
 
 ---
 
@@ -51,9 +51,9 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-an
 
 1. 讨论教育技术时大家只谈设备，你想扩大讨论视野。
 2. 做教育信息化规划，想避免"采购即改革"的误区。
-3. 评估一个方案，想判断它究竟改变了哪一层。
+3. 评估一个方案，想判断它如何改变器物、实践与情境。
 4. 写技术评论前，想先界定"技术"指什么。
-5. 判断为何"买了设备却没效果"——问题可能在活动/系统层。
+5. 判断为何"买了设备却没效果"——问题可能出在实际活动或情境条件。
 
 ### 语言信号（出现这些就应激活）
 
@@ -64,8 +64,8 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-an
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m100-three-question-audit` 的区别：四分定义界定"技术是什么/动哪层"，三问解剖"谁得利谁埋单"。
-- 与 `cangjie-m100-institutional-assumption-audit` 的区别：四分定位层次，制度假设审计查落空机制。
+- 与 `cangjie-m100-three-question-audit` 的区别：本Skill界定技术分析对象，三问审查利益结构。
+- 与 `cangjie-m100-institutional-assumption-audit` 的区别：本Skill分析器物、实践与情境，制度假设审计进一步检查技术承诺依赖的条件。
 
 ---
 
@@ -95,9 +95,9 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-an
 
 ### 作者在书中警告的失败模式
 
-- 设备中心论：只谈设备，漏掉四分之三。
-- 把定义之争当文字游戏——它是分析起点。
-- 以为买进设备等于改变教育，忽略活动与制度层。
+- 设备中心论：只谈设备，忽略实际使用活动与情境条件。
+- 把教育技术缩减为设备采购，无法解释技术如何进入具体实践。
+- 以为买进设备等于改变教育，忽略实践变化与情境条件。
 
 ### 作者的盲点 / 时代局限
 
@@ -106,7 +106,7 @@ related_skills: [cangjie-m100-three-question-audit, cangjie-m100-hundred-year-an
 
 ### 容易混淆的邻近方法论
 
-- 与伊德现象学工具分析不同：伊德描述人与技术关系的经验结构，四分定义是分析层面的分类装置。
+- 与伊德现象学工具分析不同：伊德描述人与技术关系的经验结构，本Skill提供教育技术分析的对象维度。
 - 与"技术系统论"不同：四分强调器物/知识/活动/系统四层，非一般系统观。
 
 ---
