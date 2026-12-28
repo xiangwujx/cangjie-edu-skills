@@ -3,8 +3,8 @@ name: cangjie-m84-no-standard-age
 description: |
   当你（或他人）想用"这问题对孩子太难了""年龄还没到""等他长大了再讲"来搁置孩子的哲学问题，或想判断某话题是否适合某个年龄时使用。语言信号：「这对他太难了吧」「 age 还没到」「等长大再讲」「几岁才适合谈这个」。适用于儿童哲学启蒙、话题难度判断、反驳"成熟论"、保护孩子的发问勇气；不适用于确有发展顺序的物理技能与语言训练。英文触发：no standard age / age-appropriateness myth / too young for philosophy / readiness fallacy.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「无标准年龄（No Standard Age）」；1.2「立论二·无标准年龄论」；6「第二步·查龄Check」；9.1「无标准年龄警报」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *The Philosophy of Childhood*, Harvard University Press, Cambridge, MA, 1994 first edition, 136 pages, ISBN 0-674-66480-9 (hardcover) / 0-674-66481-7 (paperback). The 1996 record and later paperback are the same work's reissue/format, not a separate work. Source coverage limit: official bibliographic records, the complete 11-chapter table of contents and partial Google Books/Perlego preview were checked; the complete 1994 text was not read. A 1994 review quotes selected original passages but does not replace primary text.
+source_chapter:候选原著章节：Chapters 3–5（儿童观、发展模型、Piaget与守恒；目录定位，正文未读）。解析文件内部锚点：4.2、1.2、6、9.1；“无标准年龄”仅作反对单一刻度的边界原则，不否认年龄相关发展规律。
 tags: [no-standard-age, age-myth, readiness, philosophical-capacity, children]
 related_skills: [cangjie-m84-name-first, cangjie-m84-gauge-domain-audit, cangjie-m84-mutual-liberation]
 ---
