@@ -9,7 +9,7 @@ tags: [diagnosis, seven-failures, critical-thinking, self-check, program-review]
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop]
 ---
 
-# 七因诊断书：思维教育项目的失败体检
+# 七项结构性不足诊断：思维教育项目审查
 
 ## R — 原著依据 (Reading)
 
