@@ -3,7 +3,8 @@ name: cangjie-m80-zpd-zone-locator
 description: |
   当你要教一个人、帮一个人或给自己定学习目标，却不确定任务"太简单、刚刚好还是太难"时使用。语言信号：「教了还是不会」「太难了放弃」「跳一跳够得着」「帮多少合适」。适用于教学设计、亲子协助、带新人、自我成长目标设定；不适用于任务纯机械重复或需明确统一标准的考核。英文触发：zone of proximal development / ZPD / readiness / just beyond current level / three zones.
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 立论三（最近发展区论）；#4.2「最近发展区（ZPD）」；#6「ZPD教学九步闭环·第一步三区定位」；#9.1「三区定位仪」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 立论三（最近发展区论）；#4.2「最近发展区（ZPD）」；#6「ZPD教学九步闭环·第一步三区定位」；#9.1「三区定位仪」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [zpd, three-zones, readiness, differentiation, teaching]
 related_skills: [cangjie-m80-scaffold-fade-rhythm, cangjie-m80-internalization-from-outside-in, cangjie-m80-concept-dual-track]
 ---
