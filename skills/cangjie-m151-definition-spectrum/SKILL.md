@@ -1,12 +1,13 @@
 ---
 name: cangjie-m151-definition-spectrum
 description: |
-  当一场争论其实在"各说各的课程"——有人把课程当教材、有人当计划、有人当学生实际经历——你想先厘清"我们到底在谈什么"时使用。语言信号：「课程不就是教材吗」「你说的课程是什么意思」「我们根本没在同一个频道」「先定义再吵」。适用于方案评审、课程审议、教研对话、概念澄清；不适用于只需交付具体教案或执行既定流程的场合，也不把它当成文字游戏。英文触发：definition spectrum / what do you mean by curriculum / planned vs lived curriculum / hidden curriculum.
+  当课程争论涉及多种课程定义（目标计划、学习者经验、人的发展系统、研究领域、学科知识）时，使用本Skill展开五种定义谱系，比较各自照亮与遮蔽的内容，再选择工作定义。重点是系统比较定义及其排除项；不替代M116在课程分析启动时进行的简要工作定义校准。英文触发：five curriculum definitions / curriculum definition spectrum / planned versus lived curriculum / scope and exclusions.
+
 source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis P. Hunkins
 source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第一章「课程领域」定义谱系；第六节表6-1「十二个关键概念」；表6-3「五个常见误用」；第十节表10-1「四问模板」
 tags: [definition, curriculum, stance, hidden-curriculum, concept-clarification]
-related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment]
+related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment, cangjie-m116-definition-awareness]
 ---
 
 # 定义谱系透镜：先定取向，再谈定义
@@ -53,25 +54,22 @@ related_skills: [cangjie-m151-four-foundations-inquiry, cangjie-m151-design-six-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 一场会议/评审吵不起来也吵不完，因为关键术语各人用法不同。
-2. 有人主张"改革=换教材/换平台"，你想指出它漏掉了经验与制度层。
-3. 审读一份方案，想先识别它把课程定义成什么、排除了什么。
-4. 讨论"隐性课程"——学校常规、排队、评语——在传递什么价值。
-5. 跨部门（行政、教师、学生、家长）对话前，需要先统一用词。
+1. 课程争论中，有人把课程理解为计划，有人理解为经验、学科知识或制度系统。
+2. 你需要系统比较原著提出的五种课程定义，而不是只挑一个定义。
+3. 你要指出每种定义照亮了什么、遮蔽了什么，以及会如何改变课程决策。
+4. 你需要处理“课程=教材”或“隐性课程=潜规则”等概念误用。
 
 ### 语言信号（出现这些就应激活）
 
-- 「课程不就是教材吗 / 换教材就等于改革」
-- 「你说的X到底是什么意思 / 我们在同一个频道吗」
-- 「先定义清楚再谈 / 这是文字游戏吗」
-- 英文：definition spectrum / planned vs lived curriculum / what do you mean by / hidden curriculum
+- 「课程有哪些不同定义 / 五种定义如何比较」
+- 「计划课程与实际经验课程有何区别」
+- 「某个课程定义遮蔽了什么」
+- 英文：five curriculum definitions / curriculum definition spectrum / planned versus lived curriculum / scope and exclusions
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m151-four-foundations-inquiry` 的区别：定义谱系解决"我们在谈什么对象"，四基础追问解决"这个对象的理由来自哪里"；先后衔接。
-- 与 `cangjie-m151-design-six-elements` 的区别：谱系是概念清场，六要素是设计审查语言；一个在前置对话，一个在方案成形后。
-
----
+- 与M116定义自觉不同：本Skill展开五种课程定义的系统谱系和排除项；M116只在课程分析开始前校准本次工作的对象与工作定义。
+- 与M151四基础探究不同：定义谱系回答“课程是什么”；四基础探究回答“课程安排的哲学、历史、心理和社会依据是什么”。
 
 ## E — 可执行步骤 (Execution)
 
