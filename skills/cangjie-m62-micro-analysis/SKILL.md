@@ -3,7 +3,8 @@ name: cangjie-m62-micro-analysis
 description: |
   当你想把一次互动从"感觉还不错"变成可观察、可复盘的证据，或想判断"调谐到底有没有发生"时使用。语言信号：「这段互动到底发生了什么」「怎么观察而不是评价」「录像怎么拆」「三指标怎么记」。适用于母婴互动观察、课堂话语分析、咨询过程复盘、团队沟通改进；不适用于需要量化因果实验或跨文化大规模调查的场景。英文触发：microanalysis / frame-by-frame interaction / microgenetic observation /拆互动.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第四节「解析本书方法论」一「方法的总骨架：微观分析＋实验并置＋临床互证」；二「五项技术动作」；表4-1/表4-2
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第四节“解析本书方法论”、第五节技术动作及表4-1/表4-2。1985年原著正文未读取；微观分析、实验并置和临床互证的具体归属及其方法边界不能仅凭解析文件编号视为原文核验。
 tags: [microanalysis, observation, interaction-coding, evidence, vitality-affect]
 related_skills: [cangjie-m62-four-selves-map, cangjie-m62-core-self-four-pillars, cangjie-m62-attunement, cangjie-m62-language-split]
 ---
