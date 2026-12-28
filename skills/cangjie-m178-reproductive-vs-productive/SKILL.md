@@ -3,8 +3,8 @@ name: cangjie-m178-reproductive-vs-productive
 description: |
   当你要判断一个学生/自己是在"背步骤套程序"还是"真懂了结构"，或想诊断为何换个变式就不会做时使用。语言信号：「会做题但换个样就不会」「他是背下来的」「死记公式」「这算真懂吗」。适用于教学诊断、学习自检、招聘考核、培训评估；不适用于需要熟练自动化执行的程序性任务。英文触发：reproductive vs productive thinking / rote procedure / structural understanding / transfer test.
 source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
-source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
-source_chapter: 原著导论与第1章平行四边形面积、第2章桥梁问题，关于再生产性思维与创造性思维的区分。将其做成二分诊断卡是本Skill整理；真实问题解决可能混合两类思维。
+source_edition: Original edition: Harper & Brothers, New York, 1945, 224 pp., edited by Solomon E. Asch. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; the 1959 edition adds three chapters absent from the 1945 first edition: “The Bridge Problem,” “Plus Three, Minus Three,” and “The Square of a Binomial, Learning Arithmetic.” Later reprints include Harper & Row 1971 and the University of Chicago Press Phoenix edition 1982 (reprint of the enlarged edition). Springer/Birkhäuser 2020 reprints the 1945 first edition with a new introduction by Viktor Sarris; it is not the 1959 enlarged edition. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 1945年初版导论及第1章“The Area of the Parallelogram”；1959增订版另增“Bridge Problem”等三个章节。再生产性/创造性思维的区分贯穿原著；二分诊断卡是本Skill整理，真实问题解决可能混合两类思维。
 tags: [diagnosis, transfer, rote-learning, structure, thinking]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-not-recipe, cangjie-m178-recentering, cangjie-m178-restructuring-tutoring]
 ---
@@ -37,11 +37,11 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 - **结论**：再生产性思维记住程序，创造性思维看见结构。
 - **结果**：平行四边形案例为结构性理解教学提供启发；其迁移需要根据学生基础、任务内容和教学条件重新设计。
 
-### 案例 2：对联想主义的终审（2.2核心立论7、金句8）
-- **问题**：为什么学校批量生产"聪明的鹦鹉"？
-- **方法论的使用**：把"无意义学习"的机制归为——把有意义的过程建立在机械联结上，学生必然零散拼凑、盲目尝试。
-- **结论**：训练能造出再生产，造不出重构。
-- **结果**：确立德国教育"训练与操练"的批判靶心。
+### 案例 2：机械联结与结构理解的区别（原著批判主题）
+- **问题**：学习者为什么能复述程序，却不能解释关系或处理变式？
+- **方法论的使用**：对照机械联结、回忆与重复，与能把握整体关系、理解操作意义的思维过程。
+- **结论**：Wertheimer批评机械联结解释无法充分说明有意义的结构性思维；这不等于所有记忆、练习和程序熟练都无价值。
+- **结果**：形成对机械化学习的批判视角，不将批评泛化为对所有学校或所有训练的否定。
 
 ---
 
