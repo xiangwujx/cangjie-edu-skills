@@ -12,6 +12,7 @@ related_skills:
   - cangjie-m130-gowin-five-questions-knowledge-unpacking
   - cangjie-m130-gowin-vee-knowledge-production
   - cangjie-m130-learning-evidence-vs-teaching-activity-audit
+  - giordan-epistemic-reflection-and-metacognition
 ---
 
 # 元知识反思
