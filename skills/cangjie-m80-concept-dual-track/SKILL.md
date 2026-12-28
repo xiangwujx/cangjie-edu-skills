@@ -3,7 +3,8 @@ name: cangjie-m80-concept-dual-track
 description: |
   当你发现学生/自己"背得出定义却用不起来"，或术语与经验脱节时使用。语言信号：「定义背得出不会用」「概念和实际对不上」「术语太抽象」「怎么让概念落地」。适用于学科概念教学、科普、培训中的概念澄清、自我概念学习；不适用于纯记忆符号或无需经验支撑的约定性知识。英文触发：scientific concepts / everyday concepts / conceptual dual track / abstract and concrete / concept meeting.
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 第6章「童年期科学概念的发展」；#4.2「科学概念与日常概念（Scientific & Everyday Concepts）」；论点五；#9.1「概念双轨制」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第6章「童年期科学概念的发展」；#4.2「科学概念与日常概念（Scientific & Everyday Concepts）」；论点五；#9.1「概念双轨制」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [scientific-concepts, everyday-concepts, dual-track, abstraction, conceptual-change]
 related_skills: [cangjie-m80-concept-formation-stages, cangjie-m80-zpd-zone-locator, cangjie-m80-scaffold-fade-rhythm]
 ---
