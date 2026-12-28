@@ -3,8 +3,8 @@ name: cangjie-m85-ought-from-is
 description: |
   当你从一个"事实描述"直接跳到"价值应当"（如"数据显示更整合，所以更道德/更应该这样"），想检查这个跨越是否合法时使用——识别自然主义谬误，自觉区分描述与规范。语言信号：「数据说明就该这样」「科学证明这是对的」「事实等于价值」「从 is 到 ought」。适用于政策论证、研究结论审查、伦理辩论、任何从实然推应然的场合；不适用于纯事实陈述或纯价值表态（无跨越可言）。英文触发：is-ought / naturalistic fallacy / descriptive vs normative / from is to ought.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 第4章「从是到应该篇：自然主义谬误的自觉跨越（1971）」；第3章「F3 规范框架」；第6章「核心论点6」；第7章「前提审计」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
+source_edition: Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*, Harper & Row, San Francisco, 1981 first edition, 441 pages, *Essays on Moral Development*, Vol. 1, ISBN 0-06-064760-4 / 9780060647605. This is an essay/chapter collection, not a single-author monograph: Chapter 3 is co-authored with Rochelle Mayer, Chapter 7 with Donald Elfenbein, and Chapter 9 with Clark Power. Source coverage limit: full 10-chapter table of contents, chapter authorship and bibliographic records checked; continuous 1981 collection text not read. The 1971 original text for Chapter 1 was read; other original papers and abstracts have varying partial access. Do not attribute every chapter or later method to Kohlberg alone.
+source_chapter:1981卷集正式章节锚点：Chapter 4 “From Is to Ought: How to Commit the Naturalistic Fallacy and Get Away with It in the Study of Moral Development”（p.101）。该章重印/收入Kohlberg 1971年发表于Mischel编 *Cognitive Development and Epistemology* 的原始论文（pp.151–235）；1971原文与1981收入版本须分开。解析文件中的第3章/第6章/第7章及F3均为内部锚点。
 tags: [is-ought, naturalistic-fallacy, normative, descriptive, philosophical-audit]
 related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test, cangjie-m85-stage-diagnosis-lens]
 ---
