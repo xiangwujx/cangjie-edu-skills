@@ -35,3 +35,8 @@ The National Academies Press official record confirms the 1999 title, editors, 3
 - Claims about learning mechanisms must remain bounded by research context.
 - No 2000 Expanded Edition additions are attributed to the 1999 original.
 - Upgrade to full-text-verified status only after direct access to the original chapter text.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m136-core-skill-cross-audit-2026-12-28.md`。
