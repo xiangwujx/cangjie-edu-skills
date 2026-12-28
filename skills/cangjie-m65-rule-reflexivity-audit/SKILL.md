@@ -3,7 +3,7 @@ name: cangjie-m65-rule-reflexivity-audit
 description: |
   当你怀疑"这条规定是不是反而制造了它想禁止的问题"，或要系统诊断一条规则/制度的副作用时使用。语言信号：「越禁越泛滥」「规定越多问题越多」「上有政策下有对策」「这条规则到底有没有用」。适用于团队制度审查、家规复盘、公共政策评估、自我管理清单体检；不适用于一次性临时指令或纯技术性安全规程。英文触发：rule reflexivity / forbidden fruit effect / rules create the behavior they forbid / unintended consequences audit.
 source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 四.(B)4规则的四重伤害；三.环3归因批判；九.启示二规则自反性审查；八.理性批判反思；增补三·启示3
+source_chapter: 四.(B)4规则的四重伤害；三.环3归因批判；九.启示二规则自反性审查；八.理性批判反思；增补三·启示3（解析文件内部锚点，非原著正式章节）
 tags: [diagnostic, rules, unintended-consequences, governance, audit]
 related_skills: [cangjie-m65-scarcity-disenchantment, cangjie-m65-voluntary-indicator, cangjie-m65-knowledge-sovereignty-lens]
 ---
