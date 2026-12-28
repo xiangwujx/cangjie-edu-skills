@@ -545,7 +545,7 @@ M60与M95原触发范围偏宽，已分别收窄为“概念转变设计”与�
 
 ### 3. 累计统计口径待对账
 
-本轮对话采用用户确认的累计基线：修改192张、结构抽查181张；加上 M186 修改7张并复核7张、M58/M59修改并复核14张、M60/M61修改并复核14张、M62/M63修改并复核14张、M64/M65修改并复核14张、M66/M67修改并复核14张、M68/M69修改并复核14张、M70/M71修改并复核14张、M76/M77修改并复核14张、M80/M81修改并复核14张、M82/M83修改并复核14张、M84/M85修改并复核14张、M86/M87修改并复核14张、M88/M89修改并复核14张、M90/M91修改并复核14张、M92/M93修改并复核14张、M94/M95修改并复核14张、M96/M97修改并复核14张、M98/M99修改并复核14张、M100/M101修改并复核14张，当前对话口径为修改451张、结构抽查482张。M72/M73另完成14张结构抽查，并对M72/M73/M79/M112/M121/M159等8张跨书倾听关系Skill补齐正文关系说明；M74 definition-waypoint另修复1处已登记但正文缺失的关联。由于这些关系文件可能已计入历史唯一修改集，暂不重复增加修改累计数。仓库历史进度的连续记录依次为：第41节修改269/抽查258；第42—43节修改283/抽查272；后续M97/M98/M99记录更新为修改304/抽查293（当前文件中最新累计值）。对话口径与仓库历史口径尚未完成逐条流水对账，数字相同或接近不代表统计范围相同。本文件保留各阶段历史记录，不将修改数或抽查数解释为全库通过数；后续须以可追溯的逐书流水统一累计统计。
+本轮对话采用用户确认的累计基线：修改192张、结构抽查181张；加上 M186 修改7张并复核7张、M58/M59修改并复核14张、M60/M61修改并复核14张、M62/M63修改并复核14张、M64/M65修改并复核14张、M66/M67修改并复核14张、M68/M69修改并复核14张、M70/M71修改并复核14张、M76/M77修改并复核14张、M80/M81修改并复核14张、M82/M83修改并复核14张、M84/M85修改并复核14张、M86/M87修改并复核14张、M88/M89修改并复核14张、M90/M91修改并复核14张、M92/M93修改并复核14张、M94/M95修改并复核14张、M96/M97修改并复核14张、M98/M99修改并复核14张、M100/M101修改并复核14张、M102/M103修改并复核14张，当前对话口径为修改465张、结构抽查496张。M72/M73另完成14张结构抽查，并对M72/M73/M79/M112/M121/M159等8张跨书倾听关系Skill补齐正文关系说明；M74 definition-waypoint另修复1处已登记但正文缺失的关联。由于这些关系文件可能已计入历史唯一修改集，暂不重复增加修改累计数。仓库历史进度的连续记录依次为：第41节修改269/抽查258；第42—43节修改283/抽查272；后续M97/M98/M99记录更新为修改304/抽查293（当前文件中最新累计值）。对话口径与仓库历史口径尚未完成逐条流水对账，数字相同或接近不代表统计范围相同。本文件保留各阶段历史记录，不将修改数或抽查数解释为全库通过数；后续须以可追溯的逐书流水统一累计统计。
 
 ### 4. 全库验收状态
 
@@ -1042,3 +1042,21 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **目录边界：**根目录旧Skill保留但source metadata已纠正；new-library/skills/m100与m101是独立重建结果，不覆盖根目录旧文件，也不混算数量。
 
 修订后重新读取M100/M101全部14张，版本、章节、结构及关联检查14/14通过。
+
+
+## 六十六、M102 / M103版本、章节归属与新旧Skill边界复核
+
+对根目录 M102《Pedagogy, Symbolic Control and Identity》与 M103《Apprentissage et structures de la connaissance》共14张旧Skill逐份修订source_edition/source_chapter，并复核关联关系。
+
+**结构与关联检查：**14/14必需字段齐全；name与目录slug一致；R/I/A1/A2/E/B六段和审计信息存在；source_edition/source_chapter均已登记；related_skills目标可解析，无重复ID；A2显式提及的Skill均已登记；修订后frontmatter与正文关系清单14/14一致。M102 classification-audit、code-switching-awareness补齐pedagogic-rights关联；M103 nine-step-loop、verbal-bubble-test补齐与M166、leverage-concept等的关联说明。
+
+**来源修订：**
+
+- M102：锁定Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, 2000修订版，*Class, Codes and Control* Vol.5；1996年为初版。出版社授权预览直接核对书目、目录、修订版导论和原版导论“Democracy and Pedagogic Rights”；2000年修订版第1—11章连续正文未取得。旧Skill混用了1975年论文、1977年第三卷、1981年论文、1990年第四卷、1999年论文及2000年修订版，现已在source_edition/source_chapter中分开标注。Classification与Framing分开；code不等于code-switching；visible/invisible pedagogy与explicit/implicit/tacit relations分开；pedagogic device三组规则不是线性三步流程。
+- M103：锁定Bärbel Inhelder、Hermine Sinclair、Magali Bovet, *Apprentissage et structures de la connaissance*, PUF 1974法文初版，356页；英文正式译本*Learning and the Development of Cognition*（1974）只作辅助。法文全书正文未取得；Jean Piaget为法文原著撰写的序言pp.5–11全文已读，必须标明作者归属。旧Skill“动作普遍先于言语”撤销；Piaget序言区分无效、正向加速、暂时负向扰动；类包含量化对连续量守恒的中介作用方向不对称；九步循环是本库综合。
+
+**新旧Skill边界：**M102新库13项中7项accepted、6项provisional_source_limited；M103新库8项中6项仅在Piaget序言范围内accepted、2项provisional_source_limited。根目录旧Skill本轮只修订来源元数据和内部关联，不等同新库Skill已覆盖或替换。
+
+修订后重新读取M102/M103全部14张，版本、章节、结构及关联检查14/14通过。
+
+**结论限制：**M102全书正文未读；M103只核验Piaget序言，不宣称三位作者法文正文已核验。
