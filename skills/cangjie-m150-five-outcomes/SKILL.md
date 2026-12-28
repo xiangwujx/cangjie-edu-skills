@@ -1,7 +1,7 @@
 ---
 name: cangjie-m150-five-outcomes
 description: |
-  当你面对教学内容/培训目标，想按"学到了哪类能力"来分类、并据此配不同教学条件时使用。语言信号：「这属于哪类学习结果」「为什么一法不能教所有目标」「态度技能知识怎么分开教」「目标分类学是什么」。适用于目标体检、分类配条件、课程目标体系搭建；不适用于只按学科/章节罗列内容，也不把分类边界模糊的素养强分一类。英文触发：five learning outcomes / taxonomy of learning outcomes / Gagné categories /智力技能 intellectual skills.
+  当学习结果类型已明确或初步分类后，需要将五类结果映射为相应的内部/外部教学条件、练习、反馈和教学事件时使用。适用于条件匹配与教学设计；不用于单纯判定目标属于哪一类，后者使用M149。英文触发：learning conditions matching / outcome-to-instruction mapping / Gagné categories.
   边界：本Skill重点把五类学习结果映射为相应的内部/外部教学条件与教学事件；若只需对目标作类型诊断和主导/附属标注，使用M149。
 source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
 source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210

@@ -1,7 +1,7 @@
 ---
 name: cangjie-m149-outcome-classifier
 description: |
-  当你面对一堆教学内容/培训目标，想判断"学生到底要学到什么类型的东西"、并据此决定用什么教法时使用。语言信号：「这一课到底要教什么」「为什么同一套讲法有的管用有的不管用」「语文就是讲读、数学就是解题吗」「目标写成理解掌握行不行」。适用于课程单元目标体检、培训需求分析、写可测量的教学目标；不适用于只按学科/章节罗列知识点，也不把"学科名"当"结果类型"。英文触发：learning outcomes taxonomy / types of learning / classify learning tasks / Gagné five outcomes.
+  当你面对教学内容或培训目标，需要判定学习者要获得哪类能力，并标注主导结果与附属结果时使用。适用于结果类型诊断和目标分类；不负责把类别进一步映射为具体教学条件与教学事件，后者使用M150。英文触发：learning outcome classification / Gagné five outcomes / dominant and secondary outcomes.
   边界：本Skill只负责判定学习结果类型并标注主导/附属结果，随后交给条件矩阵；若任务要求把五类结果映射为教学条件和教学事件配置，使用M150。
 source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
 source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476

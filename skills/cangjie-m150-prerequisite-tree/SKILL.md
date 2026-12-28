@@ -1,7 +1,7 @@
 ---
 name: cangjie-m150-prerequisite-tree
 description: |
-  当你要把一个复杂技能/目标拆成先决技能链、找出学生断点、决定先教什么时使用。语言信号：「先教什么后教什么」「学生卡在哪一步」「技能之间的先决关系」「教学分析怎么做」。适用于课程排序、任务分析、补缺教学；不适用于创造性技能与综合素养难分解的场景，也不把层级当发展顺序铁律。英文触发：learning hierarchy / prerequisite skills / task analysis / enabling skills.
+  当你需要把一个目标表现拆解成任务步骤和先决条件依赖图，以确定教学顺序与缺失环节时使用。适用于任务分析与先决条件树；若要判断学习结果类型或智力技能内部的学习层级，使用M149。英文触发：task analysis / prerequisite tree / prerequisite dependency.
   边界：聚焦任务步骤、先决条件和依赖关系的树状分析；若问题是学习结果类型及其层级关系，使用M149。
 source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
 source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
