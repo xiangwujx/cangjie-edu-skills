@@ -3,8 +3,8 @@ name: cangjie-m167-living-ideas-link
 description: |
   当你学了一个理论却"讲不出来、用不上、没感觉"，想让知识真正进入自己的经验与行动时使用。语言信号：「懂了但说不出来」「知道但没感觉」「怎么真正内化」「理论和实际脱节」。适用于读书笔记、培训转化、概念教学、个人知识体系构建、科普表达；不适用于纯事实记背或不要求迁移的场景。英文触发：living ideas / active wisdom / connect knowledge to experience / internalize / make knowledge alive.
 source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
-source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
-source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起），尤其知识运用、活跃智慧与惰性观念；Essay 6 “The Mathematical Curriculum”（p.116）为学科例证。个人经验、情感反应和行动设计是本Skill的可选应用支架。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Full-text witness: Free Press paperback, New York, 1967, vii + 165 pp.; it contains the same 10 essay titles but has different pagination, and its preface notes omissions in Chapter II. The 1929 first essay is also available as a transcription from a 1929 Macmillan scan, corrected against the 1917 printing. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 1, “The Aims of Education”（1929年版pp.1–23；1967年版pp.1–14），尤其知识运用、检验、活跃智慧与惰性观念；Essay 6 “The Mathematical Curriculum”（1929年版p.116起；1967年版p.77起）为学科应用例证。个人经验、情感反应和行动设计是本Skill的可选应用支架。
 tags: [living-ideas, active-wisdom, internalization, experience, transfer]
 related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stages, cangjie-m167-interdisciplinary-integration, cangjie-m167-style-audit]
 ---
