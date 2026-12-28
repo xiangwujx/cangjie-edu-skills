@@ -2,6 +2,7 @@
 name: cangjie-m59-guided-fading
 description: |
   当你安排练习与上手指导、想避免"无指导练习把错误练熟"或"扶太多替代了任务"时使用。语言信号：「练习怎么安排」「要不要一直扶着」「反馈只有对错」「什么时候放手」。适用于带新人、教练辅导、课堂练习设计、在线分支练习；不适用于学习者已完全掌握无需指导的环节，也不适用于只需一次性告知结果的场景。英文触发：guided practice / scaffolding fading / feedback / gradually release / coaching.
+  边界：聚焦首要教学原理中示范后的引导练习、反馈和逐步撤除；若要按学习者诊断结果标定一般支架强度与撤除梯度，使用M60。
 source_book: 《首要教学原理》 M. 戴维·梅里尔
 source_edition: M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, first edition, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6. Target-book text coverage is partial: Chapter 1 public excerpt is complete; Chapter 2 is represented only by discontinuous fragments at printed pp.39 and 50; continuous text for Chapters 2–22 is unavailable. Other-year Merrill publications are supplementary cross-checks, not evidence of coverage of the 2012 book.
 source_chapter: 原著理论主题锚点：首要教学原理中的“应用”（application）及指导渐撤相关论述。本字段所列“原理部分”、第二至第五节及表号均为解析文件内部锚点，不是2012年原著正式章节编号。

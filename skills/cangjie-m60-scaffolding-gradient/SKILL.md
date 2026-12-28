@@ -2,6 +2,7 @@
 name: cangjie-m60-scaffolding-gradient
 description: |
   当你要为学习者设计从扶到放的支持、想避免"扶太多替代任务、扶太少压垮新手"时使用。语言信号：「脚手架怎么搭」「什么时候撤支架」「扶多少合适」「带新人怎么放手」。适用于课堂支持设计、带新人、教练辅导、写作辅导；不适用于学习者已完全独立无需支持的环节，也不适用于只需一次性告知结果的场景。英文触发：scaffolding / fading / zone of proximal development / guided support / gradual release.
+  边界：聚焦学习科学中的支架强度校准、准备度判断和撤除条件；若具体问题是首要教学原理中的引导练习与反馈节奏，使用M59。
 source_book: 《剑桥学习科学手册》 R. 基思·索耶
 source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
 source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第3章 “Scaffolding”，作者Brian J. Reiser与Iris Tabak。原字段中的第三节F2、第四节、第五节、第八节和第六节均为解析文件内部锚点；不得将其表述为已核验的第3章正文结论。

@@ -2,6 +2,7 @@
 name: cangjie-m80-private-speech-protection
 description: |
   当你看到孩子或学习者做事时自言自语、想制止他"专心点别说话"时使用。语言信号：「他在自言自语」「别说话专心」「嘟嘟囔囔走神了」「出声想问题正常吗」。适用于幼儿教养、课堂教学观察、技能学习辅导、理解内部言语；不适用于嘈杂环境需保持安静或对方明确表示被打扰的场合。英文触发：private speech / egocentric speech / self-talk / inner speech / thinking aloud.
+  边界：当核心问题是私语如何发挥自我指导、内部言语形成和学习支持功能时使用；若核心问题是教育者是否应介入自言自语的纪律判断，使用M159。
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
 source_edition: Primary source: Л. С. Выготский, *Мышление и речь: Психологические исследования*, 1934 first Russian edition, Государственное социально-экономическое издательство (ОГИЗ—СОЦЭКГИЗ), Москва—Ленинград; signed for print 1934-12-07, print run 10,000. V. Kolbanovsky edited the volume and wrote the editor's foreword; the foreword and editorial introduction are not Vygotsky's authorial chapters. Source coverage limit: directly read the 1934 Russian edition's title/printing pages, editor foreword/introduction, main passages of Chapters 1–5, and major parts of Chapter 7; Chapter 6 authorial text is not fully verified. Later Russian reprints, English translations and 1935 related papers are not substituted for the 1934 first edition.
 source_chapter: 第2章「皮亚杰关于儿童语言和思维的理论」；#2.4「现实价值·障碍实验」；#4.2「私语与内部言语」；第7章「思维和言语」；#9.1「私语保护律」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；正式章号依据1934年俄语初版七章目录；#4.2/#6/#9.1等为解析文件内部锚点。第6章作者正文未完整核验，相关主张仅作待核线索。

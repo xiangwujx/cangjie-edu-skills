@@ -2,6 +2,7 @@
 name: cangjie-m88-falsifiability-audit
 description: |
   当你看到一条广为流传的科学口号、金句或"某某证明了某某"，想核验它是否为原话、是否被过度简化或误读时使用。语言信号：「这句话真是他说的吗」「这不是被证明了吗」「一起放电一起连接」「这个说法靠谱吗」。适用于科普核验、引用审校、理论评估、识别伪科学口号；不适用于需要直接采用已核验结论的常规场景。英文触发：falsifiability / misquote audit / fire together wire together myth / claim verification.
+  边界：本Skill核验引文、科学口号和传播主张是否被误引、简化或误读；若问题是理论本身能否被判错、定义是否循环，使用M148的可证伪性审计。
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
 source_edition: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*, John Wiley & Sons, New York, 1949 first edition, approximately 335 pages. Primary text: Max Planck Institute repository scan of the 1949 edition. Source coverage limit: title page, preface, complete table of contents and readable body through approximately printed p.174 (Chapter 8 opening) were read; Chapter 8 later pages and Chapters 9–11 are not fully available in the extracted scan. This is a theoretical neuropsychological work; its hypotheses must not be represented as established modern neuroscience.
 source_chapter:全库共享科学审查工具，不对应Hebb 1949年原著作者方法或单一章节。旧解析文件的合规说明、6.3/7.1/7.5等均为内部锚点；可证伪性审计是本库通用科学方法，不归为Hebb提出。

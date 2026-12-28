@@ -2,6 +2,7 @@
 name: cangjie-m148-falsifiability-audit
 description: |
   当面对一个"听起来很有道理却无法被判错"的理论、定义或产品主张，或要检验"重新定义X"是否只是换名词时使用。语言信号：「怎么说都对」「无法反驳」「循环论证」「三面合一到底怎么合」「是不是换个说法而已」。适用于评审定义型理论、识别循环定义、审计测验/产品承诺；不适用于已经可明确证伪的具体命题，也不为否定而否定。英文触发：falsifiability / circular definition / unfalsifiable / definitional audit / ad hoc explanation.
+  边界：本Skill审查理论、定义或产品主张的可证伪性与循环定义；若问题只是作者是否说过某句话、科学口号是否被误引或过度简化，使用M88的引文主张核验。
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: 原著锚点：第1—4章理论基础；第11—13章测验含义、整合与结论。解析材料锚点：第五节框架审计、第七节批判性评析；其中循环定义、文化标准和可证伪性批评属于评析者论证，不应归为斯腾伯格自述。
 tags: [falsifiability, circularity, critical-audit, definition, theory-evaluation]
