@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_text_and_internal_coherence_with_ocr_limitations
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [ausubel, educational-psychology, cognitive-structure, learning]
-related_skills: [cangjie-m109-meaningful-learning-classification, cangjie-m109-prior-knowledge-diagnosis]
+related_skills: [cangjie-m109-meaningful-learning-classification, how-people-learn-prior-knowledge-elicitation, giordan-conception-system-diagnosis]
 ---
 
 # 先备知识诊断：评估认知结构的可利用性
@@ -20,7 +20,7 @@ related_skills: [cangjie-m109-meaningful-learning-classification, cangjie-m109-p
 
 认知结构的内容与组织特征影响有意义学习和保持。作者重点讨论相关锚定观念的可利用性、稳定性/清晰度及新旧知识的可辨别性。
 
-原著定位：Chapter 4; Chapter 5，pp.127–146。本Skill负责把该理论主题转化为可判断、可执行的教育分析工具。
+原著定位：Chapter 4，pp.127–146。本Skill负责把该理论主题转化为可判断、可执行的教育分析工具。
 
 ## I — 方法论原则
 
