@@ -1,7 +1,7 @@
 ---
 name: cangjie-m164-interest-principle
 description: |
-  当你设计教学或学习活动时，想用兴趣而非强制来驱动学习、处理"学生不愿学/一学就痛苦"的问题时使用。语言信号：「怎么让学生愿意学」「一上课就走神」「强制背诵有用吗」「兴趣是最好的老师」。适用于课堂教学设计、自学动力设计、培训 engagement、反填鸭教学；不适用于必须经历的枯燥基础训练阶段。英文触发：interest principle / pleasure and pain / intrinsic motivation / anti-rote learning.
+  当你设计教学或学习活动时，想用兴趣而非强制来驱动学习、处理"学生不愿学/一学就痛苦"的问题时使用。语言信号：「怎么让学生愿意学」「一上课就走神」「强制背诵有用吗」「兴趣是最好的老师」。适用于课堂教学设计、自学动力设计、培训 engagement、反填鸭教学；不适用于只需机械执行既定练习、且没有教学设计调整空间的场合；但若要改进训练安排，仍可使用本Skill检查兴趣与练习的关系。英文触发：interest principle / pleasure and pain / intrinsic motivation / anti-rote learning.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
 source_chapter: 第二篇“Intellectual Education”，关于心智发展、学习兴趣、愉悦与主动活动的论述。兴趣框架与课程设计流程为本Skill操作化。
@@ -84,7 +84,7 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 3. **减强制**：逐步减少外部高压，观察投入是否维持。
    - 完成标准：投入不靠强制也能维持。
    - 判停条件：若撤除强制后完全不投入，回第2步检查兴趣连接是否真实。
-4. **保留必要枯燥**：识别不可省略的基础训练，诚实标注其枯燥性并说明必要性。
+4. **设计必要练习**：识别不可省略的基础训练，说明其必要性，并尝试通过目标分段、即时反馈、适当变化与可见进步降低无意义的枯燥。
    - 完成标准：枯燥训练被明确区分，而非伪装成"有趣"。
 5. **平衡校准**：在兴趣与基础训练之间安排节奏，避免纯兴趣化。
    - 完成标准：既有兴趣驱动又有必要训练。
@@ -95,7 +95,7 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 
 ### 不要在以下情况使用此 skill
 
-- 必须经历的枯燥基础训练阶段（音阶、字词、公式熟练）。
+- 只需核对强制性安全/合规训练是否完成，不涉及学习活动设计。
 - 安全/合规相关的强制学习（如安全规程）。
 - 兴趣被误当纵容、需建立纪律的场合。
 
