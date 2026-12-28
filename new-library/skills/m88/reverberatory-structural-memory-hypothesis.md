@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapter: Chapter 4, The First Stage of Perception: Growth of the Assembly
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Hebb以数字即时复述等短时记忆现象说明反响活动的可能作用�
 
 ## 验收
 1949年第4章原文直接支持反响活动与结构性改变的区分；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分短时反响活动与持久结构变化的解释功能。
+- [ ] 不将单一神经活动直接等同长期记忆。
+- [ ] 不把后来的睡眠记忆重放理论倒灌为1949年原著主张。
