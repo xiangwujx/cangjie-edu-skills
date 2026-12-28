@@ -3,7 +3,8 @@ name: cangjie-m82-steelman-pairing-critique
 description: |
   当你评估一个理论/方案，想既不盲从也不轻率否定，而是"先把它放到最强位置，再补上它缺的另一半"时使用。语言信号：「这理论到底站不站得住」「怎么批判才有说服力」「它说不通的地方谁来补」。适用于理论评估、方案评审、学术写作、跨范式对话；不适用于需要立即执行的低风险决策。英文触发：steelman before critique / pairing critique / strongest version / theory evaluation.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_chapter: 第七节「理性批判·一·先把维果茨基放到最强位置；二·六路反驳；三·逐条评断；四·成败评估」；合规说明第六条；第五节三、第七节三收束
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第七节「理性批判·一·先把维果茨基放到最强位置；二·六路反驳；三·逐条评断；四·成败评估」；合规说明第六条；第五节三、第七节三收束（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [critique, steelman, evaluation, pairing, epistemology]
 related_skills: [cangjie-m82-mediation-boundary-guard, cangjie-m82-mediation-triangle, cangjie-m82-internalization-two-stage, cangjie-m82-zpd-calibration]
 ---
