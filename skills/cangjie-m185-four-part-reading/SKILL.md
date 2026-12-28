@@ -2,8 +2,9 @@
 name: cangjie-m185-four-part-reading
 description: |
   当你需要快速读懂一份研究报告、手册章节或学术文献，并判断它的价值与软肋时使用。语言信号：「这报告怎么看」「理论依据和证据在哪」「有什么实践建议」「未来研究方向写了啥」。适用于文献综述、政策/研究评估、快速检索与做读书笔记；不适用于需要逐字精读的经典文本，也不把四段当教条硬套。英文触发：four-part reading / theory-evidence-practice / structured literature review / scan a research chapter.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: ERIC 简介「四段式章格式」（A级）；第四节五诀·循；第七节跨场景模型「四段检读」；第三节框架一结论b
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: Routledge对2011年版章节写作格式的说明：理论观点、研究证据、未来研究方向、教学实践启示。该格式不是全书四部分目录；本Skill将其转化为四段检读法。
 tags: [reading, evidence, structured-review, chapter-format, literature]
 related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-handbook-five-steps, cangjie-m185-measurement-scaling, cangjie-m185-calibration-check]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-handbook-five-
 
 ## I — 方法论骨架 (Interpretation)
 
-四段检读法借自手册的编纂学：28 章内容高度异质（理论元老、应用派、测量派、差异派），却靠统一章格式变得可比、可教、可检索。方法本身极简——把任何一章/一份研究报告拆成四段来取用：理论给坐标，证据给信心，未来给课题，实践给动作。
+四段检读法利用Routledge说明的章节常见写作格式（理论、证据、未来方向、实践启示），把不同章节转化为可比较的阅读笔记；它是本Skill的读书工具，不是编者明确命名的方法。方法本身极简——把任何一章/一份研究报告拆成四段来取用：理论给坐标，证据给信心，未来给课题，实践给动作。
 
 它对抗的是"只摘结论、只记金句"的阅读：那种读法拿到的是别人的答案，而不是可迁移的判断力。作者明确提醒：手册是"研究议程的纸质化"，每章的未来方向段与证据等级提示都在邀请修正而非背诵——所以读文献的正确姿势是带着四段框架去审计，而不是去抄。
 
@@ -41,7 +42,7 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-handbook-five-
 ### 案例 2：以"如何培养自主学习者"示范四段取用（第四节·三段式实操）
 - **问题**：我的学科（如写作）如何教出自我调节者？
 - **方法论的使用**：先取基础部理论（温妮认知分析、齐默尔曼动机来源、哈德温社会层级），再取写作专章证据（Self-regulated 策略对困难写作者尤有效），按方法部择测、差异部自查。
-- **结论**：四段取用把"技巧包"升级为有理论、有证据、有测量、有边界的系统工程。
+- **结论**：四段笔记有助于同时记录理论、证据、未来问题和实践含义；不能仅凭格式统一就推断各章理论已可完全横向比较。
 - **结果**：形成"提出—分析—解决"的标准使用链条，可直接落地为干预方案。
 
 ---
@@ -121,6 +122,13 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-handbook-five-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（ERIC 简介四段式、第四节「循」、第七节四段检读表、第三节框架一结论b多处佐证）／V2 ✓（可外推到文献综述、政策评估、团队读书摘要等书中未明说场景）／V3 ✓（"缺段即软肋""手册是议程纸质化"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
