@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-physical-social-studies-integration
 description: Integrate natural and social knowledge to overcome the separation of humans from nature and society.
 source_chapters:
   - "Chapter XXI, Physical and Social Studies: Naturalism and Humanism, pp. 324–339"
-
+---
 # 自然与社会知识整合
 ## R — Role
 审查课程是否把自然科学与人文社会知识割裂，并帮助学习者理解人类活动的整体条件。
