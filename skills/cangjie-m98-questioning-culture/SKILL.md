@@ -3,8 +3,8 @@ name: cangjie-m98-questioning-culture
 description: |
   当你想从"追求标准答案"转向"提出更好的问题"、想在团队/课堂中培养质疑氛围、或要判断"这个问题本身是否成立"时使用。语言信号：「标准答案」「为什么一定要这样」「先问是不是再问为什么」「答案文明」「怎么培养批判思维」。适用于课堂文化、团队复盘、创新研讨、AI时代的自我定位；不适用于需要快速执行既定流程的场合，也不用于"为质疑而质疑"的虚无讨论。英文触发：culture of questioning / question everything / answer civilization / critical stance / ask better questions。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 3.3「质疑文化的建设」；1.5 层级价值「社会哲学层」；7.1 论点七；9.6「质疑者姿态」（解析文件内部锚点，非原著正式章节）
+source_edition: André Giordan, *Apprendre!*, Belin, Paris, 1998 first French edition, Débats series, 254 pages, ISBN 2-7011-2456-5 / 9782701124568. The 2016 Belin second edition (342 pages, ISBN 978-2-7011-9711-1) is a later revision and is not conflated with the 1998 edition. The 2015 Chinese translation *学习的本质* (translated by 杭零, East China Normal University Press) predates the 2016 French edition and is auxiliary only. Source coverage limit: 1998 French bibliographic record and contents checked; continuous 1998 book text was not obtained. Separately, Giordan's author-hosted French paper *Le modèle allostérique et les théories contemporaines* was read in relevant sections; it is an independent theoretical text, not the 1998 book itself. The allosteric model predates 1998 (research begun 1987; further publications 1989/1992).
+source_chapter:候选原著章节：1998年书Chapter 16结论/总结主题（目录定位，正文未读）。提问文化与“变构学习”有关，但旧Skill的六步提问流程未由原著正文核实，属本库操作化。旧解析文件2.2/3.2/4.2/六/7.2均为内部锚点。
 tags: [questioning-culture, critical-stance, problem-framing, lifelong-learning, epistemic-humility]
 related_skills: [cangjie-m98-allosteric-learning-lens, cangjie-m98-social-confrontation, cangjie-m98-cross-context-mobilization, cangjie-m98-meaning-forging]
 ---
