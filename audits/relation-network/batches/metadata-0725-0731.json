@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 725,
+    "end": 731,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m160-schema-governance",
+      "related_skills": [
+        "cangjie-m160-conflict-design",
+        "cangjie-m160-equilibration-engine",
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-knowledge-dichotomy",
+        "cangjie-m160-operation-structure-audit"
+      ],
+      "blob_sha": "eb594697b18dff45fe40a2a9494852942175c8a5"
+    },
+    {
+      "id": "cangjie-m160-operation-structure-audit",
+      "related_skills": [
+        "cangjie-m160-knowledge-dichotomy",
+        "cangjie-m160-schema-governance",
+        "cangjie-m160-genetic-audit",
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-equilibration-engine"
+      ],
+      "blob_sha": "c33d7534146c48fef137a862af7930f914196b4c"
+    },
+    {
+      "id": "cangjie-m161-action-symbol-ladder",
+      "related_skills": [
+        "cangjie-m161-image-vs-operation",
+        "cangjie-m161-maturity-training-match",
+        "cangjie-m161-disequilibrium-engine",
+        "cangjie-m161-structure-diagnosis"
+      ],
+      "blob_sha": "a2c27aecd4c336d2200711c9acf78f3c9700b9c2"
+    },
+    {
+      "id": "cangjie-m161-disequilibrium-engine",
+      "related_skills": [
+        "cangjie-m161-reinvention-principle",
+        "cangjie-m161-four-factor-attribution",
+        "cangjie-m161-structure-diagnosis",
+        "cangjie-m161-action-symbol-ladder"
+      ],
+      "blob_sha": "e8a34337a91092a3c336a6db98bd2b71be7a4dc8"
+    },
+    {
+      "id": "cangjie-m161-four-factor-attribution",
+      "related_skills": [
+        "cangjie-m161-structure-diagnosis",
+        "cangjie-m161-maturity-training-match",
+        "cangjie-m161-disequilibrium-engine",
+        "cangjie-m161-reinvention-principle",
+        "cangjie-m152-intervention-causal-probe"
+      ],
+      "blob_sha": "3051a085b5b1a0cb1c75455d91e51ae2df038868"
+    },
+    {
+      "id": "cangjie-m161-image-vs-operation",
+      "related_skills": [
+        "cangjie-m161-structure-diagnosis",
+        "cangjie-m161-action-symbol-ladder",
+        "cangjie-m161-reinvention-principle",
+        "cangjie-m161-maturity-training-match"
+      ],
+      "blob_sha": "2cff56c6e430b1630f7c1db9e46e10e105765400"
+    },
+    {
+      "id": "cangjie-m161-maturity-training-match",
+      "related_skills": [
+        "cangjie-m161-structure-diagnosis",
+        "cangjie-m161-four-factor-attribution",
+        "cangjie-m161-action-symbol-ladder",
+        "cangjie-m161-reinvention-principle"
+      ],
+      "blob_sha": "31e2f5dc9945230a4a05a4523c6896c927f142d8"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
