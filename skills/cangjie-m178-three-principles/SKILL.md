@@ -2,8 +2,9 @@
 name: cangjie-m178-three-principles
 description: |
   当你要检验一个方案/解释/作品是否"结构良好"，或需要在逻辑与直觉、局部与整体、丰富与简洁之间做平衡判断时使用。语言信号：「这个方案够不够优雅」「太复杂了还是太粗糙」「逻辑通但感觉不对」「怎么权衡简与全」。适用于方案评审、设计判断、写作修改、解题检验；不适用于只需套用明确标准的机械检查。英文触发：logic-nonlogic complement / structure-wholeness / harmony-simplicity / three methodological principles.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 2.2核心立论6；3.1三条方法论原则模型；6.1核心论点5；6.3金句4；7.5纠偏误读三
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 原著关于逻辑与非逻辑、整体结构、和谐与简洁等论述。将这些内容压缩为“三条互补原则”是本Skill整合，不是已确认的Wertheimer原著正式命名模型。
 tags: [principles, complementarity, wholeness, simplicity, evaluation]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-not-recipe, cangjie-m178-aha-incubation, cangjie-m178-recentering]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 
 ## I — 方法论骨架 (Interpretation)
 
-三原则是韦特海默为创造性思维立的"方法论宪章"：逻辑—非逻辑互补、结构—整体性、和谐—简单性。它把"好格式塔"的性质写成三条可对照的检验维度——既要有逻辑的严密，也要容纳非逻辑的直觉跳跃；既要遵守结构，也要服从整体；既要和谐，也要尽可能简单。
+本Skill将Wertheimer书中关于逻辑与非逻辑、部分与整体、和谐与简洁的多处论述整理为三组互补检查维度；这是蒸馏者综合，不是原著已确认的“三原则方法论宪章”。——既要有逻辑的严密，也要容纳非逻辑的直觉跳跃；既要遵守结构，也要服从整体；既要和谐，也要尽可能简单。
 
 三条都是"互补对"而非单选：在每一对里，创造性思维不是取一端弃另一端，而是让两端相互校正。这对抗两种偏执——唯逻辑的机械推导，和唯直觉的随意跳跃。它同时是 S1→S2 重构的验收标准：好格式塔应当"各就其位、目的贯通、和谐简单"。
 
@@ -40,7 +41,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 - **问题**：为什么切拼成矩形、首尾配对是"好的"重组？
 - **方法论的使用**：以三原则验收——结构—整体（各部分本质相依）、和谐—简单（5 对 11 比逐项加更和谐简单）、逻辑—非逻辑（配对直觉与加法规律互补）。
 - **结论**：好格式塔同时满足三条互补维度。
-- **结果**：三原则成为衡量"是否看见结构"的通用验收尺。
+- **结果**：三组维度可用于讨论结构解释是否连贯；它们不是经验证的通用评分量表。
 
 ---
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（6.3金句④逐字核验、2.2立论6、3.1三原则模型、6.1论点5多处佐证）／V2 ✓（可外推到方案评审、设计、写作等书中未明说的场景）／V3 ✓（"三条都是互补对而非单选""原则教不了看见"为反直觉判断）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
