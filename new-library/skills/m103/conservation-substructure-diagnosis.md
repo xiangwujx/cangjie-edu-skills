@@ -4,6 +4,7 @@ description: |
   当需要判断儿童是否真正理解连续量守恒，而不是只看结论是否答对时，使用本Skill分析其理由中是否出现恒等性、逆转性和补偿关系，以及这些结构如何逐步协调。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Jean Piaget's original French preface, pp.5–11; English translation chapter 1 as supplementary reference
+source_chapters: "Original French preface, pp.5–11 (front matter; not a numbered chapter)"
 source_coverage: original_french_preface_full_text
 status: accepted
 internal_review: passed
