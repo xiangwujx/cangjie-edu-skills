@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 382,
+    "end": 388,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m113-four-questions-loop",
+      "related_skills": [
+        "cangjie-m113-objective-three-sources",
+        "cangjie-m113-experience-not-content",
+        "cangjie-m113-evaluation-as-contrast",
+        "cangjie-m58-structure-teaching-loop",
+        "cangjie-m59-problem-centered",
+        "cangjie-m116-alignment-chain",
+        "cangjie-m119-backward-design",
+        "cangjie-m150-performance-objective",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "991dfc41ddf9ebfcdd640b152ef7fa76a7fe3bd6"
+    },
+    {
+      "id": "cangjie-m113-objective-three-sources",
+      "related_skills": [
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m113-double-filter",
+        "cangjie-m113-two-dimension-objective"
+      ],
+      "blob_sha": "c2f34eca9f6fc43a7abd1abd64fbb39b479ca79a"
+    },
+    {
+      "id": "cangjie-m113-organization-three-principles",
+      "related_skills": [
+        "cangjie-m113-experience-not-content",
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m113-evaluation-as-contrast"
+      ],
+      "blob_sha": "2932fb1a74be2c88644952b34c67d7bffef81e04"
+    },
+    {
+      "id": "cangjie-m113-two-dimension-objective",
+      "related_skills": [
+        "cangjie-m113-double-filter",
+        "cangjie-m113-evaluation-as-contrast",
+        "cangjie-m113-objective-three-sources"
+      ],
+      "blob_sha": "a58af49b36ce73bdd7ec4bcae96195971d7ec95e"
+    },
+    {
+      "id": "cangjie-m114-clarifier-boundary",
+      "related_skills": [
+        "cangjie-m114-clarifying-questions",
+        "cangjie-m114-seven-criteria-test",
+        "cangjie-m114-concept-surgery"
+      ],
+      "blob_sha": "29cd4c46b7c35dbe0a6e60f5fa446173f1756558"
+    },
+    {
+      "id": "cangjie-m114-clarifying-questions",
+      "related_skills": [
+        "cangjie-m114-seven-criteria-test",
+        "cangjie-m114-clarifier-boundary",
+        "cangjie-m114-value-confusion-symptoms"
+      ],
+      "blob_sha": "21a916d6a55126fcfb5ce001802beaa6ad9a2e14"
+    },
+    {
+      "id": "cangjie-m114-concept-surgery",
+      "related_skills": [
+        "cangjie-m114-value-indicators-split",
+        "cangjie-m114-clarifier-boundary",
+        "cangjie-m114-seven-criteria-test"
+      ],
+      "blob_sha": "1a3c5f4565c1f7a607478acafec40a2b188b946b"
+    }
+  ],
+  "audit_flags": [
+    "M113 four-questions-loop has 9 outgoing related references, above the local cluster's typical 3-4; verify each edge's distinct semantic role before retaining.",
+    "Cross-book edges from M113 to M58/M59/M116/M119/M150/M163 must be checked for explicit relation type and direction; do not infer dependency from thematic similarity."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
