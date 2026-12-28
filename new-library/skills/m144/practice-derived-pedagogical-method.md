@@ -1,15 +1,17 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (Bern/Zürich: Heinrich Gessner, 1801)
 source_edition: "1801 German first edition, ETH-Bibliothek Zürich scan and OCR, DOI 10.3931/e-rara-25467; all 14 letters accessible."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The text is an autobiographical and programmatic letter sequence, not a modern controlled study; operational steps are present-day reconstructions."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-practice-derived-pedagogical-method
 description: Derive pedagogical principles from sustained practice, observation, failure, and revision rather than abstract prescription.
 source_chapters:
   - "Letter I and the autobiographical reflections across the letters"
-
+---
 # 从教育实践中形成方法
 ## R — Role
 把教育方法建立在持续实践、具体观察和失败反思之上，并将经验提升为可说明的原则。
