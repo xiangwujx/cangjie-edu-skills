@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m120-month-by-month-development-observation, cangjie-m120-individual-development-variation, cangjie-m127-study-the-child-as-individual]
 ---
 
 # 把婴儿作为独特个体来观察
