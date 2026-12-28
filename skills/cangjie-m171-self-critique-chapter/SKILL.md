@@ -1,7 +1,7 @@
 ---
 name: cangjie-m171-self-critique-chapter
 description: |
-  当你要发布一个理论/方案/产品，想主动把它的弱点、反证和适用边界写进正文以建立信用，或评审一份只报喜不报忧的成果时使用。语言信号：「这份方案有没有自曝弱点」「理论哪里会被推翻」「怎么显得可信而不是自卖自夸」。适用于论文写作、方案评审、产品发布、立场陈述；不适用于需要简洁营销文案的场合。英文触发：self-critique / steelman objections / state limitations / credibility / falsifiability / dedicated critique chapter.
+  当你要发布一个理论/方案/产品，想主动把它的弱点、反证和适用边界写进正文以建立信用，或评审一份只报喜不报忧的成果时使用。语言信号：「这份方案有没有自曝弱点」「理论哪里会被推翻」「怎么显得可信而不是自卖自夸」。适用于论文写作、方案评审、产品发布、立场陈述；不适用于需要简洁营销文案的场合。英文触发：self-critique / steelman objections / state limitations / falsifiability / disclose limitations / dedicated critique chapter.
 source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
 source_edition: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983, 440 pp., ISBN 9780465025084; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107 (catalogued as 440 or 496 pp.); 20th-anniversary ed., Basic Books, 2004, 440 pp. The 2013 Chinese translation 《智能的结构》 (沈致隆译, 浙江人民出版社, ISBN 9787213056154) is based on the 20th-anniversary text and includes the 20th-anniversary introduction plus the 1993 introduction as an appendix; page counts vary by catalogue (470/492). The 2011 third English edition is a separate 30th-anniversary edition, 528 pp., ISBN 9780465024339. Cross-book sources: *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111; *The Unschooled Mind*, Basic Books, 1991, ISBN 9780465088959; *Multiple Intelligences: The Theory in Practice. A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222 (Gardner and Project Zero colleagues). External critique and response: Waterhouse, L. (2006), *Educational Psychologist*, 41(4), 207–225; Gardner, H. & Moran, S. (2006), response in *Educational Psychologist*, 41(4).
 source_chapter: *Frames of Mind* (1983), Chapter 11，尤其“Disconfirming the Theory”；*Intelligence Reframed* (1999), Chapters 6—7；Waterhouse (2006)批评与Gardner/Moran (2006)回应作为外部学术争论。
@@ -53,10 +53,10 @@ Waterhouse（2006）等学者对多元智能理论的实证支持提出批评；
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 要写论文/方案/发布说明，想主动陈列局限以增强可信度。
+1. 要写论文/方案/发布说明，想准确披露局限与未决问题。
 2. 评审一份成果，怀疑它"只报喜不报忧"，想检查其自我批评是否到位。
-3. 发布一个产品/主张，担心被外部挑出漏洞反噬。
-4. 做立场陈述，想通过承认反方最强论点来赢得信任。
+3. 发布一个产品/主张，想预先检查最强反对意见。
+4. 做立场陈述，想让论证经得起反方最强论点检验。
 5. 反思自己的方案，想找"最可能被推翻的一环"。
 
 ### 语言信号（出现这些就应激活）
@@ -64,7 +64,7 @@ Waterhouse（2006）等学者对多元智能理论的实证支持提出批评；
 - 「这份方案有没有自曝弱点 / 会不会是自卖自夸」
 - 「理论哪里会被推翻 / 最脆弱的一环是什么」
 - 「怎么写局限才显得可信」
-- 英文：self-critique / state limitations / steelman objections / credibility / falsifiability
+- 英文：self-critique / state limitations / steelman objections / falsifiability / disclose limitations
 
 ### 与相邻 skill 的区分
 
