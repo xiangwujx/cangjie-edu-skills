@@ -74,7 +74,7 @@ M60旧版来源记录此前标记为由M61第三版完全替代，但复核发�
 | M121 | 7 | Edwards、Gandini、Forman编，2012年第三版；多作者文集，全文未取得 |
 | M124 | 7 | 王国维《论教育之宗旨》，1903年《教育世界》第56期；原文全文可得 |
 | M127 | 7 | 苏霍姆林斯基1969年俄文初版；2016年英文译本依据2012年版，仅作辅助 |
-| M130 | 7 | 6项记录为Novak与Gowin，1984年英文版；另1项 `cognitive-load-budget` 明确改为仓库独立方法，撤销其原著归属。全文连续正文未取得 |
+| M130 | 7 | 6项记录为Novak与Gowin，1984年英文版；另1项 `cognitive-load-budget` 明确改为仓库独立方法（`status: legacy_non_source_method`），撤销其原著归属。全文连续正文未取得 |
 | M136 | 1 | National Research Council，1999年原版；不与2000扩展版混用 |
 | M137 | 1 | Herbart，1806年德文初版；OCR可读，Fraktur影像级校勘未完成 |
 | M138 | 1 | Sweller、Ayres、Kalyuga，2011年第一版；完整PDF可得，重点章节已审读 |
