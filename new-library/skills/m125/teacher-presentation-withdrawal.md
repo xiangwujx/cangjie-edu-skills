@@ -12,6 +12,8 @@ related_skills:
   - cangjie-m125-scientific-observation-protocol
   - cangjie-m125-material-feedback-self-correction
   - cangjie-m125-sensory-material-design
+  - cangjie-m108-teacher-response-calibration
+  - cangjie-m144-self-activity-and-independent-mastery
 ---
 
 # 教师示范与适时退开
