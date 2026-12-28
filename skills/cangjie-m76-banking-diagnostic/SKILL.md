@@ -3,8 +3,8 @@ name: cangjie-m76-banking-diagnostic
 description: |
   当你想判断一个课堂、会议、家庭或组织是不是"一人讲众人听"的驯化现场，想知道权力藏在流程哪里时使用。语言信号：「全是我在讲」「他们只听不说话」「谁在思考」「学生太乖了」。适用于课堂诊断、组织沟通审计、亲子关系检查、会议设计复核；不适用于知识传递本身必要且正当的场景（如安全规程讲解），也不把一切讲授都判为压迫。英文触发：banking education / banking diagnostic / teacher-student contradiction / who is thinking / critical pedagogy.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第2章「储蓄式教育批判与提问式教育」；2.2「理论革新」十大征象清单；2.3「认知贡献」储蓄诊断表；4.2 核心概念「储蓄式教育」；9.1 六个终身可用思维模型（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary source identity: Paulo Freire, *Pedagogia do Oprimido*, Portuguese original manuscript written in 1968; later Portuguese publication by Paz e Terra, Brazil, 1974 (the exact printing used by the legacy Skill set is not authenticated). Early English translation: *Pedagogy of the Oppressed*, translated by Myra Bergman Ramos, Herder & Herder / Seabury Press, 1970, explicitly translated from the 1968 Portuguese manuscript. Source coverage limit: Portuguese manuscript/edition, 1970 English text and Chinese translation continuous texts were not read; only bibliographic and common four-chapter structure records were checked.
+source_chapter: 第2章「储蓄式教育批判与提问式教育」；2.2「理论革新」十大征象清单；2.3「认知贡献」储蓄诊断表；4.2 核心概念「储蓄式教育」；9.1 六个终身可用思维模型（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；章号仅按通行四章结构概要作候选定位，葡萄牙语指定版的精确章标题和页码尚未逐项核验。
 tags: [banking-education, diagnostic, power, asymmetry, pedagogy]
 related_skills: [cangjie-m76-consciousness-ladder, cangjie-m76-dialogue-five-conditions, cangjie-m76-liberation-nine-step]
 ---
