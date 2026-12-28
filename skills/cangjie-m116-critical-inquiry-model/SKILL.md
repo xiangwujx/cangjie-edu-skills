@@ -5,6 +5,7 @@ source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方（本章介绍并讨论相关课程理论）
 source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第三编第十章
+tags: [curriculum-inquiry, critical-inquiry, power-analysis, ideology]
 source_chapter_status: 第十章目录已核；施良方1994年一手论文已核批判范式的来源、核心追问与作者评价；第十章正文仍待逐段对照
 source_page_anchor_1996: "第十章：p.209；第一至四节：p.209、221、228、232"
 source_page_anchor_2020: 未核验；不得沿用1996版页码
