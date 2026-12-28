@@ -3,8 +3,8 @@ name: cangjie-m98-social-confrontation
 description: |
   当你想让学习者通过同伴论辩暴露思维盲区、想设计双人/小组的认知对质活动、或想用"不同概念体的碰撞"推动变构时使用。语言信号：「小组讨论怎么设计」「让他跟不同想法的人配对」「同伴互辩」「怎么暴露盲区」。适用于课堂协作学习、培训研讨、同伴互评、团队认知升级；不适用于需要独立完成的高风险考核，也不用于价值负载敏感话题的自由辩论。英文触发：social confrontation / peer argumentation / collaborative learning / cognitive conflict between peers /dialogic learning。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 六·步骤四「促进社会性对质」；1.2「环境悖论」；3.3 第三部分「学校和文化机构的转变」；8.4「对社会建构的相对弱化」（解析文件内部锚点，非原著正式章节）
+source_edition: André Giordan, *Apprendre!*, Belin, Paris, 1998 first French edition, Débats series, 254 pages, ISBN 2-7011-2456-5 / 9782701124568. The 2016 Belin second edition (342 pages, ISBN 978-2-7011-9711-1) is a later revision and is not conflated with the 1998 edition. The 2015 Chinese translation *学习的本质* (translated by 杭零, East China Normal University Press) predates the 2016 French edition and is auxiliary only. Source coverage limit: 1998 French bibliographic record and contents checked; continuous 1998 book text was not obtained. Separately, Giordan's author-hosted French paper *Le modèle allostérique et les théories contemporaines* was read in relevant sections; it is an independent theoretical text, not the 1998 book itself. The allosteric model predates 1998 (research begun 1987; further publications 1989/1992).
+source_chapter:候选原著章节：1998年书Chapter 4 “Conflit sociocognitif”及Chapter 14（目录定位，正文未读）；直接理论依据为Giordan独立论文第3.4节。社会认知冲突是条件之一，不能等同唯一学习机制。旧解析文件3.2/4.2/六/7.2均为内部锚点。
 tags: [social-confrontation, peer-dialogue, argumentation, collaborative-learning, blind-spot]
 related_skills: [cangjie-m98-cognitive-conflict-design, cangjie-m98-meaning-forging, cangjie-m98-prior-conception-diagnosis, cangjie-m98-questioning-culture]
 ---
