@@ -112,7 +112,7 @@ related_skills: [cangjie-m81-foreign-theory-critique, cangjie-m81-stimulus-histo
 
 ## 相关 skills
 
-- part-of: `cangjie-m81-foreign-theory-critique`（域外评介是五步中的第3步）
+- routes-to: `cangjie-m81-foreign-theory-critique`（五步闭环第3步调用域外理论评介）
 - composes-with: `cangjie-m81-stimulus-history-diagnosis`（实践回译的具体落点之一）
 - composes-with: `cangjie-m81-use-before-manual-reading`（裂缝档案的作者侧对应物）
 - audited-by: `cangjie-m81-version-boundary-citation`（防止翻译时误注概念出处）
