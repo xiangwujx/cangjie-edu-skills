@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: excerpt_and_chapter_structure_only
 claim_status: original_claims_plus_secondary_reconstruction_and_operational_extension
 tags: [tyler, curriculum, objectives, learning-experiences, evaluation]
-related_skills: [cangjie-m113-four-question-curriculum-rationale, cangjie-m113-objective-source-analysis, cangjie-m113-curriculum-evaluation-and-revision]
+related_skills: [cangjie-m113-four-question-curriculum-rationale, cangjie-m113-objective-source-analysis, cangjie-m117-objective-assessment-alignment-audit, cangjie-m135-curriculum-alignment-and-impact]
 ---
 
 # 课程评价与修订：用证据判断目标达成程度
