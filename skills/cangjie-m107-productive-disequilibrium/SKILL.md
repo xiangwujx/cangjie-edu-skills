@@ -3,8 +3,8 @@ name: cangjie-m107-productive-disequilibrium
 description: |
   当你想让人真正学会而不是"听懂就算"，需要设计一个让旧方法必然失灵的小任务时使用。语言信号：「怎么让他发现自己的方法不行」「设计一个反例」「别把困难都抹平」「要制造一点认知冲突」。适用于课堂导入、培训任务设计、产品新手引导、纠正根深蒂固的直觉；不适用于学习者已崩溃或基础技能尚需直接操练的场景。英文触发：productive disequilibrium / cognitive conflict / design a failing task / accommodation / pose a disconfirming situation.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第四节③设（情境制造）；第三节框架四结论c（失衡是学习的引擎）；第三、四章（皮亚杰同化—顺应）；第七节实操③情境设计；第一节制度线「新数学改革失败」（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:原著正式章节锚点：Chapter 3 “Piaget's Constructivist Theory of Knowing”（pp.53–75，目录确认，正文未读）。同化、顺应、平衡化的理论来源归Piaget，von Glasersfeld作建构主义解释；“生产性失衡”不是已核实的作者独立方法。旧解析文件第三/四节、第一/三章和第七节模型均为内部锚点。
 tags: [disequilibrium, accommodation, task-design, cognitive-conflict, teaching]
 related_skills: [cangjie-m107-construct-five-steps, cangjie-m107-error-archaeology, cangjie-m107-viability-over-truth, cangjie-m107-construct-audit]
 ---
