@@ -3,6 +3,7 @@ name: cangjie-m143-habit-opportunity-design
 description: |
   当你反复说教、贴标语、立规矩却形同虚设，想把一个目标行为真正"长"出来、变成不需意志努力的自动反应时使用。语言信号：「讲了多少遍还是不改」「说了不听」「怎么让他自觉」「打卡总是断」「道理都懂就是做不到」。适用于习惯养成、儿童行为塑造、团队行为落地、自我管理；不适用于只需一次性告知的规则或认知理解类任务。英文触发：habit formation / opportunity design / minimal action / trigger point / make it automatic.
 source_book: 《教育漫话》 约翰·洛克
+source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 4.2概念四·习惯（Habit）；7.1论点三习惯论；9.3家庭教育层应用；附录工具二；11.3九十天实践计划
 tags: [habit, practice, trigger, feedback, automation]
 related_skills: [cangjie-m143-honor-lever, cangjie-m143-blank-slate-diagnosis, cangjie-m143-rule-minimization, cangjie-m143-seven-step-loop]
