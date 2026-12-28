@@ -3,7 +3,7 @@ name: cangjie-m161-structure-diagnosis
 description: |
   当你面对"教了却不会"的学生/学员，想判断对方是真理解还是只会言语复述，或要在教学前摸清对方的认知水位时使用。语言信号：「讲了他点头，一做题就不会」「看着都懂，一用就错」「到底卡在哪」「先摸个底」。适用于教学前测、带教诊断、自学自查、面试评估；不适用于纯事实记忆抽查或只需快速走流程的场合。英文触发：structure diagnosis / cognitive water level / conservation probe / reversibility test / stage check.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
-source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
+source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969 (Part I reprints Piaget's 1965 text; Part II reprints the 1939 essay *Les méthodes nouvelles, leurs bases psychologiques*; French pagination pp.9–195 and 197–264). English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985. Page anchors in this Skill refer to the 1969 French edition unless otherwise stated; English pagination differs.
 source_chapter: Part I, Chapter 2, pp.49–66（发展阶段、具体操作、可逆性与语言理解任务）；Part II, Chapter 2（教育原则与心理学数据）。三探针组合为本Skill建构，其中观点采择并非本书的标准化诊断工具。
 tags: [diagnosis, conservation, reversibility, stage, prerequisite]
 related_skills: [cangjie-m161-four-factor-attribution, cangjie-m161-maturity-training-match, cangjie-m161-image-vs-operation, cangjie-m161-action-symbol-ladder]
@@ -122,7 +122,7 @@ Piaget强调教学效果受学习者已有结构与发展条件影响；当任�
 
 ## 审计信息
 
-- **验收状态**：V1 原著书目信息、两部分文本构成与目录锚点核对通过；各Skill具体论点和案例仅部分核对。已核对法文原著 *Psychologie et pédagogie*（Denoël, 1969）、Derek Coltman英译本（Orion Press, 1970，186页）及两种中文译本书目信息。英文版由两篇相隔约30年的文本构成：第一部分“Education and Teaching since 1935”源自Piaget 1965年发表的教育论述；第二部分“The New Methods: Their Psychological Foundations”写于1935年。尚未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无教学干预与学习者表现记录）；V3 未系统检验（尚未完成跨学段、学科、文化环境及反例条件测试）。
+- **验收状态**：V1书目、版本与两部分文本构成通过；Piaget基金会提供1965年第一部分与1939年第二部分的法文原文入口，关键论点及法文1969版页码锚点已核。第二部分写作/发表年份为1939，不是1935。英文1970年Coltman译本为186页，页码与法文版不同；本Skill的页码均标注为法文1969版。V2合成场景测试与V3概念性反例审查待完成；真实教学干预和学习者表现验证尚未进行。
 - **原著底本**：Jean Piaget, *Psychologie et pédagogie*. Paris: Denoël, 1969.
 - **英文参照版**：*Science of Education and the Psychology of the Child*, translated from the French by Derek Coltman, New York: Orion Press, 1970, 186 pp., ISBN 9780670621729. 后续Longman版为同一译本的再版。
 - **中文译本**：①《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页；②《教育科学与儿童心理学》，杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985。两种中文版本的页码和具体措辞不得混用；引用时须注明采用版本。
