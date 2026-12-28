@@ -1,11 +1,11 @@
 ---
 name: cangjie-m67-theory-theory-lens
 description: |
-  当你面对"儿童/新手是否真的理解某个概念"，想判断他的知识是零散事实还是一套可解释、可预测的"理论"时使用。语言信号：「他是不是真懂」「只会背还是理解了」「怎么判断有没有形成概念」「像不像科学家在建构」。适用于儿童认知评估、教育诊断、把朴素观念当成理论来分析；不适用于纯技能操作流程或只需核对事实对错的场合，也不把"理论"当万能标签。英文触发：theory theory / naive theory / commonsense psychology / children as scientists / theory of mind.
+  当你需要判断学习者关于某一领域的知识是否已形成“不可观察实体—因果原则—解释与预测”构成的理论结构时使用。重点是检验理论是否存在及其解释/预测能力；若要追踪儿童如何提出、测试并修订朴素理论，使用 M152。英文触发：Wellman theory-theory / theory structure test / entities principles explanation prediction.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
 source_chapter: 2.1「哲学级定调」；2.2核心立论第1条；3.1常识心理学理论模型；6.1核心论点第1条；5.1理论论框架
 tags: [theory-theory, naive-psychology, conceptual-understanding, explanation, transfer]
-related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, cangjie-m67-concept-vs-performance]
+related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, cangjie-m67-concept-vs-performance, cangjie-m152-theory-theory-lens]
 ---
 
 # 理论论透镜：把"知道"看成一套被建构的理论
@@ -48,25 +48,20 @@ related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, ca
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 想判断学生/孩子/新手是否"真懂"，而不只是会背答案。
-2. 诊断某个朴素观念是否已成体系（民间物理学、民间经济学等）。
-3. 分析"儿童是科学家"这类隐喻能否被坐实为科学实体。
-4. 判断一个 AI 系统是否"真正理解"而非模式匹配。
-5. 设计评估：想测"理解"而不是测"记忆"。
+1. 你需要判断儿童或学习者是否形成了关于心灵、因果或其他领域的系统性解释。
+2. 你想区分事实记忆与包含不可观察实体、原则和预测能力的理论结构。
+3. 你需要用解释和新情境预测检验理解，而不是只看术语复述。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他是不是真懂 / 只会背还是理解了」
-- 「怎么判断有没有形成概念」
-- 「像科学家一样建构 / 朴素理论」
-- 英文：theory theory / naive theory / children as scientists / conceptual understanding
+- 「他脑中是否形成一套理论 / 不是背事实而是真理解」
+- 「不可观察实体和因果原则是什么」
+- 「怎样检验理论的解释力与预测力」
+- 英文：Wellman theory-theory / theory structure test / entities principles explanation prediction
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m67-level-ladder` 的区别：本 skill 判断"是否成理论"，层级阶梯回答"理论按什么顺序长大"。
-- 与 `cangjie-m67-theory-of-mind-window` 的区别：本 skill 是总体透镜，错误信念窗口是探测信念理解的一个具体探针。
-
----
+- 与M152的区别：M67检验理论结构是否具备；M152关注儿童如何形成、测试和修订朴素理论。
 
 ## E — 可执行步骤 (Execution)
 
