@@ -1,12 +1,12 @@
 ---
 name: cangjie-m152-theory-theory-lens
 description: |
-  当你面对一个学习者（孩子、新手、学生）看似"错误"或"幼稚"的回答，想知道他脑中那套"能解释他的世界"的隐性理论是什么时使用。语言信号：「他为什么会这么想」「这不是错答案，是他自己的一套道理」「怎么真正理解孩子的逻辑」「他在做假设检验吗」。适用于育儿、教学诊断、用户心智建模、科普；不适用于纯技能动作纠正或无需理解机制的机械任务。英文触发：theory theory / children as scientists / naive theory / theory revision / cognitive development.
+  当你要理解儿童如何形成关于世界的朴素理论、用观察和实验检验预测，并在证据冲突时修订原有解释时使用。重点是理论建构与修订过程，不负责用固定的实体—原则—解释清单判定某个学习者是否已形成完整理论结构；若需结构性诊断，使用 M67。英文触发：Gopnik child theory revision / children as scientists / hypothesis testing and theory change.
 source_book: 《宝宝也是哲学家》 Alison Gopnik
 source_edition: *The Philosophical Baby: What Children's Minds Tell Us about Truth, Love, and the Meaning of Life*, first edition, Farrar, Straus and Giroux, 2009, ISBN 9780374231965; UK edition: Bodley Head, 2009, ISBN 9781847921079
 source_chapter: 全书主线「儿童是天生的理论家」；3.1 理论论模型；2.2 核心立论第1条；5.1 理论论框架；6.1 核心论点第1条
 tags: [theory-theory, naive-theory, learning, mental-model, child-development]
-related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-gopnik-loop, cangjie-m152-possible-worlds-simulation]
+related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-gopnik-loop, cangjie-m152-possible-worlds-simulation, cangjie-m67-theory-theory-lens]
 ---
 
 # 理论论透镜：把"错答案"读作一套待修订的隐性理论
@@ -53,25 +53,20 @@ related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 孩子/学生给出一个"错误"答案，你想知道他脑中的逻辑。
-2. 同类错误反复出现，纠错无效，想换一种理解方式。
-3. 做用户研究，想从行为反推用户的隐性心智模型。
-4. 做科普或培训，需要先摸清对方的先入之见。
-5. 想理解"为什么聪明人也会坚持一个看似不合理的判断"。
+1. 儿童给出看似错误的解释，你想重建其背后的朴素理论，而非只纠正答案。
+2. 你要设计观察、实验或反例，检验儿童当前理论的预测。
+3. 你想追踪学习者如何依据新证据修订解释，并识别其理论变化过程。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他为什么会这么想 / 他自己有一套道理」
-- 「讲的都懂但答案还是错 / 同类错误反复」
-- 「孩子的小脑瓜里在想什么 / 先入之见」
-- 英文：theory theory / naive theory / children as scientists / theory revision
+- 「孩子为什么会这样解释 / 他脑中那套理论是什么」
+- 「怎样检验他的假设 / 如何促成理论修订」
+- 「儿童是否像科学家一样学习」
+- 英文：Gopnik child theory revision / children as scientists / hypothesis testing and theory change
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m152-intervention-causal-probe` 的区别：理论论 lens 负责"读出隐性理论"，干预探测负责"用动手改变量检验它"。
-- 与 `cangjie-m152-five-step-gopnik-loop` 的区别：本 skill 是看待学习者的透镜，五步闭环是研究者/解题者的完整操作流程。
-
----
+- 与M67的区别：M152研究理论形成、检验和修订过程；M67用实体、原则、解释和预测能力判断理论结构是否形成。
 
 ## E — 可执行步骤 (Execution)
 
