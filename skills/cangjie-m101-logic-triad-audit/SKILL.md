@@ -1,7 +1,7 @@
 ---
 name: cangjie-m101-logic-triad-audit
 description: |
-  当你面对一个关于"人如何获得某种能力/知识"的发展理论、学习方案或教育主张，想判断它是否逻辑完整、缺哪一块时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.
+  当你评估一个关于概念或能力如何发展的解释，想检查它是否交代初始表征资源、起点与终点差异及学习机制时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
 source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
 source_chapter:原著正式锚点：章节开篇p.33提出概念发展解释须说明初始表征资源、初始与成人表征的差异、使变化可能的学习机制。三要素是逻辑完整性要求，不自动证明理论经验上为真。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
@@ -23,13 +23,13 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 ## I — 方法论骨架 (Interpretation)
 
-这是一件"理论验尸工具"：任何声称解释概念/能力发展的理论，在逻辑上必须交付三件东西——**初始表征库**（学习的输入，人一开始带什么）、**新旧差异**（起点与成人终点差在哪）、**学习机制**（什么过程跨越这道差）。三件缺一，理论即不合格。
+这是一件"理论验尸工具"：作者讨论的是概念发展解释：这类解释在逻辑上需要交代三件东西——**初始表征库**（学习的输入，人一开始带什么）、**新旧差异**（起点与成人终点差在哪）、**学习机制**（什么过程跨越这道差）。三件缺一，理论即不合格。
 
 它的机制是"必要条件清单化"：把价值立场之争（先天论 vs 经验论）从"你站哪边"改写成"你的清单填没填满"。缺初始库说明的是白板论者，缺学习机制说明的是宿命论者，缺差异刻画的是模糊论者。它对抗的是哲学口水战——双方各执一端，却都不交付中间件。
 
 作者判断极关键：**逻辑完备 ≠ 经验为真**。三段齐备只是"合格理论"的入场券，不是真理保证；初始库假设错的理论，形式上仍可三段齐备。因此审计只查"形式齐备"，不替代实证检验。
 
-这一技术可迁移到任何"评估一个解释/方案是否完整"的场景——评审研究计划、审计学习产品、检查自己的论证——凡需"先看骨头齐不齐"处皆可用。
+这一技术可迁移到任何"评估一个解释/方案是否完整"的场景——评审研究计划、审计学习产品、检查自己的论证——仅迁移到结构相近的概念/能力发展解释；一般教育方案或行政流程不能自动套用。
 
 ---
 
@@ -39,7 +39,7 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 - **问题**：先天论说初始库已足够，经验论说全靠学习，双方都缺中间件，争论无法收束。
 - **方法论的使用**：作者提出任何候选理论必须交付初始库、差异、机制三件东西，争点从"哲学立场"变成"清单核对"。
 - **结论**：三段论把宏大争论改造成可审计的形式结构。
-- **结果**：该框架此后成为领域论文的隐形模板／标准开场白（5.3称其为"概念工程的典范"）。
+- **结果**：该框架提供了本章讨论概念发展解释的分析结构；不能据此断言它已成为整个领域论文的通用模板。
 
 ### 案例 2：全书自身按三段论交付双案例（第2章/5.2）
 - **问题**：如何示范这套清单的完整交付？
@@ -70,7 +70,7 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 - 与 `cangjie-m101-core-system-lens` 的区别：三段论审计检查"理论是否齐备三件"，核心系统透镜只负责填好其中"初始库"这一件。
 - 与 `cangjie-m101-domain-split-design` 的区别：审计工具判定理论合格与否；分域决策在合格之后决定"用校准还是自举"的教学策略。
-- 与 `cangjie-m101-dual-case-juxtaposition` 的区别：三段论是清单内容，双案例并置是交付清单的写作结构。
+- 已退役的双案例并置Skill不再参与调用；本Skill只审查概念发展解释的逻辑构成。
 
 ---
 
@@ -122,7 +122,7 @@ related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridg
 
 - composes-with: `cangjie-m101-core-system-lens`（三段论中"初始库"的填法；本Skill统摄审计，核心系统透镜提供其中一项分析）
 - composes-with: `cangjie-m101-bootstrapping-bridge`（"学习机制"在数量域的填法）
-- composes-with: `cangjie-m101-dual-case-juxtaposition`（用双案例交付三段清单）
+- 不再关联已退役的双案例并置Skill。
 - audited-by: `cangjie-m101-domain-split-design`（审计后决定教学分流）
 
 ## 审计信息
