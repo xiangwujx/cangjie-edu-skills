@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; Chapter 4 text accessible and reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-social-control-through-shared-activity
 description: Establish social order through shared purposes, reciprocal participation, and rules internal to common activities.
 source_chapters:
   - "Chapter 4, Social Control"
-
+---
 # 共同活动中的社会控制
 ## R — Role
 设计不依赖单一管理者意志、能够由共同活动本身维持的秩序。
