@@ -7,7 +7,7 @@ source_book: 《剑桥学习科学手册》 R. 基思·索耶
 source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
 source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第5章 “A History of Conceptual Change Research: Threads and Fault Lines”。原字段中的第二节、第四节、第五节、第八节和第六节均为解析文件内部锚点；不得将其表述为已核验的第5章正文结论。
 tags: [conceptual-change, diagnostic, preconception, prior-knowledge, misconception]
-related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-deep-learning-target, cangjie-m60-scaffolding-gradient, cangjie-m60-context-first-design]
+related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-deep-learning-target, cangjie-m60-scaffolding-gradient, cangjie-m60-context-first-design, cangjie-m95-prior-conception-probe, cangjie-m136-prior-knowledge-diagnosis, cangjie-m98-prior-conception-diagnosis, cangjie-m109-anchor-diagnosis]
 ---
 
 # 前概念侦测：改变观念前先摸清对方已有的"理论"
