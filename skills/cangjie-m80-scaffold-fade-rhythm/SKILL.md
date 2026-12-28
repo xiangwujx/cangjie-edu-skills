@@ -6,10 +6,10 @@ source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
 source_edition: Primary source: Л. С. Выготский, *Мышление и речь: Психологические исследования*, 1934 first Russian edition, Государственное социально-экономическое издательство (ОГИЗ—СОЦЭКГИЗ), Москва—Ленинград; signed for print 1934-12-07, print run 10,000. V. Kolbanovsky edited the volume and wrote the editor's foreword; the foreword and editorial introduction are not Vygotsky's authorial chapters. Source coverage limit: directly read the 1934 Russian edition's title/printing pages, editor foreword/introduction, main passages of Chapters 1–5, and major parts of Chapter 7; Chapter 6 authorial text is not fully verified. Later Russian reprints, English translations and 1935 related papers are not substituted for the 1934 first edition.
 source_chapter: #6「ZPD教学九步闭环·第三步支架设计／第五步协同操作／第七步支架撤离／第八步独立验证」；#4.2「教学走在发展前面」；#9.1「脚手架节律」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；正式章号依据1934年俄语初版七章目录；#4.2/#6/#9.1等为解析文件内部锚点。第6章作者正文未完整核验，相关主张仅作待核线索。
 tags: [scaffolding, fading, zpd, gradual-release, teaching]
-related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protection, cangjie-m80-language-mediation, cangjie-m80-internalization-from-outside-in]
+related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protection, cangjie-m80-language-mediation, cangjie-m80-internalization-from-outside-in, cangjie-m82-zpd-calibration, cangjie-m60-scaffolding-gradient, cangjie-m61-scaffolding-fading, cangjie-m104-scaffolding-fading]
 ---
 
-# 脚手架节律：搭建—协同—撤离—独立
+# ZPD支持节律：搭建—协同—撤离—独立
 
 ## R — 原文 (Reading)
 
@@ -21,9 +21,9 @@ related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protec
 
 ## I — 方法论骨架 (Interpretation)
 
-脚手架节律回答"何时帮、帮多少、何时退"：先搭建"刚刚好"的支持（示范、提示、分解步骤、提供工具，但不给答案），再协同操作（做给看→一起做→让他做），随成功递减支持，最后撤去全部支架再测一次。维果茨基的关键洞见是——撤离本身就是教学：不会撤的脚手架是围栏。
+本Skill把最近发展区的协助学习思想转化为现代教学支持流程，回答"何时帮、帮多少、何时退"：先搭建适量支持（示范、提示、分解步骤、提供工具），再协同操作，随学习者能力增长逐步减少支持，最后在无协助条件下复测。必须区分理论来源：维果茨基讨论最近发展区、教学与发展的关系及协作条件；“脚手架”这一专门术语和“搭建—协同—撤离—独立”的固定步骤，是后来的教学研究与本库蒸馏者的操作化，不应直接标为维果茨基原著提出的流程。
 
-它有四个要素：搭建、协同、撤离、独立。机制是"责任随能力逐步移交"——从"我们"退到"你"，直到无人协助也能完成，内化才算完成。它对抗的是两种失败：一帮到底（造成依赖）和过早撤架（造成挫败）。作者在九步闭环里把"支架撤离"和"独立验证"分别列为第七、八步，强调撤后必须重测。
+它有四个要素：搭建、协同、撤离、独立。机制是"责任随能力逐步移交"——从"我们"退到"你"，直到无人协助也能完成，内化才算完成。它对抗的是两种失败：一帮到底（造成依赖）和过早撤架（造成挫败）。本库将“支架撤离”和“独立验证”分别列为步骤，强调撤后必须复测；这不是已核验的维果茨基原著九步闭环。
 
 边界：超前有界限——越过 ZPD 上限的"超前"就是恐慌区压迫；教学领先的步幅以"跳一跳够得着"为度。它可迁移到教学、亲子、师徒带教、职场带新人、自我技能习得——凡"扶着走"处：心中要有撤退的时间表。
 
@@ -31,13 +31,13 @@ related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-private-speech-protec
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：系鞋带的脚手架撤离（#6九步闭环实操）
-- **问题**：母亲教4岁孩子系鞋带，口头指令轰炸、屡教屡败。
+### 案例 1：系鞋带的支持撤离（本库应用示例）
+- **性质**：本库根据ZPD与支持渐撤原则构造的教学示例，不作为1934年原著案例。\n- **问题**：母亲教4岁孩子系鞋带，口头指令轰炸、屡教屡败。
 - **方法论的使用**：改为镜像练习（母亲在膝上慢做、孩子同步模仿），说出过程口诀，孩子边做边念；一周后撤掉示范只留口诀，两周后独立系成。
 - **结论**：撤离本身就是教学——从示范到口诀到独立。
 - **结果**：孩子主动要求学系蝴蝶结，教学跑在发展前面、发展追了上来（#6实操）。
 
-### 案例 2：脚手架节律的边界（#9.1）
+### 案例 2：支持撤离的边界（本库方法自检）
 - **问题**：为什么有些帮助反而成了依赖？
 - **方法论的使用**：以"搭建—协同—撤离—独立"节律自检，指出"不会撤的脚手架是围栏"。
 - **结论**：支持必须随成功递减，否则支架变围栏。
