@@ -6,7 +6,7 @@ source_book: *The Arts and Human Development: A Psychological Study of the Artis
 source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition. Related theoretical source: Goodman, N. (1968), *Languages of Art: An Approach to a Theory of Symbols*; Goodman, N. (1978), *Ways of Worldmaking*.
 source_chapter: *The Arts and Human Development* (1973/1994), “From Mode to Symbol” (p.88起)及“The World of Symbols” (p.125起)；艺术过程的making/perceiving/feeling作为相关分析背景。符号理论重要来源包括Nelson Goodman。
 tags: [mode-to-symbol, symbol-development, artistic-development, child-development]
-related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-cross-cultural-symbol-audit, cangjie-m172-symbol-system-analysis]
+related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-cross-cultural-symbol-audit, cangjie-m172-symbol-system-analysis, cangjie-m174-artful-activity-lens, cangjie-m174-scribble-observation-loop]
 ---
 
 # 从模式到符号：艺术符号能力的发展路径
@@ -66,7 +66,7 @@ Gardner关注儿童如何在艺术活动中从早期模式走向更明确的符�
 
 ### 与相邻Skill的区分
 - 与M172 symbol-system-analysis的区别：M172分析一般艺术媒介的符号结构；本Skill观察儿童如何获得和使用艺术符号。
-- 与M173 three-domains-audit的区别：领域审查比较音乐、文学、图画艺术等表现；本Skill聚焦儿童在具体任务中的符号表达发展。
+- 与M173 three-domains-audit的区别：领域审查比较音乐、文学、图画艺术等表现；本Skill聚焦儿童在具体任务中的符号表达发展。\n- 跨书路由：若观察重点是儿童涂鸦过程中的线条、材料操作和表达意图，转M174 artful-activity-lens；若要形成情境—描述—分类—询问意义—纵向复查的完整记录，转M174 scribble-observation-loop。本Skill聚焦符号使用如何形成，不替代创作过程记录。
 
 ---
 
