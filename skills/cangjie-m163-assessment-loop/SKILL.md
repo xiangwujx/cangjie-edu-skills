@@ -70,7 +70,7 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m163-evaluation-formula` 的区别：公式是理论透镜，本 skill 是把全书串成可执行流程的操作系统。
+- 与 `cangjie-m163-evaluation-formula` 的区别：描述—判断框架是理论透镜，本 skill 是把全书串成可执行流程的操作系统。
 - 与 `cangjie-m163-blueprint-table` 的区别：细目表是闭环第二步，本 skill 是包含它的整体流程。
 
 ---
@@ -118,7 +118,7 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 ## 相关 skills
 
-- part-of: `cangjie-m163-evaluation-formula`（公式是判断环节的灵魂）
+- part-of: `cangjie-m163-evaluation-formula`（描述—判断框架提醒判断不可省略）
 - part-of: `cangjie-m163-behavioral-objective`（第一步）
 - part-of: `cangjie-m163-blueprint-table`（第二步）
 - audited-by: `cangjie-m163-quality-triad`（第四步质量把关）
