@@ -3,7 +3,7 @@ name: cangjie-m181-parental-alliance
 description: |
   当父母、照护者或教师在教育原则和界限上互相拆台，导致儿童面对不一致要求、利用成人分歧或无法获得稳定预期时使用。重点是成人之间先协商原则、再对儿童采取一致行动；若需要建立儿童参与的固定家庭会议或班会流程，使用 M129 民主会议Skill。英文触发：parental alliance / align caregivers before discipline / consistent adult boundaries.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_edition: First edition: *The Challenge of Parenthood*, Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised edition: Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836; Google Books records Duell, Sloan and Pearce for another 1958 issue. This M181 work is distinct from M180 *Children: The Challenge* (1964, by Dreikurs with Vicki Soltz); similar titles must not be merged. Chinese editions include: 花莹莹译, 生活·读书·新知三联书店/生活书店, 2017, ISBN 9787807681922, 464 pp.; 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428/440 pp. (catalog variants); 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp.; 马玉强译, 中国妇女出版社, 2023, ISBN 9787512722088, 350 pp. The direct English base of the Chinese editions is not independently confirmed.
 source_chapter: Part I “The Situation of the Parents”及Part III “The Efficient Methods”，关于父母关系、合作与教养一致性的讨论。父母同盟先行律是本Skill建构。
 tags: [alliance, consistency, cooperation, family-democracy, negotiation]
 related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-attribution-shift, cangjie-m129-democratic-meeting-ritual]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, 
 
 ## R — 原文 (Reading)
 
-> 「父母先结盟、后育儿——分歧私下协商，孩子面前同一立场；同盟的意义不在压制孩子，在于给孩子可预期的稳定世界：界限不因对象而漂移。」【原文】
+> 「父母先结盟、后育儿——分歧私下协商，孩子面前同一立场；同盟的意义不在压制孩子，在于给孩子可预期的稳定世界：界限不因对象而漂移。」【转述·概括；未逐字核验】
 
-— 据解析文本「4.2 父母同盟」与「2.2 夫妻育儿同盟论」【原文】，锚点：4.1父母同盟单元、4.2双重标准、6第六步·同盟协商、7.1论点六、Q4
+— 据解析文本「4.2 父母同盟」与「2.2 夫妻育儿同盟论」【转述·概括；未逐字核验】，锚点：4.1父母同盟单元、4.2双重标准、6第六步·同盟协商、7.1论点六、Q4
 
 ---
 
