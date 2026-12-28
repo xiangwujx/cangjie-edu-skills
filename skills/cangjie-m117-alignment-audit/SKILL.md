@@ -6,7 +6,7 @@ source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
 source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
 source_chapter: 第8节认知迁移体系·模型3「目标-评估一致性」；第2节总纲「测量一致性原则」；第8节〔应用〕实操方法论·考试审计/培训设计（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [alignment, assessment, consistency, audit, objective]
-related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility, cangjie-m117-affective-internalization]
+related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility, cangjie-m117-affective-internalization, cangjie-m113-four-questions-loop, cangjie-m116-alignment-chain, cangjie-m119-backward-design, cangjie-m150-performance-objective, cangjie-m163-assessment-loop]
 ---
 
 # 目标-评估一致性：目标写什么就测什么
@@ -21,11 +21,11 @@ related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribut
 
 ## I — 方法论骨架 (Interpretation)
 
-一致性审计把"教—学—评"三件事放到同一张表上核对：目标写了什么行为，教学就该教什么行为，评估就该测什么行为。布卢姆把"目标-教学-评估一致性"称为分类学的本职应用——因为分类学为三者提供了共同语言，才使这种核对成为可能。
+一致性审计把"教—学—评"三件事放到同一张表上核对：目标写了什么行为，教学就该教什么行为，评估就该测什么行为。本Skill借用布卢姆分类学提供的目标分类语言，审查目标、教学活动与评估证据是否在行为类型和认知层级上相互对应。需要区分来源：布卢姆分类学提供教育目标分类框架；目标—教学—评价一致性审查是本Skill的应用建构，不能据此声称布卢姆提出了后来Biggs所发展的“建设性对齐”理论。Biggs的建设性对齐属于独立理论来源。
 
 机制是"以目标为靶，逐项追踪证据"：先锁定目标的行为与层级，再看教学活动是否覆盖该行为，最后评估题是否测同一行为、同一层级。它对抗的是教育现场普遍存在的错位——"教的是知识，考的是态度""目标宣称高阶，试卷全是记忆"。这类错位在目标模糊时会被掩盖，一旦目标行为化，错配立刻显形。
 
-布卢姆的判断是：分类学精于"目标如何可测"，一致性是它的天职。但边界同样清楚——艾斯纳提醒教育的精华常在目标之外，表现性目标会"溢出"预先设定的行为，因此一致性是纪律而非天花板。这一技术可迁移到考试审计、课程文件核查、培训项目评估设计。
+分类学有助于澄清目标的行为与认知层级，但不能单独决定教学活动和评价设计，也不能穷尽教育目标。边界同样清楚——艾斯纳提醒教育的精华常在目标之外，表现性目标会"溢出"预先设定的行为，因此一致性审查是一种设计纪律，不是课程价值的天花板。这一技术可迁移到考试审计、课程文件核查、培训项目评估设计。
 
 ---
 
