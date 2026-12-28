@@ -3,8 +3,8 @@ name: cangjie-m104-four-gears-loop
 description: |
   当你想把"多层理解→设计→证据→再设计"变成一个可反复使用的工作台，或面对自学、备课、培训、组织改进等跨场景问题想要统一的操作框架时使用。语言信号：「这件事怎么系统推进」「从问题到方案到验证怎么串起来」「换个场景还能用吗」「可迁移的到底是什么」。适用于研究方案设计、教学设计、自学/培训规划、组织改进的总装流程；不适用于只需单一技巧或一次性执行的小任务。英文触发：four gears / LEARN loop / locate-explicate-architect / design-research loop / transferable reasoning.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_edition: 当前解析底本的具体版次、卷次编排及页码体系未完整记录；明确列出的原著章号、页码和作者线索按现有材料保留，模型、节次、论点和概念表编号属于解析文件内部锚点。
-source_chapter: 3.1「总模型：层次—设计—证据—再设计的四齿轮」；4.8「本书专属五步可复用流程：LEARN闭环」；9.3留给普通读者的一件可执行之事；2.1九个命题（其中2.1/2.2/2.3/2.4/2.5/2.6/3.1—3.6/4.1—4.8/5.1/5.3/6.1/6.2/9.3等为解析文件内部锚点；明确列出的原著章号、页码与作者线索另行保留）
+source_edition: Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman and Peter Reimann (eds.), *International Handbook of the Learning Sciences*, Routledge, 2018, 51 chapters, ISBN 978-1-138-67059-4 (hardback), 978-1-138-67056-3 (paperback), 978-1-315-61757-2 (eBook). This is a multi-author handbook, not a single-author monograph. Source coverage limit: publisher-authorized preview, full contents, editors' notes and chapter-author metadata checked; no continuous chapter text was obtained. Each chapter's claim must be attributed to its chapter author, not automatically to the four editors.
+source_chapter:跨章节综合：四齿轮/LEARN工作流并非51章中任何单一作者提出的固定方法。旧Skill整合学习科学定位、解释/设计、证据、再设计，现明确为本库workflow。旧解析文件四齿轮、LEARN及F编号均为内部锚点。
 tags: [four-gears, LEARN-loop, workflow, transfer, research-design]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-research, cangjie-m104-evidence-chain-budget, cangjie-m104-scaffolding-fading]
 ---
