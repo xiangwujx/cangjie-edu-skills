@@ -11,6 +11,9 @@ related_skills:
   - cangjie-m125-freedom-based-discipline
   - cangjie-m125-independence-through-practical-life
   - cangjie-m125-teacher-presentation-withdrawal
+  - cangjie-m123-reward-and-intrinsic-motivation-evidence
+  - cangjie-m123-controlling-informational-context-diagnosis
+  - cangjie-m129-encouragement-over-praise
 ---
 
 # 外部奖惩依赖审查
