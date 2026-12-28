@@ -3,7 +3,8 @@ name: cangjie-m97-talent-myth-dismantler
 description: |
   当你或他人用"我没天赋""他就是天才"解释差距、想破解神童/天才叙事、或要把"天赋"这个宿命判断改写成可验证的假设时使用。语言信号：「我天生不行」「他就是有天赋」「神童」「基因决定」「怎么努力也比不上」。适用于自我设限的破除、育儿与教育观念调整、人才评价、成长型思维落地；不适用于否认真实个体差异或结构性资源差异。英文触发：talent myth / growth mindset / nature versus nurture / fixed mindset / genius narrative。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_chapter: 第8章「怎样解释天生才华」；2.4「莫扎特的完美音高——天赋神话的解剖」；9.1「天赋神话解除术」；7.1「论点一」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第8章「怎样解释天生才华」；2.4「莫扎特的完美音高——天赋神话的解剖」；9.1「天赋神话解除术」；7.1「论点一」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [talent-myth, growth-mindset, self-limiting-belief, nurture, self-experiment]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-deliberate-practice-loop, cangjie-m97-stretch-zone-locator, cangjie-m97-mental-representation-engine]
 ---
