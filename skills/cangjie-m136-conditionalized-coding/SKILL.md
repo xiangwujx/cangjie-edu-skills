@@ -5,7 +5,7 @@ description: |
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 四.2「组织化知识与条件化知识释义」；4.3案例1「巴西街头数学」；9.4案例1「条件化编码模型的组织移植」；六 STEP3「结构组织（概念框架+条件化编码）」
 tags: [conditional-knowledge, situated-learning, codify-conditions, knowledge-management, transfer]
-related_skills: [cangjie-m136-deep-knowledge-triad, cangjie-m136-transfer-bridging, cangjie-m136-prior-knowledge-diagnosis, cangjie-m136-four-lens-design]
+related_skills: [cangjie-m136-deep-knowledge-triad, cangjie-m136-transfer-bridging, cangjie-m136-prior-knowledge-diagnosis, cangjie-m136-four-lens-design, cangjie-m95-conditionalized-knowledge]
 ---
 
 # 条件化编码：知识必须连同"何时何地用"一起存
