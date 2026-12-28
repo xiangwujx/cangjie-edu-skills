@@ -3,7 +3,8 @@ name: cangjie-m71-three-principles-lens
 description: |
   当你面对一间教室、一次培训、一个学习现场，想快速判断"改革成色"或"这是不是真的以学生为中心"时使用。语言信号：「这节课到底是谁在中心」「怎么判断是不是真协同」「我们改革到哪一步了」「目标到底是听懂还是探究」。适用于课堂观察、教研评课、组织学习诊断、改革自检；不适用于纯知识记背验收或只看结果不看过程的数据考核。英文触发：three principles / learner-centered audit / understanding vs inquiry / individual vs collaborative learning.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 1.2核心立论·立论一；4.2核心概念精释「三大原理」；2.3认知贡献「19世纪型课堂体检表」；九.1「三原理判型仪」；五.Q7元认知反身（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。“三原理三问”是本库分析者的观察框架；尚未确认其为2023年日文原著的固定三原理。
 tags: [diagnosis, three-principles, learner-centered, inquiry, reform-audit]
 related_skills: [cangjie-m71-three-subsystems-lens, cangjie-m71-gradual-reform-path, cangjie-m71-tech-amplifier-law, cangjie-m71-shared-challenging-design]
 ---
