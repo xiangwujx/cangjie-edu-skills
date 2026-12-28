@@ -5,7 +5,7 @@ description: |
 source_book: 《民主主义与教育》 约翰·杜威
 source_chapter: 1.2核心立论；4.2概念一·经验（Experience）；7.1论点一；7.2核心短句；导读案例芝加哥大学实验学校
 tags: [experience, learning-by-doing, consequence, reconstruction, transfer]
-related_skills: [cangjie-m140-five-question-filter, cangjie-m140-experience-redesign-seven-step, cangjie-m140-miseducation-alert]
+related_skills: [cangjie-m140-five-question-filter, cangjie-m140-experience-redesign-seven-step, cangjie-m140-miseducation-alert, cangjie-m140-anti-preparationism]
 ---
 
 # 经验闭环：教育＝做事并承受后果的完整回路
@@ -117,6 +117,7 @@ related_skills: [cangjie-m140-five-question-filter, cangjie-m140-experience-rede
 - composes-with: `cangjie-m140-experience-redesign-seven-step`（透镜诊断后进入改造流程）
 - audited-by: `cangjie-m140-miseducation-alert`（远期审计经验是否封锁后续能力）
 
+- contrasts-with: `cangjie-m140-anti-preparationism`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（7.2全书第一定义、4.2概念一、1.2核心立论、导读芝加哥实验校多处佐证）／V2 ✓（可外推到自学、家庭辅导、企业培训、项目学习等书中未明说场景）／V3 ✓（"做错了会怎样""缺乏后果的活动只是忙碌"为反直觉判据）
