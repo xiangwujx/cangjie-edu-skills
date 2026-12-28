@@ -9,7 +9,7 @@ tags: [child-world, restraint, privacy, non-interference, autonomy]
 related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangjie-m177-kairos-timing, cangjie-m177-anecdote-writing]
 ---
 
-# 孩子世界：以"不去打扰"的克制保护成长空间
+# 儿童空间：以教育性克制保护主体性
 
 ## R — 原著依据 (Reading)
 
