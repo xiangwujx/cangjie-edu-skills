@@ -1264,3 +1264,14 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成触发路由、V2合成场景、V3概念性反例和跨Skill交接桌面测试。1959年增订版全文未逐页核验，真实教学和学习者实测未完成。
 
 详情见 `audits/m178/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
+
+
+## 八十、M179《儿童哲学导论》公开证据审查与七项Skill修订
+
+**书目与目录：**核对广西师范大学出版社2020年8月初版，ISBN 9787559830357；正式结构为五章、三大核心议题及三个附录教学案例。销售/馆藏记录页数有296/304页差异，暂不据此判断版次。
+
+**原文证据：**未取得全书可逐页审阅的公开全文；已核对出版社内容简介、正式目录及作者授权发表的导论节选。七项Skill的R段此前把概括性句子标为“原文”，本轮统一改为“转述·概括；未作逐字核验”，避免把Skill提炼误写成直接引文。
+
+**测试：**已完成触发路由、V2合成教学场景、V3概念性边界与跨Skill交接测试。真实课堂干预及学习者效果验证未完成。
+
+详情见 `audits/m179/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
