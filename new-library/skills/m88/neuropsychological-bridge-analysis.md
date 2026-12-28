@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapters: Preface; Introduction; Chapter 1
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Hebb以感觉输入、皮层传递、中央过程、期待和注意为例，说�
 
 ## 验收
 1949年前言和导论直接支持桥接目标与“部分预测—整体行为差异”研究路线；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 同时说明行为层现象与神经层机制，不以任一层替代另一层。
+- [ ] 比较局部机制相加的预测与实际行为，明确差异及其解释价值。
+- [ ] 对Hebb的理论推测性和1949年知识边界作出标注。
