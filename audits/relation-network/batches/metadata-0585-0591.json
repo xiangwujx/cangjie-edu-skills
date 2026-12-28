@@ -1,0 +1,88 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 585,
+    "end": 591,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m140-theory-translation",
+      "related_skills": [
+        "cangjie-m140-anti-preparationism",
+        "cangjie-m140-embryonic-society-design",
+        "cangjie-m140-experience-loop"
+      ],
+      "blob_sha": "348218b8216f651bd2a85f9cf23dbafe86f88ec0"
+    },
+    {
+      "id": "cangjie-m141-collateral-learning-audit",
+      "related_skills": [
+        "cangjie-m141-two-standard-filter",
+        "cangjie-m141-experience-knowledge-loop",
+        "cangjie-m141-growth-audit",
+        "cangjie-m141-participation-order"
+      ],
+      "blob_sha": "d05e2758bd8d2e35fbfe367194a1c422cb7816f5"
+    },
+    {
+      "id": "cangjie-m141-either-or-diagnosis",
+      "related_skills": [
+        "cangjie-m141-two-standard-filter",
+        "cangjie-m141-experience-knowledge-loop",
+        "cangjie-m141-freedom-ladder",
+        "cangjie-m141-growth-audit"
+      ],
+      "blob_sha": "9d72de09d12f39ce4aa1a371c8df72af370fa579"
+    },
+    {
+      "id": "cangjie-m141-experience-knowledge-loop",
+      "related_skills": [
+        "cangjie-m141-two-standard-filter",
+        "cangjie-m141-collateral-learning-audit",
+        "cangjie-m141-either-or-diagnosis",
+        "cangjie-m141-growth-audit"
+      ],
+      "blob_sha": "37aea9cf041a1517b11696c699371866ac038e03"
+    },
+    {
+      "id": "cangjie-m141-freedom-ladder",
+      "related_skills": [
+        "cangjie-m141-participation-order",
+        "cangjie-m141-two-standard-filter",
+        "cangjie-m141-growth-audit",
+        "cangjie-m141-either-or-diagnosis"
+      ],
+      "blob_sha": "138da03eaed311a659cbebb57b734666c982ec67"
+    },
+    {
+      "id": "cangjie-m141-growth-audit",
+      "related_skills": [
+        "cangjie-m141-two-standard-filter",
+        "cangjie-m141-either-or-diagnosis",
+        "cangjie-m141-experience-knowledge-loop",
+        "cangjie-m141-freedom-ladder"
+      ],
+      "blob_sha": "74352576e55d294bc95139b9dee7939f9b69197f"
+    },
+    {
+      "id": "cangjie-m141-participation-order",
+      "related_skills": [
+        "cangjie-m141-freedom-ladder",
+        "cangjie-m141-two-standard-filter",
+        "cangjie-m141-collateral-learning-audit",
+        "cangjie-m141-growth-audit"
+      ],
+      "blob_sha": "90d709c1bd7a238feb7e144909f4e2af3289e49c"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
