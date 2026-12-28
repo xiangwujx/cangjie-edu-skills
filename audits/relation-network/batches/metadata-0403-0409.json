@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 403,
+    "end": 409,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m116-evaluation-mode",
+      "related_skills": [
+        "cangjie-m116-alignment-chain",
+        "cangjie-m116-implementation-orientation",
+        "cangjie-m116-course-analysis-five-step"
+      ],
+      "blob_sha": "26aa733948a491bea4d1c286ca597c8048dda92d"
+    },
+    {
+      "id": "cangjie-m116-implementation-orientation",
+      "related_skills": [
+        "cangjie-m116-alignment-chain",
+        "cangjie-m116-course-analysis-five-step",
+        "cangjie-m116-evaluation-mode"
+      ],
+      "blob_sha": "b3c92741c1b384db175f531397c07b50a9eb3850"
+    },
+    {
+      "id": "cangjie-m116-paradigm-positioning",
+      "related_skills": [
+        "cangjie-m116-process-inquiry-model",
+        "cangjie-m116-practical-inquiry-model",
+        "cangjie-m116-critical-inquiry-model",
+        "cangjie-m116-course-analysis-five-step"
+      ],
+      "blob_sha": "4b3ddc9efe64d7640bc015a3eaeb5e552b71ba34"
+    },
+    {
+      "id": "cangjie-m116-three-foundation-audit",
+      "related_skills": [
+        "cangjie-m116-definition-awareness",
+        "cangjie-m116-course-analysis-five-step",
+        "cangjie-m116-paradigm-positioning"
+      ],
+      "blob_sha": "664ebbe5fae374221f279ee41dd6c4d8c57d1fb6"
+    },
+    {
+      "id": "cangjie-m116-curriculum-goal-orientation",
+      "related_skills": [
+        "cangjie-m116-curriculum-goal-determination",
+        "cangjie-m116-curriculum-content-orientations",
+        "cangjie-m116-course-analysis-five-step"
+      ],
+      "blob_sha": "d00ad6e10b63d19cbb158413d9260a1b2c6e1de7"
+    },
+    {
+      "id": "cangjie-m116-curriculum-goal-determination",
+      "related_skills": [
+        "cangjie-m116-curriculum-goal-orientation",
+        "cangjie-m116-content-selection-criteria",
+        "cangjie-m116-alignment-chain"
+      ],
+      "blob_sha": "bbfe0cc4413a8a9deaf4d5dcc1a0d333a69e8495"
+    },
+    {
+      "id": "cangjie-m116-curriculum-content-orientations",
+      "related_skills": [
+        "cangjie-m116-content-selection-criteria",
+        "cangjie-m116-content-organization-principles",
+        "cangjie-m116-curriculum-goal-determination"
+      ],
+      "blob_sha": "d5ae1cab668c16e9d5acf22a71515736c880d637"
+    }
+  ],
+  "audit_flags": [
+    "M116 has a dense internal subgraph; defer cycle detection until all nodes are present and distinguish conceptual feedback loops from execution dependencies."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
