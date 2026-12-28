@@ -5,7 +5,7 @@ description: |
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
 source_chapter: 第12章「教学档案记录」；第15章「观察记录与评估的关系」；第14章「基于设计、档案记录和交谈的协商性学习」；第三节「F6 档案框架」；第八节「留痕即协商」
 tags: [documentation, trace, reflection, negotiation, visibility, assessment]
-related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-following-leadership, cangjie-m121-child-image-first]
+related_skills: [cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-following-leadership, cangjie-m121-child-image-first, cangjie-m73-non-evaluative-observation, cangjie-m127-study-the-child, cangjie-m168-continuous-observation-diary, cangjie-m177-anecdote-writing]
 ---
 
 # 档案记录闭环：写下即是民主
