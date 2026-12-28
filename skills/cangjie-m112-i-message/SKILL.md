@@ -3,7 +3,8 @@ name: cangjie-m112-i-message
 description: |
   当你对某人的行为不满、想表达困扰却怕变成指责和争吵，想把"你怎么又……"改写成不攻击的表达时使用。语言信号：「你怎么又……」「我跟他说他就顶回来」「怎么提意见不伤关系」。适用于亲子、夫妻、职场反馈、绩效面谈、自我对话；不适用于对方情绪强烈需先倾听的场景，也不是伪装的我信息。英文触发：I-message / I-statement / behavior feeling impact / assertive expression / non-blaming feedback.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 四.2核心概念精释◆我信息；一.2立论三；二.2理论革新；三 第四环立舌；六 第五步我信息表达
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 四.2核心概念精释◆我信息；一.2立论三；二.2理论革新；三 第四环立舌；六 第五步我信息表达（其中一.2/二.2/二.4/三/四.1/四.2/六/七.1/八.4等为解析文件内部锚点，非原著正式章节）
 tags: [i-message, feedback, nonviolent, expression, responsibility]
 related_skills: [cangjie-m112-behavior-window, cangjie-m112-active-listening, cangjie-m112-shifting-gears]
 ---
