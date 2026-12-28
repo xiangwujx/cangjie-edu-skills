@@ -2,8 +2,9 @@
 name: cangjie-m167-inert-ideas-audit
 description: |
   当你学了很多却用不出来、课程或资料堆满事实却无法迁移，想诊断哪些知识是"死知识"时使用。语言信号：「学了很多用不上」「背了就忘」「全是死知识」「怎么让它活起来」。适用于课程设计、自学复盘、培训内容审计、知识库清理；不适用于纯技能流程训练，也不适用于需要建立必要基础储备的初期。英文触发：inert ideas / inactive knowledge / knowledge audit / usable knowledge / transfer.
-source_book: 《教育的目的》 阿尔弗雷德·诺思·怀特海
-source_chapter: 第一章「教育的目的」；2.2「惰性知识」概念的诊断性力量；4.2概念一：惰性知识（Inert Ideas）；六.步骤一「惰性知识审计」；9.1认知模型一「惰性知识免疫法」
+source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起），关于inert ideas、知识运用与教育目的的核心论述。惰性知识审计流程为本Skill操作化。
 tags: [inert-ideas, knowledge-audit, transfer, diagnosis, active-wisdom]
 related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cangjie-m167-style-audit, cangjie-m167-rhythm-three-stages]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cang
 
 ## I — 方法论骨架 (Interpretation)
 
-惰性知识审计是一把手术刀：它把"我学过什么"改写成一个可检验的问题——"这条知识是否进入过运用—测试—融合的循环"。怀特海的诊断极其尖锐：惰性知识不仅无用而且有害，因为它占据心智空间、阻碍活观念生长，造成"心智的干腐"（mental dry rot）。"最优秀事物的腐败是最糟糕的腐败"（corruptio optimi, pessima）——越是精致的死知识，危害越大。
+本Skill将Whitehead对惰性观念的批判转化为一个审计问题：学习者是否能在理解、运用、检验和联系中调用所学知识？“运用—测试—融合”是本Skill整理的检查路径，不是原著正式流程。怀特海的诊断极其尖锐：惰性知识不仅无用而且有害，因为它占据心智空间、阻碍活观念生长，造成"心智的干腐"（mental dry rot）。"最优秀事物的腐败是最糟糕的腐败"（corruptio optimi, pessima）——越是精致的死知识，危害越大。
 
 审计的核心判据有三问：这条知识与学生的生活经验是否建立联结？它能否在真实情境中被运用？它是否促进了思想的新组合？三问全否，即为惰性知识。它对抗的是"传递假设"——把教育简化为信息从教师到学生的单向搬运；也对抗"存储式学习"，即以为记住了就等于拥有了。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cang
 - **问题**：学生背诵大量高级词汇和复杂语法规则，考试时可复述，真实交流中却无法调用。
 - **方法论的使用**：用"运用—测试—融合"三关检测：这些词汇规则是否进入真实沟通？是否被用来生成新表达？是否与已有表达法产生组合？
 - **结论**：未在真实交流中运用的词汇与语法规则即为惰性知识。
-- **结果**：怀特海据此判定："仅为大脑所接受"的词汇和规则，虽占据记忆资源却不产生智力回报。
+- **结果**：该案例用于说明孤立记忆与实际运用之间的差异；这是本Skill对原著观点的教学化示例，不是Whitehead对该具体课堂的实录。
 
 ### 案例 2：百分比教学的情境替换（六.步骤一「惰性知识审计」）
 - **问题**：审计发现课本中"百分比"例题多为抽象数字计算，属典型惰性知识。
@@ -123,6 +124,12 @@ related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cang
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一章"惰性知识"定义、2.2诊断性力量、4.2概念一案例矩阵、六.步骤一、9.1免疫法多处佐证）／V2 ✓（可外推到个人知识管理、企业培训审计、知识库清理等书中未明说场景）／V3 ✓（"惰性知识不仅无用而且有害""基础知识不等于惰性知识"为反直觉判据）
-- **来源文件**：阿尔弗雷德·诺思·怀特海《教育的目的》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
+- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
+- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
+- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
+- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
+- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
+- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **审计日期**：2026-12-28
