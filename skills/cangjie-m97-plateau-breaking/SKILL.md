@@ -3,7 +3,8 @@ name: cangjie-m97-plateau-breaking
 description: |
   当努力仍在但成绩卡住不动、想加大投入却担心无效、需要判断这是方法极限还是真实极限时使用。语言信号：「卡住了上不去」「平台期」「明明很努力没突破」「是不是到极限了」「要不要再加点量」。适用于技能训练停滞、业绩瓶颈、学习平台期诊断；不适用于真实结构性边界（身高、年龄、生理极限），也不用于尚未开始认真练习的情况。英文触发：plateau / breaking plateaus / skill stagnation / hitting a wall / method limit。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_chapter: 第6章「跨越停滞阶段」；2.2「停滞阶段破解法」；4.2「停滞阶段破解法（Breaking Plateaus）」；9.1「平台期变换律」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第6章「跨越停滞阶段」；2.2「停滞阶段破解法」；4.2「停滞阶段破解法（Breaking Plateaus）」；9.1「平台期变换律」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [plateau, stagnation, method-limit, weakness-targeting, strategy-change]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-stretch-zone-locator, cangjie-m97-three-f-self-training, cangjie-m97-deliberate-practice-loop]
 ---
