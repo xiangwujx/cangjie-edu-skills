@@ -6,14 +6,14 @@ source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
 source_edition: Primary source: Л. С. Выготский, *Мышление и речь: Психологические исследования*, 1934 first Russian edition, Государственное социально-экономическое издательство (ОГИЗ—СОЦЭКГИЗ), Москва—Ленинград; signed for print 1934-12-07, print run 10,000. V. Kolbanovsky edited the volume and wrote the editor's foreword; the foreword and editorial introduction are not Vygotsky's authorial chapters. Source coverage limit: directly read the 1934 Russian edition's title/printing pages, editor foreword/introduction, main passages of Chapters 1–5, and major parts of Chapter 7; Chapter 6 authorial text is not fully verified. Later Russian reprints, English translations and 1935 related papers are not substituted for the 1934 first edition.
 source_chapter: 立论三（最近发展区论）；#4.2「最近发展区（ZPD）」；#6「ZPD教学九步闭环·第一步三区定位」；#9.1「三区定位仪」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；正式章号依据1934年俄语初版七章目录；#4.2/#6/#9.1等为解析文件内部锚点。第6章作者正文未完整核验，相关主张仅作待核线索。
 tags: [zpd, three-zones, readiness, differentiation, teaching]
-related_skills: [cangjie-m80-scaffold-fade-rhythm, cangjie-m80-internalization-from-outside-in, cangjie-m80-concept-dual-track]
+related_skills: [cangjie-m80-scaffold-fade-rhythm, cangjie-m80-internalization-from-outside-in, cangjie-m80-concept-dual-track, cangjie-m82-zpd-calibration, cangjie-m60-scaffolding-gradient, cangjie-m61-scaffolding-fading]
 ---
 
 # 三区定位器：先分区，再决定教什么
 
 ## R — 原文 (Reading)
 
-> 「教学不应瞄准儿童独立完成的水平，而应瞄准'独立水平'与'成人指导或更有能力的同伴协助下的水平'之间的区间——教学走在发展的前面，创造最近发展区。」【原文·短句】
+> 「教学不应只瞄准儿童已经能够独立完成的水平，还应关注其在成人指导或更有能力的同伴协助下能够完成的任务。」【转述·推断】
 
 — 据解析文本「立论三（最近发展区论）」与「#4.2 最近发展区（ZPD）」【原文·短句】，锚点：#6第一步三区定位、#9.1三区定位仪、#2.3认知贡献「ZPD定位器」
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m80-scaffold-fade-rhythm, cangjie-m80-internalization-f
 
 ## I — 方法论骨架 (Interpretation)
 
-三区定位器把"这个任务适不适合他"改写成一个可判定的动作：把任务分到三个区——独立区（能独立做）、ZPD（跳一跳、在协助下够得着）、恐慌区（完全够不着）——然后只瞄准 ZPD。维果茨基的命题是：教学不应瞄准现有水平（那是重复已会），也不应瞄准恐慌区（那是压迫），而应瞄准"今天借支架能做、明天将能独立做"的区间。
+本Skill把"独立完成水平—协助完成水平"转化为教学定位工具，并进一步划分为独立区、最近发展区和超出当前协助能力的区间。必须说明：三区表述及"恐慌区"命名是本库的教学诊断操作化，不是维果茨基原著中已核验的固定三区分类。维果茨基的理论核心是独立解决水平与在指导或合作中解决水平之间的差异，以及教学与发展的关系。
 
 它有两个要素：其一，ZPD 是"独立水平"与"协助下水平"之间的距离；其二，ZPD 不是人身上的固定地带，而是"儿童×任务×协助者"关系中的动态空间。机制是"三区判定→目标上移→匹配介入方式"。它对抗的是两种常见错误：在独立区反复教学（浪费）和在恐慌区硬推（挫败）。
 
