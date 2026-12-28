@@ -3,6 +3,7 @@ name: cangjie-m138-worked-example-first
 description: |
   当新手面对解题/技能任务卡住、无指导探索效率低，你想用"先看完整样例再练习"的方式让新手快速入门时使用。语言信号：「新手怎么入门」「让他自己摸索还是先示范」「先看例题」「无指导探索没效果」。适用于新手技能训练、解题教学、微课设计、培训示范；不适用于专家或与"样例一路用到高手"的场景。英文触发：worked example effect / example before practice / novice instruction / completion problem.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 效应群章「样例与完成问题」；第二节论6；第三节M3效应群模型；表6-1样例效应/完成问题；表4-1排序列
 tags: [worked-example, novice, completion-problem, scaffolding, skill-acquisition]
 related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop]
