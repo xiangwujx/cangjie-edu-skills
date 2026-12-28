@@ -1,0 +1,85 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 823,
+    "end": 829,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m174-scribble-archive",
+      "related_skills": [
+        "cangjie-m174-four-stage-observation",
+        "cangjie-m174-oscillation-permission",
+        "cangjie-m174-scribble-observation-loop"
+      ],
+      "blob_sha": "1398dfae2eb98113ccd68e4ad95524d86f57e3d3"
+    },
+    {
+      "id": "cangjie-m174-scribble-observation-loop",
+      "related_skills": [
+        "cangjie-m174-four-stage-observation",
+        "cangjie-m174-syntax-before-semantics",
+        "cangjie-m174-double-immunity",
+        "cangjie-m172-u-curve-observation",
+        "cangjie-m173-symbol-system-lens"
+      ],
+      "blob_sha": "39d362aa8fad4475ef1a5dbebf2f9bd49a78fb6d"
+    },
+    {
+      "id": "cangjie-m174-syntax-before-semantics",
+      "related_skills": [
+        "cangjie-m174-four-stage-observation",
+        "cangjie-m174-double-immunity",
+        "cangjie-m174-scribble-observation-loop"
+      ],
+      "blob_sha": "a09c45ae88c6ad257438f95c161e21d8ec39fce0"
+    },
+    {
+      "id": "cangjie-m175-community-of-inquiry",
+      "related_skills": [
+        "cangjie-m175-educational-novel",
+        "cangjie-m175-response-chain",
+        "cangjie-m175-teacher-withdrawal",
+        "cangjie-m179-confucian-inquiry-community"
+      ],
+      "blob_sha": "c157ed9b4111e2b2f1f23355259eb8b22a912dd5"
+    },
+    {
+      "id": "cangjie-m175-educational-novel",
+      "related_skills": [
+        "cangjie-m175-thinking-teachability",
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-p4c-nine-step-loop"
+      ],
+      "blob_sha": "c0480e9423eb29646ab370bfd67c309518fde0d2"
+    },
+    {
+      "id": "cangjie-m175-p4c-nine-step-loop",
+      "related_skills": [
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-educational-novel",
+        "cangjie-m175-teacher-withdrawal"
+      ],
+      "blob_sha": "d9de6446a6a3e220ac256337243a5913fa0d5d31"
+    },
+    {
+      "id": "cangjie-m175-response-chain",
+      "related_skills": [
+        "cangjie-m175-community-of-inquiry",
+        "cangjie-m175-teacher-withdrawal",
+        "cangjie-m175-p4c-nine-step-loop"
+      ],
+      "blob_sha": "654cf784701117ed12b00b321696340b72496735"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
