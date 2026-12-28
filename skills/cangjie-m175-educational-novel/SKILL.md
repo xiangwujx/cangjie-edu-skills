@@ -47,29 +47,27 @@ related_skills: [cangjie-m175-thinking-teachability, cangjie-m175-community-of-i
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 想用故事引出公平、自由、知识或身份等哲学问题。
+2. 设计P4C课程，需要选择或创作共同阅读文本。
+3. 故事容易变成说教，想让人物通过对话呈现推理过程。
+4. 亲子共读后，希望孩子提出问题并讨论理由。
+5. 需要把故事文本与后续探究共同体衔接。
 
-1. 要给孩子/学员讲一个抽象概念（公平、自由、证据、同一），怕讲成说教。
-2. 想设计一堂"问题从学生自己嘴里冒出来"的探究课。
-3. 写教材、写课件导入、写培训情境，需要一个能引发讨论的故事。
-4. 亲子共读或家庭讨论，想用故事替代大道理。
-5. 想把价值观教育从"告诉"改为"发现"。
+### 语言信号
+- 「用故事引出哲学问题」
+- 「怎么设计哲学小说」
+- 「让问题从情节中出现」
+- 「故事读完怎么讨论」
+- 英文：philosophical novel / story-based inquiry / narrative for inquiry
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与community-of-inquiry：哲学小说提供共同文本起点，探究共同体组织后续对话。
+- 与p4c-nine-step-loop：小说是可选刺激材料，九步流程负责整节课的规划。
 
-- 「怎么讲才不枯燥 / 孩子听不进去」
-- 「用一个故事带出道理 / 让问题自己冒出来」
-- 「像《苏菲的世界》那样 / 教育小说」
-- 英文：philosophical novel / story-based inquiry / teach through narrative
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m175-community-of-inquiry` 的区别：教育小说造"共同的文本起点"，探究共同体是围绕文本组织起来的对话形式，先有文本后有共同体。
-- 与 `cangjie-m175-p4c-nine-step-loop` 的区别：教育小说对应九步中的"立题—共读"两步，九步闭环是完整流程。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
