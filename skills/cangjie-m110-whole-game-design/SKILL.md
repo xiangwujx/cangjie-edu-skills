@@ -3,8 +3,8 @@ name: cangjie-m110-whole-game-design
 description: |
   当学生学了一堆孤立要素（音阶、单词、公式）却不知为何而学、疲惫又不明所以，或你想为一门课设计一个真实完整的入门任务时使用。语言信号：「从哪开始教」「为什么学得没意思」「只见树木不见森林」「要素练了一堆不会用」。适用于课程入门设计、技能训练起步、研学任务设计；不适用于要素必须先行打底的零基础阶段。英文触发：whole game / whole-task practice / elementitis / meaningful learning task.
 source_book: 《为未知而教，为未来而学》 戴维·珀金斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列4.1/4.2、六、9.1/9.2、立论与原则编号等按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「全局游戏（The Whole Game）」；4.2「要素病与理解病（Elementitis and Aboutitis）」；六「第二步·全局游戏选择」；9.1「全局游戏设计器」（其中4.1/4.2/六/9.1/9.2、立论、模型和步骤编号为解析文件内部锚点，非原著正式章节）
+source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
+source_chapter:非*Future Wise*原著章节。Wiley目录将“Play the Whole Game”列为Perkins 2010年*Making Learning Whole*第1章；“elementitis/aboutitis”亦属于该书whole-game讨论。撤销2014年书的来源归属，转入2010年作品待核候选。
 tags: [whole-game, elementitis, whole-task, threshold-experience, authentic-task]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-hidden-games-reveal, cangjie-m110-understanding-performance, cangjie-m110-future-wise-nine-steps]
 ---
