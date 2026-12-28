@@ -13,6 +13,9 @@ related_skills:
   - cangjie-m126-narrative-imagination-judgment
   - cangjie-m126-humanitas-aims-first-design
   - cangjie-m126-canonical-reform-internal-critique
+  - cangjie-m104-learning-evidence-inference-audit
+  - cangjie-m130-educational-research-knowledge-claim-audit
+  - cangjie-m135-meta-analysis-evidence-appraisal
 ---
 
 # 主张—证据—边界审计
