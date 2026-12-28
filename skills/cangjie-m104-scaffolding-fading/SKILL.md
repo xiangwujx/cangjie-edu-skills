@@ -3,7 +3,8 @@ name: cangjie-m104-scaffolding-fading
 description: |
   当你需要在不同教学方法、任务阶段和先前知识水平之间分配认知责任，判断某项支持是在替代目标思考，还是在削减杂务性困难时使用。重点是“承担什么、保留什么、何时撤”的跨方法审计；项目/探究任务的具体支架设计使用 M61，按专长逆转效应调节支架使用 M138。英文触发：cognitive responsibility allocation / productive versus extraneous difficulty / guidance audit.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_chapter: 3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3
+source_edition: 当前解析底本的具体版次、卷次编排及页码体系未完整记录；明确列出的原著章号、页码和作者线索按现有材料保留，模型、节次、论点和概念表编号属于解析文件内部锚点。
+source_chapter: 3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3（其中2.1/2.2/2.3/2.4/2.5/2.6/3.1—3.6/4.1—4.8/5.1/5.3/6.1/6.2/9.3等为解析文件内部锚点；明确列出的原著章号、页码与作者线索另行保留）
 tags: [scaffolding, fading, worked-examples, cognitive-load, guidance]
 related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research, cangjie-m61-scaffolding-fading, cangjie-m138-scaffolding-fading]
 ---
