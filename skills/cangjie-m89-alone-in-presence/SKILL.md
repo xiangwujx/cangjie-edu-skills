@@ -3,7 +3,8 @@ name: cangjie-m89-alone-in-presence
 description: |
   当你纠结"该不该一直陪着孩子/学生"、或发现自己的陪伴变成监视、对方无法独处时使用。语言信号：「我一走他就慌」「是不是陪得不够」「要不要时刻盯着」「他怎么不会自己待着」。适用于判断亲子/伴侣/师生关系的健康度、设计"在场但不干预"的陪伴、纠正过度陪伴或过度撤离；不适用于需要密集照护的婴儿期或无监护条件的真实风险场景。英文触发：capacity to be alone / alone in the presence of another / over-parenting / helicopter parenting / healthy relationship.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_chapter: 第三节「认知迁移建构」模型五：独处能力；第三节四问之问句四；第六节表6-1「独处能力」；第六节表6-2「J7」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
+source_chapter: 第三节「认知迁移建构」模型五：独处能力；第三节四问之问句四；第六节表6-1「独处能力」；第六节表6-2「J7」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
 tags: [solitude, presence, relationship-health, non-intrusion, autonomy]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-transitional-space, cangjie-m89-good-enough-care, cangjie-m89-true-false-self-detect]
 ---
