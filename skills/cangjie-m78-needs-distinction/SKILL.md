@@ -3,7 +3,8 @@ name: cangjie-m78-needs-distinction
 description: |
   当你要替别人判断"他需要什么"、做帮扶/家校沟通/政策设计时担心越权或资源错配，或不确定该听当事人的还是听专业的时使用。语言信号：「他需要的是」「我是为他好」「送的不是他要的」「专业的判断还是他说的」「替人做主」。适用于家校沟通、基层帮扶、医疗告知、社工、政策设计；不适用于紧急救治或当事人明确放弃判断的场合。英文触发：expressed needs vs inferred needs / who defines needs / paternalism / needs assessment / care vs control.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第一编第3章「需要」；2.1「全书的枢轴·其二」；第三节「模型二：需要二分」；表6-2判断J3/J4；附录B速查「谁定义需要」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第一编第3章「需要」；2.1「全书的枢轴·其二」；第三节「模型二：需要二分」；表6-2判断J3/J4；附录B速查「谁定义需要」（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [needs, expressed-inferred, paternalism, power, policy]
 related_skills: [cangjie-m78-caring-relation, cangjie-m78-inversion-method, cangjie-m78-home-conditions-audit, cangjie-m78-concept-rebuttal]
 ---
