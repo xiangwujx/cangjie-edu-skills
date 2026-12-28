@@ -3,8 +3,8 @@ name: cangjie-m101-within-core-calibration
 description: |
   当你想培养的是"直觉类"能力（物理预期、估算、感知判断），想知道它能否早早训练、如何在核心系统内部精细化而不是替换时使用。语言信号：「直觉能练吗」「能不能早点教」「怎么把估计练准」「要改掉他的直觉吗」。适用于早教设计、直觉/感知类技能训练、校准已有核心系统；不适用于精确符号概念（整数、分数）的获得，那需要跨越式自举。英文触发：within-core learning / calibration / intuitive physics / early training / perceptual refinement.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部分及作者分工按现有材料保留，2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第一部分（巴亚尔容执笔）；3.1核心之内学习模型；3.3实操方法论其二；6.3金句6；6.2核心概念谱系「系统内学习」（其中2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部锚点；明确列出的原著部分与作者分工另行保留）
+source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
+source_chapter:原著正式锚点：Part I Baillargeon部分pp.42–48的explanation-based learning (EBL)。旧Skill的“3级梯度训练”无原文支持，已并入EBL变量学习；需区分对比结果、条件识别、基于既有知识的解释及事件类别迁移边界。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
 tags: [within-core-learning, calibration, intuitive-physics, early-education, refinement]
 related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
 ---
