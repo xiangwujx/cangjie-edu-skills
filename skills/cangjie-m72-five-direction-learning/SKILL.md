@@ -6,7 +6,7 @@ source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
 source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840（当前解析底本未单独标明版本）。
 source_chapter: 1.2核心立论·立论四（学习即人生论）；4.2核心概念精释「学的专家」；六.八持续学习；九.1「五向学习清单」；五.Q7；7.2核心短句（其中“4.2/六/七/九/五”等为解析文件内部锚点，非原著章节；明确列出的原著章节号与章节标题另行保留）
 tags: [continuous-learning, lifelong-learning, learning-list, reflection, growth]
-related_skills: [cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture, cangjie-m72-flower-seed-diagnosis, cangjie-m72-listening-base]
+related_skills: [cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture, cangjie-m72-flower-seed-diagnosis, cangjie-m72-listening-base, cangjie-m66-transformative-intellectual, cangjie-m177-pedagogical-tact]
 ---
 
 # 五向学习清单：教师的人生是持续学习的人生
