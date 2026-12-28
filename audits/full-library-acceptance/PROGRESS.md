@@ -1325,3 +1325,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成触发路由、V2合成学习场景、V3概念性边界与跨Skill交接桌面测试。2004/2013正文逐页核验、语言习得实证复核与真实课堂效果验证未完成。
 
 详情见 `audits/m183/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
+
+
+## 第三十八份跨书审计：学科思维工具与教学方法（2026-12-28）
+
+审计报告：`audits/full-library-acceptance/CROSS-BOOK-38-DISCIPLINARY-THINKING-TOOLS.md`。
+
+本轮对读M166、M170、M172、M173、M176、M178、M183的9项核心Skill，区分学科思维定位、课堂文化、系统设计、符号媒介、艺术符号分析、儿童符号发展、哲学概念分析、结构理解诊断和创造性学习整体设计。结论：任务对象与输出不同，未发现必须合并或删除项。
+
+实质修订2张：
+- M166 `thinking-ignition-point`：补充跨书任务路由，分别指向M170、M172、M173、M176、M178、M183；共享关键词不再作为自动触发依据。
+- M178 `reproductive-vs-productive`：将口头讲述作为唯一判据的风险改为多证据判断；移除未经验证的数值配比，改用质性结论，并要求近迁移证据支持诊断。
+
+复核：新增路由涉及的6个Skill ID均在catalog登记；修改文件已成功写回。此为主题簇审计，不代表907张Skill的全量关联网络已完成。
