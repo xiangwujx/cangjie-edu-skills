@@ -3,8 +3,8 @@ name: cangjie-m180-mind-your-own-business
 description: |
   当父母或教师发现自己正在替孩子管理其与他人的关系、代办本可由孩子处理的个人事务，或过度介入孩子与教师、同伴、手足及另一位家长的互动时使用。语言信号：「这件事该不该由我出面」「我是不是在控制他们的关系」「孩子和老师的关系需要我去改变吗」「作业和零用钱该管到哪一步」。适用于儿童个人关系和日常事务中的成人过度干预判断；若问题是父母因成绩焦虑而长期接管学习责任，使用 M181。涉及欺凌、暴力、虐待或安全风险时必须介入保护。英文触发：mind your own business / child relationships / parental over-involvement / respect the child's individual relationships.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第26章“做自己的事”（“Mind Your Own Business”），pp.224–235。与M181课题分离Skill的关联属于理论比较，不代表本章覆盖M181的完整方法。
+source_edition: First edition: New York, 1964, x + 335 pp.; catalogue records vary between Duell, Sloan and Pearce and Hawthorn Books/Hawthorn-Dutton. Later English reissues include E.P. Dutton (1987) and Plume/Penguin (first Plume printing 1990, 335 pp.). The chapter numbering in the 1990 Plume contents (e.g., Ch.18 “Action! Not Words,” Ch.31 “Listen,” Ch.38 “Talk with Them, Not to Them”) differs from early-edition discussion outlines (which list “Action, Not Words” as Ch.20). Current chapter anchors follow the 1990 Plume contents unless stated otherwise. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, 440 pp., ISBN 9787513940535. The direct English base of the Chinese editions is not independently confirmed.
+source_chapter: 1990 Plume版第26章“Mind Your Own Business”，pp.224–235。与M181课题分离Skill的关联属于理论比较，不代表本章覆盖M181的完整方法。
 tags: [boundaries, task-separation, responsibility, non-involvement, autonomy]
 related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-translator, cangjie-m180-encouragement-refill, cangjie-m181-task-separation-home]
 ---
@@ -17,7 +17,7 @@ related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-transla
 
 原著以此说明：父母不应擅自控制孩子与父亲、母亲、教师或其他人的个别关系。书中还讨论了孩子的学习安排、零用钱及同伴冲突，强调成人应分清自己的职责与孩子能够承担的事务。
 
-— Rudolf Dreikurs & Vicki Soltz, *Children: The Challenge*, Chapter 26, “Mind Your Own Business,” pp.224–235；学习安排与教师关系见pp.232–233。
+— Rudolf Dreikurs & Vicki Soltz, *Children: The Challenge*, 1990 Plume edition, Chapter 26, “Mind Your Own Business,” pp.224–235；学习安排与教师关系见pp.232–233。
 
 ## I — 方法论骨架 (Interpretation)
 
