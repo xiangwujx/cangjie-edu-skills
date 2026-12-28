@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["5"]
 tags: [教育选拔, 竞争机制, 早期分流, 评价制度, 学科多元, 教育公平]
 claim_status: [原著明示, 文本概括, 操作化扩展]
+related_skills: [cangjie-m133-higher-education-access-and-selection, comenius-universal-education-access, cangjie-m134-knowledge-access-and-curriculum-equity]
 ---
 
 # R — Role
