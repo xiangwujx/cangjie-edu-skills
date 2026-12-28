@@ -113,7 +113,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, c
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m160-conflict-design`（诊断透镜 vs 操作技术）
+- composes-with: `cangjie-m160-conflict-design`（诊断透镜 vs 操作技术）
 - composes-with: `cangjie-m160-schema-governance`（引擎驱动图式改造）
 - composes-with: `cangjie-m160-five-step-genesis-loop`（五步闭环的第三步"冲突设计"机理）
 - composes-with: `cangjie-m160-genetic-audit`（回望来源 vs 观察动力）
