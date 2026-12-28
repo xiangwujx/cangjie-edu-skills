@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 9 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The evaluation framework is a library operationalization of technology-supported learning, not a claim that the 1999 committee anticipated current platforms or generative AI."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-technology-affordance-evaluation
 description: Evaluate educational technology by its contribution to learning processes and outcomes rather than novelty.
 source_chapters:
   - "Chapter 9, Technology to Support Learning, pp. 194–218"
-
+---
 # 教育技术学习价值评估
 ## R — Role
 判断技术是否实质改善知识理解、反馈、协作、探究或迁移。
