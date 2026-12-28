@@ -2,8 +2,9 @@
 name: cangjie-m184-theory-comparison-matrix
 description: |
   当你面对多个互相竞争的理论、模型或方案，想在同一把尺子上公平比较、避免"各说各话"，或评价一个理论到底有没有实用价值时使用。语言信号：「这么多说法听谁的」「怎么公平比较几个方案」「这个理论有啥用」「模型太多挑花眼」。适用于文献综述、方案评估、竞品/方法论选型、开题框架设计；不适用于需要立即决断的单一方案执行。英文触发：theory comparison matrix / four-dimension evaluation / competing frameworks / theory pluralism。
-source_book: 《自我调节学习与学业成就：理论反思》 巴里·J.齐默尔曼、戴尔·H.申克
-source_chapter: 第三节「一核两翼七路/理论比较方法」；第四节「理论比较矩阵法」；第五节「核心论点六：理论的价值看出口」；第三节「论证结构审计」
+source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
+source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
+source_chapter: 第二版第1章“ Theories of Self-Regulated Learning and Academic Achievement: An Overview and Analysis”（pp.1–38），明确比较概念起源、科学形态、研究产出与教学效能四个维度。
 tags: [theory-comparison, evaluation-matrix, four-dimensions, pluralism, review]
 related_skills: [cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosis, cangjie-m184-three-cycle-model, cangjie-m184-self-efficacy-switch]
 ---
@@ -24,7 +25,7 @@ related_skills: [cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosi
 
 机制是"用格式消灭噪音"：编者强制每章按"界定与测量→证据→培养"三段式行文，让差异只来自内容；四维框架充当统一坐标系，使不可通约的理论第一次同图可比。作者的人话版是"评价一种学习理论，看它能否说清子过程、拿出证据、交出培养方案——三者缺一，降级处理"，即"光会解释的，不如会解决的"。
 
-它对抗的是理论独尊与"各说各话"：本书明言"并不存在唯一的自我调节学习理论"，以理论生态学代替理论独尊，是科学哲学"理论多元论"的一次教育心理学实践。比较框架至今仍是研究生开题报告的隐形模板。
+它对抗的是理论独尊与"各说各话"：本书并置多种自我调节学习理论，强调不同理论视角的概念来源、科学形态、研究产出与教学效能；将其解释为理论多元论是一种哲学概括，“研究生开题报告隐形模板”则是解析者评价。
 
 边界由作者自己点破：比较框架解决了"可比性"，却没解决"可选择性"——模型增殖反成教师负担（普伊斯蒂宁反驳）；四维评估权重暗含社会认知主流化的倾向。可迁移到文献综述、方案评估、方法论选型、开题框架。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosi
 - **问题**：十年内自我调节研究爆炸，文献激增，学习者无从把握。
 - **方法论的使用**：用四维比较框架（概念起源/科学形态/研究产出/教学效能）压缩成可教学的概念地图。
 - **结论**：四维框架是全书最强部分，至今是开题隐形模板。
-- **结果**：把混乱领域整理成可横向比较的座次表，七路理论同图可比。
+- **结果**：提供比较不同理论的共同维度；“座次表”不应被理解为对理论作简单优劣排名。
 
 ### 案例 2：十年再评估与新增信息加工视角（第四节 解析本书方法论⑥）
 - **问题**：如何让文集自我更新、不过时？
@@ -121,6 +122,13 @@ related_skills: [cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节核心立论④、第四节理论比较矩阵法、第三节框架二与论证结构审计、第五节论点六、第1章A级多处佐证）／V2 ✓（可外推到竞品选型、方法论评估等书中未明说场景）／V3 ✓（"光会解释不如会解决""可比性不等于可选择性"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与学业成就的理论反思》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1989年初版、2001年第二版、编者署名、第二版章节结构与各章作者核对通过；七项Skill的跨文献模型、操作化工具与案例仅部分核对。已核对Lawrence Erlbaum Associates 2001年第二版版权页、目录、ISBN与章节作者。V2 未独立测试（自我调节策略、选择权设计与意志控制工具为纸面迁移，非学习者实测）；V3 未系统检验（不同理论的兼容性、跨文化效度、任务选择权的必要性及意志资源模型的争议未完成实证审查）。
+- **原著底本**：*Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk. 2nd ed., Mahwah, NJ: Lawrence Erlbaum Associates, 2001, x + 322 pp., ISBN 0805835601 / 080583561X.
+- **版本沿革**：初版1989年，书名为*Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*；第二版2001年改题为*Theoretical Perspectives*，重新评估多种理论并增补信息加工观点；Routledge 2009为第二版重印，不是第三版。
+- **编者与章节作者**：Zimmerman与Schunk是编者，不是全书每章的共同作者。第二版各章分别由Zimmerman、Mace等、McCombs、Schunk、Winne、Corno、McCaslin与Hickey等作者撰写；引用时必须标注具体章节作者。
+- **中文题名状态**：本轮未在权威馆藏目录中确认2001年第二版的正式中文全译本。《自我调节学习与学业成就：理论观点/理论反思》仅作为工作译名，不得标为正式出版的中文译本。
+- **理论来源边界**：理论比较四维度（概念起源、科学形态、研究产出、教学效能）来自第二版第1章；三阶段循环模型主要依据Zimmerman 2000年*Handbook of Self-Regulation*章节及第二版第1章的概述；意志控制来自Corno在第二版第6章；四项任务选择权所引Schunk & Zimmerman 1994属于外部文献，不是本书原章内容。
+- **理论边界**：本书是多理论视角的编著，不提供一个统一的自我调节学习理论。归因影响后续动机和策略，但不等于“归因即命运”；自我效能是重要动机信念之一，不是单一总开关；选择权能支持自主调节，但不意味着所有任务都必须赋予完全选择权；意志控制不等同于Baumeister资源耗竭模型。
+- **文本核验限制**：已核对书目、第二版目录与章节作者；未逐章逐页审计所有论证。解析材料内部“第三节框架”“第七节操作”等编号不是原著章节编号；迁移案例不能写成原著实证结果。
+- **书目核对来源**：Routledge官方第二版书目；CiNii Books 2001年版记录；Cambridge/Google Books章节目录；2001年第二版扫描版权页与目录。
+- **审计日期**：2026-12-28
