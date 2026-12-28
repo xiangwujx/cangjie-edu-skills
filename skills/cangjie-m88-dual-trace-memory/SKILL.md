@@ -3,7 +3,8 @@ name: cangjie-m88-dual-trace-memory
 description: |
   当你要解释"为什么刚学完能记住、睡一觉就忘"或设计从短期维持到长期巩固的复习/睡眠安排时使用。语言信号：「为什么隔天就忘了」「睡觉能不能帮记忆」「短期和长期记忆是一回事吗」「怎么巩固」。适用于复习计划、记忆巩固设计、睡眠与学习安排、教学节奏设计；不适用于只需即时短期表演的记忆任务。英文触发：dual-trace memory / memory consolidation / reverberation / sleep replay.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_chapter: 第4章「双痕迹机制的可能性」p.61；2.2「核心立论4」；3.1「双痕迹模型」；6.1「论点4」
+source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
+source_chapter: 第4章「双痕迹机制的可能性」p.61；2.2「核心立论4」；3.1「双痕迹模型」；6.1「论点4」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
 tags: [memory, consolidation, dual-trace, sleep, reverberation]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-phase-sequence-attention, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit]
 ---
