@@ -935,3 +935,10 @@ John Seely Brown、Allan Collins、Paul Duguid, “Situated Cognition and the Cu
 - 修复M100三项、M103八项的来源锚点缺口；为M100—M104创建五份此前缺失的书目README。M101、M102、M104、M106、M107原有结构和交叉引用通过。
 - M105未出现在新库README、索引、sources或skills目录，不创建虚构书目。
 - 详细记录：[M100—M107结构与关联复核](sources/m100-m107-structure-relation-audit-2026-12-28.md)。
+
+
+## 2026-12-28续审：M108—M115结构与关联
+
+- M108—M115共77项Skill文件，R/I/A1/A2/E/B、来源元数据、claim_status、quality_checks和交叉审计文件清单检查77/77通过。
+- M108按《学记》17段原文使用source_paragraph/source_paragraphs定位；其余书目使用章节锚点。未发现必须合并或删除的重复Skill，本轮未修改Skill正文。
+- 详细记录：[M108—M115结构与关联复核](sources/m108-m115-structure-relation-audit-2026-12-28.md)。
