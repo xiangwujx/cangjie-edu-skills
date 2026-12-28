@@ -5,7 +5,7 @@ description: |
 source_book: 《道德教育原理》 约翰·杜威
 source_chapter: 第III节「教学方法提供的道德训练」；第三节模型三"方法伦理"；第四节动作三"拆组织方式"；第三节"迁移三：课堂教学方式"
 tags: [method-ethics, hidden-curriculum, cooperation, classroom-design, organization]
-related_skills: [cangjie-m142-school-community, cangjie-m142-two-ethics-paradox, cangjie-m142-two-ideas-distinction, cangjie-m142-curriculum-social-index]
+related_skills: [cangjie-m142-school-community, cangjie-m142-two-ethics-paradox, cangjie-m142-two-ideas-distinction, cangjie-m142-curriculum-social-index, cangjie-m79-care-education-four, cangjie-m140-embryonic-society-design, cangjie-m114-clarifying-questions]
 ---
 
 # 方法即伦理：把组织方式摊开看它教什么
