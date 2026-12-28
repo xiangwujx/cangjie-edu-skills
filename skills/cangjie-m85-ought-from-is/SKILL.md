@@ -3,7 +3,8 @@ name: cangjie-m85-ought-from-is
 description: |
   当你从一个"事实描述"直接跳到"价值应当"（如"数据显示更整合，所以更道德/更应该这样"），想检查这个跨越是否合法时使用——识别自然主义谬误，自觉区分描述与规范。语言信号：「数据说明就该这样」「科学证明这是对的」「事实等于价值」「从 is 到 ought」。适用于政策论证、研究结论审查、伦理辩论、任何从实然推应然的场合；不适用于纯事实陈述或纯价值表态（无跨越可言）。英文触发：is-ought / naturalistic fallacy / descriptive vs normative / from is to ought.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_chapter: 第4章「从是到应该篇：自然主义谬误的自觉跨越（1971）」；第3章「F3 规范框架」；第6章「核心论点6」；第7章「前提审计」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 第4章「从是到应该篇：自然主义谬误的自觉跨越（1971）」；第3章「F3 规范框架」；第6章「核心论点6」；第7章「前提审计」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
 tags: [is-ought, naturalistic-fallacy, normative, descriptive, philosophical-audit]
 related_skills: [cangjie-m85-moral-critical-four, cangjie-m85-reversibility-test, cangjie-m85-stage-diagnosis-lens]
 ---
