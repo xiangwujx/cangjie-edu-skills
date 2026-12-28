@@ -3,7 +3,8 @@ name: cangjie-m111-mental-image-anchor
 description: |
   当你面对抽象概念（无穷、概率、递归、组织边界、导数）却"脑中没有画面"，想先造一个可运行的心理图像再上形式定义时使用。语言信号：「这概念太抽象想不出画面」「给我打个比方」「我脑里的图像对吗」。适用于学数学、理解抽象概念、讲解抽象理论、跨领域类比；不适用于本质不可图像化的高维/纯形式结构，或已有清晰图像的场景。英文触发：mental image / visualize concept / analogy / multiple mental models / make it concrete.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M4心理图像锚定模型；二.4原文金句C级；七.2前提审计表；六.2第10章视觉的艺术
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M4心理图像锚定模型；二.4原文金句C级；七.2前提审计表；六.2第10章视觉的艺术（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [mental-image, visualization, analogy, abstract-concept, multi-model]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-system3-loop, cangjie-m111-child-pose]
 ---
