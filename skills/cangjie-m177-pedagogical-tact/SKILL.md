@@ -6,7 +6,7 @@ source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* �
 source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
 source_chapter: *The Tact of Teaching* (1991), Ch.6 “The Nature of Tact” (pp.125—148), Ch.7 “Pedagogical Tact” (pp.149—186), Ch.8 “Tact and Teaching” (pp.187—210)。
 tags: [tact, judgement, relationship, situational, non-recipe]
-related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing, cangjie-m177-child-world-restraint]
+related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing, cangjie-m177-child-world-restraint, cangjie-m66-transformative-intellectual, cangjie-m72-classroom-event-research, cangjie-m72-craft-body-practice, cangjie-m127-study-the-child]
 ---
 
 # 教育机智：在关系与情境中判断何为恰当
