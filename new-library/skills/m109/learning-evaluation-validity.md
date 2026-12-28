@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_text_and_internal_coherence_with_ocr_limitations
 claim_status: original_claims_plus_textual_synthesis_and_operational_extension
 tags: [ausubel, educational-psychology, learning, instruction]
-related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-meaningful-learning-classification, cangjie-m119-assessment-evidence-validity]
+related_skills: [cangjie-m109-prior-knowledge-diagnosis, cangjie-m109-meaningful-learning-classification, cangjie-m119-assessment-evidence-validity, cangjie-m116-curriculum-evaluation-model-selection, cangjie-m113-curriculum-evaluation-and-revision]
 ---
 
 # 学习评价审查：检验效度、信度与测量边界
