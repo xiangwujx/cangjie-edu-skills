@@ -5,6 +5,7 @@ source_book: 《课程理论：课程的基础、原理与问题》
 source_author: 施良方
 source_edition: 1996年初版（页码锚点）；2020年第二版（正式目录交叉核验，正文页码未核）
 source_chapter: 第二编第五章第二节“课程内容选择的准则”
+tags: [curriculum-content, content-selection, selection-criteria, educational-goals]
 source_chapter_status: 目录核验；准则条目待原文核验
 source_page_anchor_1996: "第五章第二节：p.110"
 source_page_anchor_2020: 未核验；不得沿用1996版页码
