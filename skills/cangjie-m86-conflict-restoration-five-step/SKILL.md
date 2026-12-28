@@ -3,7 +3,8 @@ name: cangjie-m86-conflict-restoration-five-step
 description: |
   当你遇到一场道德分歧，想"不吵架地把它想清楚"并落成可执行规则时使用——按还原冲突、提取理由、定位不定级、加一设计、氛围行动五步走。语言信号：「怎么不吵架地解决」「分歧理不清」「怎么达成共识」「把争论变规则」。适用于村民议事、班级规则共建、团队冲突调解、组织规则设计；不适用于无真实义务冲突或组织者预设标准答案的场合（会变成表演）。英文触发：conflict restoration / moral disagreement five steps / dilemma deliberation / consensus rule-making.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 第4章（三）「本书专属五步流程」；表9 五步流程；第3章（二）「两个新场景的迁移演示」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 第4章（三）「本书专属五步流程」；表9 五步流程；第3章（二）「两个新场景的迁移演示」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [conflict-resolution, five-steps, consensus, dilemma, rule-making]
 related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-stage-not-label, cangjie-m86-judgment-action-gap]
 ---
