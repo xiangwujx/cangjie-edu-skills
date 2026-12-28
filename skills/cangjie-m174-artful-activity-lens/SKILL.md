@@ -64,7 +64,8 @@ Gardner以《Artful Scribbles: The Significance of Children's Drawings》为题�
 
 ### 与相邻Skill的区分
 - 与double-immunity：前者描述创作活动，后者约束成人解释。
-- 与four-stage-observation：前者观察活动过程，后者描述形态发展。\n- 跨书路由：当过程观察进一步需要判断儿童如何逐步获得和使用艺术符号时，转M173 symbol-system-lens；本Skill仍以活动过程、材料操作和儿童表达意图的现场记录为中心。
+- 与four-stage-observation：前者观察活动过程，后者描述形态发展。
+- 跨书路由：当过程观察进一步需要判断儿童如何逐步获得和使用艺术符号时，转M173 symbol-system-lens；本Skill仍以活动过程、材料操作和儿童表达意图的现场记录为中心。
 
 ---
 
@@ -105,7 +106,8 @@ Gardner以《Artful Scribbles: The Significance of Children's Drawings》为题�
 
 - contrasts-with: `cangjie-m174-double-immunity`（定性 vs 解读伦理）
 - composes-with: `cangjie-m174-four-stage-observation`（用形态发展佐证探索）
-- audited-by: `cangjie-m174-syntax-before-semantics`（句法探索即形态/惯例试探）\n- composes-with: `cangjie-m173-symbol-system-lens`（从创作过程进入符号使用发展分析）
+- audited-by: `cangjie-m174-syntax-before-semantics`（句法探索即形态/惯例试探）
+- composes-with: `cangjie-m173-symbol-system-lens`（从创作过程进入符号使用发展分析）
 
 ## 审计信息
 
