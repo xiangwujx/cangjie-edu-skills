@@ -24901,10 +24901,10 @@
     },
     {
       "path": "skills/cangjie-m67-concept-vs-performance/SKILL.md",
-      "sha": "c4c758c57445379a101af0c9ec92fda4818187bc",
+      "sha": "db1ef9aecd65ff10940f78c6060940ed2ed6e76c",
       "parsed": {
         "path": "skills/cangjie-m67-concept-vs-performance/SKILL.md",
-        "sha": "c4c758c57445379a101af0c9ec92fda4818187bc",
+        "sha": "db1ef9aecd65ff10940f78c6060940ed2ed6e76c",
         "name": "cangjie-m67-concept-vs-performance",
         "description": "当你面对一场\"是不是真的会/懂\"的争论——比如\"是不懂还是没发挥好\"\"是能力没到还是任务设计有问题\"\"不同研究结论矛盾如何整合\"，需要把争论改写成可测量、可比较的问题时使用。语言信号：「是真不懂还是没发挥好」「结论互相矛盾怎么整合」「先测什么再谈教」「任务效度靠谱吗」。适用于研究设计、诊断性评估、元分析式整合、政策争论澄清；不适用于只需执行既定流程或一次性判断的场合。英文触发：concept vs performance / task validity / meta-analysis / operationalize debate / measurement-first.",
         "related_skills": [
@@ -24933,10 +24933,10 @@
     },
     {
       "path": "skills/cangjie-m67-cultural-calibration/SKILL.md",
-      "sha": "e25dbfdcec346c1bae513b00d31cf6b7260a97c0",
+      "sha": "a4986847395c4e844de2cfa465d60a330b6743a7",
       "parsed": {
         "path": "skills/cangjie-m67-cultural-calibration/SKILL.md",
-        "sha": "e25dbfdcec346c1bae513b00d31cf6b7260a97c0",
+        "sha": "a4986847395c4e844de2cfa465d60a330b6743a7",
         "name": "cangjie-m67-cultural-calibration",
         "description": "当你要把一套测评/课程/任务从一个文化或群体搬到另一个文化或群体，担心\"翻了句子却没翻对概念\"、或者发现发展速度不同就误以为普遍规律被推翻时使用。语言信号：「跨文化还准吗」「翻译过来能用吗」「为什么这个群体慢一些」「是不是文化决定的」。适用于跨文化研究、量表本地化、多元群体评估、课程本土化；不适用于只在同一同质群体内使用，也不把速度差异当成序列失效。英文触发：cross-cultural calibration / measurement invariance / cultural variation / localization / sequence universality.",
         "related_skills": [
@@ -24965,10 +24965,10 @@
     },
     {
       "path": "skills/cangjie-m67-five-task-scale/SKILL.md",
-      "sha": "eab3fddc18009833f2a02d91acf3960389d5f298",
+      "sha": "3797531481ba1400b49e87f418ddd9250e88238d",
       "parsed": {
         "path": "skills/cangjie-m67-five-task-scale/SKILL.md",
-        "sha": "eab3fddc18009833f2a02d91acf3960389d5f298",
+        "sha": "3797531481ba1400b49e87f418ddd9250e88238d",
         "name": "cangjie-m67-five-task-scale",
         "description": "当你要评估一项发展中的能力，单道题误判率高、无法排序、无法前后测追踪，需要一套按难度排列的任务序列时使用。语言信号：「怎么测准」「一道题不准」「能不能排出水平」「前后测怎么对比」「量尺」。适用于儿童社会认知评估、 Intervention 前后测、能力分级量尺、跨个体发展曲线；不适用于一次性趣味测试或没有难度梯度的任务集合。英文触发：theory of mind scale / five-task battery / developmental assessment / item response / longitudinal tracking.",
         "related_skills": [
@@ -25001,10 +25001,10 @@
     },
     {
       "path": "skills/cangjie-m67-language-scaffold/SKILL.md",
-      "sha": "62af727b92184a1bc95a043352028130b6d7c625",
+      "sha": "ca556648a994d6faf737fa93952cf99dc203bfac",
       "parsed": {
         "path": "skills/cangjie-m67-language-scaffold/SKILL.md",
-        "sha": "62af727b92184a1bc95a043352028130b6d7c625",
+        "sha": "ca556648a994d6faf737fa93952cf99dc203bfac",
         "name": "cangjie-m67-language-scaffold",
         "description": "当你想通过\"谈论心理状态\"的对话来促进一个人（儿童/学习者）理解自己和他人的想法与感受，或解释为何语言经验缺失会导致社会认知滞后时使用。语言信号：「多跟他聊聊感受」「为什么他不懂别人想法」「对话能不能帮上忙」「说什么话有用」。适用于亲子对话、语言干预、社会认知培养、读后感式讨论；不适用于单纯词汇记忆或没有心理状态的陈述性知识教学。英文触发：mental state talk / language scaffold / mind-mindedness / conversational intervention / deaf children theory of mind.",
         "related_skills": [
@@ -25033,10 +25033,10 @@
     },
     {
       "path": "skills/cangjie-m67-level-ladder/SKILL.md",
-      "sha": "d5c1ba69670586a5afcab240635503f8ae066c1f",
+      "sha": "e979638eccbeaab4c1b095f184574e48d93bfda2",
       "parsed": {
         "path": "skills/cangjie-m67-level-ladder/SKILL.md",
-        "sha": "d5c1ba69670586a5afcab240635503f8ae066c1f",
+        "sha": "e979638eccbeaab4c1b095f184574e48d93bfda2",
         "name": "cangjie-m67-level-ladder",
         "description": "当你需要给一项能力排出\"从低到高的认知刻度\"、设计教学梯度或难度序列，而不只是按年龄或章节平铺时使用。语言信号：「先教什么后教什么」「难度梯度怎么排」「这算什么水平」「能力分几层」。适用于课程梯度设计、研学路线、能力分级、评估量尺；不适用于无内在序进关系的能力清单，也不把刻度当成年龄的硬时间表。英文触发：developmental sequence / ability ladder / difficulty gradient / level progression / scaffolding sequence.",
         "related_skills": [
@@ -25073,10 +25073,10 @@
     },
     {
       "path": "skills/cangjie-m67-theory-of-mind-window/SKILL.md",
-      "sha": "68efd0549e7ee313503cb1f422ff1f90d23b4415",
+      "sha": "c27fc2d95e51526095767159a0cb73bc739941d0",
       "parsed": {
         "path": "skills/cangjie-m67-theory-of-mind-window/SKILL.md",
-        "sha": "68efd0549e7ee313503cb1f422ff1f90d23b4415",
+        "sha": "c27fc2d95e51526095767159a0cb73bc739941d0",
         "name": "cangjie-m67-theory-of-mind-window",
         "description": "当你想探测一个人（儿童/学习者/用户）是否真正理解\"别人会持有与自己不同的、甚至错误的信念\"，并据此判断其社会认知发展阶段时使用。语言信号：「他能不能想到别人不知道」「换个角度会不会」「测一下他懂不懂别人想法」「错误信念任务」。适用于心智理论评估、社会认知诊断、共情/视角转换教学设计；不适用于纯认知能力测评或没有\"他人心理状态\"参与的任务。英文触发：false belief task / Sally-Anne / theory of mind assessment / perspective taking / four-year-old change.",
         "related_skills": [
@@ -25105,10 +25105,10 @@
     },
     {
       "path": "skills/cangjie-m67-theory-theory-lens/SKILL.md",
-      "sha": "863c4360bc4ac48e8101868b2a3d18c332b6daeb",
+      "sha": "e7d17123e88a099938f493d8b7d86014ab1faf25",
       "parsed": {
         "path": "skills/cangjie-m67-theory-theory-lens/SKILL.md",
-        "sha": "863c4360bc4ac48e8101868b2a3d18c332b6daeb",
+        "sha": "e7d17123e88a099938f493d8b7d86014ab1faf25",
         "name": "cangjie-m67-theory-theory-lens",
         "description": "当你需要判断学习者关于某一领域的知识是否已形成“不可观察实体—因果原则—解释与预测”构成的理论结构时使用。重点是检验理论是否存在及其解释/预测能力；若要追踪儿童如何提出、测试并修订朴素理论，使用 M152。英文触发：Wellman theory-theory / theory structure test / entities principles explanation prediction.",
         "related_skills": [
@@ -33042,5 +33042,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M66 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
+  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M67 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
 }
