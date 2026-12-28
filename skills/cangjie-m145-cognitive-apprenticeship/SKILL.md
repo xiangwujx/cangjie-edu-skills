@@ -112,6 +112,7 @@ related_skills: [cangjie-m145-tacit-expert-interview, cangjie-m145-concept-as-to
 - composes-with: `cangjie-m145-concept-as-tool`（工具隐喻贯穿"先用后说"）
 - audited-by: `cangjie-m145-culture-contrast`（检查课堂文化是否支持六件套落地）
 
+- contrasts-with: `cangjie-m61-cognitive-apprenticeship`（区分专家推理外显的教学模型与情境参与/实践共同体理论分析）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第5节第四步、第2节其六、第4节 F7、第7节真问题三、表4-1 多处佐证）／V2 ✓（可外推到师徒制、设计研究、AI 辅助教学等书中未明说场景）／V3 ✓（"思维过程必须外显化""六件套未必优于直接教学"为反直觉判断）
