@@ -2,8 +2,9 @@
 name: cangjie-m185-difference-parameter-audit
 description: |
   当你要把一套方法/方案用到具体的人或群体前，需要检查它是否适用的边界条件时使用。语言信号：「这个方案适合他吗」「为什么对别人有效对我无效」「要不要考虑文化/情绪/性别」「有没有例外」。适用于干预设计、培训定制、方案适配自查、反思普遍化主张；不适用于需要去个性化统一执行的公平流程，也不把差异当刻板印象标签。英文触发：difference parameters / cultural fit / individual differences / boundary conditions / equity audit.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: 第四节五诀·辨；第七节跨场景模型「差异前置」；第25—28章（第26章情绪·布卡尔茨、第27章性别·布西、第28章文化·麦克纳尼）；第三节框架四；第五节论点六
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: 第26章情绪调节（Monique Boekaerts）、第27章性别差异（Kay Bussey）、第28章文化与自我调节（Dennis M. McInerney）；三参数审计为本Skill归纳，非穷尽性变量清单。
 tags: [difference, boundary-conditions, culture, emotion, equity]
 related_skills: [cangjie-m185-handbook-five-steps, cangjie-m185-definition-first-lens, cangjie-m185-regulation-ecology-map, cangjie-m185-four-part-reading]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-m185-handbook-five-steps, cangjie-m185-definition-first
 
 ## R — 原文 (Reading)
 
-> 「干预前必查三参数——情绪状态（第26章）、性别脚本（第27章）、文化期待（第28章）；不查差异的方案是半成品。」【原文·五诀·辨】
+> 「本Skill建议把情绪、性别与文化作为重要差异参数纳入干预审查；它们是本书第五部分提供的代表性维度，不是全部个体与群体差异。」【原文·五诀·辨】
 
 — 据解析文本「第四节 五诀·辨」与「第七节 跨场景模型·差异前置」【原文】，锚点：第25—28章、第三节框架四、第五节论点六、第六节中国本土化批评
 
@@ -119,6 +120,13 @@ related_skills: [cangjie-m185-handbook-five-steps, cangjie-m185-definition-first
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四节「辨」、第七节差异前置、第25—28章、第三节框架四、第五节论点六、第六节本土批评多处佐证）／V2 ✓（可外推到培训定制、产品适配、政策落地、教练辅导等书中未明说场景）／V3 ✓（"药方要看体质""包治百病方案无立锥之地"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
