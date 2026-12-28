@@ -3,7 +3,8 @@ name: cangjie-m79-engrossment-listening
 description: |
   当你要倾听一个人、却发现自己总在套用框架、急于评判或给建议时使用。语言信号：「我在听但没听进去」「一开口就想给建议」「听不懂他到底要什么」「怎么真正接收对方」。适用于重要对话、师生/亲子倾听、咨询式沟通、护理与陪伴；不适用于需要快速决策或对方只需要结论的场合。英文触发：engrossment / receptive listening / listen without judgment / receive the other's reality.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: 关怀者章「全神贯注（engrossment）」；#2核心立论②；#3F2全神贯注框架；#8认知迁移体系「模型2全神贯注」
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: “The One-Caring”及关怀关系中全神贯注（engrossment）的相关论述；解析文件中的“#2/#3/#8”是内部锚点，不是原著章节编号。
 tags: [engrossment, listening, reception, presence, care]
 related_skills: [cangjie-m79-motivational-displacement, cangjie-m79-relation-first-lens, cangjie-m79-care-completion-check, cangjie-m72-listening-base, cangjie-m73-listening-first-protocol, cangjie-m112-active-listening]
 ---
