@@ -124,7 +124,6 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangj
 - composes-with: `cangjie-m159-clinical-probe`（分类后用追问显影思维）
 - contrasts-with: `cangjie-m182-subject-experience-thinking`（言语互动功能分类 vs 思考内容的主体经验归属）
 
-- contrasts-with: `cangjie-m159-monologue-respect`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1 书目、版本沿革及1959年英文第三版六章目录已核对；具体案例、样本与统计数据仍为部分核验。1923年法文初版为五章；1948年法文第三版增补一章并置于原第I章之后；1959年英文第三版将新增章置于第VI章，不能混用两版章序。Piaget基金会提供法文原文及章节入口；1926年英文初译本（Marjorie Warden）可核五章原始结构与关键实验；1959年Gabain英译第三版目录可核六章结构。本轮未逐页审计1959年英文第三版全本，也未取得可逐页复核的Y.md。V2已完成合成场景测试，仅验证七项Skill的步骤与交接逻辑；V3已完成概念性反例与边界审查。两者均不代表真实多场景访谈、编码一致性、复测及跨年龄/语言/文化实地验证。
