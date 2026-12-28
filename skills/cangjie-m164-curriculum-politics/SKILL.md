@@ -4,7 +4,7 @@ description: |
   当你已排出课程/知识的价值序列，想追问"谁定义这个价值、谁被排除"、或分析STEM优先、学科之争背后的利益时使用。语言信号：「谁的知识最有价值」「为什么是这门课」「谁被排除在外」「课程是谁定的」。适用于课程审计、教育政策分析、学科争论的权力维度审查；不涉及价值排序、只问技术执行的场合。英文触发：who's knowledge is of most worth / curriculum politics / hidden curriculum / power and knowledge.
 source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
 source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第5节 五步流程⑤课程政治学审查；第7节 具名对手（阿普尔、阿诺德、纽曼）；第8节 对读二（霍布斯鲍姆）；第3节 论证结构审计
+source_chapter: 原著锚点：第一篇「What Knowledge is of Most Worth?」关于知识价值与课程选择的论证。Apple 1979、Arnold与Newman属于后续批判性对读，不是Spencer原著内容。
 tags: [curriculum-politics, critical-audit, power, apple, hidden-curriculum]
 related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority, cangjie-m164-recapitulation]
 ---
