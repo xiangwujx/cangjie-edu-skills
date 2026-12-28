@@ -2,6 +2,7 @@
 name: cangjie-m65-win-win-solver
 description: |
   当你陷入"要么管、要么放"的冲突僵局，想把"孩子/下属的问题"重述为共同解题并找到双赢方案时使用。语言信号：「怎么办都不对」「不管不行管也不行」「怎么让他配合」「反正说不通」。适用于亲子冲突、团队协作、职场管理、产品设计中的控制难题；不适用于需即时安全干预或一次性无争议执行。英文触发：win-win conflict resolution / sovereign problem solving / stop enforcing / collaborative problem solving.
+  边界：本Skill聚焦儿童自主与控制冲突中的共同问题重述和双赢流程；若需要按Gordon方法III处理明确的双方需求冲突，使用M112。
 source_book: 《主权儿童》 亚伦·斯图普尔
 source_edition: Aaron Stupple, *The Sovereign Child: How a Forgotten Philosophy Can Liberate Kids and Their Parents*, Conjecture Institute, published 2025-01-13, paperback ISBN 978-1-5445-4797-8, eBook ISBN 978-1-5445-4798-5, 210 pages. Source coverage limit: the continuous book text and complete chapter list were not read; currently available evidence is publisher/author publication information and content summary. Skill procedures are legacy-candidate operationalizations, not verified fixed methods from Stupple’s text.
 source_chapter: 六.解决问题逻辑·主权解题八步法；三.环5方法论替代；增补四·三个微型场景演练；九.启示六失败的信息论价值（解析文件内部锚点，非原著正式章节）

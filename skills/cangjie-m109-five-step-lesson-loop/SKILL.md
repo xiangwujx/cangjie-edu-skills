@@ -2,6 +2,7 @@
 name: cangjie-m109-five-step-lesson-loop
 description: |
   当你要完整设计一堂课、一次培训或任一知识传递过程，希望从诊断到落地形成闭环而非凭经验拼凑时使用。语言信号：「怎么设计一节课」「备课流程」「教案怎么审查」「培训怎么安排」。适用于备课、企业内训、研学课程设计；不适用于动作技能与态度养成、学前儿童直接应用。英文触发：lesson design / instructional design / teaching loop / five-step planning.
+  边界：本Skill聚焦一堂课或一次培训的五步教学设计与审查；若需要学习科学证据驱动的诊断、实施、评价和迭代研究循环，使用M60。
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
 source_edition: David P. Ausubel, *Educational Psychology: A Cognitive View*, Holt, Rinehart and Winston, New York, 1968 single-author first edition, xviii + 685 pages, ISBN 9780030696404 / 0030696402, Library of Congress Control Number 68020077. Exclude the 1978 version that adds Joseph D. Novak and Helen Hanesian, and the 1976 Spanish translation. Source coverage: a third-party hosted 662-page English scan/OCR contains title/copyright pages, Ausubel's January 1968 preface, full 17-chapter contents, body, references and index; core chapters were searched and sampled, not every page proofread. The scan is not publisher-authorized, OCR has recognition errors, and printed pagination differs from scan pages.
 source_chapter:跨章节综合：原书不存在旧版“第6章STEP1—5”或五步闭环。协调器可整合学习类型、先备知识、同化、组织者、渐进分化/综合贯通、练习和评价，但必须标记为本库跨章节综合，不归为Ausubel原著方法。

@@ -2,6 +2,7 @@
 name: cangjie-m155-legitimate-peripheral-participation
 description: |
   当你要让一个新手进入陌生领域/组织/共同体，却不知该从哪个位置切入，或想设计"学徒式"入门路径时使用。语言信号：「新手从哪入手」「让他先干什么」「怎么让人慢慢上手」「怎么融入团队」。适用于职业教育、新员工入职、实习带教、社群新人融入；不适用于无共同体的纯个人记忆任务或一步到位的标准化操作。英文触发：legitimate peripheral participation / LPP / newcomer onboarding / apprenticeship / from periphery to center.
+  边界：本Skill解释合法的边缘性参与及新手进入共同体的理论轨迹；若需要为具体团队绘制参与角色、阶段和任务安排图，使用M162。
 source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne Wenger（中文译本题名为《情景学习：合法的边缘性参与》）
 source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第1章（pp.27–44）为核心概念的集中阐述；第4章（pp.89–118）进一步讨论其在实践共同体中的展开。解析材料内部编号仅作辅助定位。
