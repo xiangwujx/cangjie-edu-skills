@@ -110,6 +110,7 @@ related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-
 - composes-with: `cangjie-m66-language-audit`（用语言审查作自我课堂审查）
 - audited-by: `cangjie-m66-critical-possibility-gate`（用第一步检验身份是否落地）
 
+- contrasts-with: `cangjie-m68-transformative-intellectual`（M66聚焦教师专业身份与公共判断；M68聚焦制度性去技能化及专业判断空间）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第三节模型二与迁移四、第二节立论其四、第一节定位、表6-1 多处佐证）／V2 ✓（可外推到专业发展、岗位定位、职业反思等书中未明说场景）／V3 ✓（"知识分子不是资格而是选择""从执行者到判断者"为反直觉判据）
