@@ -122,7 +122,7 @@ Lave的研究显示，数学活动的表现与具体实践情境、目标、工�
 
 ## 外部研究参照
 
-- Nunes, T., Schliemann, A. D., & Carraher, D. W. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press.（后续研究，不属于Lave 1988年原著。）
+- Nunes, T., Schliemann, A. D., & Carraher, D. W. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press. ISBN 9780521388139.（后续研究，不属于Lave 1988年原著。）
 
 ## 审计信息
 
