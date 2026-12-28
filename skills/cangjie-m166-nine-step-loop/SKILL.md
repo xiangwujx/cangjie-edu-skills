@@ -119,7 +119,7 @@ related_skills: [cangjie-m166-knowledge-base-checkup, cangjie-m166-thinking-igni
 
 ## 相关 skills
 
-- part-of: `cangjie-m166-knowledge-base-checkup`（第一步体检）
+- composes-with: `cangjie-m166-knowledge-base-checkup`（闭环第一步调用的知识基础体检）
 - part-of: `cangjie-m166-thinking-ignition-point`（第二步转化定位）
 - part-of: `cangjie-m166-question-reframing`（第五步提问改造）
 - composes-with: `cangjie-m166-five-dimension-system`（九步是五维的动态展开）
