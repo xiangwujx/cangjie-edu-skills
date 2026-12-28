@@ -3,8 +3,8 @@ name: cangjie-m99-track-to-conversation
 description: |
   当你发现课堂/培训只是"按进度跑完教案"、师生各唱各的、学生被训练成"配速员"，想把课程从预设跑道改造成师生共同生成意义的对话时使用。语言信号：「课上完了但没人真的懂」「只是在赶进度」「怎么让学生真正参与进来」「课程是会话不是跑道」。适用于课堂形态 redesign、研讨课/工作坊设计、教学理念更新；不适用于需要严格按标准流程操作的技能训练或安全规程。英文触发：curriculum as conversation / track to conversation / meaning-making / co-generative dialogue / teacher as midwife.
 source_book: 《后现代课程观》 小威廉姆·E·多尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节分类、F编号、模型、表格、步骤、论点和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 结论章「课程即复杂会话；教师作为助产士」；第6节金句②④；第8节认知迁移「跑道改会话」；第11节哲学收束（解析文件内部锚点，非原著正式章节）
+source_edition: William E. Doll Jr., *A Post-Modern Perspective on Curriculum*, Teachers College Press, New York, 1993 first edition, 215 pages, ISBN 0-8077-3225-7 (hardcover) / 0-8077-3226-5 (paperback). Source coverage limit: official bibliographic record, seven-chapter contents and secondary reviews/excerpts were checked; no continuous 1993 book text was read. The four Rs are a set of curriculum criteria/principles, not a four-step instructional procedure. Later Doll works (2002 and 2012) are separate texts and cannot be silently substituted.
+source_chapter:无可确认的1993年原著章节锚点。旧Skill将课程轨迹转为对话的程序性设计需追溯Doll 2002/2012后续著作或其他原始研究；不得仅凭1993年目录归属。旧解析文件F6及六步流程为内部锚点，候选迁移到后续来源。
 tags: [conversation, classroom, meaning-making, teacher-role, postmodern, paradigm-shift]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-self-organization-boundary, cangjie-m99-rigor-anchor, cangjie-m99-tyler-four-question-checkup]
 ---
