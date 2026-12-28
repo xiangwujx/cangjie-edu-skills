@@ -6,7 +6,7 @@ source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Shar
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part I关于教育改革与哲学探究的论述，Part II关于儿童哲学课程和教学方法的讨论。共同体思想的谱系还涉及Peirce、Dewey与Justus Buchler。
 tags: [community-of-inquiry, dialogue, public-reasoning, democracy, facilitation]
-related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, cangjie-m175-teacher-withdrawal]
+related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, cangjie-m175-teacher-withdrawal, cangjie-m179-confucian-inquiry-community]
 ---
 
 # 探究共同体：围绕共同问题检验理由
@@ -66,7 +66,7 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 - 英文：community of inquiry / dialogic teaching / public reasoning
 
 ### 与相邻Skill的区分
-- 与M179儒家探究共同体不同：本Skill采用P4C结构，组织共同刺激、学生提问、公共理由检验和探究规范；M179依据“教学相长”“不愤不启”组织师生互为学习者，强调个别化启发时机与双向成全。
+- 与M179儒家探究共同体不同：本Skill采用P4C结构，组织共同刺激、学生提问、公共理由检验和探究规范；M179依据“教学相长”“不愤不启”组织师生互为学习者，强调个别化启发时机与双向成全。若核心目标是结构化理由检验与公共探究规范，使用本Skill；若核心目标是师生互为学习者并按个别化时机启发，转M179。
 - 与response-chain：共同体是整体探究结构，回应链是可选的发言衔接工具。
 - 与teacher-withdrawal：共同体描述集体探究形态，教师促进者Skill描述教师如何介入。
 - 不要求围圈，不把全体共识作为验收条件。
@@ -115,6 +115,7 @@ related_skills: [cangjie-m175-educational-novel, cangjie-m175-response-chain, ca
 - composes-with: `cangjie-m175-educational-novel`（文本是共同体的共同起点）
 - part-of: `cangjie-m175-response-chain`（回应链是共同体的发言规则）
 - contrasts-with: `cangjie-m175-teacher-withdrawal`（一个讲课堂结构，一个讲教师节律）
+- contrasts-with: `cangjie-m179-confucian-inquiry-community`（P4C公共理由检验 vs 儒家教学相长与启发时机）
 
 ## 审计信息
 
