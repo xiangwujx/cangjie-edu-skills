@@ -12,6 +12,9 @@ related_skills:
   - cangjie-m129-democratic-approach-mutual-respect
   - cangjie-m129-solution-follow-through-3r1h
   - cangjie-m129-encouragement-over-praise
+  - cangjie-m112-no-lose-conflict-resolution
+  - cangjie-m128-family-dialogue-circle
+  - cangjie-m121-family-community-partnership
 ---
 
 # 班级与家庭会议的问题解决
