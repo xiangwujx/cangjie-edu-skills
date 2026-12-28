@@ -45,3 +45,7 @@ source_chapters:
 - habit-and-self-government
 - authority-and-tutor-relationship
 - autonomy-and-independent-judgment
+- cangjie-m125-freedom-based-discipline
+- cangjie-m137-government-instruction-discipline-boundaries
+- cangjie-m137-formative-discipline-and-self-regulation
+- cangjie-m91-school-discipline-and-vigilance
