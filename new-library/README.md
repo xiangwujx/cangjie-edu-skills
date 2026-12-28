@@ -22,7 +22,7 @@
 - 已完成：m73 — 佐藤学《授業を変える・学校が変わる》（2000日文原著）。内部逻辑验收完成，原著连续正文未读取，限制保留。最终记录：sources/m73-final-acceptance-2026-12-27.md。
 - 已完成：m74 — 何克抗、李文光《教育技术学》（2002第一版）。内部逻辑验收完成，原著连续正文未取得，限制保留。最终记录：sources/m74-final-acceptance-2026-12-27.md。
 - 已完成：m75 — Paul Lengrand, *Introduction à l'éducation permanente*（1970法文原著）。内部逻辑验收完成，法文/英文连续正文未取得，限制保留。最终记录：sources/m75-final-acceptance-2026-12-27.md。
-- 2026-12-28结构与关联复核：M68—M75共8本书、56张Skill文件全部补齐claim_status与quality_checks，R/I/A1/A2/E/B结构56/56通过；8份职责交接契约复核通过。修正M68的axiom-audit跨书引用，修正M73—M75旧draft状态记录，并补齐SKILL-INDEX中M67—M72的42条文件链接。全库索引扫描另发现M82、M89、M133—M145共15个书目标题待补，尚未宣称全库索引验收完成。原著正文覆盖等级保持不变。详细记录：sources/m68-m75-structure-relation-audit-2026-12-28.md。
+- 2026-12-28结构与关联复核：M68—M75共8本书、56张Skill文件全部补齐claim_status与quality_checks，R/I/A1/A2/E/B结构56/56通过；8份职责交接契约复核通过。修正M68的axiom-audit跨书引用，修正M73—M75旧draft状态记录，补齐M67—M72的42条Skill索引链接，并补入M82、M89、M133—M145共15个缺失书目标题；清理M62、M64、M65过期重复状态条目。全库索引现为87/87一致。原著正文覆盖等级保持不变。详细记录：sources/m68-m75-structure-relation-audit-2026-12-28.md。
 - 已完成：m76 — Paulo Freire, *Pedagogia do Oprimido*（1968葡萄牙语原稿）。内部逻辑验收完成，原稿及各语言版本连续正文未读取，限制保留。最终记录：sources/m76-final-acceptance-2026-12-27.md。
 - 已完成：m77 — Knud Illeris, *Læring*（1999/2006丹麦语原著）。7项Skill内部逻辑验收完成；2017年英语第二版预览部分可读，丹麦语正文未读取。最终记录：sources/m77-final-acceptance-2026-12-27.md。
 - 已完成：m78 — Nel Noddings, *Starting at Home: Caring and Social Policy*（2002）。8项Skill内部逻辑验收完成；source_coverage为bibliographic_and_partial_toc，原著连续正文未读取。最终记录：sources/m78-final-acceptance-2026-12-27.md。
@@ -757,6 +757,36 @@ John H. Flavell, Patricia H. Miller, and Scott A. Miller, *Cognitive Development
 - 交叉审计：sources/m132-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m132-current-status-2026-12-27.md
 - 阶段验收：sources/m132-final-acceptance-2026-12-27.md
+
+
+## m133《高等教育哲学》
+
+John S. Brubacher, *On the Philosophy of Higher Education*（Jossey-Bass，1977年英语初版）。
+
+- 新库Skill：skills/m133/（5项）。
+- 来源状态：provisional_source_limited；1977年完整扫描访问受限，当前依据为书目、目录和后期版本说明；1982年修订版不与1977年初版混用。
+- 已清理related_skills中指向不存在文件的占位引用；五项方法均标为本库操作化，不冒充作者固定流程。
+- 书目与Skill清单：skills/m133/README.md。
+
+
+## m134《A Place Called School》
+
+John I. Goodlad, *A Place Called School*（McGraw-Hill，1984）。
+
+- 新库Skill：skills/m134/（10项）。
+- 来源状态：provisional_source_limited；1984年书目、章节标题及ERIC摘要已核，未取得全书连续正文。
+- 2004年周年纪念版不与1984年原版混同；章节锚点与本库操作化程序分层。
+- Skill清单与来源边界：skills/m134/README.md。
+
+
+## m135《Visible Learning》
+
+John Hattie, *Visible Learning*（Routledge，2009）。
+
+- 新库Skill：skills/m135/（9项）。
+- 来源状态：provisional_source_limited；出版社书目、篇幅、研究综合范围和章节结构已核，2009年原著全文未逐行核验。
+- 2009年原始综合与后续扩展版本、更新数据集分开；效应量排名不作为普遍因果定律。
+- Skill清单与来源边界：skills/m135/README.md。
 
 
 ## m136《人是如何学习的》
