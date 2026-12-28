@@ -3,7 +3,8 @@ name: cangjie-m72-positioning-awareness
 description: |
   当你在课堂、会议、家庭等场域中，想通过"自己站在哪里"来反思和调整教育/沟通姿态，或发现学生总够不到你、话总说不上时使用。语言信号：「我站在哪里合适」「讲课该站中间还是走下去」「位置就是立场」「学生为什么不回应我」。适用于课堂教学站位、会议/家庭角色觉察、引导者姿态反思；不适用于无需关注空间/关系姿态的纯线上异步任务。英文触发：position awareness / teacher position / stance is philosophy / where to stand / role awareness.
 source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
-source_chapter: 4.2核心概念精释「居方」；4.1第4章「教师的居方」；六.二居方觉察；九.1「居方觉察术」；1.5层级价值·课堂层
+source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840（当前解析底本未单独标明版本）。
+source_chapter: 4.2核心概念精释「居方」；4.1第4章「教师的居方」；六.二居方觉察；九.1「居方觉察术」；1.5层级价值·课堂层（其中“4.2/六/七/九/五”等为解析文件内部锚点，非原著章节；明确列出的原著章节号与章节标题另行保留）
 tags: [position, stance, reflection, teacher-role, spatial-awareness]
 related_skills: [cangjie-m72-listening-base, cangjie-m72-flower-seed-diagnosis, cangjie-m72-classroom-event-research, cangjie-m72-craft-body-practice]
 ---
