@@ -3,7 +3,8 @@ name: cangjie-m74-balanced-design
 description: |
   当你要设计一个教学单元、培训或学习项目，既不想搞"满堂灌"也不想"放任自学"，想用系统方法把分析与设计连成可执行方案时使用。语言信号：「教学设计怎么做」「系统方法有哪些环节」「既不能只讲也不能全放」「目标怎么落到活动」。适用于课程开发、培训设计、慕课/微课设计、教学设计评审；不适用于即兴的一次性讲解或纯自学材料整理。英文触发：instructional system design / learning-teaching balanced / systematic design process / analysis design development evaluation.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第五节核心立论其四「教学设计中心论」；第三节F5「设计框架」与论证结构审计；第四节核心概念「教学系统设计」「学教并重」；第八节「对读二：与哈蒂对读」；第六节费曼式核心论点4
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第五节核心立论其四「教学设计中心论」；第三节F5「设计框架」与论证结构审计；第四节核心概念「教学系统设计」「学教并重」；第八节「对读二：与哈蒂对读」；第六节费曼式核心论点4（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [instructional-design, systematic, learning-teaching, analysis, evaluation]
 related_skills: [cangjie-m74-dual-subject-configuration, cangjie-m74-tech-intervention-loop, cangjie-m74-five-category-skeleton, cangjie-m74-experiment-touchstone]
 ---
