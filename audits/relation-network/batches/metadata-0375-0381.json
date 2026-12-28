@@ -1,0 +1,84 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 375,
+    "end": 381,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m112-no-lose-method",
+      "related_skills": [
+        "cangjie-m112-values-vs-needs",
+        "cangjie-m112-behavior-window",
+        "cangjie-m112-i-message",
+        "cangjie-m112-shifting-gears"
+      ],
+      "blob_sha": "acde93e046193bdeeb86b31d18db0bbf918cd5a2"
+    },
+    {
+      "id": "cangjie-m112-roadblock-scan",
+      "related_skills": [
+        "cangjie-m112-active-listening",
+        "cangjie-m112-behavior-window",
+        "cangjie-m112-i-message"
+      ],
+      "blob_sha": "b48beb7288212c5b3042392b259f5338f70a70b7"
+    },
+    {
+      "id": "cangjie-m112-shifting-gears",
+      "related_skills": [
+        "cangjie-m112-i-message",
+        "cangjie-m112-active-listening",
+        "cangjie-m112-behavior-window",
+        "cangjie-m112-no-lose-method"
+      ],
+      "blob_sha": "31b11ba796008b2ffc0c8c591af1410a00b1c26d"
+    },
+    {
+      "id": "cangjie-m112-values-vs-needs",
+      "related_skills": [
+        "cangjie-m112-no-lose-method",
+        "cangjie-m112-behavior-window",
+        "cangjie-m112-i-message"
+      ],
+      "blob_sha": "2f64c3f390975d48ea572a3e03f76113252601e0"
+    },
+    {
+      "id": "cangjie-m113-double-filter",
+      "related_skills": [
+        "cangjie-m113-objective-three-sources",
+        "cangjie-m113-two-dimension-objective",
+        "cangjie-m113-four-questions-loop"
+      ],
+      "blob_sha": "7288d755f0553c80a54cc05bc8727647beb73939"
+    },
+    {
+      "id": "cangjie-m113-evaluation-as-contrast",
+      "related_skills": [
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m113-two-dimension-objective",
+        "cangjie-m113-organization-three-principles"
+      ],
+      "blob_sha": "3de6f5a274651e833d0fba6f54340fc4606bbb80"
+    },
+    {
+      "id": "cangjie-m113-experience-not-content",
+      "related_skills": [
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m113-organization-three-principles",
+        "cangjie-m113-evaluation-as-contrast"
+      ],
+      "blob_sha": "278ff980cb024de9f12d61ef4bf8bc759cc45d55"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "requires typed semantic review",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
