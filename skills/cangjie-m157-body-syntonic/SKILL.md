@@ -3,7 +3,7 @@ name: cangjie-m157-body-syntonic
 description: |
   当你要教一个抽象概念（几何、物理、数学、系统原理），学生能背定义却无法真正理解，你想设计一个"用身体/直觉就能上手"的类比物时使用。语言信号：「太抽象听不懂」「能不能做个能动手的」「用身体来理解」「讲不明白这个概念」。适用于概念教学、教具与交互设计、把抽象规则变成可操作的具身界面；不适用于纯事实记忆或语言符号本身的学习。英文触发：body-syntonic / turtle geometry / embodied learning / make math tangible.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 第3章「Turtle Geometry: A Mathematics Made for Learning」（1993年第二版，起始p.55）为核心；第5章「Microworlds: Incubators for Knowledge」（p.120）为环境设计背景。body-syntonic为原著概念；本Skill的具身类比设计问句与流程为应用迁移。
 tags: [body-syntonic, turtle-geometry, embodied-learning, analogy, abstract-concepts]
 related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit]
@@ -13,7 +13,7 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年Basic Books revised paperback重印版增加Mitchel Resnick新导言；出版社的“revised”标记不据以推断Papert正文全面改写）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert本书正文可核的概念（如body-syntonic、microworld、powerful ideas）；constructionism作为Papert后续理论术语，未在本轮可核的1980年正文中确认，不作为本书直接来源与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 「海龟几何：为学习而造的数学。」【转述·推断】
 
