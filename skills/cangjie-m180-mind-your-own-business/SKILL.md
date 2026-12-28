@@ -4,7 +4,7 @@ description: |
   当父母或教师发现自己正在替孩子管理其与他人的关系、代办本可由孩子处理的个人事务，或过度介入孩子与教师、同伴、手足及另一位家长的互动时使用。语言信号：「这件事该不该由我出面」「我是不是在控制他们的关系」「孩子和老师的关系需要我去改变吗」「作业和零用钱该管到哪一步」。适用于儿童个人关系和日常事务中的成人过度干预判断；若问题是父母因成绩焦虑而长期接管学习责任，使用 M181。涉及欺凌、暴力、虐待或安全风险时必须介入保护。英文触发：mind your own business / child relationships / parental over-involvement / respect the child's individual relationships.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第26章“做自己的事”及第31章“倾听”。与Adlerian task separation作比较时，应注明这是理论关联，不声称Dreikurs在本书中首次操作化了课题分离。
+source_chapter: 第26章“做自己的事”（“Mind Your Own Business”），pp.224–235。与M181课题分离Skill的关联属于理论比较，不代表本章覆盖M181的完整方法。
 tags: [boundaries, task-separation, responsibility, non-involvement, autonomy]
 related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-translator, cangjie-m180-encouragement-refill, cangjie-m181-task-separation-home]
 ---
