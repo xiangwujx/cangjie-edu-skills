@@ -9,7 +9,7 @@ tags: [critical-thinking, creative-thinking, caring-thinking, audit, curriculum-
 related_skills: [cangjie-m175-p4c-nine-step-loop, cangjie-m175-community-of-inquiry, cangjie-m175-thinking-teachability]
 ---
 
-# 三性思维体检表：批判、创造、关怀三问终审
+# 三性思维复盘：批判、创造与关怀
 
 ## R — 跨书理论来源 (Reading)
 
