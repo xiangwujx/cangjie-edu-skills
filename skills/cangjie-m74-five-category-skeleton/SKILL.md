@@ -3,7 +3,8 @@ name: cangjie-m74-five-category-skeleton
 description: |
   当你初入一个陌生领域、想搭课程大纲或梳理知识版图，需要把庞杂内容归入少数几个流程范畴时使用。语言信号：「这个领域到底分几块」「怎么搭知识框架」「大纲怎么组织」「知识各归其位」。适用于学习新学科、写教材/大纲、设计课程体系、学科建制；不适用于只需解决单个具体问题或已有成熟框架只需局部微调的场合。英文触发：five-category skeleton / domain taxonomy / process categories / organize knowledge by workflow.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第二节核心立论其二「五范畴流程论」；第三节F1–F9底层框架表；第四节核心概念「五大范畴」；第八节模型③「范畴骨架法」；第一章「教育技术学概述」
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第二节核心立论其二「五范畴流程论」；第三节F1–F9底层框架表；第四节核心概念「五大范畴」；第八节模型③「范畴骨架法」；第一章「教育技术学概述」（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [knowledge-framework, taxonomy, curriculum-mapping, workflow, domain-modeling]
 related_skills: [cangjie-m74-definition-waypoint, cangjie-m74-balanced-design, cangjie-m74-structure-before-tool, cangjie-m74-tech-intervention-loop]
 ---
