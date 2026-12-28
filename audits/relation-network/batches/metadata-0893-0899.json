@@ -1,0 +1,94 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 893,
+    "end": 899,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m184-three-cycle-model",
+      "related_skills": [
+        "cangjie-m184-how-shift-diagnosis",
+        "cangjie-m184-self-efficacy-switch",
+        "cangjie-m184-attribution-retrain",
+        "cangjie-m184-volition-control",
+        "cangjie-m185-handbook-five-steps",
+        "cangjie-m136-metacognition-loop",
+        "cangjie-m154-self-regulated-handover",
+        "cangjie-m185-regulation-ecology-map"
+      ],
+      "blob_sha": "b61631332809c215adafb7b66fac1ce63db22952"
+    },
+    {
+      "id": "cangjie-m184-volition-control",
+      "related_skills": [
+        "cangjie-m184-three-cycle-model",
+        "cangjie-m184-how-shift-diagnosis",
+        "cangjie-m184-attribution-retrain",
+        "cangjie-m184-choice-conditions"
+      ],
+      "blob_sha": "cce53c40c82383f60eee7e25cec7092375d609fc"
+    },
+    {
+      "id": "cangjie-m185-calibration-check",
+      "related_skills": [
+        "cangjie-m185-measurement-scaling",
+        "cangjie-m185-regulation-ecology-map",
+        "cangjie-m185-four-part-reading",
+        "cangjie-m185-handbook-five-steps"
+      ],
+      "blob_sha": "70f2ffd114cd339e4ef42fc2a47e0523e1e10041"
+    },
+    {
+      "id": "cangjie-m185-definition-first-lens",
+      "related_skills": [
+        "cangjie-m185-regulation-ecology-map",
+        "cangjie-m185-handbook-five-steps",
+        "cangjie-m185-four-part-reading",
+        "cangjie-m185-difference-parameter-audit"
+      ],
+      "blob_sha": "d4d46e09ca43690cc76ecc23adbef28c1aac9c98"
+    },
+    {
+      "id": "cangjie-m185-difference-parameter-audit",
+      "related_skills": [
+        "cangjie-m185-handbook-five-steps",
+        "cangjie-m185-definition-first-lens",
+        "cangjie-m185-regulation-ecology-map",
+        "cangjie-m185-four-part-reading"
+      ],
+      "blob_sha": "414da2d1c0d595724f0b0eeac024c0ddedc8d0b1"
+    },
+    {
+      "id": "cangjie-m185-four-part-reading",
+      "related_skills": [
+        "cangjie-m185-definition-first-lens",
+        "cangjie-m185-handbook-five-steps",
+        "cangjie-m185-measurement-scaling",
+        "cangjie-m185-calibration-check"
+      ],
+      "blob_sha": "3ac8bc7a86bb3e0c9e64b059ad610c132a2859f1"
+    },
+    {
+      "id": "cangjie-m185-handbook-five-steps",
+      "related_skills": [
+        "cangjie-m185-definition-first-lens",
+        "cangjie-m185-four-part-reading",
+        "cangjie-m185-measurement-scaling",
+        "cangjie-m185-regulation-ecology-map",
+        "cangjie-m184-three-cycle-model"
+      ],
+      "blob_sha": "5aecbd87e75f5e0da2160cf4ad086521f4d1a1af"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
