@@ -3,7 +3,7 @@ name: cangjie-m183-liberation-audit
 description: |
   当你要判断一项教育、管理或制度安排到底是在"成全人还是修剪人"，或追问"谁的需要被服务、被要求者是否同意"时使用。语言信号：「这到底成全了谁」「是不是把人变成标准件」「为谁好还是为他好」「被管理者有没有发言权」。适用于教育方案评估、组织制度审视、养育方式反思、政策与产品伦理审查；不适用于纯技术效率优化或无价值冲突的执行任务。英文触发：liberation audit / whole person vs standard part / who is served /成全还是修剪。
 source_book: 《童年與解放》/《童年与解放》 — 黄武雄；本轮以2004年扩写版《童年與解放衍本》及2013年纪念版为主要参照。
-source_edition: Original edition: 人本教育基金會, Taipei, 1994 (the work was previously developed under the title 《人與世界》); 1995 second printing/edition. Expanded version: 左岸文化, 2004, *童年與解放衍本*, ISBN 9867865608. 20th-anniversary edition: 左岸文化, 2013, *童年與解放衍本*, 320 pp., ISBN 9789866723865. Simplified Chinese edition: *童年与解放*, 首都师范大学出版社, 2009, ISBN 9787811195101, 191 pp.; reprinted 2011.
+source_edition: First edition: 人本教育基金會, Taipei, 1994, originally developed under the title《人與世界》; Google Books records a 1995 second edition, 231 pp., ISBN 9579984719. Left Bank expanded edition: 2004, described by the author as his preferred version. 20th-anniversary issue: 左岸文化, 2013, ISBN 9789866723865, 320 pp. (the author refers to a 2014 second-edition reissue; catalogues list 2013 publication). 2023 reprint: the author states it is basically a reprint of the 2004 Left Bank edition, not necessarily the 2013 anniversary issue. Simplified Chinese edition: 首都师范大学出版社, 2009. The exact text lineage and page-level correspondence among these versions are not fully established; do not silently merge them.
 source_chapter: 关于教育解放、自然能力与文明能力关系及教育终极命题的论述。成全—修剪—主体权力三问为本Skill扩展审计框架。
 tags: [liberation-audit, whole-person, value-audit, agency, ethics]
 related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-nine-step-creative-loop, cangjie-m183-tacit-guardian, cangjie-m183-trial-error-reframe]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-nine-step-creativ
 
 ## R — 原文 (Reading)
 
-> 「解放审计三问：这项教学成全了谁的什么？修剪了谁的什么？被服务者与被打磨者同意吗？」【原文·短句】
+> 「解放审计三问：这项教学成全了谁的什么？修剪了谁的什么？被服务者与被打磨者同意吗？」【Skill建构·非原著引文】
 
-— 据解析文本「9.1 解放审计三问」与「六 第八步解放审计」【原文】，锚点：9.1解放审计三问、六第八步解放审计、四.2解放、一.4终极命题
+— 据解析文本「9.1 解放审计三问」与「六 第八步解放审计」【Skill建构·非原著引文】，锚点：9.1解放审计三问、六第八步解放审计、四.2解放、一.4终极命题
 
 ---
 
