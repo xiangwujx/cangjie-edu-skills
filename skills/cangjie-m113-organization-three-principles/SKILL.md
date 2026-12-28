@@ -3,7 +3,8 @@ name: cangjie-m113-organization-three-principles
 description: |
   当你手上一堆选好的经验/知识点，需要排成有递进、有呼应的结构，而不是平铺罗列时使用。语言信号：「内容怎么排序」「先讲什么后讲什么」「知识点太散」「怎么前后呼应」。适用于课程/教材结构审计、单元序列设计、培训日程编排；不适用于内容无需排序的单次活动或只需清单罗列的场合。英文触发：continuity / sequence / integration / curriculum organization / scope and sequence.
 source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
-source_chapter: 第三章「如何有效组织这些教育经验」；核心立论⑥⑦；认知迁移体系·模型4三性组织
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
+source_chapter: 第三章「如何有效组织这些教育经验」；核心立论⑥⑦；认知迁移体系·模型4三性组织（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [organization, continuity, sequence, integration, curriculum-structure]
 related_skills: [cangjie-m113-experience-not-content, cangjie-m113-four-questions-loop, cangjie-m113-evaluation-as-contrast]
 ---
