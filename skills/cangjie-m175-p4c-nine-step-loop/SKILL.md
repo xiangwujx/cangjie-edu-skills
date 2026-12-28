@@ -9,7 +9,7 @@ tags: [p4c, lesson-plan, inquiry, nine-step-loop, facilitation]
 related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-educational-novel, cangjie-m175-teacher-withdrawal]
 ---
 
-# P4C 九步闭环：从立题到思维档案
+# P4C九步流程：从共同材料到探究复盘
 
 ## R — 方法来源 (Reading)
 
