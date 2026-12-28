@@ -137,3 +137,5 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 - **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
 - **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
+- **本轮元数据与引文复核（2026-12-28）**：依据Cambridge University Press官方目录，统一核对章节页码并补入可核验的章节DOI；外部理论与研究文献按正式出版信息补全，明确区分Lave 1988年原著与后续理论、研究。
+- **引文类型校正**：Barnett与Ceci（2002）为远迁移分类框架与综述文章，不应标注为元分析。
