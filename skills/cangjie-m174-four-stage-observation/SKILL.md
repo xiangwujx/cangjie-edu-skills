@@ -3,45 +3,63 @@ name: cangjie-m174-four-stage-observation
 description: |
   当你面对一幅幼儿涂鸦，想知道孩子"走到哪一步了"、涂鸦是不是乱画，或想用有序阶段而非"像不像"来观察儿童画时使用。语言信号：「这画的是什么呀」「乱涂一气还是有规律」「孩子画到哪一步了」「怎么看懂儿童画」。适用于家长、幼儿教师观察儿童涂鸦、评价发展位置；不适用于批评"画得不像"，也不把阶段当严格阶梯。英文触发：four stages of drawing / scribble stages / placement shape design image / children's drawing observation.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
-source_edition: 1st ed., Basic Books, New York, 1980, 280 pp., ISBN 0465004512. Paperback reprint, Basic Books, 1982, ISBN 9780465004553. Chinese translation: *艺术涂抹：论儿童绘画的意义*, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. Important external source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969.
-source_chapter: Gardner全书对Kellogg儿童画档案与形态发展研究的讨论；“放置—形状—设计—图像”四阶段分类源自Kellogg 1969年*Analyzing Children's Art*，Gardner在本书中加以分析，不是Gardner原创阶段模型。
+source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
+source_chapter: Gardner, *Artful Scribbles* (1980), “First Scribbles” (ch.2)、“The Developmental Course of Scribbling” (ch.3)、“The Romance of Forms” (ch.4)、“Tadpoles as Things” (ch.5)及“The Reach toward Realism” (ch.8)。Kellogg, *Analyzing Children's Art* (1969)为独立细化分类来源。
 tags: [scribble-stages, form-development, observation, kellogg, child-drawing]
 related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-observation-loop, cangjie-m174-oscillation-permission]
 ---
 
 # 涂鸦四阶段观察：先定位形态，再谈其他
 
-## R — 原文 (Reading)
+## R — 原著与外部分类依据 (Reading)
 
-> 「凯洛格将儿童涂鸦形态归纳为放置、形状、设计与图像等发展序列；Gardner在本书中讨论并分析这一研究。」【转述·推断】
+Gardner的《Artful Scribbles》通过“First Scribbles”“The Romance of Forms”“Tadpoles as Things”“The Reach toward Realism”等章节呈现儿童绘画发展的宽泛轨迹。后续文献常将Gardner的宽泛序列概括为：scribbles、forms、things、attempts at realism。
 
-— 据解析文本「第6节 核心观点与金句①」与「第2节 核心立论其一」【转述·推断】，锚点：档案章、第4节档案单元、第5节涂鸦观察法第一步、凯洛格（Kellogg 1969）档案
+另有Rhoda Kellogg在*Analyzing Children's Art* (1969)中提出的细化分类，常概括为placement、shape、design、pictorial四阶段。
+
+【两套分类不可混同】
+
+— Gardner的宽泛发展序列与Kellogg的形态分类相关但不相同；本Skill同时记录两者，避免把Kellogg的placement/shape/design/pictorial误标为Gardner的四阶段。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-Gardner借助Rhoda Kellogg的儿童画档案与形态分类讨论涂鸦发展。大规模档案的采集与“放置—形状—设计—图像”分类主要归于Kellogg，而非Gardner原创。先是"放置"（满纸涂抹与角落偏爱），继而是"形状"（圆、十字、方、三角等基本形出现），再是"设计"（形状的重复、组合、对称），最后才是"图像"（形状被指认为事物并叙事化）。
+本Skill区分两种常被混为一谈的四阶段框架：
 
-机制是"形态定位"：先判断孩子处于哪一阶段，再谈意义。它对抗"涂鸦即混乱"的轻视，也对抗"涂鸦即杰作"的浪漫——四阶段提供客观坐标。加德纳特别声明：序列是描述性的形态发生编年，不是规范性能力阶梯；儿童可在阶段间回摆，图像期也不是终点。
+**Gardner的宽泛发展轨迹（后续文献的概括）**
+1. 涂鸦（scribbles）
+2. 形式/形态（forms）
+3. 物象（things，例如tadpole figures）
+4. 逼真表现的尝试（attempts at realism）
 
-这一观察法可迁移到家长与教师对儿童画的日常解读：凡想说"这画像不像什么"之前，先问"孩子在形态上走到哪一步了"。
+**Kellogg的细化形态分类**
+1. 放置模式（placement patterns）
+2. 形状（shape）
+3. 设计（design）
+4. 图画表现（pictorial）
+
+Kellogg的第一阶段涉及基本涂鸦和放置模式；其完整分类还包括基本涂鸦、图式、组合/聚合、曼陀罗、太阳和辐射形等。两套框架不能一一等同，也不能当作严格年龄常模。
+
+本Skill将它们作为描述工具：先描述作品特征，再标注可能对应的类别，最后结合儿童解释、媒介、任务和纵向材料判断。分类是观察辅助，不是诊断或排名。
+
+关键边界：阶段名称不代表每个儿童都按同一顺序、同一年龄、同一速度发展。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著与分类来源 (Past Application)
 
-### 案例 1：凯洛格百万档案的四阶段（第1节·档案章【转述·推断：章节归属】）
-- **问题**：儿童涂鸦是否只是混乱的乱涂？
-- **方法论的使用**：对百万张儿童画作形态分析，发现"放置—形状—设计—图像"的有序展开。
-- **结论**：涂鸦不是混乱，而是有序的形态发生。
-- **结果**：四阶段分类成为儿童画研究中常被引用的观察框架之一；其适用范围与文化边界仍需审查，不能作为通用年龄常模。
+### 案例 1：Gardner对儿童绘画发展的叙述
+- **问题**：如何描述儿童从早期涂鸦到较具象绘画的变化。
+- **方法论的使用**：原著依次讨论First Scribbles、The Romance of Forms、Tadpoles as Things及The Reach toward Realism。
+- **结论**：作品形式和表征方式会发生变化。
+- **结果**：后续文献将其概括为涂鸦、形式、物象和逼真表现尝试四个宽泛阶段；不把它说成严格年龄定律。
 
-### 案例 2：涂鸦观察法第一步·四阶段定位（第5节）
-- **问题**：家长如何观察孩子的涂鸦？
-- **方法论的使用**：先定位孩子涂鸦处于哪一阶（放置/形状/设计/图像），再看形态秩序自然展开。
-- **结论**：先定形态位置，再谈意义。
-- **结果**：形成可复用的观察起点，避免一上来就追问"画的是什么"。
+### 案例 2：Kellogg的形态分类
+- **问题**：如何更细致描述幼儿涂鸦和图形组织。
+- **方法论的使用**：Kellogg分析基本涂鸦、放置模式、图式、组合/聚合及图画表现。
+- **结论**：细化分类有助于描述形态变化。
+- **结果**：Kellogg的placement/shape/design/pictorial分类作为补充，不与Gardner四阶段混用。
 
 ---
 
@@ -71,41 +89,34 @@ Gardner借助Rhoda Kellogg的儿童画档案与形态分类讨论涂鸦发展。
 
 ## E — 可执行步骤 (Execution)
 
-1. **收集样本**：拿到孩子一段时期内的若干涂鸦，非单张。
-   - 完成标准：样本≥3张，覆盖不同时间。
-2. **识别阶段特征**：逐张判断处于放置/形状/设计/图像哪一阶。
-   - 完成标准：每张标注阶段并说明形态依据。
-   - 判停条件：若样本混合多阶段，记录分布而非强行归一。
-3. **描述形态**：用形态语言（满纸涂抹、角落偏爱、圆形、重复对称、指认）描述。
-   - 完成标准：描述不含"像不像/好不好"评价。
-4. **给出位置**：说明孩子当前主要处于哪阶、正在向哪阶过渡。
-   - 完成标准：位置表述为"主要阶段+过渡方向"。
-5. **保留回摆空间**：注明阶段是编年非阶梯，退回可能正常。
-   - 完成标准：结论不把阶段当能力高低。
+1. **选择分类框架**：明确使用Gardner宽泛轨迹、Kellogg形态分类，或两者并列。
+   - 完成标准：报告中注明框架来源。
+2. **收集多份作品**：尽量取得不同时间和任务中的作品。
+   - 完成标准：注明年龄、媒介、任务和支持条件。
+3. **先描述再分类**：记录涂鸦、形式、物象、写实尝试及具体形态特征。
+   - 完成标准：分类有作品证据，不凭印象。
+4. **结合儿童说明**：询问作品意图，区分成人识别和儿童原意。
+   - 完成标准：不把成人看出的物象自动当作儿童意图。
+5. **形成暂定发展描述**：说明当前表现、变化和证据不足之处。
+   - 完成标准：不输出固定年龄阶段或能力排名。
 
 ---
 
-## B — 边界 (Boundary) ★
+## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
+- 只有一张作品，且没有任务或儿童说明。
+- 需要临床诊断、智力测验或精确年龄常模。
+- 评价成人专业绘画能力。
 
-- 评价成人或专业绘画作品。
-- 批评孩子"画得不像"的场合——本 skill 反对此标准。
-- 需要规范性课程目标（本书停在描述，规范力弱）。
-
-### 作者在书中警告的失败模式
-
-- 把四阶段当严格阶梯——误读一明确纠偏：序列是编年非阶梯。
-- 循环论证风险：凯洛格分类法预设了"形状的出现"，须警惕分析者制造秩序。
-
-### 作者的盲点 / 时代局限
-
-- 档案以美国中产阶级儿童为主，"普遍序列"的文化边界未审。
-- 威拉茨的绘画系统论（1997）以投影系统习得替代形态分类，直击本书地基。
+### 理论边界与蒸馏者审计提示
+- Gardner的宽泛序列与Kellogg的placement/shape/design/pictorial分类不是同一套模型。
+- Kellogg的细化分类不等于Gardner原创。
+- 两套分类均为描述性框架，不是每个儿童必经的严格阶梯。
+- 作品看起来像某个物体，不证明儿童当时一定有相同意图。
 
 ### 容易混淆的邻近方法论
-
-- 与罗恩菲德表现主义阶段论不同：本书是描述性编年，非规范性能力阶梯。
+- 与固定发展阶段量表不同：本Skill只提供描述框架，不提供标准化诊断或年龄评分。
 
 ---
 
