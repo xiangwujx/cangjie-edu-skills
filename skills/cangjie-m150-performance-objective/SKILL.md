@@ -6,7 +6,7 @@ source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W.
 source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 目标篇（五种学习结果与目标编写）；核心立论⑤；第4节概念表"性能目标"；第6节核心论点5；第8节模型1"目标先行"
 tags: [performance-objective, measurable, objectives-first, assessment, goal-writing]
-related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, cangjie-m150-addie-loop]
+related_skills: [cangjie-m150-five-outcomes, cangjie-m150-formative-iteration, cangjie-m150-addie-loop, cangjie-m113-four-questions-loop, cangjie-m117-alignment-audit, cangjie-m119-backward-design, cangjie-m163-assessment-loop]
 ---
 
 # 性能目标编写：可观察可测量的目标陈述
