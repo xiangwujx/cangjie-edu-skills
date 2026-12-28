@@ -3,8 +3,8 @@ name: cangjie-m110-future-wise-lens
 description: |
   当你要设定课程或人才培养的高阶目标，纠结"培养什么样的人""通才还是专家""为什么要学这个"时使用。语言信号：「培养什么样的人」「为什么要学这个」「目标是什么」「通才还是专家」。适用于培养目标设定、课程体系顶层设计、自我学习方向反思；不适用于专项技能认证的深度训练。英文触发：future wise / expert amateur / four literacies / whole-person goals.
 source_book: 《为未知而教，为未来而学》 戴维·珀金斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列4.1/4.2、六、9.1/9.2、立论与原则编号等按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 1.2「立论二·未来智慧论、立论三·业余专家论」；4.2「未来智慧（Future Wise）」「业余专家（Expert Amateur）」；4.1「第一章：相关性差距」；9.1「未来智慧四问」（其中4.1/4.2/六/9.1/9.2、立论、模型和步骤编号为解析文件内部锚点，非原著正式章节）
+source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
+source_chapter:候选原著锚点：Introduction “Learning for Tomorrow”及Chapter 1 “Lifeworthy Learning: Where Knowledge Goes in Learners’ Lives”（p.7），Chapter 2部分文本。旧版“业余专家”、未来智慧四素养等未获原文支持；仅保留life-worthy学习、课程内容价值和学习议程等可核验主题。旧解析文件节号均为内部锚点。
 tags: [future-wise, expert-amateur, four-literacies, relevance-gap, goal-setting]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-driver-culture-handover, cangjie-m110-future-wise-nine-steps]
 ---
