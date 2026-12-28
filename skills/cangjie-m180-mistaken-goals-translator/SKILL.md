@@ -1,11 +1,12 @@
 ---
 name: cangjie-m180-mistaken-goals-translator
 description: |
-  当孩子（或同事、伴侣）反复出现"烦人行为"，你越纠正越糟、想弄清行为背后真正想要什么时使用。语言信号：「他为什么老是这样」「越说他越来劲」「这是在跟我作对」「怎么哄都不行」。适用于亲子冲突、团队管理、人际关系诊断、课堂问题行为；不适用于纯粹的能力不足或技能缺失场景。英文触发：mistaken goals / four goals of misbehavior / decode behavior / underlying purpose.
+  当你需要依据德雷克斯原著中的“四种错误目标”理解儿童反复出现的问题行为，尤其想检验成人自身感受和第一反应是否提供了诊断线索时使用。语言信号：「他反复这样做可能在寻求什么」「我为什么总被激怒」「这是求关注、争权力还是气馁」。本Skill提供理论框架和假设形成，不直接给出完整的正面管教干预方案；若需要把诊断转成具体回应步骤，使用 M129 的正面管教应用版。英文触发：Dreikurs mistaken goals / four goals hypothesis / interpret recurring child behavior.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第4章“四个错误目标”，并参照第3章“鼓励”。四目标是解释行为的假设框架，不是基于单一行为的诊断标签。
 tags: [diagnosis, mistaken-goals, behavior, motivation, adler]
+related_skills: [cangjie-m129-mistaken-goal-decoder]
 ---
 
 # 错误目的翻译器：每个烦人行为都是一封加密的求助信
@@ -50,25 +51,23 @@ tags: [diagnosis, mistaken-goals, behavior, motivation, adler]
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 孩子/下属反复出现烦人行为，越纠正越糟。
-2. 想弄清"他到底想要什么"，而不只是压制行为。
-3. 你发现自己被激怒、受伤或绝望，想借此反推对方目的。
-4. 团队里有人"不配合"，想读懂背后需求。
-5. 想用四分类审视自己的动机（做个好父母形象？掌控？）。
+1. 儿童反复出现问题行为，你需要先形成一个谨慎的目的假设，而不是立刻开出处方。
+2. 你想理解成人自身的烦恼、愤怒、受伤或绝望如何成为观察线索。
+3. 你要区分行为背后的四类假设，并检查是否存在多重目的。
+4. 你需要厘清德雷克斯原著中的理论框架及其适用边界。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他为什么老是这样 / 越说他越来劲」
-- 「这是在跟我作对 / 怎么哄都不行」
-- 「烦 / 怒 / 受伤 / 绝望 / 背后目的」
-- 英文：mistaken goals / four goals of misbehavior / decode behavior / underlying purpose
+- 「他反复这样做可能在寻求什么 / 我为什么总被激怒」
+- 「四种错误目标 / 德雷克斯的行为目的框架」
+- 「这是求关注、争权力还是气馁」
+- 英文：Dreikurs mistaken goals / four goals hypothesis / interpret recurring child behavior
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m180-encouragement-refill` 的区别：翻译器负责"诊断目的"，鼓励补水负责"对症下药"——先诊断再补鼓励。
-- 与 `cangjie-m180-mind-your-own-business` 的区别：前者读对方的目的，后者划清"谁负责"的边界，一内一外。
-
----
+- 与M129正面管教应用版的区别：本Skill负责形成和检验四目标解释假设；M129负责把假设转成具体回应、观察和复判步骤。若用户明确要求正面管教干预方案，优先调用M129。
+- 与 cangjie-m180-encouragement-refill 的区别：本Skill负责解释假设，鼓励补水负责在确认存在气馁时提供支持。
+- 与 cangjie-m180-mind-your-own-business 的区别：本Skill解释行为目的，后者判断成人是否过度介入儿童之间的具体冲突。
 
 ## E — 可执行步骤 (Execution)
 
@@ -110,6 +109,7 @@ tags: [diagnosis, mistaken-goals, behavior, motivation, adler]
 
 ### 容易混淆的邻近方法论
 
+- 与M129的正面管教应用版不同：本Skill保留德雷克斯原著的解释框架，不把四目标诊断直接等同于后续干预流程。
 - 与"行为功能分析（FBA）"不同：FBA 更强调前因-行为-后果的系统观察，四分类以养育者感受为快速线索。
 
 ---
