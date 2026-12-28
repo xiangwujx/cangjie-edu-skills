@@ -2,8 +2,9 @@
 name: cangjie-m178-aha-incubation
 description: |
   当你和团队为难题绞尽脑汁却毫无进展，或想为"顿悟/灵光一现"创造条件、保护不被打扰的心智空间时使用。语言信号：「想破了头也没思路」「先放一放」「散个步也许就想到了」「别打断我」。适用于创新工作、难题攻关、创意会议安排、个人思考节奏；不适用于有明确步骤、只需持续执行的常规任务。英文触发：Aha moment / incubation / insight space / productive thinking / don't disturb.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 2.3认知贡献·顿悟（Aha!）；3.3实操方法论·其三；6.2概念谱系（顿悟）；7.3韦斯伯格常态加工论
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 原著关于洞见、结构重组与问题解决的讨论；1959增订版第1章“The Area of the Parallelogram”（p.13起）与第2章“The Bridge Problem”（p.79起）为主要案例锚点。将等待、散步和会议间隙设计成“顿悟空间”是本Skill应用，不是Wertheimer原著规定的孵化程序。
 tags: [insight, incubation, aha, mental-space, creativity]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-three-principles, cangjie-m178-teach-structure-not-recipe, cangjie-m178-restructuring-tutoring]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-three-principles
 
 ## I — 方法论骨架 (Interpretation)
 
-在韦特海默体系里，顿悟（Aha!）不是灵感的神秘降临，而是"好格式塔的涌现"——当各部分被重组到各就其位，结构自己"说话"了。因此创造的关键动作之一，是为这种涌现留出不被打扰的心智空间：会议间隙、散心、放一放。
+在格式塔解释中，洞见与问题表征的结构重组有关；本Skill据此提出为持续思考留出间隙。会议间隙、散步或暂时搁置是现代应用建议，不是Wertheimer原著证明的必要条件，也不保证产生顿悟。
 
 它对抗的是"持续填满"的工作方式——把心智塞满机械尝试与信息输入，反而挤掉了结构重组的空间。韦特海默的推理链是：思维是结构性的，好结构需要整体被"看见"，而"看见"往往需要从一个不被打断的间隙中浮现。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-three-principles
 - **问题**：如何解释"突然想通"这一现象？
 - **方法论的使用**：把顿悟定义为好格式塔的涌现——不是逐步拼凑，而是结构重组完成时的整体呈现。
 - **结论**：顿悟是结构性的，不是神秘灵感。
-- **结果**：把"顿悟"立为可讨论的学术对象，为功能固着、心理定势研究定题。
+- **结果**：将洞见作为可分析的问题解决现象；功能固着与心理定势还需结合其他格式塔研究核验。
 
 ### 案例 2：创新管理的顿悟保护（3.3实操其三）
 - **问题**：组织如何为创造性思考创造条件？
@@ -120,6 +121,12 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-three-principles
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.3认知贡献、3.3实操其三、6.2顿悟概念、7.3韦斯伯格批评多处佐证）／V2 ✓（可外推到创新管理、会议设计、个人节奏等书中未明说场景）／V3 ✓（"顿悟是好格式塔涌现而非神秘灵感""放一放不保证顿悟"为反直觉判断）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
