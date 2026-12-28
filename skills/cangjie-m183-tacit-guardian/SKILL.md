@@ -3,7 +3,7 @@ name: cangjie-m183-tacit-guardian
 description: |
   当你要为手感、审美、默契、经验直觉等"说不清但很重要"的能力争取位置，或发现组织只考核可量化之物、把无法言明的能力系统性删除时使用。语言信号：「这个只能意会不能言传」「考核不了就不算吗」「手感/审美/经验很重要」「机器能替但味道没了」。适用于教育课程设计、团队能力管理、手艺与创作传承、AI时代人的独特价值定位；不适用于必须标准化、可言明流程的场合。英文触发：tacit knowledge / unspoken skill / know more than we can tell / intuition at work。
 source_book: 《童年與解放》/《童年与解放》 — 黄武雄；本轮以2004年扩写版《童年與解放衍本》及2013年纪念版为主要参照。
-source_edition: Original edition: 人本教育基金會, Taipei, 1994 (the work was previously developed under the title 《人與世界》); 1995 second printing/edition. Expanded version: 左岸文化, 2004, *童年與解放衍本*, ISBN 9867865608. 20th-anniversary edition: 左岸文化, 2013, *童年與解放衍本*, 320 pp., ISBN 9789866723865. Simplified Chinese edition: *童年与解放*, 首都师范大学出版社, 2009, ISBN 9787811195101, 191 pp.; reprinted 2011.
+source_edition: First edition: 人本教育基金會, Taipei, 1994, originally developed under the title《人與世界》; Google Books records a 1995 second edition, 231 pp., ISBN 9579984719. Left Bank expanded edition: 2004, described by the author as his preferred version. 20th-anniversary issue: 左岸文化, 2013, ISBN 9789866723865, 320 pp. (the author refers to a 2014 second-edition reissue; catalogues list 2013 publication). 2023 reprint: the author states it is basically a reprint of the 2004 Left Bank edition, not necessarily the 2013 anniversary issue. Simplified Chinese edition: 首都师范大学出版社, 2009. The exact text lineage and page-level correspondence among these versions are not fully established; do not silently merge them.
 source_chapter: 关于自然能力、默会知识及创造性活动的论述；“我们所知道的多于我们能言说的”来自Michael Polanyi的默会知识理论，非黄武雄原创。
 tags: [tacit-knowledge, unspoken, intuition, craft, holistic]
 related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-liberation-audit, cangjie-m183-nine-step-creative-loop, cangjie-m183-forest-before-trees]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-liberation-audit,
 
 ## R — 原文 (Reading)
 
-> 「默会守护者：为不可言明之物保留制度位置——手感、审美、默契，无法考核的恰是创造力的本体。」【原文·短句】
+> 「默会守护者：为不可言明之物保留制度位置——手感、审美、默契，无法考核的恰是创造力的本体。」【Skill建构·非原著引文】
 
-— 据解析文本「9.1 默会守护者」与「四.2 默会知识」【原文】，锚点：9.1默会守护者、四.2默会知识、六第九步默会沉淀、7.2核心短句
+— 据解析文本「9.1 默会守护者」与「四.2 默会知识」【转述·概括；未逐字核验】，锚点：9.1默会守护者、四.2默会知识、六第九步默会沉淀、7.2核心短句
 
 ---
 
