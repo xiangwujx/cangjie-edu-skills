@@ -5,7 +5,7 @@ description: |
 source_book: 《民主主义与教育》 约翰·杜威
 source_chapter: 1.1全书哲学级定调；1.4终极命题；第二圈破立（第3—4章）；9.2模型一反预备说模型；7.1论点二
 tags: [anti-preparationism, present-life, goal-critique, regress, growth]
-related_skills: [cangjie-m140-experience-loop, cangjie-m140-five-question-filter, cangjie-m140-miseducation-alert]
+related_skills: [cangjie-m140-experience-loop, cangjie-m140-five-question-filter, cangjie-m140-miseducation-alert, cangjie-m140-theory-translation]
 ---
 
 # 反预备说：追问"将来有用"的无穷倒退出口
@@ -117,6 +117,7 @@ related_skills: [cangjie-m140-experience-loop, cangjie-m140-five-question-filter
 - composes-with: `cangjie-m140-five-question-filter`（倒退链查完后进入五问筛选）
 - audited-by: `cangjie-m140-miseducation-alert`（远期追踪验证重构是否有效）
 
+- contrasts-with: `cangjie-m140-theory-translation`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（7.2核心短句、1.1定调、第二圈破立、9.2模型一、7.1论点二多处佐证）／V2 ✓（可外推到学习计划、组织论证、个人选择等书中未明说场景）／V3 ✓（"预备说的无穷倒退""教育即生活而非准备"为反直觉判据）
