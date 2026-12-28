@@ -6,7 +6,7 @@ source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
 source_edition: "Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet*, Göttingen: Johann Friedrich Röwer, 1806, first German edition. ETH-Bibliothek Zürich, Rar 38744, DOI 10.3931/e-rara-88018. Original scan and OCR are available; OCR contains Fraktur recognition errors, and image-level line-by-line proofreading is incomplete. See `new-library/sources/m137-final-acceptance-2026-12-28.md`."
 source_chapter: 7.2核心短句（教育性教学）；3.1案例分析（压力测试）；4.2核心概念释义；7.3案例分析（课程思政）
 tags: [educative-teaching, values, moral-education, curriculum, responsibility]
-related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-interest-diagnosis]
+related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-interest-diagnosis, cangjie-m58-structure-teaching-loop, cangjie-m95-evidence-teaching-loop, cangjie-m108-teaching-learning-growth, cangjie-m155-community-of-practice, cangjie-m177-pedagogical-tact]
 ---
 
 # 教育性教学：不存在"无教育的教学"，故须为价值后果负责
