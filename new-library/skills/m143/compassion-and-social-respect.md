@@ -1,15 +1,17 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part VIII reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke writes from a hierarchical social order; the modern Skill rejects status-based deference and retains only reciprocal dignity and compassion."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-compassion-and-social-respect
 description: Cultivate humane conduct toward people with less power through example, perspective-taking, and equal human regard.
 source_chapters:
   - "Part VIII"
-
+---
 # 同情心与社会尊重
 ## R — Role
 审查学习者是否能尊重社会地位和资源不同的人，并以体谅和公正对待他人。
