@@ -2,8 +2,9 @@
 name: cangjie-m184-choice-conditions
 description: |
   当你给孩子、下属或学员布置任务却发现他们被动应付、没有主动性，或想知道"自我调节的前提条件"是什么时使用。语言信号：「按住头也按不出主动性」「被逼着学」「任务他根本不认」「怎么给自主权」。适用于任务设计、养育与团队管理、培训干预设计、激发内在动机；不适用于合规、安全、必要服从场景（不可选择权化）。英文触发：four task conditions / choice / autonomy support / volitional participation。
-source_book: 《自我调节学习与学业成就：理论反思》 巴里·J.齐默尔曼、戴尔·H.申克
-source_chapter: 第五节「核心论点四：没有参与权就没有自我调节」；核心概念表「四个任务条件」；第七节「选择权供给」；第三节「框架四结论d」
+source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
+source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
+source_chapter: 主要外部来源为Schunk & Zimmerman 1994关于自我调节学习与社会能力的论述；第二版第4章“Social Cognitive Theory and Self-Regulated Learning”提供社会认知背景。四项任务选择权不能误标为本书第5章或全书共识。
 tags: [choice, autonomy, task-conditions, participation, motivation]
 related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-model, cangjie-m184-theory-comparison-matrix, cangjie-m184-volition-control]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-mod
 
 ## R — 原文 (Reading)
 
-> 「没有参与权就没有自我调节——四个任务条件（参与、方法、结果、环境的选择权）是硬前提；被强制的参与会摧毁自我调节。」【转述·推断】
+> 「参与机会与适度自主权通常有助于学习者投入自我调节；但“没有参与权就没有自我调节”过于绝对，任务要求、外部结构与学习者自主调节可以并存。」【转述·推断】
 
 — 据解析文本「第五节 核心论点四」与「核心概念表·四个任务条件」【转述·推断】，锚点：Schunk & Zimmerman 1994（A级引录）、第三节框架四结论d、第七节选择权供给
 
@@ -20,7 +21,7 @@ related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-mod
 
 ## I — 方法论骨架 (Interpretation)
 
-四个任务条件指自我调节得以发生的前提：对参与、方法、结果、环境四项都拥有选择权。作者的人话版是"按住头的手，按不出主动性"——被强制的学习无法自我调节，这是 SRL 干预的伦理底线。
+本Skill借鉴Schunk与Zimmerman的相关论述，将参与、方法、结果、环境四项选择权作为任务设计检查维度；选择权的范围须依任务目标、安全与学习者能力调整，不能说所有自我调节都以四项完全自主为硬前提。作者的人话版是"按住头的手，按不出主动性"——被强制的学习无法自我调节，这是 SRL 干预的伦理底线。
 
 机制是"先有选择权，才有调节"：三项假设之一即学生能"主动选择、建构乃至创造有利学习的物理与社会环境"。选择权不是锦上添花，而是自我调节的硬件条件——没有它，再好的循环模型也启动不了，因为调节的本质是学习者对自身过程的主动掌控。第七节把它做成可操作工具：布置任务时明确给出参与、方法、结果、环境中至少两项选择权，观察主动性变化。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-mod
 - **问题**：为何布置得越细、盯得越紧，学习者反而越被动？
 - **方法论的使用**：识别四个任务条件（参与、方法、结果、环境选择权）为硬前提——被强制的参与摧毁自我调节。
 - **结论**：主动性不能被外部按出来，只能靠让出选择权。
-- **结果**：确立 SRL 干预的伦理底线，成为与自我决定论对话的关键命题。
+- **结果**：提供任务设计中的自主性检查维度；它与自我决定理论的关系需通过具体研究讨论，不作为本书已经确立的普遍伦理底线。
 
 ### 案例 2：任务选择权设计（第七节 实操落地③）
 - **问题**：如何在具体任务中落实选择权？
@@ -121,6 +122,13 @@ related_skills: [cangjie-m184-self-efficacy-switch, cangjie-m184-three-cycle-mod
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第五节论点四、核心概念表四个任务条件、第三节框架四结论d、第七节选择权供给、Schunk & Zimmerman 1994 A级引录多处佐证）／V2 ✓（可外推到团队管理、培训设计等书中未明说场景）／V3 ✓（"按住头的手按不出主动性""强制参与摧毁调节"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与学业成就的理论反思》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1989年初版、2001年第二版、编者署名、第二版章节结构与各章作者核对通过；七项Skill的跨文献模型、操作化工具与案例仅部分核对。已核对Lawrence Erlbaum Associates 2001年第二版版权页、目录、ISBN与章节作者。V2 未独立测试（自我调节策略、选择权设计与意志控制工具为纸面迁移，非学习者实测）；V3 未系统检验（不同理论的兼容性、跨文化效度、任务选择权的必要性及意志资源模型的争议未完成实证审查）。
+- **原著底本**：*Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk. 2nd ed., Mahwah, NJ: Lawrence Erlbaum Associates, 2001, x + 322 pp., ISBN 0805835601 / 080583561X.
+- **版本沿革**：初版1989年，书名为*Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*；第二版2001年改题为*Theoretical Perspectives*，重新评估多种理论并增补信息加工观点；Routledge 2009为第二版重印，不是第三版。
+- **编者与章节作者**：Zimmerman与Schunk是编者，不是全书每章的共同作者。第二版各章分别由Zimmerman、Mace等、McCombs、Schunk、Winne、Corno、McCaslin与Hickey等作者撰写；引用时必须标注具体章节作者。
+- **中文题名状态**：本轮未在权威馆藏目录中确认2001年第二版的正式中文全译本。《自我调节学习与学业成就：理论观点/理论反思》仅作为工作译名，不得标为正式出版的中文译本。
+- **理论来源边界**：理论比较四维度（概念起源、科学形态、研究产出、教学效能）来自第二版第1章；三阶段循环模型主要依据Zimmerman 2000年*Handbook of Self-Regulation*章节及第二版第1章的概述；意志控制来自Corno在第二版第6章；四项任务选择权所引Schunk & Zimmerman 1994属于外部文献，不是本书原章内容。
+- **理论边界**：本书是多理论视角的编著，不提供一个统一的自我调节学习理论。归因影响后续动机和策略，但不等于“归因即命运”；自我效能是重要动机信念之一，不是单一总开关；选择权能支持自主调节，但不意味着所有任务都必须赋予完全选择权；意志控制不等同于Baumeister资源耗竭模型。
+- **文本核验限制**：已核对书目、第二版目录与章节作者；未逐章逐页审计所有论证。解析材料内部“第三节框架”“第七节操作”等编号不是原著章节编号；迁移案例不能写成原著实证结果。
+- **书目核对来源**：Routledge官方第二版书目；CiNii Books 2001年版记录；Cambridge/Google Books章节目录；2001年第二版扫描版权页与目录。
+- **审计日期**：2026-12-28
