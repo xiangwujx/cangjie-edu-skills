@@ -3,8 +3,8 @@ name: cangjie-m166-thinking-classroom-three
 description: |
   当你想把课堂从"讲授中心"改到"思维生长中心"、发现课堂文化窒息了学生提问、或想检查自己的课堂三件套是否齐备时使用。语言信号：「学生不敢提问」「课堂太安静/太吵都没思维」「怎么建思维课堂」「讲了半天没人回应」。适用于课堂文化建设、班级对话规则设计、教研评课、培训现场氛围设计；不适用于纯讲授型知识传递或需要严格纪律的场合。英文触发：thinking classroom / dialogic culture / wait time / authentic thinking task。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 第4章“思维课堂的构建”（p.159），并参照第3章“思维课程的开发”（p.103）和第5章“改变教师的思维”（p.209）。民主对话、真实任务、等待智慧三要素是本Skill的归纳清单，不是作者明确命名的封闭模型。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第4章“思维课堂的构建”（pp.159–208），并参照第3章“思维课程的开发”（pp.103–158）和第5章“改变教师的思维”（pp.209–228）。民主对话、真实任务、等待智慧三要素是本Skill的归纳清单，不是作者明确命名的封闭模型。
 tags: [thinking-classroom, dialogic-culture, wait-time, authentic-task, classroom-culture]
 related_skills: [cangjie-m166-nine-step-loop, cangjie-m166-question-reframing, cangjie-m166-teacher-first-self-check, cangjie-m166-knowledge-base-checkup]
 ---
