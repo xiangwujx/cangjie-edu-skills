@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; Chapter 8 text accessible and reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-experience-as-means-and-end
 description: Integrate experience as both the medium and purpose of education through intelligent direction and continuing reconstruction.
 source_chapters:
   - "Chapter 8, Experience—The Means and Goal of Education"
-
+---
 # 经验作为教育的手段与目的
 ## R — Role
 把教育过程理解为对经验进行有方向的组织、检验和持续改造。
