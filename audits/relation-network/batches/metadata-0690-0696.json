@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 690,
+    "end": 696,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m155-situated-learning-lens",
+      "related_skills": [
+        "cangjie-m155-legitimate-peripheral-participation",
+        "cangjie-m155-community-of-practice",
+        "cangjie-m155-learning-curriculum",
+        "cangjie-m155-ethnographic-case-abstraction"
+      ],
+      "blob_sha": "3af90a762f9e8ef25af41f8389e336c5001beaf0"
+    },
+    {
+      "id": "cangjie-m156-classroom-observation-five-steps",
+      "related_skills": [
+        "cangjie-m156-three-feature-scan",
+        "cangjie-m156-hidden-curriculum-awareness",
+        "cangjie-m156-waiting-audit",
+        "cangjie-m156-praise-economy"
+      ],
+      "blob_sha": "6ca3634d70486e7298d07899684e89248d1d28e0"
+    },
+    {
+      "id": "cangjie-m156-four-critical-lens",
+      "related_skills": [
+        "cangjie-m156-hidden-curriculum-awareness",
+        "cangjie-m156-power-attention-lens",
+        "cangjie-m156-three-feature-scan",
+        "cangjie-m156-classroom-observation-five-steps"
+      ],
+      "blob_sha": "849bda7c7d549e308c2245edf7dcb71839e2e3db"
+    },
+    {
+      "id": "cangjie-m156-hidden-curriculum-awareness",
+      "related_skills": [
+        "cangjie-m156-three-feature-scan",
+        "cangjie-m156-four-critical-lens",
+        "cangjie-m156-waiting-audit",
+        "cangjie-m156-classroom-observation-five-steps",
+        "cangjie-m66-hidden-curriculum-reader",
+        "cangjie-m68-hidden-curriculum-lens",
+        "cangjie-m165-hidden-curriculum-decode"
+      ],
+      "blob_sha": "c36b6a31b8f8c75ae4fd99c23d94e8f4a550cc48"
+    },
+    {
+      "id": "cangjie-m156-power-attention-lens",
+      "related_skills": [
+        "cangjie-m156-three-feature-scan",
+        "cangjie-m156-praise-economy",
+        "cangjie-m156-hidden-curriculum-awareness",
+        "cangjie-m156-four-critical-lens"
+      ],
+      "blob_sha": "ec8f58c7c7d44556010eed904c471c6769b5ce4e"
+    },
+    {
+      "id": "cangjie-m156-praise-economy",
+      "related_skills": [
+        "cangjie-m156-three-feature-scan",
+        "cangjie-m156-power-attention-lens",
+        "cangjie-m156-hidden-curriculum-awareness",
+        "cangjie-m156-waiting-audit"
+      ],
+      "blob_sha": "48b0eac6fedef6c0e28a8fb4259ea88e6ea89993"
+    },
+    {
+      "id": "cangjie-m156-three-feature-scan",
+      "related_skills": [
+        "cangjie-m156-hidden-curriculum-awareness",
+        "cangjie-m156-praise-economy",
+        "cangjie-m156-power-attention-lens",
+        "cangjie-m156-classroom-observation-five-steps"
+      ],
+      "blob_sha": "ada8349262c477cc47125123270081d2df8e4514"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
