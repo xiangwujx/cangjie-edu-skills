@@ -117,6 +117,7 @@ related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-end-narrative-t
 - composes-with: `cangjie-m96-golden-age-audit`（先考据黄金时代，再诊断驱逐）
 - composes-with: `cangjie-m96-end-narrative-triage`（诊断后审判终结叙事）
 
+- contrasts-with: `cangjie-m96-meaning-window-alert`（组织制度诊断与个人意义窗口提醒的分析层级不同）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第三章、第四章、第五章、F7、第八节③多处佐证）／V2 ✓（可外推到公司、社群、行业的组织诊断）／V3 ✓（"驱逐完成于当事人自我放弃而非外力"为反直觉判断）
