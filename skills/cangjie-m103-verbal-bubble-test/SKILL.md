@@ -6,7 +6,7 @@ source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·�
 source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
 source_chapter:直接文本锚点：Piaget 1974年法文原著序言pp.5–11（全文已读），提出获得稳定性、是否造成发展偏离、能否成为后续自主建构起点三个研究问题。该Skill应更名为acquisition-stability-audit；问题属于Piaget序言，不是三位作者正文。
 tags: [delayed-transfer, far-transfer, verbal-bubble, assessment, genuine-understanding]
-related_skills: [cangjie-m103-action-before-verbal, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-leverage-concept]
+related_skills: [cangjie-m103-action-before-verbal, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-leverage-concept, cangjie-m103-substructure-diagnosis]
 ---
 
 # 言语泡沫警报：真会要过"三重迁移终审"
