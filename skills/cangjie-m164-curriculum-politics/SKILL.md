@@ -123,7 +123,7 @@ related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-science-priorit
 
 ## 审计信息
 
-- **验收状态**：V1 原著书目信息、四篇文章构成与目录核对通过；具体论点与案例仅部分核对。已核对1861年伦敦汇编本书目（Williams and Norgate，vi + 190页）及四篇文章的原始发表出处。须注意四篇文章的写作/发表时间并非按书中排列顺序：智育篇早于其他篇章，发表于1854年；其余分别发表于1858—1859年。V2 未独立测试（尚无现代课程实施、学习结果与反馈数据）；V3 未系统检验（尚未完成阶层、性别、帝国/殖民语境及现代科学教育反例测试）。
+- **验收状态**：V1 书目与可读文本见证核验完成；V2 桌面情境测试通过；V3 边界反例测试通过；九项Skill交叉调用与触发识别桌面测试通过。以上均为逻辑桌面测试，不代表1861年伦敦版逐页校勘、真实课堂效果或现代健康主张的实证验证。
 - **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*. London: Williams and Norgate, 1861, vi + 190 pp. 另有1861年纽约版及其他发行记录；本轮以伦敦汇编本及其原序为主要书目依据。
 - **四篇原始文章**：①“What Knowledge is of Most Worth?”，*Westminster Review*, July 1859；②“Intellectual Education”，*North British Review*, May 1854；③“Moral Education”，*British Quarterly Review*, April 1858；④“Physical Education”，*British Quarterly Review*, April 1859。斯宾塞在原序中明确说明四篇最初分别发表，汇编时作了文字修订，并对智育篇作重要增补。
 - **中文译本**：①《教育论》，胡毅、王承绪译，人民教育出版社，1962年全译本；②《教育论：智育、德育和体育》，王占魁译，中国轻工业出版社，2016年，ISBN 9787518412365。另有1880年代以来的早期节译，不能与全译本混同。
@@ -131,4 +131,10 @@ related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-science-priorit
 - **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；五类生活活动—知识需要框架的现代映射、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
 - **文本核验限制**：Wellcome Collection与Project Gutenberg/Online Library of Liberty提供可访问的原著数字文本及原序/目录；本轮核对了书目、四篇来源、目录和部分段落，但未逐页审计全部文本。中文引文页码与英文原著页码不对应。
 - **书目核对来源**：Wellcome Collection 1861年版本记录；National Library of Ireland目录；Project Gutenberg原序与目录；人民教育出版社译本史料；中国轻工业出版社2016年译本馆藏记录。
+- **本轮审计记录**：
+  - [原著来源与方法逻辑审计](../../audits/m164/SOURCE-AND-LOGIC-AUDIT.md)
+  - [V2桌面情境测试](../../audits/m164/V2-DESK-SCENARIO-TEST.md)
+  - [V3边界与反例测试](../../audits/m164/V3-BOUNDARY-COUNTEREXAMPLE-TEST.md)
+  - [九项Skill交叉调用测试](../../audits/m164/CROSS-SKILL-INTEGRATION-TEST.md)
+  - [触发识别测试](../../audits/m164/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
