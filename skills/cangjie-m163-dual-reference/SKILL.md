@@ -57,7 +57,7 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, 
 
 1. 拿到分数/绩效数值，想知道"算好还是差"。
 2. 纠结用排名反馈还是用达标反馈。
-3. 设计考核，要决定"看绝对达标还是相对排序"。
+3. 设计考核，要决定"看是否达到既定标准还是处于群体何种位置"。
 4. 给学生/下属写成绩反馈，想既说位置又说差距。
 5. 读标准化测验报告，理解百分等级与标准分数。
 
@@ -70,7 +70,7 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, 
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m163-evaluation-formula` 的区别：公式 skill 管"要不要判断"，本 skill 管"用哪套参照系解释分数"作为判断前提。
+- 与 `cangjie-m163-evaluation-formula` 的区别：描述—判断框架提醒"必须显性作出判断"，本 skill 管"用哪套参照系解释分数"作为判断前提。
 - 与 `cangjie-m163-assessment-loop` 的区别：闭环 skill 是整体流程，本 skill 是其中"选解释"环节。
 
 ---
@@ -111,7 +111,7 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop, 
 
 ### 容易混淆的邻近方法论
 
-- 与"增值评价"不同：增值评价看进步幅度，本 skill 看相对位置与绝对达标两轨。
+- 与"增值评价"不同：增值评价看进步幅度，本 skill 看相对位置与标准达成情况。
 
 ---
 
