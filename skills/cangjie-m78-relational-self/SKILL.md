@@ -3,7 +3,8 @@ name: cangjie-m78-relational-self
 description: |
   当你要理解"为什么被接住的人反而更能独处"、反思过度个人主义或依附型人格，或想解释自由与平等为何在纯个人框架里僵持时使用。语言信号：「先有自我还是先有关系」「独处能力从哪来」「太独立/太依赖」「自由和平等为什么冲突」「人被关系塑造」。适用于自我成长、教育目的反思、人格发展、政治哲学入门；不适用于需要明确权利边界的法律裁定。英文触发：relational self / relational autonomy / independent vs dependent self / self formed in relation / liberalism critique.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第一编第5章「关系性自我」；第4章「自由主义的不完备」；2.1「其三/其四」；第三节「模型四：关系性自我」；表6-2判断J6/J7
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第一编第5章「关系性自我」；第4章「自由主义的不完备」；2.1「其三/其四」；第三节「模型四：关系性自我」；表6-2判断J6/J7（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [relational-self, autonomy, liberalism, identity, development]
 related_skills: [cangjie-m78-place-lens, cangjie-m78-caring-relation, cangjie-m78-inversion-method, cangjie-m78-concept-rebuttal]
 ---
