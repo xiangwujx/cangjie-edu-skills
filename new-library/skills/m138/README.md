@@ -43,3 +43,8 @@ The book has five parts and 18 chapters: knowledge categories; human cognitive a
 - The expertise reversal effect requires dynamic adaptation of guidance; there is no fixed level of support that is best for all learners.
 - The collective working-memory effect is described as emerging and supported by limited evidence at the time of publication.
 - The distinction between biologically primary and secondary knowledge is an evolutionary explanatory framework, not a value hierarchy or a universal diagnostic label.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m138-core-skill-cross-audit-2026-12-28.md`。
