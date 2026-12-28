@@ -18,6 +18,11 @@ related_skills:
   - cangjie-m129-connection-before-correction
   - cangjie-m129-solution-follow-through-3r1h
   - cangjie-m129-mistakes-as-learning-repair
+  - cangjie-m112-behavior-window-problem-ownership
+  - cangjie-m112-no-lose-conflict-resolution
+  - cangjie-m125-freedom-based-discipline
+  - cangjie-m137-formative-discipline-and-self-regulation
+  - cangjie-m143-rule-and-consequence-design
 ---
 
 # 正面管教协调器
