@@ -1,7 +1,7 @@
 ---
 name: cangjie-m176-philosophy-concept-toolkit
 description: |
-  当你想把哲学从"玄谈"变成可操作的思维工具，或学科教学里想给"理由、证据、真、正义"这些概念一个清晰的训练场时使用。语言信号：「哲学有什么用」「概念讲不清」「理由是什麼」「证据够不够」。适用于哲学课程设计、跨学科概念教学、批判性读写；不适用于纯事实记忆或不需要概念澄清的操作任务。英文触发：philosophy as concept toolkit / concepts as tools of inquiry / conceptual analysis / philosophy in curriculum.
+  当你需要澄清公平、正义、真理、共同体、责任等概念，并分析它们之间的关系、标准和实际应用时使用。语言信号：「概念讲不清」「什么叫公平」「理由和证据如何区分」「如何做概念分析」。适用于哲学课程、跨学科概念教学和批判性读写；概念清单是代表性工具，不是固定目录。英文触发：conceptual analysis / concept formation / regulative ideas / philosophy in curriculum.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.4关于规范性概念（约pp.98—105），Ch.8 “Thinking Skills”中关于概念形成、概念分析及探究/推理/信息组织/翻译技能的讨论（约pp.178—191）。
