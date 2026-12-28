@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters I–III and X reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-self-activity-and-independent-mastery
 description: Build the learner's own capacity to continue learning by securing foundations and requiring active reconstruction.
 source_chapters:
   - "Letters I–III and X"
-
+---
 # 自主活动与独立掌握
 ## R — Role
 判断教学是否真正增强学习者继续学习和自我帮助的能力。
