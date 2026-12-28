@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 795,
+    "end": 801,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m170-multi-entry-design",
+      "related_skills": [
+        "cangjie-m170-symbol-mediation",
+        "cangjie-m170-profile-not-rank",
+        "cangjie-m170-boundary-review"
+      ],
+      "blob_sha": "882a18b948b8a13b8cc7eccaeba79fbcacf1de45"
+    },
+    {
+      "id": "cangjie-m170-profile-not-rank",
+      "related_skills": [
+        "cangjie-m170-multi-entry-design",
+        "cangjie-m170-concept-engineering",
+        "cangjie-m170-boundary-review"
+      ],
+      "blob_sha": "89b0c130bffceae65fe21e78a6762c8d16fc64a3"
+    },
+    {
+      "id": "cangjie-m170-symbol-mediation",
+      "related_skills": [
+        "cangjie-m170-multi-entry-design",
+        "cangjie-m170-profile-not-rank",
+        "cangjie-m170-concept-engineering"
+      ],
+      "blob_sha": "7f24b33ac59e623025d7e59600dc7273b2290e74"
+    },
+    {
+      "id": "cangjie-m171-combination-lens",
+      "related_skills": [
+        "cangjie-m171-multi-channel-design",
+        "cangjie-m171-eight-criteria-gate",
+        "cangjie-m171-cultural-activation",
+        "cangjie-m171-evidence-convergence"
+      ],
+      "blob_sha": "bd80beebd188d8fe9da1db9f07fe16891c85f5c2"
+    },
+    {
+      "id": "cangjie-m171-cultural-activation",
+      "related_skills": [
+        "cangjie-m171-definition-reset",
+        "cangjie-m171-combination-lens",
+        "cangjie-m171-multi-channel-design",
+        "cangjie-m171-eight-criteria-gate"
+      ],
+      "blob_sha": "f95bb0352cc207b1160e9d3ae03bfc7455236003"
+    },
+    {
+      "id": "cangjie-m171-definition-reset",
+      "related_skills": [
+        "cangjie-m171-eight-criteria-gate",
+        "cangjie-m171-evidence-convergence",
+        "cangjie-m171-cultural-activation",
+        "cangjie-m171-self-critique-chapter"
+      ],
+      "blob_sha": "ff0a8c0cf2b9cdba140d42c56bef862000776d13"
+    },
+    {
+      "id": "cangjie-m171-eight-criteria-gate",
+      "related_skills": [
+        "cangjie-m171-evidence-convergence",
+        "cangjie-m171-definition-reset",
+        "cangjie-m171-combination-lens",
+        "cangjie-m171-self-critique-chapter"
+      ],
+      "blob_sha": "a6844ff119e4ffa726bba5ff207199f41ad86865"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
