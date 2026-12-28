@@ -44,3 +44,6 @@ source_chapters:
 - teacher-pedagogical-tact
 - formative-discipline-and-self-regulation
 - education-purpose-and-future-agency
+- cangjie-m125-freedom-based-discipline
+- cangjie-m143-rule-and-consequence-design
+- cangjie-m91-school-discipline-and-vigilance
