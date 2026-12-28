@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 5 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "Neuroscience findings require careful translation across levels of analysis; this Skill is a critical appraisal procedure, not a claim that brain data directly prescribe teaching."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-mind-brain-evidence-literacy
 description: Evaluate claims connecting mind, brain, cognition, and educational practice without neuromyths.
 source_chapters:
   - "Chapter 5, Mind and Brain, pp. 102–116"
-
+---
 # 心智—脑科学证据辨析
 ## R — Role
 审查关于脑、心智和学习的论断，判断证据能支持何种教育解释。
