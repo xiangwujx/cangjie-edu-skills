@@ -41,3 +41,6 @@ source_chapters:
 - aims-as-foresight
 - growth-and-habit-development
 - experience-and-thinking
+- bruner-learning-interest
+- cangjie-m137-many-sided-interest-design
+- cangjie-m123-autonomy-supportive-context-design
