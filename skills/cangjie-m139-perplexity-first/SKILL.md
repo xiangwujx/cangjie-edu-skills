@@ -3,7 +3,7 @@ name: cangjie-m139-perplexity-first
 description: |
   当你要设计一节课、一场培训、一次分享或一个学习单元，却发现内容平铺直叙、学生没有真正投入，或者你想让学习从真实问题而非定义清单开始时使用。语言信号：「怎么让学生真正投入」「一上来就讲定义没人听」「先给结论还是先给问题」「怎么设计一个好问题」。适用于课堂开场、培训设计、内容创作、个人自学选题；不适用于危机处置、纯流程交付和已有明确答案的执行任务。英文触发：perplexity first / problem-based start / curiosity as resource / good problem design.
 source_book: 《我们怎样思维》 约翰·杜威
-source_edition: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
+source_edition: "John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`."
 source_chapter: 第三章「思维训练中的天赋资源」；第四章「学校情境与思维的训练」；第五节五步①制造真实困惑；第八节困惑驱动法
 tags: [perplexity, curiosity, problem-design, lesson-opening, inquiry]
 related_skills: [cangjie-m139-reflective-thinking-lens, cangjie-m139-inquiry-loop, cangjie-m139-hypothesis-deduction]
