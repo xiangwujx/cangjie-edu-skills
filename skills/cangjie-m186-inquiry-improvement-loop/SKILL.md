@@ -56,7 +56,8 @@ related_skills: [cangjie-m186-knowledge-boundary-map, cangjie-m186-language-mean
 ### 与相邻 skill 的区分
 - 与 `cangjie-m186-knowledge-boundary-map` 的区别：知识边界图判定当前能确知到哪一步、标出已知与未知；本Skill在此基础上安排证据补充、个别事实比较、归纳推理和下一轮探究。
 - 与 `cangjie-m186-language-meaning-audit` 的区别：语言审计澄清词义；本 skill 将澄清后的观念投入证据和推理检验。
-- 与M139杜威探究闭环的区别：M139分析一个完整思维行为如何从困惑经由暗示、推理和检验而展开，重点是过程的流动性与回溯；本Skill依据洛克讨论观念清晰度、个别事实、推理有效性、概率和同意程度，重点是知识主张应获得何种证据支持。二者可组合，但不可互换。\n- 与M168理论—个案—结论的区别：M168组织研究报告中的理论、经验材料和解释结论；本Skill审查这些结论凭什么成立、证据强度如何、应表达多大确信。前者管论证结构，后者管认识论证据纪律。
+- 与M139杜威探究闭环的区别：M139分析一个完整思维行为如何从困惑经由暗示、推理和检验而展开，重点是过程的流动性与回溯；本Skill依据洛克讨论观念清晰度、个别事实、推理有效性、概率和同意程度，重点是知识主张应获得何种证据支持。二者可组合，但不可互换。
+- 与M168理论—个案—结论的区别：M168组织研究报告中的理论、经验材料和解释结论；本Skill审查这些结论凭什么成立、证据强度如何、应表达多大确信。前者管论证结构，后者管认识论证据纪律。
 
 ## E — 可执行步骤 (Execution)
 
@@ -103,7 +104,8 @@ related_skills: [cangjie-m186-knowledge-boundary-map, cangjie-m186-language-mean
 - composes-with: `cangjie-m186-idea-construction-map`
 
 - composes-with: `cangjie-m186-association-error-audit`
-- contrasts-with: `cangjie-m139-inquiry-loop`（知识论证与证据确信审查 vs 完整思维行为过程分析）\n- composes-with: `cangjie-m168-theory-case-conclusion`（研究论证结构与证据确信校准相互补充）
+- contrasts-with: `cangjie-m139-inquiry-loop`（知识论证与证据确信审查 vs 完整思维行为过程分析）
+- composes-with: `cangjie-m168-theory-case-conclusion`（研究论证结构与证据确信校准相互补充）
 ## 审计信息
 
 - **验收状态**：V1 1690年原著出版信息、四卷结构、各Skill的Book/Chapter定位及两种主要中文译本书目信息核对通过；个别案例的版本增补关系已标注。已核对Nidditch校勘本、2017年胡景钊校勘全译本馆藏记录及1959年关文运译本MARC信息。V2 未独立测试（教育理念审查、概念教学与研究设计迁移为纸面推演）；V3 未系统检验（先天结构、认知科学、现代语言哲学与科学知识边界未完成跨学科实证审查）。
