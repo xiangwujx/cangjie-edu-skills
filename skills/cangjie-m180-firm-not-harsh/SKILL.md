@@ -1,11 +1,12 @@
 ---
 name: cangjie-m180-firm-not-harsh
 description: |
-  当你要为孩子/下属设界限，发现要么强硬压制、要么软弱纵容，想找到"坚定不升级、和善不放弃"的姿态时使用。语言信号：「要么太凶要么太软」「守规矩但不想伤关系」「管不住又不想吼」「和善而坚定」。适用于规则执行、界限设定、团队纪律、亲子管教；不适用于需要立即安全处置或纯粹协商的场合。英文触发：firm but not harsh / kind and firm / firmness without harshness / boundaries without power.
+  当父母需要在儿童日常管教中执行已经明确的规则，却容易因情绪而吼叫、威吓或反复让步时使用。重点是德雷克斯原著中的“坚定而不强硬”原则：平静、一致地落实界限，并配合鼓励。若用户需要用“和善/坚定”双坐标矩阵诊断自身姿态或设计双句回应，优先使用 M129《正面管教》的应用版。英文触发：Dreikurs firm without harshness / consistent child boundaries / calm rule enforcement.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第7章关于坚定与和善、界限及亲子合作的讨论；第6章自然/逻辑结果为相关补充。将其整理为“坚定而非强硬”对照表是本Skill操作化。
 tags: [firmness, boundaries, discipline, respect, gentle]
+related_skills: [cangjie-m129-kind-and-firm-matrix]
 related_skills: [cangjie-m180-natural-logical-consequences, cangjie-m180-act-dont-talk, cangjie-m180-encouragement-refill]
 ---
 
@@ -51,25 +52,22 @@ related_skills: [cangjie-m180-natural-logical-consequences, cangjie-m180-act-don
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 发现自己在管教中"要么太凶、要么太软"。
-2. 想守规矩但不想伤害亲子/团队关系。
-3. 管不住又不想吼，想找中间姿态。
-4. 执行制度时被说"太强势"或"太好说话"。
-5. 想理解"和善而坚定"到底怎么做。
+1. 你已与孩子明确约定规则，但执行时容易发火、威吓或临时让步。
+2. 你想学习德雷克斯原著所强调的平静、一致和不靠权力压服的界限执行。
+3. 你需要复盘自己是否把坚定变成强硬，或把和善变成纵容。
 
 ### 语言信号（出现这些就应激活）
 
-- 「要么太凶要么太软 / 管不住又不想吼」
-- 「守规矩但不想伤关系 / 和善而坚定」
-- 「坚定 / 强硬 / 界限 / 一致执行」
-- 英文：firm but not harsh / kind and firm / firmness without harshness / boundaries without power
+- 「我一生气就提高音量 / 规则总是执行不一致」
+- 「怎样坚定但不强硬 / 不靠吼叫守住界限」
+- 「德雷克斯的坚定原则是什么」
+- 英文：Dreikurs firm without harshness / consistent child boundaries / calm rule enforcement
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m180-natural-logical-consequences` 的区别：后果工具设计"界限的内容"，本 skill 规定"执行界限的姿态"。
-- 与 `cangjie-m180-act-dont-talk` 的区别：本 skill 是姿态原则，行动胜语言是落实姿态的具体手段。
-
----
+- 与M129的和善而坚定双坐标矩阵不同：本Skill聚焦原著中的界限执行原则；M129提供姿态象限诊断与和善句/坚定句并行输出。若用户明确要矩阵或双句模板，优先调用M129。
+- 与 cangjie-m180-natural-logical-consequences 的区别：后果工具设计规则及后果内容，本Skill校准成人执行界限时的姿态。
+- 与 cangjie-m180-encouragement-refill 的区别：鼓励补水提供勇气和归属支持，本Skill确保规则执行不因情绪摇摆。
 
 ## E — 可执行步骤 (Execution)
 
