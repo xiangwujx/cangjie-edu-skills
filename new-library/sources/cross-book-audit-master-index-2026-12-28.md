@@ -66,16 +66,16 @@
 
 ### D. 教育技术、语言表达与审美活动
 
-21. [教育技术、教学媒介与数字公平](cross-book-overlap-audit-educational-technology-digital-equity-2026-12-28.md)
+22. [教育技术、教学媒介与数字公平](cross-book-overlap-audit-educational-technology-digital-equity-2026-12-28.md)
     - M58、M59、M95、M100、M104、M136。
-22. [语言发展、读写学习与多模态表达](cross-book-overlap-audit-language-literacy-symbols-2026-12-28.md)
+23. [语言发展、读写学习与多模态表达](cross-book-overlap-audit-language-literacy-symbols-2026-12-28.md)
     - M67、M82、M121、M125、M127、M132、M139、M144。
-23. [游戏、创造性表达与审美经验](cross-book-overlap-audit-play-creativity-aesthetic-education-2026-12-28.md)
+24. [游戏、创造性表达与审美经验](cross-book-overlap-audit-play-creativity-aesthetic-education-2026-12-28.md)
     - M81、M82、M104、M121、M124、M126、M127、M138、M140、M143。
 
 ### E. 数学与学科探究
 
-24. [数学学习中的直觉、形式化与生活问题](cross-book-overlap-audit-mathematics-intuition-formalization-2026-12-28.md)
+25. [数学学习中的直觉、形式化与生活问题](cross-book-overlap-audit-mathematics-intuition-formalization-2026-12-28.md)
     - M58、M111、M127、M140、M143。
 
 ## 三、已确认的版本重复处理
