@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 704,
+    "end": 710,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m157-proteus-choice",
+      "related_skills": [
+        "cangjie-m157-inversion-principle",
+        "cangjie-m157-powerful-ideas-audit",
+        "cangjie-m157-microworld-design",
+        "cangjie-m157-debugging-culture"
+      ],
+      "blob_sha": "38cc8bdb17b48f1ef6a68f8c097948442fcc3c64"
+    },
+    {
+      "id": "cangjie-m158-capacity-desire-ratio",
+      "related_skills": [
+        "cangjie-m158-negative-education",
+        "cangjie-m158-window-timing",
+        "cangjie-m158-pollution-source-diagnosis",
+        "cangjie-m158-premise-audit"
+      ],
+      "blob_sha": "7900dcc9665e20a902d4fb0bac9f17bbf1ac49a7"
+    },
+    {
+      "id": "cangjie-m158-consequence-feedback-loop",
+      "related_skills": [
+        "cangjie-m158-negative-education",
+        "cangjie-m158-window-timing",
+        "cangjie-m158-pollution-source-diagnosis",
+        "cangjie-m158-three-educations-audit"
+      ],
+      "blob_sha": "3dc250a2b7accbbf5230b064288c02746543412a"
+    },
+    {
+      "id": "cangjie-m158-negative-education",
+      "related_skills": [
+        "cangjie-m158-window-timing",
+        "cangjie-m158-consequence-feedback-loop",
+        "cangjie-m158-pollution-source-diagnosis",
+        "cangjie-m158-capacity-desire-ratio"
+      ],
+      "blob_sha": "4cd84864a572d263d7185f4474fd782e50eafc04"
+    },
+    {
+      "id": "cangjie-m158-pollution-source-diagnosis",
+      "related_skills": [
+        "cangjie-m158-three-educations-audit",
+        "cangjie-m158-premise-audit",
+        "cangjie-m158-negative-education",
+        "cangjie-m158-consequence-feedback-loop"
+      ],
+      "blob_sha": "0d202332cdc206970be9205737fc76c994fe341f"
+    },
+    {
+      "id": "cangjie-m158-premise-audit",
+      "related_skills": [
+        "cangjie-m158-pollution-source-diagnosis",
+        "cangjie-m158-three-educations-audit",
+        "cangjie-m158-capacity-desire-ratio",
+        "cangjie-m158-negative-education"
+      ],
+      "blob_sha": "8dcd954466384b6f48c87d440477b8353bc38668"
+    },
+    {
+      "id": "cangjie-m158-three-educations-audit",
+      "related_skills": [
+        "cangjie-m158-pollution-source-diagnosis",
+        "cangjie-m158-premise-audit",
+        "cangjie-m158-negative-education",
+        "cangjie-m158-consequence-feedback-loop"
+      ],
+      "blob_sha": "5ff3f94b600a9940f57a9697d51964578d690438"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
