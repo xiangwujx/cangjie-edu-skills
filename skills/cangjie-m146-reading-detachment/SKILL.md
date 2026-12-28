@@ -3,6 +3,7 @@ name: cangjie-m146-reading-detachment
 description: |
   当孩子/ member 经历分离后突然"变乖"、不哭不闹、对人冷淡，周围人却把它当成"适应良好"，而你想判断这是恢复还是防御时使用。参考抗议—绝望—疏离这一历史理论序列，审慎观察安静、退缩等变化；不凭单一行为判断真实状态。语言信号：「突然安静了」「怎么一下子懂事了」「不哭不闹是不是好了」「他是不是不在乎了」。适用于医院探视、寄养转学、入园入学、灾后与机构照护观察；不适用于给个体贴永久标签或诊断人格。英文触发：protest despair detachment / separation reaction / too good to be true / defensive detachment.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
+source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 卷二《分离：焦虑与愤怒》；第二节六句其四；第三节模型三·分离反应序列；表3-1；表6-2 J5；第五节最强处
 tags: [separation, protest-despair-detachment, observation, defensive, misreading]
 related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-four-questions, cangjie-m146-defensive-process-lens]
