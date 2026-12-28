@@ -6,7 +6,7 @@ source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰�
 source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
 source_chapter: 第一章至第四章「四个基本问题」；总纲与学术坐标；认知迁移体系（四问循环）（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [curriculum-design, four-questions, planning, tyler-rationale, systems-engineering]
-related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-experience-not-content, cangjie-m113-evaluation-as-contrast]
+related_skills: [cangjie-m113-objective-three-sources, cangjie-m113-experience-not-content, cangjie-m113-evaluation-as-contrast, cangjie-m58-structure-teaching-loop, cangjie-m59-problem-centered, cangjie-m116-alignment-chain, cangjie-m119-backward-design, cangjie-m150-performance-objective, cangjie-m163-assessment-loop]
 ---
 
 # 四问循环：课程开发的极简主干
