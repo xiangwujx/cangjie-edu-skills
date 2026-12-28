@@ -3,7 +3,8 @@ name: cangjie-m68-resistance-reading
 description: |
   当你面对学生/下属的"问题行为"（逃课、嘲讽、消极、不配合），想判断它究竟是政治性的能动表达、习惯性逃避还是自毁，而不是一律贴上"违纪/懒惰"标签时使用。语言信号：「这算反抗还是违纪」「他为什么就是不配合」「问题行为背后是什么意思」「别急着处罚先看动机」。适用于课堂行为分析、学生/员工行为诊断、组织异议解读；不适用于把一切违纪都美化成政治反抗，也不适用于纯粹安全事故处理。英文触发：resistance / student behavior / deviance vs resistance / agency / counter-school culture.
 source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3论点4；三.3概念表（resistance）；四.1模型M2；五.3表6 S3；表4观点采纳清单；《抵抗的教育理论》（引威利斯）
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
+source_chapter: 三.3论点4；三.3概念表（resistance）；四.1模型M2；五.3表6 S3；表4观点采纳清单；《抵抗的教育理论》（引威利斯）（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [resistance, behavior-diagnosis, agency, deviance, interpretation]
 related_skills: [cangjie-m68-hidden-curriculum-lens, cangjie-m68-transformative-intellectual, cangjie-m68-knowledge-politics-audit]
 ---
