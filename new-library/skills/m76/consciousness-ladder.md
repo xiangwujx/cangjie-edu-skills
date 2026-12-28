@@ -2,6 +2,8 @@
 id: freire1968-critical-consciousness-review
 name: 批判意识发展审查
 skill_type: reflection
+source_book: "Paulo Freire, Pedagogia do Oprimido (1968 Portuguese manuscript; later Portuguese edition used for bibliographic comparison)"
+source_chapters: "Chapters 1 and 3 (TOC-level thematic mapping; chapter text not read; no developmental ranking implied)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
