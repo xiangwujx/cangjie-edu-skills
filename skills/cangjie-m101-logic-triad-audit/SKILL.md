@@ -6,7 +6,7 @@ source_book: 《核心认知及其超越：物理知识与数量知识的获得�
 source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
 source_chapter:原著正式锚点：章节开篇p.33提出概念发展解释须说明初始表征资源、初始与成人表征的差异、使变化可能的学习机制。三要素是逻辑完整性要求，不自动证明理论经验上为真。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
 tags: [theory-audit, development, learning-mechanism, necessary-conditions, explanatory-framework]
-related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-dual-case-juxtaposition, cangjie-m101-domain-split-design]
+related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-domain-split-design]
 ---
 
 # 逻辑三段论审计：把"先天后天之争"改写成可核对的三件清单
