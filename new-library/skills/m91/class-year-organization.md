@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m134-school-wide-system-diagnosis, cangjie-m71-three-subsystems-lens, durkheim-comparative-education-institution-analysis]
 ---
 
 # 班级与学年教学组织
