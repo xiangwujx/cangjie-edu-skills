@@ -2,8 +2,9 @@
 name: cangjie-m185-calibration-check
 description: |
   当你怀疑"自评/感觉"与真实表现对不上，想检查自我判断准不准，或想用过程证据替代印象式总结时使用。语言信号：「我觉得学得不错但成绩差」「自评准不准」「怎么客观评估自己」「他说的靠谱吗」。适用于自我评估校准、反思环节设计、诊断自报失真、解读过度自信；不适用于已有充分客观指标的场合，也不把低校准直接当能力失败。英文触发：calibration / self-assessment accuracy / metacognitive monitoring / self-report bias.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: 第五节核心概念表「校准（calibration）」；第七节实操方法论「过程证据替代自报」；第五节消化三问；第六节温妮与贾米森—诺埃尔2002校准研究；第16—24章
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: 第18章“Assessing Self-Efficacy for Self-Regulated Learning”、第20章“Assessing Self-Regulated Learning Using Think-Aloud Methods”、第21章“Emergence of Self-Regulated Learning Microanalysis”；Winne & Jamieson-Noel 2002为外部研究。校准检查流程为本Skill工具。
 tags: [calibration, self-assessment, metacognition, self-report, process-evidence]
 related_skills: [cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecology-map, cangjie-m185-four-part-reading, cangjie-m185-handbook-five-steps]
 ---
@@ -35,8 +36,8 @@ related_skills: [cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecolo
 ### 案例 1：温妮—贾米森—诺埃尔校准控诉催生多模态转向（第六节／第三部）
 - **问题**：学生关于学习策略的自我报告与实际行为校准极差，自报量表可能测的是记忆偏差。
 - **方法论的使用**：手册以第三部多模态测量（第16—24章，尤其第20章出声思维、第21章微观分析）直接捕捉过程，回应校准控诉。
-- **结论**：前二十年效应量建立在砂土上；这是阵营内部的测量学控诉，而非外部批评。
-- **结果**：多模态转向成为"迟到但必要的承认"，过程测量自此有了方法论正当性。
+- **结论**：该研究提示自我报告与实际策略行为可能存在校准问题；它是对测量效度的具体质疑，不足以否定前期所有自我调节学习研究或其效应量。
+- **结果**：多模态测量为捕捉学习过程提供了方法依据；不把它描述为全领域统一转向或对自报研究的整体否定。
 
 ### 案例 2：任务后即时三问替代月末印象（第七节实操方法论／第五节消化三问）
 - **问题**：月末印象式总结容易失真，人们记不清真实的调节过程。
@@ -120,6 +121,13 @@ related_skills: [cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecolo
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第五节核心概念表、第七节过程证据替代自报、第五节消化三问、第六节温妮—贾米森—诺埃尔2002、第16—24章多处佐证）／V2 ✓（可外推到员工自评、用户反馈、复盘检查等书中未明说场景）／V3 ✓（"不一致本身就是最重要的数据""校准差≠无效调节"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
