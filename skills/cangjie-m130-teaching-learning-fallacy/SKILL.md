@@ -3,6 +3,7 @@ name: cangjie-m130-teaching-learning-fallacy
 description: |
   当你讲得很清楚学生却没学会、想用"我教了"为学习失败开脱，或管理者把"学习责任在学习者"变成教师免责条款时使用。语言信号：「我讲得很清楚了」「讲不等于学会」「学生不学怪谁」「都是学习者自己的责任」。适用于教学反思、制度设计审查、培训效果诊断、问责边界厘清；不适用于推卸教师/管理者责任，也不把"好教学≠好学习"当成放弃改进的借口。英文触发：telling is not teaching / good teaching not good learning / learning responsibility / facilitator not dispenser.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 7.1论点6「教学谬误必须纠正」；五.Q5「教学责任稀释检验」；7.3案例1「教学谬误的制度化风险」；7.4应用启示「防稀释条款」
 tags: [teaching-fallacy, responsibility, facilitation, telling-vs-teaching, accountability]
 related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-metacognitive-revision, cangjie-m130-cognitive-load-budget]
