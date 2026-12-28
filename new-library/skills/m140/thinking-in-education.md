@@ -43,3 +43,7 @@ source_chapters:
 - experience-and-thinking
 - method-as-subject-reorganisation
 - observation-and-information
+- cangjie-m139-activity-based-thinking
+- cangjie-m139-empirical-scientific-thinking
+- cangjie-m139-school-conditions-for-thinking
+- bruner-intuition-analysis
