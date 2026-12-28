@@ -41,3 +41,5 @@ source_chapters:
 - method-as-ethics
 - school-community-moral-formation
 - habit-judgment-responsiveness
+- cangjie-m137-character-formation-through-action
+- cangjie-m140-theory-of-morals-and-community
