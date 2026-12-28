@@ -3,8 +3,8 @@ name: cangjie-m104-evidence-chain-budget
 description: |
   当你要判断一个"学习有效/方案成功"的结论站不站得住，或发现数据很多却说不清到底证明了什么时使用。语言信号：「数据说明什么」「点击率高是不是就是学得好」「怎么证明真的有效」「研究结论可信吗」。适用于研究报告审计、评估设计、学习分析仪表盘审视、对"显著有效"结论做压力测试；不适用于只需描述性统计或数据尚未收集的早期。英文触发：evidence chain / inference budget / data is not evidence / competing explanations / learning analytics.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
-source_edition: 当前解析底本的具体版次、卷次编排及页码体系未完整记录；明确列出的原著章号、页码和作者线索按现有材料保留，模型、节次、论点和概念表编号属于解析文件内部锚点。
-source_chapter: 2.6「方法贡献：证据不是数据堆积，而是可追溯的论证」；4.1方法论立场；6.1论点7；4.6量化/学习分析/ENA；5.3推理引擎（其中2.1/2.2/2.3/2.4/2.5/2.6/3.1—3.6/4.1—4.8/5.1/5.3/6.1/6.2/9.3等为解析文件内部锚点；明确列出的原著章号、页码与作者线索另行保留）
+source_edition: Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman and Peter Reimann (eds.), *International Handbook of the Learning Sciences*, Routledge, 2018, 51 chapters, ISBN 978-1-138-67059-4 (hardback), 978-1-138-67056-3 (paperback), 978-1-315-61757-2 (eBook). This is a multi-author handbook, not a single-author monograph. Source coverage limit: publisher-authorized preview, full contents, editors' notes and chapter-author metadata checked; no continuous chapter text was obtained. Each chapter's claim must be attributed to its chapter author, not automatically to the four editors.
+source_chapter:跨章节综合：涉及Chapter 40 Assessment of and for Learning、Chapter 43 Mixed Methods Research、Chapter 47 Video Research Methods、Chapter 49 Learning Analytics、Chapter 50 Epistemic Network Analysis、Chapter 51 Statistical Methods。Evidence Chain/Inference Budget不是手册作者命名的统一模型，而是本库对研究证据与推断边界的综合工具。章节正文未取得。
 tags: [evidence-chain, inference, competing-explanations, assessment, research-audit]
 related_skills: [cangjie-m104-dialectical-reduction, cangjie-m104-design-based-research, cangjie-m104-air-epistemic-audit, cangjie-m104-four-gears-loop]
 ---
