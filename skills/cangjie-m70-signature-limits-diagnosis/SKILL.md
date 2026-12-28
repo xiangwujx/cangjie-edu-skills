@@ -3,7 +3,8 @@ name: cangjie-m70-signature-limits-diagnosis
 description: |
   当你想判断某个认知系统/能力是否真实存在，或想诊断学生为何在同一类任务上反复失败（是能力缺席还是不够努力）时使用。语言信号：「他是不是缺了某种能力」「总是在这类题上栽」「失败模式有规律」「怎么知道系统存在」。适用于学习困难诊断、能力测评设计、认知实验设计、产品用户能力画像；不适用于用一次失败就下结论或没有对照条件的粗略评估。英文触发：signature limits / task-specific failure / double dissociation / diagnose the missing system / failure as evidence.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（domain and task specificity 逐字核验）；3.1「标志性限制模型」；4.3五步流程第2步；6.2概念谱系「标志性限制」（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
+source_edition: Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1*, Oxford University Press, online publication 2022-08-18, print publication 2022-11-10, print ISBN 978-0-19-061824-7, online ISBN 978-0-19-061825-4, DOI 10.1093/oso/9780190618247.001.0001, 532 pages. Source coverage limit: official book record, full table of contents and selected chapter abstracts were checked; continuous 2022 book text was not read. Supplementary sources Spelke (2000) and Spelke & Kinzler (2007) were checked at bibliographic, abstract and selected-passage level, not as complete page-by-page full-text audits.
+source_chapter: 候选原著主题：第5章“Core Knowledge”及第10章“Beyond Core Knowledge”（仅据官方目录和摘要，正文未读）；直接补充概念来源为Spelke & Kinzler (2007)关于signature limits的论文。原字段中的3.1、4.3、6.2及摘要逐字核验标签均为解析文件内部锚点。
 tags: [signature-limits, domain-specificity, diagnosis, failure-analysis, assessment]
 related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-domain-specificity-check, cangjie-m70-evidence-weight-audit]
 ---
