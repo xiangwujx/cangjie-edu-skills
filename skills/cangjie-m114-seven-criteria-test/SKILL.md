@@ -6,7 +6,7 @@ source_book: 《价值与教学》 拉斯、哈明、西蒙
 source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
 source_chapter: §2.1 全书一句话；§3.3 七条核心论点；§4.1 模型一·七项判据（真价值检验）（解析文件内部锚点，非原著正式章节）
 tags: [values-clarification, seven-criteria, commitment, diagnosis, authenticity]
-related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-verifiable-action]
+related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-verifiable-action, cangjie-m124-complete-person-audit, cangjie-m126-three-capabilities-audit, cangjie-m142-two-ideas-distinction, cangjie-m79-care-education-four]
 ---
 
 # 七项判据：判断"口头态度"还是"真价值"
