@@ -6,7 +6,7 @@ source_book: *Artful Scribbles: The Significance of Children's Drawings* — How
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: *Artful Scribbles* (1980), “Introduction: Looking through Children's Drawings”及“Children's Drawings as Works of Art”；“双重免疫”是Skill诠释纪律，不是原著术语。
 tags: [meaning-suspension, double-immunity, description, anti-projection, interpretation-ethics]
-related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-four-stage-observation, cangjie-m174-scribble-observation-loop]
+related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-four-stage-observation, cangjie-m174-scribble-observation-loop, cangjie-m174-artful-activity-lens]
 ---
 
 # 双重免疫：删掉"杰作"与"垃圾"，改写形态描述
@@ -110,6 +110,7 @@ Gardner的《Artful Scribbles》以儿童绘画的意义为主题，讨论儿童
 - composes-with: `cangjie-m174-four-stage-observation`（形态描述依赖阶段观察）
 - part-of: `cangjie-m174-scribble-observation-loop`（观察法第三步）
 
+- contrasts-with: `cangjie-m174-artful-activity-lens`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1版本、目录与七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表儿童发展实证或心理诊断。
