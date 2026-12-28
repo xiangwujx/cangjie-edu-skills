@@ -3,6 +3,7 @@ name: cangjie-m127-self-esteem-guard
 description: |
   当你即将给出评价、打分、反馈、批评，担心它打击对方自信，或想让表扬真正激发自豪而非虚荣时使用。语言信号：「这分数会不会伤他」「怎么夸才有用」「一批评就垮了」「要不要公开点名」。适用于教师评分与评语、父母反馈、管理者绩效评价；不适用于需要客观事实核查的审计场景，也不把自尊守护等同于无原则夸奖。英文触发：self-esteem first / protect dignity / feedback that builds / golden rule of praise.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 2.2「理论革新·自尊优先的教育律」；4.2「自尊律（The Law of Self-esteem）」；7.1「论点四」；9.1「自尊温度计」；六「心灵教育九步闭环·第四步自尊守护」
 tags: [self-esteem, feedback, evaluation, motivation, dignity]
 related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-joy-calibration, cangjie-m127-five-education-lens]
