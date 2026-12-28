@@ -3,7 +3,8 @@ name: cangjie-m108-yushi-sunmo
 description: |
   当教学中出现"提前没防、错过时机、跳级硬灌、只靠单打独斗"的失败，你想诊断教之兴废与六废之戒时使用。语言信号：「现在讲是不是太早了」「错过这个点就难了」「学生跟不上是不是跳级了」「怎么让大家互相学」。适用于课程节奏设计、培训排期、教学诊断、团队带教；不适用于只问内容对错的审核场景。英文触发：timing and sequence / preventive teaching / teach at the right moment / peer observation / yushi sunmo.
 source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_chapter: 四兴段；经文3；第2节核心立论⑥；第3节F4四兴框架（豫时孙摩＋六废）；第8节模型3；第4节关键核心概念表
+source_edition: 当前解析底本所据《礼记·学记》的点校本、校勘本及具体版本未记录；经文编号与分段标签按现有解析材料保留，不将分析者分段误作原典正式章次。
+source_chapter: 四兴段；经文3；第2节核心立论⑥；第3节F4四兴框架（豫时孙摩＋六废）；第8节模型3；第4节关键核心概念表（其中节次、模型、论点、经文序号及流程编号为解析文件内部锚点；经文原句与传世篇章归属另行保留）
 tags: [timing, sequence, prevention, peer-learning, teaching-diagnosis]
 related_skills: [cangjie-m108-shanyu-three-rules, cangjie-m108-four-faults-remedy, cangjie-m108-teaching-learning-growth, cangjie-m108-zangxiuxiyou-rhythm]
 ---
