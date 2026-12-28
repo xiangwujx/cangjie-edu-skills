@@ -6,7 +6,7 @@ source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第26章“做自己的事”及第31章“倾听”。与Adlerian task separation作比较时，应注明这是理论关联，不声称Dreikurs在本书中首次操作化了课题分离。
 tags: [boundaries, task-separation, responsibility, non-involvement, autonomy]
-related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-translator, cangjie-m180-encouragement-refill]
+related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-translator, cangjie-m180-encouragement-refill, cangjie-m181-task-separation-home]
 ---
 
 # 儿童冲突中的责任边界：父母何时介入、何时退出
@@ -109,6 +109,7 @@ related_skills: [cangjie-m180-act-dont-talk, cangjie-m180-mistaken-goals-transla
 - composes-with: `cangjie-m180-act-dont-talk`（退出战场的近邻技术）
 - composes-with: `cangjie-m180-mistaken-goals-translator`（读目的 + 划边界）
 - composes-with: `cangjie-m180-encouragement-refill`（退出后仍给予鼓励与关注）
+- related-to: `cangjie-m181-task-separation-home`（区分儿童冲突中的成人介入，与父母对学习和成长任务的长期代管）
 
 ## 审计信息
 
