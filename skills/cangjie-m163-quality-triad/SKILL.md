@@ -71,7 +71,7 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m163-item-type-match` 的区别：题型 skill 选工具类型，本 skill 检验工具质量。
-- 与 `cangjie-m163-evaluation-formula` 的区别：公式 skill 提醒"信效度高≠评价好"，本 skill 提供质量检验本身。
+- 与 `cangjie-m163-evaluation-formula` 的区别：描述—判断框架提醒"测量质量高不等于评价决策正当"，本 skill 提供质量检验本身。
 
 ---
 
