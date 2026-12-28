@@ -3,6 +3,7 @@ name: cangjie-m130-gowin-vee-dissection
 description: |
   当两个学生结论相同却需要分辨谁真懂、谁只是背结论，或你想复盘一次决策/实验失败到底错在数据、方法还是立场时使用。语言信号：「结论一样怎么评」「他是不是背的」「复盘到底错在哪」「凭什么这么说」。适用于科学实验课、研究设计训练、决策复盘、知识生产过程审查；不适用于低龄学习者（认识论分层门槛高），也警惕填表式伪反思。英文触发：Gowin Vee / epistemological vee / knowing what vs how / knowledge production analysis.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 4.2「Gowin认识论Vee」；3.1案例2「Vee在科学实验课上的解剖功能」；9.4案例2「Vee在决策复盘的移植」；1.2核心立论
 tags: [gowin-vee, epistemology, knowledge-production, reflection, decision-review]
 related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-metacognitive-revision, cangjie-m130-understanding-as-structure]
