@@ -3,7 +3,8 @@ name: cangjie-m115-need-verify
 description: |
   当你或他人想学一样东西、理由却是"总有一天用得上"，或目标掺了虚假动机、注定半途而废时使用。语言信号：「总有一天用得上」「先学着以后再说」「报了班但没动力」「是需求还是喜欢」。适用于选学习方向、报班前决策、剔除假目标、 scrap 掉伪需求；不适用于证明"无用之学"价值或纯兴趣探索的场合。英文触发：need versus desire / false goal / latent need verify / intrinsic motivation / why learn this.
 source_book: 《学会学习》 斋藤孝
-source_chapter: 一.2核心立论·立论三；4.1 Part1需求论；4.2需求核验关键词；六.第四步需求核验；五.Q6需求批判；七.1论点三
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列一.2/二.2/三/四.1/4.1/4.2/六/七/八/九等结构与跨书案例线索按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 一.2核心立论·立论三；4.1 Part1需求论；4.2需求核验关键词；六.第四步需求核验；五.Q6需求批判；七.1论点三（其中节次、模型、论点、流程与Part编号为解析文件内部锚点；明确列出的跨书作者/篇名线索另行保留）
 tags: [need-verification, motivation, goal-filtering, false-goal, decision]
 related_skills: [cangjie-m115-naming-method, cangjie-m115-mismatch-attribution, cangjie-m115-trial-match-learning]
 ---
