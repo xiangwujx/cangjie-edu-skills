@@ -2,14 +2,14 @@
 name: cangjie-m162-participation-map
 description: |
   当你要带新人、设计学徒制或团队融入，想让学习者真正进入实践共同体、而不是只积累知识时使用。语言信号：「新人怎么带」「怎么让他真正融入团队」「什么时候让他上手」「学徒该怎么安排」。适用于师徒制、团队融入、组织学习、课程中的实践环节设计；不适用于共同体缺位且无法搭建的情境，也不用于只需要传递信息的纯讲授。英文触发：legitimate peripheral participation / LPP / community of practice / apprenticeship / onboarding.
-source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
-source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 原著锚点：第3章「Life after school」与第7章「Outdoors: a social anthropology of cognition in practice」关于活动参与与实践组织的讨论。合法边缘性参与（LPP）是Lave与Wenger 1991年后续理论，不是本书1988年的正式模型。
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
+source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
+source_chapter: 第3章“Life after School”（pp.49–75）与第7—8章（pp.145–190）关于活动参与、社会组织和实践结构的讨论。合法边缘性参与（LPP）是Lave与Wenger 1991年后续理论，不是本书1988年的正式模型。
 tags: [LPP, community-of-practice, apprenticeship, onboarding, identity]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognition, cangjie-m162-dual-scenario-training, cangjie-m162-transfer-cooling]
 ---
 
-# 参与图谱：学习是从边缘走向中心的参与变化
+# 参与图谱：观察学习者在实践中的位置、任务与责任变化
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 ## I — 方法论骨架 (Interpretation)
 
-本书强调认知与学习活动嵌入具体实践及其社会组织。将学习进一步描述为“从边缘到中心的参与轨迹”，属于Lave与Wenger 1991年 *Situated Learning* 中正式提出的合法边缘性参与框架，不能直接归为Lave 1988年本书的完整命题。
+本书强调认知与学习活动嵌入具体实践及其社会组织。将学习者的参与位置、任务范围和责任变化绘制成图谱，是本Skill的分析工具；若使用“从边缘到中心”的理论解释，须注明其系统理论来源是Lave与Wenger 1991年的 *Situated Learning*，不能直接归为Lave 1988年本书的完整命题。
 
 本Skill将实践参与视角用于观察新人如何获得提问、操作、协作和承担责任的机会；“参与图谱”是应用工具。LPP与“边缘—中心”轨迹需明确标注为1991年的后续理论发展。
 
@@ -45,7 +45,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 - **问题**：团队新人如何真正融入而非只参加培训？
 - **方法论的使用**：画参与图谱——第一周能提问、第一个月能上手、第一季度被信任，按边缘到中心安排真实任务。
 - **结论**：学习指标是参与方式变化，而非测验分数。
-- **结果**：形成可复用的新人融入设计（第一周/月/季度三节点）。
+- **结果**：形成一个待在具体组织中试用的参与观察表；第一周/月/季度三节点是本Skill构造的实施模板，不是原著经验结论。
 
 ---
 
@@ -122,8 +122,13 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-distributed-cognitio
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
-- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
-- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
+- **验收状态**：V1 原著书目信息、正式目录、章节标题与主要案例锚点核对通过；各Skill的迁移模型和个别案例仅部分核对。已核对Cambridge University Press 1988年版书目信息、232页、硬精装/平装ISBN及八章目录，并查阅出版社各章摘要。尚未完成全书逐页审计，也未取得可逐页复核的Y.md。V2 未独立测试（尚无跨场景任务表现、观察记录和复测数据）；V3 未系统检验（尚未完成不同文化、阶层、工具条件及反例场景测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*. Cambridge: Cambridge University Press, 1988, 232 pp. Hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268.
+- **译本情况**：已核对日文译本《日常生活の認知行動：ひとは日常生活でどう計算し、実践するか》，新曜社，1995，武藤隆、山下清美、中野茂、中村美代子等译。此次检索未在权威中文馆藏目录中确认该书的正式中文译本；不把相近主题的中文著作误当作本书译本。
+- **正式目录与页码**：Chapter 1 “Introduction: Psychology and Anthropology I”（pp.1–20）；Chapter 2 “Missionaries and Cannibals (Indoors)”（pp.21–48）；Chapter 3 “Life after School”（pp.49–75）；Chapter 4 “Psychology and Anthropology II”（pp.76–94）；Chapter 5 “Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；Chapter 6 “Out of Trees of Knowledge into Fields for Activity”（pp.124–144）；Chapter 7 “Through the Supermarket”（pp.145–169）；Chapter 8 “Outdoors: A Social Anthropology of Cognition in Practice”（pp.170–190）。
+- **理论归属规则**：Lave在第1章以“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的合法边缘性参与、Wenger 1998的实践共同体三维框架属于后续著作，不能倒置归入1988年本书。双场景训练、等价性检查、参与图谱、问题解构与迁移降温均为蒸馏者建构。
+- **案例归属规则**：本书的成人数学项目、超市购物、Weight Watchers饮食管理与金钱管理材料，须与Nunes、Schliemann与Carraher等后续街头数学研究以及本Skill构造的培训/测量示例区分。不能把后续研究成果倒置为Lave 1988年的原著发现。
+- **文本核验限制**：已核对书目、目录及出版社公开章节摘要；未完成全书逐页核验。凡涉及样本数量、具体计算成功率、跨情境表现差值或个体能力变化，必须定位原文页码后才能作为确证。
+- **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
