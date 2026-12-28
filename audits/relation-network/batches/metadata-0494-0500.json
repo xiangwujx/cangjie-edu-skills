@@ -1,0 +1,82 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 494,
+    "end": 500,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m128-circle-time",
+      "related_skills": [
+        "cangjie-m128-mirror-moment",
+        "cangjie-m128-space-guard",
+        "cangjie-m128-privilege-reframe"
+      ],
+      "blob_sha": "961a06071c1cdce2887a3635fc10365988112712"
+    },
+    {
+      "id": "cangjie-m128-educator-quality-law",
+      "related_skills": [
+        "cangjie-m128-mirror-moment",
+        "cangjie-m128-privilege-reframe",
+        "cangjie-m128-mutual-becoming-archive"
+      ],
+      "blob_sha": "41dee74b356da31611c250ed06f072fd237bb6b0"
+    },
+    {
+      "id": "cangjie-m128-mirror-moment",
+      "related_skills": [
+        "cangjie-m128-truth-mining",
+        "cangjie-m128-circle-time",
+        "cangjie-m128-space-guard"
+      ],
+      "blob_sha": "2af9374a3af53add79abe35861a60e9e5ffd906d"
+    },
+    {
+      "id": "cangjie-m128-mutual-becoming-archive",
+      "related_skills": [
+        "cangjie-m128-educator-quality-law",
+        "cangjie-m128-privilege-reframe",
+        "cangjie-m128-mirror-moment"
+      ],
+      "blob_sha": "ffe242c33e3ddbc917164046ed18dbc0060b2512"
+    },
+    {
+      "id": "cangjie-m128-privilege-reframe",
+      "related_skills": [
+        "cangjie-m128-educator-quality-law",
+        "cangjie-m128-circle-time",
+        "cangjie-m128-mutual-becoming-archive"
+      ],
+      "blob_sha": "013b6d7d3504308757bf98052d4809136860116b"
+    },
+    {
+      "id": "cangjie-m128-space-guard",
+      "related_skills": [
+        "cangjie-m128-mirror-moment",
+        "cangjie-m128-circle-time",
+        "cangjie-m128-truth-mining"
+      ],
+      "blob_sha": "8c79d28e21ccef218896c9f0287f00881ffc555e"
+    },
+    {
+      "id": "cangjie-m128-truth-mining",
+      "related_skills": [
+        "cangjie-m128-mirror-moment",
+        "cangjie-m128-space-guard",
+        "cangjie-m128-educator-quality-law"
+      ],
+      "blob_sha": "f8b5dd2fe0ca0bc0e11d84f38b40ff6781653ba1"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
