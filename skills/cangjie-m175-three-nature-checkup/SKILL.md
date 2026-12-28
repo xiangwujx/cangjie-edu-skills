@@ -2,7 +2,7 @@
 name: cangjie-m175-three-nature-checkup
 description: |
   当你设计完一堂课/一次讨论，想检查它是否"三维齐全"——既不冷冰冰地挑错，也不空想，也不忽略他人感受时使用。语言信号：「光讲道理没人情味」「只有批评没有建设」「讨论很热闹但不公平」「这算不算完整思考」。适用于课程/讨论设计复盘、研学任务设计、自我思维审计；不适用于只需单一维度（如纯逻辑校验）的场合。英文触发：critical creative caring thinking check / three dimensions of thinking / thinking audit.
-source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_book: 跨书扩展Skill，三性思维理论依据为Matthew Lipman, *Thinking in Education*（1991/2003）；课堂探究应用背景关联Lipman、Sharp与Oscanyan合著的*Philosophy in the Classroom*（1980年第二版）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
 source_chapter: 主要来源应为Lipman *Thinking in Education*（1991年初版；2003年第二版）中关于critical thinking、creative thinking与caring thinking的讨论；1980年《Philosophy in the Classroom》提供P4C背景，不作为三分法的直接来源。
 tags: [critical-thinking, creative-thinking, caring-thinking, audit, curriculum-design]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m175-p4c-nine-step-loop, cangjie-m175-community-of-inqu
 
 ## R — 原文 (Reading)
 
-> 「批判地、创造地、关怀地思考——这是思维教育的完整三角。」「只有批判没有关怀是冷漠的聪明，只有创造没有批判是危险的幻想。」【原文·短句】
+【理论来源与归属】
 
-— 据解析文本「4.2 全书核心概念精释·三性思维」与「7.2 核心短句」【原文·短句】，锚点：1.2立论四、2.3三性思维体检表、6第六步三性轮转
+批判性、创造性与关怀性思维的三维讨论，主要依据Lipman后续著作 *Thinking in Education*（1991/2003）。本Skill将其转化为课堂反思清单；“三性体检表”和“三性轮转”是本Skill的操作化，不作为1980年《教室里的哲学》的原文引语或作者正式命名程序。
 
 ---
 
@@ -25,7 +25,7 @@ Lipman后续著作提出并发展批判性、创造性与关怀性思维的讨�
 
 它对抗的是"单维思维"的错觉：只有批判没有关怀是冷漠的聪明，只有创造没有批判是危险的幻想，只有关怀没有批判是无力的善意。李普曼把它做成一张可操作的体检表（2.3）与讨论中的"三性轮转"程序（6 第六步）：批判一轮（理由成立吗）、创造一轮（还有别的可能吗）、关怀一轮（这对谁公平？谁被伤害了）。
 
-机制的要点在"轮转"与"平衡"：三个维度不是三门课，而是在同一探究任务中依次被调用；三性的平衡因学段而异——低段重关怀与创造，高段重批判，机械追求齐头并进反而败坏课程。
+机制的要点在"轮转"与"平衡"：三个维度不是三门课，而是在同一探究任务中依次被调用；三性如何配置须结合任务、年龄与情境判断；若无原著具体论据支持，不应把固定的学段配比写成Lipman普遍规定。
 
 这一框架可迁移到任何讨论、课程与自我思维审计：拿来问"这次思考，三维都到了吗"，缺的那一维就是下次的设计点。
 
@@ -33,17 +33,17 @@ Lipman后续著作提出并发展批判性、创造性与关怀性思维的讨�
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：《三只小猪》课的三性轮转（6 九步闭环案例）
+### 案例 1：《三只小猪》课的三性轮转（本Skill构造的应用示例）
 - **问题**：讨论若只停在"狼该不该被惩罚"的对错之争，思维单薄。
 - **方法论的使用**：批判轮检验"天性该不该负责"，创造轮设计"第四种结局"，关怀轮讨论"谁最可怜"。
 - **结论**：完整思维需要三维依次到场。
-- **结果**：同一故事被挖出理由、可能与共情三层，讨论深度显著提升。
+- **结果**：示范如何在同一议题中检查理由、生成可能并考虑他者处境；不声称该流程已实证提升讨论效果。
 
-### 案例 2：三性思维体检表（2.3 认知贡献）
+### 案例 2：三性思维体检表（本Skill操作化）
 - **问题**：教师难以判断一次讨论是否"真的完整"。
 - **方法论的使用**：用三问体检——这次讨论有批判吗？有创造吗？有关怀吗？
 - **结论**：缺一维即思维教育残缺。
-- **结果**：形成可供课堂讨论使用的反思清单；三性轮转是本Skill构造的操作步骤，不是1980年原著提出的固定流程。
+- **结果**：形成可供课堂讨论复盘的反思清单；清单与轮转步骤均为本Skill构造，不是Lipman原著中的固定程序。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -65,7 +65,8 @@ Lipman后续著作提出并发展批判性、创造性与关怀性思维的讨�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m175-p4c-nine-step-loop` 的区别：九步闭环是完整流程，本 skill 是其中第六步"三性轮转"的专用体检工具。
-- 与 `cangjie-m175-thinking-teachability` 的区别：思维可教律回答"能不能教"，本 skill 回答"教得全不全"。
+- 与 `cangjie-m175-thinking-teachability` 的区别：思维可教律回答"能不能教"，本Skill回答"教得全不全"。
+- 与 `cangjie-m176-three-dimension-model` 的区别：M176解释三维思维的理论关系，本Skill提供课堂复盘清单；理论模型与诊断工具相互衔接。
 
 
 
@@ -119,12 +120,13 @@ Lipman后续著作提出并发展批判性、创造性与关怀性思维的讨�
 
 ## 审计信息
 
-- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
-- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **验收状态**：已修正理论来源，将三性思维归入*Thinking in Education*（1991/2003），并将*Philosophy in the Classroom*限定为课堂探究背景来源。三性体检表与轮转程序属于Skill操作化；V2课堂情境测试与V3实证检验尚未完成。
+- **理论底本**：Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003。批判性、创造性与关怀性思维的三维关系以此书为主要依据。
+- **课堂背景来源**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
 - **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
 - **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
 - **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
-- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **理论归属规则**：三性思维理论主要关联Lipman的*Thinking in Education*（1991/2003）；探究共同体、儿童哲学课程、教育小说与教师促进探究等为*Philosophy in the Classroom*的重要主题。回应链句式、九步闭环、三只小猪课堂流程和三性体检表均为蒸馏者建构，不得混写成作者原著程序。
 - **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
 - **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
 - **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
