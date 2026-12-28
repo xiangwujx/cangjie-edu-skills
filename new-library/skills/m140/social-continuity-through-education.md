@@ -1,15 +1,17 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The social-continuity model is Dewey's philosophical account, not a neutral description of every society's values."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-social-continuity-through-education
 description: Analyse education as the intergenerational renewal of shared social experience.
 source_chapters:
   - "Chapter I, Education as a Necessity of Life, pp. 1–11"
-
+---
 # 教育与社会生活延续
 ## R — Role
 分析教育如何使社会经验跨代传递、更新和重组。
