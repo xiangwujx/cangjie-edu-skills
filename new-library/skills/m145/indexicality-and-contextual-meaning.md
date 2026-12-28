@@ -1,16 +1,18 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The article presents indexicality as a theoretical account and acknowledges that the account is deliberately speculative and incomplete."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-indexicality-and-contextual-meaning
 description: Identify contextual cues that are essential for interpreting concepts, language, and reasoning.
 source_sections:
   - "Situated Knowledge and Learning"
   - "Structuring Activity"
-
+---
 # 索引性与情境意义
 ## R — Role
 识别语言、概念和推理依赖哪些未被显性表达的情境线索。
