@@ -3,8 +3,8 @@ name: cangjie-m111-motor-skill-practice
 description: |
   当你把"看懂了"当成"学会了"，或学技能时急于求成、容不得自己处于笨拙期，想改用"做出来"作为掌握标准时使用。语言信号：「我看懂了但做不出来」「怎么还是不熟练」「一上手就笨手笨脚」。适用于学数学、学编程、学乐器/运动等技能、设计练习与反馈；不适用于纯理论理解且无需操作的场合，也不能推出"人人同速"。英文触发：motor skill / knowing how vs knowing that / learning by doing / deliberate practice / awkward phase.
 source_book: 《数学觉醒》 戴维·贝西
-source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 四.1 M3运动技能习得模型；二.1实践/可塑性主张；三.2费曼论点F6；六.1底层框架F4；六.2第11章球和球拍、第14章一门武术（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
+source_edition: David Bessis, *Mathematica : une aventure au cœur de nous-mêmes*, Éditions du Seuil, Paris, 2022-01, 361 pages (some catalogues record 368), print ISBN 978-2-02-149397-9, eBook ISBN 978-2-02-149398-6. French original is the target edition. English translation: *Mathematica: A Secret World of Intuition and Curiosity*, Yale University Press, 2024, translated by Kevin Frey, 330 pages; auxiliary only. Source coverage: French National Library and publisher records, complete 20-chapter contents, official French description, and APMEP professional review (2023) with specific quotations/paraphrases from Chapters 9, 11, 12 and 13; no continuous French chapter text or full-book searchable scan was obtained. All old internal section/model numbers are not original chapter references.
+source_chapter:候选原著章节：Chapters 2 “Le bon côté de la cuillère”、5 “Les gestes invisibles”、8 “La théorie du toucher”、11 “La balle et la batte”、14 “Un art martial”；专业书评以勺子、系鞋带、行走等身体学习经验作转述。未取得这些章节连续法语正文，Fosbury跳高、Ben Underwood回声定位等旧案例未核验，删除作者案例归属。旧解析文件M3、F编号和第11/14章锚点需以原著章名为准。
 tags: [motor-skill, learning-by-doing, practice, plasticity, mastery]
 related_skills: [cangjie-m111-fear-diagnosis, cangjie-m111-system3-loop, cangjie-m111-official-secret-lens]
 ---
