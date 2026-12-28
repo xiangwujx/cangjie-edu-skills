@@ -41,3 +41,5 @@ source_chapters:
 - authority-and-tutor-relationship
 - manners-and-civility-through-example
 - autonomy-and-independent-judgment
+- cangjie-m139-reflective-thinking-definition
+- cangjie-m140-theory-of-knowledge-and-experience
