@@ -90,7 +90,7 @@
 | M136 `learning-environment-alignment`（1999年初版） | M95 `four-perspective-learning-environment-design`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 | M136 `evidence-informed-teaching`（1999年初版） | M95 `effective-teaching-pedagogical-content-knowledge`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 
-M136共10项章节锚定Skill中，当前登记为6项来源受限候选、4项被替代的版本来源记录（第3、6、7、8章）。M136 README、验收记录和SKILL-INDEX已同步修订。
+M136共10项章节锚定Skill中，当前登记为5项来源受限候选、5项被替代的版本来源记录（第2、3、6、7、8章）。M136 README、验收记录和SKILL-INDEX已同步修订。
 
 ## 四、跨书审计判定原则
 
