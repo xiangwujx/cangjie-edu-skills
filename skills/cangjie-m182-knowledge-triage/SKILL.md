@@ -3,7 +3,7 @@ name: cangjie-m182-knowledge-triage
 description: |
   当你不确定某段知识该直接讲授还是该让学生自己经历、想判断"讲清楚"还是"做一遍"哪个对，或发现学生背了很多却用不出来时使用。语言信号：「这个要讲还是要他们自己试」「背了那么多怎么不会用」「这是公式还是概念」「直接给结论行不行」。适用于备课分流、培训内容设计、判断套装传递与经验重建的比例；不适用于基础符号与事实必须直接传递的场合或师资时间成本不足的规模化场景。英文触发：knowledge triage / packaged versus experiential knowledge / teach or let them discover / shelf versus dinner table.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于“套装知识”与“经验知识”的辨析，以及社区大学课程组织的讨论。知识分诊器为本Skill建构。
 tags: [knowledge-triage, packaged-knowledge, experiential-knowledge, curriculum-design, teaching]
 related_skills: [cangjie-m182-two-tasks-audit, cangjie-m182-experience-ladder-triangle, cangjie-m182-subject-experience-thinking]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m182-two-tasks-audit, cangjie-m182-experience-ladder-tr
 
 ## R — 原文 (Reading)
 
-> 「套装知识是货架，经验知识是饭桌——货架不能当饭吃。」【原文·短句】「知识不是接收的成品，而是'人的创造经验'——在观察、动手、犯错、修正中，世界在主体身上留下痕迹。」【原文】
+> 「套装知识是货架，经验知识是饭桌——货架不能当饭吃。」【目录标题；逐字页码待核】「知识不是接收的成品，而是'人的创造经验'——在观察、动手、犯错、修正中，世界在主体身上留下痕迹。」【转述·概括；未逐字核验】
 
-— 据解析文本「7.2 核心短句」与「4.2 经验知识」【原文】，锚点：2.2制度分析、2.3知识分诊器、4.1篇三之一、6第三步·分诊定性、7.1论点三/四
+— 据解析文本「7.2 核心短句」与「4.2 经验知识」【转述·概括；未逐字核验】，锚点：2.2制度分析、2.3知识分诊器、4.1篇三之一、6第三步·分诊定性、7.1论点三/四
 
 ---
 
