@@ -23402,10 +23402,10 @@
     },
     {
       "path": "skills/cangjie-m61-cognitive-apprenticeship/SKILL.md",
-      "sha": "240616c890cfbf4c240d8dbef35e58bd94d9e56b",
+      "sha": "e660d55c8eec9c5e38f2e002b29c4398b95f4c0b",
       "parsed": {
         "path": "skills/cangjie-m61-cognitive-apprenticeship/SKILL.md",
-        "sha": "240616c890cfbf4c240d8dbef35e58bd94d9e56b",
+        "sha": "e660d55c8eec9c5e38f2e002b29c4398b95f4c0b",
         "name": "cangjie-m61-cognitive-apprenticeship",
         "description": "当你要把专家头脑里\"看不见\"的判断过程教给别人，或发现学员只会照步骤模仿、遇到新情况就不会时使用。语言信号：「专家怎么想的教不出来」「只会照做不会判断」「怎么把经验传下去」「隐性知识怎么显形」。适用于师徒带教、专业训练、写作/研究/诊断教学、复盘专家决策；不适用于纯操作动作模仿或标准化流程执行。英文触发：cognitive apprenticeship / expert modeling / making thinking visible / decision annotations.",
         "related_skills": [
@@ -23506,10 +23506,10 @@
     },
     {
       "path": "skills/cangjie-m61-five-variables-lens/SKILL.md",
-      "sha": "11e4adc7143c0c49c401f5e563b009ddbc4ef776",
+      "sha": "2a33f11c3bbfb174f6baf110d515ca274cf3efe2",
       "parsed": {
         "path": "skills/cangjie-m61-five-variables-lens/SKILL.md",
-        "sha": "11e4adc7143c0c49c401f5e563b009ddbc4ef776",
+        "sha": "2a33f11c3bbfb174f6baf110d515ca274cf3efe2",
         "name": "cangjie-m61-five-variables-lens",
         "description": "当你拿到一份旧教案、一次培训或一个自學计划，想判断它是否真的按学习科学设计、而不是只换了媒介或堆了活动时使用。语言信号：「这份教案怎么改」「为什么课上得很热闹却没学会」「线上化以后效果反而差了」「学习设计从哪几个变量下手」。适用于备课改造、培训设计、教育产品评审、自学规划；不适用于只需照本宣科的一次性讲解或纯 administrative 流程。英文触发：learning design variables / five-variable model / deeper learning audit / redesign a lesson.",
         "related_skills": [
@@ -23551,10 +23551,10 @@
     },
     {
       "path": "skills/cangjie-m61-knowledge-building-version/SKILL.md",
-      "sha": "f06da71f4ed1a8b5b78bb6d8f2141c3e311d7229",
+      "sha": "925ad3595fcd239aad604f56fc8fd249abc7d74f",
       "parsed": {
         "path": "skills/cangjie-m61-knowledge-building-version/SKILL.md",
-        "sha": "f06da71f4ed1a8b5b78bb6d8f2141c3e311d7229",
+        "sha": "925ad3595fcd239aad604f56fc8fd249abc7d74f",
         "name": "cangjie-m61-knowledge-building-version",
         "description": "当你的小组只是分工拼盘、讨论只停留在\"每人发一帖\"，或你想让团队的公共知识真正被改进时使用。语言信号：「分组了但没合作」「讨论很热闹没结论」「怎么让想法越来越好」「 wiki/文档怎么真正迭代」。适用于协作学习、知识管理、团队研讨、在线讨论设计、CSCL 平台运营；不适用于只需分工执行的任务或一次性头脑风暴。英文触发：knowledge building / idea improvement / CSCL / collaborative knowledge construction.",
         "related_skills": [
@@ -23584,10 +23584,10 @@
     },
     {
       "path": "skills/cangjie-m61-metacognition-calibration/SKILL.md",
-      "sha": "aedbce99a5c6378e59bc010d86383b242c8c342d",
+      "sha": "caf60125340f541d9807b20e33aa50fcef948441",
       "parsed": {
         "path": "skills/cangjie-m61-metacognition-calibration/SKILL.md",
-        "sha": "aedbce99a5c6378e59bc010d86383b242c8c342d",
+        "sha": "caf60125340f541d9807b20e33aa50fcef948441",
         "name": "cangjie-m61-metacognition-calibration",
         "description": "当学习者说\"我觉得懂了\"却考不出来，或你想让反思从写日志变成真正改变下一步策略时使用。语言信号：「我觉得我懂了」「为什么一看就会一做就错」「反思日志写了没用」「怎么让他自己发现薄弱点」。适用于自调节学习、考试复习、培训后复盘、元认知训练；不适用于只需外部评分的一次性测验或纯体力操作训练。英文触发：metacognition / calibration / self-regulated learning / confidence-performance gap.",
         "related_skills": [
@@ -23617,10 +23617,10 @@
     },
     {
       "path": "skills/cangjie-m61-scaffolding-fading/SKILL.md",
-      "sha": "57f6ba5e6014608d46b942b29130fc88db3b3cce",
+      "sha": "6b46d83eb13f0e5341c58c7fd3b929771a10df5f",
       "parsed": {
         "path": "skills/cangjie-m61-scaffolding-fading/SKILL.md",
-        "sha": "57f6ba5e6014608d46b942b29130fc88db3b3cce",
+        "sha": "6b46d83eb13f0e5341c58c7fd3b929771a10df5f",
         "name": "cangjie-m61-scaffolding-fading",
         "description": "当你要为项目学习或探究任务设计具体支架，既让学习者进入复杂真实任务，又保留其关键认知工作，并预设逐项撤架条件时使用。若问题是跨教学方法如何分配认知责任、区分生产性与杂务性困难，使用 M104；若问题是支架是否应随新手/熟手水平变化，使用 M138。英文触发：project-based learning scaffolds / preserve learner cognitive work / scaffold complex inquiry.",
         "related_skills": [
@@ -23659,10 +23659,10 @@
     },
     {
       "path": "skills/cangjie-m62-attunement/SKILL.md",
-      "sha": "a29a7ebcf167f95e6d4227412ce8b9072bfcb0cf",
+      "sha": "4f021259f2b1aa3327a56490dd2e3448d3fdbea3",
       "parsed": {
         "path": "skills/cangjie-m62-attunement/SKILL.md",
-        "sha": "a29a7ebcf167f95e6d4227412ce8b9072bfcb0cf",
+        "sha": "4f021259f2b1aa3327a56490dd2e3448d3fdbea3",
         "name": "cangjie-m62-attunement",
         "description": "当你要回应一个人的情绪，却只会说\"别难过\"\"这有什么好哭的\"，或想把\"共情\"从口号变成可观察、可训练的动作时使用。语言信号：「怎么安慰才对」「我回应的是内容还是劲头」「调谐和模仿有什么不同」「说不到一块去」。适用于亲子照护、伴侣与职场沟通、咨询关系建立、服务沟通；不适用于需要问题解决而非情绪回应的场合，也不等于无原则同步。英文触发：attunement / vitality affect / match the intensity timing shape / not imitation.",
         "related_skills": [
@@ -23697,10 +23697,10 @@
     },
     {
       "path": "skills/cangjie-m62-core-self-four-pillars/SKILL.md",
-      "sha": "8e57e6da6b6a794377dab5477be06015e672c97f",
+      "sha": "fec4d48fefebae2fa747bd3f3feb5b0e2cf73e19",
       "parsed": {
         "path": "skills/cangjie-m62-core-self-four-pillars/SKILL.md",
-        "sha": "8e57e6da6b6a794377dab5477be06015e672c97f",
+        "sha": "fec4d48fefebae2fa747bd3f3feb5b0e2cf73e19",
         "name": "cangjie-m62-core-self-four-pillars",
         "description": "当一个人（孩子或成人）显得\"散了\"\"失控\"\"没有自己\"，你想知道具体是哪一块在动摇、该先补哪里时使用。语言信号：「他好像没有主见」「怎么都捏不拢」「是哪出了问题」「从哪里补起」。适用于婴幼儿心理健康观察、教育个案分析、咨询中的自我功能评估、自我照护；不适用于医学诊断或需要标准化量表的场景。英文触发：core self / four pillars / agency coherence affectivity history / which pillar is wobbly.",
         "related_skills": [
@@ -23734,10 +23734,10 @@
     },
     {
       "path": "skills/cangjie-m62-four-selves-map/SKILL.md",
-      "sha": "bbb9c2424109fa1545642bad82d8ba691da537c8",
+      "sha": "8875a4856e48f2e2e5285bb7ac7354c763de7484",
       "parsed": {
         "path": "skills/cangjie-m62-four-selves-map/SKILL.md",
-        "sha": "bbb9c2424109fa1545642bad82d8ba691da537c8",
+        "sha": "8875a4856e48f2e2e5285bb7ac7354c763de7484",
         "name": "cangjie-m62-four-selves-map",
         "description": "当你面对一个孩子、学生或成人，不知道该用\"讲道理\"\"给身体接触\"还是\"共情\"去回应，或想避免按月龄给孩子打分时使用。语言信号：「他到底处在哪个阶段」「按月龄是不是落后了」「我该用什么方式对他」「四层怎么区分」。适用于婴幼儿照护、教育诊断、咨询中的自我状态辨识、成人反刍；不适用于需要具体养育操作步骤或医学发育评估的场景。英文触发：four selves / layers not stages / emergent core subjective verbal self / where is the child.",
         "related_skills": [
@@ -23779,10 +23779,10 @@
     },
     {
       "path": "skills/cangjie-m62-language-split/SKILL.md",
-      "sha": "3fd597357e856443d899c5685e1a33b5dea8b894",
+      "sha": "d673be2798fe8fed70e997fce08a8ba7aae68b5a",
       "parsed": {
         "path": "skills/cangjie-m62-language-split/SKILL.md",
-        "sha": "3fd597357e856443d899c5685e1a33b5dea8b894",
+        "sha": "d673be2798fe8fed70e997fce08a8ba7aae68b5a",
         "name": "cangjie-m62-language-split",
         "description": "当一个人说\"我知道，但我说不出来\"，或你面对创痛、难以启齿的经验，想给\"不可说的部分\"一个形状而不是逼他说时使用。语言信号：「说不出来」「讲不清楚」「说出来就好了吗」「怎么面对说不出口的事」。适用于家庭叙事、创痛陪伴、咨询与助人、跨文化沟通；不适用于只需明确文字说明的场合，也不等于\"延迟语言输入\"。英文触发：language splits experience / unspeakable / words and ineffable / true self false self.",
         "related_skills": [
@@ -23812,10 +23812,10 @@
     },
     {
       "path": "skills/cangjie-m62-micro-analysis/SKILL.md",
-      "sha": "5cba0811080df3ae884c9a01615245556c8f24f0",
+      "sha": "777ccb7fd877e4f62bbf4c95a7432a56685135f6",
       "parsed": {
         "path": "skills/cangjie-m62-micro-analysis/SKILL.md",
-        "sha": "5cba0811080df3ae884c9a01615245556c8f24f0",
+        "sha": "777ccb7fd877e4f62bbf4c95a7432a56685135f6",
         "name": "cangjie-m62-micro-analysis",
         "description": "当你想把一次互动从\"感觉还不错\"变成可观察、可复盘的证据，或想判断\"调谐到底有没有发生\"时使用。语言信号：「这段互动到底发生了什么」「怎么观察而不是评价」「录像怎么拆」「三指标怎么记」。适用于母婴互动观察、课堂话语分析、咨询过程复盘、团队沟通改进；不适用于需要量化因果实验或跨文化大规模调查的场景。英文触发：microanalysis / frame-by-frame interaction / microgenetic observation /拆互动.",
         "related_skills": [
@@ -23878,10 +23878,10 @@
     },
     {
       "path": "skills/cangjie-m62-rig-interaction-format/SKILL.md",
-      "sha": "b2547920e32ce122cfda2d20528d401b1a1a16eb",
+      "sha": "193cb15b93db5da49bb73dffa44aa986db5d807a",
       "parsed": {
         "path": "skills/cangjie-m62-rig-interaction-format/SKILL.md",
-        "sha": "b2547920e32ce122cfda2d20528d401b1a1a16eb",
+        "sha": "193cb15b93db5da49bb73dffa44aa986db5d807a",
         "name": "cangjie-m62-rig-interaction-format",
         "description": "当一个人对同类情境总有一套稳定预期（如\"一哭就有人来\"\"没人会帮我\"），或你想让托育/团队的过渡与规则变得可预测、焦虑下降时使用。语言信号：「他怎么总用同一种方式预期」「为什么换了人就闹」「怎么让过渡更顺」「稳定格式怎么建」。适用于托育过渡设计、关系预期诊断、机构与团队规则设计、依恋模式理解；不适用于只追求活动丰富或一次性安排的场景。英文触发：RIG / generalized interaction / interaction format / predictable expectation.",
         "related_skills": [
@@ -33042,5 +33042,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs refreshed after the M58-M60 method-logic repair batch; generated_from_tree remains the original graph-construction base tree."
+  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M62 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
 }
