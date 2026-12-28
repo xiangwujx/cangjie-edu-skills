@@ -3,7 +3,7 @@ name: cangjie-m67-five-task-scale
 description: |
   当你要评估一项发展中的能力，单道题误判率高、无法排序、无法前后测追踪，需要一套按难度排列的任务序列时使用。语言信号：「怎么测准」「一道题不准」「能不能排出水平」「前后测怎么对比」「量尺」。适用于儿童社会认知评估、 Intervention 前后测、能力分级量尺、跨个体发展曲线；不适用于一次性趣味测试或没有难度梯度的任务集合。英文触发：theory of mind scale / five-task battery / developmental assessment / item response / longitudinal tracking.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 2.2核心立论第4条；6.2核心概念谱系（五任务量表）；3.3实操其二；5.1四个底层框架；6.3原文金句第2条
+source_chapter: 2.2核心立论第4条；6.2核心概念谱系（五任务量表）；3.3实操其二；5.1四个底层框架；6.3原文金句第2条（解析文件内部锚点，非原著正式章节）
 tags: [assessment, scale, measurement, item-response, longitudinal]
 related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, cangjie-m67-concept-vs-performance]
 ---
