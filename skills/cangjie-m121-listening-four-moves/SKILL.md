@@ -4,7 +4,7 @@ description: |
   当你在瑞吉欧教育情境中需要倾听儿童的“一百种语言”，从言语、动作、绘画、建构、游戏和情绪表达中理解儿童正在形成的意义，并通过记录与回应推进探究时使用。重点是儿童多模态表达、教师悬置预设和文档记录，不是面向所有成人对话的通用倾听技巧。英文触发：Reggio Emilia hundred languages / listening pedagogy / multimodal expression / pedagogical documentation.
 
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
-source_edition: *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger, 2011, ISBN 9780313359811；中文译本版次未记录。
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 原著第12章与第13章为当前引用章节；“第五节五步流程”“第八节倾听即方法”为解析文件内部锚点，不是原著章节标题。
 tags: [listening, observation, decoding, response, dialogue, pedagogy]
 related_skills: [cangjie-m121-child-image-first, cangjie-m121-documentation-trace, cangjie-m121-emergent-project, cangjie-m121-hundred-languages-lens, cangjie-m72-listening-base, cangjie-m159-nine-step-listening-loop]
