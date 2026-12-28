@@ -3,6 +3,7 @@ name: cangjie-m127-living-knowledge
 description: |
   当学生问"学这个有什么用"、知识停留在纸上不会用，或你想把抽象概念接到真实生活时使用。语言信号：「学这个有什么用」「只会做题不会用」「死知识」「分苹果量菜地」。适用于数学/科学教学、职业培训、项目式学习、成人技能迁移；不适用于纯抽象理论推导或高阶形式训练的必经阶段，也不把生活化当放弃系统训练。英文触发：living knowledge / knowledge from life / real-life problems / learn when needed.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 2.2「理论革新·活的习题集」；4.2「活的习题集（Living Problem Book）」；6「心灵教育九步闭环·第七步活的知识」；6「九步闭环实操·为奶奶菜园算播种量」
 tags: [knowledge, real-life, problem-based, mathematics, transfer]
 related_skills: [cangjie-m127-word-source-journey, cangjie-m127-five-education-lens, cangjie-m127-joy-calibration]
