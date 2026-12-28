@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
----
+claim_status: [original_explicit, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-curriculum-as-social-interpretation
 description: Select and organise school subjects as ways of understanding social life and the relations among people, nature, and institutions.
 source_chapters:
   - "Chapter IV, The Social Nature of the Course of Study"
-
+---
 # 课程作为社会生活解释
 ## R — Role
 审查学科内容是否帮助学生理解社会生活、共同关系和公共问题。
