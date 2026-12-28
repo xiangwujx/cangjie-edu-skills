@@ -3,7 +3,8 @@ name: cangjie-m71-tech-amplifier-law
 description: |
   当你要给课堂/组织引入新技术（平板、AI、平台、ICT），纠结"技术能不能提升效果"，或发现上了设备反而更糟时使用。语言信号：「电脑能提升学力吗」「上了设备反而更差」「要不要引入AI/新技术」「技术该怎么用」。适用于教育技术选型、数字化改革、AI工具引入、技术评估；不适用于纯粹工具操作教学或与文化/关系无关的效率工具采购。英文触发：technology amplifies culture / ICT in education / GIGA school / tech before culture / tool adoption.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「ICT与学习革命」；2.2理论革新（正面回答"电脑可以提升学力吗"）；七.1论点五；七.2核心短句；九.1「技术放大器定律」；五.Q5（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。该Skill的技术—学习文化耦合审查是本库跨书综合；“技术放大器定律”不得作为已核实的作者原文定律。
 tags: [technology, ICT, culture-first, GIGA, adoption-sequence]
 related_skills: [cangjie-m71-three-principles-lens, cangjie-m71-gradual-reform-path, cangjie-m71-three-subsystems-lens, cangjie-m71-vision-leadership]
 ---
