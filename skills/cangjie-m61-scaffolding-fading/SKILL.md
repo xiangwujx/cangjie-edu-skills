@@ -1,11 +1,11 @@
 ---
 name: cangjie-m61-scaffolding-fading
 description: |
-  当你要设计一个超出学习者当前独立能力的复杂任务，却担心"教太多变成代做、教太少变成无效搜索"时使用。语言信号：「要不要给模板」「指导多少才合适」「学生做出来了但没学会」「怎么逐步放手」。适用于项目学习、探究任务、培训带教、支架式写作；不适用于简单机械练习或已有明确步骤的操作流程。英文触发：scaffolding / fade the scaffold / guided inquiry / productive support.
+  当你要为项目学习或探究任务设计具体支架，既让学习者进入复杂真实任务，又保留其关键认知工作，并预设逐项撤架条件时使用。若问题是跨教学方法如何分配认知责任、区分生产性与杂务性困难，使用 M104；若问题是支架是否应随新手/熟手水平变化，使用 M138。英文触发：project-based learning scaffolds / preserve learner cognitive work / scaffold complex inquiry.
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
 source_chapter: 2.5「总纲二：主动建构必须有指导，脚手架不是降低思考」；3.3「对读二：脚手架×项目学习——不是少教，而是精确支持」；第3章 Scaffolding（pp.53–71）
 tags: [scaffolding, fading, project-based-learning, guidance, cognitive-work]
-related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-cognitive-apprenticeship, cangjie-m61-design-research-loop]
+related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-cognitive-apprenticeship, cangjie-m61-design-research-loop, cangjie-m104-scaffolding-fading, cangjie-m138-scaffolding-fading]
 ---
 
 # 脚手架精确支持与撤架：指导量与思考量不是简单反比
@@ -51,25 +51,21 @@ related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loo
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 要设计一个明显超出学生当前水平的项目或探究任务。
-2. 犹豫"要不要给模板、给到什么程度、什么时候收走"。
-3. 学生作品漂亮，但一问就答不上来，怀疑是代做或套模板。
-4. 带新人/实习生，想让他在真实任务中成长而不是只做边角料。
-5. 探究课上学生卡住、乱搜、放弃，想补支持又怕变成灌输。
+1. 你正在设计项目学习、探究任务或复杂写作任务，需要决定给学习者哪些临时支持。
+2. 你担心支架替代了学生本应完成的解释、比较、判断和修正。
+3. 你需要为每一项支持设定可观察的撤除条件，并在撤架后检验迁移。
 
 ### 语言信号（出现这些就应激活）
 
-- 「要不要给模板 / 给多少提示」
-- 「学生做出来了 / 但没学会 / 一问就懵」
-- 「怎么逐步放手 / 什么时候撤架」
-- 英文：scaffolding / fade the scaffold / guided inquiry / productive support
+- 「项目学习怎么搭支架 / 探究任务要给多少支持」
+- 「模板是不是替学生想了 / 什么时候撤掉提示」
+- 「怎样保留学生的关键思考」
+- 英文：project-based learning scaffolds / preserve learner cognitive work / scaffold complex inquiry
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m61-five-variables-lens` 的区别：透镜诊断全局五变量，本 skill 只深挖"指导"变量的分层与撤离。
-- 与 `cangjie-m61-cognitive-apprenticeship` 的区别：脚手架强调暂时性支持的结构与撤除；认知学徒强调把专家的隐形决策过程外显出来供观察。
-
----
+- 与M104的区别：本Skill聚焦项目/探究任务中具体支持形态与认知工作保留；M104审计跨教学方法的认知责任分配及生产性/杂务性困难。
+- 与M138的区别：本Skill从任务结构设计支架；M138依据学习者专长水平调整支架强度与形式。
 
 ## E — 可执行步骤 (Execution)
 
