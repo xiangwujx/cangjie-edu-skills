@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 4 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "Developmental examples must not be converted into rigid age norms without independent evidence."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-child-learning-developmental-context
 description: Interpret children's learning through developmental capacities, prior experience, relationships, and context.
 source_chapters:
   - "Chapter 4, How Children Learn, pp. 67–101"
-
+---
 # 儿童学习与发展情境诊断
 ## R — Role
 分析儿童当前如何理解、探索和参与学习，并据此确定适宜的学习支持。
