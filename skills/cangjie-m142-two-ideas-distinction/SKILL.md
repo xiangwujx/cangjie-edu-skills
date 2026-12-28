@@ -5,7 +5,7 @@ description: |
 source_book: 《道德教育原理》 约翰·杜威
 source_chapter: 第I节「学校的道德目的」；第二节"两种观念"区分、表6-1十二个关键概念、表6-2 J1/J2；第六节金句式表述
 tags: [moral-ideas, distinction, behavior-change, moral-instruction, diagnosis]
-related_skills: [cangjie-m142-two-ethics-paradox, cangjie-m142-school-community, cangjie-m142-method-as-ethics, cangjie-m142-indirect-morality-guard]
+related_skills: [cangjie-m142-two-ethics-paradox, cangjie-m142-school-community, cangjie-m142-method-as-ethics, cangjie-m142-indirect-morality-guard, cangjie-m79-care-education-four, cangjie-m114-seven-criteria-test, cangjie-m126-three-capabilities-audit]
 ---
 
 # 两种观念之辨：判据只有一个——它有没有进入行为
