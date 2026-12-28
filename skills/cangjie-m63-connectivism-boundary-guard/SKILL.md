@@ -3,7 +3,8 @@ name: cangjie-m63-connectivism-boundary-guard
 description: |
   当你想把"多上网、多连接"式的学习主张落地，却担心它滑向收藏癖、放任或忽视数字不平等时使用。语言信号：「是不是多连接就行」「自组织是不是就不用管」「新手适不适合开放学习」。适用于教育方案评审、学习理论辨析、政策反思、教学法边界审查；不适用于纯粹的技术工具选型。英文触发：connectivism critique / cognitive load / digital divide / boundary conditions / learning theory limits.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节四「迁移的边界·三条不可越过」；第五节五「三个隐藏前提」；第七节一/三/五「六路反驳·认知负荷对峙」；第六节五「六个常见误用」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 3 “Limitations of Behaviorism, Cognitivism, and Constructivism”及Section 7 “Implications”。本Skill中的认知负荷、数字鸿沟、平台权力等批判内容属于外部批判性扩展，不冒充Siemens原文结论。
 tags: [critique, boundary, cognitive-load, digital-divide, misuse-guard]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m63-self-org-condition-design, cangjie-m63-weak-tie-bridge]
 ---
