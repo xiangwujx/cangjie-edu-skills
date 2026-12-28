@@ -3,7 +3,8 @@ name: cangjie-m106-fluency-calibration
 description: |
   当你"感觉学会了但一考就崩"、想判断自己或学生到底掌握没有，或需要清算"以为会了其实不会"的清单时使用。语言信号：「我觉得我懂了」「看书都看懂了考试不会」「高估了自己」「怎么判断学没学会」「熟悉感骗了我」。适用于自查掌握程度、元认知训练、教学评估设计、培训效果检验；不适用于有客观即时反馈的场景或纯技能操作流程。英文触发：metacognition / calibration / fluency illusion / illusion of competence / know what you know.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_chapter: 4.2「元认知与校准（Metacognition & Calibration）」；第5章「打造适合自己的心智模型」；9.1「流畅性警戒器」「校准复盘制」；8.1「理论局限·元认知不可靠」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 4.2「元认知与校准（Metacognition & Calibration）」；第5章「打造适合自己的心智模型」；9.1「流畅性警戒器」「校准复盘制」；8.1「理论局限·元认知不可靠」（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [metacognition, calibration, fluency-illusion, self-assessment, feedback]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-desirable-difficulties, cangjie-m106-science-learning-loop, cangjie-m106-elaboration-generation]
 ---
