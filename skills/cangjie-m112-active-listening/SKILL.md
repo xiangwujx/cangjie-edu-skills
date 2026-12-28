@@ -6,7 +6,7 @@ source_book: 《P.E.T.父母效能训练》 托马斯·戈登
 source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
 source_chapter: 积极倾听相关论述；解析文件中的“一.2/三/六”等编号为内部锚点，不是原著章节编号。
 tags: [active-listening, empathy, reflection, decoding, feedback]
-related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cangjie-m112-shifting-gears, cangjie-m73-listening-first-protocol, cangjie-m79-engrossment-listening, cangjie-m159-nine-step-listening-loop]
+related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cangjie-m112-shifting-gears, cangjie-m73-listening-first-protocol, cangjie-m79-engrossment-listening, cangjie-m159-nine-step-listening-loop, cangjie-m112-no-lose-method]
 ---
 
 # 积极倾听：把理解的证明交给对方
@@ -119,6 +119,7 @@ related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cang
 
 - composes-with: `cangjie-m73-listening-first-protocol`（把主动倾听技术嵌入课堂对话次序）
 - composes-with: `cangjie-m79-engrossment-listening`（将技术性回应与专注接收结合）
+- composes-with: `cangjie-m159-nine-step-listening-loop`（主动倾听技术可嵌入更完整的倾听闭环）
 ## 审计信息
 
 - **三重验证**：V1 ✓（四.2积极倾听、一.2立论二、三 第三环、六 第三步、七.1论点四多处佐证）／V2 ✓（可外推到夫妻、职场、朋友沟通）／V3 ✓（"目的不是给答案而是让对方自己找到""说出即疗愈"为反直觉判断）
