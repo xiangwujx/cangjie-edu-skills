@@ -3,6 +3,7 @@ name: cangjie-m127-study-the-child
 description: |
   当你接手一个新班级、新团队、新客户，或面对一个"教不会/管不动"的人，想弄清他到底是谁而不是急着上手时使用。语言信号：「先了解他的情况」「这孩子到底怎么了」「一人一档」「从爱具体的孩子开始」。适用于接班班主任、新管理者onboarding、个性化教学与销售、家庭教育；不适用于一次性、无需了解个体的标准化交易，也不把档案变成标签化监控。英文触发：study the child / know each individual / case profile / start from the concrete person.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 3「全书思维框架·第一环研究孩子（第1—2章）」；4.1「分篇论点·研究孩子」；6「心灵教育九步闭环·第一步研究孩子」；6「九步闭环实操·季娜案例」
 tags: [individualization, case-study, observation, onboarding, relationships]
 related_skills: [cangjie-m127-connect-before-correct, cangjie-m127-five-education-lens, cangjie-m127-joy-calibration, cangjie-m73-non-evaluative-observation, cangjie-m121-documentation-trace, cangjie-m168-continuous-observation-diary]
