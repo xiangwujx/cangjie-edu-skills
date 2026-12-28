@@ -9,7 +9,7 @@ tags: [philosophy-curriculum, conceptual-analysis, concepts-as-tools, critical-l
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop]
 ---
 
-# 哲学概念工具箱：把真善美正义理由证据当操作系统
+# 哲学概念工具箱：从规范性概念到分析实践
 
 ## R — 原著依据 (Reading)
 
