@@ -4,7 +4,7 @@ description: |
   当你想把某个"一直如此"的课程、常识或分类追到它的制度起点，弄清它何时、由谁、凭什么被定为"正统/基础"时使用。语言信号：「一直都是这么教的」「自古以来就这样」「这个基础是谁定的」「它是怎么变成常识的」。适用于课程史研究、教材来历审查、概念/术语的谱系梳理、组织惯例溯源；不适用于只需解决当下技术问题或对象没有可查历史的场合。英文触发：curriculum genealogy / historicize the obvious / origin of commonsense / derive the categories。
 source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
 source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
-source_chapter: 第4章“History and Social Control”；并参照第1章“Analyzing Hegemony”。课程史回溯清单与“来历注”工具为蒸馏者建构。
+source_chapter: 第4章“Curricular History and Social Control”（1990年第二版，pp. 61–81）；并参照第1章“On Analyzing Hegemony”（pp. 1–25）。课程史回溯清单与“来历注”工具为蒸馏者建构。
 tags: [genealogy, curriculum-history, historicization, concept-critique, origins]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curriculum-decode, cangjie-m165-labeling-audit, cangjie-m165-technization-critique]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 ## I — 方法论骨架 (Interpretation)
 
-课程史回溯是"把常识问题化"的技术中最硬的一件。它的操作是：把一个当下被当作"自然/历来如此"的课程安排或概念，追到它第一次被写进官方文件的年代与推动者，看它如何在特定条件下被定为"正统"。解析文本评价："课程史是全书最强的一段——它把'经典''基础''通识'这些词追到具体年代与具体委员会，使'理所当然'第一次有了日期。"
+课程史回溯是"把常识问题化"的技术中最硬的一件。它的操作是：把一个当下被当作"自然/历来如此"的课程安排或概念，追踪其早期制度化节点、推动者和当时理由，看它如何在特定条件下被定为"正统"。最早找到的文件只是目前可核的记录，不等于历史上的绝对起点。解析文本评价："课程史是全书最强的一段——它把'经典''基础''通识'这些词追到具体年代与具体委员会，使'理所当然'第一次有了日期。"
 
 它与课程文本分析、概念批判合称三条方法：文本分析补"证据可指"，历史回溯补"来历可查"，概念批判补"预设可辨"。三者合起来构成"把理所当然重新问题化"。配套动作是"追正统时刻"（查首次入文件的年代、推动者与理由）和"查命名史"（标签何时出现、由谁使用、替代了哪个旧词）。
 
@@ -76,9 +76,9 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
    - 完成标准：对象是具体可追的条目，而非泛泛的"传统"。
 2. **文本取证**：取教科书目录、大纲、考纲、委员会报告，看"谁出场、谁缺席、以什么次序"（第四节动作）。
    - 完成标准：至少一份可引用的书面材料。
-3. **追正统时刻**：查该内容第一次被写进官方文件的年代与推动者、理由。
-   - 完成标准：给出"年代＋推动者＋理由"三要素。
-   - 判停条件：若查不到可核的起点，标注"待核实"，不编造日期与人名。
+3. **追制度化节点**：查可核的早期文件、推动者、制度条件与理由；必要时比较多个节点。
+   - 完成标准：区分"目前找到的最早记录"与"真正起源"，给出年代、推动者和理由的证据链。
+   - 判停条件：若起点无法确认，标注"起点待核"，不编造单一源头。
 4. **查命名史**：若对象是标签，查它何时出现、由谁使用、替代了哪个旧词。
    - 完成标准：词史可查，替代关系明确。
 5. **写成来历注／谱系**：把结论写成"来历注"或概念谱系条目，标明预设与遮蔽。
