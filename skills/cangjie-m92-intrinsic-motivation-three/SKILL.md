@@ -3,7 +3,8 @@ name: cangjie-m92-intrinsic-motivation-three
 description: |
   当孩子只为分数学习、一停督促就停摆，或奖励越用越无效，你想找回内驱力时使用。语言信号：「只为分数学」「不盯就不做」「奖励不管用了」「没有动力」。适用于纠正动机外化、设计激励、自我驱动建设；不适用于本身具强制性与高风险的短期任务（仍需合规激励约束）。英文触发：intrinsic motivation / autonomy competence relatedness / self-determination / rewards backfire.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_chapter: 第5章（动机生成框架）；2.3「模型三：内在动机三要素模型」；2.6「论点五」；2.2「全书四个核心要点·其三」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第5章（动机生成框架）；2.3「模型三：内在动机三要素模型」；2.6「论点五」；2.2「全书四个核心要点·其三」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [motivation, autonomy, competence, relatedness, rewards]
 related_skills: [cangjie-m92-consultant-parent, cangjie-m92-downtime-recovery, cangjie-m92-stress-control-lens, cangjie-m92-decision-boundary]
 ---
