@@ -3,7 +3,7 @@ name: cangjie-m65-win-win-solver
 description: |
   当你陷入"要么管、要么放"的冲突僵局，想把"孩子/下属的问题"重述为共同解题并找到双赢方案时使用。语言信号：「怎么办都不对」「不管不行管也不行」「怎么让他配合」「反正说不通」。适用于亲子冲突、团队协作、职场管理、产品设计中的控制难题；不适用于需即时安全干预或一次性无争议执行。英文触发：win-win conflict resolution / sovereign problem solving / stop enforcing / collaborative problem solving.
 source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 六.解决问题逻辑·主权解题八步法；三.环5方法论替代；增补四·三个微型场景演练；九.启示六失败的信息论价值
+source_chapter: 六.解决问题逻辑·主权解题八步法；三.环5方法论替代；增补四·三个微型场景演练；九.启示六失败的信息论价值（解析文件内部锚点，非原著正式章节）
 tags: [conflict-resolution, collaboration, workflow, win-win, problem-solving]
 related_skills: [cangjie-m65-knowledge-sovereignty-lens, cangjie-m65-opt-out-legitimacy, cangjie-m65-third-space-blast]
 ---
