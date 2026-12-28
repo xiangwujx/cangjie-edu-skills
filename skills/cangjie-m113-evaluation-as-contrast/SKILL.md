@@ -3,7 +3,8 @@ name: cangjie-m113-evaluation-as-contrast
 description: |
   当你要判断课程/培训是否真的达成了目标，却只有期末考试或满意度打分，或想在教学前就设计好"怎么算成功"时使用。语言信号：「怎么知道有没有效」「怎么评价学习效果」「 Evaluation 提前设计」「考试只是排名吗」。适用于课程评价设计、培训效果评估、形成性反馈、逆向设计；不适用于只需一次性告知结果或纯排名选拔的场合。英文触发：evaluation / formative assessment / behavioral objectives alignment / backward design.
 source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
-source_chapter: 第四章「如何确定这些目标正在实现」；核心立论⑧⑨；认知迁移体系·模型5评价即对照
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
+source_chapter: 第四章「如何确定这些目标正在实现」；核心立论⑧⑨；认知迁移体系·模型5评价即对照（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [evaluation, formative, assessment, alignment, backward-design]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-two-dimension-objective, cangjie-m113-organization-three-principles]
 ---
