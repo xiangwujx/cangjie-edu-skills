@@ -4,7 +4,7 @@ description: |
   当你面对"学不会/教不会"、想搞清某类知识该用哪种学法（练变式还是做中学反思）、或想判断一个知识断言属于经验事实还是逻辑结构时使用。语言信号：「这该背还是该练」「学了很多却用不上」「这是事实还是规则」「两类知识混着教」。适用于学习方法设计、课程分类、知识管理、教学设计；不适用于无法区分主导成分的混合知识或只需统一处理流程的场合。英文触发：physical knowledge / logico-mathematical knowledge / knowledge dichotomy / learning by doing / variable practice.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 四场Woodbridge讲座中关于逻辑—数学知识、经验知识、主体活动与科学知识形成的讨论；1970版各讲起始页为1、21、41、59。具体论点与讲座段落尚待完整正文逐页复核；二分学习卡为本Skill建构。
+source_chapter: 第一讲pp.16–19关于物理知识、逻辑—数学知识、简单抽象与反思抽象；第二讲pp.21–23关于操作与结构。二分学习卡为本Skill建构。
 tags: [knowledge-types, dichotomy, learning-method, physical, logico-mathematical]
 related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-schema-governance, cangjie-m160-conflict-design]
 ---
@@ -14,6 +14,8 @@ related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit
 ## R — 原著依据与解析转述（Reading）
 
 > **版本与术语规则：**本轮目标为Piaget的1970年 *Genetic Epistemology*，内容为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座，由Eleanor Duckworth译为英文。Piaget同年另有法文著作 *L'épistémologie génétique*，二者是不同书目，不能混为一书。“genetic”在此指知识的发生、生成与发展，不指遗传学或基因机制。解析文本中的五步闭环、冲突设计表、收敛决策树和治理流程均为蒸馏者建构，不是原著固定程序。
+
+> **原文见证范围：**1970年Columbia University Press版的官方预览可核版权页与开篇；另有1971年Norton Library重印本全文扫描，版权标注为©1970 Columbia University Press。该重印本作为完整文本见证使用，不冒称为1970年首印本扫描。
 
 > 「物理知识与逻辑数学知识的区分：前者以客体的经验属性为内容（物体守恒），后者以主体动作为来源（计数、序列）——后者建构的规则回过来组织前者。」【转述·推断】（据2.2论点②概括，措辞微异从严标注）
 
@@ -82,12 +84,12 @@ related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit
 2. **二分类**：问"内容在客体属性，还是来源是主体动作/结构"。
    - 完成标准：归入物理知识或逻辑数学知识。
    - 判停条件：确为混合且无法定主导成分时，拆为两块分别处理。
-3. **配方法**：物理知识配变式+反馈+实操；逻辑数学配做中学+讲授+反思写作。
-   - 完成标准：产出与类别匹配的学习协议。
-4. **验错配**：检查当前学法是否与类别错配。
-   - 完成标准：列出至少一处错配及修正。
-5. **复核混合成分**：回头检查被忽略的另一类成分。
-   - 完成标准：确认主导成分判断未被局部误导。
+3. **辨认抽象来源**：区分简单抽象（从对象属性）与反思抽象（从行动及其协调关系）。
+   - 完成标准：说明判断依赖对象观察还是主体操作。
+4. **配证据与学习活动**：经验属性主导时增加观察和比较；关系结构主导时增加操作、协调与反思。
+   - 完成标准：证据类型与知识主张相匹配。
+5. **复核混合成分**：检查对象属性与主体操作是否共同参与。
+   - 完成标准：明确二分是分析工具，不把混合知识强行塞入单一类别。
 
 ---
 
