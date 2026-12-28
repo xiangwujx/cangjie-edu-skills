@@ -27,8 +27,8 @@ source_coverage：bibliographic_and_partial_preview。Google Books提供目录�
 
 ## 验收结论
 
-m86已完成内部逻辑验收：5项Skill accepted。旧judgment-action-gap重建；reason-structure-extraction拆为阶段评分和四种取向；stage-not-label并入测量边界；其余4项降为共享工具。
+m86共建立6项Skill：5项accepted，另有第6章的developmental-transition-reconstruction为provisional_source_limited（internal_review: passed）。该项依据卷集前言对第6章的概述建立，未取得第6章连续正文。旧judgment-action-gap重建；reason-structure-extraction拆为阶段评分和四种取向；stage-not-label并入测量边界；其余4项降为共享工具。
 
 source_coverage：bibliographic_and_partial_text。
-验收范围：internal_coherence_only。
+验收范围：5项accepted；1项provisional_source_limited，内部逻辑复核通过。
 最终报告：m86-final-acceptance-2026-12-27.md。
