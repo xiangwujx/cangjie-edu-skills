@@ -6,7 +6,7 @@ source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
 source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840（当前解析底本未单独标明版本）。
 source_chapter: 4.2核心概念精释「同僚性」；2.4现实案例「观课议课的静默革命」；六.五同僚共研；九.1「同僚性救赎」；1.5层级价值·学校层；五.Q6（其中“4.2/六/七/九/五”等为解析文件内部锚点，非原著章节；明确列出的原著章节号与章节标题另行保留）
 tags: [collegiality, fact-culture, lesson-study, peer-observation, professional-community]
-related_skills: [cangjie-m72-classroom-event-research, cangjie-m72-craft-body-practice, cangjie-m72-listening-base, cangjie-m72-five-direction-learning]
+related_skills: [cangjie-m72-classroom-event-research, cangjie-m72-craft-body-practice, cangjie-m72-listening-base, cangjie-m72-five-direction-learning, cangjie-m66-transformative-intellectual, cangjie-m68-transformative-intellectual, cangjie-m71-vision-leadership, cangjie-m134-simultaneous-renewal]
 ---
 
 # 同僚性事实文化：用事实文化替代评价文化
