@@ -3,7 +3,8 @@ name: cangjie-m66-language-audit
 description: |
   当你怀疑一份政策、校规、考核或话术"看似中立其实在偷偷规定谁有资格说什么"，想审查关键词的政治功能时使用。语言信号：「这话说得挺中立」「不就是科学管理吗」「 efficiency/绩效/达标到底在替谁说话」「谁定的这个标准」。适用于政策文本审查、组织话语分析、课程目标批判、会议话术解析；不适用于纯技术文档校对或中立事实核查。英文触发：language audit / discourse analysis / ideology of management / who is the subject.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第一节·类型判定；第二节·总纲；第四节·语言审查；第四节·五项技术动作·关键词表与主语检查
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
+source_chapter: 第一节·类型判定；第二节·总纲；第四节·语言审查；第四节·五项技术动作·关键词表与主语检查（解析文件内部锚点，非原著正式章节）
 tags: [discourse, language-audit, ideology, policy-critique, diagnostic]
 related_skills: [cangjie-m66-hidden-curriculum-reader, cangjie-m66-counter-memory, cangjie-m66-two-languages]
 ---
