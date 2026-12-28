@@ -3,8 +3,8 @@ name: cangjie-m92-stress-control-lens
 description: |
   当孩子出现拖延、厌学、情绪爆发，你不确定是"动机不足"还是"压力过载+失控感"时使用。语言信号：「怎么说都不动」「是不是不努力」「压力太大了」「他完全做不了主」。适用于判断孩子/团队成员状态、教育诊断、自我状态觉察；不适用于压力源来自无法改变的制度性结构时单靠"给控制感"。英文触发：stress control lens / sense of control / toxic stress / burnout diagnosis.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第1章（压力机制）；2.2「总纲与学术坐标·核心命题」；2.3「模型一：压力—控制感模型」；2.6「论点一、论点二」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
+source_chapter:原著正式锚点：Chapter 1 “The Most Stressful Thing in the Universe”，作者讨论低控制感作为压力源以及适度控制感的重要性。控制感不等于孩子决定所有事项；成人仍承担安全、法律和发展责任。旧解析文件2.2/2.3/2.6为内部锚点。
 tags: [stress, control, diagnosis, toxic-stress, wellbeing]
 related_skills: [cangjie-m92-nuts-stressors, cangjie-m92-consultant-parent, cangjie-m92-intrinsic-motivation-three, cangjie-m92-downtime-recovery]
 ---
