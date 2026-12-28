@@ -5,7 +5,7 @@ description: |
 source_book: 《培养人性》 玛莎·努斯鲍姆
 source_chapter: 第2节 总纲与学术坐标（humanitas纲领）；第3节 F1培养人性纲领、F7能力取向评估；第8节 认知迁移体系「教育目的降级」
 tags: [capability, curriculum-design, humanitas, aims, assessment]
-related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles]
+related_skills: [cangjie-m126-three-capabilities-audit, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles, cangjie-m124-complete-person-audit, cangjie-m124-five-step-purpose-design, cangjie-m140-experience-loop, cangjie-m142-school-community]
 ---
 
 # 教育目的降级：从"教什么内容"降到"培养什么能力"
