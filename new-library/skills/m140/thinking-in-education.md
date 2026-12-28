@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-thinking-in-education
 description: Organise teaching around problem situations that require learners to construct and test meanings.
 source_chapters:
   - "Chapter XII, Thinking in Education, pp. 179–192"
-
+---
 # 教育中的思维组织
 ## R — Role
 将课程教学组织为问题驱动、材料搜集、假设形成、推理和检验的学习过程。
