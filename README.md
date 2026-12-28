@@ -11,7 +11,7 @@
 - m116《课程理论》缺口审查：见 `audits/m116/GAP-ANALYSIS.md`（结项状态、保留限制及证据边界）
 - 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
 - 跨书整体验收：见 `new-library/sources/cross-book-audit-master-index-2026-12-28.md`（36份主题审计报告目录、版本替代记录、审计边界与后续待办）
-- 结构与元数据核验：见 `new-library/sources/education-library-structure-metadata-audit-2026-12-28.md`（128个书目、907张Skill的阶段性目录一致性检查；当前908节点状态见 `audits/relation-network/FULL-GRAPH-CLOSURE-STRUCTURE-AUDIT-2026-12-28.md`）
+- 结构与元数据核验：见 `new-library/sources/education-library-structure-metadata-audit-2026-12-28.md`（128个书目、908张Skill的阶段性目录一致性检查；当前908节点状态见 `audits/relation-network/FULL-GRAPH-CLOSURE-STRUCTURE-AUDIT-2026-12-28.md`）
 
 ## 规模
 
