@@ -2,8 +2,9 @@
 name: cangjie-m184-volition-control
 description: |
   当你"知道该做什么却做不到"、执行中注意力漂移、意志力波动想放弃，或想区分"知道"与"做到"时使用。语言信号：「道理我都懂就是做不到」「注意力老飘」「坐不住」「顶着不想做也得做」。适用于长期学习、备考、写作与创作、习惯养成、对抗拖延；不适用于纯认知策略制定（那是元认知）或需要休息的耗竭状态。英文触发：volition / metacognition vs volition / attention control / mental energy management。
-source_book: 《自我调节学习与学业成就：理论反思》 巴里·J.齐默尔曼、戴尔·H.申克
-source_chapter: 第三节「框架三：意志控制是表现阶段关键变量」；核心概念表「意志控制」；第四节「五步流程③控」；第五节「论点二/论点五」旁及
+source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
+source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
+source_chapter: 第二版第6章“Volitional Aspects of Self-Regulated Learning”（Lyn Corno，pp.191–226），关于意志、执行控制与学习者维持行动的论述。注意力锚定与执行记录工具为本Skill操作化。
 tags: [volition, attention-control, metacognition, mental-energy, execution]
 related_skills: [cangjie-m184-three-cycle-model, cangjie-m184-how-shift-diagnosis, cangjie-m184-attribution-retrain, cangjie-m184-choice-conditions]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m184-three-cycle-model, cangjie-m184-how-shift-diagnosi
 
 ## I — 方法论骨架 (Interpretation)
 
-意志控制是执行阶段对注意、情绪与行为的心智能量管理。它要解决的不是"不知道做什么"，而是"知道却做不到"——作者的人话版：元认知是"知道做什么"，意志是"顶着不想做也要做"，两者交叠但不可互替。
+本Skill将意志控制概括为执行阶段对注意、情绪与行动的调节；Corno讨论了意志过程，但不应将其简单等同于单一“心智能量”实体。它要解决的不是"不知道做什么"，而是"知道却做不到"——作者的人话版：元认知是"知道做什么"，意志是"顶着不想做也要做"，两者交叠但不可互替。
 
 机制在第三节被点明：意志控制是表现/意志控制阶段的关键变量，科尔诺传统在此注入"心智能量管理"的洞见。第四节五步流程的"控"步给出操作——执行中持续自我观察与记录（时长、错误类型、注意漂移），数据先于感觉；意志波动时用任务拆解与注意锚定稳住。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m184-three-cycle-model, cangjie-m184-how-shift-diagnosi
 - **问题**：为何策略正确仍执行不下去？
 - **方法论的使用**：把科尔诺传统的"心智能量管理"注入表现/意志控制阶段，区分元认知（知道）与意志（做到）。
 - **结论**：意志控制是表现阶段的关键变量，与元认知不可互替。
-- **结果**：在理论框架中为"执行力"单列位置，弥补纯认知模型的缺口。
+- **结果**：突出执行阶段的意志过程对学习调节的重要性；它与认知、动机、情绪过程相互作用。
 
 ### 案例 2：五步流程的"控"步（第四节 ③控）
 - **问题**：执行中如何稳住意志？
@@ -121,6 +122,13 @@ related_skills: [cangjie-m184-three-cycle-model, cangjie-m184-how-shift-diagnosi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（核心概念表意志控制、第三节框架三结论c、第四节五步流程③控、初版意志论章p.111 A级多处佐证）／V2 ✓（可外推到备考、创作、习惯养成等书中未明说场景）／V3 ✓（"元认知是知道，意志是做到""自我控制像肌肉会疲劳"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与学业成就的理论反思》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1989年初版、2001年第二版、编者署名、第二版章节结构与各章作者核对通过；七项Skill的跨文献模型、操作化工具与案例仅部分核对。已核对Lawrence Erlbaum Associates 2001年第二版版权页、目录、ISBN与章节作者。V2 未独立测试（自我调节策略、选择权设计与意志控制工具为纸面迁移，非学习者实测）；V3 未系统检验（不同理论的兼容性、跨文化效度、任务选择权的必要性及意志资源模型的争议未完成实证审查）。
+- **原著底本**：*Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk. 2nd ed., Mahwah, NJ: Lawrence Erlbaum Associates, 2001, x + 322 pp., ISBN 0805835601 / 080583561X.
+- **版本沿革**：初版1989年，书名为*Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*；第二版2001年改题为*Theoretical Perspectives*，重新评估多种理论并增补信息加工观点；Routledge 2009为第二版重印，不是第三版。
+- **编者与章节作者**：Zimmerman与Schunk是编者，不是全书每章的共同作者。第二版各章分别由Zimmerman、Mace等、McCombs、Schunk、Winne、Corno、McCaslin与Hickey等作者撰写；引用时必须标注具体章节作者。
+- **中文题名状态**：本轮未在权威馆藏目录中确认2001年第二版的正式中文全译本。《自我调节学习与学业成就：理论观点/理论反思》仅作为工作译名，不得标为正式出版的中文译本。
+- **理论来源边界**：理论比较四维度（概念起源、科学形态、研究产出、教学效能）来自第二版第1章；三阶段循环模型主要依据Zimmerman 2000年*Handbook of Self-Regulation*章节及第二版第1章的概述；意志控制来自Corno在第二版第6章；四项任务选择权所引Schunk & Zimmerman 1994属于外部文献，不是本书原章内容。
+- **理论边界**：本书是多理论视角的编著，不提供一个统一的自我调节学习理论。归因影响后续动机和策略，但不等于“归因即命运”；自我效能是重要动机信念之一，不是单一总开关；选择权能支持自主调节，但不意味着所有任务都必须赋予完全选择权；意志控制不等同于Baumeister资源耗竭模型。
+- **文本核验限制**：已核对书目、第二版目录与章节作者；未逐章逐页审计所有论证。解析材料内部“第三节框架”“第七节操作”等编号不是原著章节编号；迁移案例不能写成原著实证结果。
+- **书目核对来源**：Routledge官方第二版书目；CiNii Books 2001年版记录；Cambridge/Google Books章节目录；2001年第二版扫描版权页与目录。
+- **审计日期**：2026-12-28
