@@ -3,7 +3,8 @@ name: cangjie-m74-structure-before-tool
 description: |
   当你要采购/引入一项新技术、新工具或新平台，想判断它能否真正改善教学或工作，而非只是"设备更新"时使用。语言信号：「买了设备却没人用」「技术先进但成绩没变」「要不要上这套系统」「技术真能改变教育吗」。适用于技术采购评估、信息化规划、教育改革方案评审、组织工具引入；不适用于纯娱乐/一次性工具试用或对技术本身的哲学争论。英文触发：structure before tool / technology is no silver bullet / media and structure / Clark-Kozma debate.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第五节「真问题一：先进的技术能否自然带来好的教学」；第八节模型①「结构先行」；第六节费曼式核心论点3；第七节具名对手「罗伯特·克拉克」；第七章第37—39页「媒体对教学结构的影响」
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第五节「真问题一：先进的技术能否自然带来好的教学」；第八节模型①「结构先行」；第六节费曼式核心论点3；第七节具名对手「罗伯特·克拉克」；第七章第37—39页「媒体对教学结构的影响」（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [decision, technology-adoption, structure, evaluation, procurement]
 related_skills: [cangjie-m74-tech-intervention-loop, cangjie-m74-dual-subject-configuration, cangjie-m74-experiment-touchstone]
 ---
