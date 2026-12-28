@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: chapter_summary_plus_operational_extension
 source_book_role: edited_handbook_chapter_text_unavailable
 tags: [DBIR, implementation-research, research-practice-partnerships, system-change]
-related_skills: [cangjie-m104-design-based-research, cangjie-m104-participatory-design, cangjie-m104-learning-evidence-inference-audit]
+related_skills: [cangjie-m104-design-based-research, cangjie-m104-participatory-design, cangjie-m104-learning-evidence-inference-audit, cangjie-m135-evidence-to-improvement-cycle]
 ---
 
 # 设计型实施研究（DBIR）：把实施条件纳入共同研究
