@@ -2,8 +2,10 @@
 name: ericsson-challenge-boundary-calibration
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson (2006), The Influence of Experience and Deliberate Practice...
+source_chapters: "2016 Peak, chapter 6 (TOC-level anchor only); primary support: Ericsson (2006) chapter on experience and deliberate practice"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +50,8 @@ Ericsson 2006年章节将有效练习任务描述为：起初略超出学习者�
 
 ## 验收
 Ericsson 2006年章节全文支持略超当前可靠表现、但可逐步掌握的任务原则；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 任务略超当前可靠表现但仍可通过练习和反馈逐步掌握。
+- [ ] 依据实际表现和恢复状态调整难度，不把挑战设计成持续失败。
+- [ ] 不将“Stretch Zone”称为Ericsson正式命名模型。
