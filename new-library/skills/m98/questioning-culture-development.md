@@ -6,8 +6,9 @@ status: provisional_source_limited
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
 internal_review: passed
-claim_status: publisher_summary_and_catalogue_support_plus_operational_extension
+claim_status: [textual_synthesis, operationalization]
 source_book_role: target_book_context_only_continuous_text_unavailable
+source_chapters: "No chapter-level anchor verified; 1998 book publisher summary and catalogue only"
 ---
 
 # 质疑文化建设
