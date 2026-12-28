@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: analyst_synthesis_and_source_boundary
 claim_status: analyst_operationalization
 tags: [deci, motivation, self-determination-theory, analysis]
-related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-psychological-needs-support-audit, cangjie-m123-autonomy-supportive-context-design]
+related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-psychological-needs-support-audit, cangjie-m123-autonomy-supportive-context-design, cangjie-m109-motivation-cognitive-drive]
 ---
 
 # 动机分析协调器：从行动表现追溯动机质量与环境条件
