@@ -3,7 +3,8 @@ name: cangjie-m91-bounded-discipline
 description: |
   当你管理课堂/团队纪律，想用最小强制维持边界、以赞扬奖励替代体罚与羞辱时使用。语言信号：「怎么立规矩」「总得罚一下吧」「表扬还是批评」「管不住怎么办」。适用于课堂管理、团队规则、家庭教育中的边界设定；不适用于无惩戒幻境的放任场合，也不把节制误解为取消一切后果。英文触发：bounded discipline / praise over punishment / minimal coercion / positive reinforcement.
 source_book: 《大教学论》 夸美纽斯
-source_chapter: 错误与纪律章「节制体罚，以赞扬与奖励为主」；第4章「F6 纪律框架」；第8章「模型5 节制的纪律」；第二十六至二十八章
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
+source_chapter: 错误与纪律章「节制体罚，以赞扬与奖励为主」；第4章「F6 纪律框架」；第8章「模型5 节制的纪律」；第二十六至二十八章（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [discipline, praise, minimal-coercion, boundary, reward]
 related_skills: [cangjie-m91-class-teaching-system, cangjie-m91-teach-less-learn-more, cangjie-m91-intuition-first, cangjie-m91-imitate-nature]
 ---
