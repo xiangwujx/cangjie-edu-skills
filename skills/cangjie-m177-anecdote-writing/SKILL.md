@@ -2,8 +2,9 @@
 name: cangjie-m177-anecdote-writing
 description: |
   当你想从日常教育/陪伴中提炼真实智慧，或想把一段"有意味的时刻"转化为可反思、可共享的专业材料时使用。语言信号：「这个瞬间值得记下来」「怎么写教学反思才不空洞」「想从日常小事里看出门道」「轶事和日记有什么不同」。适用于教师发展、家长反思、教研写作、案例研究；不适用于流水账记录和单纯情绪宣泄。英文触发：anecdote writing / pedagogical anecdote / lived experience / phenomenological reflection.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 第1节〔案例〕轶事作为现象学材料；第5节五步流程·第一步"轶事写作"；第7.5节纠偏误读三；第8节认知迁移表
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: 关于轶事（anecdote）、生活体验描述与现象学反思的章节主题。轶事写作五步法为本Skill建构；不将“所有教师反思必须先写轶事”归为作者原著规定。
 tags: [anecdote, reflection, phenomenology, lived-experience, teacher-development]
 related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-dialogue-circle, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing]
 ---
@@ -24,7 +25,7 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-dialogue-circle, ca
 
 它有严格的现象学纪律，绝不是感想式教学反思日记：具体（微事件而非概括）、微末（细节与当时的身体感）、悬置理论（先不急着套概念解释）、同事共读（接受公共检验）。感想式反思恰恰是轶事方法要避免的——感想把体验直接理论化，轶事则让体验先充分显现。
 
-机制是"描述—悬置—显现"：把 experience 从遗忘中夺回，悬置既有理论，让意义结构自己显现。范梅南的设计是"理论—案例—应用"闭环：凡教师反思，先写轶事再谈理论——轶事写作是教师现象学训练的第一课。它对抗的是"用大词覆盖微事件"的空泛反思。可迁移到任何从经验中提炼智慧的场合：复盘、用户研究、组织学习。
+机制是"描述—悬置—显现"：把 experience 从遗忘中夺回，悬置既有理论，让意义结构自己显现。本Skill建议以具体轶事作为反思入口，再结合概念进行解释；这是一种有用的方法选择，不是van Manen要求所有教师反思都必须先写轶事的普遍规定。它对抗的是"用大词覆盖微事件"的空泛反思。可迁移到任何从经验中提炼智慧的场合：复盘、用户研究、组织学习。
 
 ---
 
@@ -34,13 +35,13 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-dialogue-circle, ca
 - **问题**：教师知道一些无法言明但真实重要的东西，科学话语无法触及，用什么材料承载？
 - **方法论的使用**：以轶事——"一个孩子沉默的午后、教师蹲下身与孩子平视的瞬间"——作为教育时刻的显微标本。
 - **结论**：思想的任务是把轶事从遗忘中夺回并展示其意义结构。
-- **结果**：本书形式（轶事驱动写作）即其方法（教育机智训练），"凡教师反思，先写轶事再谈理论"。
+- **结果**：说明轶事是本书呈现教育经验的重要方式；不能据此将轶事写作规定为所有教育反思的唯一入口。
 
 ### 案例 2：五步机智训练法第一步·轶事写作（第5节）
 - **问题**：教师如何把零散经验变成可积累的判断力？
 - **方法论的使用**：每周记录一个教育时刻——微事件、细节、当时的身体感。
 - **结论**：写作是培养路径的入口，不是记录本身。
-- **结果**：连续四周轶事写作成为"吃透本书"的验证标准（第6节应用）。
+- **结果**：四周写作是本Skill设计的练习周期，不是原著规定的验收标准。
 
 ---
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-dialogue-circle, ca
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第1节轶事载具、第5节第一步、金句⑦、第7.5节纠偏误读三多处佐证）／V2 ✓（可外推到用户研究、组织复盘等书中未明说的场景）／V3 ✓（"先悬置理论、感想式反思恰是要避免的"为反直觉纪律）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
