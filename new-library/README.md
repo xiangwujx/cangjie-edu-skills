@@ -957,3 +957,12 @@ John Seely Brown、Allan Collins、Paul Duguid, “Situated Cognition and the Cu
 - 八份交叉审计与实际文件名逐项匹配；未发现必须合并或删除的重复Skill。本轮未修改Skill正文。
 - 书目级status、acceptance_scope和source_coverage由各书README及最终验收记录管理；不要求在每项Skill frontmatter中重复设置。
 - 详细记录：[M124—M131结构与关联复核](sources/m124-m131-structure-relation-audit-2026-12-28.md)。
+
+
+## 2026-12-28续审：M132—M139结构与关联
+
+- M132—M139共95项Skill文件，R/I/A1/A2/E/B、来源定位、claim_status、quality_checks和交叉职责检查95/95通过。
+- 修复M132—M136共49项来源受限Skill的状态/来源元数据；其中M134—M136原frontmatter错位，已将name、description和source_chapters移入YAML，并补齐internal_review、acceptance_scope和source_coverage。
+- M132的非规范claim_status已统一为主张类型；M133—M139新增专门的职责交叉审计文件。
+- 当前46项accepted、49项provisional_source_limited；修复元数据不改变原著覆盖等级。
+- 详细记录：[M132—M139结构与关联复核](sources/m132-m139-structure-relation-audit-2026-12-28.md)。
