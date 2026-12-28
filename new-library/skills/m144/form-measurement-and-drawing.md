@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters IX–X reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-form-measurement-and-drawing
 description: Develop form perception through observation, comparison, measurement, drawing, and writing.
 source_chapters:
   - "Letters IX–X"
-
+---
 # 形式、测量与绘画教学
 ## R — Role
 通过形状观察、比例比较、测量和绘画，发展对对象形式关系的准确把握。
