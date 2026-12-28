@@ -3,7 +3,8 @@ name: cangjie-m64-institutional-echo
 description: |
   当你想判断一篇檄文/主张是否不只是"意见"而是制度"预案"，想追踪它后来是否落地为法令、训令、课程时使用。语言信号：「这篇文章后来真的实施了」「言论变成了制度」「思想怎么变成政策」。适用于思想史与制度史交叉研究、政策文本溯源、舆论影响评估；不适用于没有时间跨度的即时评论。英文触发：institutional echo / policy genealogy / idea to institution / implementation trace / discursive effect.
 source_book: 《教育与宗教的冲突》 井上哲次郎
-source_chapter: 第二节论点F「以'教育'收口，把论争转为制度限制」；第四节模型六「制度回声追踪」；第八节延伸阅读·后果；附录「六篇论题、核心主张与可检验性」
+source_edition: 井上哲次郎『教育ト宗教ノ衝突』／『教育と宗教の衝突』，1893年4月增补第二版，敬業社等，183页。国立国会图书馆书目ID 000000459960，数字资料DOI 10.11501/814826。来源范围限制：当前确认NDL书目、版本和数字化记录，未读取183页连续日文正文；不得将中文解析文件内容写成原著已核验结论。
+source_chapter: 中文解析文件内部锚点：第二节论点F、第四节模型六、第八节延伸阅读及附录。1893年日文原著正文未读取；制度影响追踪是分析者工具，不归为井上原著方法。
 tags: [institutional-echo, policy-genealogy, implementation, idea-to-institution, discourse]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-invented-tradition, cangjie-m64-polemic-triage, cangjie-m64-freedom-bisection]
 ---
