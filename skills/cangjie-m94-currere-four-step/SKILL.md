@@ -2,6 +2,7 @@
 name: cangjie-m94-currere-four-step
 description: |
   当你需要把学习者或研究者自己的学校/课程经验，转成可作为理论生产材料的第一手文本时使用。语言信号：「怎么把个人经验变成研究材料」「回归—前进—分析—综合」「自传当方法不是写日记」「我的课程经历怎么理论化」。适用于教师发展、研究者自我研究、课程自传写作、经验素材生产；不适用于只需客观数据或问卷测量的研究，也不把四步法当抒情日记。英文触发：currere / regressive progressive analytical synthetical / autobiographical method / experience as data.
+  边界：本Skill聚焦课程自传方法及第一人称研究材料的生产；若目标是一般职业反思、教师成长复盘或自我研究写作，使用M93。
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
 source_edition: William F. Pinar, William M. Reynolds, Patrick Slattery and Peter M. Taubman, *Understanding Curriculum: An Introduction to the Study of Historical and Contemporary Curriculum Discourses*, Peter Lang, New York, 1995 first edition, 1,143 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 17, ISBN 0-8204-2601-6 / 9780820426013. All four authors are jointly credited for the 15 chapters; do not assign a chapter claim to Pinar alone without internal attribution evidence. Source coverage limit: official bibliographic record, full 15-chapter contents, German National Library detailed contents and ERIC ED410788 abstract were checked; no continuous chapter text was read.
 source_chapter:非M94原著方法。Currere四阶段的直接原始来源是Pinar 1975年“The Method of ‘Currere’”，1994合集重印；M94第10章仅讨论Autobiographical/Biographical课程话语。旧解析文件第1/2/3/4/5节、F4和四步次序均为内部锚点；不在M94重复建Skill。

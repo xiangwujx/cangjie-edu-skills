@@ -2,6 +2,7 @@
 name: cangjie-m149-transfer-test
 description: |
   当学生"原题会做、变式就错"，或你想区分"记住了"与"真会用"时使用。语言信号：「一换题就不会」「原题会做变式就错」「是不是只会死记硬背」「怎么才算真学会」。适用于规则/概念/策略类学习的验收设计、考试命题与迁移训练；不适用于远迁移证据薄弱的跨领域场景，也不把变式做成无同构分析的题海。英文触发：transfer of learning / near transfer / variably practice / teach for transfer / isomorphic problems.
+  边界：本Skill聚焦近迁移和变式任务的测评验收；若需要设计教学路径、提示和类比以促进迁移，使用M136。
 source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
 source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
 source_chapter: 原著主题锚点：学习结果的保持与迁移、教学事件及智力技能的变式应用。解析材料锚点：第三节迁移设计模型、表13及第四节迁移检验法；具体原著页码待逐页复核。

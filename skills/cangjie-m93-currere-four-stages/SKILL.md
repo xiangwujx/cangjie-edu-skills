@@ -2,6 +2,7 @@
 name: cangjie-m93-currere-four-stages
 description: |
   当你想把一次反思、一段成长经历或一份教学/职业经验，从"随手写感受"变成可分析、可交付、可复核的自我研究文本时使用。语言信号：「怎么写反思才不空」「这段经历到底塑造了我什么」「我想成为什么样的老师/自己」「落差在哪里、为什么」。适用于教师研修、职业规划、叙事研究、督导与自我研究；不适用于只需提交事实性报告、或纯粹情绪宣泄不需要分析的场合。英文触发：currere / four stages / regressive progressive analytical synthetical / autobiographical method.
+  边界：本Skill聚焦教师发展与个人成长中的结构化反思和自我研究；若目标是把课程经历生产为课程理论研究的一手自传材料，使用M94。
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
 source_edition: William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory, 1972–1992*, Peter Lang, New York, 1994, 278 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 2, ISBN 0-8204-1849-8 / 9780820418490. This is a collection of 15 essays/papers from different years, not a single continuous monograph. Shirley R. Steinberg wrote the Editors' Introduction (pp.vii–x); Pinar wrote the author Introduction. Source coverage: 1994 edition bibliographic record, full contents and original publication years checked; Pinar's 1975 “The Method of Currere” original paper (ERIC ED104766) read in full; 1978 “What is the Reconceptualization?” original paper abstract and partial text checked; other essays are currently represented by contents and bibliographic records only.
 source_chapter:原始论文正式锚点：William F. Pinar, “The Method of ‘Currere’,” AERA Annual Meeting paper, April 1975, ERIC ED104766, 19 pages；1994合集Chapter 4, pp.19–27。原文明确regressive、progressive、analytical、synthetical四阶段，同时允许根据结果调整程序；不能硬化成不可跳步机械流程。旧解析文件第二/三/四节、M1、表格为内部锚点。
