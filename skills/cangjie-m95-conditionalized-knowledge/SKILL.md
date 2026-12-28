@@ -6,7 +6,7 @@ source_book: 《人是如何学习的：大脑、心理、经验及学校》 安
 source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
 source_chapter:原著正式章节锚点：Chapter 2 “How Experts Differ from Novices”（p.31），关于专家知识的条件化、适用情境和流畅提取。旧Skill的“考试可提取、生活不可提取”不是原文引句；if-then标签为解释性表达，教学条件化步骤是本库操作化。
 tags: [conditional-knowledge, inert-knowledge, transfer, expertise, variation]
-related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-evidence-teaching-loop, cangjie-m95-four-centered-audit]
+related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-evidence-teaching-loop, cangjie-m95-four-centered-audit, cangjie-m136-conditionalized-coding]
 ---
 
 # 条件化知识：给每个知识点挂上"何时何地为何用"的标签
