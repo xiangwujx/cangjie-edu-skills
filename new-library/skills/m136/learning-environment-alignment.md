@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 6 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The four-perspective alignment tool below operationalizes the chapter's learning-environment design topic; it is not asserted to reproduce an exact source checklist."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-learning-environment-alignment
 description: Audit whether a learning environment aligns learner, knowledge, assessment, and community dimensions.
 source_chapters:
   - "Chapter 6, The Design of Learning Environments, pp. 117–142"
-
+---
 # 学习环境四维对齐审查
 ## R — Role
 审查学习环境是否同时支持学习者理解、学科知识建构、有效评价和共同体参与。
