@@ -5,7 +5,7 @@ description: |
 source_book: 《学会关心》 内尔·诺丁斯
 source_chapter: 关怀者章「全神贯注（engrossment）」；#2核心立论②；#3F2全神贯注框架；#8认知迁移体系「模型2全神贯注」
 tags: [engrossment, listening, reception, presence, care]
-related_skills: [cangjie-m79-motivational-displacement, cangjie-m79-relation-first-lens, cangjie-m79-care-completion-check]
+related_skills: [cangjie-m79-motivational-displacement, cangjie-m79-relation-first-lens, cangjie-m79-care-completion-check, cangjie-m72-listening-base, cangjie-m73-listening-first-protocol, cangjie-m112-active-listening]
 ---
 
 # 全神贯注倾听：接收对方的现实，而非套用自己的框架
