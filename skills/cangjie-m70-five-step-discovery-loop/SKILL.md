@@ -3,7 +3,7 @@ name: cangjie-m70-five-step-discovery-loop
 description: |
   当你需要一套可复用的流程，从"定位问题属于哪个认知域"一路走到"用组合解释新颖现象"，做研究设计或系统诊断时使用。语言信号：「这个问题该从哪下手」「有没有一套分析流程」「先分域还是先找证据」「怎么把零散证据串成结论」。适用于研究设计、认知/学习问题诊断、证据梳理、分析报告撰写；不适用于只需单一快速判断的场合，也不把五步当成机械流水线。英文触发：five-step loop / research design / locate the domain / signature limits / composition explanation.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 4.3「五步可复用流程（Spelke式解题闭环）」；4.2「问题—分析—解决的推理路径」；5.2「递进式闭环逻辑链条」
+source_chapter: 4.3「五步可复用流程（Spelke式解题闭环）」；4.2「问题—分析—解决的推理路径」；5.2「递进式闭环逻辑链条」（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
 tags: [five-step-loop, research-design, diagnosis, workflow, spelke]
 related_skills: [cangjie-m70-building-blocks-lens, cangjie-m70-combination-flexibility, cangjie-m70-cross-species-convergence]
 ---
