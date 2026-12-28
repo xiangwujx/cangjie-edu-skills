@@ -110,7 +110,7 @@ related_skills: [cangjie-m134-simultaneous-renewal, cangjie-m134-sameness-alert,
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m134-simultaneous-renewal`（诊断为何无效 vs 设计联动处方）
+- composes-with: `cangjie-m134-simultaneous-renewal`（诊断为何无效 vs 设计联动处方）
 - composes-with: `cangjie-m134-sameness-alert`（先发现持久模式再审改革）
 - composes-with: `cangjie-m134-goal-focus-audit`（目标清晰是触及根本的前提）
 - composes-with: `cangjie-m134-evaluation-depth-audit`（评价深度是持久模式的一维）
