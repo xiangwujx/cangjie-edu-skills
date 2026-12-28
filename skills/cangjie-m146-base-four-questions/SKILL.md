@@ -3,6 +3,7 @@ name: cangjie-m146-base-four-questions
 description: |
   当你想评价"他依恋得好不好"却只会贴标签（内向/黏人/不懂事），或需要把一段关系/一次分离转成可讨论、可调整的设计时使用。用四问把注意力从给人分类转到审查安排：基地在不在、是留还是放、分离是否三可、乖是适应还是疏离。语言信号：「不知道该怎么评估」「给他贴个标签就算了」「这孩子到底好不好」「这算适应吗」。适用于入园入学评估、寄养转学交接、团队关系诊断、咨询初访；不适用于给人格下终身判决或纯量表分数统计。英文触发：attachment assessment / relationship audit / four questions / secure base check.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
+source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 source_chapter: 第三节·模型的操作化：四问；表3-1；第三节二·四问的共同作用；第十节·三个高频追问
 tags: [diagnosis, four-questions, relationship-audit, anti-labeling, attachment]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment, cangjie-m146-three-conditions-separation]
