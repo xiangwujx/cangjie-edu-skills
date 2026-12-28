@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 3, Learning and Transfer
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第3章直接支持初始学习质量、迁移条件、抽象表征和动态评估；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 在不同情境和任务中检验知识调用，不只依赖一次测验。
+- [ ] 区分近迁移、远迁移、提示支持下的迁移和独立迁移。
+- [ ] 同时考虑初始学习质量、知识组织、反馈和元认知条件。
