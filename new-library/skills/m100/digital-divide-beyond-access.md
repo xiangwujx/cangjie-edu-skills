@@ -3,6 +3,7 @@ name: cangjie-m100-digital-divide-beyond-access
 description: |
   当数字公平讨论只检查设备和网络接入时，使用本Skill进一步检查使用机会、技能、参与方式与实际收益的差异。
 source_book: Supplementary author text: Neil Selwyn, "Reconsidering Political and Popular Understandings of the Digital Divide" (2004); target-book Chapter 5 relation not yet verified
+source_chapters: "Supplementary 2004 author article (article-level source); target-book Chapter 5 relation not yet verified"
 source_coverage: supplementary_author_article_abstract_and_metadata
 status: provisional_source_limited
 internal_review: passed
