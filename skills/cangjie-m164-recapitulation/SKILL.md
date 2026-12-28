@@ -6,7 +6,7 @@ source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer�
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
 source_chapter: 第二篇“Intellectual Education”：斯宾塞列出的教学原则包括由简单到复杂、由具体到抽象，以及儿童知识发生顺序与人类知识历史进程相协调。斯宾塞在该段明确把后一主张归于孔德（Comte），不能等同于海克尔后来提出的生物发生律。
 tags: [sequence, recapitulation, simple-to-complex, concrete-to-abstract, instruction-order]
-related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politics]
+related_skills: [cangjie-m164-interest-principle, cangjie-m164-life-activity-matrix, cangjie-m164-curriculum-politics]
 ---
 
 # 重演论：知识发展顺序与儿童学习顺序的历史性类比
@@ -71,7 +71,7 @@ Spencer受进化论影响，强调教学顺序应考虑知识与心智发展的�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m164-interest-principle` 的区别：本 skill 管"顺序"，兴趣原则管"动力"，一个排结构一个给燃料。
-- 与 `cangjie-m164-activity-hierarchy` 的区别：活动等级表排"学什么"，本 skill 排"按什么顺序学"。
+- 与 `cangjie-m164-life-activity-matrix` 的区别：活动等级表排"学什么"，本 skill 排"按什么顺序学"。
 
 ---
 
@@ -119,7 +119,7 @@ Spencer受进化论影响，强调教学顺序应考虑知识与心智发展的�
 ## 相关 skills
 
 - composes-with: `cangjie-m164-interest-principle`（顺序之外加动力）
-- composes-with: `cangjie-m164-activity-hierarchy`（先定学什么再定顺序）
+- composes-with: `cangjie-m164-life-activity-matrix`（先定学什么再定顺序）
 - audited-by: `cangjie-m164-curriculum-politics`（审查顺序背后的价值预设）
 
 ## 审计信息
