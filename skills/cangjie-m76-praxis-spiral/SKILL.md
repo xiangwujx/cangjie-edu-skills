@@ -3,7 +3,8 @@ name: cangjie-m76-praxis-spiral
 description: |
   当你陷入"只讨论不行动"的空谈，或"只顾埋头干从不回头看"的盲动，想把反思与行动扣成上升螺旋时使用。语言信号：「光说不做」「一直在忙但没长进」「先做再说」「复盘一下」。适用于教学改革、项目迭代、社区行动、个人成长与团队复盘；不适用于需要一次性执行的机械任务或纯理论研究。英文触发：praxis / reflection and action / action-reflection cycle / 空谈 blind action / iterative learning.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_chapter: 4.2 核心概念「Praxis（反思与行动）」；第六节「解放教育九步闭环」第七步 Praxis 螺旋；9.1 六个终身可用思维模型「Praxis 螺旋器」；4.2 意识化边界
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 4.2 核心概念「Praxis（反思与行动）」；第六节「解放教育九步闭环」第七步 Praxis 螺旋；9.1 六个终身可用思维模型「Praxis 螺旋器」；4.2 意识化边界（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [praxis, reflection, action, iteration, spiral]
 related_skills: [cangjie-m76-thematic-investigation, cangjie-m76-consciousness-ladder, cangjie-m76-liberation-nine-step]
 ---
