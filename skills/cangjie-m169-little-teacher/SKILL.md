@@ -3,21 +3,21 @@ name: cangjie-m169-little-teacher
 description: |
   当师资/导师不足、想让"会的教不会的"、想用同伴教学放大学习效果，或要设计"教是最好的学"的互助机制时使用。语言信号：「教是最好的学」「也让学员当老师」「即知即传」「同伴互助/小老师」。适用于同伴教学、学生助教、学习社群、企业内训师、费曼式学习；不适用于需要严格质量控制的高风险技能传授、或知识本身尚未被验证的场景。英文触发：peer teaching / little teacher / learning by teaching / immediate transmission.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：第4章“小先生制”概念表、第8章应用模型、第5章“谁的教育”。原始文献线索为陶行知1930年代关于小先生制、普及教育及工学团的文章和演讲；需逐篇确认。
+source_edition: Primary texts: 《小先生》，《生活教育》1934年第1卷第1期（1934-02-16），第3页；《小先生与民众教育》，《生活教育》1934年第1卷第20期（1934-12-01），第630—633页；《以教人者教己》，《乡教丛刊》1928年第2卷第3期（1928-02-12）。2021年长江文艺出版社《生活即教育》为选编本。
+source_chapter: 《小先生》（1934年《生活教育》第1卷第1期，第3页）；《小先生与民众教育》（1934年第1卷第20期，第630—633页）；《以教人者教己》（1928年《乡教丛刊》第2卷第3期）。
 tags: [peer-teaching, learning-by-teaching, knowledge-sharing, scalability, community]
 related_skills: [cangjie-m169-learning-by-doing, cangjie-m169-society-as-school, cangjie-m169-good-life-standard]
 ---
 
 # 小先生制：即知即传，教是最好的学
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「小先生制——即知即传、人人可为师。」【转述·推断】
->
-> 「教是最好的学——同伴教学网络；即知即传需要验收环节。」【转述·推断】
+> “小孩子最好的先生，不是我，也不是你，是小孩子队伍里最进步的小孩子！”
 
-— 据解析文本「第4章 概念表·小先生制」与「第8章 模型4」，锚点：小先生制、第8章模型4、真问题二、对读三
+【原著引文】
+
+— 陶行知，《小先生与民众教育》，原载1934年12月1日《生活教育》第1卷第20期，第630—633页；另见1934年2月16日《生活教育》创刊号《小先生》（第3页）。支持“教人者教己”的相关演讲《以教人者教己》作于1927年11月5日，原载1928年2月12日《乡教丛刊》第2卷第3期。将其概括为“同伴教学网络”属于蒸馏者迁移。
 
 ---
 
