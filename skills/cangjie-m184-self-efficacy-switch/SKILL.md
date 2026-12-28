@@ -2,8 +2,9 @@
 name: cangjie-m184-self-efficacy-switch
 description: |
   当你或他人因"我能不能做到"的信念不足而不敢定高目标、容易放弃，或想通过建立信心来提升学习/表现时使用。语言信号：「我肯定做不到」「一开始就不敢定高目标」「一失败就放弃」「怎么建立信心」。适用于新项目启动、技能学习、给下属或孩子搭信心、克服习得性无助；不适用于用虚假成功制造效能或需要如实评估风险的场合。英文触发：self-efficacy / belief precedes performance / small wins / mastery experience。
-source_book: 《自我调节学习与学业成就：理论反思》 巴里·J.齐默尔曼、戴尔·H.申克
-source_chapter: 第五节「核心论点二：自我效能是总开关」；第七节「效能先行/效能小胜账本」；核心概念表「自我效能」
+source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
+source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
+source_chapter: 第二版第4章“Social Cognitive Theory and Self-Regulated Learning”（Dale H. Schunk），关于自我效能、目标、策略与学习表现的关系。总开关是本Skill的比喻，不是原著术语。
 tags: [self-efficacy, belief, small-wins, goal-setting, motivation]
 related_skills: [cangjie-m184-attribution-retrain, cangjie-m184-three-cycle-model, cangjie-m184-choice-conditions, cangjie-m184-how-shift-diagnosis]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m184-attribution-retrain, cangjie-m184-three-cycle-mode
 
 ## I — 方法论骨架 (Interpretation)
 
-自我效能是对"自己能否完成特定任务"的能力判断，是自我调节的核心机制与总开关。它决定目标定多高、坚持多久、失败后恢复多快——作者的人话版是"先信，后会；不信，不会"。
+自我效能是对"自己能否完成特定任务"的能力判断，是自我调节的核心机制与总开关。自我效能会影响目标选择、努力、坚持与失败后的调整，但它与知识基础、任务价值、环境支持和策略等因素共同作用；“先信后会”是Skill的简化口号，不是原著的完整因果模型。
 
 机制是"效能先行、信念是行为的预付款"：在预见阶段，自我效能与策略计划、目标设定并列，是启动循环的钥匙。它与自尊、自信、结果预期都不同——效能问的是"我能不能"，不是"我好不好"；高自尊可能是低效能使的保护壳。三循环里的增强回路正是靠效能运转：归因方式影响下一轮效能，效能又影响下一轮目标与坚持。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m184-attribution-retrain, cangjie-m184-three-cycle-mode
 - **问题**：为何同样指导，有人敢于挑战、有人早早放弃？
 - **方法论的使用**：把"我能不能做到"的信念识别为总开关——它决定目标高度、坚持时长、失败恢复速度。
 - **结论**：改效能先于改成绩。
-- **结果**：确立"先信后会"的干预次序，成为自我调节社会认知路线的正统命题。
+- **结果**：提示干预者同时关注自我效能与实际策略、任务难度和反馈；不把提升信念当作所有学习问题的第一步或唯一干预。
 
 ### 案例 2：效能小胜账本（第七节 实操落地②）
 - **问题**：如何具体建立效能，避免空洞鼓励？
@@ -121,6 +122,13 @@ related_skills: [cangjie-m184-attribution-retrain, cangjie-m184-three-cycle-mode
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第五节论点二、第七节效能小胜账本、核心概念表自我效能、第1章申克章多处佐证）／V2 ✓（可外推到项目管理、教练辅导等书中未明说场景）／V3 ✓（"先信后会""高自尊可能是低效保护壳"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与学业成就的理论反思》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1989年初版、2001年第二版、编者署名、第二版章节结构与各章作者核对通过；七项Skill的跨文献模型、操作化工具与案例仅部分核对。已核对Lawrence Erlbaum Associates 2001年第二版版权页、目录、ISBN与章节作者。V2 未独立测试（自我调节策略、选择权设计与意志控制工具为纸面迁移，非学习者实测）；V3 未系统检验（不同理论的兼容性、跨文化效度、任务选择权的必要性及意志资源模型的争议未完成实证审查）。
+- **原著底本**：*Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk. 2nd ed., Mahwah, NJ: Lawrence Erlbaum Associates, 2001, x + 322 pp., ISBN 0805835601 / 080583561X.
+- **版本沿革**：初版1989年，书名为*Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*；第二版2001年改题为*Theoretical Perspectives*，重新评估多种理论并增补信息加工观点；Routledge 2009为第二版重印，不是第三版。
+- **编者与章节作者**：Zimmerman与Schunk是编者，不是全书每章的共同作者。第二版各章分别由Zimmerman、Mace等、McCombs、Schunk、Winne、Corno、McCaslin与Hickey等作者撰写；引用时必须标注具体章节作者。
+- **中文题名状态**：本轮未在权威馆藏目录中确认2001年第二版的正式中文全译本。《自我调节学习与学业成就：理论观点/理论反思》仅作为工作译名，不得标为正式出版的中文译本。
+- **理论来源边界**：理论比较四维度（概念起源、科学形态、研究产出、教学效能）来自第二版第1章；三阶段循环模型主要依据Zimmerman 2000年*Handbook of Self-Regulation*章节及第二版第1章的概述；意志控制来自Corno在第二版第6章；四项任务选择权所引Schunk & Zimmerman 1994属于外部文献，不是本书原章内容。
+- **理论边界**：本书是多理论视角的编著，不提供一个统一的自我调节学习理论。归因影响后续动机和策略，但不等于“归因即命运”；自我效能是重要动机信念之一，不是单一总开关；选择权能支持自主调节，但不意味着所有任务都必须赋予完全选择权；意志控制不等同于Baumeister资源耗竭模型。
+- **文本核验限制**：已核对书目、第二版目录与章节作者；未逐章逐页审计所有论证。解析材料内部“第三节框架”“第七节操作”等编号不是原著章节编号；迁移案例不能写成原著实证结果。
+- **书目核对来源**：Routledge官方第二版书目；CiNii Books 2001年版记录；Cambridge/Google Books章节目录；2001年第二版扫描版权页与目录。
+- **审计日期**：2026-12-28
