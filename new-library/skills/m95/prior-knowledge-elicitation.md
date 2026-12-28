@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapters: 1, 4, 6
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +49,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第1、4、6章直接支持先前知识对新学习的影响及诊断必要性；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 通过表达、预测、解释或作品识别学习者已有观念。
+- [ ] 区分误概念、部分理解、经验知识和知识缺失。
+- [ ] 不假设学习者是空白状态，也不要求每节课先完成正式测验。
