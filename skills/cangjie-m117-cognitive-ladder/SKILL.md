@@ -3,7 +3,8 @@ name: cangjie-m117-cognitive-ladder
 description: |
   当你要设计一节课/一门课的学习进阶，或想判断"学生究竟停在哪层思维"时使用。语言信号：「这节课要不要考分析」「怎么从记住走到创造」「高阶思维怎么教」「目标全停在记忆层」。适用于备课搭建学习梯度、评课诊断思维层次、把素养目标翻译成可进阶的阶梯；不适用于纯事实记忆任务或只需一次性告知结论的场合。英文触发：Bloom's taxonomy / cognitive domain / higher-order thinking / six levels / lower-to-higher order.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第2节总纲与学术坐标「认知六层级」；第6节核心论点2/5；第5节五步可复用流程·③归层级；知识章/领会章/应用章/分析章/综合章/评价章
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第2节总纲与学术坐标「认知六层级」；第6节核心论点2/5；第5节五步可复用流程·③归层级；知识章/领会章/应用章/分析章/综合章/评价章（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [taxonomy, cognitive-domain, hierarchy, objective-design, higher-order-thinking]
 related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-verb-level-diagnosis, cangjie-m117-taxonomy-humility]
 ---
