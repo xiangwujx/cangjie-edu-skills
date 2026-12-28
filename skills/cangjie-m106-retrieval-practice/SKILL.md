@@ -6,7 +6,7 @@ source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得
 source_edition: Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick: The Science of Successful Learning*, The Belknap Press of Harvard University Press, Cambridge, MA, 2014 first edition, print ISBN 978-0-674-72901-8, eBook ISBN 978-0-674-41937-7, xi + 313 pages. Peter C. Brown is a writer; Roediger and McDaniel are cognitive psychologists. Source coverage: Harvard University Press/De Gruyter official bibliographic record, frontmatter and complete contents; author-collaborator resource page summarizes Chapters 1–8. No continuous chapter text was obtained, so all chapter mappings are topic-level only and all Skill procedures remain library operationalizations.
 source_chapter:原著正式章节锚点：Chapter 2 “To Learn, Retrieve”（p.23），检索练习/测试效应是核心主题。检索效果依材料、反馈、间隔和难度而变，不等于所有测试都有效。正文未读，章节定位依目录和作者合作研究者摘要。
 tags: [retrieval, testing-effect, self-testing, memory, active-recall]
-related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-fluency-calibration, cangjie-m106-science-learning-loop, cangjie-m106-desirable-difficulties]
+related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-fluency-calibration, cangjie-m106-science-learning-loop, cangjie-m106-desirable-difficulties, cangjie-m106-elaboration-generation]
 ---
 
 # 检索练习：合上书，让记忆自己亮起
@@ -118,6 +118,7 @@ related_skills: [cangjie-m106-spacing-schedule, cangjie-m106-fluency-calibration
 - part-of: `cangjie-m106-science-learning-loop`（九步闭环第三、七步）
 - contrasts-with: `cangjie-m106-elaboration-generation`（检索取已有知识，生成产出新答案）
 
+- composes-with: `cangjie-m106-desirable-difficulties`（检索练习是合意困难的一种重要实现方式，但难度需可承受并提供反馈）
 ## 审计信息
 
 - **三重验证**：V1 ✓（1.2立论二、第2章、4.2检索练习、7.1论点二、六第三步、9.1多处佐证）／V2 ✓（可外推到培训巩固、自学等书中未明说场景）／V3 ✓（"测验是学习工具而非评估终点""28%→39%"为反直觉判断）
