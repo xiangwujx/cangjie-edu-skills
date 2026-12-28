@@ -96,7 +96,7 @@ related_skills: [cangjie-m186-idea-construction-map, cangjie-m186-experience-sou
 ## 相关 skills
 - composes-with: `cangjie-m186-idea-construction-map`
 - composes-with: `cangjie-m186-experience-source-trace`
-- contrasts-with: `cangjie-m186-knowledge-boundary-map`
+- composes-with: `cangjie-m186-knowledge-boundary-map`
 
 - composes-with: `cangjie-m186-inquiry-improvement-loop`
 - contrasts-with: `cangjie-m186-innateness-premise-audit`
