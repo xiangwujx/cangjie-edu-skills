@@ -15,9 +15,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-hidden-curriculum
 
 > **版本与结构规则：**本轮以1990年再版（附新导论） *Life in Classrooms* 为主要原著参照；本书初版于1968年，中文译本于2021年出版。原著正式目录为五章：The Daily Grind、Students' Feelings about School、Involvement and Withdrawal in the Classroom、Teachers' Views、The Need for New Perspectives。人群、表扬、权力、等待与隐性课程是跨章节主题，不是原著各自独立的章节标题。解析文本中的F1—F4、五步程序、模型1—5和四批判透镜均为分析者建构，不能冒充杰克逊原著结构。
 
-> 「学生的大量时间在等待中度过。」【转述·推断，时间结构章·通行表述】
+> 课堂时间可能包含学生等待教师、轮候发言或等待任务转换等经历。【转述·推断；具体类型和比例须由原著段落及观察记录核验】
 
-— 据解析文本「6.核心论点3」与「8.模型2等待审计」【转述·推断】，锚点：时间结构章【推断】、F1人群框架③、6.核心论点3、8.模型2
+— 据解析文本「6.核心论点3」与「8.模型2等待审计」【转述·推断】，锚点：解析文本中的时间结构主题（非原著章节）、F1人群框架③、6.核心论点3、8.模型2
 
 ---
 
