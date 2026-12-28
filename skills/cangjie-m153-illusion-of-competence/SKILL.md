@@ -6,7 +6,7 @@ source_book: 《学习之道》 Barbara A. Oakley（原著 *A Mind for Numbers: 
 source_edition: *A Mind for Numbers*, first edition, Tarcher/Penguin, 2014, ISBN 9780399165245; Chinese translation: 机械工业出版社, 2016, ISBN 9787111552062, 教育无边界字幕组译
 source_chapter: 第4章「Chunking and Avoiding Illusions of Competence」（pp. 51–82）；第17章「Test Taking」（pp. 238–251）；第4章为主要出处，第17章为考试情境补充。
 tags: [illusion-of-competence, retrieval, self-testing, recall, metacognition]
-related_skills: [cangjie-m153-chunking, cangjie-m153-dual-mode-switch, cangjie-m153-metaphor-hook, cangjie-m153-sleep-consolidation]
+related_skills: [cangjie-m153-chunking, cangjie-m153-dual-mode-switch, cangjie-m153-metaphor-hook, cangjie-m153-sleep-consolidation, cangjie-m97-deliberate-practice-loop]
 ---
 
 # 能力错觉探测器：合上书能讲出来，才算真懂

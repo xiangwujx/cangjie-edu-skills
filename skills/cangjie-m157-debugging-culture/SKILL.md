@@ -6,7 +6,7 @@ source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour P
 source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 第1章「Computers and Computer Cultures」（1993年第二版p.19起；调试讨论在正文pp.22–23）、第4章「Languages for Computers and for People」（p.95，包含模块化调试案例）、第5章「Microworlds: Incubators for Knowledge」（p.120）及第6章「Powerful Ideas in Mid-Size Bites」（p.135）。调试的教育价值有原著依据；“调试文化”“错误病历”与班级/组织制度流程为本Skill迁移建构。
 tags: [debugging, error-culture, reflection, iteration, learning-from-failure]
-related_skills: [cangjie-m157-inversion-principle, cangjie-m157-gear-model, cangjie-m157-microworld-design, cangjie-m157-powerful-ideas-audit]
+related_skills: [cangjie-m157-inversion-principle, cangjie-m157-gear-model, cangjie-m157-microworld-design, cangjie-m157-powerful-ideas-audit, cangjie-m107-meaning-not-transferred]
 ---
 
 # 调试文化：把错误从失败改写为可诊断的对象

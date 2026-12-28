@@ -6,7 +6,7 @@ source_book: *Émile, ou De l'éducation* — Jean-Jacques Rousseau；中文译�
 source_edition: Original: La Haye, Jean Neaulme [actual publication associated with Nicolas-Bonaventure Duchesne, Paris], 1762, 4 vols.; work structured in five books (Livres I–V). Modern French reference edition: André Charrak (ed.), GF Flammarion, 2009, ISBN 9782081206922. Chinese translation: *爱弥儿：论教育*, 李平沤译, 商务印书馆, 2016, ISBN 9787100115483.
 source_chapter: Livre II关于事物依赖、儿童经验、破窗与种豆情节；Livre III关于能力与实用知识发展的相关讨论。五要素流程、时间邻近/因果清晰两项检查及组织复盘模型为本Skill建构。
 tags: [natural-consequences, feedback-loop, environment-design, self-discovery, management]
-related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit]
+related_skills: [cangjie-m158-negative-education, cangjie-m158-window-timing, cangjie-m158-pollution-source-diagnosis, cangjie-m158-three-educations-audit, cangjie-m140-experience-loop]
 ---
 
 # 后果反馈环：让客观后果代替权威去教

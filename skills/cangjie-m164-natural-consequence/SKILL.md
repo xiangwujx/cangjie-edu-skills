@@ -6,7 +6,7 @@ source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer�
 source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
 source_chapter: 第三篇“Moral Education”（1861伦敦版，pp. 105–143）：自然反应、任意惩罚、补偿/修复与成人道德示范的讨论。家教版忘带作业等例子为本Skill现代迁移。
 tags: [discipline, natural-consequence, punishment, child-rearing, minimal-intervention]
-related_skills: [cangjie-m164-interest-principle, cangjie-m164-moral-consistency, cangjie-m164-life-activity-matrix]
+related_skills: [cangjie-m164-interest-principle, cangjie-m164-moral-consistency, cangjie-m164-life-activity-matrix, cangjie-m180-natural-logical-consequences]
 ---
 
 # 自然后果：让行为结果施教，任意惩罚最小化

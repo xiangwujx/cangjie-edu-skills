@@ -6,7 +6,7 @@ source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970�
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Full-text witness used in this audit: W. W. Norton, The Norton Library, first published 1971, 84 pp., SBN 393 00596 8, copyright ©1970 Columbia University Press; this is a reprint, not the 1970 Columbia first printing. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
 source_chapter: 无直接章节锚点。1970年讲座仅在p.1出现“equilibrated thought structures”，并在p.56脚注提及“stable equilibrium”；没有系统平衡化过程理论，也没有技术意义上的assimilation/accommodation配对模型；一般意义的“assimilate”见第一讲p.15。该Skill须标为后续理论补充。
 tags: [equilibration, system-change, cognitive-conflict, diagnosis, self-regulation]
-related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, cangjie-m160-genetic-audit, cangjie-m160-five-step-genesis-loop, cangjie-m160-operation-structure-audit]
+related_skills: [cangjie-m160-conflict-design, cangjie-m160-schema-governance, cangjie-m160-genetic-audit, cangjie-m160-five-step-genesis-loop, cangjie-m160-operation-structure-audit, cangjie-m161-disequilibrium-engine]
 ---
 
 # 平衡化机制：同化与顺应如何协调认知结构
