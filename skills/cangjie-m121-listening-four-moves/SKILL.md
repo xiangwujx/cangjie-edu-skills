@@ -116,6 +116,7 @@ related_skills: [cangjie-m121-child-image-first, cangjie-m121-documentation-trac
 - composes-with: `cangjie-m121-emergent-project`（把听到的内容组织成探究）
 - contrasts-with: `cangjie-m121-hundred-languages-lens`（透镜清点通道，倾听负责解码）
 
+- composes-with: `cangjie-m72-listening-base`（把教师倾听原则转为可观察的互动动作）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第13章、第12章、第五节五步流程、第八节表②、倾听三问多处佐证）／V2 ✓（可外推到访谈、咨询、用户研究等书中仅提示的场景）／V3 ✓（"倾听是核心工序而非态度""回应要轻、不纠正理论"为反直觉判断）
