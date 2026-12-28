@@ -3,8 +3,8 @@ name: cangjie-m80-internalization-from-outside-in
 description: |
   当你想弄清一项能力、习惯或概念"究竟从哪来"、或设计学习时想搞清社会互动与个人掌握的关系时使用。语言信号：「先会还是先懂」「他会了自己就独立了吗」「学习是从内还是从外」「怎么把外部变成自己的」。适用于课程设计、亲子语言互动、学徒制培养、共同体学习设计；不适用于纯生物成熟或纯个体内省的议题。英文触发：internalization / from outside in / social before individual / interpsychological to intrapsychological / social precede individual.
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 立论二（内化论）；#4.2「内化 Internalization」与「从外而内 From the Outside In」；第6章童年期科学概念的发展；#9.1「社会前厅论」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary source: Л. С. Выготский, *Мышление и речь: Психологические исследования*, 1934 first Russian edition, Государственное социально-экономическое издательство (ОГИЗ—СОЦЭКГИЗ), Москва—Ленинград; signed for print 1934-12-07, print run 10,000. V. Kolbanovsky edited the volume and wrote the editor's foreword; the foreword and editorial introduction are not Vygotsky's authorial chapters. Source coverage limit: directly read the 1934 Russian edition's title/printing pages, editor foreword/introduction, main passages of Chapters 1–5, and major parts of Chapter 7; Chapter 6 authorial text is not fully verified. Later Russian reprints, English translations and 1935 related papers are not substituted for the 1934 first edition.
+source_chapter: 立论二（内化论）；#4.2「内化 Internalization」与「从外而内 From the Outside In」；第6章童年期科学概念的发展；#9.1「社会前厅论」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；正式章号依据1934年俄语初版七章目录；#4.2/#6/#9.1等为解析文件内部锚点。第6章作者正文未完整核验，相关主张仅作待核线索。
 tags: [internalization, social, mediation, development, learning]
 related_skills: [cangjie-m80-zpd-zone-locator, cangjie-m80-language-mediation, cangjie-m80-scaffold-fade-rhythm]
 ---
