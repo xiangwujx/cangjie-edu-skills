@@ -70,7 +70,7 @@ related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m167-living-ideas-link` 的区别：本 skill 是"诊断"，判定知识是否已死；活观念联结是"治疗"，给知识建立三重联结使其复活。
+- 与 `cangjie-m167-living-ideas-link` 的区别：本Skill检查运用、检验和新组合的证据；活观念联结负责设计相应的激活任务。
 - 与 `cangjie-m167-style-audit` 的区别：风格审计处理"已知内容的表述是否简洁无冗余"；惰性知识审计处理"内容本身是否曾在真实运用中被检验"。
 - 与 `cangjie-m167-few-but-deep` 的区别：少而透是课程取舍原则（教多少、教多深），本 skill 是逐一检测知识活性。
 
@@ -124,7 +124,7 @@ related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cang
 
 ## 相关 skills
 
-- composes-with: `cangjie-m167-living-ideas-link`（诊断出惰性后，用三重联结复活）
+- composes-with: `cangjie-m167-living-ideas-link`（诊断后设计运用、检验和新组合任务）
 - contrasts-with: `cangjie-m167-few-but-deep`（一个管内容取舍，一个管内容活性）
 - audited-by: `cangjie-m167-style-audit`（活性通过后，再审表述是否无冗余）
 - part-of: `cangjie-m167-rhythm-three-stages`（审计结果用于判断所处节奏阶段）
