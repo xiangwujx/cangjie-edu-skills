@@ -6,7 +6,7 @@ source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文�
 source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators (five chapters); 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp., adding “La mesure du langage égocentrique” after Chapter I. English first translation: *The Language and Thought of the Child*, Harcourt, Brace & Company, 1926, trans. Marjorie Warden, five chapters (full scan available); English 3rd ed. revised and enlarged: *The Language and Thought of the Child*, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp.; the added chapter appears as Chapter VI in the English contents. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
 source_chapter: 第I章 “The Functions of Language in Two Children of Six”；第II章儿童间对话类型；第VI章自我中心言语测量。功能分类表应以原著分类为准，解析者归并需另行标注。
 tags: [speech-function, egocentric, socialized, observation, diagnosis]
-related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangjie-m159-clinical-probe, cangjie-m159-nine-step-listening-loop]
+related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangjie-m159-clinical-probe, cangjie-m159-nine-step-listening-loop, cangjie-m182-subject-experience-thinking]
 ---
 
 # 言语功能分类器：先判"说给谁听"，再决定如何回应
@@ -72,6 +72,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangj
 
 - 与 `cangjie-m159-retell-test` 的区别：分类器判"这句话是什么功能"，复述检验测"这段互动里理解是否真的发生"——一个贴标签，一个做实验。
 - 与 `cangjie-m159-monologue-respect` 的区别：分类器是诊断透镜，独白尊重是价值立场与回应原则（不急于纠偏）；先分类，再决定尊不尊重、要不要介入。
+- 跨书路由：本Skill判断言语在互动中的功能，不判断观点是否来自说话者自己的经验。若问题转为发言/作文是否扎根于本人观察、操作和修正经验，转M182主体经验思考。
 
 ---
 
@@ -121,6 +122,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-monologue-respect, cangj
 - composes-with: `cangjie-m159-nine-step-listening-loop`（九步闭环的第一步"功能定类"）
 - contrasts-with: `cangjie-m159-monologue-respect`（诊断透镜 vs 回应立场）
 - composes-with: `cangjie-m159-clinical-probe`（分类后用追问显影思维）
+- contrasts-with: `cangjie-m182-subject-experience-thinking`（言语互动功能分类 vs 思考内容的主体经验归属）
 
 ## 审计信息
 
