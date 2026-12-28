@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 6, The Design of Learning Environments
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +49,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第6章直接支持四种学习环境视角及其协调要求；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 同时审查学习者中心、知识中心、评价中心和共同体中心四种视角。
+- [ ] 检查四种视角是否相互支持，不要求机械等权或逐课评分。
+- [ ] 说明设计取舍与学生学习证据。
