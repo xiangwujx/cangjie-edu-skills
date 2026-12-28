@@ -3,7 +3,8 @@ name: cangjie-m71-vision-leadership
 description: |
   当你是校长/团队负责人，纠结"该给具体指导还是带大家形成共同目标"，或想把组织从"执行指令的官僚末端"变成"专家共同体"时使用。语言信号：「领导该管什么」「怎么形成共同目标」「怎么从管理走向引领」「组织只会执行没活力」。适用于校长领导力、组织转型、变革型领导、愿景共创；不适用于日常事务性管理或只需明确指令的紧急执行。英文触发：visionary leadership / shared goals / from bureaucracy to professional community / goal sharing / change leadership.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「愿景引领与文化建构」；4.2「从官僚组织到专家共同体」；2.2理论革新（重新界定校长领导力）；六.七愿景共建；七.2核心短句；九.1「航海图与指南针论」（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。该Skill的愿景领导框架属于本库对原著主题的操作化；领导责任、专业判断和制度条件不得被简化为个人魅力。
 tags: [leadership, vision, goal-sharing, professional-community, change-leadership]
 related_skills: [cangjie-m71-three-subsystems-lens, cangjie-m71-gradual-reform-path, cangjie-m71-three-principles-lens, cangjie-m71-tech-amplifier-law]
 ---
