@@ -6,7 +6,7 @@ source_book: 《去学校化社会》 伊万·伊利奇
 source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第四章「制度光谱」；第三节「M2制度光谱模型」；表6-1「制度光谱／虚假的公用事业／欢愉性」；表6-2 判断J6、J9（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [institutional-spectrum, conviviality, false-public-utility, platform-governance, evaluation]
-related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
+related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check, cangjie-m75-integration-principle, cangjie-m75-multi-channel-supply, cangjie-m133-academic-freedom-boundary, cangjie-m151-four-foundations-inquiry]
 ---
 
 # 制度光谱定位：把机构放在"欢愉性—操控性"一条线上
