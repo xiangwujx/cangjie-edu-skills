@@ -3,7 +3,8 @@ name: cangjie-m90-teleology-four-critiques
 description: |
   当你读到一段"从A一路进步到B"的教育史叙事，或写完一段历史分析想自查盲区时使用。语言信号：「这就是历史的必然趋势」「一路走向进步」「从落后到先进」「历史证明」。适用于教育史叙事审计、改革论证的批判性审查、任何"进步论"叙述的祛魅；不适用于没有历史叙事、纯当下方案设计的场合。英文触发：teleology critique / whig history / historical inevitability / four critiques / progress narrative.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_chapter: 第7节「理性批判反思」具名对手四人；第3节「论证结构审计」；第8节「认知迁移体系」模型3 演进目的论警惕；第8节实操方法论⑤
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第7节「理性批判反思」具名对手四人；第3节「论证结构审计」；第8节「认知迁移体系」模型3 演进目的论警惕；第8节实操方法论⑤（解析文件内部锚点，非原著正式章节）
 tags: [teleology, critique, historiography, blind-spots, counter-narrative]
 related_skills: [cangjie-m90-five-step-genealogy, cangjie-m90-discipline-vs-whole, cangjie-m90-social-origin-of-ideas, cangjie-m90-school-as-social-organ]
 ---
