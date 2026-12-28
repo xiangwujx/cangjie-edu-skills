@@ -2,8 +2,9 @@
 name: cangjie-m174-four-stage-observation
 description: |
   当你面对一幅幼儿涂鸦，想知道孩子"走到哪一步了"、涂鸦是不是乱画，或想用有序阶段而非"像不像"来观察儿童画时使用。语言信号：「这画的是什么呀」「乱涂一气还是有规律」「孩子画到哪一步了」「怎么看懂儿童画」。适用于家长、幼儿教师观察儿童涂鸦、评价发展位置；不适用于批评"画得不像"，也不把阶段当严格阶梯。英文触发：four stages of drawing / scribble stages / placement shape design image / children's drawing observation.
-source_book: 《艺术般的涂鸦》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」·核心立论其一；第4节（一）档案单元；第5节涂鸦观察法·第一步；第6节金句①；档案章【转述·推断：归属】
+source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
+source_edition: 1st ed., Basic Books, New York, 1980, 280 pp., ISBN 0465004512. Paperback reprint, Basic Books, 1982, ISBN 9780465004553. Chinese translation: *艺术涂抹：论儿童绘画的意义*, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. Important external source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969.
+source_chapter: Gardner全书对Kellogg儿童画档案与形态发展研究的讨论；“放置—形状—设计—图像”四阶段分类源自Kellogg 1969年*Analyzing Children's Art*，Gardner在本书中加以分析，不是Gardner原创阶段模型。
 tags: [scribble-stages, form-development, observation, kellogg, child-drawing]
 related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-observation-loop, cangjie-m174-oscillation-permission]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-obs
 
 ## R — 原文 (Reading)
 
-> 「涂鸦是有序的，不是混乱——放置、形状、设计、图像，四阶段依次展开。」【转述·推断】
+> 「凯洛格将儿童涂鸦形态归纳为放置、形状、设计与图像等发展序列；Gardner在本书中讨论并分析这一研究。」【转述·推断】
 
 — 据解析文本「第6节 核心观点与金句①」与「第2节 核心立论其一」【转述·推断】，锚点：档案章、第4节档案单元、第5节涂鸦观察法第一步、凯洛格（Kellogg 1969）档案
 
@@ -20,7 +21,7 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-obs
 
 ## I — 方法论骨架 (Interpretation)
 
-加德纳以凯洛格的百万儿童画档案为地基，指出涂鸦不是混乱，而是有序的形态发生：先是"放置"（满纸涂抹与角落偏爱），继而是"形状"（圆、十字、方、三角等基本形出现），再是"设计"（形状的重复、组合、对称），最后才是"图像"（形状被指认为事物并叙事化）。
+Gardner借助Rhoda Kellogg的儿童画档案与形态分类讨论涂鸦发展。大规模档案的采集与“放置—形状—设计—图像”分类主要归于Kellogg，而非Gardner原创。先是"放置"（满纸涂抹与角落偏爱），继而是"形状"（圆、十字、方、三角等基本形出现），再是"设计"（形状的重复、组合、对称），最后才是"图像"（形状被指认为事物并叙事化）。
 
 机制是"形态定位"：先判断孩子处于哪一阶段，再谈意义。它对抗"涂鸦即混乱"的轻视，也对抗"涂鸦即杰作"的浪漫——四阶段提供客观坐标。加德纳特别声明：序列是描述性的形态发生编年，不是规范性能力阶梯；儿童可在阶段间回摆，图像期也不是终点。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-obs
 - **问题**：儿童涂鸦是否只是混乱的乱涂？
 - **方法论的使用**：对百万张儿童画作形态分析，发现"放置—形状—设计—图像"的有序展开。
 - **结论**：涂鸦不是混乱，而是有序的形态发生。
-- **结果**：四阶段进入教材，成为家长与教师观察儿童画的通用语。
+- **结果**：四阶段分类成为儿童画研究中常被引用的观察框架之一；其适用范围与文化边界仍需审查，不能作为通用年龄常模。
 
 ### 案例 2：涂鸦观察法第一步·四阶段定位（第5节）
 - **问题**：家长如何观察孩子的涂鸦？
@@ -116,6 +117,12 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-scribble-obs
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2节核心立论其一、第4节档案单元、第5节第一步、第6节金句①多处佐证）／V2 ✓（可外推到幼儿美术活动设计、发展档案记录等书中未明说场景）／V3 ✓（"涂鸦有序非混乱""序列是编年非阶梯"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术般的涂鸦》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1980年英文原著、1982年平装本及1994年中文译本书目信息核对通过；凯洛格四阶段模型的来源归属已纠正；其余模型与案例仅部分核对。V2 未独立测试（观察流程、作品档案和家长点评仅为纸面迁移）；V3 未系统检验（四阶段跨文化普遍性、艺术发展与年龄/能力关系、意义指派的先后顺序未完成实证审查）。
+- **原著底本**：Howard Gardner, *Artful Scribbles: The Significance of Children's Drawings*. New York: Basic Books, 1980, 280 pp., ISBN 0465004512.
+- **平装再版**：Basic Books, 1982, ISBN 9780465004553.
+- **中文译本**：《艺术涂抹：论儿童绘画的意义》，霍华德·加德纳著，兰金仁、高金利译，中国商业出版社，1994，ISBN 9787504428387。
+- **关键外部来源**：Rhoda Kellogg, *Analyzing Children's Art*. Palo Alto: National Press Books, 1969. “放置—形状—设计—图像”四阶段分类及大量儿童画档案主要归于Kellogg；Gardner在本书中分析并借助其研究，不应把四阶段模型或“百万张档案”的原始采集工作归为Gardner原创。
+- **理论归属规则**：儿童涂鸦、图像形成、符号实践、艺术活动与意义解释等为Gardner本书讨论；四阶段形态分类源自Kellogg；符号系统理论的重要来源包括Nelson Goodman。双重免疫、涂鸦观察五步法、阶段定位卡、成长档案和句法—语义观察流程均为本Skill建构。
+- **文本核验限制**：已核对版本信息及Kellogg/Gardner的基本来源边界；本轮未逐页核验全书。解析材料内部的“第1节—第6节”编号不是Gardner原著章节编号。四阶段序列不应作为固定年龄标准或所有儿童必经的普遍阶梯。
+- **书目核对来源**：Basic Books书目；Howard Gardner官方履历；中国商业出版社1994年译本馆藏记录；Kellogg 1969年原著书目。
+- **审计日期**：2026-12-28
