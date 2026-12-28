@@ -3,8 +3,8 @@ name: cangjie-m110-future-wise-nine-steps
 description: |
   当你要系统设计一门课程、一次研学或一轮自我学习，希望从"教什么"到"谁负责"完整闭环而非只做局部优化时使用。语言信号：「怎么系统设计一门课」「完整流程」「从教什么到怎么教」「研学怎么设计」。适用于课程设计、研学课程开发、系统自我学习；不适用于单节课微调或资源极度受限的场景。英文触发：course design framework / end-to-end learning design / nine-step loop / backward design.
 source_book: 《为未知而教，为未来而学》 戴维·珀金斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列4.1/4.2、六、9.1/9.2、立论与原则编号等按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 六「未来智慧教学九步闭环」；六「九步闭环实操：三角函数改造」；9.2「从书本到方法论的迁移路径」（其中4.1/4.2/六/9.1/9.2、立论、模型和步骤编号为解析文件内部锚点，非原著正式章节）
+source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
+source_chapter:无原著九步模型。作者在Chapter 1结尾明确概括全书四项quests：识别有生活价值的学习、选择内容、以合适方式教出其价值、建构课程。旧Skill九步闭环是解析者跨主题拼接，撤销作者归属；四项任务的流程化检查点属于本库操作化。
 tags: [nine-step, course-design, end-to-end, study-tour, learning-loop]
 related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-driver-culture-handover]
 ---
