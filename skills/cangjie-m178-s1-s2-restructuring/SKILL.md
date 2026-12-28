@@ -3,8 +3,8 @@ name: cangjie-m178-s1-s2-restructuring
 description: |
   当你面对一个模糊、断裂、看似无解的问题，想把它从一团乱麻重组成"各部分各就其位"的清晰结构时使用。语言信号：「这问题一团乱麻」「想不通卡住了」「怎么把关系理顺」「换个角度看就通了」。适用于解题、诊断复杂问题、方案设计、创意突破；不适用于信息充分只需按标准流程执行的常规任务。英文触发：S1 to S2 restructuring / bad gestalt to good gestalt / Aha insight / reorganize the field.
 source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
-source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
-source_chapter: 原著关于坏格式塔向好格式塔重组的论述，以及第1章平行四边形面积、第2章桥梁问题等案例。S1→S2符号框架是解析者建构，非Wertheimer原著的正式符号系统。
+source_edition: Original edition: Harper & Brothers, New York, 1945, 224 pp., edited by Solomon E. Asch. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; the 1959 edition adds three chapters absent from the 1945 first edition: “The Bridge Problem,” “Plus Three, Minus Three,” and “The Square of a Binomial, Learning Arithmetic.” Later reprints include Harper & Row 1971 and the University of Chicago Press Phoenix edition 1982 (reprint of the enlarged edition). Springer/Birkhäuser 2020 reprints the 1945 first edition with a new introduction by Viktor Sarris; it is not the 1959 enlarged edition. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 1945年初版第1章“The Area of the Parallelogram”及关于结构重组的论述；1959增订版新增第2章“The Bridge Problem”可作补充案例。S1→S2符号框架是解析者建构，非Wertheimer原著的正式符号系统；1987年中译本底本版本尚未确认。
 tags: [restructuring, gestalt, insight, problem-solving, S1-S2]
 related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recentering, cangjie-m178-aha-incubation, cangjie-m178-three-principles]
 ---
