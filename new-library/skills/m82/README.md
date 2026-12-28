@@ -42,3 +42,6 @@
 ## 最终验收
 
 m82六项Skill均已accepted并通过交叉审计。最终报告：`../../sources/m82-final-acceptance-2026-12-27.md`。source_coverage为bibliographic_and_partial_text；1978年版第1–4章1930年稿的文本学争议保留。
+
+## 2026-12-28结构补充
+六项Skill已补入claim_status与按功能定制的quality_checks；R/I/A1/A2/E/B结构复核通过。1978年编选集与所谓1930年《Tool and Symbol》稿的文本归属争议继续保留。
