@@ -6,7 +6,7 @@ source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
 source_edition: 《礼记·学记》，古汉语篇章，今本《小戴礼记》四十九篇之一；《礼记》编纂传统归戴圣，但《学记》篇章作者与成篇年代未定，旧题乐正克说不作定论。数字底本：Chinese Text Project《学记》页面说明以《武英殿十三经注疏》本《礼记正义》为底本，并列《阮元校刻十三经注疏》等版本；与中华古籍原文库17段全文对读。James Legge 1885年英译仅作辅助，不替代古汉语原文。原文全文17段已取得并逐段核对；注疏训诂未逐项完成。
 source_chapter:原文锚点：第9段“道而弗牵，强而弗抑，开而弗达”。强调引导、勉励和启发的边界，不等于教师不讲授或不提供示范。旧解析文件的三条规则操作化、四问和模型均为内部锚点。
 tags: [shanyu, guidance, heuristic, teaching, prompting]
-related_skills: [cangjie-m108-yushi-sunmo, cangjie-m108-four-faults-remedy, cangjie-m108-question-bell-rhythm, cangjie-m108-teaching-learning-growth]
+related_skills: [cangjie-m108-yushi-sunmo, cangjie-m108-four-faults-remedy, cangjie-m108-question-bell-rhythm, cangjie-m108-teaching-learning-growth, cangjie-m108-five-step-reading-audit]
 ---
 
 # 善喻三则：引导而不牵、激励而不抑、开启而不达
@@ -119,6 +119,7 @@ related_skills: [cangjie-m108-yushi-sunmo, cangjie-m108-four-faults-remedy, cang
 - composes-with: `cangjie-m108-question-bell-rhythm`（问答节奏落地善喻）
 - audited-by: `cangjie-m108-five-step-reading-audit`（引用前做现代审计）
 
+- composes-with: `cangjie-m108-teaching-learning-growth`（教学相长揭示学习困难，善喻规定教师如何回应）
 ## 审计信息
 
 - **三重验证**：V1 ✓（善喻段经文4、第2节核心立论⑦、第8节模型2、第7节纠偏三多处佐证）／V2 ✓（可外推到带教、亲子、写作辅导等书中未明说场景）／V3 ✓（"引导而不牵、开启而不达"为反直觉的引导纪律）
