@@ -12,7 +12,7 @@ source_page_anchor_2020: 未核验；不得沿用1996版页码
 supplementary_primary_source: 施良方《西方课程探究范式探析》，1994，《华东师范大学学报（教育科学版）》12(3):27-33，实践范式见印刷页29-30
 supplementary_primary_source_url: https://xbjk.ecnu.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=10279
 evidence_status: supplementary-primary-source-grounded; book-chapter-pending
-related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-process-inquiry-model, cangjie-m116-critical-inquiry-model]
+related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-process-inquiry-model, cangjie-m116-critical-inquiry-model, cangjie-m175-community-of-inquiry, cangjie-m179-confucian-inquiry-community, cangjie-m182-public-discourse-gate]
 ---
 
 # 实践模式与集体审议
@@ -53,6 +53,8 @@ related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-process-inquiry
 
 ## B — 边界
 - 集体审议不等于简单投票或意见汇总。
+- 与M175/M179探究共同体区分：本Skill围绕具体课程实践问题组织多方审议并形成情境化行动；M175组织课堂共同问题、理由检验和探究规范；M179强调儒家教学相长、个别化启发时机与师生双向成全。
+- 与M182公共论述守门律区分：本Skill负责课程实践中的问题审议和行动改善；M182负责决策过程是否建立真实异议通道、记录未采纳意见和复议机制。
 - 实践判断不能免除证据责任。
 - 不把情境性判断扩展为拒绝理论或拒绝一般原则。
 - 本 Skill 的具体程序须经第九章原文核验后定稿。
@@ -66,3 +68,4 @@ related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-process-inquiry
 - 状态：已有施良方1994年一手论文的平行证据；《课程理论》对应章节待核。
 - 版本边界：1996年初版页码仅用于定位；2020年第二版页码未核。
 - 禁止：不得把本 Skill 的通用分析流程冒充原著固定程序。
+- routes-to: `cangjie-m175-community-of-inquiry`、`cangjie-m179-confucian-inquiry-community`（按课堂探究组织方式分流）、`cangjie-m182-public-discourse-gate`（决策程序的异议与复议机制）
