@@ -68,7 +68,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 - 与 `cangjie-m165-selective-tradition-lens` 的区别：透镜做横向的"在场/缺席"切片；本 skill 做纵向的"何时被定为正统"的追踪。
 - 与 `cangjie-m165-labeling-audit` 的区别：标签审计审命名后果链；本 skill 查命名的"来历史"（何时出现、替代了什么）。
-- 与 `cangjie-m165-technization-critique` 的区别：本 skill 追来历；技术化批判审"效率/中立"这类词如何把政治改写为技术。\n- 与M94胜者史学审计的区别：本Skill以课程文件和制度节点追踪课程常识的制度化；M94审查学科史叙事的作者立场、分期合法化和失声传统。若只需核实制度化节点，不推断叙事者动机；若要审查正史如何建构学术合法性，则转M94。
+- 与 `cangjie-m165-technization-critique` 的区别：本 skill 追来历；技术化批判审"效率/中立"这类词如何把政治改写为技术。
+- 与M94胜者史学审计的区别：本Skill以课程文件和制度节点追踪课程常识的制度化；M94审查学科史叙事的作者立场、分期合法化和失声传统。若只需核实制度化节点，不推断叙事者动机；若要审查正史如何建构学术合法性，则转M94。
 
 ---
 
@@ -125,7 +126,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 - composes-with: `cangjie-m165-selective-tradition-lens`（横向缺席清单＋纵向来历）
 - composes-with: `cangjie-m165-hidden-curriculum-decode`（把日常规则追到起点）
 - composes-with: `cangjie-m165-labeling-audit`（查命名史是回溯的一种）
-- contrasts-with: `cangjie-m165-technization-critique`（追来历 vs 审"效率/中立"预设）\n- contrasts-with: `cangjie-m94-winner-history-audit`（制度化谱系追踪 vs 史学叙事政治审查）
+- contrasts-with: `cangjie-m165-technization-critique`（追来历 vs 审"效率/中立"预设）
+- contrasts-with: `cangjie-m94-winner-history-audit`（制度化谱系追踪 vs 史学叙事政治审查）
 
 ## 审计信息
 
