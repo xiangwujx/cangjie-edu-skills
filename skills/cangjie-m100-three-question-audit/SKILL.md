@@ -3,8 +3,8 @@ name: cangjie-m100-three-question-audit
 description: |
   当你评估一个教育科技产品、平台、采购方案或数字化项目，想拆解"中立工具"幻觉、看清背后的利益结构时使用。语言信号：「这工具到底谁受益」「数据归谁」「谁付钱谁获利」「是不是又是资本收割」。适用于教育科技尽调、采购评估、政策分析、写批判性评论；不适用于纯技术功能测评或已定案的快速采购执行。英文触发：who benefits who pays whose data / political economy of edtech / power analysis / critical technology audit.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、表格和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节核心立论其四「技术作为社会过程：谁受益、谁付费、数据归谁」；第4节F4技术即社会过程；第5节炒作冷却法第三步；第7节纠偏三（三问非情绪化）；第8节认知迁移「三问审计」（解析文件内部锚点，非原著正式章节）
+source_edition: Neil Selwyn, *Education and Technology: Key Issues and Debates*, third edition, Bloomsbury Academic, London/New York, 2022, 232 pages, ISBN 978-1-350-14554-2 (hardback), 978-1-350-14555-9 (paperback), 978-1-350-14553-5 (ePDF), 978-1-350-14556-6 (eBook). First edition 2011; the 2022 third edition adds AI, automation and sustainability material. Source coverage: Bloomsbury-authorized preview includes copyright page, contents, third-edition preface, “How to Use This Book” and part of Chapter 1 only; Chapters 2–8 continuous text were not read. Supplementary author sources: Selwyn (2004) “Reconsidering Political and Popular Understandings of the Digital Divide,” *New Media & Society*, 6(3), pp.341–362, DOI 10.1177/1461444804042519; Selwyn (2009) “The Digital Native—Myth and Reality,” *Aslib Proceedings*, 61(4), pp.364–379, DOI 10.1108/00012530910973776. These are independent papers, not chapters of the 2022 book.
+source_chapter:全库共享教育技术政治经济审查工具，不对应Selwyn 2022年原著命名方法或单一章节。“谁受益、谁付费、数据归谁”是本库基于技术社会过程的操作化。旧解析文件第2/4/5/7/8节均为内部锚点。
 tags: [political-economy, power, data-ownership, edtech, audit, stakeholders]
 related_skills: [cangjie-m100-hundred-year-analogy, cangjie-m100-four-layer-definition, cangjie-m100-second-level-divide, cangjie-m100-institutional-assumption-audit]
 ---
