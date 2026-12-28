@@ -11,6 +11,8 @@ related_skills:
   - cangjie-m130-concept-map-proposition-design
   - cangjie-m130-gowin-vee-knowledge-production
   - cangjie-m130-concept-map-structure-audit
+  - cangjie-m119-big-idea-content-prioritization
+  - cangjie-m116-curriculum-chain-consistency-audit
 ---
 
 # 概念图课程规划
