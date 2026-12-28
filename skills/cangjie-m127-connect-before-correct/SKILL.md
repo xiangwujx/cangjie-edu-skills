@@ -1,11 +1,11 @@
 ---
 name: cangjie-m127-connect-before-correct
 description: |
-  当孩子（或下属、学生）做出看似违规、犯错、不可理喻的行为，你的第一反应是想斥责、纠正、立刻制止时使用。语言信号：「他怎么又这样」「先骂一顿再说」「 rule就是rule」「这孩子故意的吧」。适用于亲子冲突、课堂违纪管理、纠正性反馈、服务投诉处理；不适用于有即时安全危险、必须先制止再谈的场合，也不把理解当成纵容。英文触发：connect before correct / understand before discipline / hear the reason first / see the person before the mistake.
+  当儿童做出看似违规或不合常理的行为，而成人尚不清楚其具体意图、需要或情境原因，容易把行为直接等同于道德过错时使用。核心动作是先询问并理解行为意图，再区分“意图可理解”与“行为边界仍需遵守”。本Skill不负责修复已经破裂的情感连接；若对方正处于防御、受伤或关系中断状态，应优先使用 M129 的连接优先流程。英文触发：understand intent before correction / distinguish intention from behavior / ask why before judging.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
 source_chapter: 2.4「现实价值·玫瑰与病中的奶奶」；4.2「完整儿童观」；6「心灵教育九步闭环·第四步自尊守护」；9.1「玫瑰三问」
-tags: [connection, empathy, discipline, self-esteem, diagnosis]
-related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-study-the-child, cangjie-m127-five-education-lens]
+tags: [intention, listening, correction, empathy, behavior-boundary]
+related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-study-the-child, cangjie-m127-five-education-lens, cangjie-m129-connect-before-correct]
 ---
 
 # 玫瑰三问：先连接后纠正，先看到人再看到错
@@ -48,25 +48,22 @@ related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-study-the-child, c
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 孩子/学生又"犯规"，你本能想立刻训斥，但想知道行为背后的原因。
-2. 团队里有人违反流程，你想先弄明白动机再决定如何处理。
-3. 面对"问题孩子/问题员工"，想停止贴标签、先理解其处境。
-4. 顾客投诉或对方发火，想先平复关系而不是先辩对错。
-5. 你意识到上次"直接纠正"让对方关闭了沟通，想换一种顺序。
+1. 孩子做出看似违规的行为，但你不确定其真实意图或情境原因。
+2. 你担心自己把善意动机和不当行为混为一谈，想先理解再纠正。
+3. 你需要用开放问题听取儿童解释，并据此共同补救。
+4. 你希望避免把一次行为直接定性为故意、懒惰或品德问题。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他怎么又这样 / 先骂一顿再说」
-- 「这孩子/这人就是故意的」
-- 「规矩就是规矩 / 不守规矩就该罚」
-- 英文：connect before correct / hear the reason first / see the person before the mistake
+- 「我还不知道他为什么这样做 / 先问清楚意图」
+- 「怎样区分动机和行为 / 他是不是有自己的理由」
+- 「理解了意图后，规则还要怎么守」
+- 英文：understand intent before correction / distinguish intention from behavior / ask why before judging
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m127-self-esteem-guard` 的区别：本 skill 管"纠正前的顺序"（先问为什么），自尊温度计管"评价的分寸"（这句话增强还是摧毁自尊）；前者是动作顺序，后者是评价校准。
-- 与 `cangjie-m127-study-the-child` 的区别：研究孩子是长期建立档案、理解整个人的底层功夫；本 skill 是具体冲突当场的即时追问。
-
----
+- 与M129连接优先流程不同：本Skill先查明行为意图并区分意图与行为边界；M129先修复关系通道和情绪防御，再进入纠正。若对方拒绝沟通或处于明显防御状态，优先使用M129。
+- 与 cangjie-m180-mistaken-goals-translator 的区别：本Skill从具体行为情境中询问意图；错误目标翻译器使用四目标假设框架解释反复出现的行为模式。
 
 ## E — 可执行步骤 (Execution)
 
