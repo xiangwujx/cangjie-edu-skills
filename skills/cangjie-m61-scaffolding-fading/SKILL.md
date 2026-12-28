@@ -119,6 +119,8 @@ related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loo
 - composes-with: `cangjie-m61-cognitive-apprenticeship`（外显专家过程作为支持形态之一）
 - audited-by: `cangjie-m61-design-research-loop`（验证撤架时机是否有效）
 
+- contrasts-with: `cangjie-m104-scaffolding-fading`（M104关注协作与认知责任分配中的支架，M61聚焦学习科学中的支架配置与渐退）
+- contrasts-with: `cangjie-m138-scaffolding-fading`（M138聚焦认知负荷与专长逆转条件下的渐退，M61聚焦学习者支持的综合设计）
 ## 审计信息
 
 - **三重验证**：V1 ✓（2.5总纲二、3.3对读二、第3章pp.53–71、第4章pp.72–92多处佐证）／V2 ✓（可外推到带教、写作训练、编程入门等书中未明说场景）／V3 ✓（"指导更多反而思考更多""指导量与思考量非简单反比"为反直觉判断）
