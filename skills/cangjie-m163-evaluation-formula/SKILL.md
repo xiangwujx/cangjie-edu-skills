@@ -117,7 +117,7 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ## 相关 skills
 
-- composes-with: `cangjie-m163-assessment-loop`（公式是闭环判断环节的灵魂）
+- composes-with: `cangjie-m163-assessment-loop`（描述—判断框架提醒闭环显性呈现判断）
 - composes-with: `cangjie-m163-dual-reference`（判断前先用双轨解释分数）
 - part-of: `cangjie-m163-assessment-loop`（三段链以目标陈述为起点）
 
