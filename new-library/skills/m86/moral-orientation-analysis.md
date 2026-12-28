@@ -1,8 +1,10 @@
 ---
 name: kohlberg-moral-orientation-analysis
 source_book: The Psychology of Moral Development (1984), ch.2; source chapter: Moral Stages and Moralization (1976)
+source_chapters: "Chapter 2 — Moral Stages and Moralization (1984); underlying 1976 article Moral Stages and Moralization"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +50,8 @@ Kohlberg 1976年原文区分四种道德取向：规范秩序、效用后果、�
 
 ## 验收
 1976年原始章节直接支持四种取向及其与阶段的区分；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 准确区分规范秩序、效用后果、正义/公平和理想自我四种取向。
+- [ ] 将“理由关注什么”与“推理结构如何组织”分开，不把取向当作阶段或人格类型。
+- [ ] 允许同一回答包含多种取向，并以完整理由而非单个词语编码。
