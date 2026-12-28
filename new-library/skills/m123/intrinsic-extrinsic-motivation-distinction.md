@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_chapter_theme
 claim_status: author_framework_plus_analyst_operationalization
 tags: [deci, self-determination-theory, intrinsic-motivation, extrinsic-motivation]
-related_skills: [cangjie-m123-autonomy-supportive-context-design, cangjie-m123-controlling-informational-context-diagnosis, cangjie-m123-reward-and-intrinsic-motivation-evidence]
+related_skills: [cangjie-m123-autonomy-supportive-context-design, cangjie-m123-controlling-informational-context-diagnosis, cangjie-m123-reward-and-intrinsic-motivation-evidence, cangjie-m109-motivation-cognitive-drive]
 ---
 
 # 内在与外在动机：区分行动的兴趣来源与外部调节
