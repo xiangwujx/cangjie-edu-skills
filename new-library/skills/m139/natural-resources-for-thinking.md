@@ -41,3 +41,4 @@ source_chapters:
 - perplexity-first
 - activity-based-thinking
 - complete-act-of-thought
+- cangjie-m140-thinking-in-education
