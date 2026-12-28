@@ -3,8 +3,8 @@ name: cangjie-m111-writing-as-thinking
 description: |
   当你有一个模糊的直觉、写不出来或讲不清，想借写作把模糊逼成清晰、暴露思维缝隙时使用。语言信号：「我大概懂但写不出来」「写出来才发现有漏洞」「讲给外行听才真正懂」。适用于学术写作、代码注释、教学讲稿、费曼式短文、复盘记录；不适用于写作会替代必要验证的场景，或只需口头快速沟通的场合。英文触发：writing as thinking / clarify by writing / Feynman technique / expose gaps / teach to learn.
 source_book: 《数学觉醒》 戴维·贝西
-source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 四.1 M6写作即理解模型；三.1认知贡献；三.2费曼论点F7；四.3原则3；六.1底层框架F5（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
+source_edition: David Bessis, *Mathematica : une aventure au cœur de nous-mêmes*, Éditions du Seuil, Paris, 2022-01, 361 pages (some catalogues record 368), print ISBN 978-2-02-149397-9, eBook ISBN 978-2-02-149398-6. French original is the target edition. English translation: *Mathematica: A Secret World of Intuition and Curiosity*, Yale University Press, 2024, translated by Kevin Frey, 330 pages; auxiliary only. Source coverage: French National Library and publisher records, complete 20-chapter contents, official French description, and APMEP professional review (2023) with specific quotations/paraphrases from Chapters 9, 11, 12 and 13; no continuous French chapter text or full-book searchable scan was obtained. All old internal section/model numbers are not original chapter references.
+source_chapter:无可确认的独立原著章节/作者方法锚点。当前法语材料不足以确认“写作即理解”为Bessis独立提出的模型；已合并为System 3中的可选外化校验工具，不再单列作者专属Skill。旧解析文件M6、三.1/3.2、四.3、六.1均为内部锚点。
 tags: [writing, clarification, feynman, expose-gaps, understanding]
 related_skills: [cangjie-m111-system3-loop, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
