@@ -1289,12 +1289,7 @@
         "name": "cangjie-m101-dual-case-juxtaposition",
         "description": "已退役：本Skill原有“双案例并置法”没有原著依据，且其有效内容已并入 cangjie-m101-domain-split-design。不得再作为独立方法触发；遇到物理知识与数量知识的机制比较任务时，改用 domain-split-design。",
         "related_skills": [],
-        "relations": [
-          {
-            "type": "composes-with",
-            "target": "cangjie-m101-logic-triad-audit"
-          }
-        ],
+        "relations": [],
         "trigger": "",
         "source_book": "《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里",
         "tags": [
