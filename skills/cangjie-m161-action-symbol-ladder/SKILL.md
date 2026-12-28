@@ -128,4 +128,3 @@ related_skills: [cangjie-m161-image-vs-operation, cangjie-m161-maturity-training
 - **文本核验限制**：已核对书目、两部分文本来源、目录与部分可检索正文；未完成全书逐页核验。液体守恒等经典任务如非本书直接案例，须标明来自Piaget其他研究或后续教材，不能挪作本书原著案例。
 - **书目核对来源**：NLM Catalog；Indiana University图书馆目录；CiNii Books；文化教育出版社1981年译本馆藏记录；教育科学出版社2018年译本馆藏记录。
 - **审计日期**：2026-12-28
-- **蒸馏时间**：2026-12-18
