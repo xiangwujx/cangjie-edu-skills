@@ -120,6 +120,7 @@ related_skills: [cangjie-m74-five-category-skeleton, cangjie-m74-experiment-touc
 - contrasts-with: `cangjie-m74-experiment-touchstone`（概念审理 vs 实证检验）
 - audited-by: `cangjie-m74-experiment-touchstone`（定义主张须经实验检验）
 
+- composes-with: `cangjie-m74-dual-subject-configuration`（概念定义与学教双主的课堂配置相互校准）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第二节、第四节概念表、第五节真问题三、第七节对手表、第八节模型④、第六节金句表多处锚定）／V2 ✓（可外推到概念教学、论文写作、术语治理、理论前提审计）／V3 ✓（"定义是路标非界碑"为反直觉判断）
