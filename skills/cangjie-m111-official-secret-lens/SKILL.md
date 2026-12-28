@@ -3,7 +3,8 @@ name: cangjie-m111-official-secret-lens
 description: |
   当你学数学或一门符号密集型专业，觉得"公式都背了还是不会用""看懂了但说不清"，想分清自己是在记文本还是在建图像时使用。语言信号：「符号都背了还是不会用」「看懂了却讲不出」「这只是官方说法」。适用于学数学、学编程、学任何专业、把内隐经验显性化；不适用于纯记忆任务或只需照抄执行的标准流程。英文触发：official vs secret math / tacit vs explicit knowledge / symbols vs intuition / surface understanding.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M1官方/秘密双层模型；二.1知觉优先主张；六.1底层框架F1官方/秘密二分；二.4原文金句C级
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M1官方/秘密双层模型；二.1知觉优先主张；六.1底层框架F1官方/秘密二分；二.4原文金句C级（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [dual-layer, tacit-knowledge, intuition, symbols, understanding]
 related_skills: [cangjie-m111-mental-image-anchor, cangjie-m111-system3-loop, cangjie-m111-writing-as-thinking]
 ---
