@@ -3,6 +3,7 @@ name: cangjie-m143-rule-minimization
 description: |
   当你需要立规矩、定制度、做承诺管理，却在"管太死"与"太放纵"之间摇摆，或遇到规则朝令夕改、口径不一、边界被反复 invasion 时使用。语言信号：「规矩定了没人执行」「到底管严还是管松」「朝令夕改」「各有各的说法」「管太细还是太放」。适用于家规制定、团队制度设计、自我承诺管理、平台规则设计；不适用于需要详细流程SOP或一次性场景。英文触发：rule minimization / consistency over strictness / liberty vs license / few rules strictly kept.
 source_book: 《教育漫话》 约翰·洛克
+source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 4.2概念五·自由与放纵（Liberty vs. Licentiousness）；7.1论点五自由—放纵边界论；9.2思维模型四规则最小化；附录工具三
 tags: [rules, consistency, boundary, discipline, liberty]
 related_skills: [cangjie-m143-four-tier-priority, cangjie-m143-honor-lever, cangjie-m143-autonomy-handover, cangjie-m143-seven-step-loop]
