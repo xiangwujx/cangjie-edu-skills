@@ -1,7 +1,7 @@
 ---
 name: cangjie-m172-three-pillar-audit
 description: |
-  当你设计或审查一门艺术/美育课程，想检查它是否只教了技巧却漏了发展规律与创作能力，或想给课程结构做体检时使用。语言信号：「这门课到底覆盖了什么」「光教画画技巧够不够」「课程结构完整吗」。适用于艺术课程设计、美育方案审查、培训体系规划；不适用于单节具体技巧课的执行。英文触发：three pillars / arts curriculum audit / development creation knowledge / curriculum coverage / project zero.
+  当你设计或审查艺术/美育课程，想检查艺术发展、教育与知识传递、创造力是否得到适当关注时使用。语言信号：「课程是否只教技巧」「发展过程和创作能力是否被忽略」「课程结构覆盖是否完整」。适用于艺术课程设计和美育方案审查；三维框架是本Skill对原著五部分的重组，不是Gardner提出的正式模型。英文触发：arts curriculum audit / development / education and knowledge transmission / creativity.
 source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
 source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049.
 source_chapter: 全书五部分。将艺术发展、艺术创造力与艺术知识概括为“三支柱”是本Skill对全书研究主题的重组，不是原著正式目录或Gardner明确命名的三柱模型。
