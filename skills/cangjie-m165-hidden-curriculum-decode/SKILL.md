@@ -133,12 +133,11 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-labeling-au
 
 ## 审计信息
 
-- **验收状态**：V1 版本沿革、中文译本对应关系、八章结构及主要概念锚点核对通过；各Skill的迁移模型和具体案例仅部分核对。已核对1979年英文初版、1990年英文第二版、2004年第三版及2001年中文译本。中文译本包含“第二版序言”，目录为八章结构，与1990年第二版对应；不应误标为1979年初版的逐字直译。尚未完成英文原著逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（迁移案例仅作文本推演）；V3 未系统检验（反例与理论边界为文本分析，非实证测试）。
-- **原著底本**：Michael W. Apple, *Ideology and Curriculum*. 1st ed., London: Routledge & Kegan Paul, 1979.
-- **英文版本**：2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp.; 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback).
-- **中文译本**：《意识形态与课程》，迈克尔·W.阿普尔著，黄忠敬译，华东师范大学出版社，2001，ISBN 9787561727713。馆藏目录及中文目录包含第二版序言，故本轮以1990年第二版作为中文译本对应底本。
-- **八章结构（1990年第二版目录）**：1 “On Analyzing Hegemony”（p.1）；2 “Ideology and Cultural and Economic Reproduction”（p.26）；3 “Economics and Control in Everyday School Life”（p.43）；4 “Curricular History and Social Control”（p.61）；5 “The Hidden Curriculum and the Nature of Conflict”（p.82）；6 “Systems Management and the Ideology of Control”（p.105）；7 “Commonsense Categories and the Politics of Labeling”（p.123）；8 “Beyond Ideological Reproduction”（p.154）。
-- **理论归属规则**：霸权分析、文化/经济再生产、隐性课程、系统管理意识形态、常识分类与标签政治、超越意识形态再生产等为Apple本书讨论主题。隐性课程概念的早期经典来源应同时参照Philip W. Jackson；“选择性传统”概念与Raymond Williams的理论脉络相关，Apple是重要运用者和发展者，不应称为概念首创者。七项Skill中的裂缝扩展流程、课程谱系追溯表、日常解码表、标签四步链、最强论证与六路反驳、技术化审计口诀均为蒸馏者建构。
-- **文本核验限制**：已核对版本、目录与部分可检索章节内容；尚未完成英文第二版逐页核验。中文译本引文页码须按2001年版单独核对；不得把解析者的警句、表格和模型标成Apple原句或原著表格。
-- **书目核对来源**：英国国家书目（OBNB）1990年第二版记录；Routledge 2004年第三版版权页/书目页；华东师范大学出版社及高校图书馆2001年中文译本MARC记录。
+- **验收状态**：V1 版本沿革、2001年中文译本书目对应关系、1990年第二版八章目录与页码核对完成；V2桌面情境测试通过；V3边界反例测试通过；七项Skill交叉调用与触发识别桌面测试通过。以上为公开书目/预览与逻辑桌面测试，不代表1979或1990年英文原著全文逐页核验，也不构成学校田野实证。
+- **本轮审计记录**：
+  - [原著来源与方法逻辑审计](../../audits/m165/SOURCE-AND-LOGIC-AUDIT.md)
+  - [V2桌面情境测试](../../audits/m165/V2-DESK-SCENARIO-TEST.md)
+  - [V3边界与反例测试](../../audits/m165/V3-BOUNDARY-COUNTEREXAMPLE-TEST.md)
+  - [七项Skill交叉调用测试](../../audits/m165/CROSS-SKILL-INTEGRATION-TEST.md)
+  - [触发识别测试](../../audits/m165/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
