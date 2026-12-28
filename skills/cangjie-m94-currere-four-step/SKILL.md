@@ -3,7 +3,8 @@ name: cangjie-m94-currere-four-step
 description: |
   当你需要把学习者或研究者自己的学校/课程经验，转成可作为理论生产材料的第一手文本时使用。语言信号：「怎么把个人经验变成研究材料」「回归—前进—分析—综合」「自传当方法不是写日记」「我的课程经历怎么理论化」。适用于教师发展、研究者自我研究、课程自传写作、经验素材生产；不适用于只需客观数据或问卷测量的研究，也不把四步法当抒情日记。英文触发：currere / regressive progressive analytical synthetical / autobiographical method / experience as data.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_chapter: 第1节（二）全书方法论案例 currere；第2节核心立论其四；第3节F4；第4节（二）核心概念「currere 四步」；第5节第二步
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第1节（二）全书方法论案例 currere；第2节核心立论其四；第3节F4；第4节（二）核心概念「currere 四步」；第5节第二步（解析文件内部锚点，非原著正式章节）
 tags: [currere, autobiography, four-steps, experience-as-data, self-study]
 related_skills: [cangjie-m94-reconceptualization-rewrite, cangjie-m94-discourse-positioning, cangjie-m94-conversation-facilitation, cangjie-m94-relevance-crisis-test]
 ---
