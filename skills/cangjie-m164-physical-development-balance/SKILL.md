@@ -107,3 +107,9 @@ related_skills: [cangjie-m164-natural-play, cangjie-m164-interest-principle, can
   - [九项Skill交叉调用测试](../../audits/m164/CROSS-SKILL-INTEGRATION-TEST.md)
   - [触发识别测试](../../audits/m164/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
+
+## 相关 skills
+
+- [`cangjie-m164-natural-play`](../cangjie-m164-natural-play/SKILL.md)：处理自由游戏与多样身体活动机会；本 Skill 侧重学习负荷、休息与身体发展平衡。
+- [`cangjie-m164-interest-principle`](../cangjie-m164-interest-principle/SKILL.md)：处理兴趣与注意的持续性；本 Skill 侧重身体恢复与活动安排。
+- [`cangjie-m164-recapitulation`](../cangjie-m164-recapitulation/SKILL.md)：处理知识顺序与历史发生类比；本 Skill 侧重身体教育，不将两者混为同一发展规律。
