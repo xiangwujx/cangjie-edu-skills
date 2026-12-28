@@ -3,8 +3,8 @@ name: cangjie-m103-nine-step-loop
 description: |
   当教学设计的核心问题是学习者的概念结构尚未形成，需要依次完成零件诊断、发展窗口定位、杠杆概念选择、动作干预，以及即时、延迟和远迁移检验时使用。它是认知发展与概念形成的实验型教学闭环；若要审查教育是否发生精神相遇，使用 M87；若要把常规课整体改造成思维课，使用 M166。英文触发：conceptual development instruction loop / component diagnosis / delayed transfer test.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 六「解决问题逻辑：可复用的完整思维解题闭环」九步；三「全书思维框架」九环；9.2从书本到方法论的迁移路径（解析文件内部锚点，非原著正式章节）
+source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
+source_chapter:无可确认的原著章节或作者方法锚点。九步循环是本库跨章节综合工作流，不是Inhelder、Sinclair、Bovet或Piaget提出的原文方法。旧解析文件六.解决问题逻辑及步骤编号均为内部锚点。
 tags: [instructional-design, workflow, diagnosis, iteration, adaptive-instruction]
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-leverage-concept, cangjie-m103-verbal-bubble-test, cangjie-m87-nine-step-loop, cangjie-m166-nine-step-loop]
 ---
