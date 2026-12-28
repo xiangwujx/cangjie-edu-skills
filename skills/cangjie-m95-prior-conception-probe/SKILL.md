@@ -1,7 +1,8 @@
 ---
 name: cangjie-m95-prior-conception-probe
 description: |
-  当你要教一个新概念、做一次培训或说服他人前，担心对方"以为自己懂了"、旧观念根深蒂固、讲完还是错时使用。语言信号：「学生不是白纸吧」「他脑子里的想法是什么」「讲了还是错」「怎么先摸清他的前概念」。适用于备课、家教、科普、培训开场、产品用户调研；不适用于零基础纯记背或只需告知结论的场景。英文触发：prior conceptions / eliciting prior knowledge / misconception probe / naive physics.
+  当你需要用开放任务、预测、图示或原话解释，先把学习者已有的朴素理解外显出来，并判断哪些经验可作为新学习资源、哪些错误需要调整时使用。重点是前概念的引出与资源辨别，不负责设计完整的认知冲突重建流程或细分心智模型参数。英文触发：elicit prior conceptions / prior knowledge probe / learner's own explanation / resources and misconceptions.
+
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
 source_chapter: 第1章「学习：从猜测到科学」；第3章「学习与迁移」；第7章「有效教学」；4.2「前概念」精释；六.第一步「前概念探针（Elicit）」
 tags: [prior-knowledge, misconception, diagnosis, elicitation, teaching]
@@ -50,26 +51,23 @@ related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-evidence-teaching-loop
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 备课/设计培训，想知道学员进门前已经"知道"什么。
-2. 学生反复在同一个概念上出错，讲了很多遍仍未改。
-3. 要做科普或说服，担心对方用旧直觉曲解你的新信息。
-4. 做用户调研或访谈，想摸清对方的心智模型而非表面需求。
-5. 自学时想确认自己是否真的理解了，而非只是记住了术语。
+1. 新课或沟通开始前，你不想把学习者当作白纸，需要先听到其已有解释。
+2. 你想通过预测、画图、举例或开放问题暴露真实理解，而非只检查记忆。
+3. 你需要区分前概念中可利用的生活经验与需要替换的错误解释。
+4. 你希望依据探针结果调整新授起点，但暂时不需要设计完整的概念转变干预。
 
 ### 语言信号（出现这些就应激活）
 
-- 「学生不是白纸 / 他脑子里怎么想的」
-- 「讲了还是错 / 前概念 / 迷思概念」
-- 「先摸清他的问题在哪 / 以为自己懂了」
-- 英文：prior conceptions / elicit prior knowledge / misconception / naive theory
+- 「学生原来是怎么理解的」
+- 「如何用开放任务引出前概念」
+- 「哪些旧经验可利用，哪些误解要调整」
+- 英文：elicit prior conceptions / prior knowledge probe / learner's own explanation / resources and misconceptions
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m95-evidence-teaching-loop` 的区别：探针只是九步闭环的第一步，闭环还含冲突、锚定、迁移与复盘。
-- 与 `cangjie-m95-big-idea-anchor` 的区别：探针负责暴露旧理解，大概念锚定负责给出新组织框架，先后衔接。
-- 与 `cangjie-m95-metacognition-check` 的区别：探针诊断学习者"已有的理解"，元认知三问训练学习者"监控自己的理解"。
-
----
+- 与M60概念转变诊断不同：本Skill负责引出和分类已有理解；M60继续设计认知冲突、概念重建和复诊。
+- 与M98五参数诊断不同：本Skill先获取原话和经验资源；M98对已有概念结构进行参数化分析。
+- 与M109锚点诊断不同：本Skill识别朴素理解；M109评估旧知识是否稳定、可利用并适合作为新知锚点。
 
 ## E — 可执行步骤 (Execution)
 
