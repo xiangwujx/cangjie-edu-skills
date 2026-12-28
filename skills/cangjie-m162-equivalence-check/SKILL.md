@@ -113,6 +113,11 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 
 ---
 
+
+## 外部研究参照
+
+- Nunes, T., Schliemann, A. D., & Carraher, D. W. (1993). *Street Mathematics and School Mathematics*. Cambridge: Cambridge University Press. ISBN 9780521388139.（后续街头数学与学校数学研究；不属于Lave 1988年原著。）
+
 ## 相关 skills
 
 - composes-with: `cangjie-m162-situation-audit`（场景定后再审等价）
@@ -132,3 +137,4 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 - **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
 - **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
+- **本轮元数据与引文复核（2026-12-28）**：依据Cambridge University Press官方目录，统一核对章节页码并补入可核验的章节DOI；外部理论与研究文献按正式出版信息补全，明确区分Lave 1988年原著与后续理论、研究。
