@@ -3,7 +3,8 @@ name: cangjie-m58-intuition-guard
 description: |
   当你想保护自己或他人的"直觉/猜想/跳跃式想法"，又不能让它停留在猜测时使用。语言信号：「我有个直觉但说不清」「鼓励孩子大胆猜」「先敢想再验证」「直觉有用吗」。适用于创意工作、解题、教学、决策；不适用于要求严格 proof 的正式论证场合，也不把直觉当作结论。英文触发：intuitive thinking / gut feeling / protect intuition / conjecture then verify.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 第4章「直觉思维与分析思维」；一.2直觉论；四.2直觉思维精释；五.Q4；九.1直觉养护律
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著正式章节锚点：Chapter 4 “Intuitive and Analytic Thinking”。原字段中的一.2、四.2、五.Q4、九.1均为解析文件内部锚点。
 tags: [intuition, creativity, conjecture, verification, thinking]
 related_skills: [cangjie-m58-guided-discovery, cangjie-m58-four-principles-audit, cangjie-m58-structure-teaching-loop]
 ---
