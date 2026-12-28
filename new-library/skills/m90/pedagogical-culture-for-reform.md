@@ -4,6 +4,7 @@ source_book: Émile Durkheim, L'évolution pédagogique en France (course 1904-1
 source_chapter: Part I ch.1
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Durkheim以法国中学课程改革为背景，指出课程内容调整必须与
 
 ## 验收
 1938年第一部分第1章原文直接支持教师理解改革理由和教育学文化的必要性；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 检查教师是否理解改革处方背后的问题、目标和理由。
+- [ ] 区分专业判断与任意偏离政策，要求教师说明判断依据。
+- [ ] 不把教师培养简化为执行指令或单纯增加学科知识。
