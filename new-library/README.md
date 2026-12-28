@@ -949,3 +949,11 @@ John Seely Brown、Allan Collins、Paul Duguid, “Situated Cognition and the Cu
 - M116—M123共68项Skill文件，R/I/A1/A2/E/B、来源锚点、claim_status、quality_checks和交叉审计文件清单检查68/68通过。
 - 逐书职责审查完成，未发现必须合并或删除的重复Skill。M119的GRASPS明确为六个命名要素；执行部分的第七步是任务质量复核，不计作GRASPS第七要素。
 - 本轮未修改Skill正文。详细记录：[M116—M123结构与关联复核](sources/m116-m123-structure-relation-audit-2026-12-28.md)。
+
+
+## 2026-12-28续审：M124—M131结构与关联
+
+- M124—M131共88项Skill文件，R/I/A1/A2/E/B、原著定位、claim_status、quality_checks和交叉审计清单检查88/88通过。
+- 八份交叉审计与实际文件名逐项匹配；未发现必须合并或删除的重复Skill。本轮未修改Skill正文。
+- 书目级status、acceptance_scope和source_coverage由各书README及最终验收记录管理；不要求在每项Skill frontmatter中重复设置。
+- 详细记录：[M124—M131结构与关联复核](sources/m124-m131-structure-relation-audit-2026-12-28.md)。
