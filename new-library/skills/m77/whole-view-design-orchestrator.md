@@ -2,6 +2,8 @@
 id: illeris2007-whole-view-design-orchestrator
 name: 全视角学习设计综合协调器
 skill_type: orchestration
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "Chapters 1–14 (whole-book synthesis; this coordinator is a library operationalization, not an author-fixed procedure)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
