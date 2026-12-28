@@ -85,6 +85,7 @@
 | 旧版Skill | 当前承接Skill | 处理 |
 |---|---|---|
 | M60 `scaffolding-gradient`（2014年第二版） | M61 `scaffolding-fading`（2022年第三版） | M60标记`superseded`，保留2014版来源追踪 |
+| M136 `expert-novice-knowledge-organization`（1999年初版） | M95 `expert-knowledge-organization`与`conditionalized-knowledge`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 | M136 `learning-transfer-design`（1999年初版） | M95 `transfer-design-and-assessment`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 | M136 `teacher-learning-improvement`（1999年初版） | M95 `teacher-learning-professional-community`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
 | M136 `learning-environment-alignment`（1999年初版） | M95 `four-perspective-learning-environment-design`（2000年扩展版） | M136标记`superseded`，保留1999版来源追踪 |
