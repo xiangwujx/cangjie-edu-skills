@@ -3,7 +3,8 @@ name: cangjie-m82-internalization-two-stage
 description: |
   当学生/学员"有人带着就会、自己就废"，或你想把"会说"变成"会想"、把外部要求变成自我调节时使用。语言信号：「有人陪着才会」「一放手就不行」「怎么让他自己会想」。适用于课堂提问、师徒带训、协作设计、自我调节能力培养；不适用于只需一次性演示的操作流程。英文触发：internalization / two-stage development / interpsychological to intrapsychological / self-regulation.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_chapter: 第4章「内化」；第二节「总纲与学术坐标」第3条；第三节「模型二/迁移二/迁移五」；第五节「命题网络·发-3」；第六节 J3、误用表；附录B「两次登台」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第4章「内化」；第二节「总纲与学术坐标」第3条；第三节「模型二/迁移二/迁移五」；第五节「命题网络·发-3」；第六节 J3、误用表；附录B「两次登台」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [internalization, two-stage, collaboration, self-regulation, teaching-sequence]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-mediation-triangle, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-boundary-guard]
 ---
