@@ -112,7 +112,7 @@ related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-window-
 
 ## 相关 skills
 
-- part-of: `cangjie-m96-inverted-pyramid-audit`（闭环②检视关切）
+- routes-to: `cangjie-m96-inverted-pyramid-audit`（闭环第②步调用倒金字塔审查）
 - part-of: `cangjie-m96-great-conversation`（闭环③寻找对话者）
 - part-of: `cangjie-m96-meaning-window-alert`（闭环④保卫窗口）
 - composes-with: `cangjie-m96-triple-expulsion-diagnosis`（第⑤步回到教室的组织诊断）
