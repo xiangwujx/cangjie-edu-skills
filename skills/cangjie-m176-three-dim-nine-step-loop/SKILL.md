@@ -9,7 +9,7 @@ tags: [three-dimensions, nine-step-loop, lesson-design, self-check, inquiry]
 related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconceptions-purifier, cangjie-m176-judgment-tentative]
 ---
 
-# 三维思维教育九步闭环：从七因自查到好奇心守护
+# 思维教育九步整合流程：从诊断到复盘
 
 ## R — 方法来源 (Reading)
 
