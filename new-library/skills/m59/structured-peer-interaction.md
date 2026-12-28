@@ -8,6 +8,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2012_target_text
 reviewed_on: 2026-12-27
+related_skills: [cangjie-m104-collaborative-regulation-analysis, cangjie-m145-collaborative-knowledge-construction]
 claim_status: mixed
 source_refs:
   - "Merrill & Gilbert 2008, Distance Education 29(2), pp.199–207; Merrill 2009, *Educational Technology*, 49(3), pp.15–26."
