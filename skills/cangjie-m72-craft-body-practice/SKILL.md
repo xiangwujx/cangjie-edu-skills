@@ -3,7 +3,8 @@ name: cangjie-m72-craft-body-practice
 description: |
   当你知道"该怎么做"却做不到——方法懂了但身体/动作跟不上，或想把一个教学/沟通动作（提问、等待、重述）练到自动化时使用。语言信号：「懂了但做不到」「知道该怎么做就是做不到」「怎么把动作练熟」「默会知识怎么传」。适用于教师技法锤炼、技能习得、专家型成长、任何"身体化"的实践能力；不适用于纯认知理解或理论知识的记忆。英文触发：craftsmanship / body technique / deliberate practice / tacit knowledge / skill refinement.
 source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
-source_chapter: 4.2核心概念精释「匠人气质」「花与种」；1.2核心立论·立论一（种是技）；六.七技法锤炼；4.1第6、7章「作为匠人的教师」「技艺的传承与学习」；五.Q2
+source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840（当前解析底本未单独标明版本）。
+source_chapter: 4.2核心概念精释「匠人气质」「花与种」；1.2核心立论·立论一（种是技）；六.七技法锤炼；4.1第6、7章「作为匠人的教师」「技艺的传承与学习」；五.Q2（其中“4.2/六/七/九/五”等为解析文件内部锚点，非原著章节；明确列出的原著章节号与章节标题另行保留）
 tags: [craftsmanship, body-technique, deliberate-practice, tacit-knowledge, skill-drill]
 related_skills: [cangjie-m72-flower-seed-diagnosis, cangjie-m72-positioning-awareness, cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture]
 ---
