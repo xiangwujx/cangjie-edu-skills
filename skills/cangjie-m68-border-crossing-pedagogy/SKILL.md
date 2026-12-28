@@ -3,7 +3,8 @@ name: cangjie-m68-border-crossing-pedagogy
 description: |
   当你的课堂/培训面对文化、城乡、民族或经验差异，想让学习者从自己的经验出发进入并改写"主流知识"，而不是被主流知识抹平或被简单同化时使用。语言信号：「学生经验和教材接不上」「怎么处理文化差异」「是不是在强加主流视角」「让他进入又改写」。适用于多元文化课堂、通识教育、城乡/民族差异教学、跨文化培训；不适用于没有差异张力的同质保真教学，也不把"边界"当作放弃系统知识的借口。英文触发：border pedagogy / cultural difference / crossing borders / decentering canon / multicultural education.
 source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3论点6；三.3概念表（border pedagogy / voice）；四.1模型M4；五.3表6 S5；四.2迁移场景一/三；《跨越边界》
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
+source_chapter: 三.3论点6；三.3概念表（border pedagogy / voice）；四.1模型M4；五.3表6 S5；四.2迁移场景一/三；《跨越边界》（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [border-pedagogy, cultural-difference, voice, decentering, inclusive-teaching]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-educated-hope, cangjie-m68-transformative-intellectual]
 ---
