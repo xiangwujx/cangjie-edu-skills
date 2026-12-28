@@ -9,13 +9,13 @@ tags: [principles, complementarity, wholeness, simplicity, evaluation]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-not-recipe, cangjie-m178-aha-incubation, cangjie-m178-recentering]
 ---
 
-# 三条方法论原则：逻辑—非逻辑／结构—整体／和谐—简单
+# 三组结构审查维度：逻辑—非逻辑／部分—整体／和谐—简洁（Skill综合）
 
 ## R — 原文 (Reading)
 
  > 原著在不同论述中讨论逻辑与非逻辑、部分与整体、和谐与简洁等关系。本Skill把这些内容整理为三组互补检查维度；原著未确认以这三组作为正式命名的“三原则模型”。【转述·综合】
 
-— 据解析文本「6.3金句④」与「2.2核心立论6」【原文·多源核验】，锚点：3.1三原则模型、6.1论点5、6.2概念谱系（三原则）
+— 据原著多处关于逻辑与非逻辑、部分与整体、和谐与简洁的论述整理【转述·综合】。三组维度为Skill综合，不是原著正式列出的原则清单。
 
 ---
 
