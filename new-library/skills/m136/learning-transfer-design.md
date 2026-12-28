@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 3 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "Transfer conditions and procedures are library operationalizations of the chapter topic; do not present them as direct quotations."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-learning-transfer-design
 description: Design and assess transfer beyond the exact examples used during instruction.
 source_chapters:
   - "Chapter 3, Learning and Transfer, pp. 39–66"
-
+---
 # 学习迁移设计与检验
 ## R — Role
 把迁移作为教学设计目标，检验学习者能否在变化情境中识别并运用所学知识。
