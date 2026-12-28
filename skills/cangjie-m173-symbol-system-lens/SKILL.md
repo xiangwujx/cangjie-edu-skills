@@ -1,7 +1,7 @@
 ---
 name: cangjie-m173-symbol-system-lens
 description: |
-  当你想理解孩子与艺术（或任何表达形式）的相遇本质上是什么，或需要把"画画、唱歌、讲故事"看作不同"语言"来分析时使用。语言信号：「艺术能力到底是什么」「画图唱歌讲故事是一回事吗」「儿童怎么进入艺术」「这是什么符号系统」。适用于课程规划、艺术启蒙、跨符号比较、符号素养分析；不适用于纯技能训练步骤，也不把艺术简化为情感宣泄。英文触发：symbol system / Goodman / art as symbol / notation / multiple languages.
+  当你需要分析艺术或表达形式如何通过符号、媒介规则和文化约定组织意义时使用。语言信号：「画图、音乐和故事各有什么表达规则」「这是什么符号系统」「儿童如何学会读写艺术符号」。适用于艺术启蒙、课程规划和跨媒介比较；注意区分艺术领域、制作/感知/感受三个过程系统与符号系统。英文触发：symbol system / Goodman / art as symbol / notation / multiple languages.
 source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
 source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition. Related theoretical source: Goodman, N. (1968), *Languages of Art: An Approach to a Theory of Symbols*; Goodman, N. (1978), *Ways of Worldmaking*.
 source_chapter: *The Arts and Human Development* (1973/1994), “The Three Systems” (p.37起)、“The Three Systems in Animals and Infants” (p.53起)、“From Mode to Symbol” (p.88起)及“The World of Symbols” (p.125起)；符号理论重要来源包括Nelson Goodman。
