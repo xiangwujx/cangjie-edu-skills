@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [sawyer3-metacognition-calibration, cangjie-m132-metacognitive-monitoring, giordan-epistemic-reflection-and-metacognition, cangjie-m130-metaknowledge-reflection]
 ---
 
 # 元认知与自我调节学习
