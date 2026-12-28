@@ -3,7 +3,8 @@ name: cangjie-m113-objective-three-sources
 description: |
   当你要确定一门课程/培训"到底该达成什么目标"，却只有上级要求或学科清单、说不清目标从哪来时使用。语言信号：「这门课的目标怎么定」「目标从哪来」「为什么要教这个」「目标是不是拍脑袋定的」。适用于课程目标设计、培训需求梳理、项目立项定方向；不适用于目标已明确、只需执行或拆解任务的场合。英文触发：sources of objectives / needs assessment / learner needs / subject-matter specialists.
 source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
-source_chapter: 第一章「学校应力求达到何种教育目标」；核心观点与金句（目标三来源）；认知迁移体系·模型1目标三源
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
+source_chapter: 第一章「学校应力求达到何种教育目标」；核心观点与金句（目标三来源）；认知迁移体系·模型1目标三源（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [objectives, needs-analysis, curriculum-design, three-sources, goal-setting]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-double-filter, cangjie-m113-two-dimension-objective]
 ---
