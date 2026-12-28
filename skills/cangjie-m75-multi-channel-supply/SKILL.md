@@ -6,7 +6,7 @@ source_book: 《终身教育引论》 保尔·朗格朗
 source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
 source_chapter: 第二部分之二「内容和方法」（第96页）；第二部分之四「着眼于企业管理的学校教育与终身教育」（第119页）；第三节 F6方法框架、F8对话落地框架；第八节「跨场景思维模型五条」③多通道供给（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [pathways, learning-ecosystem, informal-learning, workplace, provision]
-related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-integration-principle, cangjie-m75-challenge-inventory]
+related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-integration-principle, cangjie-m75-challenge-inventory, cangjie-m69-learning-web-design, cangjie-m69-radical-monopoly-test, cangjie-m71-three-subsystems-lens, cangjie-m140-embryonic-society-design]
 ---
 
 # 多通道供给：不给任何成长设唯一通道
