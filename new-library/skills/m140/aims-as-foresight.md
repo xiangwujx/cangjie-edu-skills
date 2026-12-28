@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-aims-as-foresight
 description: Form educational aims as revisable forecasts that guide observation, means selection, and action.
 source_chapters:
   - "Chapter VIII, Aims in Education, pp. 117–129"
-
+---
 # 教育目的与预见性行动
 ## R — Role
 把教育目的转化为对结果的预见，使其能够指导当前观察、手段选择和行动调整。
