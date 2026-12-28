@@ -3,6 +3,7 @@ name: cangjie-m100-edtech-political-economy-audit
 description: |
   当教育技术被描述为中立工具或免费服务时，使用本Skill检查谁受益、谁承担成本、谁控制数据和决策，以及这些关系如何影响教育实践。
 source_book: Neil Selwyn, Education and Technology: Key Issues and Debates, 3rd ed. (2022), Chapters 1, 2 and 5 as contextual basis
+source_chapters: "Target-book Chapters 1, 2 and 5; publisher preview covers part of Chapter 1, other anchors are outline-level"
 source_coverage: publisher_primary_preview_chapter1_plus_chapter_outline
 status: provisional_source_limited
 internal_review: passed
