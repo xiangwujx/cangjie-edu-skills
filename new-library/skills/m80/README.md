@@ -55,3 +55,6 @@ Skill数量不设上限，按独立决策功能和原文证据决定。
 ## 最终验收
 
 m80七项核心Skill已通过内部逻辑验收，最终报告：`../../sources/m80-final-acceptance-2026-12-27.md`；交叉审计：`../../sources/m80-core-skill-cross-audit-2026-12-27.md`。第6章候选待核，原著来源范围限制保留。
+
+## 2026-12-28结构补充
+七项Skill已补入claim_status与按功能定制的quality_checks；R/I/A1/A2/E/B结构复核通过。原著章节覆盖边界保持不变。
