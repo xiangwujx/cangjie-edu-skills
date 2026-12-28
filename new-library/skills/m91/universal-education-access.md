@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m144-public-education-and-common-access, cangjie-m133-higher-education-access-and-selection, cangjie-m134-knowledge-access-and-curriculum-equity, bruner-selection-meritocracy-risk-review]
 ---
 
 # 普遍教育机会设计
