@@ -4,7 +4,7 @@
 - 仓库：`xiangwujx/cangjie-edu-skills`
 - 分支：`main`
 - 图数据：`audits/full-library-acceptance/NETWORK-908-WORKING.json`
-- Skill 源文件快照：`971d1ef3f4661e2f2d60157f77bc21994cbcab44`
+- Skill 源文件快照：`ed0ef2f73395150c8aef5cf4d64d5ccd1ddfc720`
 - 本报告基于当前主分支读取结果；不把 `new-library` 下未登记的工作文件计入正式 Skill 节点。
 
 ## 一、节点与文件闭合
