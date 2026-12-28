@@ -12,11 +12,11 @@
 | 项目 | 当前核对结果 |
 |---|---:|
 | catalog.json 书目数 | 128 |
-| catalog.json Skill 数 | 906 |
+| catalog.json Skill 数 | 907 |
 | SKILL-INDEX.md 书目数 | 128 |
-| SKILL-INDEX.md Skill 数 | 906 |
-| 实际 skills/**/SKILL.md 文件数 | 906 |
-| 实际目录与 catalog 路径比对 | 906/906，一致 |
+| SKILL-INDEX.md Skill 数 | 907 |
+| 实际 skills/**/SKILL.md 文件数 | 907 |
+| 实际目录与 catalog 路径比对 | 907/907，一致 |
 | 未登记孤立 Skill 文件 | 0 |
 | 两份登记逐册、逐 Skill 顺序比较 | 一致 |
 | M105 | 未登记 |
@@ -1199,3 +1199,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成合成场景、触发路由和概念性反例审查。真实学习者或组织实践验证尚未完成。
 
 详情见 `audits/m160/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
+
+
+## 2026-12-28续审更正：索引与正式文件基线
+
+本次从GitHub递归目录树重新核验，纠正本文件前段旧基线：
+
+- `catalog.json`：128本书、907个唯一Skill ID。
+- 根目录 `skills/**/SKILL.md`：907个文件；与catalog逐项比对，缺失0、未登记0。
+- M160《发生认识论原理》新增的第8项 `cangjie-m160-operation-structure-audit` 已存在于catalog和实际文件，但旧版SKILL-INDEX漏列；本次已按 `tools/mkindex2.py` 逻辑重新生成索引，索引现为128本、907项。
+- 根目录README与FRAMEWORK规模统计同步修正为128本、907项。
+- `new-library/` 是独立并行重建库；其中28个旧式 `SKILL.md` 文件位于M58候选目录，不能计入根目录正式Skill，也不能与其混算。新库自身的文件组织和索引需独立核验。
+
+本次通过仅表示根目录目录表、索引与正式文件路径一致，不代表907项Skill正文全部完成原著逐页核验、跨书职责验收或真实场景验证。
