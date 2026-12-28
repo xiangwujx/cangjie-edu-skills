@@ -4,6 +4,7 @@ source_book: Johannes Amos Comenius, Didactica Magna (1657)
 source_chapters: 13-17
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Comenius以自然生长、手工技艺和其他秩序性过程作类比，说明
 
 ## 验收
 1657年第13–17章原文支持自然秩序、渐进、避免过载和不强迫；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将教学顺序与准备程度、前置关系和学习节奏联系起来。
+- [ ] 明确Comenius“自然”原则包含神学和目的论前提。
+- [ ] 不把自然类比直接等同现代生物发展规律或固定年龄常模。
