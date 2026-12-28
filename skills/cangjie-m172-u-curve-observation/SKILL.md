@@ -2,8 +2,9 @@
 name: cangjie-m172-u-curve-observation
 description: |
   当你观察一个孩子/学习者的艺术或创作表现"越长大越差"，想判断这是正常发展还是被教坏了，或想给成长做阶段性定位时使用。语言信号：「孩子以前画得挺好现在反而不行」「是不是学校把创造力教没了」「他现在处在哪个阶段」。适用于少儿艺术教学、家长观察、创造力培养、成长诊断；不适用于成人专业 Training 的横向比较。英文触发：U-shaped curve / mid-point collapse / creative development stages / spontaneous expression / developmental observation.
-source_book: 《艺术、心灵与大脑》 霍华德·加德纳
-source_chapter: 第1节 案例（U形曲线）；第2节 核心立论其二；F2 U形曲线；第5节 真问题一／零点观察法第一步；第6节 金句②③；第7节 纠偏二
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
+source_chapter: Part II “Artistic Development in Children”，尤其“General Artistic Development”（p.83起）及“Development in Specific Artistic Media”（p.128起）；U形曲线是特定艺术发展研究中的观察模式，适用范围需受媒介、年龄、样本与文化条件限制。
 tags: [u-shaped-curve, development, observation, creativity, mid-point-collapse, diagnosis]
 related_skills: [cangjie-m172-zero-point-portfolio, cangjie-m172-three-pillar-audit, cangjie-m172-novel-appropriate-test, cangjie-m172-art-as-lab]
 ---
@@ -24,7 +25,7 @@ U形曲线是全书最有生产力的概念：艺术发展不是直线爬坡，�
 
 机制是"定位—归因—保护"：先判断对象在 U 形哪一臂上（左臂的原生自发、谷底的塌陷、右臂的回升），再判断塌陷是文化症状还是发展必然。它对抗的是"发展＝直线进步"的错觉——把中期表现力下降误读为能力倒退，或误以为顺其自然就能自动回升。
 
-加德纳的判断很关键：中期塌陷是文化的症状而非发展的必然，学校写实标准的灌输是主因；但作者也坦承回升率极低、机制未明——若多数孩子不回升，"U形"更像"J形"。这套方法迁移到任何创造性发展场景：先在曲线上定位，再问"我是在保护原生自发，还是在加速中期塌陷"，把诊断变成教学决策。
+学校评价标准、写实规范和社会文化期待可能影响儿童艺术表现，但不能把中期变化归因于学校教育单一因素；个体、媒介、文化和发展条件都可能参与其中。这套方法迁移到任何创造性发展场景：先在曲线上定位，再问"我是在保护原生自发，还是在加速中期塌陷"，把诊断变成教学决策。
 
 ---
 
@@ -34,7 +35,7 @@ U形曲线是全书最有生产力的概念：艺术发展不是直线爬坡，�
 - **问题**：为什么孩子小时候画得生动，上学后反而僵硬？
 - **方法论的使用**：用 U 形曲线定位——童年中期进入谷底，因转向僵硬的写实追求而表现力骤降。
 - **结论**：中期塌陷是文化（写实标准灌输）的症状，非发展必然。
-- **结果**：U 形曲线成为艺术教育教材的标准引用概念，挑战线性阶段论。
+- **结果**：U形曲线成为讨论儿童艺术发展非线性特征的一个研究模型；其普遍性与解释力仍需按研究对象检验。
 
 ### 案例 2：U形观察落为教学提问（第1节 理论—案例—应用闭环）
 - **问题**：教师如何把 U 形曲线用于日常教学？
@@ -117,6 +118,13 @@ U形曲线是全书最有生产力的概念：艺术发展不是直线爬坡，�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第1节案例、第2节立论其二、F2框架、第5节真问题一与零点观察法、第6节金句②③、第7节纠偏二多处佐证，均【转述·推断】）／V2 ✓（可外推到家长观察、创造力培养等书中未明说场景）／V3 ✓（"中期塌陷是文化症状非发展必然""曲线是诊断工具非起诉书"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术、心灵与大脑》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
+- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
+- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
+- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
+- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
+- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **审计日期**：2026-12-28
