@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: selected_chapter_themes_only
 claim_status: original_claims_as_reported_plus_analyst_operationalization
 tags: [bessis, mathematica, mathematics-learning, intuition, perception]
-related_skills: [cangjie-m111-perceptual-approach-diagnosis, cangjie-m111-mental-image-construction, cangjie-m111-intuition-logic-system3-bridge]
+related_skills: [cangjie-m111-perceptual-approach-diagnosis, cangjie-m111-mental-image-construction, cangjie-m111-intuition-logic-system3-bridge, bruner-foundational-logical-operations-pre-curriculum, cangjie-m139-language-as-sign-system]
 ---
 
 # 数学语言陷阱诊断：区分日常语义与形式定义
