@@ -2,8 +2,10 @@
 name: ericsson-practice-load-and-recovery
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson, Krampe & Tesch-Römer (1993); Ericsson (2006)
+source_chapters: "2016 Peak, chapter 6 (TOC-level anchor only); primary support: Ericsson, Krampe & Tesch-Römer (1993) and Ericsson (2006)"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Ericsson汇总音乐家、运动员和其他高水平表现者的练习资料，
 
 ## 验收
 Ericsson 2006年章节全文支持集中注意的持续时间限制、恢复需求和过度训练风险；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 同时记录高强度练习时长、质量、休息、睡眠和疲劳信号。
+- [ ] 不把特定精英样本的每日4–5小时观察当作普遍处方或安全上限。
+- [ ] 出现持续疲劳、疼痛或功能下降时优先调整负荷并寻求专业评估。
