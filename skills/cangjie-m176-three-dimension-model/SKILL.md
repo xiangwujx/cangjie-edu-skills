@@ -9,7 +9,7 @@ tags: [three-dimensions, critical-thinking, creative-thinking, caring-thinking, 
 related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-judgment-tentative, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-philosophy-concept-toolkit]
 ---
 
-# 三维一体思维模型：批判防御、创造生产、关怀赋值
+# 三维思维模型：批判、创造与关怀的相互作用
 
 ## R — 原著依据 (Reading)
 
