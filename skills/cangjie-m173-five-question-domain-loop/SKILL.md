@@ -2,8 +2,9 @@
 name: cangjie-m173-five-question-domain-loop
 description: |
   当你需要对一个孩子的艺术发展（或多能力发展）做一次完整、可复用的系统评估，而手头只有零散观察时，按"领域分立五问法"一步步走完闭环。语言信号：「怎么系统评估艺术发展」「从哪几步入手」「给我一套检查流程」「完整诊断一遍」。适用于儿童发展评估、课程设计审查、教研诊断的完整流程；不适用于单点快速判断，也不输出笼统的整体分数。英文触发：five-question loop / systematic assessment / domain audit workflow / development checklist.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第5节「问题与操作化」·五步可复用流程（领域分立五问法）；第8节认知迁移体系「实操方法论」；第12节行动指引与验证清单；三领域章【转述·推断：归属】
+source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
+source_edition: 1st ed., John Wiley & Sons, 1973. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; this is a separate publication, not the 1994 second edition of *The Arts and Human Development*.
+source_chapter: 全书关于艺术发展领域差异、发展阶段、符号系统与文化条件的讨论。五问闭环为本Skill对相关主题的整合，不是Gardner原著明列的专属解题流程。
 tags: [workflow, assessment-loop, five-questions, systematic, checklist]
 related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-audit]
 ---
@@ -34,7 +35,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-
 - **问题**：如何把全书方法论落为一次可执行的评估？
 - **方法论的使用**：依次执行三领域自查、领域测试、阶段审查、符号清单、跨文化对照五步。
 - **结论**：评估须先分领域再比较，避免整体化误判。
-- **结果**：成为本书专属的解题闭环，覆盖从个体到文化的所有维度。
+- **结果**：形成本Skill构造的五问评估流程；它整合本书相关主题，但不是Gardner原著专属的闭环程序，也不能覆盖所有发展维度。
 
 ### 案例 2：实操方法论（第8节·认知迁移体系）
 - **问题**：教师和家长如何把五问用于实际？
@@ -118,6 +119,13 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节五步可复用流程第一步至第五步、第8节实操方法论、第12节行动指引多处佐证）／V2 ✓（可外推到课程审查、人才盘点、学生诊断等书中未明说场景）／V3 ✓（"评估须先分领域再比较""Art 的发展无统一阶段"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术与人的发展》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1973年原著、1994年第二版与1988年中文译本书目信息核对通过；全书目录、各Skill具体章节归属及部分论断仅部分核对。已核对Gardner官方履历所列1973年Wiley初版、1994年Basic Books第二版，并核对1988年中文译本馆藏记录。V2 未独立测试（五问流程与跨文化工具仅为纸面设计）；V3 未系统检验（领域独立性、文化可得性、发展阶段与跨领域迁移未完成实证审查）。
+- **原著底本**：Howard Gardner, *The Arts and Human Development: A Psychological Study of the Artistic Process*. New York: John Wiley & Sons, 1973.
+- **第二版**：Basic Books, 1994, 432 pp., ISBN 9780465004409.
+- **中文译本**：《艺术与人的发展》，（美）H.加德纳著，兰金仁译，光明日报出版社，1988，469页，ISBN 7-80014-195-0。
+- **相近书名辨析**：Gardner另有 *Art Education and Human Development*（J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793），这是另一部独立出版物，不能与1973年 *The Arts and Human Development* 或其1994年第二版混同。
+- **研究范围**：本书从心理发展角度讨论艺术过程，涉及音乐、图形艺术、文学等领域的表现与发展；不应将这几个研究领域直接解释为完全独立、互不迁移的智能模块。
+- **理论归属规则**：正发生原则来自Heinz Werner的发展心理学；符号系统理论的重要来源包括Nelson Goodman。Gardner将这些理论资源用于艺术发展研究，但不应把概念首创权全部归给Gardner。三领域分立审查、跨文化符号清单、五问法、阶段映射审查与迁移测试为本Skill操作化。
+- **文本核验限制**：已核对版本与中文馆藏书目；本轮未取得可逐页核验的完整英文第二版及完整目录。因此，Skill中的“第2节”“第5节”“第8节”等编号属于解析材料内部结构，不是原著章节编号；不把这些编号作为原著引文定位。
+- **书目核对来源**：Howard Gardner官方履历；Basic Books 1994年版书目；中国图书馆馆藏记录；Getty Publications 1990年独立出版物记录。
+- **审计日期**：2026-12-28
