@@ -7,7 +7,7 @@
 | border-crossing-pedagogy | 学习者经验与主流知识框架之间的跨越、比较和再语境化 | Giroux其他作品的跨书延伸，非2011本书直接确认 | 可调用m66 voice-resistance-lens |
 | educated-hope | 以现实诊断为基础提出可能性和集体行动方向 | 2011年本书第6篇直接主题的操作化 | 行动闸门可调用m66 critical-possibility-gate |
 | hidden-curriculum-lens | 分析日常制度传递的非正式规范 | 复用m66规范版 | m66 hidden-curriculum-reader |
-| ideological-critique | 审查价值前提、利益关系和概念重构 | 分析者综合操作化 | 调用m66 language-audit与axiom-audit |
+| ideological-critique | 审查价值前提、利益关系和概念重构 | 分析者综合操作化 | 调用m66 language-audit与m64 axiom-audit |
 | knowledge-politics-audit | 审查课程知识选择、身份表征和评价标准 | 2011年文集相关篇章主题的操作化 | 可调用m66 language-audit |
 | resistance-reading | 分析声音合法性与抵抗的具体意义和后果 | 复用m66规范版；Giroux早期抵抗理论提供跨书背景 | m66 voice-resistance-lens |
 | transformative-intellectual | 分析教师专业判断、制度条件和公共责任 | 复用m66规范版；概念与Giroux其他作品相关 | m66 transformative-intellectual |
