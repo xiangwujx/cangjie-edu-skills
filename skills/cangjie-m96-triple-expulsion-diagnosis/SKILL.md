@@ -3,8 +3,8 @@ name: cangjie-m96-triple-expulsion-diagnosis
 description: |
   当你想诊断一个组织（大学、公司、社群）如何"失去灵魂"、为何核心使命被边缘化、考核把人带偏时，用"业—胆—场"三重驱逐框架逐层排查。语言信号：「组织丢了初心」「考核把人带歪」「没人敢问大问题」「氛围不对」。适用于组织诊断、行业分析、文化复盘；不适用于纯个人问题或结构性资源约束的硬分析。英文触发：organizational soul loss / triple expulsion / research ideal / mission drift / institutional diagnosis.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
-source_chapter: 第三章「研究理念」；第四章「政治正确性」；第五章「科学时代的精神」；第三节 F7「三重驱逐框架」；第八节③「三重驱逐诊断」模型（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
+source_edition: Anthony T. Kronman, *Education's End: Why Our Colleges and Universities Have Given Up on the Meaning of Life*, Yale University Press, New Haven, 2007 first hardcover edition, 308 pages, ISBN 978-0-300-12288-6; 2008 paperback, 320 pages, ISBN 978-0-300-14314-0. Source coverage limit: Yale University Press official record, official five-chapter table of contents PDF, JSTOR/Google Books bibliographic records and a 2007 author interview were checked; no continuous 2007 book text was read. Do not expand publisher summaries or interview remarks into verified chapter procedures.
+source_chapter:候选原著章节：Chapter 3 “The Research Ideal”（p.91）、Chapter 4 “Political Correctness”（p.137）、Chapter 5 “Spirit in an Age of Science”（p.205）。三章主题可由目录确认，但“业—胆—场”三重驱逐是解析者模型，不能归为Kronman原文。旧解析文件F7和第八节模型为内部锚点。
 tags: [organization-diagnosis, mission-drift, incentive, self-censorship, culture]
 related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-end-narrative-triage, cangjie-m96-golden-age-audit, cangjie-m96-meaning-window-alert]
 ---
