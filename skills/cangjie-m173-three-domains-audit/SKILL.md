@@ -1,7 +1,7 @@
 ---
 name: cangjie-m173-three-domains-audit
 description: |
-  当你评估一个孩子（或学生）的艺术能力却想用单一标准、单一作品或"整体水平"下结论时使用。语言信号：「这孩子画画好是不是音乐也好」「艺术天赋怎么评估」「单项差是不是整体不行」「用一把尺子量艺术」。适用于儿童艺术发展评估、天赋筛查、教育诊断；不适用于单一技能的达标考核或成人专业选拔。英文触发：domain-specific development / three domains / artistic assessment / uneven profile.
+  当你评估学习者的艺术表现，却想避免用单一作品或总分概括所有领域时使用。语言信号：「画画好是不是音乐也好」「不同艺术领域是否同步」「单项差是不是整体不行」。适用于儿童艺术发展观察和课程审查；音乐、文学、图画艺术是原著重点研究领域，不是穷尽性三分法，也不同于制作、感知、感受三个过程系统。英文触发：domain-specific development / music literature pictorial art / uneven profile / artistic assessment.
 source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
 source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition.
 source_chapter: *The Arts and Human Development* (1994 revised ed.), “Experimental Research on Artistic Development” (pp.178—241)：Music (p.187)、Literature (p.198)、Making of Pictorial Art (p.215)、Perceiving of Pictorial Art (p.223)。另须区分“Three Systems”部分的making/perceiving/feeling。
