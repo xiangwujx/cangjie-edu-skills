@@ -3,6 +3,7 @@ name: cangjie-m100-digital-native-myth-debunk
 description: |
   当有人以出生年代推断年轻人天然具备数字技能、无需教学或天然更适合数字学习时，使用本Skill检查代际叙事与真实技能、使用方式和社会差异。
 source_book: Supplementary author text: Neil Selwyn, "The Digital Native—Myth and Reality" (2009); possible relation to Education and Technology, 3rd ed. (2022), Chapter 4 not yet verified
+source_chapters: "Supplementary 2009 author article (article-level source); possible target-book Chapter 4 relation not yet verified"
 source_coverage: supplementary_author_article_abstract_and_metadata
 status: provisional_source_limited
 internal_review: passed
