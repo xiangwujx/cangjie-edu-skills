@@ -1,7 +1,7 @@
 ---
 name: cangjie-m61-concept-change-loop
 description: |
-  当学生带着错误的前概念来上课、你纠正后过一阵又复发，或你想让"正确答案"真正替换旧解释时使用。语言信号：「讲了还是错」「过几天又回去了」「学生以为自己懂了」「怎么处理迷思概念」。适用于理科概念教学、纠正性反馈、科普、培训中的观念更新；不适用于纯技能操作流程或无先前知识的新记背任务。英文触发：concept change / misconception / predict-observe-explain / reorganize prior knowledge.
+  当学习者已有解释需要经过预测、证据检验、冲突解释和重建，才能形成较稳定的新概念时使用。适用于概念转变过程设计与观念重组；若只需摸清学习者当前知道什么，使用M136；若重点是把可预见误解转化为任务入口和课程路径，使用M119。英文触发：conceptual change process / explanation reconstruction / predict observe explain.
   边界：本Skill聚焦旧解释如何被证据、冲突和重建过程改变；若任务只是摸清学习者当前知道什么，使用M136；若要把常见误解作为教学设计资源，使用M119。
 source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主编）
 source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.

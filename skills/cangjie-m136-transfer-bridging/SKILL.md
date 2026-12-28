@@ -1,7 +1,7 @@
 ---
 name: cangjie-m136-transfer-bridging
 description: |
-  当你希望"学了A就会用B"、发现学生换道题就不会、或要评估一门课/培训的真实迁移效果时使用。语言信号：「学完不会用」「换个情境就不会」「能迁移吗」「举一反三怎么教」。适用于课程设计、类比教学、管理经验移植、培训效果评估；不适用于声称"自动迁移"或远迁移证据薄弱的场景。英文触发：transfer of learning / near far transfer / transfer bridge / analogical teaching / learning to apply.
+  当学习者能在原情境完成任务，却难以把知识用于新情境时，你需要设计提示、类比、桥接问题和中间任务来促进迁移时使用。适用于迁移教学设计与桥接任务开发；若需要用变式任务检验迁移是否真正发生，使用M149。英文触发：transfer bridge design / analogical teaching / bridging tasks / near transfer instruction.
   边界：本Skill聚焦通过提示、类比和桥接任务设计促进迁移；若需要用变式任务检验迁移是否真正发生，使用M149。
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 四.2「迁移释义与边界」；4.3案例2「肿瘤—要塞实验」；六 STEP4「迁移设计（变式、多情境与明示桥接）」；2.6案例2「远迁移的诚实账本」

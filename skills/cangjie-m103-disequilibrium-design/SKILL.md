@@ -1,7 +1,7 @@
 ---
 name: cangjie-m103-disequilibrium-design
 description: |
-  当你设计教学/培训却只是"讲清楚"，学生当时点头过后依旧，或想让学习者真正重构认知而非被动接受时使用。语言信号：「讲得很清楚了怎么还不会」「怎么让他自己想明白」「要不要制造点认知冲突」「他没觉得哪里不对」。适用于概念转变课堂、纠错教学、科普、培训中的观念更新；不适用于纯技能操作流程或无先前知识的新记背任务。英文触发：cognitive conflict / disequilibrium / accommodation / equilibration / productive conflict.
+  当学习者已有图式无法解释新现象时，你需要把这种失衡转化为可执行的教学任务、探究步骤和顺应机会时使用。适用于概念教学的任务组织与教学介入；若重点是设计反常现象并控制认知冲突强度，使用M98；若重点是解释同化、顺应和平衡化机制，使用M161。英文触发：disequilibrium-based instructional task / accommodation opportunity / cognitive restructuring lesson.
   边界：聚焦教师如何把旧图式失衡转化为可执行的教学任务与顺应机会；若重点是冲突情境及其强度设计，使用M98；若重点是解释认知结构变化机制，使用M161。
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
 source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.

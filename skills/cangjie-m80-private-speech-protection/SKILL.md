@@ -1,7 +1,7 @@
 ---
 name: cangjie-m80-private-speech-protection
 description: |
-  当你看到孩子或学习者做事时自言自语、想制止他"专心点别说话"时使用。语言信号：「他在自言自语」「别说话专心」「嘟嘟囔囔走神了」「出声想问题正常吗」。适用于幼儿教养、课堂教学观察、技能学习辅导、理解内部言语；不适用于嘈杂环境需保持安静或对方明确表示被打扰的场合。英文触发：private speech / egocentric speech / self-talk / inner speech / thinking aloud.
+  当你需要解释私语如何承担自我指导、计划、注意调节和问题解决功能，或如何逐步内化为内部言语时使用。适用于维果茨基私语机制解释与语言支架设计；若核心问题是教育者是否应基于纪律或价值立场制止自言自语，使用M159。英文触发：private speech function / self-regulation / inner speech development.
   边界：当核心问题是私语如何发挥自我指导、内部言语形成和学习支持功能时使用；若核心问题是教育者是否应介入自言自语的纪律判断，使用M159。
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
 source_edition: Primary source: Л. С. Выготский, *Мышление и речь: Психологические исследования*, 1934 first Russian edition, Государственное социально-экономическое издательство (ОГИЗ—СОЦЭКГИЗ), Москва—Ленинград; signed for print 1934-12-07, print run 10,000. V. Kolbanovsky edited the volume and wrote the editor's foreword; the foreword and editorial introduction are not Vygotsky's authorial chapters. Source coverage limit: directly read the 1934 Russian edition's title/printing pages, editor foreword/introduction, main passages of Chapters 1–5, and major parts of Chapter 7; Chapter 6 authorial text is not fully verified. Later Russian reprints, English translations and 1935 related papers are not substituted for the 1934 first edition.

@@ -1,7 +1,7 @@
 ---
 name: cangjie-m95-four-centered-audit
 description: |
-  当你设计或诊断一堂课、一个培训项目、一个学习环境，想检查它是否畸形（只灌输/只放任/只应试/只热闹）时使用。语言信号：「课堂设计全不全」「培训为什么没效果」「是不是只强调了某一头」「四中心审计」。适用于课程设计、培训项目诊断、教育产品评估；不适用于单点内容交付或纯自学场景的微观环节。英文触发：four-centered learning environment / learner-centered / knowledge-centered / assessment-centered / community-centered.
+  当你需要诊断一个已经存在的课堂、培训项目或学习环境，检查学习者、知识、评估和共同体四个中心是否失衡时使用。适用于既有课程审查、培训项目复盘和教育产品评估；若任务是从零设计学习环境，使用M136。英文触发：audit an existing learning environment / four-centered audit / diagnose imbalance.
   边界：聚焦既有学习环境的四中心审计与失衡诊断；若任务是从零设计学习环境，使用M136。
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
 source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
