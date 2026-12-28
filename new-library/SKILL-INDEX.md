@@ -422,6 +422,13 @@ source_coverage：bibliographic_and_partial_text（直接文本覆盖第1–5章
 - 阶段验收：`sources/m81-stage-acceptance-2026-12-27.md`
 - 交叉审计：`sources/m81-legacy-skill-cross-audit-2026-12-27.md`
 
+## m82 — L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes* (1978)
+
+1978年Harvard University Press版为Cole、John-Steiner、Scribner、Souberman编选集本，并非维果茨基本人编定的独立原著。六项Skill按各章可追溯的俄文来源分层；第1—4章所谓1930年《Tool and Symbol》稿的作者归属与文本传承争议单独保留。验收范围为internal_coherence_only，source_coverage为bibliographic_and_partial_text。
+
+六项Skill：internalization-two-stage、sign-mediated-self-regulation、double-stimulation-method、zpd-developmental-assessment、play-development-analysis、written-language-prehistory。完整文件清单见[skills/m82/README.md](skills/m82/README.md)；最终验收见[sources/m82-final-acceptance-2026-12-27.md](sources/m82-final-acceptance-2026-12-27.md)。
+
+
 ## m83 — Gareth B. Matthews, *Philosophy and the Young Child* (1980)
 
 原著语言：英语。Harvard University Press，1980年初版，115页。2项新建Skill通过内部逻辑验收：philosophical-puzzlement-recognition、collaborative-philosophical-inquiry。旧版五六岁窗口撤销作者方法归属；其他旧Skill合并、待核或降为共享工具。source_coverage为bibliographic_and_partial_preview。
@@ -488,6 +495,13 @@ Hermann Horn选编读本，并非Jaspers独立撰写的教育专著。3项Skill�
 - 旧候选审计：`sources/m88-legacy-candidate-audit-2026-12-27.md`
 - 交叉审计：`sources/m88-core-skill-cross-audit-2026-12-27.md`
 - 最终验收：`sources/m88-final-acceptance-2026-12-27.md`
+
+
+## m89 — D. W. Winnicott, *The Child, the Family and the Outside World* (1964)
+
+原著语言：英语。Pelican Books，1964年版，约238—239页；本书为35篇文章/广播稿合集，不是单一连续论证。已读取2021年授权重印样章版权页、完整目录、导言及前两篇文章部分正文（约pp.1–10）；其余33篇未读。source_coverage为bibliographic_and_partial_text。
+
+两项Skill：ordinary-maternal-self-reliance-support、infant-as-person-observation。其余旧候选迁移至对应Winnicott原始论文或著作分别核验。完整文件清单见[skills/m89/README.md](skills/m89/README.md)；最终验收见[sources/m89-final-acceptance-2026-12-27.md](sources/m89-final-acceptance-2026-12-27.md)。
 
 
 ## m90 — Émile Durkheim, *L'évolution pédagogique en France* (1904–1905 course; 1938 publication)
@@ -1422,3 +1436,68 @@ Routledge，英语原著，51章，多作者国际手册，分为学习科学基
 - 交叉审计：sources/m132-core-skill-cross-audit-2026-12-27.md
 - 当前状态：sources/m132-current-status-2026-12-27.md
 - 阶段验收：sources/m132-final-acceptance-2026-12-27.md
+
+## m133 — John S. Brubacher, *On the Philosophy of Higher Education* (1977)
+
+目标文本为Jossey-Bass 1977年英语初版；1982年修订版不混用。1977年全书扫描访问受限，当前证据为书目记录、目录和后期版本说明。五项Skill均为本库操作化，状态provisional_source_limited，source_coverage为bibliographic_and_partial_toc。学术自治与个人学术自由分开；认识论与政治论基础分开；高等教育机会与知识本身价值分开。完整清单见[skills/m133/README.md](skills/m133/README.md)。
+
+
+## m134 — John I. Goodlad, *A Place Called School* (1984)
+
+McGraw-Hill 1984年版，10项Skill。书目、章节标题和ERIC摘要已核；1984年全书连续正文未逐行核验。所有Skill保持provisional_source_limited，不宣称全文蒸馏。清单与来源边界见[skills/m134/README.md](skills/m134/README.md)。
+
+
+## m135 — John Hattie, *Visible Learning* (2009)
+
+Routledge 2009年初版，9项Skill。出版社书目、篇幅、研究综合范围和章节结构已核；2009年原著全文未逐行核验。与后续扩展版及更新数据集分开，效应量排名不作为普遍因果定律。所有Skill保持provisional_source_limited。清单与来源边界见[skills/m135/README.md](skills/m135/README.md)。
+
+
+## m136 — National Research Council, *How People Learn: Brain, Mind, Experience, and School* (1999)
+
+1999年原版，10项章节锚定Skill。官方书目、十章目录和页码已核；在线阅读器正文加载失败，未取得连续正文。全部provisional_source_limited，不与2000年Expanded Edition或同年独立报告混用。清单见[skills/m136/README.md](skills/m136/README.md)；验收见[sources/m136-final-acceptance-2026-12-28.md](sources/m136-final-acceptance-2026-12-28.md)。
+
+
+## m137 — Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet* (1806)
+
+1806年德文初版，10项Skill。ETH-Bibliothek e-rara提供原版影像和OCR；已审读导论及三编核心区段。OCR存在Fraktur识别误差，尚未完成全书逐字影像校勘。内容级蒸馏完成，历史性规范主张保留现代伦理边界。清单见[skills/m137/README.md](skills/m137/README.md)；验收见[sources/m137-final-acceptance-2026-12-28.md](sources/m137-final-acceptance-2026-12-28.md)。
+
+
+## m138 — John Sweller, Paul Ayres, Slava Kalyuga, *Cognitive Load Theory* (2011)
+
+Springer 2011年第一版，20项Skill。完整274页文本可得，已审读关键章节和效应；本轮为章节锚定的重点审读，不宣称逐页精读。区分内在负荷与外在负荷，不把germane resources误作独立第三种负荷。清单见[skills/m138/README.md](skills/m138/README.md)；验收见[sources/m138-final-acceptance-2026-12-28.md](sources/m138-final-acceptance-2026-12-28.md)。
+
+
+## m139 — John Dewey, *How We Think* (1910)
+
+1910年英语初版，16项Skill，对应16章。完整公共领域英文转录可读；1933年修订版为独立文本，新增内容不倒灌至1910年版本。内容级蒸馏和内部逻辑验收完成。清单见[skills/m139/README.md](skills/m139/README.md)；验收见[sources/m139-final-acceptance-2026-12-28.md](sources/m139-final-acceptance-2026-12-28.md)。
+
+
+## m140 — John Dewey, *Democracy and Education* (1916)
+
+Macmillan 1916年英语原版，26项Skill，对应26章。Project Gutenberg完整英文转录可读，并以Macmillan书目核对页数和版本。章节级蒸馏和内部逻辑验收完成；旧库跨章流程明确标记为操作化补充。清单见[skills/m140/README.md](skills/m140/README.md)；验收见[sources/m140-final-acceptance-2026-12-28.md](sources/m140-final-acceptance-2026-12-28.md)。
+
+
+## m141 — John Dewey, *Experience and Education* (1938)
+
+1938年原著，8项Skill，对应八章。完整数字化复制文本可读，但不是Macmillan初版逐页影印件。内容级审读和内部逻辑验收完成；旧库章节错配已修正。清单见[skills/m141/README.md](skills/m141/README.md)；验收见[sources/m141-final-acceptance-2026-12-28.md](sources/m141-final-acceptance-2026-12-28.md)。
+
+
+## m142 — John Dewey, *Moral Principles in Education* (1909)
+
+Houghton Mifflin 1909年原版，7项Skill。Project Gutenberg完整英文转录可读，核对标题页、导言、五章和结论。内容级蒸馏完成；分析者综合量表与作者原文分类分开。清单见[skills/m142/README.md](skills/m142/README.md)；验收见[sources/m142-final-acceptance-2026-12-28.md](sources/m142-final-acceptance-2026-12-28.md)。
+
+
+## m143 — John Locke, *Some Thoughts Concerning Education* (1693)
+
+1693年第一版英语原著，10项Skill。扫描本支持的全文转录可读，十部分和语法附录均已检查。历史性阶级、性别、宗教和体罚主张不直接转为现代教育处方。内容级蒸馏完成。清单见[skills/m143/README.md](skills/m143/README.md)；验收见[sources/m143-final-acceptance-2026-12-28.md](sources/m143-final-acceptance-2026-12-28.md)。
+
+
+## m144 — Johann Heinrich Pestalozzi, *Wie Gertrud ihre Kinder lehrt* (1801)
+
+1801年德文初版，12项Skill。ETH-Bibliothek提供原版影像和全文OCR，14封信均可访问；1820年序言与后期拼写整理不混入1801年原版。内容级OCR蒸馏完成，影像逐字校勘边界保留。清单见[skills/m144/README.md](skills/m144/README.md)；验收见[sources/m144-final-acceptance-2026-12-28.md](sources/m144-final-acceptance-2026-12-28.md)。
+
+
+## m145 — Brown, Collins, and Duguid, “Situated Cognition and the Culture of Learning” (1989)
+
+1989年期刊论文，非专著；*Educational Researcher* 18(1), pp.32–42，DOI 10.3102/0013189X018001032。9项Skill。完整论文文本可读，1988年IRL扩展报告与1989年正式发表论文分开处理。内容级蒸馏和内部逻辑验收完成。清单见[skills/m145/README.md](skills/m145/README.md)；验收见[sources/m145-final-acceptance-2026-12-28.md](sources/m145-final-acceptance-2026-12-28.md)。
+
