@@ -13,7 +13,7 @@ National Research Council, *How People Learn: Brain, Mind, Experience, and Schoo
 - 官方出版记录确认1999年原版书名、编者、出版信息、346页和DOI。
 - 官方在线目录确认十章结构及页码。
 - 官方在线阅读器能确认章节页码和章节标题，但正文页面图文加载失败。本次未取得可连续审读的1999原版正文。
-- 初始验收时十项Skill均标记 `provisional_source_limited`。后续跨书整体验收发现第8章教师学习Skill与M95扩展版第8章同一工作流重复，已将该项标记为 `superseded`，保留1999年版来源追踪。其余九项仍为 `provisional_source_limited`。十项均不宣称逐章全文蒸馏，不将操作步骤冒称原著逐字方法。
+- 初始验收时十项Skill均标记 `provisional_source_limited`。后续跨书整体验收发现第6章学习环境设计和第8章教师学习Skill分别与M95扩展版相同章节工作流重复，现两项均标记为 `superseded`，保留1999年版来源追踪；其余八项仍为 `provisional_source_limited`。十项均不宣称逐章全文蒸馏，不将操作步骤冒称原著逐字方法。
 - 不以2000扩充版内容补写1999原版；也不把独立的 *Bridging Research and Practice* 报告内容并入本书。
 
 ## Skill清单与职责
