@@ -2,8 +2,9 @@
 name: cangjie-m171-multi-channel-design
 description: |
   当你要教一个概念/做一次评估，却只准备了一条语言或纸笔通道，担心漏掉真正理解的学生或人才时使用。语言信号：「一节课只有讲和考」「纸笔测验测不出真本事」「怎么让不同学生都能进来」。适用于课程设计、招聘评估、培训、科普表达；不适用于纯记忆性记背或通道本身即目标的训练（如写作课）。英文触发：multiple entry points / multi-channel teaching / alternative assessment / multiple intelligences instruction / teach the same concept differently.
-source_book: 《智能的结构》 霍华德·加德纳
-source_chapter: 3.1 教育多通道模型；2.2 核心立论第7条；3.3 实操方法论其一、其二；5.1 多通道教育框架；第13—14章
+source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
+source_edition: Primary texts: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107. *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 (hardback) / 9780465026111 (paperback). Educational application references include *The Unschooled Mind* (Basic Books, 1991) and *Multiple Intelligences: The Theory in Practice* (Basic Books, 1993). The Chinese title 《智能的结构》 (沈致隆译, 浙江人民出版社, 2013, ISBN 9787213056154) translates *Frames of Mind*, not the whole cross-book corpus.
+source_chapter: *Frames of Mind* 第13—14章关于智能的教育含义；多入口点框架另参照*The Unschooled Mind* (1991)及*Multiple Intelligences: The Theory in Practice* (1993)。同一内容三条入口是本Skill设计模板。
 tags: [multi-channel, instruction, assessment, entry-points, education, transfer]
 related_skills: [cangjie-m171-combination-lens, cangjie-m171-cultural-activation, cangjie-m171-eight-criteria-gate, cangjie-m171-definition-reset]
 ---
@@ -116,6 +117,12 @@ related_skills: [cangjie-m171-combination-lens, cangjie-m171-cultural-activation
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（3.1模型、2.2第7条、3.3其一其二、5.1框架、第13—14章多处佐证）／V2 ✓（可外推到培训、科普、招聘评估等书中未明说场景）／V3 ✓（"中长期效应证据混杂却仍主张多通道"为反直觉的坦白判断）
-- **来源文件**：霍华德·加德纳《智能的结构》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：**V1 未通过，当前条目不应作为一部独立书目验收。**七项Skill的内容与M170《Frames of Mind》主题高度重叠，其中部分依据来自1993年十周年版引言，部分来自Gardner 1999年 *Intelligence Reframed*，另有教育应用内容来自1991/1993年后续著作。原解析文件却统一标为《智能的结构》Y.md，未逐条区分来源，造成跨书混引。已将source_book改为“多元智能理论跨书专题”，并逐项标注可识别的来源边界；在完成每条引文与模型的原始文本映射前，不把它视为独立新书，也不宣称V1全部通过。V2为纸面应用推演；V3为理论边界文本检查，均非实证验证。
+- **核心来源一**：Howard Gardner, *Frames of Mind: The Theory of Multiple Intelligences*. Basic Books, 1983; 10th-anniversary edition, Basic Books, 1993, ISBN 9780465025107. 中文译本《智能的结构》，沈致隆译，浙江人民出版社，2013，ISBN 9787213056154。
+- **核心来源二**：Howard Gardner, *Intelligence Reframed: Multiple Intelligences for the 21st Century*. Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111. “生物心理潜能—文化情境激活”的修订定义来自该书pp.33–34，不能误标为《智能的结构》1993年引言或1983年初版原句。
+- **教育应用来源**：Gardner, *The Unschooled Mind* (Basic Books, 1991)；*Multiple Intelligences: The Theory in Practice* (Basic Books, 1993)。多入口点等教育应用框架须根据具体论点标注对应著作。
+- **与M170的重复关系**：M170已按单一原著 *Frames of Mind* 建立七项Skill；M171七项与M170在定义、八判据、双分离/证据、教育应用、智能画像、符号化和自我批评等主题上高度重合。M171应视为跨书扩展专题，不应计作第二本独立原著。当前保留文件，未擅自删除或合并。
+- **理论边界**：Gardner将多元智能作为理论构想持续修订；1999年提出自然观察智能等候选扩展，不应倒置为1983年原著七种候选智能清单。双重分离支持相对可分离性，不等于日常认知中完全独立；多元智能不等于学习风格、人格类型或固定职业标签。
+- **文本核验限制**：已核对上述著作书目、1993年版目录/引言、1999年版目录与修订定义页码；未完成跨书引文逐条核验。所有未注明来源的“金句”和模型暂按解析者转述处理。
+- **书目核对来源**：Basic Books/Hachette官方书目；Indiana University图书馆目录；Google Books目录；Gardner官方推荐书目。
+- **审计日期**：2026-12-28
