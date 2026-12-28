@@ -6,7 +6,7 @@ source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教�
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.2关于“tentative skepticism” (约p.47)，Ch.4关于“partial and tentative”判断 (约p.83)，Ch.13 “Strengthening the Power of Judgment” (pp.272—293)。
 tags: [judgment, tentative-judgment, decision, standards, self-correction]
-related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-curiosity-graveyard-audit]
+related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-curiosity-graveyard-audit, cangjie-m175-community-of-inquiry]
 ---
 
 # 判断力与暂定判断：基于理由形成可修订结论
