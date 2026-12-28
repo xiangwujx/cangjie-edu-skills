@@ -3,7 +3,8 @@ name: cangjie-m82-unit-double-stimulation
 description: |
   当你想"看见符号在任务中发生"，或想知道人如何把中性物变成自己的记忆/解题工具时使用。语言信号：「他是怎么想到的」「怎么观察策略的变化」「这算不算真的学会了」。适用于学习过程诊断、任务设计、质性观察、教学研究；不适用于只需结果数据或无法安排观察的场合。英文触发：double stimulation / unit of analysis / microgenesis / sign formation.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_chapter: 第5章「方法问题」；第四节「解析本书方法论·六项方法/五项技术动作」；第五节「表5-2 发-1 可检验性」；第四节三「弱点一：样本与对照」；第六节 J10；表4-1、表4-2
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第5章「方法问题」；第四节「解析本书方法论·六项方法/五项技术动作」；第五节「表5-2 发-1 可检验性」；第四节三「弱点一：样本与对照」；第六节 J10；表4-1、表4-2（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [method, double-stimulation, unit-analysis, observation, microgenesis]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-internalization-two-stage, cangjie-m82-mediation-triangle, cangjie-m82-steelman-pairing-critique]
 ---
