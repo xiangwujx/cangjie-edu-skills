@@ -2,8 +2,9 @@
 name: cangjie-m178-teach-structure-not-recipe
 description: |
   当你要设计一节课、一份教程或一次讲解，想让学习者"看见公式/规则的来历"而非死记步骤时使用。语言信号：「先讲公式还是先讲为什么」「学生只会套题怎么办」「怎么讲才能让他真懂」「教结构还是教套路」。适用于学科教学、写教程、做培训、知识讲解；不适用于纯操作性软件步骤或需要标准一致性认证的流程。英文触发：teach structure not procedure / explain the origin / teach for transfer / insight-based teaching.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 6.1核心论点6；2.3四维价值·现实启发；2.4初学导读；1.3平行四边形面积课；3.3实操·教学自检三问
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 第1章“The Area of the Parallelogram”及相关教学讨论。将其归纳为“教结构、不教程序”是本Skill的教育学提炼；不意味着步骤、练习和程序性知识在教学中没有价值。
 tags: [teaching, structure, transfer, insight, curriculum]
 related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recentering, cangjie-m178-restructuring-tutoring, cangjie-m178-aha-incubation]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recenteri
 
 ## I — 方法论骨架 (Interpretation)
 
-韦特海默把教学的第一性原理压缩成一句话：教结构，不教程序——让学生看见公式的来历，公式才有迁移的生命力。平行四边形面积课是全书的教学宪章：背公式的学生面对变式束手无策，做过"切下三角形移到另一侧拼成矩形"的学生自己发现了底乘高的来历。
+本Skill把Wertheimer对结构理解的强调转化为教学原则：帮助学生理解公式的来历与关系结构，同时保留必要的程序示范和练习。不能把“教结构”解释为完全不教步骤。平行四边形面积课是全书的教学宪章：背公式的学生面对变式束手无策，做过"切下三角形移到另一侧拼成矩形"的学生自己发现了底乘高的来历。
 
 它对抗的是德国教育彼时的"训练与操练"——批量生产能套用旧程序、面对变式束手无策的"聪明的鹦鹉"。机制是：把结论的发现过程重新暴露给学习者，让他经历一次结构重组（切拼、配对、移补），结论成了他自己"看见"的，因而可迁移。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recenteri
 - **问题**：直接教 S=底×高，学生只会套用，变式即失败。
 - **方法论的使用**：不先给公式，让学生亲手切下三角形、移到另一侧拼成矩形，看见底乘高的来历。
 - **结论**：理解优先于程序——公式是自己发现的，才有迁移力。
-- **结果**：半个世纪后仍可直接搬进任何教室，被第5.3节评为全书最强部分。
+- **结果**：该案例具有教学启发性，但须按学段、知识基础和任务条件改编，不能直接搬进任何课堂。
 
 ### 案例 2：教学自检三问（3.3实操方法论）
 - **问题**：教师如何判断自己是在教结构还是教程序？
@@ -119,6 +120,12 @@ related_skills: [cangjie-m178-reproductive-vs-productive, cangjie-m178-recenteri
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（6.1论点6、2.3现实启发、2.4导读、1.3平行四边形课、3.3三问多处佐证）／V2 ✓（可外推到写教程、技术讲解、培训等书中未明说的场景）／V3 ✓（"看见来历才有迁移力""教不了看见"为反直觉判断）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
