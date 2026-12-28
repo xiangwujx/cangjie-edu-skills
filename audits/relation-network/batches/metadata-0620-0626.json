@@ -1,0 +1,82 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 620,
+    "end": 626,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m145-tacit-expert-interview",
+      "related_skills": [
+        "cangjie-m145-concept-as-tool",
+        "cangjie-m145-cognitive-apprenticeship",
+        "cangjie-m145-culture-contrast"
+      ],
+      "blob_sha": "c222cb30e9b4ee567e4c155ef02b8c53a22d2579"
+    },
+    {
+      "id": "cangjie-m146-base-four-questions",
+      "related_skills": [
+        "cangjie-m146-secure-base-lens",
+        "cangjie-m146-reading-detachment",
+        "cangjie-m146-three-conditions-separation"
+      ],
+      "blob_sha": "c58a685e02f64bdab169a0e61ad68f05f0d14eeb"
+    },
+    {
+      "id": "cangjie-m146-defensive-process-lens",
+      "related_skills": [
+        "cangjie-m146-reading-detachment",
+        "cangjie-m146-internal-working-model",
+        "cangjie-m146-mourning-sequence"
+      ],
+      "blob_sha": "de728dc7feb59a232b3d23200d4c3ce285b8b9c6"
+    },
+    {
+      "id": "cangjie-m146-internal-working-model",
+      "related_skills": [
+        "cangjie-m146-secure-base-lens",
+        "cangjie-m146-defensive-process-lens",
+        "cangjie-m146-mourning-sequence"
+      ],
+      "blob_sha": "068cbeaba17daeabde1066d8ca6408383f59601b"
+    },
+    {
+      "id": "cangjie-m146-mourning-sequence",
+      "related_skills": [
+        "cangjie-m146-defensive-process-lens",
+        "cangjie-m146-internal-working-model",
+        "cangjie-m146-base-four-questions"
+      ],
+      "blob_sha": "99f24ff070210d6bde9405a5ad30dd69088dcbff"
+    },
+    {
+      "id": "cangjie-m146-reading-detachment",
+      "related_skills": [
+        "cangjie-m146-three-conditions-separation",
+        "cangjie-m146-base-four-questions",
+        "cangjie-m146-defensive-process-lens"
+      ],
+      "blob_sha": "c5d65efe97248b7f209002f5c80b0fc69e91353d"
+    },
+    {
+      "id": "cangjie-m146-secure-base-lens",
+      "related_skills": [
+        "cangjie-m146-base-four-questions",
+        "cangjie-m146-internal-working-model",
+        "cangjie-m146-three-conditions-separation"
+      ],
+      "blob_sha": "3d75ea8da1ec92f3c0329a37b82ba2cf2f96e36a"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
