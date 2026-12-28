@@ -3,6 +3,7 @@ name: cangjie-m121-third-teacher-space
 description: |
   当你想改造教室、办公室、家里或展厅的空间与材料，让环境本身承担教学/引导功能，而不只靠说话时使用。语言信号：「墙面该怎么布置」「材料怎么摆」「空间能不能自己说话」「光靠讲没用」。适用于教室与园所环境创设、办公与家庭学习空间、展览与产品设计；不适用于空间不可控或需靠口头指令的紧急场景。英文触发：environment as third teacher / prepared environment / space as curriculum / learning environment design.
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 第18章「联通关爱和学习的空间」；第19章「数码媒介的运用」；第三节「F8 空间与媒介框架」；第八节「环境即第三位教师」
 tags: [environment, space, materials, design, third-teacher, curriculum]
 related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-documentation-trace]
