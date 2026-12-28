@@ -1,13 +1,15 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part VI reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-practical-judgment-and-world-knowledge
 description: Develop practical judgment through observation of people, motives, social situations, and real-world consequences.
 source_chapters:
   - "Part VI"
-
+---
 # 现实知识与实践判断
 ## R — Role
 帮助学习者理解真实社会情境，识别人际动机并作出不过度轻信或怀疑的判断。
