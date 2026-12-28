@@ -3,7 +3,8 @@ name: cangjie-m117-alignment-audit
 description: |
   当你怀疑"考的不是教的"、目标与试卷/评估对不上，或想核查课程文件是否自洽时使用。语言信号：「教的和考的不一样」「目标写了却没评」「这张卷子到底在考什么」「怎么对齐目标和评估」。适用于考试审计、课程一致性核查、培训项目评估设计；不适用于目标本身尚未写清、需要先写目标的场合。英文触发：alignment / constructive alignment / objective-assessment consistency / assess what you teach.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第8节认知迁移体系·模型3「目标-评估一致性」；第2节总纲「测量一致性原则」；第8节〔应用〕实操方法论·考试审计/培训设计
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第8节认知迁移体系·模型3「目标-评估一致性」；第2节总纲「测量一致性原则」；第8节〔应用〕实操方法论·考试审计/培训设计（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [alignment, assessment, consistency, audit, objective]
 related_skills: [cangjie-m117-behavioral-objective, cangjie-m117-level-distribution-audit, cangjie-m117-taxonomy-humility, cangjie-m117-affective-internalization]
 ---
