@@ -1,0 +1,88 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 368,
+    "end": 374,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m111-motor-skill-practice",
+      "related_skills": [
+        "cangjie-m111-fear-diagnosis",
+        "cangjie-m111-system3-loop",
+        "cangjie-m111-official-secret-lens"
+      ],
+      "blob_sha": "ef0a77cef5d6d78abd8cc0089bf12bccb2ba450e"
+    },
+    {
+      "id": "cangjie-m111-official-secret-lens",
+      "related_skills": [
+        "cangjie-m111-mental-image-anchor",
+        "cangjie-m111-system3-loop",
+        "cangjie-m111-writing-as-thinking"
+      ],
+      "blob_sha": "a9744eaee6dc6d1b87a05705f6527af93de39c0b"
+    },
+    {
+      "id": "cangjie-m111-system3-loop",
+      "related_skills": [
+        "cangjie-m111-official-secret-lens",
+        "cangjie-m111-mental-image-anchor",
+        "cangjie-m111-writing-as-thinking"
+      ],
+      "blob_sha": "b1bf9eaff69bacce0b03d054e7c6312f4b6491d5"
+    },
+    {
+      "id": "cangjie-m111-writing-as-thinking",
+      "related_skills": [
+        "cangjie-m111-system3-loop",
+        "cangjie-m111-official-secret-lens",
+        "cangjie-m111-child-pose",
+        "cangjie-m182-subject-experience-thinking",
+        "cangjie-m127-word-source-journey"
+      ],
+      "blob_sha": "0f2218fd4b2d03b4982d0c73ba543ef0c7699d01"
+    },
+    {
+      "id": "cangjie-m112-active-listening",
+      "related_skills": [
+        "cangjie-m112-behavior-window",
+        "cangjie-m112-roadblock-scan",
+        "cangjie-m112-shifting-gears",
+        "cangjie-m73-listening-first-protocol",
+        "cangjie-m79-engrossment-listening",
+        "cangjie-m159-nine-step-listening-loop",
+        "cangjie-m112-no-lose-method"
+      ],
+      "blob_sha": "86703badec5ba0fc03cec73c241896012282a48c"
+    },
+    {
+      "id": "cangjie-m112-behavior-window",
+      "related_skills": [
+        "cangjie-m112-active-listening",
+        "cangjie-m112-i-message",
+        "cangjie-m112-shifting-gears"
+      ],
+      "blob_sha": "31a9ebe7fcffc711762c67b532f6da5426aade7c"
+    },
+    {
+      "id": "cangjie-m112-i-message",
+      "related_skills": [
+        "cangjie-m112-behavior-window",
+        "cangjie-m112-active-listening",
+        "cangjie-m112-shifting-gears"
+      ],
+      "blob_sha": "1c56d7e59c77021093d7ea454f622a8f63aeb40f"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "metadata edge type not encoded; inspect typed body relations",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
