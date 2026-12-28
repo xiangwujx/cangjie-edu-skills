@@ -65,7 +65,8 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m172-u-curve-observation` 的区别：U形观察是实验室的具体成果之一，艺术实验室是统摄三支柱的总纲领。
-- 与 `cangjie-m172-symbol-system-analysis` 的区别：符号系统是实验室的地基，艺术实验室是整个研究立场。\n- 跨书路由：若研究问题聚焦音乐、文学、图画艺术等不同领域的表现差异，转M173领域审查；若需要对儿童涂鸦进行情境、形式、分类、意义和纵向复查的完整记录，转M174涂鸦观察闭环。本Skill负责研究纲领与证据整合，不代替具体领域测量或观察流程。
+- 与 `cangjie-m172-symbol-system-analysis` 的区别：符号系统是实验室的地基，艺术实验室是整个研究立场。
+- 跨书路由：若研究问题聚焦音乐、文学、图画艺术等不同领域的表现差异，转M173领域审查；若需要对儿童涂鸦进行情境、形式、分类、意义和纵向复查的完整记录，转M174涂鸦观察闭环。本Skill负责研究纲领与证据整合，不代替具体领域测量或观察流程。
 
 ---
 
@@ -107,7 +108,8 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 - composes-with: `cangjie-m172-u-curve-observation`（实验室的观测台成果）
 - composes-with: `cangjie-m172-symbol-system-analysis`（实验室的地基）
 - composes-with: `cangjie-m172-novel-appropriate-test`（实验室的检验室）
-- audited-by: `cangjie-m172-zero-point-portfolio`（长期档案提供观测数据）\n- routes-to: `cangjie-m173-three-domains-audit`（跨艺术领域比较）、`cangjie-m174-scribble-observation-loop`（儿童涂鸦具体观察）
+- audited-by: `cangjie-m172-zero-point-portfolio`（长期档案提供观测数据）
+- routes-to: `cangjie-m173-three-domains-audit`（跨艺术领域比较）、`cangjie-m174-scribble-observation-loop`（儿童涂鸦具体观察）
 
 ## 审计信息
 
