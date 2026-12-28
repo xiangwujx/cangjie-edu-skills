@@ -3,7 +3,7 @@ name: cangjie-m118-three-time-curriculum
 description: |
   当你排一门课/一节课的内容，发现只有当下知识或只有传统经典，想补全时间维度时使用。语言信号：「课程只有现在没有根」「传统和现实怎么平衡」「怎么给学生想象未来的空间」「三时态怎么配比」。适用于课程设计、单元规划、研学路线设计、校本课程开发；不适用于单点的技能训练或时间维度无关的内容。英文触发：teaching present past and possible / three temporal dimensions / curriculum time / past present future.
 source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
-source_edition: Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`.
+source_edition: "Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`."
 source_chapter: 第4章「教现在、过去与可能」；四、关键核心概念·课程的三时态；三、全书思维框架·第四环；九、高阶认知启示·三时课程观
 tags: [curriculum, three-times, past-present-future, design, balance]
 related_skills: [cangjie-m118-culture-toolkit-lens, cangjie-m118-possibility-audit, cangjie-m118-narrative-lens, cangjie-m118-culture-nine-step-loop]
