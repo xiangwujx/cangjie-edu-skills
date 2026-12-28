@@ -1,12 +1,12 @@
 ---
 name: cangjie-m181-attribution-shift
 description: |
-  当你看到孩子（或伴侣、下属）出问题，第一反应是"修理对方""这孩子怎么这样"，想追根溯源却总把矛头指向对方时使用。语言信号：「这孩子怎么这样」「我该怎么治他」「讲了多少遍都不听」「问题都出在他身上」。适用于亲子冲突、反复管教无效、婚姻与职场冲突的归因诊断；不适用于孩子处于即刻危险、纯技能教学或需要医学/专业评估的场合。英文触发：attribution shift / parents as first environment / blame the parent / self-audit before correcting.
+  当父母面对孩子反复出现的问题行为，第一反应总是责怪、修理或给孩子贴标签，需要先检查自己的互动方式、期待和恐惧是否参与维持问题时使用。重点是把诊断视线从孩子单方转回亲子互动关系，不直接解释儿童行为背后的四种错误目标；若需要解释儿童行为目的，使用 M180 错误目标翻译器。若已明确问题在父母自身，再用恐惧清单或投射探测器定位具体来源。英文触发：parental attribution shift / parents as first environment / self-audit before correcting.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part I “The Situation of the Parents”（p.3起）与Part II “The Situation of the Child”（p.24起），关于父母态度、儿童行为及亲子互动的讨论。归因换边器是本Skill构造的反思工具，不是原著诊断量表。
 tags: [attribution, self-audit, parenting, environment, diagnosis]
-related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-detector, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-task-separation-home]
+related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-detector, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-task-separation-home, cangjie-m180-mistaken-goals-translator]
 ---
 
 # 归因换边器：问题出现时，先问"我的什么方式在喂养它"
@@ -49,26 +49,22 @@ related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-dete
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 孩子顶撞、退缩、依赖、拖拉，你想"修理他"却越管越糟。
-2. 道理讲了很多遍，问题反复出现，你想换一种诊断方式。
-3. 你愤怒于孩子的某个行为，想弄清这份愤怒究竟属于谁（1.4终极命题）。
-4. 婚姻或职场冲突中，你想先看清自己在这件事里扮演的角色。
-5. 你要写一封"写给父母的信"式的复盘，而非一份孩子的罪状。
+1. 孩子反复出现顶撞、退缩、依赖或拖拉，你习惯先把问题归结为孩子的性格或态度。
+2. 你想检查自己的要求、回应和互动方式是否参与维持了问题。
+3. 你需要从“怎么修理孩子”转向“我在互动中做了什么”。
+4. 你已经意识到需要自我审视，但尚未确定具体是恐惧、投射还是控制方式。
 
 ### 语言信号（出现这些就应激活）
 
-- 「这孩子怎么这样 / 我该怎么治他 / 讲了多少遍都不听」
-- 「问题都出在他身上 / 他天生就犟 / 我家孩子就是懒」
-- 「我快要被气炸了，到底哪里没做对」
-- 英文：attribution shift / parents as first environment / self-audit / what am I feeding
+- 「问题是不是都出在孩子身上 / 我在互动中做了什么」
+- 「我是不是把自己的焦虑带给孩子」
+- 「先检查父母的方式，而不是给孩子贴标签」
+- 英文：parental attribution shift / parents as first environment / self-audit before correcting
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m181-fear-inventory-audit` 的区别：本 skill 决定诊断"换边"的方向，恐惧清单审计则在这个方向上盘点具体燃料（我到底怕什么）。
-- 与 `cangjie-m181-projection-detector` 的区别：归因换边是总入口，投射探测器是其中一条最隐蔽的具体通道（谁的渴望在燃烧）。
-- 与 `cangjie-m181-indulgence-control-diagnosis` 的区别：换边确定"该看我"，定诊回答"我是哪一种错误方式"。
-
----
+- 与M180错误目标翻译器不同：本Skill审查父母自身在亲子互动中的贡献；M180根据儿童行为和成人即时反应形成儿童行为目的假设。
+- 与M181恐惧清单审计、投射探测器不同：本Skill是归因换边总入口，后两者分别定位恐惧和未完成愿望这两种具体来源。
 
 ## E — 可执行步骤 (Execution)
 
