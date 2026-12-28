@@ -42,3 +42,6 @@ source_chapters:
 - observation-and-information
 - complete-act-of-thought
 - inference-control
+- bruner-productive-question-design
+- cangjie-m119-essential-question-design
+- cangjie-m130-interview-as-conceptual-assessment
