@@ -15,6 +15,8 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 > **原著结构与概念边界：**《爱弥儿》原著1762年以法文出版，全书分五卷（Livre I–V），不是解析文本中的“第X节”“STEP1—STEP5”“模型X”。本卡引号中的中文表述多为转述或蒸馏者建模，不能当作卢梭逐字引文。尤其须区分卢梭原著概念（消极教育、自然/人/事物三种教育、自然后果、发展阶段）与本Skill构造的比值公式、诊断二分、窗口期闸门、流程和跨领域应用。
 
+> **法文数字文本来源限制：**本轮可访问的MiMoText/roman18纯文本源自1780—1789年Du Peyrou与Moultou《全集》第4、5卷的后期文本，不是1762年初版OCR；只能作为后期法文文本见证。1762年初版书目与扫描馆藏以BnF/Gallica为准；2009年GF Charrak版为现代校勘参照。
+
 > 诊断教育问题时，应考察自然发展、人的干预与社会环境如何共同塑造结果。【本Skill归纳；内生/外生二分不是卢梭原著中的通用诊断公式】
 
 — 据解析文本「六.STEP1 诊断污染源」与「一.7 应用启示·归因先行原则」【原文】，锚点：六.STEP1、一.7归因先行原则、1.2核心立论
@@ -126,7 +128,7 @@ related_skills: [cangjie-m158-three-educations-audit, cangjie-m158-premise-audit
 
 ## 审计信息
 
-- **验收状态**：V1 原著书目信息、五卷结构与主要论述锚点核对通过；核心论断部分核对。已核对法国国家图书馆（BnF）所藏1762年初版书目：La Haye，Jean Neaulme名义出版（BnF说明实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态为四册；作品内部结构为五卷（Livres I–V）。已核对法文目录与可访问的法文电子文本，并以2009年Flammarion/ GF版作为现代校勘参照。尚未完成1762年初版逐页核验，也未取得可逐页复核的LY.md；未核实的引文、页码和现代迁移效果不标为原著事实。V2 未独立测试（尚无跨年龄段教育实践观察与学习者发展记录）；V3 未系统检验（尚未完成历史语境、性别秩序、阶层条件及现代发展研究的反例测试）。
+- **验收状态**：V1 书目与五卷结构通过；核心论断及章节锚点部分核对。BnF确认1762年初版为La Haye/Jean Neaulme名义出版（实际涉及巴黎出版者Nicolas-Bonaventure Duchesne），物理形态四册，作品结构五卷（Livres I–V）；2009年GF Flammarion/André Charrak版为841页现代法文参考版。当前可访问的MiMoText/roman18法文数字文本源自1780—1789年Du Peyrou与Moultou《全集》第4、5卷，并非1762年初版OCR，只能作为后期法文文本见证。BnF/Gallica可查1762年初版扫描，但本轮未完成四册逐页核验；亦未取得可逐页复核的LY.md。未核实的引文、页码及现代迁移效果不标为原著事实。V2、V3尚未完成真实教育实践、多年龄段、历史语境、性别秩序、阶层条件与现代发展研究的系统测试。
 - **原著底本**：Jean-Jacques Rousseau, *Émile, ou De l'éducation*. La Haye: Jean Neaulme [BnF书目说明其实际出版关联Nicolas-Bonaventure Duchesne, Paris], 1762，4 vols.；作品正文分五卷（Livres I–V）。
 - **现代法文参照版**：André Charrak编校，*Émile ou De l'éducation*, GF Flammarion, 2009, ISBN 9782081206922。
 - **中文译本**：《爱弥儿：论教育》，卢梭著，李平沤译，商务印书馆，2016年“权威全译本”，ISBN 9787100115483。另有李平沤译本的早期版次；中文页码不与法文版直接对应。
