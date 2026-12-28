@@ -1,0 +1,94 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 718,
+    "end": 724,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m159-understanding-explanation-gap",
+      "related_skills": [
+        "cangjie-m159-retell-test",
+        "cangjie-m159-clinical-probe",
+        "cangjie-m159-monologue-respect",
+        "cangjie-m159-nine-step-listening-loop"
+      ],
+      "blob_sha": "0f218cc4e66e2f054ee0c08a7b818df6c4679157"
+    },
+    {
+      "id": "cangjie-m160-conflict-design",
+      "related_skills": [
+        "cangjie-m160-equilibration-engine",
+        "cangjie-m160-schema-governance",
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-knowledge-dichotomy",
+        "cangjie-m160-operation-structure-audit"
+      ],
+      "blob_sha": "5df4ec97cc6fa2ab407df4d5c96cde31ee2de003"
+    },
+    {
+      "id": "cangjie-m160-convergence-decision",
+      "related_skills": [
+        "cangjie-m160-genetic-audit",
+        "cangjie-m160-equilibration-engine",
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-knowledge-dichotomy"
+      ],
+      "blob_sha": "efdd80722370ee751d129e507ecf49bd49cf3285"
+    },
+    {
+      "id": "cangjie-m160-equilibration-engine",
+      "related_skills": [
+        "cangjie-m160-conflict-design",
+        "cangjie-m160-schema-governance",
+        "cangjie-m160-genetic-audit",
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-operation-structure-audit"
+      ],
+      "blob_sha": "92b911ee624f03506118f54bdecc4a772f9646ae"
+    },
+    {
+      "id": "cangjie-m160-five-step-genesis-loop",
+      "related_skills": [
+        "cangjie-m160-knowledge-dichotomy",
+        "cangjie-m160-schema-governance",
+        "cangjie-m160-conflict-design",
+        "cangjie-m160-genetic-audit",
+        "cangjie-m160-operation-structure-audit"
+      ],
+      "blob_sha": "928bd2401e1110d39e43c680727a9b75f4af128f"
+    },
+    {
+      "id": "cangjie-m160-genetic-audit",
+      "related_skills": [
+        "cangjie-m160-knowledge-dichotomy",
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-equilibration-engine",
+        "cangjie-m160-convergence-decision",
+        "cangjie-m160-operation-structure-audit"
+      ],
+      "blob_sha": "7a2ab11e67d72982278782ed934ebc1f709ff3d3"
+    },
+    {
+      "id": "cangjie-m160-knowledge-dichotomy",
+      "related_skills": [
+        "cangjie-m160-five-step-genesis-loop",
+        "cangjie-m160-genetic-audit",
+        "cangjie-m160-schema-governance",
+        "cangjie-m160-conflict-design",
+        "cangjie-m160-operation-structure-audit"
+      ],
+      "blob_sha": "b2595e46dc0258e99b4b835c0726618b0f75e295"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
