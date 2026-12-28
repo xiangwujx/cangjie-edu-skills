@@ -3,8 +3,8 @@ name: cangjie-m85-just-community
 description: |
   当你发现"道理都懂，行为不变"——课堂讲透了、制度却没变，或想用制度而非说教来塑造一个群体的道德氛围时使用。语言信号：「懂道理做不到」「氛围怎么建」「光说教没用」「制度即教育」。适用于班级自治、团队治理、组织文化建设、学校民主管理；不适用于规模过大、权力结构不愿真实分享的场合（会沦为假民主）。英文触发：just community / democratic governance / moral atmosphere / hidden curriculum / rules as curriculum.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 第4章「公正团体篇：道德氛围与民主治校」；第3章「F6 氛围框架」；第8章「模型3 公正团体、模型4 道德氛围」；第6章「核心论点4」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
+source_edition: Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*, Harper & Row, San Francisco, 1981 first edition, 441 pages, *Essays on Moral Development*, Vol. 1, ISBN 0-06-064760-4 / 9780060647605. This is an essay/chapter collection, not a single-author monograph: Chapter 3 is co-authored with Rochelle Mayer, Chapter 7 with Donald Elfenbein, and Chapter 9 with Clark Power. Source coverage limit: full 10-chapter table of contents, chapter authorship and bibliographic records checked; continuous 1981 collection text not read. The 1971 original text for Chapter 1 was read; other original papers and abstracts have varying partial access. Do not attribute every chapter or later method to Kohlberg alone.
+source_chapter:候选相关章节：第8章 “Moral and Religious Education and the Public Schools: A Developmental View”（p.294），但1981年卷集正文未读，不能据此确认完整公正团体方法归属。公正团体实践还需追溯Kohlberg后续学校实践研究。解析文件中的第4章/第3章/第8章/第6章为内部锚点。
 tags: [just-community, moral-atmosphere, democratic-governance, hidden-curriculum, institution]
 related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
