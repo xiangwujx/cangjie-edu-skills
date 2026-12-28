@@ -4,6 +4,7 @@ source_book: Karl Jaspers, Die Idee der Universität (1923)
 source_chapter: Erziehung (Bildung), three basic forms of education
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -51,3 +52,8 @@ Jaspers在1923年《Die Idee der Universität》中明确区分三种教育形�
 
 ## 验收
 1923年《Die Idee der Universität》原文直接支持三种形态；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 准确区分经院式、大师式和苏格拉底式三种教育形态。
+- [ ] 将三种形态作为分析维度，不把教师或学校固定贴成单一人格类型。
+- [ ] 允许同一教育情境混合多种形态，并说明证据。
