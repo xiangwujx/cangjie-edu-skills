@@ -3,7 +3,8 @@ name: cangjie-m90-educate-for-person
 description: |
   当你设计课程或教育方案，想校准"这到底是为人，还是为考试/为国家/为劳动力市场"时使用。语言信号：「教育是为了人还是为了分数」「这课程对人有什么用」「别把孩子当工具」「全人教育怎么落地」。适用于课程设计校准、教育目的反思、人文教育论证、审视教育的异化；不适用于纯技能训练或目标明确的中性培训。英文触发：educate for the person / cult of man / humanistic education / whole person / education for what.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_chapter: 第2节「总纲」核心立论③；第3节「全书思维框架」F3 文艺复兴框架；第8节「认知迁移体系」实操方法论④；第4节关键概念「人的崇拜」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第2节「总纲」核心立论③；第3节「全书思维框架」F3 文艺复兴框架；第8节「认知迁移体系」实操方法论④；第4节关键概念「人的崇拜」（解析文件内部锚点，非原著正式章节）
 tags: [humanism, curriculum-design, whole-person, purpose, cult-of-man]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-discipline-vs-whole, cangjie-m90-five-step-genealogy, cangjie-m90-school-as-social-organ]
 ---
