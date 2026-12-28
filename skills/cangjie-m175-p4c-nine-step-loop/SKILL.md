@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-p4c-nine-step-loop
 description: |
-  当你想把"把课堂变成对话"整体落地——从选文本、围圈、发问、回应、辩论到收场与记录，需要一条完整可执行的流程时使用。语言信号：「哲学课怎么上」「探究课完整流程」「从选故事到收尾」「第一次试课就冷场怎么办」。适用于P4C哲学课、探究课、研学围炉夜谈、会议共同体化改造；不适用于只需单点技术（如只练回应链）或纯知识讲授。英文触发：P4C lesson flow / community of inquiry nine steps / philosophy for children lesson plan.
+  当你需要规划一节P4C探究课，从选取问题和材料、学生提问、对话探究到复盘记录时使用。语言信号：「哲学课怎么上」「P4C完整流程」「从选故事到讨论收尾」。九步是本Skill的灵活规划工具，不是Lipman原著规定的固定程序；围圈、回应链和三性检查均为可选工具。英文触发：P4C lesson flow / philosophy for children lesson plan / inquiry session design.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997. Optional cross-book tool: critical/creative/caring thinking from Lipman, *Thinking in Education* (1991/2003), not part of the 1980 nine-step workflow.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part I关于教育改革与哲学探究、Part II关于课程和教学方法、Part III关于逻辑技能与道德判断。九步闭环为Skill整合；三性思维如被调用，来源应另标Lipman *Thinking in Education* (1991/2003)。
