@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-repair-over-blame
 description: |
-  当你或他人犯了错、关系出现裂痕，你想道歉却怕丢面子，或倾向于追究"谁的错"而不是修补关系时使用。语言信号：「我是不是该道歉」「认错多没面子」「都是他的错」「错了就完了吗」。适用于亲子冲突后的修复、团队失误后的复盘、伴侣吵架后的和好；不适用于需要明确责任认定与惩戒的伤害行为，也不把道歉当成取消合理界限。英文触发：repair over blame / apologize to child / acknowledge reconcile resolve / restorative repair.
+  当冲突或失误已经造成关系裂痕，需要按“承认（Recognize）—和好（Reconcile）—解决（Resolve）”的4R流程修复关系，同时保留合理界限时使用。重点是关系受损后的修复步骤，不负责培养父母日常承认不完美、示范勇气的习惯；若主要问题是父母因面子不敢承认错误，使用 M181 勇气示范Skill。英文触发：4R relationship repair / acknowledge reconcile resolve / repair after conflict.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 4.2「从错误中修复（3R of Recovery）」；三.第八环修复机制；六.第八步修复关系；1.2立论三（错误观）；7.1论点五
 tags: [repair, apology, restorative, mistake, relationship]
-related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m129-solution-focus-3r1h, cangjie-m129-connect-before-correct]
+related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m129-solution-focus-3r1h, cangjie-m129-connect-before-correct, cangjie-m181-courage-model]
 ---
 
 # 4R 修复：把错误从人格污点变成关系的检修口
@@ -48,26 +48,21 @@ related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m129-solution-focus-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 你刚发火、吼叫或错怪了对方，想补救又拉不下脸。
-2. 团队出现失误，大家在互相甩锅而非解决问题。
-3. 伴侣吵架后陷入冷战，谁都不肯先低头。
-4. 你想给孩子示范"如何面对错误"。
-5. 关系出现裂痕，需要重建信任但不知从何说起。
+1. 你或对方的错误已经造成关系裂痕，双方陷入追责、羞耻或冷战。
+2. 你需要一套明确步骤，把承认错误、恢复关系和解决问题连起来。
+3. 你希望道歉后保留合理规则，不让修复变成取消界限。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我是不是该道歉 / 认错多没面子」
-- 「都是他的错 / 凭什么我先低头」
-- 「错了就完了吗 / 怎么挽回」
-- 英文：repair over blame / acknowledge reconcile resolve / how to apologize
+- 「怎么修复这次冲突 / 如何承认、和好、解决」
+- 「道歉之后怎么恢复信任」
+- 「怎样停止互相追责并修复关系」
+- 英文：4R relationship repair / acknowledge reconcile resolve / repair after conflict
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-solution-focus-3r1h` 的区别：4R修复修补的是关系裂痕（承认—和好—解决），方案聚焦解决的是具体事情；先修复关系再谈方案。
-- 与 `cangjie-m129-kind-and-firm-matrix` 的区别：双坐标是日常姿态，4R是姿态失守后的补救程序。
-- 与 `cangjie-m129-connect-before-correct` 的区别：连接优先是纠正前的预防，4R是连接断裂后的修复。
-
----
+- 与M181勇气示范不同：M129处理关系破裂后的修复程序；M181处理父母如何主动示范不完美、承认错误和持续成长。
+- 与 cangjie-m129-solution-focus-3r1h 的区别：4R修复关系裂痕，3R1H共创具体问题的面向未来方案。
 
 ## E — 可执行步骤 (Execution)
 
