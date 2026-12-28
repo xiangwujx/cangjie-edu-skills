@@ -3,7 +3,8 @@ name: cangjie-m114-seven-criteria-test
 description: |
   当你要判断一句承诺、一个决心或一种态度是不是"真的"——对方会不会照做、能不能坚持——时使用。语言信号：「他是不是说说而已」「说的话算不算数」「怎么判断真承诺」「嘴上答应事后不动」。适用于识别承诺可信度、自我决心检验、团队执行力诊断、教育中的价值判断；不适用于只需一次性告知信息，或对方从无选择空间的场合。英文触发：values clarification / seven criteria / value indicators / commitment test / prized and acted upon.
 source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §2.1 全书一句话；§3.3 七条核心论点；§4.1 模型一·七项判据（真价值检验）
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: §2.1 全书一句话；§3.3 七条核心论点；§4.1 模型一·七项判据（真价值检验）（解析文件内部锚点，非原著正式章节）
 tags: [values-clarification, seven-criteria, commitment, diagnosis, authenticity]
 related_skills: [cangjie-m114-value-indicators-split, cangjie-m114-clarifying-questions, cangjie-m114-verifiable-action]
 ---
