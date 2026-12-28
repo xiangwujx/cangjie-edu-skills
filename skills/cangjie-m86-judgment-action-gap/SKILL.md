@@ -3,8 +3,8 @@ name: cangjie-m86-judgment-action-gap
 description: |
   当你困惑于"懂道理的人也会做错事""培训后行为没变""员工知道规则却违反"，想诊断到底卡在哪一环时使用——用判断、动机、情境、执行四环模型定位知行分离的断点。语言信号：「懂道理做不到」「知道了还是犯」「培训没用」「知行不一」。适用于德育效果诊断、培训转化分析、组织合规、个人习惯改变；不适用于纯知识记忆目标，也不把分离读成"判断无用"或"行为才真"。英文触发：judgment-action gap / know-do gap / moral judgment and behavior / training transfer.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
-source_chapter: 第3章（一）「模型六 判断—行为分离」；表4 思维模型清单；第5章（一）「框架四 判断—行为分离框架」；第3章表3 论点七（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Lawrence Kohlberg, *The Psychology of Moral Development: The Nature and Validity of Moral Stages*, Harper & Row, San Francisco, 1984 first edition, 729 pages, *Essays on Moral Development*, Vol. 2, ISBN 0-06-064761-2. This is an essay/research collection with multiple co-authored chapters: Chapter 3 with Charles Levine and Alexandra Hewer; Chapter 6 with Ann Higgins; Chapter 7 with Daniel Candee; Chapter 8 with Mordecai Nisan; Chapter 9 with John Snarey and Joseph Reimer. Source coverage limit: the full nine-chapter/three-appendix table of contents and bibliographic records were checked; the 1984 volume's continuous text was not read. The original 1976 “Moral Stages and Moralization” text was read in full and confirmed as the source of the 1984 collection's Chapter 2.
+source_chapter:1984年卷集正式章节锚点：Chapter 7 “The Relationship of Moral Judgment to Moral Action”（p.498），与Daniel Candee共同署名。该章的作者变量、理论关系和研究程序需分别处理；旧解析文件中的第3章模型六、四环流程、表4等均为内部锚点，四环模型不是原著现成流程。
 tags: [know-do-gap, judgment-action, four-links, moral-atmosphere, diagnosis]
 related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-conflict-restoration-five-step, cangjie-m86-stage-not-label]
 ---
