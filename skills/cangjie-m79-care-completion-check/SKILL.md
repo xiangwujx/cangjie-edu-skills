@@ -3,7 +3,8 @@ name: cangjie-m79-care-completion-check
 description: |
   当你已经付出关怀/帮助，却不确定它是否被对方接收、或怀疑对方只是讨好性回应时使用。语言信号：「我付出了他没感觉」「我说关怀了但没用」「怎么确认对方真的收到了」「他是不是在讨好我」。适用于教育自查、服务满意度核验、亲子/伴侣关系复盘、组织关怀效果评估；不适用于对方无法表达或需要单向决策的场合。英文触发：completion of care / caring received / check with the cared-for / satisfaction confirmation.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: 完成章「关系的完成在被关怀者」；#2核心立论④；#3F4完成框架；#8认知迁移体系「模型4完成在对方」
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: 完成章「关系的完成在被关怀者」；#2核心立论④；#3F4完成框架；#8认知迁移体系「模型4完成在对方」（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [completion, confirmation, cared-for, feedback, honesty]
 related_skills: [cangjie-m79-engrossment-listening, cangjie-m79-relation-first-lens, cangjie-m79-ethical-care-recall]
 ---
