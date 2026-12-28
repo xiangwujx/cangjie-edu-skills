@@ -17,7 +17,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 > **原文见证范围：**1970年Columbia University Press版的官方预览可核版权页与开篇；另有1971年Norton Library重印本全文扫描，版权标注为©1970 Columbia University Press。该重印本作为完整文本见证使用，不冒称为1970年首印本扫描。
 
-> Piaget把scheme界定为行动中可重复、可推广的部分，并指出多个scheme能够彼此协调，形成动作逻辑，成为逻辑—数学结构的出发点。此处不将同化、顺应作为本书直接术语。
+> Piaget把scheme界定为行动中可重复、可推广的部分，并指出多个scheme能够彼此协调，形成动作逻辑，成为逻辑—数学结构的出发点。本书在一般认识论意义上使用“assimilate reality into systems of transformations”，但未在此处提出后续理论中的同化—顺应配对机制。
 
 — 原著锚点：第二讲pp.21–23（操作与结构）；第三讲pp.42–43（scheme及协调）；图式讣告为Skill自创反思工具。
 
@@ -27,7 +27,7 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 Piaget在本书中把scheme界定为行动中可重复、可推广的部分。多个scheme可以协调，并形成动作逻辑；这种协调涉及包含、次序和对应关系，是逻辑—数学结构形成的出发点。scheme、operation与structure彼此相关，但不是同一个概念。
 
-第二讲对operation提出四项特征：可以内化、可以逆转、保留某种不变量、并与操作系统相联系。结构则表现为整体性、转换规律和自我调节。不能把这些特征简化为“同化/顺应”二分，也不能将scheme直接等同于成熟的逻辑运算。
+第二讲对operation提出四项特征：可以内化、可以逆转、保留某种不变量、并与操作系统相联系。结构则表现为整体性、转换规律和自我调节。不能把这些特征简化为后续理论中的“同化/顺应”配对机制，也不能将scheme直接等同于成熟的逻辑运算。
 
 本Skill把原著概念转成行动分析流程：识别可重复行动，检查能否推广，分解其子scheme，分析协调关系，再检查是否形成可逆、保留不变量并嵌入系统的operation。步骤和表格均为分析者建构，不是Piaget原著工具。
 
