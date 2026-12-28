@@ -6,7 +6,7 @@ source_book: 《剑桥学习科学手册》 R. 基思·索耶
 source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
 source_chapter: 跨章节综合：本Skill的“五步学习设计闭环”是蒸馏者整合多个章节主题形成的工作流程，不是Sawyer原著提出的固定五步模型。原字段中的第五节、第八节、第十二节及第二十八至三十六章落地链均为解析文件内部锚点或候选章节映射；2014年第二版正文未直接读取。
 tags: [learning-design, workflow, deep-learning, design-research, teaching-loop]
-related_skills: [cangjie-m60-preconception-diagnosis, cangjie-m60-deep-learning-target, cangjie-m60-scaffolding-gradient, cangjie-m60-context-first-design]
+related_skills: [cangjie-m60-preconception-diagnosis, cangjie-m60-deep-learning-target, cangjie-m60-scaffolding-gradient, cangjie-m60-context-first-design, cangjie-m60-evidence-weighting]
 ---
 
 # 学习设计闭环：从诊断前概念到设计研究式迭代
