@@ -5,6 +5,7 @@ skill_type: learning-design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 把课程目标从单纯掌握指定内容，扩展为学习者能够持续获取知识、运用方法、反思经验并在新情境中继续学习。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将学会学习归纳自朗格朗相关论述，法文原文尚未读取。现代目标分类和元认知术语属于本库操作化或外部理论。
+
+### quality_checks
+- [ ] 持续学习目标依托必要知识基础和具体任务。
+- [ ] 目标有相应练习、迁移和评价证据。
+- [ ] 未将元认知等后设术语冒充原著用词。

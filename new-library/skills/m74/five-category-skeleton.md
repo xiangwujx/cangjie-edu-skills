@@ -5,6 +5,7 @@ skill_type: framework
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 使用设计、开发、利用、管理、评价五个分析范畴，梳理教育技术项目涉及的关键工作，检查是否存在职责遗漏或环节断裂。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 AECT 1994定义与五范畴的关系须以原著原页核验。当前未读取2002年第一版连续正文；本框架的流程化使用属于本库操作化。
+
+### quality_checks
+- [ ] 设计、开发、利用、管理、评价五类工作均有覆盖状态或不适用理由。
+- [ ] 五范畴作为范围框架，不误写成固定线性阶段。
+- [ ] AECT定义与本库流程化扩展明确分层。

@@ -5,6 +5,7 @@ skill_type: design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 把学习目标、学习者特征、教学支持、活动、资源和评价连接为一致的教学系统设计，避免只设计教师讲授或只罗列学生活动。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将“学教并重”和系统设计归于《教育技术学》。当前未读取2002年第一版连续正文；具体流程为本库操作化，不能作为原著逐字引文。
+
+### quality_checks
+- [ ] 学习目标、活动、教师支持、资源和评价形成可追踪对齐。
+- [ ] 教师支持与学习者能动性按任务动态配置，不机械均分。
+- [ ] 未把ADDIE等通用流程冒充作者独创方法。

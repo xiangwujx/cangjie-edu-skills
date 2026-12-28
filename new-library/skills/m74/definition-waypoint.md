@@ -5,6 +5,7 @@ skill_type: conceptual-audit
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 处理学科定义的版本演化、概念边界和隐含前提，避免将某一历史版本当作永恒不变的最终定义。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 AECT 2005/2017定义和何克抗2007年定义均晚于2002年第一版，只能作为后续发展材料。当前未读取2002年第一版连续正文；原著具体表述待核验。
+
+### quality_checks
+- [ ] 每项定义均有可追溯出处、提出者、版本和适用范围。
+- [ ] 原始定义、后续修订、个人提案和分析者解释分层。
+- [ ] 不把定义演化写成单线进步史，也不倒灌后续定义。

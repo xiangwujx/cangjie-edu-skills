@@ -5,6 +5,7 @@ skill_type: institutional-design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 评估终身教育理念如何融入正规教育、成人教育、工作与社会学习制度，识别制度之间的断裂、重复和排斥。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将终身教育非实体论归于朗格朗，具体原文和语境尚待法文原著核验。此制度审查流程为本库操作化。
+
+### quality_checks
+- [ ] 正规教育、成人教育、工作和社会学习制度边界有图示。
+- [ ] 衔接、资格、资源、公平和问责条件均被检查。
+- [ ] 方案比较保留不同治理路径，不预设单一制度答案。

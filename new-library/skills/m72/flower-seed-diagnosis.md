@@ -4,6 +4,7 @@ name: 花与种的专业实践反思
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2009_japanese_contents_plus_zeami_source_context
+claim_status: [textual_synthesis, operationalization]
 method_provenance: metaphor_operationalization
 candidate_chapters: ["教师的学习与成长：《花传书》的启示", "创造性的教师技法：教学妙花的绽放"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 日文原著第一部以《花传书》的启示讨论教师学习与成长，并讨论创造性教师技法。中文译本介绍明确说明“花/种”隐喻与世阿弥《風姿花伝》有关。当前未读取日文相关章节连续正文；本Skill为隐喻的反思性操作化。
+
+### quality_checks
+- [ ] “花/种”隐喻的来源明确关联世阿弥，不归为佐藤学原创。
+- [ ] 心/技用于反思具体实践，不构成二元人格诊断。
+- [ ] 价值意图与具体技法均有实践证据。

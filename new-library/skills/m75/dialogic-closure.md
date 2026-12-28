@@ -5,6 +5,7 @@ skill_type: reflection
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 通过结构化对话复盘方案、课程或改革实践，识别未解决问题，并把阶段性结论转化为下一轮学习和修订任务。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将“对话式收束”归纳自全书末尾访谈形式，属于本库迁移工具，不能归为作者原著方法。
+
+### quality_checks
+- [ ] 阶段性结论、争议和未决问题分别记录。
+- [ ] 后续责任人、资源和复查条件明确。
+- [ ] 对话形成可执行收束，不以持续讨论无限延期。

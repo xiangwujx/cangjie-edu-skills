@@ -4,6 +4,7 @@ name: 意识形态批判与概念重构
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2011_publisher_contents
+claim_status: [operationalization]
 method_provenance: analyst_operationalization
 candidate_chapters: ["Schooling and the Culture of Positivism: Notes on the Death of History", "Rethinking Cultural Politics and Radical Pedagogy in the Work of Antonio Gramsci", "Neoliberalism and the Politics of Public Pedagogy"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 2011年文集目录包含“Schooling and the Culture of Positivism”“Rethinking Cultural Politics and Radical Pedagogy in the Work of Antonio Gramsci”“Neoliberalism and the Politics of Public Pedagogy”等相关篇章。当前只确认目录，未读取正文。本Skill为本库综合操作化，不宣称Giroux在该书中给出了这套固定审计程序。
+
+### quality_checks
+- [ ] 文本主张、隐含前提、利益关系和制度后果分别有证据支撑。
+- [ ] 未把所有概念或不同意见自动贴上意识形态标签。
+- [ ] 未重复m66 language-audit与axiom-audit的完整程序。
+- [ ] 概念重构说明了解释增益及新概念局限。

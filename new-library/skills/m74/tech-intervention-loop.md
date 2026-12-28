@@ -5,6 +5,7 @@ skill_type: orchestration
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 统筹教育技术项目从问题界定、结构判断、资源选择、教学设计、实施到评价的完整过程，并协调专项技能的调用。
@@ -41,3 +42,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将五步闭环归纳自解析文件，当前未读取2002年第一版连续正文。此流程应标记为本库协调模型，不冒充原著固定五步流程。
+
+### quality_checks
+- [ ] 本文件明确标记为项目协调器，不复制专项Skill的执行步骤。
+- [ ] 项目问题、专项工具调用、实施证据和迭代决策可追踪。
+- [ ] 评价结果能够反馈到前端设计，并有停止条件。

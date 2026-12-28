@@ -5,6 +5,7 @@ skill_type: facilitation
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 为同伴观课或专业实践观察建立以事实为基础的记录和讨论方式，使反馈聚焦学习过程与改进问题，减少人格化评判。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 职责交接边界
 
 本Skill规定形成性同伴观察的协作程序；课堂关系观察提供观察焦点，倾听协议可用于议课对话，自我观察日志仍由个人自愿使用。
+
+### quality_checks
+- [ ] 观察前明确共同问题、范围和知情同意。
+- [ ] 形成性讨论暂缓人格化评价，但保留安全、伦理和正式评价责任。
+- [ ] 事实记录、共同解释和改进假设分层。

@@ -4,6 +4,7 @@ name: 共有学习与挑战性任务设计
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2023_japanese_contents
+claim_status: [operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["学びの環境と関係のイノベーション", "どのグループ学習が有効か"]
 reviewed_on: 2026-12-27
@@ -58,3 +59,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 2023年日文原著第二部目录涉及学习环境与关系创新、有效小组学习等主题。当前已核对目录，未读取相关章节连续正文。本Skill将共有参与与认知挑战整合为本库任务设计框架。
+
+### quality_checks
+- [ ] 任务有共同参与入口和明确认知挑战。
+- [ ] 支架能够帮助不同基础学习者进入，未以难度代替挑战。
+- [ ] 有个体理解证据，不以小组总产出代替个人学习。
+- [ ] 未将共有与挑战的整合模型冒充作者固定术语。

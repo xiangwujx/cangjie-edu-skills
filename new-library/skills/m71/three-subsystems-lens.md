@@ -4,6 +4,7 @@ name: 学习共同体三层关系地图（旧称三子系统）
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2023_japanese_contents
+claim_status: [operationalization]
 method_provenance: learning_community_model_operationalization
 reviewed_on: 2026-12-27
 ---
@@ -59,3 +60,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 本Skill源于佐藤学“学びの共同体”理论和旧版三层系统图的操作化。2023年日文原著目录与摘要已核对，未读取正文；“三子系统”是否为该书原文的固定术语尚未核实。
+
+### quality_checks
+- [ ] 课堂、教师协作和家庭/社区层面分别有事实依据。
+- [ ] 层间接口和参与门槛被检查。
+- [ ] 不把三层当作封闭部门，也不要求同步推进。

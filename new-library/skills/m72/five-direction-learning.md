@@ -4,6 +4,7 @@ name: 教师持续学习的五类来源地图
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: analyst_synthesis_from_legacy_candidate
+claim_status: [operationalization]
 method_provenance: analyst_five_source_map
 reviewed_on: 2026-12-27
 ---
@@ -56,3 +57,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 本Skill的五类来源分类来自旧版中文分析Skill的综合概括。2023年日文原著书目和目录未能证明该分类为固定作者方法；当前将其标记为本库分析者工具。
+
+### quality_checks
+- [ ] 五类来源明确标记为本库分类，不称为作者固定五向理论。
+- [ ] 按专业问题选择相关来源，不强制填满五栏。
+- [ ] 记录具体学习增量及其后续验证。

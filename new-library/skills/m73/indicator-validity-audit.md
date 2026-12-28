@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 审查课堂或学习活动中的可见指标是否真正支持有关学习的判断，识别“活跃、发言、展示”等表面行为与理解、探究、协作质量之间的错位。
@@ -41,3 +42,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 职责交接边界
 
 本Skill负责检验指标与目标构念的对应关系；课堂关系观察负责记录互动过程，二者可互相提供证据，但不替代彼此。
+
+### quality_checks
+- [ ] 目标构念和指标操作定义明确。
+- [ ] 直接证据、间接代理和活动计数已区分。
+- [ ] 不把活跃或沉默预设为学习质量结论。

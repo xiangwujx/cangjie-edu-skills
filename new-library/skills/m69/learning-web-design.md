@@ -4,6 +4,7 @@ name: 学习网络与教育资源接入设计
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [original_explicit, operationalization]
 method_provenance: chapter_6_proposal_operationalization
 source_chapters: ["6. Learning Webs"]
 reviewed_on: 2026-12-27
@@ -65,3 +66,9 @@ Illich第6章提出四种教育资源接入渠道：
 ## 原著依据与证据边界
 
 Illich 1971年第6章lines 512–538提出教育系统的三项目的、四类学习资源和四种网络渠道；lines 528–532强调从学习者希望接触的人和事物出发，并指出行政、技术和法律安排的必要性。本Skill是对该方案的设计操作化。
+
+### quality_checks
+- [ ] 四类渠道按学习者目标配置，不把四项当作每个场景必配。
+- [ ] 涉及人与人的资源时已处理同意、时间和隐私。
+- [ ] 访问公平、专业资质、安全和治理条件已检查。
+- [ ] 不以平台注册量或连接数量代替学习价值。

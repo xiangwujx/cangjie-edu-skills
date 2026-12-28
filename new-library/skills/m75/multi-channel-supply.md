@@ -5,6 +5,7 @@ skill_type: provision-design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 为学习者识别并连接学校、家庭、工作场所、社区、文化机构和自主学习等多种学习机会，减少学习路径对单一机构或形式的依赖。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 多种方法与校外经验的具体原文表述尚待法文原著核验。“多通道供给”是本库命名，不是已确认的作者固定术语。
+
+### quality_checks
+- [ ] 各学习渠道与学习目标、学习者条件相匹配。
+- [ ] 渠道可及性、质量、公平和衔接方式均有检查。
+- [ ] 不设固定渠道数量，也不把非正式学习浪漫化。

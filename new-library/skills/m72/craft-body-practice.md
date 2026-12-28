@@ -4,6 +4,7 @@ name: 教师技艺的身体实践与持续锤炼
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2009_japanese_contents
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["作为匠人的教师：craftsmanship", "技艺的传承与学习：作为匠人的成长"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 日文原著第一部包含“作为匠人的教师”和“技艺的传承与学习”篇章。中文译本介绍明确将“花/种”与心/技、身体技法联系。当前未读取日文连续正文；本Skill的练习流程属于本库操作化。
+
+### quality_checks
+- [ ] 练习对象是具体可观察技艺，而非笼统能力标签。
+- [ ] 练习与反馈结合，不以重复次数代替改进。
+- [ ] 技艺与学科理解、伦理判断和情境适配共同考虑。

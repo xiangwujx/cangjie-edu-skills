@@ -4,6 +4,7 @@ name: 边界跨越与知识再语境化
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: cross_book_source_not_2011
+claim_status: [operationalization]
 method_provenance: cross_book_operationalization
 source_work: "Henry A. Giroux, Border Crossings: Cultural Workers and the Politics of Education"
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 本Skill的概念来源主要指向Giroux的Border Crossings等其他作品，非本轮2011年On Critical Pedagogy直接核验内容。当前未读取相关原著正文，具体程序属于本库跨书操作化。
+
+### quality_checks
+- [ ] 学习者经验与学科知识均被保留，未将一方预设为绝对正确。
+- [ ] 已检查表达安全和权力差异，未强迫公开个人经验。
+- [ ] 已将本库跨书操作化与Giroux 2011原著内容明确区分。

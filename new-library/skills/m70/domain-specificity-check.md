@@ -4,6 +4,7 @@ name: 核心知识领域特异性检验
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: partial_2022_abstracts_plus_2000_2007_articles
+claim_status: [original_explicit, operationalization]
 method_provenance: theory_operationalization
 reviewed_on: 2026-12-27
 ---
@@ -56,3 +57,8 @@ Spelke 2000年论文强调核心系统的领域和任务特异性；2007年论�
 ## 原著依据与证据边界
 
 Spelke 2000年论文讨论domain/task specificity；Spelke与Kinzler 2007年论文讨论核心系统的signature limits；Spelke 2022年第5章摘要强调抽象、相互联系和有限性。本Skill将这些概念整理为领域边界审查。
+
+### quality_checks
+- [ ] 领域范围与任务范围分别定义。
+- [ ] 同域任务与跨域迁移证据均被考虑。
+- [ ] 不把领域特异性解释为绝对封闭模块。

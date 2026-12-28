@@ -4,6 +4,7 @@ name: 教师居方与关系位置觉察
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2009_japanese_contents
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["教師の居方"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 日文原著第一部目录列有“教師の居方”一篇。当前已核对目录，未读取日文该篇连续正文；本Skill对“居方”的物理/关系双维分析属于本库操作化。
+
+### quality_checks
+- [ ] 居方同时考虑教师在场方式、关系角色和物理位置。
+- [ ] 位置判断结合教学目标、学生反馈和互动证据。
+- [ ] 不把居方简化为站位技巧或把位置隐喻冒充原文定义。

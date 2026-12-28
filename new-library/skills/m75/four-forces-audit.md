@@ -5,6 +5,7 @@ skill_type: systems-analysis
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 分析教育变革背后的历史、政治、经济、社会和教育力量，识别推动条件、阻碍条件及其相互作用。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 四种力量分类的原文细节及其译法待法文原著核验。旧版解析者的分类标签不自动等于作者原文术语。
+
+### quality_checks
+- [ ] 力量分类放回特定历史和制度情境。
+- [ ] 因素之间的作用机制、利益冲突和证据缺口明确。
+- [ ] 不把旧版四分法等同Lewin力场分析或普遍定律。

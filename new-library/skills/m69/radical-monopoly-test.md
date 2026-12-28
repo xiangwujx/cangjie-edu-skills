@@ -4,6 +4,7 @@ name: 学校制度垄断审计（与后期激进垄断概念区分）
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_1_3_6_concept_operationalization
 source_chapters: ["1. Why We Must Disestablish School", "3. Ritualization of Progress", "6. Learning Webs"]
 reviewed_on: 2026-12-27
@@ -58,3 +59,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 1971年原文讨论学校对教育制度、学习资源、社会角色和证书分配的垄断（如导论及第1、3、6章），但全文搜索未发现“radical monopoly”术语。本Skill因此改为学校制度垄断审计；若需正式分析radical monopoly，须另核1973年原著。
+
+### quality_checks
+- [ ] 明确1971年原著未使用radical monopoly术语。
+- [ ] 审查对象限定为学校制度对资源、资格和社会角色的控制。
+- [ ] 必要的专业标准与不必要的排除壁垒得到区分。
+- [ ] 未将1973年Tools for Conviviality的定义倒灌到1971年文本。

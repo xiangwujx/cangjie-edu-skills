@@ -5,6 +5,7 @@ skill_type: observation
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 观察课堂中的倾听、参与、沉默、互动和经验进入公共讨论的方式，形成对学习关系质量的情境化判断。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 来源边界
 
 “润泽的教室”等概念须待日文正文核验。本文件的观察步骤为本库操作化，不代表已经核验的原著量表或分类法。
+
+### quality_checks
+- [ ] 观察事实与关系质量解释分开。
+- [ ] 沉默结合任务、表达机会、后续互动和权力关系解释。
+- [ ] 未使用未经核验的固定观察时长或话语占比指标。

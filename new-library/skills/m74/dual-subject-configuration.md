@@ -5,6 +5,7 @@ skill_type: facilitation
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 在具体教学环节中配置教师的指导、组织与反馈，以及学习者的选择、探究、协作和反思，避免单一主体长期垄断活动。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将双主结构归于《教育技术学》相关论述，但原著连续正文尚未读取。此处为操作化工作稿，不把分析者压缩句作为原文引语。
+
+### quality_checks
+- [ ] 教师支持行为与学习者主体行为分别明确。
+- [ ] 配置依据目标、起点、任务难度和风险动态调整。
+- [ ] 不将双主关系量化为固定50:50。

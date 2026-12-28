@@ -4,6 +4,7 @@ name: 课程知识选择与文化政治审计
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2011_publisher_contents
+claim_status: [operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["Schooling and the Culture of Positivism: Notes on the Death of History", "Rethinking Cultural Politics and Radical Pedagogy in the Work of Antonio Gramsci", "The Promise of Critical Pedagogy in the Age of Globalization: Towards a Pedagogy of Democratization", "Neoliberalism and the Politics of Public Pedagogy"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 2011年On Critical Pedagogy目录包含学校实证主义文化、Gramsci与激进教育学、全球化与民主化、公共教育政治等相关篇章。当前已确认目录，未读取连续正文。本Skill将这些主题操作化为课程内容审计，不宣称是原文固定流程。
+
+### quality_checks
+- [ ] 明确课程/教材纳入、排序、认证和评价的具体内容。
+- [ ] 区分文本中的知识选择、制定者意图和实际教学效果。
+- [ ] 政治代表性没有替代知识准确性和学科质量。
+- [ ] 缺少课堂证据时只作文本层判断。

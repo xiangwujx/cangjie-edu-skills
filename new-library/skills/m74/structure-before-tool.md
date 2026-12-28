@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 在引入教育技术或新工具前，判断当前教学活动结构、待解决问题及工具可能带来的结构变化，避免把设备更新误当作教学改进。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将此原则归纳自《教育技术学》相关章节，但当前未读取2002年第一版连续正文。此流程为本库操作化，原著措辞与具体论证待核验。
+
+### quality_checks
+- [ ] 问题定义先于技术选择，当前活动结构有事实描述。
+- [ ] 工具收益与新成本、结构变化和替代解释均被检查。
+- [ ] 存在试点、回退或暂缓条件，不以技术新颖性作收益证据。

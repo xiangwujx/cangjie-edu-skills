@@ -5,6 +5,7 @@ skill_type: conceptual-audit
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 审查教育评价是否只看已获得的知识、证书和资格，也能否看到个人持续发展、经验整合和继续学习的能力。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 “存量—流量翻转”是旧解析者的术语化概括，尚未证明为1970年法文原著术语。当前流程属于本库操作化。
+
+### quality_checks
+- [ ] 明确存量—流量是分析比喻，不归为朗格朗原著术语。
+- [ ] 已获得成果与持续发展证据均被考虑。
+- [ ] 不将所有价值量化，也不以持续增长否定稳定知识和休息。

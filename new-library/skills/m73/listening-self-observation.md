@@ -5,6 +5,7 @@ skill_type: reflection
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 帮助参与者通过对自身对话行为的记录，识别倾听与回应中的稳定习惯，并据此调整下一次互动。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 职责交接边界
 
 本Skill仅处理参与者对自身倾听行为的自愿回顾；现场互动由倾听与回应承接协议处理，正式同伴观察由形成性同伴观察工具处理。
+
+### quality_checks
+- [ ] 日志由参与者自愿用于自我观察，不转为未经同意的绩效材料。
+- [ ] 事实记录与个人解释分开。
+- [ ] 不使用未经验证的固定频次、时长或改善百分比。

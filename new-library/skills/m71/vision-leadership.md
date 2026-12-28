@@ -4,6 +4,7 @@ name: 学校愿景共建与专业领导
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2023_japanese_contents
+claim_status: [operationalization]
 method_provenance: leadership_practice_operationalization
 reviewed_on: 2026-12-27
 ---
@@ -57,3 +58,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 本Skill依据佐藤学关于学习创新、学校改革和学习共同体的整体论述进行实践操作化。2023年日文原著目录和简介已核对，未读取相关章节正文；具体八步程序不归为作者原文。
+
+### quality_checks
+- [ ] 共同目标有参与者经验和学校事实支撑。
+- [ ] 领导权限、法定责任、资源和时间条件明确。
+- [ ] 保留分歧，不把一致意见当作改革前提。
+- [ ] 明确八步路径属于本库操作化。

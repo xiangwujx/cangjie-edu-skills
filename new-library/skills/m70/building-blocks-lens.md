@@ -4,6 +4,7 @@ name: 核心知识建构块识别
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: partial_2022_abstracts_plus_2000_2007_articles
+claim_status: [textual_synthesis, operationalization]
 method_provenance: theory_operationalization
 reviewed_on: 2026-12-27
 ---
@@ -58,3 +59,8 @@ Spelke 2000年提出核心知识建构块思路，讨论对象、人物/行动�
 ## 原著依据与证据边界
 
 Spelke 2000年American Psychologist论文提出建构块思路；Spelke与Kinzler 2007年Developmental Science论文讨论核心系统及其限制；Spelke 2022年What Babies Know第5章及第6–8章扩展系统范围。2022年全书正文未读取，以上以官方摘要和早期论文为依据。
+
+### quality_checks
+- [ ] 目标能力已改写为具体任务或行为。
+- [ ] 候选系统与目标能力之间有表征联系及相应证据。
+- [ ] 未将候选主题域写成封闭、穷尽或完整先天预装清单。

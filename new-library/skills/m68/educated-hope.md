@@ -4,6 +4,7 @@ name: 有教养的希望与批判性行动
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2011_publisher_contents
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["Higher Education and the Politics and Pedagogy of Educated Hope"]
 reviewed_on: 2026-12-27
@@ -58,3 +59,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 2011年On Critical Pedagogy目录明确列有第六篇“Higher Education and the Politics and Pedagogy of Educated Hope”。当前已确认目录和书目，未读取该篇连续正文。本Skill是对章节主题的操作化，不宣称复现原文完整方法。
+
+### quality_checks
+- [ ] 现实诊断有事实或制度证据，不以积极情绪替代诊断。
+- [ ] 可能性主张与资源、权限、时间和集体支持条件对应。
+- [ ] 行动细化调用m66规范工具，不复制其行动闸门流程。
+- [ ] 未将四环节结构冒充Giroux原文固定步骤。

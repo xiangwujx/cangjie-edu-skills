@@ -4,6 +4,7 @@ name: Epimethean希望与制度限度审查
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_7_metaphor_operationalization
 source_chapters: ["4. Institutional Spectrum", "7. Rebirth of Epimethean Man"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 Illich 1971年第7章“Rebirth of Epimethean Man”以Prometheus/Epimetheus神话讨论制度化价值、技术、希望、照料和有限性；第4章讨论making与doing/praxis。本Skill是对意象和论证的反思性操作化。
+
+### quality_checks
+- [ ] Promethean/Epimethean作为神话意象使用，不被当作人格分类。
+- [ ] 技术的工具作用与控制作用均被检查，未作反技术推断。
+- [ ] 制度价值、照料和自主性判断有具体制度证据。

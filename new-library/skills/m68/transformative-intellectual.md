@@ -4,6 +4,7 @@ name: 转化型知识分子（复用规范版）
 status: accepted
 acceptance_scope: reuse_contract_only
 source_coverage: cross_book_canonical_reuse
+claim_status: [operationalization]
 method_provenance: reused_canonical_skill
 canonical_skill_path: "new-library/skills/m66/transformative-intellectual.md"
 reviewed_on: 2026-12-27
@@ -52,3 +53,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 规范方法来源为m66 transformative-intellectual。该主题与Giroux其他作品相关；2011年文集的公共教育和民主化主题可提供延伸语境，但本轮未读取2011年相关章节正文。
+
+### quality_checks
+- [ ] 调用m66规范版transformative-intellectual，不重复维护第二套教师角色模型。
+- [ ] 专业判断、制度权限、时间资源和公共责任均被检查。
+- [ ] 未把教师写成个人英雄，也未把概念归为2011年独有。

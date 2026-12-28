@@ -4,6 +4,7 @@ name: 抵抗解读（复用规范版）
 status: accepted
 acceptance_scope: reuse_contract_only
 source_coverage: cross_book_canonical_reuse
+claim_status: [operationalization]
 method_provenance: reused_canonical_skill
 canonical_skill_path: "new-library/skills/m66/voice-resistance-lens.md"
 reviewed_on: 2026-12-27
@@ -52,3 +53,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 规范方法来源为m66 voice-resistance-lens。Giroux早期关于抵抗的论述与2011年文集主题可互相参照，但当前未读取2011年相关章节正文；本文件是跨书复用契约。
+
+### quality_checks
+- [ ] 调用m66规范版voice-resistance-lens，不另建抵抗分类表。
+- [ ] 抵抗行为结合语境、意义和后果解释，不自动浪漫化。
+- [ ] 证据不足时不强行赋予行为政治意义。

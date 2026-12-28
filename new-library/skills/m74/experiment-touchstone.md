@@ -5,6 +5,7 @@ skill_type: evaluation
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 检验教学设计或教育改革主张在真实场景中的表现，判断观察到的变化是否足以支持预设结论。
@@ -41,3 +42,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill引用农村改革实验及“试金石”表述，但当前未读取2002年原著连续正文。案例细节、因果结论及原文引句均待原书核验。
+
+### quality_checks
+- [ ] 改革主张、指标、基线、实施过程和结论范围明确。
+- [ ] 相关性、前后变化和单一案例未被写成确定因果。
+- [ ] 替代解释、失败结果和外部效度限制均有记录。

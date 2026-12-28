@@ -4,6 +4,7 @@ name: 课堂事件研究与事实反思
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2009_japanese_contents
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["从课堂事件中看到的", "从课堂事件中学习"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 日文原著第二部包含“从课堂事件中看到的”案例，第三部包含“从课堂事件中学习”主题。当前已核对目录，未读取相关章节连续正文。执行步骤属于本库操作化。
+
+### quality_checks
+- [ ] 课堂事件边界和学生学习证据明确。
+- [ ] 观察事实、研究者推断和价值评价分层记录。
+- [ ] 竞争解释和下一轮验证条件已列出。
+- [ ] 不把旧版六步/九步流程归为作者固定方法。

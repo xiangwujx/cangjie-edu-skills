@@ -5,6 +5,7 @@ skill_type: orchestration
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 把指标审查、互动观察、倾听支持、同伴观察和课程设计等专项工具组织成一项可调整的课堂/学校改进计划。
@@ -43,3 +44,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 来源边界
 
 本框架由本库整合旧候选形成，不是佐藤学原著提出的固定七步法或作者原文Skill。
+
+### quality_checks
+- [ ] 本文件仅作为跨工具协调器，不复制专项Skill的内部步骤。
+- [ ] 按问题选择适用工具，允许跳过不相关专项。
+- [ ] 改进决策依据实施证据，并保留停止和修订条件。

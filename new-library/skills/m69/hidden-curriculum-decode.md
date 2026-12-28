@@ -4,6 +4,7 @@ name: 学校仪式与隐性课程解码
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [original_explicit, operationalization]
 method_provenance: chapter_2_3_concept_operationalization
 source_chapters: ["2. Phenomenology of School", "3. Ritualization of Progress", "6. Learning Webs"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ Illich在第2章将学校的仪式/礼仪本身称为隐性课程；第3章分�
 ## 原著依据与证据边界
 
 Illich 1971年第2章lines 247–249直接将学校仪式/礼仪称为隐性课程；第3章讨论进步仪式与学历排序；第6章lines 502–505进一步描述学校隐性课程的社会效果。本Skill是对原著概念的应用操作化。
+
+### quality_checks
+- [ ] 观察到具体学校仪式和制度安排后才提出隐性规范假设。
+- [ ] 制度结构、教师意图和学生体验分别记录。
+- [ ] 缺少实践证据时明确保留为理论假设。

@@ -4,6 +4,7 @@ name: 核心知识研究工作流
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: analyst_synthesis_of_2000_2007_2022_sources
+claim_status: [operationalization]
 method_provenance: analyst_research_workflow
 reviewed_on: 2026-12-27
 ---
@@ -63,3 +64,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 本Skill是对Spelke 2000、Spelke与Kinzler 2007及Spelke 2022相关理论主题的研究流程综合，不是作者原文中的“五步法”。
+
+### quality_checks
+- [ ] 明确标注五步流程为本库研究编排，不归为Spelke原文方法。
+- [ ] 各专项Skill按研究问题选择，不强制机械走完五步。
+- [ ] 证据审计贯穿各环节，缺失证据明确记录。

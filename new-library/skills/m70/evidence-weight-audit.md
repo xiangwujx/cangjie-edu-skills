@@ -4,6 +4,7 @@ name: 核心知识证据承重审计
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: partial_2000_2007_articles_plus_2022_abstracts
+claim_status: [operationalization]
 method_provenance: critical_evidence_framework
 reviewed_on: 2026-12-27
 ---
@@ -57,3 +58,9 @@ Spelke 2000年论文为APA奖项演讲文章，编辑说明该文不经过同行
 ## 原著依据与证据边界
 
 Spelke 2000年“Core Knowledge”论文pp.1233–1243明确提出核心知识框架，编辑说明该奖项演讲文章不经过同行评审；Spelke与Kinzler 2007年综述提供系统性整理；2022年书籍摘要概括后续理论发展。本Skill是对不同证据类型的批判性审计工具。
+
+### quality_checks
+- [ ] 观察指标、中间表征和理论结论分层。
+- [ ] 关键控制条件与竞争解释已检查。
+- [ ] 结论强度没有超过指标和研究设计可承载的范围。
+- [ ] Spelke 2000奖项演讲的证据等级已与同行评审论文区分。

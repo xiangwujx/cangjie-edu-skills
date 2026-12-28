@@ -4,6 +4,7 @@ name: 核心系统组合与灵活性分析
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: partial_2022_abstracts_plus_2000_article
+claim_status: [original_explicit, operationalization]
 method_provenance: theory_operationalization
 reviewed_on: 2026-12-27
 ---
@@ -63,3 +64,9 @@ Spelke 2000年论文提出，复杂认知技能可能通过组合核心系统的
 ## 原著依据与证据边界
 
 Spelke 2000年论文明确提出核心系统组合可能支持复杂认知能力；2022年书名和第10章摘要进一步讨论composition及语言/共享意向性。全书正文未读取，具体接口分析程序为本库操作化。
+
+### quality_checks
+- [ ] 区分多个系统同时参与与系统间真正组合。
+- [ ] 每个接口假设都有可检验预测或明确证据缺口。
+- [ ] 语言、共享意向性和文化学习没有被简化为单一机制。
+- [ ] 未把组合当作无需解释的万能答案。

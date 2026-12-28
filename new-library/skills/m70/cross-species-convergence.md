@@ -4,6 +4,7 @@ name: 跨物种认知证据与演化推断
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2022_abstracts_plus_2000_2007_articles
+claim_status: [textual_synthesis, operationalization]
 method_provenance: comparative_evidence_framework
 reviewed_on: 2026-12-27
 ---
@@ -64,3 +65,8 @@ Spelke 2000年论文和Spelke与Kinzler 2007年论文均使用人类婴儿与非
 ## 原著依据与证据边界
 
 Spelke 2000年论文、Spelke与Kinzler 2007年论文及Spelke 2022年第5章摘要均将婴儿与非人动物比较作为核心知识研究的重要证据来源。本Skill的相似性层级和审查步骤为比较证据操作化。
+
+### quality_checks
+- [ ] 跨物种任务在刺激、程序、反应和生态条件上已检查可比性。
+- [ ] 至少考虑一种可产生相似行为的竞争机制。
+- [ ] 结论强度限定在行为、功能、机制或同源证据实际支持的层级。

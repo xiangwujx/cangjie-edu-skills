@@ -4,6 +4,7 @@ name: 技术与学习文化耦合审查
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: cross_book_extension_and_partial_2023_contents
+claim_status: [operationalization]
 method_provenance: analyst_heuristic_not_author_law
 reviewed_on: 2026-12-27
 ---
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 本Skill是对佐藤学关于学习创新和ICT教育论述的分析者扩展。2023年原著目录与内容简介已核对，但具体技术章节正文未读取；更直接的ICT论述还涉及佐藤学其他作品。原名“技术放大器定律”已修正为审查框架。
+
+### quality_checks
+- [ ] 技术影响作为待检验假设，未写成自然定律。
+- [ ] 同时检查技术对既有实践的放大、重组和新风险。
+- [ ] 试用评价包含学习证据、参与公平、隐私和工作负担。

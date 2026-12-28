@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 将个人、组织或教育制度面对的变化与困难转化为可描述、可排序、可回应的问题清单。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 旧版Skill将挑战论归于朗格朗1970年著作，但连续原文尚未读取。此清单流程为本库操作化；精确引文与章节页码待原文核验。
+
+### quality_checks
+- [ ] 事实、预测、担忧和价值判断明确区分。
+- [ ] 挑战是否可由教育介入已判断，非教育性需求未被忽略。
+- [ ] 优先级依据影响、紧迫性、可干预性和公平性说明。

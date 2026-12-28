@@ -4,6 +4,7 @@ name: 倾听儿童与学习者的声音
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2009_japanese_contents
+claim_status: [textual_synthesis, operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["倾听儿童的声音：教学实践的基点"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 日文原著第一部目录包含“倾听儿童的声音：教学实践的基点”。当前已核对目录，未读取该章连续正文。具体倾听流程属于本库操作化。
+
+### quality_checks
+- [ ] 倾听包含理解核对和适当教学回应，不等同沉默或退出指导。
+- [ ] 学生表达、教师解释和推断分开记录。
+- [ ] 不使用固定等待秒数或发言比例作为作者原文标准。

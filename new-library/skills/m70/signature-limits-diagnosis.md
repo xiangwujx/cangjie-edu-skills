@@ -4,6 +4,7 @@ name: 核心知识系统标志性限制分析
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: partial_2007_article_plus_2022_abstracts
+claim_status: [original_explicit, operationalization]
 method_provenance: concept_operationalization
 reviewed_on: 2026-12-27
 ---
@@ -56,3 +57,8 @@ Spelke与Kinzler 2007年论文明确提出signature limits：每个核心系统�
 ## 原著依据与证据边界
 
 Spelke与Kinzler (2007), “Core Knowledge,” *Developmental Science*, 10(1), 89–96，明确提出signature limits作为跨任务、年龄、物种和文化识别核心系统的特征。本Skill是对该概念的研究操作化；2022年书籍正文未读取。
+
+### quality_checks
+- [ ] 限制模式来自多个受控任务，而非单次失败。
+- [ ] 已检查知觉、记忆、注意、语言和任务负担等替代解释。
+- [ ] 不将系统限制用于给单个儿童贴能力标签。

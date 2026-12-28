@@ -4,6 +4,7 @@ name: 学校化概念逆转审计
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [original_explicit, operationalization]
 method_provenance: chapter_1_concept_operationalization
 source_chapters: ["Introduction", "1. Why We Must Disestablish School"]
 reviewed_on: 2026-12-27
@@ -56,3 +57,9 @@ Illich在第1章区分schooling与education、teaching与learning、instruction�
 ## 原著依据与证据边界
 
 Illich 1971年*Deschooling Society*第1章明确讨论学校化、教学与学习、资格与能力之间的混同；原文也承认有计划教学在某些条件下有用。本Skill是对该章概念批判的操作化。
+
+### quality_checks
+- [ ] 关键概念均有独立定义和语境。
+- [ ] 区分手段/目的、过程/结果、资格/能力等关系，不制造绝对对立。
+- [ ] 保留教学在特定条件下促进学习的可能性。
+- [ ] 制度后果有证据支持，不以概念替换代替分析。

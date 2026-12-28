@@ -4,6 +4,7 @@ name: 制度诊断与替代方案对应审计
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [textual_synthesis, operationalization]
 method_provenance: analyst_critical_evaluation_framework
 source_chapters: ["1. Why We Must Disestablish School", "5. Irrational Consistencies", "6. Learning Webs"]
 reviewed_on: 2026-12-27
@@ -58,3 +59,8 @@ Illich在第1章以Title I教育补偿计划为例列出三种失败解释：资
 ## 原著依据与证据边界
 
 第1章lines 57–63讨论Title I失败的三种解释；第6章lines 511–538提出学习系统目标、四类网络并指出行政、技术和法律安排的必要性。诊断—方案审计流程是本库分析框架，不是Illich原文固定方法。
+
+### quality_checks
+- [ ] 作者的诊断、因果机制和替代方案分别提取并建立对应关系。
+- [ ] 原文未讨论、明确反对和提出但未展开的内容被区分。
+- [ ] 分析者补充的实施条件没有冒充Illich原文方案。

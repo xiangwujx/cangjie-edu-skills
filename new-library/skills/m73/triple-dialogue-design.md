@@ -5,6 +5,7 @@ skill_type: design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 检查学习设计是否给学习者留下与学习对象直接接触、与他人交流、形成个人理解的机会。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 来源边界
 
 “与物、与人、与己”的具体原文表述及其理论地位待日文正文核验。本文件的设计步骤为本库操作化。
+
+### quality_checks
+- [ ] 学习对象、他人交流和个人理解均有真实活动安排。
+- [ ] 不强制固定顺序、时间比例或统一形式。
+- [ ] 明确三重对话的原著术语地位仍待正文核验。

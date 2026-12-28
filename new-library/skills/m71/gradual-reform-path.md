@@ -4,6 +4,7 @@ name: 学校改革的渐进实施路径
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2023_japanese_contents
+claim_status: [operationalization]
 method_provenance: analyst_reform_sequence_synthesis
 reviewed_on: 2026-12-27
 ---
@@ -58,3 +59,8 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 2023年日文原著由2021—2022年连载和新增理论稿件构成，涉及学习创新、学校改革和国际实践。具体九步闭环是旧中文解析中的操作化框架，未核实为2023年原著明确提出的固定流程。
+
+### quality_checks
+- [ ] 改革路径基于学校实际证据、资源和制度约束。
+- [ ] 试点结果未被直接推广为全校普遍结论。
+- [ ] 明确旧版九步流程不是已核实的原著固定方法。

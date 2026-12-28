@@ -4,6 +4,7 @@ name: 隐性课程透镜（复用规范版）
 status: accepted
 acceptance_scope: reuse_contract_only
 source_coverage: cross_book_canonical_reuse
+claim_status: [operationalization]
 method_provenance: reused_canonical_skill
 canonical_skill_path: "new-library/skills/m66/hidden-curriculum-reader.md"
 reviewed_on: 2026-12-27
@@ -50,3 +51,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 规范方法来源为m66 hidden-curriculum-reader。Giroux 2011文集可提供跨书讨论语境，但当前未读取2011年该书连续正文；本文件是跨书复用契约。
+
+### quality_checks
+- [ ] 调用路径指向m66规范版hidden-curriculum-reader，未复制第二套程序。
+- [ ] 有具体日常制度材料才推断隐性规范。
+- [ ] 明确区分m66方法来源与m68文本语境。

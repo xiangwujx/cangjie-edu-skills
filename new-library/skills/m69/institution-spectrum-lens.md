@@ -4,6 +4,7 @@ name: 制度谱系与共生性分析
 status: accepted
 acceptance_scope: source_alignment_and_internal_coherence
 source_coverage: full_text_copy_read
+claim_status: [original_explicit, operationalization]
 method_provenance: chapter_4_concept_operationalization
 source_chapters: ["4. Institutional Spectrum"]
 reviewed_on: 2026-12-27
@@ -58,3 +59,8 @@ Illich第4章用institutional spectrum描述制度风格的连续谱，讨论操
 ## 原著依据与证据边界
 
 Illich 1971年第4章“Institutional Spectrum”讨论制度谱系、操控性与共生性制度，并以making与doing/praxis区分制度风格。本Skill将该章概念转化为制度功能审查，不声称原文提供了此检查表。
+
+### quality_checks
+- [ ] 按机构具体功能分析，不给整个机构贴单一标签。
+- [ ] 操控性/共生性作为连续谱，不等同政党左右分类。
+- [ ] 访问、决策权和自主行动空间均有证据。

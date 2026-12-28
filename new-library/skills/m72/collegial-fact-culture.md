@@ -4,6 +4,7 @@ name: 同僚性与事实导向的专业共研
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2009_japanese_contents
+claim_status: [textual_synthesis, operationalization]
 method_provenance: learning_community_practice_operationalization
 candidate_chapters: ["与伙伴共同成长", "技艺的传承与学习：作为匠人的成长"]
 reviewed_on: 2026-12-27
@@ -58,3 +59,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 日文原著第一部包含教师技艺传承和专业成长主题，第二部包含“与伙伴共同成长”及校长/教师实践案例。当前已核对目录，未读取连续正文。本Skill将同僚学习和事实导向共研操作化。
+
+### quality_checks
+- [ ] 同僚讨论先核对课堂事实，再形成解释和改进假设。
+- [ ] 专业反馈与正式绩效评价明确区分。
+- [ ] 权力、时间和组织条件已纳入检查。
+- [ ] 旧版话术未冒充作者原文规则。

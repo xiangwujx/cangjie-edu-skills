@@ -5,6 +5,7 @@ skill_type: interaction
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 改善对话中“发言未被接收、回应彼此脱节”的问题，使倾听表现为可观察的互动行为。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_toc
 ## 来源边界
 
 本文件的协议步骤是本库操作化。日文原著连续正文尚未读取；等待时间、复述和追问等动作不得据此归为佐藤学固定规程。
+
+### quality_checks
+- [ ] 倾听与回应承接有可观察证据，不等同沉默或服从。
+- [ ] 等待、复述和追问保持可选，不设未经证实的硬阈值。
+- [ ] 现场互动与自我观察、同伴观察的职责区分清楚。

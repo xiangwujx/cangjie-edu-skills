@@ -4,6 +4,7 @@ name: 探究性对话与互相倾听
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_2023_japanese_contents
+claim_status: [operationalization]
 method_provenance: chapter_theme_operationalization
 candidate_chapters: ["聴き合う関係から探究と協同へ―新型コロナの制約を超えて"]
 reviewed_on: 2026-12-27
@@ -57,3 +58,9 @@ reviewed_on: 2026-12-27
 ## 原著依据与证据边界
 
 2023年日文原著第一部相关章节题为“聴き合う関係から探究と協同へ―新型コロナの制約を超えて”。本轮已核对书目和目录，未读取该章连续正文。具体执行步骤属于本库操作化。
+
+### quality_checks
+- [ ] 参与者围绕共同对象展开观点回应，而非仅轮流发言。
+- [ ] 观点解释和争议回到文本、数据或其他证据检验。
+- [ ] 不强制平均发言，也不将沉默自动判为无学习。
+- [ ] 明确具体对话步骤属于本库操作化。

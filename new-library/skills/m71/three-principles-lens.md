@@ -4,6 +4,7 @@ name: 学习现场三维观察透镜（旧称三原理）
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: analyst_synthesis_from_legacy_candidate
+claim_status: [operationalization]
 method_provenance: analyst_three_question_synthesis
 reviewed_on: 2026-12-27
 ---
@@ -56,3 +57,8 @@ reviewed_on: 2026-12-27
 ## 来源与证据边界
 
 该三维观察框架来自旧版中文分析Skill的综合概括。2023年日文原著书目和目录已核对，未读取相关正文；目前无法确认作者是否以相同术语提出该“三原理”。新版明确标记为本库分析者框架。
+
+### quality_checks
+- [ ] 明确三问属于本库观察框架，不称为已核实的作者三原理。
+- [ ] 主体、目标和组织方式均有可观察证据。
+- [ ] 不将各维度设为绝对二分或单一评分。
