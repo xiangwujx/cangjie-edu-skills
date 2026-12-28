@@ -6,7 +6,7 @@ source_book: 《自传、政治与性别：1972—1992课程理论论文集》 �
 source_edition: William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory, 1972–1992*, Peter Lang, New York, 1994, 278 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 2, ISBN 0-8204-1849-8 / 9780820418490. This is a collection of 15 essays/papers from different years, not a single continuous monograph. Shirley R. Steinberg wrote the Editors' Introduction (pp.vii–x); Pinar wrote the author Introduction. Source coverage: 1994 edition bibliographic record, full contents and original publication years checked; Pinar's 1975 “The Method of Currere” original paper (ERIC ED104766) read in full; 1978 “What is the Reconceptualization?” original paper abstract and partial text checked; other essays are currently represented by contents and bibliographic records only.
 source_chapter:原始论文正式锚点：Pinar, “What is the Reconceptualization?”（1978），1994合集Chapter 6, pp.63–76；原始期刊版本为*Journal of Curriculum Studies* 10(3), 1978, pp.205–214，另有1979年版本。原文把reconceptualization描述为课程研究领域的多元智识运动，不是统一学派或单一流程；当前仅取得摘要/部分正文。旧解析文件论10、M4、J10和节次为内部锚点。
 tags: [reconceptualization, curriculum-theory, Understanding, critique, paradigm-shift]
-related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute]
+related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute, cangjie-m94-reconceptualization-rewrite]
 ---
 
 # 概念重建：把"怎么开发"改写为"如何理解"

@@ -6,7 +6,7 @@ source_book: 《教育的终结》 安东尼·T.克龙曼
 source_edition: Anthony T. Kronman, *Education's End: Why Our Colleges and Universities Have Given Up on the Meaning of Life*, Yale University Press, New Haven, 2007 first hardcover edition, 308 pages, ISBN 978-0-300-12288-6; 2008 paperback, 320 pages, ISBN 978-0-300-14314-0. Source coverage limit: Yale University Press official record, official five-chapter table of contents PDF, JSTOR/Google Books bibliographic records and a 2007 author interview were checked; no continuous 2007 book text was read. Do not expand publisher summaries or interview remarks into verified chapter procedures.
 source_chapter:跨章节综合：旧五步意义追问闭环把第1—5章主题组合为本库反思流程，不是Kronman明示程序。原书仅有五章；旧解析文件第五/八/十二节及“序言复兴宣言”均为内部锚点，作者论据待正文核验。
 tags: [meaning-inquiry, reflection, five-steps, personal-growth, curriculum]
-related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-window-alert, cangjie-m96-great-conversation, cangjie-m96-triple-expulsion-diagnosis]
+related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-window-alert, cangjie-m96-great-conversation, cangjie-m96-triple-expulsion-diagnosis, cangjie-m87-maieutic-questioning]
 ---
 
 # 意义追问五步闭环：把"人为什么而活"落成行动

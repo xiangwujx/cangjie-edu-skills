@@ -6,7 +6,7 @@ source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温�
 source_edition: M89 target edition: D. W. Winnicott, *The Child, the Family and the Outside World*, Pelican Books, 1964 (35 essays/broadcast scripts; much material first appeared in 1957 collections). Direct text coverage: 2021 Penguin authorized sample, copyright page, contents, introduction and parts of Chapters 1–2 (about pp.1–10). The text supports ordinary maternal self-reliance and treating the baby as a person; the later formal “good-enough mother” construct is not established as a named method in these two pieces.
 source_chapter:M89可用原文锚点：Part One, Chapter 1 “A Man Looks at Motherhood”（p.3）与Chapter 2 “Getting to Know Your Baby”（p.7）；已读样章约pp.1–10。两篇支持普通投入的照护者自然自信和婴儿个体观察，但“good-enough mother”正式理论需回到其他Winnicott文本。旧解析文件模型、表格、附录均为内部锚点。
 tags: [good-enough, adaptation, graduated-failure, containment, caregiving]
-related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-self-detect, cangjie-m89-reverse-the-rule, cangjie-m89-alone-in-presence]
+related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-self-detect, cangjie-m89-reverse-the-rule, cangjie-m89-alone-in-presence, cangjie-m62-attunement]
 ---
 
 # 足够好的照护：适应＋恰到好处的失败＋接住

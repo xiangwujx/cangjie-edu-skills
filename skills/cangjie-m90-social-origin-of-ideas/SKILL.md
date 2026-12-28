@@ -6,7 +6,7 @@ source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim�
 source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
 source_chapter:原著主题锚点：两部分26讲中关于教育思想、课程和制度随历史社会条件演变的分析；不是“教育思想是社会的镜子”这一简单定律。旧解析文件第2/8节、模型2及教改评估流程为内部锚点和分析者操作化。
 tags: [sociology-of-ideas, reform-audit, social-needs, genealogy, critique]
-related_skills: [cangjie-m90-socialization-lens, cangjie-m90-five-step-genealogy, cangjie-m90-teleology-four-critiques, cangjie-m90-school-as-social-organ]
+related_skills: [cangjie-m90-socialization-lens, cangjie-m90-five-step-genealogy, cangjie-m90-teleology-four-critiques, cangjie-m90-school-as-social-organ, cangjie-m102-classification-audit]
 ---
 
 # 思想的社会起源：追问一种教育理念"为谁所需、为何此时"

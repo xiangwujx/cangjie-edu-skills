@@ -6,7 +6,7 @@ source_book: 《大教学论》 夸美纽斯
 source_edition: Johannes Amos Comenius, *Didactica Magna, universale omnes omnia docendi artificium exhibens*, first publicly printed in 1657 in Amsterdam as Part I of *Opera didactica omnia*, printed by Christophorus Cunradus and Gabriel a Roy with support from Laurentius de Geer. The Latin text was formed/revised c.1633–1638; the earlier Czech *Didaktika* (c.1628–1632) is a conceptual predecessor, not a verbatim source text. Source coverage: CAMENA's 1657 scan and Latin transcription, title page, author's preface, complete 33-chapter contents and relevant passages in Chapters 1, 13–17, 21 and 26–32 were checked/read; the full 33 chapters were not read page by page. 1957 facsimile and 1986 *Opera Omnia* 15/I are comparison editions, not the first publication.
 source_chapter:原著正式锚点：题名页前作者纲领“docentes minus doceant, discentes vero plus discant”（教师少教、学习者多学），并参照Chapter 17教学便利基础。原文没有“内容砍半、练习加倍”的定量处方。旧解析文件F4、模型4和培训迁移流程均为内部锚点。
 tags: [teach-less, depth, practice, efficiency, coverage-trap]
-related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-intuition-first, cangjie-m91-class-teaching-system, cangjie-m91-bounded-discipline]
+related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-intuition-first, cangjie-m91-class-teaching-system, cangjie-m91-bounded-discipline, cangjie-m137-educative-teaching]
 ---
 
 # 少教多学：教得少，学得深

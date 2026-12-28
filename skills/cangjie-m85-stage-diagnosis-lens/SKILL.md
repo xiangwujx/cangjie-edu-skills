@@ -6,7 +6,7 @@ source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
 source_edition: Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*, Harper & Row, San Francisco, 1981 first edition, 441 pages, *Essays on Moral Development*, Vol. 1, ISBN 0-06-064760-4 / 9780060647605. This is an essay/chapter collection, not a single-author monograph: Chapter 3 is co-authored with Rochelle Mayer, Chapter 7 with Donald Elfenbein, and Chapter 9 with Clark Power. Source coverage limit: full 10-chapter table of contents, chapter authorship and bibliographic records checked; continuous 1981 collection text not read. The 1971 original text for Chapter 1 was read; other original papers and abstracts have varying partial access. Do not attribute every chapter or later method to Kohlberg alone.
 source_chapter:无可确认的1981年卷集专属阶段诊断程序章节锚点。道德阶段访谈、评分与诊断方法须追溯Kohlberg早期博士研究及后续测量研究；本卷集第5章讨论最高阶段正义判断的规范充分性，不等于提供完整阶段测量手册。解析文件中的第8章/第4章/第6章/第7章均为内部锚点。
 tags: [stage-diagnosis, moral-reasoning, communication, non-labeling, judgment]
-related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, cangjie-m85-reversibility-test]
+related_skills: [cangjie-m85-plus-one-dialogue, cangjie-m85-dilemma-interview, cangjie-m85-reversibility-test, cangjie-m86-stage-not-label]
 ---
 
 # 阶段诊断透镜：判断先于说教，先听懂对方"凭什么"再开口
