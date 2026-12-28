@@ -48,3 +48,5 @@ source_chapters:
 - method-as-ethical-training
 - curriculum-as-social-interpretation
 - habit-judgment-responsiveness
+- cangjie-m140-theory-of-morals-and-community
+- cangjie-m137-character-formation-through-action
