@@ -71,7 +71,7 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m163-blueprint-table` 的区别：本 skill 产出"目标"（蓝图的第一维），细目表 skill 把目标与内容交叉分配题量。
-- 与 `cangjie-m163-evaluation-formula` 的区别：公式 skill 管描述与判断划界，本 skill 管评价起点的目标陈述。
+- 与 `cangjie-m163-evaluation-formula` 的区别：描述—判断框架管证据与价值判断的区分，本 skill 管评价起点的目标陈述。
 
 ---
 
