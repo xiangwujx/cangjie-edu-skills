@@ -40,5 +40,6 @@ source_chapters:
 - [ ] 有新情境迁移任务。
 ### related_skills
 - expertise-reversal-adaptation
+- sawyer3-scaffolding-fading
 - worked-example-and-completion-design
 - cognitive-load-measurement
