@@ -115,7 +115,7 @@ van Manen区分一般机智与教育机智。机智面向他者，涉及对他�
 ## 相关 skills
 
 - composes-with: `cangjie-m177-anecdote-writing`（把机智时刻写成轶事沉淀）
-- part-of: `cangjie-m177-tact-seven-questions`（机智的六面复盘工具）
+- part-of: `cangjie-m177-tact-seven-questions`（机智七项作用的事后复盘工具）
 - composes-with: `cangjie-m177-kairos-timing`（机智落在正确时点）
 - contrasts-with: `cangjie-m177-child-world-restraint`（克制是机智的阴性面）
 
