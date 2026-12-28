@@ -4,6 +4,7 @@ description: |
   当分析离散数量与连续数量、数与测量等认知发展关系时，使用本Skill检查子系统的相对独立、平行发展和方法交流，避免将一种结构简单视为另一种结构的直接前身。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Jean Piaget's original French preface, pp.5–9
+source_chapters: "Original French preface, pp.5–9 (front matter; not a numbered chapter)"
 source_coverage: original_french_preface_full_text
 status: accepted
 internal_review: passed
