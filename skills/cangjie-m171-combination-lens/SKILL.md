@@ -2,8 +2,9 @@
 name: cangjie-m171-combination-lens
 description: |
   当你评估一个人（或自己/孩子/团队成员）时总想排个"从高到低"的单一名次，或纠结"短板要不要补、长板够不够"时使用。语言信号：「他到底算聪明还是不聪明」「短板要不要死磕」「怎么看出每个人的不同」。适用于人才识别、自我评价、团队配置、教育个性化；不适用于需要单一资格线筛选的场合（如执照考试）。英文触发：combination of intelligences / profile not score / strengths-based / individual differences / non-linear ranking.
-source_book: 《智能的结构》 霍华德·加德纳
-source_chapter: 2.2 核心立论第5条；3.1 组合差异模型；6.3 金句3（1993导言 p.12）；6.1 核心论点第5条；3.3 实操方法论其三
+source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
+source_edition: Primary texts: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107. *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 (hardback) / 9780465026111 (paperback). Educational application references include *The Unschooled Mind* (Basic Books, 1991) and *Multiple Intelligences: The Theory in Practice* (Basic Books, 1993). The Chinese title 《智能的结构》 (沈致隆译, 浙江人民出版社, 2013, ISBN 9787213056154) translates *Frames of Mind*, not the whole cross-book corpus.
+source_chapter: *Frames of Mind* 1993年十周年版新增引言（关于个体智能组合与画像的段落）；并参照*Intelligence Reframed* 1999年对理论的回顾。组合画像工具为本Skill建构。
 tags: [individual-differences, profile, strengths, configuration, self-awareness, talent]
 related_skills: [cangjie-m171-multi-channel-design, cangjie-m171-eight-criteria-gate, cangjie-m171-cultural-activation, cangjie-m171-evidence-convergence]
 ---
@@ -118,6 +119,12 @@ related_skills: [cangjie-m171-multi-channel-design, cangjie-m171-eight-criteria-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1993导言 p.12逐字核验、2.2第5条、3.1模型、6.1论点五、3.3实操多处佐证）／V2 ✓（可外推到团队配置、自我评价等书中未明说场景）／V3 ✓（"短板不补也可、长板不可替代"为反直觉判断）
-- **来源文件**：霍华德·加德纳《智能的结构》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：**V1 未通过，当前条目不应作为一部独立书目验收。**七项Skill的内容与M170《Frames of Mind》主题高度重叠，其中部分依据来自1993年十周年版引言，部分来自Gardner 1999年 *Intelligence Reframed*，另有教育应用内容来自1991/1993年后续著作。原解析文件却统一标为《智能的结构》Y.md，未逐条区分来源，造成跨书混引。已将source_book改为“多元智能理论跨书专题”，并逐项标注可识别的来源边界；在完成每条引文与模型的原始文本映射前，不把它视为独立新书，也不宣称V1全部通过。V2为纸面应用推演；V3为理论边界文本检查，均非实证验证。
+- **核心来源一**：Howard Gardner, *Frames of Mind: The Theory of Multiple Intelligences*. Basic Books, 1983; 10th-anniversary edition, Basic Books, 1993, ISBN 9780465025107. 中文译本《智能的结构》，沈致隆译，浙江人民出版社，2013，ISBN 9787213056154。
+- **核心来源二**：Howard Gardner, *Intelligence Reframed: Multiple Intelligences for the 21st Century*. Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111. “生物心理潜能—文化情境激活”的修订定义来自该书pp.33–34，不能误标为《智能的结构》1993年引言或1983年初版原句。
+- **教育应用来源**：Gardner, *The Unschooled Mind* (Basic Books, 1991)；*Multiple Intelligences: The Theory in Practice* (Basic Books, 1993)。多入口点等教育应用框架须根据具体论点标注对应著作。
+- **与M170的重复关系**：M170已按单一原著 *Frames of Mind* 建立七项Skill；M171七项与M170在定义、八判据、双分离/证据、教育应用、智能画像、符号化和自我批评等主题上高度重合。M171应视为跨书扩展专题，不应计作第二本独立原著。当前保留文件，未擅自删除或合并。
+- **理论边界**：Gardner将多元智能作为理论构想持续修订；1999年提出自然观察智能等候选扩展，不应倒置为1983年原著七种候选智能清单。双重分离支持相对可分离性，不等于日常认知中完全独立；多元智能不等于学习风格、人格类型或固定职业标签。
+- **文本核验限制**：已核对上述著作书目、1993年版目录/引言、1999年版目录与修订定义页码；未完成跨书引文逐条核验。所有未注明来源的“金句”和模型暂按解析者转述处理。
+- **书目核对来源**：Basic Books/Hachette官方书目；Indiana University图书馆目录；Google Books目录；Gardner官方推荐书目。
+- **审计日期**：2026-12-28
