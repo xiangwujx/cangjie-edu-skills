@@ -3,7 +3,8 @@ name: cangjie-m79-ethical-care-recall
 description: |
   当你面对一个"该关怀却不喜欢、不自然"的对象，想弄清道德关怀的动力从何而来时使用。语言信号：「我不喜欢他还要关心吗」「关心不自然怎么办」「为什么要有道德」「义务和爱冲突」。适用于陌生人帮助、职业道德、道德困境、关怀动机反思；不适用于仅需一次性礼貌或纯粹交易的场景。英文触发：ethical care / natural care / memory of being cared for / motivation for morality.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: 伦理关怀章「自然关怀的记忆与伦理关怀的召回」；#2核心立论⑤；#3F5伦理关怀框架；#8认知迁移体系「模型5/核心论点4」
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: 伦理关怀章「自然关怀的记忆与伦理关怀的召回」；#2核心立论⑤；#3F5伦理关怀框架；#8认知迁移体系「模型5/核心论点4」（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [ethical-care, natural-care, memory, motivation, moral-education]
 related_skills: [cangjie-m79-relation-first-lens, cangjie-m79-motivational-displacement, cangjie-m79-care-education-four]
 ---
