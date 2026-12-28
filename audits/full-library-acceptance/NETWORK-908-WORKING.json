@@ -24419,10 +24419,10 @@
     },
     {
       "path": "skills/cangjie-m65-knowledge-sovereignty-lens/SKILL.md",
-      "sha": "04d32a5bbefb269ccd3dfaf72cbcb7a526a03713",
+      "sha": "913bcbe7892ffe11212240ed90eb28009f8ccf10",
       "parsed": {
         "path": "skills/cangjie-m65-knowledge-sovereignty-lens/SKILL.md",
-        "sha": "04d32a5bbefb269ccd3dfaf72cbcb7a526a03713",
+        "sha": "913bcbe7892ffe11212240ed90eb28009f8ccf10",
         "name": "cangjie-m65-knowledge-sovereignty-lens",
         "description": "当你想弄清\"为什么讲了很多道理对方却没真正理解\"，或要把\"灌输/培训/说服\"重新设计成\"守护对方自主建构\"时使用。语言信号：「讲了多少遍就是不懂」「怎么让他真正理解」「说了不听」「培训没效果」。适用于家庭教育、员工培训、知识管理、沟通说服；不适用于纯技能模仿或紧急指令下达场景。英文触发：learning is a sovereign act / knowledge cannot be poured in / applied epistemology / understanding cannot be imposed.",
         "related_skills": [
@@ -24455,10 +24455,10 @@
     },
     {
       "path": "skills/cangjie-m65-opt-out-legitimacy/SKILL.md",
-      "sha": "ff9ab2bbb88376c8e068ae66d4d477246e09fd85",
+      "sha": "db9f0996ffc4663f5b34a5c678c8d12f7c0e0d2b",
       "parsed": {
         "path": "skills/cangjie-m65-opt-out-legitimacy/SKILL.md",
-        "sha": "ff9ab2bbb88376c8e068ae66d4d477246e09fd85",
+        "sha": "db9f0996ffc4663f5b34a5c678c8d12f7c0e0d2b",
         "name": "cangjie-m65-opt-out-legitimacy",
         "description": "当你想判断一个方案、制度或合作究竟是\"自愿\"还是\"操纵\"，或要为协作设计合法性条款时使用。语言信号：「这是不是被逼的」「能不能退出」「表面自愿其实没法拒绝」「怎么设计让人真正愿意参与」。适用于制度设计、合作条款、团队规则、产品默认选项、亲密关系约定；不适用于不可退出的法律义务与紧急公共约束。英文触发：opt-out as legitimacy / freedom to exit / consent test / voluntary participation.",
         "related_skills": [
@@ -24487,10 +24487,10 @@
     },
     {
       "path": "skills/cangjie-m65-rule-reflexivity-audit/SKILL.md",
-      "sha": "556b8b47a842902284137fcefbecbbce0cf547fa",
+      "sha": "87b600192fd4b8ff46199e3edc09349210e3581e",
       "parsed": {
         "path": "skills/cangjie-m65-rule-reflexivity-audit/SKILL.md",
-        "sha": "556b8b47a842902284137fcefbecbbce0cf547fa",
+        "sha": "87b600192fd4b8ff46199e3edc09349210e3581e",
         "name": "cangjie-m65-rule-reflexivity-audit",
         "description": "当你怀疑\"这条规定是不是反而制造了它想禁止的问题\"，或要系统诊断一条规则/制度的副作用时使用。语言信号：「越禁越泛滥」「规定越多问题越多」「上有政策下有对策」「这条规则到底有没有用」。适用于团队制度审查、家规复盘、公共政策评估、自我管理清单体检；不适用于一次性临时指令或纯技术性安全规程。英文触发：rule reflexivity / forbidden fruit effect / rules create the behavior they forbid / unintended consequences audit.",
         "related_skills": [
@@ -24519,10 +24519,10 @@
     },
     {
       "path": "skills/cangjie-m65-scarcity-disenchantment/SKILL.md",
-      "sha": "2c3f439444ad185f3cabe53f901b9dca02a43b8e",
+      "sha": "1e9843e3f70fb8105b71a9c22ee92e19a7714c99",
       "parsed": {
         "path": "skills/cangjie-m65-scarcity-disenchantment/SKILL.md",
-        "sha": "2c3f439444ad185f3cabe53f901b9dca02a43b8e",
+        "sha": "1e9843e3f70fb8105b71a9c22ee92e19a7714c99",
         "name": "cangjie-m65-scarcity-disenchantment",
         "description": "当你发现\"越藏越想、越禁越抢\"，想用丰饶与自由替代稀缺管控来给欲望去魅时使用。语言信号：「越藏越想」「一放开就疯抢」「禁果特别甜」「怎么戒掉执念」。适用于零食/屏幕/信息管理、成瘾与节食反弹自查、组织信息封锁评估；不适用于资源真实匮乏需配给的硬约束场景。英文触发：forbidden fruit effect / scarcity breeds obsession / abundance disenchantment / reactance.",
         "related_skills": [
@@ -24551,10 +24551,10 @@
     },
     {
       "path": "skills/cangjie-m65-third-space-blast/SKILL.md",
-      "sha": "a852ee6ed4e278dcef3fda28c54a44e7b0098aa8",
+      "sha": "0456cc531c7c08b95d82c5fd69bd3bb76c475ff0",
       "parsed": {
         "path": "skills/cangjie-m65-third-space-blast/SKILL.md",
-        "sha": "a852ee6ed4e278dcef3fda28c54a44e7b0098aa8",
+        "sha": "0456cc531c7c08b95d82c5fd69bd3bb76c475ff0",
         "name": "cangjie-m65-third-space-blast",
         "description": "当你发现自己被困在\"严管/放任\"\"自由/安全\"\"计划/市场\"式二选一，想强制打开第三空间时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.",
         "related_skills": [
@@ -24583,10 +24583,10 @@
     },
     {
       "path": "skills/cangjie-m65-voluntary-indicator/SKILL.md",
-      "sha": "b5806918df302b786b032166cc5f4884ab310c45",
+      "sha": "69670214e72e510c776b218fd3b893ad31d4fa26",
       "parsed": {
         "path": "skills/cangjie-m65-voluntary-indicator/SKILL.md",
-        "sha": "b5806918df302b786b032166cc5f4884ab310c45",
+        "sha": "69670214e72e510c776b218fd3b893ad31d4fa26",
         "name": "cangjie-m65-voluntary-indicator",
         "description": "当你分不清\"对方是真的理解了还是在服从强制\"，想检验习惯/内化是否真实发生时使用。语言信号：「撤了监督就不做了」「是不是装的」「到底真懂还是应付」「没有奖励还会做吗」。适用于自律自检、习惯养成评估、员工内驱力判断、孩子理解程度观察；不适用于需要即时服从的应急场景。英文触发：voluntary behavior as indicator / internalization test / does behavior persist without coercion / authentic understanding.",
         "related_skills": [
@@ -24615,10 +24615,10 @@
     },
     {
       "path": "skills/cangjie-m65-win-win-solver/SKILL.md",
-      "sha": "972d50847df3f061edc49ac32894c7d32980eae8",
+      "sha": "9c05585e0728962f6292a6665ad6c37a6654c36e",
       "parsed": {
         "path": "skills/cangjie-m65-win-win-solver/SKILL.md",
-        "sha": "972d50847df3f061edc49ac32894c7d32980eae8",
+        "sha": "9c05585e0728962f6292a6665ad6c37a6654c36e",
         "name": "cangjie-m65-win-win-solver",
         "description": "当你陷入\"要么管、要么放\"的冲突僵局，想把\"孩子/下属的问题\"重述为共同解题并找到双赢方案时使用。语言信号：「怎么办都不对」「不管不行管也不行」「怎么让他配合」「反正说不通」。适用于亲子冲突、团队协作、职场管理、产品设计中的控制难题；不适用于需即时安全干预或一次性无争议执行。英文触发：win-win conflict resolution / sovereign problem solving / stop enforcing / collaborative problem solving.\n边界：本Skill聚焦儿童自主与控制冲突中的共同问题重述和双赢流程；若需要按Gordon方法III处理明确的双方需求冲突，使用M112。",
         "related_skills": [
@@ -33042,5 +33042,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M64 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
+  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M65 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
 }
