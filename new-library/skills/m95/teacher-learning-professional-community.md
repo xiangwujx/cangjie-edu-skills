@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 8, Teacher Learning
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第8章直接支持教师作为学习者、持续专业发展和共同体协作；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 教师学习围绕真实教学问题和学科内容持续开展。
+- [ ] 使用学生作品、课堂观察和同伴协作形成可检查的改进证据。
+- [ ] 不把专业发展简化为一次性培训或无目标交流。
