@@ -116,6 +116,9 @@ related_skills: [cangjie-m98-allosteric-learning-lens, cangjie-m98-cognitive-con
 - composes-with: `cangjie-m98-meaning-forging`（以诊断结果设计意义炼制）
 - part-of: `cangjie-m98-allosteric-learning-lens`（透镜的操作起点）
 
+- composes-with: `cangjie-m60-preconception-diagnosis`（M60提供教学前诊断的流程化设计，M98强调变构模型下先前观念的结构诊断）
+- composes-with: `cangjie-m95-prior-conception-probe`（M95提供学习科学证据与课堂探针，M98补充观念变构的理论视角）
+- composes-with: `cangjie-m109-anchor-diagnosis`（M109聚焦有意义学习中的认知锚点，M98聚焦先前观念与变构关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（2.3概念体定义、4.2概念一、六·步骤一、7.1论点二多处佐证）／V2 ✓（可外推到用户研究、医患沟通、政策沟通等书中未明说场景）／V3 ✓（"先有概念不是错误而是唯一工具""诊断理解而非知道"为反直觉判断）
