@@ -120,7 +120,7 @@ related_skills: [cangjie-m178-recentering, cangjie-m178-teach-structure-not-reci
 
 ## 审计信息
 
-- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **验收状态**：V1书目与版本边界通过；已区分1945年初版、1959年增订版及2020年重印的1945年文本。1959年版新增三章，1987年中译本底本尚未确认。章节锚点已按版本标注，但1959年增订版全文未逐页核验。V2合成场景、V3概念性边界审查及跨Skill桌面交接测试已完成；真实教学迁移与学习者实测未完成。
 - **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
 - **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
 - **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
