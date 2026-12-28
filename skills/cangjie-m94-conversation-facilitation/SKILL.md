@@ -3,7 +3,8 @@ name: cangjie-m94-conversation-facilitation
 description: |
   当你主持一场多立场讨论，各方都自称有理、你却急于裁决而让对话变窄时使用。语言信号：「让各方都说说」「别急着下结论」「几种观点怎么摆在一起」「怎么主持这场讨论」。适用于学术讨论主持、多元团队决策、课程话语并置、争议性议题梳理；不适用于需要当场决断的紧急决策或单一正确答案的执行任务。英文触发：complicated conversation / facilitate dialogue / plural voices / delay judgment / hold the tension.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_chapter: 第5节「五步可复用流程」第五步·会话主持；第2节核心立论其五/其六（多元话语并置）；第8节表「会话主持」与实操方法论⑤；第4节（二）「复杂的会话」概念
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第5节「五步可复用流程」第五步·会话主持；第2节核心立论其五/其六（多元话语并置）；第8节表「会话主持」与实操方法论⑤；第4节（二）「复杂的会话」概念（解析文件内部锚点，非原著正式章节）
 tags: [facilitation, dialogue, plural-voices, curriculum-conversation, deliberation]
 related_skills: [cangjie-m94-discourse-positioning, cangjie-m94-hundred-year-checkup, cangjie-m94-reconceptualization-rewrite, cangjie-m94-winner-history-audit]
 ---
