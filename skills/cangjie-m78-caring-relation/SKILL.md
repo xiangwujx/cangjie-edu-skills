@@ -3,7 +3,8 @@ name: cangjie-m78-caring-relation
 description: |
   当你要判断一段"帮助/关怀"是否真的完成、或"我为你好"却让对方窒息、担心关怀只是单方面付时使用。语言信号：「我为你好」「他怎么不领情」「我付出了但没用」「关怀是不是牺牲」「怎么知道对方接住了」。适用于师生/医患/亲子/帮扶关系诊断、服务设计、照护质量评估；不适用于纯规则裁定的权利纠纷或无互动对象的一次性任务。英文触发：caring relation / engrossment / motivational displacement / cared-for response / care vs good intention.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第一编第1章「关怀」；2.1「全书的枢轴·其一」；第三节「模型一：关怀关系」；附录A「caring relation / engrossment / motivational displacement」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第一编第1章「关怀」；2.1「全书的枢轴·其一」；第三节「模型一：关怀关系」；附录A「caring relation / engrossment / motivational displacement」（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [caring-relation, engrossment, response, diagnosis, ethics-of-care]
 related_skills: [cangjie-m78-needs-distinction, cangjie-m78-place-lens, cangjie-m78-home-conditions-audit, cangjie-m78-concept-rebuttal]
 ---
