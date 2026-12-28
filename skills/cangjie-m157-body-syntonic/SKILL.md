@@ -1,7 +1,7 @@
 ---
 name: cangjie-m157-body-syntonic
 description: |
-  当你要教一个抽象概念（几何、物理、数学、系统原理），学生能背定义却无法真正理解，你想设计一个"用身体/直觉就能上手"的类比物时使用。语言信号：「太抽象听不懂」「能不能做个能动手的」「用身体来理解」「讲不明白这个概念」。适用于概念教学、教具与交互设计、把抽象规则变成可操作的具身界面；不适用于纯事实记忆或语言符号本身的学习。英文触发：body-syntonic / turtle geometry / embodied learning / make math tangible.
+  当目标概念涉及空间、方向、旋转或运动，学习者难以把形式符号与自身身体经验联系起来时，使用本Skill设计身体经验对应的操作入口。只有当动作经验与概念结构确有对应时才触发。语言信号：「用身体理解转向」「怎么让抽象几何变得可操作」「让学生预测海龟会怎么走」。不适用于纯事实记忆、语言符号本身或缺少可靠身体映射的概念。英文触发：body-syntonic / turtle geometry / bodily experience / embodied geometry.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
 source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 第3章「Turtle Geometry: A Mathematics Made for Learning」（1993年第二版，起始p.55）为核心；第5章「Microworlds: Incubators for Knowledge」（p.120）为环境设计背景。body-syntonic为原著概念；本Skill的具身类比设计问句与流程为应用迁移。
@@ -71,7 +71,7 @@ related_skills: [cangjie-m157-microworld-design, cangjie-m157-gear-model, cangji
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m157-microworld-design` 的区别：身体同构负责设计"单个具身类比物"，微世界负责搭建"规则可探索的完整环境"，是点与面的关系。
-- 与 `cangjie-m157-gear-model` 的区别：身体同构是面向群体的通用具身通道，齿轮模型是为特定学习者寻找私人化的具体模型。
+- 与 `cangjie-m157-gear-model` 的区别：身体同构关注概念/对象与学习者身体图式之间的结构对应；齿轮模型则从学习者个人兴趣与经历中寻找私人化的具体模型。二者都需考虑个体差异，可结合使用，不是“群体方法/个体方法”的简单对立。
 
 ---
 
