@@ -3,6 +3,7 @@ name: cangjie-m143-four-tier-priority
 description: |
   当你面对一个成长、教育、管理或资源配置难题，面对一堆同时告急的问题不知先救哪个，或想避免"上层超额、下层赤字"的虚假繁荣时使用。语言信号：「问题一大堆先抓哪个」「到底什么最重要」「是不是该报个培训班」「根基都没打好」。适用于团队诊断、家庭教育、个人成长排序、项目优先级裁决；不适用于单一明确任务的排序或纯技术选型。英文触发：priority hierarchy / hierarchy of needs in education / fix the foundation first / first things first.
 source_book: 《教育漫话》 约翰·洛克
+source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 一.1全书哲学级定调；1.2核心立论；1.5层级价值；三.全书思维框架六步；9.1四阶价值排序过滤器；附录工具一
 tags: [priority, hierarchy, diagnosis, foundation, resource-allocation]
 related_skills: [cangjie-m143-seven-step-loop, cangjie-m143-blank-slate-diagnosis, cangjie-m143-rule-minimization, cangjie-m143-autonomy-handover]
