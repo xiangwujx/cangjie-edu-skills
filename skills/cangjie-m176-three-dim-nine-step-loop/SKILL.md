@@ -1,7 +1,7 @@
 ---
 name: cangjie-m176-three-dim-nine-step-loop
 description: |
-  当你想把"三维思维教育"从体检、净化到设计、探究、判断、守护整套落地，需要一条完整九步流程时使用。语言信号：「三维思维怎么落地」「从自查到收尾」「思维课完整设计」「先诊断再建构」。适用于思维课程设计、教师研修、研学三维任务设计；不适用于只需单点工具（如只做七因自查）或纯知识讲授。英文触发：three-dimension thinking nine steps / thinking education design loop / integrated thinking lesson.
+  当你要把思维教育理论转化为课程设计，从结构诊断、观念澄清、目标设定、概念选择、探究共同体到暂定判断和复盘时使用。九步是本Skill的灵活整合流程，不是Lipman原著程序；三维思维按任务选择重点，不要求每节课等权覆盖。英文触发：thinking education design loop / three-dimension lesson planning / integrated thinking curriculum.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
 source_chapter: 综合*Thinking in Education* (2003, 2nd ed.)第二版导言pp.5—6、Ch.1、Ch.3、Ch.4、Ch.8—13。九步闭环为Skill整合。
