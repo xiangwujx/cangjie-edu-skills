@@ -3,8 +3,8 @@ name: cangjie-m168-theory-case-conclusion
 description: |
   当你写研究报告、案例分析或文章，只会堆理论或堆故事，需要把"学说—自己的数据—结论"组织成有辨析力的论证时使用。语言信号：「理论和案例对不上」「只会抄理论」「案例讲完没结论」「怎么写出自己的判断」。适用于研究报告、用户洞察、教学案例、论文写作、复盘文章；不适用于纯叙述性故事或只需引用权威的应景文案。英文触发：theory-case-conclusion / triangulate theory with data / case study structure / argument from evidence / theory-driven analysis.
 source_book: 《儿童心理之研究》 — 陈鹤琴（1925年初版，商务印书馆）
-source_edition: Original: 商务印书馆, Shanghai, 1925, 2 vols., 24 chapters. Original 1925 upper and lower scans located; searchable text cross-checks use accessible scan-derived OCR copies. Exact page-by-page alignment against every 1925 scan page has not been completed. Modern reprint: 商务印书馆, 2021, 549 pp., ISBN 9787100192262 (two original volumes consolidated); reprinted again in 2023. This is a Chinese original work, not a translation. Do not mix original-volume page numbers with the 2021 consolidated reprint.
-source_chapter: 全书24章，尤其第1章观察材料、第3—4章发展程序、第7—8章社会学习、第15章学习试验及第24章研究方法。理论—案例—结论流程是本Skill对全书论证方式的归纳，不是作者明列的固定格式。
+source_edition: 1925 first edition: 商务印书馆，上海，两册；上册10章、下册14章。Wikimedia Commons所存原版扫描：上册345个扫描页、下册421个扫描页（扫描页数不等于书内印刷页数）。后期版本的下册目录发生实质变化；商务印书馆2021年重印本（549页，ISBN 9787100192262）的目录与后期结构一致，而不同于1925年初版。2021重印本的具体底本版权页尚未取得，依据目录判断其采用后期版本文本，不能直接称为1925年初版影印。1925年初版下册第14章为“环境与儿童”、第15章为“感觉与知觉”、第24章为“研究三岁以内儿童之方法”；2021版相应位置为“知识”“学习”“研究两岁以内儿童之方法”。当前仓库与用户Library未找到可复核的扫描OCR全文；原版扫描为图像页，当前核验以书目、目录页和已查看的扫描页为依据，不宣称全书逐页正文核验。
+source_chapter: 1925年初版上册第1章（p.1）、第3—4章（pp.54、95）、第7—8章（pp.223、250）及下册第24章“研究三岁以内儿童之方法”（p.400）；2021重印本第24章题为“研究两岁以内儿童之方法”，研究年龄范围不同。理论—个案—结论流程是本Skill的阅读方法提炼，不是作者命名的模型。
 tags: [argument-structure, case-study, theory-testing, triangulation, writing]
 related_skills: [cangjie-m168-continuous-observation-diary, cangjie-m168-developmental-sequence-mapping, cangjie-m168-intervention-revalidation-loop, cangjie-m168-environment-enrichment]
 ---
