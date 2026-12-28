@@ -3,6 +3,7 @@ name: cangjie-m143-honor-lever
 description: |
   当你需要激励他人、给出反馈或表扬时，尤其在"夸了反而让人回避挑战""一批评就摆烂""只会用奖惩/体罚/罚款"的场合，想找到指向行为与品格而非特质的精神杠杆时使用。语言信号：「夸了反而更差」「一夸就飘」「除了罚还能怎么办」「怎么表扬才对」「说不得碰不得」。适用于育儿反馈、团队激励、教学点评、自我激励设计；不适用于需要客观事实告知或纯流程确认的场合。英文触发：praise effort not traits / growth mindset feedback / esteem and disgrace / intrinsic vs extrinsic motivation.
 source_book: 《教育漫话》 约翰·洛克
+source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 4.2概念三·荣誉心/羞耻感（Esteem & Disgrace）；7.1论点四荣誉机制论；9.2思维模型三荣誉杠杆；附录工具二
 tags: [feedback, motivation, praise, esteem, behavior]
 related_skills: [cangjie-m143-habit-opportunity-design, cangjie-m143-blank-slate-diagnosis, cangjie-m143-rule-minimization, cangjie-m143-seven-step-loop]
