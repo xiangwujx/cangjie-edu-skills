@@ -3,7 +3,8 @@ name: cangjie-m86-six-fallacy-audit
 description: |
   当你审读一段论证、一份研究报告或一套理论，想系统地揪出"概念偷换、因果倒置、选择性证据、过度概括、循环论证、隐含前提"这六类逻辑病时使用。语言信号：「这论证有问题」「哪里不对劲」「以偏概全」「偷换概念」「逻辑漏洞」。适用于论文评审、论证审计、批判性阅读、方案质检；不适用于纯叙述文本或只需接受结论的场合。英文触发：six fallacies / logical fallacy audit / concept substitution / overgeneralization / circular reasoning.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 第5章（三）「推理引擎、最强处与最脆弱处·六类谬误逐项检查」；第7章「理性批判反思」；表10「底层框架与主要结论」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 第5章（三）「推理引擎、最强处与最脆弱处·六类谬误逐项检查」；第7章「理性批判反思」；表10「底层框架与主要结论」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [fallacy-audit, critical-reading, overgeneralization, circular-reasoning, implicit-premise]
 related_skills: [cangjie-m86-three-line-reading, cangjie-m86-withdrawal-condition, cangjie-m86-stage-not-label]
 ---
