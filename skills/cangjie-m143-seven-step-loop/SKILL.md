@@ -3,6 +3,7 @@ name: cangjie-m143-seven-step-loop
 description: |
   当你面对一个棘手的教育、管理、自我成长难题（如孩子说谎、团队执行力差、社交 media 沉迷），想用一条从诊断到退场的完整闭环逐步处理，而非零散支招时使用。语言信号：「这件事到底怎么系统解决」「说了没用罚也没用」「从哪一步开始入手」「能不能有一套完整流程」。适用于育儿难题、团队治理、自我成长项目、行为矫正的端到端设计；不适用于单点咨询或纯知识问答。英文触发：step-by-step framework / systematic approach / from diagnosis to autonomy / complete problem-solving loop.
 source_book: 《教育漫话》 约翰·洛克
+source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 六、解决问题逻辑：自律者养成七步法（STEP 1—STEP 7）；三.全书思维框架六步闭环；七.1论点；案例：用七步法处理"孩子说谎"
 tags: [problem-solving, loop, framework, self-discipline, diagnosis-to-autonomy]
 related_skills: [cangjie-m143-four-tier-priority, cangjie-m143-blank-slate-diagnosis, cangjie-m143-habit-opportunity-design, cangjie-m143-autonomy-handover]
