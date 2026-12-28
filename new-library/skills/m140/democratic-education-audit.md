@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-democratic-education-audit
 description: Assess whether institutions expand shared interests, reciprocal communication, and equitable participation.
 source_chapters:
   - "Chapter VII, The Democratic Conception in Education, pp. 94–116"
-
+---
 # 民主教育结构审查
 ## R — Role
 判断教育制度是否扩大共同利益、自由沟通和不同群体之间的经验交流。
