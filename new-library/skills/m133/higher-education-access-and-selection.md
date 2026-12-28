@@ -15,6 +15,9 @@ related_skills:
   - cangjie-m133-epistemological-political-foundations-map
   - cangjie-m133-higher-learning-philosophical-foundations
   - cangjie-m133-academic-autonomy-boundary
+  - bruner-selection-meritocracy-risk-review
+  - comenius-universal-education-access
+  - cangjie-m134-knowledge-access-and-curriculum-equity
 ---
 
 # 高等教育机会与选拔原则
