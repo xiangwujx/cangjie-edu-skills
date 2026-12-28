@@ -2,8 +2,9 @@
 name: cangjie-m181-attribution-shift
 description: |
   当你看到孩子（或伴侣、下属）出问题，第一反应是"修理对方""这孩子怎么这样"，想追根溯源却总把矛头指向对方时使用。语言信号：「这孩子怎么这样」「我该怎么治他」「讲了多少遍都不听」「问题都出在他身上」。适用于亲子冲突、反复管教无效、婚姻与职场冲突的归因诊断；不适用于孩子处于即刻危险、纯技能教学或需要医学/专业评估的场合。英文触发：attribution shift / parents as first environment / blame the parent / self-audit before correcting.
-source_book: 《父母：挑战》 鲁道夫·德雷克斯
-source_chapter: 1.1全书哲学级定调；1.2核心立论·立论一（父母即环境论）；4.2全书核心概念精释「父母即环境」；6.解决问题逻辑·第一步·归因换边；7.1论点一；9.1归因换边器
+source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
+source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_chapter: Part I “The Situation of the Parents”（p.3起）与Part II “The Situation of the Child”（p.24起），关于父母态度、儿童行为及亲子互动的讨论。归因换边器是本Skill构造的反思工具，不是原著诊断量表。
 tags: [attribution, self-audit, parenting, environment, diagnosis]
 related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-detector, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-task-separation-home]
 ---
@@ -34,13 +35,13 @@ related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-dete
 - **问题**：孩子的问题行为被当作需要矫正的"行为问题"，父母要求"怎么修理孩子"。
 - **方法论的使用**：德雷克斯在诊所中把行为放回父母的生命史解读——逼孩子学琴的母亲往往童年被中断音乐梦想；不允许孩子冒险的父亲往往自己正活在失控焦虑中。
 - **结论**：孩子的错误目的，往往是父母错误方式的回声（7.2）。
-- **结果**：一半以上的"行为矫正"任务当场消失，转化为父母自身的成长课题；经尼尔森量表化后成为正面管教课程的标准模块。
+- **结果**：该例可作为检查父母自身行为的反思提示；“一半以上任务消失”及“经尼尔森量表化成为标准模块”本轮未找到可核验数据与来源，不作事实陈述。
 
 ### 案例 2：写作业拖拉的处置·第一步（6.解决问题逻辑·应用实操）
 - **问题**：孩子写作业拖拉，父母精疲力竭，想催、想罚。
 - **方法论的使用**：第一步·归因换边——"拖拉之前，我做了什么？"发现全程陪坐、每题催促，是控制加代管，喂养了依赖。
 - **结论**：拖拉不是孩子的天性，是被喂养出来的依赖。
-- **结果**：诊断对象从孩子换到父母，后续八步才有落点；四周后孩子拖拉减半、父母焦虑减半。
+- **结果**：将父母的催促和包办纳入诊断；四周后拖拉与焦虑是否变化须通过实际记录验证。
 
 ---
 
@@ -123,6 +124,13 @@ related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-projection-dete
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.1定调、1.2立论一、4.2父母即环境、6第一步、7.1论点一、9.1归因换边器多处佐证）／V2 ✓（可外推到婚姻、职场、自我成长等书中9.2已点明与未明说的场景）／V3 ✓（"要赢得孩子先面对自己""孩子行为是父母方式的函数"为反直觉判断）
-- **来源文件**：鲁道夫·德雷克斯《父母：挑战》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1948年初版、1958年修订版、作者署名、三部分结构及2023年中文译本书目信息核对通过；七项Skill的操作模型与临床案例仅部分核对。已核对Indiana University图书馆、CiNii Books、Google Books与Library of Congress档案中1948/1958版书目信息，并核对2023年中文译本版权信息。V2 未独立测试（父母自查与家庭互动流程为纸面迁移，非家庭实测）；V3 未系统检验（父母归因、恐惧—控制链、婚姻同盟及课题分离的跨文化适配未完成实证审查）。
+- **原著底本**：Rudolf Dreikurs, *The Challenge of Parenthood*. New York: Duell, Sloan and Pearce, 1948, xvi + 334 pp., LCCN 48005711.
+- **修订版**：*The Challenge of Parenthood*, new and revised edition, Hawthorn Books, 1958, xviii + 334 pp., ISBN 0801511836. 本书与Dreikurs 1964年和Vicki Soltz合著的*Children: The Challenge*（M180）是相关但不同的著作，不能把两书内容和作者署名混为一谈。
+- **中文译本**：①《父母：挑战》，程雨凡译，天地出版社，2023，ISBN 9787545574852，428页；②《父母：挑战》，玉冰译，时代文艺出版社，2023，ISBN 9787538771114。不同中文版本页数存在差异，引用页码须注明译本。
+- **1958年修订版结构**：Part I “The Situation of the Parents”（p.3起）；Part II “The Situation of the Child”（p.24起）；Part III “The Efficient Methods”（p.53起）。具体章节与页码须以1958年修订版或所用中文译本核对。
+- **理论归属规则**：父母自身态度、恐惧、补偿性期待与儿童行为互动、鼓励、家庭合作和有效教养方法来自Dreikurs原著；恐惧清单、归因换边器、投射探测器、溺爱/控制定诊表、勇气复利与家庭课题分离仪均为本Skill建构，不是作者原著正式量表。
+- **后续框架边界**：“相关、尊重、合理、预先告知”等4R检查法与Jane Nelsen后来的Positive Discipline体系相关，不得直接归入1948/1958年Dreikurs原著。Adlerian task separation是思想来源之一，不能称为Dreikurs在本书中首创。
+- **文本核验限制**：已核对版本与目录；未逐页审计1958年修订版。原解析中的临床轶事与“超过一半矫正任务消失”“四周后焦虑减半”等量化结果没有本轮可复核的原始数据，不得作为事实。行为解释必须保留假设性，不能将所有儿童问题归因于父母。
+- **书目核对来源**：Indiana University图书馆1948年初版记录；CiNii Books 1958年修订版记录；Google Books 1958年目录；Library of Congress Rudolf Dreikurs Papers；天地出版社/时代文艺出版社2023年书目。
+- **审计日期**：2026-12-28
