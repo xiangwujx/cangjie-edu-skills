@@ -92,4 +92,4 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governanc
 - **knowledge dichotomy**区分知识来源与抽象类型；本Skill检查操作结构本身的性质。
 - **equilibration engine**涉及Piaget后续平衡化理论，是补充理论，不等同于本书直接提出的操作结构审计。
 
-- **验收状态**：已核对1971年Norton Library重印本中第二讲操作/结构定义及第三讲scheme与协调论述；本Skill为直接原著概念的操作化迁移，尚待V2/V3测试。
+- **验收状态**：已核对1971年Norton Library重印本中第二讲操作/结构定义及第三讲scheme与协调论述；本Skill为直接原著概念的操作化迁移，V2合成场景与V3概念边界审查已完成；真实学习者实测未完成。
