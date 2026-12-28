@@ -3,6 +3,7 @@ name: cangjie-m138-scaffolding-fading
 description: |
   当同一教学方法对新手有效、对熟手却冗余或有害，或同一支架在不同班级/专长水平下效果相反，需要依据先前知识和专长逆转效应调整支持时使用。重点是“支架是否适配当前专长”，不负责从零设计整套项目支架（使用 M61）或审计各种教学方法的认知责任分配（使用 M104）。英文触发：expertise reversal effect / adapt guidance to expertise / novice versus expert support.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 效应群章「专长逆转与指导渐减」；第三节M4渐撤支架模型；表6-1专长逆转效应；表4-1渐撤支架步骤
 tags: [expertise-reversal, fading, scaffolding, adaptivity, instruction]
 related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop, cangjie-m61-scaffolding-fading, cangjie-m104-scaffolding-fading, cangjie-m60-scaffolding-gradient, cangjie-m80-zpd-zone-locator]
