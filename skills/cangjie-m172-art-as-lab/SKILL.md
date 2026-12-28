@@ -2,8 +2,9 @@
 name: cangjie-m172-art-as-lab
 description: |
   当你想用艺术/创作活动作为窗口，去研究和理解更一般的心智、认知或组织问题，或怀疑"艺术只是装饰、不是严肃认知"时使用。语言信号：「艺术能告诉我们关于大脑的什么」「这只是娱乐还是有认知价值」「怎么把创作当研究工具」。适用于认知研究、教育研究、组织创新、跨学科研究设计；不适用于只需美学鉴赏或纯技术训练的场合。英文触发：art as laboratory / cognitive approach to creativity / art and mind / project zero / bidirectional bridge.
-source_book: 《艺术、心灵与大脑》 霍华德·加德纳
-source_chapter: 第1节 问题意识（双向引桥）；第2节 总纲（终极命题）；F1 研究纲领；F6 独立性先声；第3节 三室结构
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
+source_chapter: 全书五部分，尤其Part I“Masters”、Part II“Artistic Development in Children”、Part III“On Education and Media”与Part V“The Heights of Creativity”。“艺术作为认知实验室”是本Skill对Gardner研究纲领的概括，不是原著逐字命题。
 tags: [art-as-lab, cognition, research, project-zero, creativity, interdisciplinary]
 related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-analysis, cangjie-m172-novel-appropriate-test, cangjie-m172-zero-point-portfolio]
 ---
@@ -24,7 +25,7 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 
 机制是"双向研究纲领"：正向用发展、实验、个案方法研究艺术（三支柱）；反向用艺术中发现的结构（如 U形曲线、符号系统、双标准）去修正对一般心智的理解。它对抗的是"艺术非认知"的轻视和"艺术只在艺术范围内有效"的封闭。
 
-加德纳的判断是：通过艺术可以研究心灵，通过心灵可以研究艺术——艺术认知不可还原为一般智力，这一"独立性先声"次年（1983）发展为多元智能理论。边界同样鲜明：1982年的"艺术认知独立"与1983年MI之间存在表述断裂，艺术并非单一智能；且艺术的神经定位缺失。这套方法迁移价值在于：任何领域若有"看似非严肃的实践活动"，都可以问它能否成为观察一般规律的实验室——把边缘实践变成研究中心。
+本Skill将Gardner跨学科研究艺术、发展与认知的做法概括为“艺术作为认知实验室”。1982年本书与1983年*Frames of Mind*在研究主题上有关联，但不能据此断言前者直接、线性地发展成后者；艺术也不能被简化为一种单一智能。边界同样鲜明：1982年的"艺术认知独立"与1983年MI之间存在表述断裂，艺术并非单一智能；且艺术的神经定位缺失。这套方法迁移价值在于：任何领域若有"看似非严肃的实践活动"，都可以问它能否成为观察一般规律的实验室——把边缘实践变成研究中心。
 
 ---
 
@@ -34,13 +35,13 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 - **问题**：艺术能否成为严肃的认知科学研究对象？
 - **方法论的使用**：以长期研究基地（联邦资助的"艺术与基本技能"项目）聚集研究者，用发展、实验、个案三方法研究艺术。
 - **结论**：艺术是心灵的合法实验室。
-- **结果**：零点项目成为艺术认知研究的建制化中心，学术史上罕见的"艺术+认知"实验。
+- **结果**：呈现Project Zero将艺术与认知研究结合的历史路径；“学术史上罕见”需要比较性项目史证据，不作为确定结论。
 
 ### 案例 2：三支柱实验室结构（第3节／第6节 三室结构）
 - **问题**：如何把"艺术研究心灵"落成可操作的研究结构？
 - **方法论的使用**：U形曲线为观测台、双标准为检验室、有训练的直觉为贮藏室，符号系统为地基。
 - **结论**：观测—检验—贮藏构成认知科学实验室的三室。
-- **结果**：形成"艺术是仪器而非样品"的研究范式，次年推广为一般智能理论。
+- **结果**：形成艺术研究与一般认知研究相互参照的分析视角；“艺术是仪器而非样品”是本Skill的概括，不是原著正式范式名称。
 
 ---
 
@@ -117,6 +118,13 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-symbol-system-an
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第1节问题意识、第2节总纲、F1与F6框架、第3节三室结构、第6节金句①多处佐证，均【转述·推断】）／V2 ✓（可外推到组织创新观察、跨学科研究设计等书中未明说场景）／V3 ✓（"艺术不是样品是仪器""艺术认知独立于一般智力"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术、心灵与大脑》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
+- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
+- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
+- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
+- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
+- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **审计日期**：2026-12-28
