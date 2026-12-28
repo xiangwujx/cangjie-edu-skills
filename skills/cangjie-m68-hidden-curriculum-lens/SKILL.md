@@ -1,11 +1,12 @@
 ---
 name: cangjie-m68-hidden-curriculum-lens
 description: |
-  当你想解释"学校/组织明明教了却没教好"、"为什么课堂之外还教会了服从、竞争、准时"这类隐性塑造，需要看见没写进课表的规矩与价值时使用。语言信号：「学校还在教什么没写出来的东西」「为什么学生学会的是服从」「氛围/潜规则怎么形成的」「显性之外的东西」。适用于课堂观察、校园文化诊断、组织文化分析、培训隐性效果评估；不适用于只看显性制度文本或把一切隐性影响都说成有意阴谋的场合。英文触发：hidden curriculum / implicit rules / school culture / discipline / unintended learning.
+  当你要从批判教育学角度分析学校日常中的隐性课程如何产生规训、身份塑造和权力效果，并区分制度性后果与有意操控时使用。重点是解释隐性课程的权力机制，并联系抵抗与知识政治；不负责课堂生活的现象学记录，也不替代对具体惯例的证据编码。英文触发：Giroux critical pedagogy / hidden curriculum / institutional discipline / power and resistance.
+
 source_book: 《批判教育学》 亨利·吉鲁
 source_chapter: 三.3论点3；三.3概念表（hidden curriculum）；四.1模型M2；五.3表6 S2；《抵抗的教育理论》《教师作为知识分子》
 tags: [hidden-curriculum, implicit-learning, discipline, school-culture, diagnosis]
-related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-ideological-critique]
+related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-ideological-critique, cangjie-m66-hidden-curriculum-reader, cangjie-m156-hidden-curriculum-awareness, cangjie-m165-hidden-curriculum-decode]
 ---
 
 # 隐藏课程透镜：看见"没写进课表"的那套教育
@@ -48,25 +49,23 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 诊断课堂或组织的"氛围""潜规则"如何形成。
-2. 解释为什么显性要求学生却学到另一套。
-3. 分析培训/学校的隐性效果（服从、竞争、层级意识）。
-4. 观察作息、评价、分班等日常安排的价值信号。
-5. 反思自己所在机构"没说出口的期待"。
+1. 你需要解释学校日常安排如何在非明文要求下塑造服从、竞争、身份和权力关系。
+2. 你要区分隐性影响是制度运行的非预期后果，还是有证据支持的有意控制。
+3. 你希望把隐性课程分析与教师专业自主、知识政治和学生抵抗联系起来。
+4. 你需要对学校或组织中的规训机制作批判性解释，而不止记录日常现象。
 
 ### 语言信号（出现这些就应激活）
 
-- 「还在教什么没写出来的东西 / 潜规则」
-- 「为什么学会的是服从 / 氛围怎么形成」
-- 「隐性 / 默认期待 / 日常规训」
-- 英文：hidden curriculum / implicit rules / school climate / unintended learning
+- 「日常安排怎样塑造服从、竞争和身份」
+- 「隐性课程是制度后果还是有意操控」
+- 「规训如何形成，抵抗空间在哪里」
+- 英文：Giroux critical pedagogy / hidden curriculum / institutional discipline / power and resistance
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m68-knowledge-politics-audit` 的区别：后者审明面课程的选择，本 skill 审没写出来的规训。
-- 与 `cangjie-m68-resistance-reading` 的区别：本 skill 看规训如何塑造，抵抗透镜看学生如何回应。
-
----
+- 与M66不同：本Skill分析规训、身份和权力机制；M66从教师专业身份出发，把隐性规则转化为公开审议的教育选择。
+- 与M156不同：本Skill作批判教育学解释；M156依据Jackson的课堂经验描述学生在学校中的实际感受和日常处境。
+- 与M165不同：本Skill解释权力机制；M165对具体惯例作证据化观察和替代解释检验。
 
 ## E — 可执行步骤 (Execution)
 
