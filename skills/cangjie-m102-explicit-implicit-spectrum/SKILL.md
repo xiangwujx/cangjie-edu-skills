@@ -3,7 +3,8 @@ name: cangjie-m102-explicit-implicit-spectrum
 description: |
   当你要判断一个教学/管理体系是"显性"还是"隐性"、控制是否可见，或要在两极之间定位自己的组织时使用。语言信号：「我们是显性还是隐性管理」「控制看不看得见」「集合型还是整合型」「该明说还是隐含」。适用于教学模式分类、组织管理风格判断、课程类型定位；不适用于单一维度判断（只看边界或只看控制）或纯操作执行。英文触发：explicit teaching / implicit teaching / visible pedagogy / collection code / integrated code / pedagogy spectrum.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_chapter: 显性/隐性教学篇（第三卷）；F2语法框架（分类+框限）；核心立论⑤⑥；第5章五步流程第4步（辨教学极型）；第8章模型4显性-隐性连续谱
+source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 显性/隐性教学篇（第三卷）；F2语法框架（分类+框限）；核心立论⑤⑥；第5章五步流程第4步（辨教学极型）；第8章模型4显性-隐性连续谱（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
 tags: [explicit-implicit, pedagogy-spectrum, collection-code, integrated-code, control-visibility]
 related_skills: [cangjie-m102-classification-audit, cangjie-m102-framing-audit, cangjie-m102-device-three-rules, cangjie-m102-pedagogic-rights]
 ---
