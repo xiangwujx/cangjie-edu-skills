@@ -5,6 +5,7 @@ source_chapter: Chapter 5, Caring and Continuity, pp. 63-73
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 学校关怀连续性审查
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第5章连续正文已读；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 场所、人员、目的、课程四种连续性分别检查。
+- [ ] 作者提出的年限和安排仅作建议，不设统一硬阈值。
+- [ ] 连续性不能压过学生安全、退出权和必要变化。

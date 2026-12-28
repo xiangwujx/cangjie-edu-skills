@@ -5,6 +5,7 @@ source_chapter: Chapter 12, Getting Started in Schools, pp. 173-180
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 关怀型学校实施
@@ -50,3 +51,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第12章连续正文已读；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 第12章六项实施方向与本库执行步骤分开标注。
+- [ ] 降低不必要控制不等于取消教师责任、安全规则或专业判断。
+- [ ] 不把作者针对美国学校的建议直接当作各国通用政策处方。

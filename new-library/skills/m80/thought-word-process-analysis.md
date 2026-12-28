@@ -5,6 +5,7 @@ source_chapter: Chapter 7
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 思维—词语动态过程分析
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第7章原文支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 思想到词语及词语到思想的双向转化均被考虑。
+- [ ] 心理主项与语法主谓不被简单等同。
+- [ ] 不把内部言语视为外部言语的简单缩短。

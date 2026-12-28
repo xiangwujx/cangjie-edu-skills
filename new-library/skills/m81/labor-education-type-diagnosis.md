@@ -5,6 +5,7 @@ source_chapters: X
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [original_explicit, operationalization]
 ---
 
 # 劳动教育类型辨析
@@ -45,3 +46,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 整体课程结构交给课程设计Skill；疲劳与工作负荷交给“练习与疲劳调节”。
+
+### quality_checks
+- [ ] 区分劳动作为学习对象、教学手段和教育组织基础。
+- [ ] 评价指标与劳动在课程中的功能对应。
+- [ ] 安全、负荷和真实教育价值得到检查。

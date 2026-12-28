@@ -5,6 +5,7 @@ source_chapter: Chapter 1, with editorial foreword cross-reference
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 情感—智力动态关系分析
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第1章作者正文提供依据；编者序仅作辅助对照；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 动机、情感、思维和行动的关系均有具体证据或观察线索。
+- [ ] 不把思想还原为情绪，也不把情绪当作理性噪音。
+- [ ] 编者序措辞与作者正文严格区分。

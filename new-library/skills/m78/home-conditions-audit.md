@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 
 # 家庭经验与制度条件审查
@@ -48,3 +49,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 产出与停止条件
 产出：四个本库审查维度的证据表、关系/服务断点、资源责任矩阵和改进优先级。若没有服务对象证据或制度材料，只能给出待查清单，不得给制度打分；若审查对象不具备家庭类比条件，应停止类比并改用适当的制度评估框架。
+
+### quality_checks
+- [ ] 安全、连续、回应、归属四维明确标记为本库审查维度。
+- [ ] 同时检查资源、权利、责任和照护劳动分配。
+- [ ] 不以归属感替代住房、收入和基本服务。

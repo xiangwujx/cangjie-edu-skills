@@ -5,6 +5,7 @@ source_chapter: Chapter 12, Evaluation, pp. 179-180
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 关怀课程与项目评价
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第12章评价部分连续正文已读；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 学生自评、同伴评价、教师判断和社区反馈的来源与专业性清楚。
+- [ ] 评价聚焦学习与实践证据，不把善良、顺从或对教师的关心当人格分数。
+- [ ] 社区评价不被当作唯一正确答案，隐私和利益冲突已审查。

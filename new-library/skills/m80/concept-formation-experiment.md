@@ -5,6 +5,7 @@ source_chapter: Chapter 5
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 概念形成的实验研究设计
@@ -48,3 +49,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第5章原文支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 实验同时包含材料与人工符号，能观察形成过程而非只测最终定义。
+- [ ] 任务设计、反馈和分类轨迹可复核。
+- [ ] 人工词实验不被泛化为所有教学都应使用生造词。

@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 
 # 关怀关系审查
@@ -47,3 +48,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 产出与停止条件
 产出：互动事实记录、双方目标差异、回应证据、关系判断及证据缺口。若对方无法安全表达、回应被强制，或材料不足以区分接受与顺从，停止作出“关系已完成”的结论，先补充独立信息或保护性安排。
+
+### quality_checks
+- [ ] 区分行动者善意、照料行为与关系是否真实成立。
+- [ ] 对方的沉默、顺从或依赖不自动视为接受。
+- [ ] 记录拒绝和不回应时不替对方解释，也不强迫其表达。

@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [textual_synthesis, operationalization]
 ---
 # R — Role
 从学习内容、激励/动机和互动三个相互关联的维度，检查学习过程的整体条件与可能缺口。
@@ -42,3 +43,8 @@ Illeris使用content、incentive、interaction三个维度。incentive不能简�
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 三个维度是Illeris理论框架。具体检查项和输出模板属于本库操作化，须与原著措辞和上下文保持区分。
+
+### quality_checks
+- [ ] 内容、激励和互动三个维度分别有任务证据。
+- [ ] 检查三个维度的相互作用，不用单一总分替代诊断。
+- [ ] 不把三维诊断误作固定量表或将学习者永久类型化。

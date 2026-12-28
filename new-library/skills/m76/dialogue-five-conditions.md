@@ -5,6 +5,7 @@ skill_type: facilitation
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 检查教育对话是否具备相互尊重、共同探究、表达权和反思行动等必要条件，避免把对话退化为单向说服或形式化发言。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 弗莱雷强调对话的概念需以葡萄牙语原文核验。“五条件”是本库对旧解析候选的整理，非已确认原著清单。
+
+### quality_checks
+- [ ] 五条件明确标记为本库归纳，不称为作者原著固定模型。
+- [ ] 对话双方有真实表达、追问和修正空间。
+- [ ] 不把形式上的平等发言等同权力关系已平等。

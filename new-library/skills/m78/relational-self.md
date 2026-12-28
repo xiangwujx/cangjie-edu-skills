@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 
 # 关系性自我分析
@@ -47,3 +48,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 产出与停止条件
 产出：主体假设、关系情境图、支持/控制/伤害关系区分、权利风险清单和有限解释。若证据不足以建立发展因果链，只描述关联，不推断因果；若关系存在持续伤害，优先处理安全和退出条件，不以关系性理论要求维持关系。
+
+### quality_checks
+- [ ] 关系性解释不取消个体自主、拒绝、退出和权利。
+- [ ] 区分支持性、控制性和伤害性关系。
+- [ ] 不用于临床诊断或对受伤害者提出留在关系中的要求。

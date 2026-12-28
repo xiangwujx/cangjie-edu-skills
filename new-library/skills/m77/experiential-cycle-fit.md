@@ -5,6 +5,7 @@ skill_type: learning-design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [operationalization]
 ---
 # R — Role
 判断某项学习任务是否适合借助经验、反思、概念化和实验等环节组织，并设计与目标相称的学习活动。
@@ -42,3 +43,8 @@ Kolb经验学习圈的理论来源是David Kolb。Illeris在书中讨论相关�
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 Kolb模型归David Kolb。Illeris的讨论、评价和整合范围须以具体版本正文核验。本Skill的活动设计步骤属于本库操作化。
+
+### quality_checks
+- [ ] Kolb经验学习圈明确归属Kolb，不归为Illeris原创。
+- [ ] 检查任务是否真实经历、反思、概念化和尝试，不强制四阶段机械循环。
+- [ ] 不将学习偏好或固定学习风格当作诊断结果。

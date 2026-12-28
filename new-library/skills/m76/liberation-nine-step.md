@@ -5,6 +5,7 @@ skill_type: orchestration
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 将现实调查、对话、批判反思、课程主题生成和实践行动等专项工作组织成可迭代的教育实践计划。
@@ -41,3 +42,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 “解放教育九步闭环”是旧解析者综合模型，非已确认弗莱雷原著方法。此文件明确归为本库协调工具。
+
+### quality_checks
+- [ ] 九步明确标记为本库跨工具协调器，不归为作者原著固定步骤。
+- [ ] 各专项工具只输出本职判断，协调器不复制其执行程序。
+- [ ] 计划包含责任人、行动证据、复核点和退出条件。

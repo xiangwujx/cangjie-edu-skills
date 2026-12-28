@@ -5,6 +5,7 @@ skill_type: orchestration
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [operationalization]
 ---
 # R — Role
 在需要整体设计或改造课程时，协调目标、学习过程、内容/激励/互动条件、学习空间、障碍和结果证据等专项审查。
@@ -44,3 +45,8 @@ source_coverage: bibliographic_and_partial_text
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 本框架综合Illeris书中多个主题并结合本库工作流程，属于分析者迁移模型。旧版“九步闭环”及其统计案例没有取得原著连续正文核验。
+
+### quality_checks
+- [ ] 明确本文件是综合协调器，不复制各专项Skill的执行步骤。
+- [ ] 先识别任务需要，再调用相应诊断，不强制所有维度全部使用。
+- [ ] 最终方案包含证据、责任、复核与停止条件。

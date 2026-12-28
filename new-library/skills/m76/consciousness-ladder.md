@@ -5,6 +5,7 @@ skill_type: reflection
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 帮助学习者和教育者审视自己如何理解现实、识别结构性原因、检验常识解释，并形成更有根据的批判性判断。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 “意识化”须按葡萄牙语原文及具体历史语境核验。所谓“意识阶梯”是旧解析者命名，不作为弗莱雷原著固定阶段模型。
+
+### quality_checks
+- [ ] 不把批判意识转化为未经原著支持的固定阶段或分数。
+- [ ] 分析对象是学习者对现实关系的解释变化，并记录反例。
+- [ ] 不以政治立场一致性替代批判思考证据。

@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 
 # 从家庭经验转换社会政策论证起点
@@ -47,3 +48,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 产出与停止条件
 产出：原论证前提、新问题框架、可迁移条件、不可迁移部分及外推风险。若家庭经验与政策对象在权力、规模、责任或资源条件上差异过大，停止类比，不得据此直接提出政策结论。
+
+### quality_checks
+- [ ] 从家庭经验外推公共政策时逐项检验类比条件。
+- [ ] 家庭与国家不被视为同构，私人情感不直接移植为公共义务。
+- [ ] 经验事实、规范理想和制度约束分开记录。

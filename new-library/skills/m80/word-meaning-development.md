@@ -5,6 +5,7 @@ source_chapters: Chapters 1 and 7
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 词义发展分析
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第1、7章原文支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 词义分析同时覆盖指称、概括结构和使用功能。
+- [ ] 词义变化不被简化为词典释义更新或词语范围扩大。
+- [ ] 俄文原词与中文译词的差异得到标注。

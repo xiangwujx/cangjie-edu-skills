@@ -5,6 +5,7 @@ skill_type: systems-analysis
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 识别教育和社会实践中的权力不对称、排斥、沉默制造和主体性受限，分析这些关系如何被制度和日常实践再生产。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 本工具借鉴弗莱雷的压迫/解放分析，但图示、检查步骤和跨场景应用均为本库操作化，不能当作作者原文的固定“指南针”。
+
+### quality_checks
+- [ ] 权力机制落实到制度、资源、话语或行动限制等具体证据。
+- [ ] 区分结构性压迫与个体冲突，不本质化参与者身份。
+- [ ] 不将分析者提出的分类直接归为弗莱雷原文分类。

@@ -5,6 +5,7 @@ source_chapter: Chapter 5
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 概念发展结构诊断
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第5章原文支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 复合思维的不同类型与潜在/真正概念不被压成简单线性四阶段。
+- [ ] 年龄不作为唯一阶段判据，跨情境证据已纳入。
+- [ ] 不以背诵定义或单次分类结果直接认定真正概念。

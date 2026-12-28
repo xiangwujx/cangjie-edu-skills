@@ -5,6 +5,7 @@ source_chapters: XVI–XVII
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [original_explicit, operationalization]
 ---
 
 # 特定能力与个别教育目标
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 观察与测量方法交给“儿童研究方法选择”；环境支持交给“社会环境组织”。
+
+### quality_checks
+- [ ] 能力判断落实到具体领域和任务，不以单次测验作总体标签。
+- [ ] 当前技能、学习速度、兴趣和环境支持分开记录。
+- [ ] 不采用时代性遗传、种族或缺陷分类。

@@ -5,6 +5,7 @@ source_chapters: VII
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 注意定向组织
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 情绪与行为协调交给“情绪行为协调”；知识理解障碍交给相应学科教学与概念诊断工具。
+
+### quality_checks
+- [ ] 目标线索突出与无关刺激抑制两方面均被检查。
+- [ ] 安静、注视或服从不直接等同有效注意。
+- [ ] 注意支持与知识理解障碍能够区分。

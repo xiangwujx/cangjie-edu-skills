@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: publisher_summary_and_toc
+claim_status: [operationalization]
 ---
 
 # 面向关怀与生活的教育课程审查
@@ -48,3 +49,8 @@ source_coverage: publisher_summary_and_toc
 
 ## 验收
 内部逻辑可用；作者教育主张由出版社简介和目录支持，正文核验未完成。
+
+### quality_checks
+- [ ] 家庭、职业和公民生活三类准备均得到检查。
+- [ ] 关怀教育不侵入私人生活，不强化单一家庭形态或性别分工。
+- [ ] 关怀课程不挤压学科知识、职业能力和公民权利教育。

@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [textual_synthesis, operationalization]
 ---
 # R — Role
 审查学习未发生、受阻或难以持续时，哪些个体条件、学习经历、环境要求和社会关系可能构成障碍。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_text
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 依据Illeris关于学习障碍、学习者前提和学习情境的讨论进行本库操作化。旧版“三类障碍”需逐段对照原著后才能认定为作者正式分类。
+
+### quality_checks
+- [ ] 区分个体、关系、制度和情境层面的学习障碍。
+- [ ] 学习抵抗不自动解释为动机不足或学习者缺陷。
+- [ ] 没有来源依据的比例、成功率和因果数字不进入结论。

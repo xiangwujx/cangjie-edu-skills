@@ -5,6 +5,7 @@ skill_type: inquiry-design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 与学习者共同研究其现实生活中的重要问题，从经验、语言和社会情境中识别生成主题，并据此组织问题化学习。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 主题调查是弗莱雷核心方法之一，但本文件步骤为本库操作化。葡萄牙语术语、原文步骤和案例仍待原著逐段核验。
+
+### quality_checks
+- [ ] 主题来自学习者真实生活问题和共同调查，不由教师单向灌输。
+- [ ] 主题形成过程保留参与者声音、权力关系和证据核查。
+- [ ] 主题调查与最终课程组织分开，不将本库步骤归为原著固定流程。

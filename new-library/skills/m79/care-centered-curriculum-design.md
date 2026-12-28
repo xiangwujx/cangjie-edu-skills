@@ -5,6 +5,7 @@ source_chapters: Chapter 5, pp. 63-73; Chapter 12, pp. 173-180
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 关怀主题课程设计
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第5、12章连续正文已读；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 课程保留学科知识并将关怀主题与学科结构连接。
+- [ ] 多种课程路径获得同等尊重，不把“各半时间”设为硬性比例。
+- [ ] 学生参与规划，同时保留教师的知识与指导责任。

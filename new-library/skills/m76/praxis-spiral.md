@@ -5,6 +5,7 @@ skill_type: iteration
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 把现实理解、行动、反思和再行动连接起来，检验理论解释是否经得起实践，也检验行动是否改变了问题条件。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 实践概念的原文措辞和哲学含义须以葡萄牙语文本核验。本循环步骤属于本库操作化，不冒充作者固定流程。
+
+### quality_checks
+- [ ] 反思与行动相互修正，不能只做事后感想。
+- [ ] 行动结果有可观察证据，并允许推翻原有解释。
+- [ ] 不预设每轮行动必然产生线性进步。

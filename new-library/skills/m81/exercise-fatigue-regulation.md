@@ -5,6 +5,7 @@ source_chapters: XIV
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 练习与疲劳调节
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 知识关系与记忆提取交给“记忆巩固与经验联结”；情绪和注意变化分别交给对应Skill。
+
+### quality_checks
+- [ ] 练习目标和质量指标明确，不以次数代替熟练度。
+- [ ] 疲劳依据实际表现变化和恢复情况判断，不套用统一时长。
+- [ ] 健康风险出现时停止训练并转介适当支持。

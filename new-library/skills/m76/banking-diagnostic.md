@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 # R — Role
 检查教学关系是否把学习者置于被动接受位置，知识是否被当作由教师单向存入、由学生机械复现的对象。
@@ -40,3 +41,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 来源边界
 “银行式教育”是弗莱雷的重要概念，但本文件的观察指标和操作步骤属于本库操作化，葡萄牙语原文细节待核验。
+
+### quality_checks
+- [ ] 区分知识内容、教师权威和学生能动性，不把所有讲授都归为银行式教育。
+- [ ] 诊断依据是具体课堂互动和知识处理方式，而非教师身份标签。
+- [ ] 改进建议保留知识严谨性及必要的教师指导。

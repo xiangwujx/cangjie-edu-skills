@@ -5,6 +5,7 @@ skill_type: learning-design
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [operationalization]
 ---
 # R — Role
 识别学习任务中难以完全通过语言规则传递的知觉、动作、判断和情境性能力，并设计观察、模仿、练习和反馈条件。
@@ -41,3 +42,8 @@ source_coverage: bibliographic_and_partial_text
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 Illeris对默会知识的讨论与Polanyi理论来源须区分。本Skill步骤属于本库应用，不是Illeris命名的固定方法。
+
+### quality_checks
+- [ ] Polanyi默会知识及相关具身理论明确标注其独立来源。
+- [ ] 示范、模仿、情境练习和反馈均对应具体技能。
+- [ ] 不把默会知识等同于永远无法表达或无需反思。

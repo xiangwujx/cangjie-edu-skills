@@ -5,6 +5,7 @@ source_chapter: Full lecture transcript
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 游戏的心理发展功能分析
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 1933年讲座/1966年俄文刊本支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 游戏分析包含动机、想象情境、规则和行动之间的关系。
+- [ ] 不把所有游戏活动自动判定为同等发展价值。
+- [ ] 1933讲座与1966刊本的版本关系明确。

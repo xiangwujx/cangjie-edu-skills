@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: publisher_summary_only_for_core_claim
+claim_status: [operationalization]
 ---
 
 # 纠正措施的伤害比例审查
@@ -47,3 +48,8 @@ source_coverage: publisher_summary_only_for_core_claim
 
 ## 验收
 内部逻辑可用；作者论证仅由出版社简介支持，正文核验未完成。
+
+### quality_checks
+- [ ] 明确目标行为、干预措施、直接/长期伤害和替代方案。
+- [ ] 因果证据不足时停止作出确定比例结论。
+- [ ] 即时风险处置遵循法律、必要性和最少限制原则。

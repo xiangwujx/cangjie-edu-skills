@@ -5,6 +5,7 @@ source_chapters: Chapters 2 and 7
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 自我中心言语的功能与发展诊断
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第2、7章原文支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分社会言语、自我中心言语与内部言语的证据线索。
+- [ ] 任务难度与自我言语变化不被直接解释为因果。
+- [ ] 不使用“私语保护律”等非原著口号，也不禁止必要成人介入。

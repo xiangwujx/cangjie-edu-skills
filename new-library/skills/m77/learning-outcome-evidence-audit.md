@@ -5,6 +5,7 @@ skill_type: evaluation
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [operationalization]
 ---
 # R — Role
 审查教学或学习活动之后，是否出现了与目标相符的学习结果，并辨析未达成、遗忘、未迁移和证据不足等不同情况。
@@ -42,3 +43,8 @@ source_coverage: bibliographic_and_partial_text
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 本工具以Illeris对学习与非学习的讨论为理论参照。旧版“非学习侦探镜”和延迟追踪流程属于本库操作化，需原著逐段核验其概念映射。
+
+### quality_checks
+- [ ] 区分学习结果、未学习、未表现和未获得学习机会。
+- [ ] 每项结果主张对应可观察证据及替代解释。
+- [ ] 不使用未经核验的失败率、学习增益或因果数字。

@@ -5,6 +5,7 @@ source_chapters: Puzzlement (ch.1); Anxiety (ch.7); Dialogues (ch.9)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 儿童哲学困惑识别
@@ -49,3 +50,8 @@ source_coverage: bibliographic_and_partial_preview
 
 ## 验收
 1980年原著目录、Google Books预览及pp.83–85引述支持核心判断；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分真实哲学困惑、信息不足和任务理解困难。
+- [ ] 不强迫儿童提出哲学问题，也不把成人解释当作唯一答案。
+- [ ] 困惑识别结合儿童自己的语言和追问证据。

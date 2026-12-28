@@ -5,6 +5,7 @@ source_chapter: Methodological and experimental discussion of signs
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 符号中介与自我行为调节
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 1931年俄文来源直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分符号、工具、刺激材料和一般对象。
+- [ ] 分析符号如何改变行为组织，而非只记录符号是否出现。
+- [ ] 不将后期文化历史理论的所有概念无标记倒灌到早期文本。

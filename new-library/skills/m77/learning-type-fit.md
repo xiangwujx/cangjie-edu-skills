@@ -5,6 +5,7 @@ skill_type: diagnostic
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
+claim_status: [textual_synthesis, operationalization]
 ---
 # R — Role
 帮助设计者辨析目标学习更接近累积、同化、顺应还是转换，并据此选择适当的支持条件和评价证据。
@@ -41,3 +42,8 @@ source_coverage: bibliographic_and_partial_text
 ## 来源边界
 本书原著语言为丹麦语，优先核验对象为《Læring》2006年第二修订版；2007年英语版为Margaret Malone译本，2017年英语第二版预览仅作局部辅助证据。当前新稿不得将英语第二版局部内容误称为已核验的丹麦语原文。
 四种学习类型属于Illeris的理论框架，但其定义、关系及原文限定条件仍需对2007年第一版逐段核验。
+
+### quality_checks
+- [ ] 区分累积、同化、顺应和转换学习，不将其当作固定人格类型。
+- [ ] 学习类型判断依据任务、既有结构和变化证据。
+- [ ] 不把四类学习简化为单一线性等级或固定教学配方。

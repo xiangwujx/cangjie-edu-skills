@@ -5,6 +5,7 @@ source_chapter: In Умственное развитие детей в проц�
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 书面语言前史与符号发展分析
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 1935年俄文来源直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 手势、涂画、游戏、图画表达和书写之间的关系依据具体文本证据分析。
+- [ ] 不将历史发生路径写成所有儿童必须经历的固定阶段表。
+- [ ] 1928—29手稿与1935年刊本的来源层次明确。

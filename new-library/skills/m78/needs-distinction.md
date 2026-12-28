@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 
 # 表达需要与推断需要辨析
@@ -47,3 +48,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 产出与停止条件
 产出：表达需要与推断需要清单、判断依据、风险/能力说明、协商方案和复核条件。若当事人无法表达且存在紧急风险，先按适用法律和专业规范采取必要保护措施，同时记录理由并设定尽快复核时间；不得把临时保护推定为永久代决。
+
+### quality_checks
+- [ ] 当事人表达需要与专业人员推断需要分开记录。
+- [ ] 推断依据、权力差异、风险和不确定性均有标注。
+- [ ] 保留当事人参与、拒绝和复核权利。

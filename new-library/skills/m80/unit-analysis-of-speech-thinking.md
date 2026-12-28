@@ -5,6 +5,7 @@ source_chapters: 1 and 7
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 思维与言语的单位分析法
@@ -48,3 +49,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 第1、7章原文支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 候选单位保留整体现象的关键性质，而非仅是组成元素。
+- [ ] 词义作为单位只用于言语思维研究，不泛化到所有心理现象。
+- [ ] 分析步骤明确标记为本库操作化。

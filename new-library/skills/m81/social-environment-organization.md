@@ -5,6 +5,7 @@ source_chapters: IV and XI
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [original_explicit, operationalization]
 ---
 
 # 社会环境组织与学习者主动性
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 具体行为条件分析交给“行为反应条件分析”；个体差异和目标调整交给“特定能力与个别教育目标”。
+
+### quality_checks
+- [ ] 学习者实际活动与教师讲授内容分别界定。
+- [ ] 环境要素包括任务、规则、关系、资源和反馈。
+- [ ] 保留学习者主动性，不将环境组织误作单向控制或后期ZPD。

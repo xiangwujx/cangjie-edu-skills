@@ -4,6 +4,7 @@ source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+claim_status: [operationalization]
 ---
 
 # 家、处所与归属分析
@@ -47,3 +48,8 @@ source_coverage: bibliographic_and_partial_toc
 
 ## 产出与停止条件
 产出：物质住房条件表、处所经验描述、关系归属图和双层诊断。若缺乏当事人经验材料，不推断其归属感；若基本住房安全缺失，先处理住房与安全，不以关系性建议替代物质保障。
+
+### quality_checks
+- [ ] 物质住房条件与处所/归属经验分别审查。
+- [ ] 不把住房问题浪漫化为纯关系问题。
+- [ ] 不假设传统家庭是所有人的唯一归属中心。

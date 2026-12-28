@@ -5,6 +5,7 @@ source_chapters: Anxiety (ch.7); Dialogues (ch.9)
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 与儿童共同进行哲学探究
@@ -49,3 +50,8 @@ source_coverage: bibliographic_and_partial_preview
 
 ## 验收
 1980年原著pp.83–85引述支持核心姿态；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 儿童参与问题提出、理由交换和观点修正，不只是回答成人问题。
+- [ ] 探究对象保持哲学问题性质，事实问题与概念问题区分。
+- [ ] 不把本库对话流程冒充Matthews原著固定程序。

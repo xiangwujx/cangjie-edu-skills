@@ -5,6 +5,7 @@ source_chapters: VIII
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 记忆巩固与经验联结
@@ -45,3 +46,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 练习负荷与疲劳调节交给“练习与疲劳调节”；注意分配交给“注意定向组织”。
+
+### quality_checks
+- [ ] 区分重复练习、经验联结和延迟提取，不把三者混为一谈。
+- [ ] 新知识与已有经验的关系明确，迁移证据独立检查。
+- [ ] 不将现代间隔练习或检索练习理论冒充1926年作者原话。

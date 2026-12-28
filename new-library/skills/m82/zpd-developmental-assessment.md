@@ -5,6 +5,7 @@ source_chapter: “Проблема обучения и умственного �
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 最近发展区动态评估
@@ -50,3 +51,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 1935年俄文来源直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 独立完成表现与协助下表现分别记录。
+- [ ] 协助类型、学习者反应和后续迁移证据均被检查。
+- [ ] ZPD不被简化为单一分数或一般脚手架口号。

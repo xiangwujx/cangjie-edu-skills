@@ -5,6 +5,7 @@ source_chapters: XVIII
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [original_explicit, operationalization]
 ---
 
 # 儿童研究方法选择
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 证据强度与推断边界交给全库证据链工具；个别目标设计交给“特定能力与个别教育目标”。
+
+### quality_checks
+- [ ] 观察、实验和自然实验的选择理由与问题性质对应。
+- [ ] 事实记录、分类归纳和因果解释分层。
+- [ ] 方法的人工性、观察遗漏和研究者影响均有边界说明。

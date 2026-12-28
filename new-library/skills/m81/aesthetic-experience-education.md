@@ -5,6 +5,7 @@ source_chapters: XIII
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 审美经验教育
@@ -45,3 +46,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 情绪调节交给“情绪行为协调”；课程目标与评价对齐交给课程设计工具。
+
+### quality_checks
+- [ ] 先分析作品的艺术结构与学习者经验，再讨论外部知识或伦理意义。
+- [ ] 不把艺术作品仅作为道德说教或学科插图。
+- [ ] 允许有作品依据的多种解释，不预设唯一教训。

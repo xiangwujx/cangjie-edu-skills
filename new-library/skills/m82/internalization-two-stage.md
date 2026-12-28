@@ -5,6 +5,7 @@ source_chapter: General genetic law of cultural development
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 高级心理机能的社会—个体发生分析
@@ -48,3 +49,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 1931年俄文来源直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 社会互动与个体独立功能之间有可追踪的发生证据。
+- [ ] 内化不被简化为外部行为直接搬入内部。
+- [ ] 区分作者理论与本库观察/记录步骤。

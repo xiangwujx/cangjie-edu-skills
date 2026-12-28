@@ -5,6 +5,7 @@ source_chapters: XI
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [original_explicit, operationalization]
 ---
 
 # 年龄与社会适应情境分析
@@ -45,3 +46,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 课堂环境改造交给“社会环境组织”；具体个体目标交给“特定能力与个别教育目标”。
+
+### quality_checks
+- [ ] 适应与服从明确区分，并置于具体社会环境和年龄阶段中判断。
+- [ ] 不将作者1920年代政治立场直接转为当代社会规范。
+- [ ] 缺少情境和发展证据时不作总体适应标签。

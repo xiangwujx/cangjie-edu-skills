@@ -5,6 +5,7 @@ source_chapters: II–IV
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [original_explicit, operationalization]
 ---
 
 # 行为反应条件分析
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 环境设计交给“社会环境组织”；学习者的长期个体差异交给“特定能力与个别教育目标”。
+
+### quality_checks
+- [ ] 行为描述与评价标签分开，外部触发和内部动机均有观察依据。
+- [ ] 刺激、反应、经验、抑制条件及替代解释分层记录。
+- [ ] 不把1926年反射学解释当作现代行为科学定论或环境决定论。

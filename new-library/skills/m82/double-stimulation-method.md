@@ -5,6 +5,7 @@ source_chapter: Methodological and experimental discussion of auxiliary stimuli
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+claim_status: [original_explicit, operationalization]
 ---
 
 # 双重刺激实验方法
@@ -49,3 +50,8 @@ source_coverage: partial_chapters_text
 
 ## 验收
 1931年俄文来源直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分目标刺激与辅助刺激，任务结构允许观察辅助符号的实际使用。
+- [ ] 记录使用轨迹和策略变化，不只记录最终成功/失败。
+- [ ] 实验操作不被误写成普遍教学法配方。

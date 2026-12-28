@@ -5,6 +5,7 @@ source_chapters: VI
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 情绪行为协调
@@ -46,3 +47,8 @@ source_coverage: 1926_text_reprinted_in_1991_edition_partial_chapter_review
 
 ## 职责交接
 课堂整体环境交给“社会环境组织”；注意资源分配交给“注意定向组织”。
+
+### quality_checks
+- [ ] 区分情绪感受、表达、行动冲动和实际行为。
+- [ ] 活动规则和目标为情绪协调提供真实练习，不以压抑代替调节。
+- [ ] 出现临床风险或严重痛苦时停止普通教学操作。
