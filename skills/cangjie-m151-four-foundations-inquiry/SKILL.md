@@ -6,7 +6,7 @@ source_book: 《课程：基础、原理和问题》 Allan C. Ornstein, Francis 
 source_edition: *Curriculum: Foundations, Principles, and Issues*, 7th ed., Pearson, 2016/2017; Chinese edition: 《课程：基础、原理和问题》（第五版），江苏教育出版社，2013，王爱松译; edition-to-edition textual correspondence not independently checked
 source_chapter: 第二至五章「四类基础」（哲学/历史/心理/社会）；第三节 M1「四基础」模型与操作化；表2-1 论2—论5；表3-2 课程标准审读
 tags: [four-foundations, inquiry, blind-spots, whose-knowledge, audit]
-related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment]
+related_skills: [cangjie-m151-definition-spectrum, cangjie-m151-design-six-elements, cangjie-m151-assessment-alignment, cangjie-m69-institution-spectrum-lens, cangjie-m75-integration-principle, cangjie-m133-five-step-legitimacy-loop, cangjie-m134-reform-root-audit]
 ---
 
 # 四基础追问：用四维理由照亮方案盲区
