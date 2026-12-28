@@ -255,3 +255,13 @@ M88与M148均有 `falsifiability-audit` 同名 Skill，但对象不同：M88侧�
 变体用例文件：
 
 `audits/relation-network/TRIGGER-OVERLAP-VARIANT-TESTS-2026-12-28.md`
+
+### 6.4 跨Skill组合调用顺序测试
+
+另编制10组明确包含两个阶段的组合任务，逐项检查是否按“诊断→设计”“分类→条件配置”“任务设计→证据评价”“促进→验收”等顺序调用，并设置不应额外启动的条件Skill。人工桌面判读结果为10/10组通过。
+
+用例文件：
+
+`audits/relation-network/CROSS-SKILL-SEQUENCE-TESTS-2026-12-28.md`
+
+该测试仍未调用真实路由器，不能据此宣称运行时调用顺序已通过。
