@@ -3,6 +3,7 @@ name: cangjie-m124-framework-transplant-audit
 description: |
   当你把一个外来理论框架（如西方的三分法、模型、分类）移植到本地语境，想审计它哪些地方严丝合缝、哪些地方机械失真时使用。语言信号：「这套理论适合我们吗」「照搬会不会水土不服」「框架很整齐但不对劲」「本土化怎么改」。适用于跨文化理论移植、框架本地化、借鉴他人模型、学术概念旅行分析；不适用于框架本身尚未理解或只需直接套用的场景。英文触发：framework transplant / concept travel / local adaptation audit / 康德三分法中国化。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 第1节思想线·康德三分法移植；第2节总纲·概念旅行；第7节前提审计与时代边界；第8节对读三·席勒
 tags: [framework-transplant, concept-travel, localization, critique]
 related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-development-harmony-balance, cangjie-m124-five-step-purpose-design]
