@@ -3,7 +3,7 @@ name: cangjie-m67-level-ladder
 description: |
   当你需要给一项能力排出"从低到高的认知刻度"、设计教学梯度或难度序列，而不只是按年龄或章节平铺时使用。语言信号：「先教什么后教什么」「难度梯度怎么排」「这算什么水平」「能力分几层」。适用于课程梯度设计、研学路线、能力分级、评估量尺；不适用于无内在序进关系的能力清单，也不把刻度当成年龄的硬时间表。英文触发：developmental sequence / ability ladder / difficulty gradient / level progression / scaffolding sequence.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 2.2核心立论第2条；3.1层级建构模型；6.2核心概念谱系；3.3实操其四；3.2对读三
+source_chapter: 2.2核心立论第2条；3.1层级建构模型；6.2核心概念谱系；3.3实操其四；3.2对读三（解析文件内部锚点，非原著正式章节）
 tags: [developmental-sequence, levels, difficulty-gradient, curriculum-design, assessment]
 related_skills: [cangjie-m67-theory-theory-lens, cangjie-m67-five-task-scale, cangjie-m67-theory-of-mind-window]
 ---
