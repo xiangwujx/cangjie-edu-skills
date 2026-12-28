@@ -5,7 +5,7 @@ description: |
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
 source_chapter: 四.2核心概念精释◆积极倾听；一.2立论二；三 第三环立耳；六 第三步积极倾听；四.1倾听单元
 tags: [active-listening, empathy, reflection, decoding, feedback]
-related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cangjie-m112-shifting-gears]
+related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cangjie-m112-shifting-gears, cangjie-m73-listening-first-protocol, cangjie-m79-engrossment-listening, cangjie-m159-nine-step-listening-loop]
 ---
 
 # 积极倾听：把理解的证明交给对方
