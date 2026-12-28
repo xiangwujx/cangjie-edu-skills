@@ -1,0 +1,85 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 781,
+    "end": 787,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m168-intervention-revalidation-loop",
+      "related_skills": [
+        "cangjie-m168-continuous-observation-diary",
+        "cangjie-m168-developmental-sequence-mapping",
+        "cangjie-m168-theory-case-conclusion",
+        "cangjie-m168-environment-enrichment"
+      ],
+      "blob_sha": "21b37d714d7134727dca923b90e6273b9665e761"
+    },
+    {
+      "id": "cangjie-m168-modeling-imitation-audit",
+      "related_skills": [
+        "cangjie-m168-environment-enrichment",
+        "cangjie-m168-continuous-observation-diary",
+        "cangjie-m168-intervention-revalidation-loop"
+      ],
+      "blob_sha": "05db37f34228925d80bbae47965d2f37ffccea6b"
+    },
+    {
+      "id": "cangjie-m168-theory-case-conclusion",
+      "related_skills": [
+        "cangjie-m168-continuous-observation-diary",
+        "cangjie-m168-developmental-sequence-mapping",
+        "cangjie-m168-intervention-revalidation-loop",
+        "cangjie-m168-environment-enrichment",
+        "cangjie-m186-inquiry-improvement-loop"
+      ],
+      "blob_sha": "f760b912e5ccd270c96a53964128d8351d9d7626"
+    },
+    {
+      "id": "cangjie-m169-good-life-standard",
+      "related_skills": [
+        "cangjie-m169-life-audit",
+        "cangjie-m169-little-teacher",
+        "cangjie-m169-proposition-inversion"
+      ],
+      "blob_sha": "5c0a72aa25e72a356f775c618a28f2dfc3d9fe91"
+    },
+    {
+      "id": "cangjie-m169-learning-by-doing",
+      "related_skills": [
+        "cangjie-m169-society-as-school",
+        "cangjie-m169-life-audit",
+        "cangjie-m169-little-teacher"
+      ],
+      "blob_sha": "6bd5b5e0fec16a867c9b8f85f4c6ca9689541ca3"
+    },
+    {
+      "id": "cangjie-m169-life-audit",
+      "related_skills": [
+        "cangjie-m169-good-life-standard",
+        "cangjie-m169-learning-by-doing",
+        "cangjie-m169-lifelong-education"
+      ],
+      "blob_sha": "811fefb0c8576d6d2dbb503f5a7d3fad2a912ca1"
+    },
+    {
+      "id": "cangjie-m169-lifelong-education",
+      "related_skills": [
+        "cangjie-m169-life-audit",
+        "cangjie-m169-learning-by-doing",
+        "cangjie-m169-good-life-standard"
+      ],
+      "blob_sha": "d5170e9453bb23c5ca2fd7f37d77d6c1063f2c15"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
