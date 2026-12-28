@@ -2,8 +2,9 @@
 name: cangjie-m181-task-separation-home
 description: |
   当你为孩子的作业、成绩、情绪或选择过度负责，把他的表现当成自己的面子与自尊，想撤出"替他活"却不知如何保留陪伴时使用。语言信号：「我比他还着急」「他考不好都是我的错」「我不管他就完了」「我到底该管到哪」。适用于作业拖拉、成绩焦虑、亲子边界重建与婚姻冲突降维；不适用于安全健康法律底线或低龄儿童需要脚手架的场合。英文触发：separation of tasks / whose problem is it / stop living for your child / let them own the consequence.
-source_book: 《父母：挑战》 鲁道夫·德雷克斯
-source_chapter: 4.2全书核心概念精释「课题分离的家庭版」；6.解决问题逻辑·第五步·课题分离及第七步·界限重建；8.3学术争议「课题分离的误用风险」；9.1课题分离仪；9.2从书本到方法论的迁移路径·婚姻场景；10.2研究选题「课题分离的剂量」
+source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
+source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_chapter: Part III “The Efficient Methods”中关于责任、独立性、后果与亲子合作的讨论；与Adlerian task separation存在理论关联。家庭版课题分离仪是本Skill迁移。
 tags: [task-separation, boundaries, autonomy, ownership, parenting]
 related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-parental-alliance, cangjie-m181-courage-model]
 ---
@@ -34,13 +35,13 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control
 - **问题**：父母全程陪坐、每题催促，孩子越来越依赖，双方都累。
 - **方法论的使用**：第五步·课题分离——"作业是他的课题，我的课题是提供环境与信任。"
 - **结论**：陪坐与催促是在替孩子承担本属于他的后果。
-- **结果**：移交主权后配合第七步界限重建（"七点前你自行安排；需要帮助可以叫我；超时则按老师的要求处理，我们支持你承担结果"），四周后孩子拖拉减半、父母焦虑减半。
+- **结果**：该安排是家庭试行方案；是否改善学习自主性与焦虑须通过持续记录验证。
 
 ### 案例 2：婚姻场景的降维应用（9.2 迁移路径）
 - **问题**：婚姻冲突中双方为"谁该改变"僵持。
 - **方法论的使用**：用归因换边器看清自己那份方式，再用课题分离仪把对方的课题还回去、把自己的课题领回来。
 - **结论**：多数婚姻冲突经此两器即可降维。
-- **结果**：冲突从"改造对方"转为"各领课题"，焦虑减半（本书对迁移效果的表述）。
+- **结果**：将责任边界用于伴侣冲突属于本Skill的跨情境迁移；“焦虑减半”无可核验数据，不作结果陈述。
 
 ---
 
@@ -123,6 +124,13 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2课题分离精释与边界、6第五步/第七步、8.3误用风险、9.1课题分离仪、9.2婚姻场景、10.2剂量选题多处佐证）／V2 ✓（可外推到婚姻、职场等替他人承担后果的场景，9.2已点明）／V3 ✓（"把成绩单从自尊表上撕下来""分离不是放任"为反直觉判断）
-- **来源文件**：鲁道夫·德雷克斯《父母：挑战》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1948年初版、1958年修订版、作者署名、三部分结构及2023年中文译本书目信息核对通过；七项Skill的操作模型与临床案例仅部分核对。已核对Indiana University图书馆、CiNii Books、Google Books与Library of Congress档案中1948/1958版书目信息，并核对2023年中文译本版权信息。V2 未独立测试（父母自查与家庭互动流程为纸面迁移，非家庭实测）；V3 未系统检验（父母归因、恐惧—控制链、婚姻同盟及课题分离的跨文化适配未完成实证审查）。
+- **原著底本**：Rudolf Dreikurs, *The Challenge of Parenthood*. New York: Duell, Sloan and Pearce, 1948, xvi + 334 pp., LCCN 48005711.
+- **修订版**：*The Challenge of Parenthood*, new and revised edition, Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. 本书与Dreikurs 1964年和Vicki Soltz合著的*Children: The Challenge*（M180）是相关但不同的著作，不能把两书内容和作者署名混为一谈。
+- **中文译本**：①《父母：挑战》，程雨凡译，天地出版社，2023，ISBN 9787545574852，428页；②《父母：挑战》，玉冰译，时代文艺出版社，2023，ISBN 9787538771114。不同中文版本页数存在差异，引用页码须注明译本。
+- **1958年修订版结构**：Part I “The Situation of the Parents”（p.3起）；Part II “The Situation of the Child”（p.24起）；Part III “The Efficient Methods”（p.53起）。具体章节与页码须以1958年修订版或所用中文译本核对。
+- **理论归属规则**：父母自身态度、恐惧、补偿性期待与儿童行为互动、鼓励、家庭合作和有效教养方法来自Dreikurs原著；恐惧清单、归因换边器、投射探测器、溺爱/控制定诊表、勇气复利与家庭课题分离仪均为本Skill建构，不是作者原著正式量表。
+- **后续框架边界**：“相关、尊重、合理、预先告知”等4R检查法与Jane Nelsen后来的Positive Discipline体系相关，不得直接归入1948/1958年Dreikurs原著。Adlerian task separation是思想来源之一，不能称为Dreikurs在本书中首创。
+- **文本核验限制**：已核对版本与目录；未逐页审计1958年修订版。原解析中的临床轶事与“超过一半矫正任务消失”“四周后焦虑减半”等量化结果没有本轮可复核的原始数据，不得作为事实。行为解释必须保留假设性，不能将所有儿童问题归因于父母。
+- **书目核对来源**：Indiana University图书馆1948年初版记录；CiNii Books 1958年修订版记录；Google Books 1958年目录；Library of Congress Rudolf Dreikurs Papers；天地出版社/时代文艺出版社2023年书目。
+- **审计日期**：2026-12-28
