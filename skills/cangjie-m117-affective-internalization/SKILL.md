@@ -3,7 +3,8 @@ name: cangjie-m117-affective-internalization
 description: |
   当你的目标涉及态度、价值观、兴趣、品格，想设计"从被动接受到内化成为性格"的进阶时使用。语言信号：「怎么培养价值认同」「态度目标怎么分层」「从接受到自觉怎么做」「情感目标怎么评」。适用于价值观教育、德育目标设计、态度/兴趣类培训目标分层；不适用于纯认知技能目标或只需短期服从的场合。英文触发：affective domain / value internalization / KRWQ taxonomy / character formation / attitude objectives.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第6节核心论点6「情感五级」；第二分册《情感领域》（1964）；第2节总纲「三领域」；第4节关键核心概念·情感领域
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第6节核心论点6「情感五级」；第二分册《情感领域》（1964）；第2节总纲「三领域」；第4节关键核心概念·情感领域（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [affective-domain, values, internalization, attitude, character]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-behavioral-objective, cangjie-m117-alignment-audit, cangjie-m117-taxonomy-humility]
 ---
