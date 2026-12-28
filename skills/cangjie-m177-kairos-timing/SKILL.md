@@ -109,7 +109,7 @@ related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-anecdote-writing, c
 
 - composes-with: `cangjie-m177-pedagogical-tact`（机智落在正确时点才成立）
 - composes-with: `cangjie-m177-anecdote-writing`（以轶事保存时机现场）
-- contrasts-with: `cangjie-m177-tact-seven-questions`（时间维度 vs 六面伦理维度）
+- contrasts-with: `cangjie-m177-tact-seven-questions`（时机判断与机智七项作用复盘互补，时机不是原著七项作用中的第八项）
 - audited-by: `cangjie-m177-dialogue-circle`（时机判断是否经得起同事共读）
 
 ## 审计信息
