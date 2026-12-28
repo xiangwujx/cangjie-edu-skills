@@ -5,7 +5,7 @@ description: |
 source_book: 《高等教育哲学》 约翰·S.布鲁贝克
 source_chapter: 第三章「学术自由」（研究、教学、校外表达三场域）；第二章「学术自治」；第三节F4自由框架；第八节模型③经验检验律、模型⑤限度的勇气
 tags: [academic-freedom, autonomy, responsibility, boundary, self-governance]
-related_skills: [cangjie-m133-experience-over-logic, cangjie-m133-limited-courage, cangjie-m133-five-step-legitimacy-loop]
+related_skills: [cangjie-m133-experience-over-logic, cangjie-m133-limited-courage, cangjie-m133-five-step-legitimacy-loop, cangjie-m69-institution-spectrum-lens, cangjie-m69-radical-monopoly-test, cangjie-m75-integration-principle, cangjie-m151-four-foundations-inquiry]
 ---
 
 # 自由—责任边界：自主权止于何处
