@@ -6,7 +6,7 @@ source_book: 《剑桥学习科学手册》 R. 基思·索耶
 source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
 source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第3章 “Scaffolding”，作者Brian J. Reiser与Iris Tabak。原字段中的第三节F2、第四节、第五节、第八节和第六节均为解析文件内部锚点；不得将其表述为已核验的第3章正文结论。
 tags: [scaffolding, fading, zpd, support-design, gradual-release]
-related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-diagnosis, cangjie-m60-context-first-design, cangjie-m60-deep-learning-target]
+related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-diagnosis, cangjie-m60-context-first-design, cangjie-m60-deep-learning-target, cangjie-m61-scaffolding-fading, cangjie-m80-zpd-zone-locator, cangjie-m104-scaffolding-fading, cangjie-m138-scaffolding-fading]
 ---
 
 # 支架梯度：扶、放、收，节奏重于力度
@@ -21,7 +21,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 
 ## I — 方法论骨架 (Interpretation)
 
-索耶手册把"脚手架"定义为教学的核心机制：随学习者能力增长而逐步撤除的动态支持系统。它的理论源头是维果茨基的最近发展区——支持要落在"够一够能到"的区间。
+本Skill将脚手架作为动态教学支持机制来操作化：支持应随学习者能力与任务要求调整，并在能够独立完成时逐步撤除。其理论关联包括维果茨基的最近发展区，但“脚手架”作为专门教学术语及具体撤架程序，不能直接归为维果茨基本人提出的原著方法。由于本卡对应的2014年手册第3章正文未读取，以上具体步骤属于本库解析与操作化，不作为该章作者的逐字定义或完整原始程序。
 
 机制是"任何帮助都要预设撤除计划——扶、放、收，节奏重于力度"。第八节把它列为跨场景模型：适用于带新人、教练、写作辅导，边界是"撤除时机无公式，靠观察"。它与"一次性讲清"不同，支持是动态的、随能力变化的；也与"放任"不同，撤除有预设路径。
 
@@ -35,7 +35,7 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-dia
 - **问题**：支持若一直存在，学习者无法独立。
 - **方法论的使用**：教师提示与元认知提示随能力增长渐进撤除。
 - **结论**：脚手架是动态支持系统，撤除是其内在要求。
-- **结果**：成为第3章的标准演示——"扶上马，陪一程，再撤手"。【转述·推断·依解析文本】
+- **结果**：作为本库对脚手架动态支持原则的应用示例；第3章正文未读取，不能确认其为原著标准演示。【蒸馏者构造/待核】
 
 ### 案例 2：授权时同步写下撤除时间表（第八节·实操方法论）
 - **问题**：知识工作者带团队，授权后不知何时收手。
