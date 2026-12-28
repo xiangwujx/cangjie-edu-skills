@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m125-freedom-based-discipline, cangjie-m137-formative-discipline-and-self-regulation, cangjie-m137-government-instruction-discipline-boundaries, cangjie-m143-rule-and-consequence-design]
 ---
 
 # 学校纪律与持续警觉
