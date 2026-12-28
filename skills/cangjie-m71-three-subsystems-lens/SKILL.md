@@ -3,7 +3,7 @@ name: cangjie-m71-three-subsystems-lens
 description: |
   当你在一处推动改革（改了教室/改了流程）却总被其它层面拖回原形，或想诊断一个组织的学习生态是否健康时使用。语言信号：「改了课堂但老师没变」「改革总是反弹」「单靠一个部门推不动」「家长/客户怎么参与」。适用于学校改革、组织变革、社区教育生态设计；不适用于单点一次性任务或与外部环境无关的个人练习。英文触发：three subsystems / learning ecosystem / collegiality / community participation / system reform.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 1.2核心立论·立论二；4.2核心概念精释「学习共同体三子系统」；2.3认知贡献「三子系统健康度诊断」；九.1「三子系统生态观」；五.Q2
+source_chapter: 1.2核心立论·立论二；4.2核心概念精释「学习共同体三子系统」；2.3认知贡献「三子系统健康度诊断」；九.1「三子系统生态观」；五.Q2（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
 tags: [systems-thinking, ecosystem, collegiality, community, reform-diagnosis]
 related_skills: [cangjie-m71-three-principles-lens, cangjie-m71-gradual-reform-path, cangjie-m71-vision-leadership, cangjie-m71-exploratory-dialogue]
 ---
