@@ -1,16 +1,19 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (National Academy Press, 1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160. Official NAP record and chapter structure verified; continuous chapter text was not accessible for line-by-line inspection in this run."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "Chapter anchors are verified against the official 1999 contents; detailed procedures below are library operationalizations, not verbatim committee protocols."
   - "Do not attribute later 2000 Expanded Edition additions or the separate 1999 Bridging Research and Practice report to this original edition."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-learning-science-evidence-synthesis
 description: Integrate learning research into a bounded, evidence-aware account of how learning works.
 source_chapters:
   - "Chapter 1, Learning from Speculation to Science, pp. 1–16"
-
+---
 # 学习科学证据综合
 ## R — Role
 把关于学习的不同研究发现组织成可检验、可用于教育决策的解释框架。
