@@ -5,7 +5,7 @@ description: |
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
 source_chapter: 四.2核心概念精释◆换挡；三 第五环立界；六 第四步换挡校准；二.2理论革新
 tags: [shifting-gears, de-escalation, repair, listening, dynamic]
-related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-m112-behavior-window]
+related_skills: [cangjie-m112-i-message, cangjie-m112-active-listening, cangjie-m112-behavior-window, cangjie-m112-no-lose-method]
 ---
 
 # 换挡校准：遭遇防御就切回倾听，降温后再前行
