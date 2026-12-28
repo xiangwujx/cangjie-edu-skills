@@ -3,7 +3,7 @@ name: cangjie-m69-concept-reversal-audit
 description: |
   当你面对一个被奉为天经地义的等式（"X就是Y"），想判断它是真洞见还是制度自我证明，或想给一个制度批判找"反转常识"的锋利切口时使用。语言信号：「这不就是天经地义吗」「学校就是教育」「它凭什么垄断这个定义」「把常识倒过来看」。适用于制度批判、产品定位反思、行业默认假设审计、写评论文章；不适用于只是换个说法的文字游戏或需要正面建设方案的场合。英文触发：concept reversal / question the default / deschooling / institutional critique / take the common sense apart.
 source_book: 《去学校化社会》 伊万·伊利奇
-source_chapter: 第一章「我们为什么必须废除学校」；第四节表4-1第1步「反转定义」；第十节表10-1「四问模板」；表6-2 判断J1
+source_chapter: 第一章「我们为什么必须废除学校」；第四节表4-1第1步「反转定义」；第十节表10-1「四问模板」；表6-2 判断J1（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [concept-reversal, institutional-critique, diagnosis, first-principles, rhetoric]
 related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-institution-spectrum-lens, cangjie-m69-diagnosis-solution-gap-audit]
 ---
