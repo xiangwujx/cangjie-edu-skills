@@ -3,8 +3,8 @@ name: cangjie-m99-tyler-four-question-checkup
 description: |
   当你拿到一份课程标准、教案、培训大纲、绩效方案，想识别它暗藏的控制预设（目标垄断、线性组织、外部控制、结果测量），判断它是"脚手架"还是"工程蓝图"时使用。语言信号：「这份大纲是不是太控制」「目标是不是垄断了一切」「怎么批判一份课程文件」「识别控制预设」。适用于课程文件批判阅读、制度文本审计、方案评估；不适用于快速执行一份已认可的流程。英文触发：Tyler rationale critique / four questions target experience organization evaluation / hidden control assumptions / curriculum document audit.
 source_book: 《后现代课程观》 小威廉姆·E·多尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节分类、F编号、模型、表格、步骤、论点和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 现代范式章「四个预设：目标、线性、控制、测量；泰勒原理为原型」；第3节F1现代范式批判；第4节案例「《课程与教学基本原理》四问的结构解剖」；第5节第一步「泰勒四问体检」；第7节具名对手（克利巴德问题）（解析文件内部锚点，非原著正式章节）
+source_edition: William E. Doll Jr., *A Post-Modern Perspective on Curriculum*, Teachers College Press, New York, 1993 first edition, 215 pages, ISBN 0-8077-3225-7 (hardcover) / 0-8077-3226-5 (paperback). Source coverage limit: official bibliographic record, seven-chapter contents and secondary reviews/excerpts were checked; no continuous 1993 book text was read. The four Rs are a set of curriculum criteria/principles, not a four-step instructional procedure. Later Doll works (2002 and 2012) are separate texts and cannot be silently substituted.
+source_chapter:原著正式章节锚点：Chapter 2 “Curriculum Carryovers”讨论Tyler rationale及课程传统。Tyler四问的直接原始来源是Ralph W. Tyler 1949年*Basic Principles of Curriculum and Instruction*；Doll对其作后现代批判，不是四问的提出者。旧解析文件F3、五步流程和重构矩阵为内部锚点。
 tags: [tyler-rationale, critique, control, curriculum, paradigm, document-audit]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-self-organization-boundary, cangjie-m99-rigor-anchor]
 ---
