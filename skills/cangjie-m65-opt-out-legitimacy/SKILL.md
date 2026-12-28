@@ -3,7 +3,7 @@ name: cangjie-m65-opt-out-legitimacy
 description: |
   当你想判断一个方案、制度或合作究竟是"自愿"还是"操纵"，或要为协作设计合法性条款时使用。语言信号：「这是不是被逼的」「能不能退出」「表面自愿其实没法拒绝」「怎么设计让人真正愿意参与」。适用于制度设计、合作条款、团队规则、产品默认选项、亲密关系约定；不适用于不可退出的法律义务与紧急公共约束。英文触发：opt-out as legitimacy / freedom to exit / consent test / voluntary participation.
 source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 四.(B)5可退出性；三.环5方法论替代；七.核心观点；九.启示三；增补一·案例9国际象棋与棒球
+source_chapter: 四.(B)5可退出性；三.环5方法论替代；七.核心观点；九.启示三；增补一·案例9国际象棋与棒球（解析文件内部锚点，非原著正式章节）
 tags: [opt-out, legitimacy, consent, institutional-design, cooperation]
 related_skills: [cangjie-m65-win-win-solver, cangjie-m65-third-space-blast, cangjie-m65-voluntary-indicator]
 ---
