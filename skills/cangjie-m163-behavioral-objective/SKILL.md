@@ -2,9 +2,9 @@
 name: cangjie-m163-behavioral-objective
 description: |
   当你要把空泛的课程/培训目标改写成可观察、可评价的具体学习结果时使用。语言信号：「目标太虚」「怎么知道学会了」「目标怎么写才可执行」「一般目标和具体目标」。适用于课程设计、教学目标撰写、培训大纲、OKR拆解；不适用于探索性、生成性目标无法事先规定的任务。英文触发：behavioral objectives / learning outcomes / general vs specific objectives / observable objectives.
-source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
-source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
-source_chapter: 第二节 总纲与学术坐标（核心立论其六）；第四节 关键核心概念（行为目标格式）；第三节 F2目标框架；Gronlund 1970《为课堂教学陈述行为目标》
+source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
+source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
+source_chapter: 可见目录条目“Preparing Instructional Objectives”（1985年第五版p.24起）；行为目标双层陈述的具体章节范围仍需完整目录/正文复核。Gronlund 1970年独立文章须与本书区分。
 tags: [objective, learning-outcomes, observable, curriculum, specificity]
 related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, cangjie-m163-assessment-loop]
 ---
@@ -41,13 +41,13 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 - **问题**：布卢姆分类学是理论框架，一线教师如何把它写成能评价的课堂目标？
 - **方法论的使用**：以一般目标（如"理解概念"）配一组具体学习结果（如"能区分、能举例、能应用"），把分类层级翻译成可观察结果。
 - **结论**：目标分类学与课堂之间需要一架可操作的梯子，双层格式就是这架梯子。
-- **结果**：抽象分类变成命题可直接取用的具体结果清单。
+- **结果**：演示如何将抽象目标转化为可观察的学习结果；此为本Skill构造的课堂应用示例。
 
 ### 案例 2："目标不清，宁可不考"（第五节 五步流程①）
 - **问题**：教师常"讲到哪考到哪"，命题失去依据。
 - **方法论的使用**：五步闭环第一步"先定目标"要求用双层格式写下本次评价要回答的问题，目标不清则不命题。
 - **结论**：评价的合法性来自事先陈述的目标，而非考后的自圆其说。
-- **结果**：把"目标陈述"设为评价流程的强制前置关卡。
+- **结果**：提出“目标不清时先澄清评价用途”的工作原则；这是本Skill的流程设计，不是Gronlund原著中的强制闸门。
 
 ---
 
@@ -124,8 +124,12 @@ related_skills: [cangjie-m163-blueprint-table, cangjie-m163-evaluation-formula, 
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
-- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
-- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
+- **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
+- **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
+- **目录核验范围**：Google Books可见第五版部分目录条目，包括“Preparing Instructional Objectives”（p.24）；另可确认全书讨论教学目标、课堂测验编制、测验选择、常模/标准参照解释、信度、效度与项目分析等主题。其余章节标题和页码未取得完整可靠目录，不臆造章节编号。
+- **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
+- **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
+- **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **审计日期**：2026-12-28
