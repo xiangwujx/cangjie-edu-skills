@@ -3,8 +3,8 @@ name: cangjie-m81-foreign-theory-critique
 description: |
   当你要在一个强势外来理论/主流学说面前确立自己的立场，既不想全盘照搬也不想空喊"本土特色"时使用。语言信号：「这套理论水土不服」「我们只能照搬」「怎么critique又不显得狭隘」。适用于学术立位、方法论选择、跨文化引介、组织借鉴外部经验；不适用于纯技术引介或无需立场表态的场合。英文触发：critical reception of foreign theory / selective import / establish stance / local critique.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
-source_chapter: 4.1「应用了哪些方法·域外学说评介」；4.3「五步可复用流程」第3步；7.3「具名对手（真实学派与学者，附论证）」；1.2「时代症候·思想线」；3.2「三组模型对读」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
+source_edition: Primary source: Л. С. Выготский, *Педагогическая психология: Краткий курс*, 1926 first Russian edition, Работник просвещения, Москва, 348 pages. Formal English translation: *Educational Psychology*, translated by Robert Silverman, with an introduction by V. V. Davydov, St. Lucie Press, 1992/1997 edition, 416 pages; later 2020 electronic distribution is not a new Russian original edition. Source coverage limit: Russian first-edition bibliographic record and 19-chapter structure verified; continuous authorial Russian text was not obtained/read. The English archive currently exposes only Chapters 12–13, insufficient to claim full-text coverage. Do not import later 1930s cultural-historical theory or 1934 *Thinking and Speech* concepts into the 1926 book.
+source_chapter:中文解析文件内部锚点： 4.1「应用了哪些方法·域外学说评介」；4.3「五步可复用流程」第3步；7.3「具名对手（真实学派与学者，附论证）」；1.2「时代症候·思想线」；3.2「三组模型对读」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）；这些节次、模型、框架、论点和步骤均非1926年原著正式章节号。原著正式结构为19章，但当前未取得足够连续正文，故不为本Skill指定未经核验的原著章号。
 tags: [critique, import, stance, theory, reflexology]
 related_skills: [cangjie-m81-five-step-translation-loop, cangjie-m81-stimulus-history-diagnosis, cangjie-m81-use-before-manual-reading, cangjie-m81-version-boundary-citation]
 ---
