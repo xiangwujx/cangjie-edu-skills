@@ -1,12 +1,12 @@
 ---
 name: cangjie-m173-symbol-system-lens
 description: |
-  当你需要分析儿童艺术发展中，早期感知、动作或表达模式如何逐渐转向符号使用时使用。语言信号：「孩子什么时候开始用图形表达意义」「怎样观察从涂画到符号表达」「儿童如何理解艺术符号」。适用于艺术发展观察、儿童作品纵向记录与发展研究；不用于一般媒介符号结构分析（该任务优先使用M172符号系统分析），也不把发展变化套成固定年龄阶梯。英文触发：mode to symbol / symbol use development / artistic development.
+  当你观察儿童如何从早期图形、声音或动作逐步发展出有意的艺术符号表达时使用。语言信号：「孩子画的图形何时开始代表对象」「如何观察儿童符号能力」「儿童如何学会使用艺术表达规则」。适用于儿童艺术发展观察和艺术启蒙；不承担一般艺术媒介符号学分析，后者使用M172的symbol-system-analysis。英文触发：child symbol development / from mode to symbol / children's artistic representation / symbolic expression.
 source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
 source_edition: 1st ed., John Wiley & Sons, 1973, 395 pp., ISBN 0471291455 / 9780471291459. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409, with a new author introduction. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; it is a separate publication, not the 1994 second edition. Related theoretical source: Goodman, N. (1968), *Languages of Art: An Approach to a Theory of Symbols*; Goodman, N. (1978), *Ways of Worldmaking*.
 source_chapter: *The Arts and Human Development* (1973/1994), “From Mode to Symbol” (p.88起)及“The World of Symbols” (p.125起)；艺术过程的making/perceiving/feeling作为相关分析背景。符号理论重要来源包括Nelson Goodman。
 tags: [mode-to-symbol, symbol-development, artistic-development, child-development]
-related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-cross-cultural-symbol-audit]
+related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-orthogenetic-lens, cangjie-m173-cross-cultural-symbol-audit, cangjie-m172-symbol-system-analysis]
 ---
 
 # 从模式到符号：艺术符号能力的发展路径
@@ -49,28 +49,24 @@ Gardner关注儿童如何在艺术活动中从早期模式走向更明确的符�
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 观察儿童的涂鸦何时开始有意代表对象、人物或事件。
+2. 想了解儿童如何通过声音、动作、图形或叙事表达意义。
+3. 需要记录儿童在不同艺术任务中符号使用方式的变化。
+4. 想区分偶然痕迹、模仿和有意的符号表达。
+5. 设计儿童艺术启蒙活动，想提供合适的符号材料和表达机会。
 
-1. 观察儿童从随意涂画到有意表达的变化。
-2. 判断儿童是否开始稳定使用某些图形、声音或叙事符号。
-3. 比较儿童在制作、观看/聆听和解释作品时的不同表现。
-4. 建立儿童艺术符号发展的纵向档案。
-5. 研究媒介经验、文化环境与符号学习之间的关系。
+### 语言信号
+- 「孩子画的东西什么时候开始有明确含义」
+- 「儿童如何学会用图形/声音表达」
+- 「怎么观察符号使用的发展」
+- 英文：child symbol development / from mode to symbol / symbolic expression
 
-### 语言信号（出现这些就应激活）
-
-- 「孩子什么时候开始用图形表达意义」
-- 「怎样观察从涂画到符号表达」
-- 「儿童如何理解艺术符号」
-- 英文：mode to symbol / symbol use development / artistic development
-
-### 与相邻 skill 的区分
-
-- 与M172 cangjie-m172-symbol-system-analysis的区别：M172分析媒介本身的符号单位、组织规则与指涉方式；本Skill追踪儿童如何逐步学习和使用符号。一个分析符号系统，一个分析符号能力的发展。
-- 与M174涂鸦观察技能的区别：M174聚焦儿童涂鸦作品的形态观察、解释克制与档案整理；本Skill聚焦更广义的艺术符号使用发展，不把涂鸦阶段分类直接当作符号发展阶段。
-- 与本书 cangjie-m173-orthogenetic-lens 的区别：正发生透镜分析发展变化的组织方向；本Skill聚焦艺术符号使用这一具体发展主题。
+### 与相邻Skill的区分
+- 与M172 symbol-system-analysis的区别：M172分析一般艺术媒介的符号结构；本Skill观察儿童如何获得和使用艺术符号。
+- 与M173 three-domains-audit的区别：领域审查比较音乐、文学、图画艺术等表现；本Skill聚焦儿童在具体任务中的符号表达发展。
 
 ---
 
