@@ -64,7 +64,8 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m122-crisis-reframe` 的区别：危机观给"危机"翻案，本 skill 给"症状意义"去普遍化。
-- 与 `cangjie-m122-configuration-comparison` 的区别：配置比较比的是文化/制度格局，本 skill 比的是同一行为在不同处境的意义。\n- 边界澄清：这里的“病史相对性”指临床/发展个案中的处境化解释，不是历史学的史料批判、思想史或课程史研究；若问题是正史叙事如何建立合法性，使用M94；若问题是课程常识如何被制度化，使用M165。
+- 与 `cangjie-m122-configuration-comparison` 的区别：配置比较比的是文化/制度格局，本 skill 比的是同一行为在不同处境的意义。
+- 边界澄清：这里的“病史相对性”指临床/发展个案中的处境化解释，不是历史学的史料批判、思想史或课程史研究；若问题是正史叙事如何建立合法性，使用M94；若问题是课程常识如何被制度化，使用M165。
 
 ---
 
@@ -115,7 +116,8 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 - composes-with: `cangjie-m122-crisis-reframe`（相对性是危机观的方法论前提）
 - composes-with: `cangjie-m122-configuration-comparison`（配置是处境的重要变量）
 - composes-with: `cangjie-m122-read-situation-four-questions`（四问落实相对性）
-- audited-by: `cangjie-m122-zone-mode-form`（身体节律是处境的一部分）\n- contrasts-with: `cangjie-m94-winner-history-audit`、`cangjie-m165-curriculum-genealogy`（个案处境解释不等于史学叙事/制度谱系研究）
+- audited-by: `cangjie-m122-zone-mode-form`（身体节律是处境的一部分）
+- contrasts-with: `cangjie-m94-winner-history-audit`、`cangjie-m165-curriculum-genealogy`（个案处境解释不等于史学叙事/制度谱系研究）
 
 ## 审计信息
 
