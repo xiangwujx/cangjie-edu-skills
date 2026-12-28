@@ -1,11 +1,11 @@
 ---
 name: cangjie-m138-scaffolding-fading
 description: |
-  当同一个教学方法对这个班有效、换个班就失效，或你想知道"扶—放"的支架什么时候该撤、怎么撤时使用。语言信号：「好方法换个班就失效」「什么时候该放手」「扶太多还是放太早」「学生变强了还用老办法」。适用于技能训练梯度、师徒制、指导渐减、分层教学；不适用于专长水平无法区分或一次性任务。英文触发：expertise reversal effect / fading scaffolding / guidance fading / adapt to expertise.
+  当同一教学方法对新手有效、对熟手却冗余或有害，或同一支架在不同班级/专长水平下效果相反，需要依据先前知识和专长逆转效应调整支持时使用。重点是“支架是否适配当前专长”，不负责从零设计整套项目支架（使用 M61）或审计各种教学方法的认知责任分配（使用 M104）。英文触发：expertise reversal effect / adapt guidance to expertise / novice versus expert support.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_chapter: 效应群章「专长逆转与指导渐减」；第三节M4渐撤支架模型；表6-1专长逆转效应；表4-1渐撤支架步骤
 tags: [expertise-reversal, fading, scaffolding, adaptivity, instruction]
-related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop]
+related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop, cangjie-m61-scaffolding-fading, cangjie-m104-scaffolding-fading]
 ---
 
 # 专长逆转与渐撤支架：支架必须随专长水平撤除
@@ -50,25 +50,21 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 好的教学方法换个班级/对象就失效。
-2. 想知道"扶—放"的支架何时该撤、怎么撤。
-3. 担心扶太多（包办）或放太早（挫败）。
-4. 学习者已经变强，但还在用入门时的老办法。
-5. 做分层教学或师徒制，需按专长调适支持。
+1. 同一套样例、提示或指导在新手班有效，换到熟手班却变得多余或干扰学习。
+2. 学生能力提升后，原有示范和分步提示仍被保留，开始限制独立思考。
+3. 你需要根据专长证据逐级撤除支持，并在每次撤除后检验表现。
 
 ### 语言信号（出现这些就应激活）
 
 - 「好方法换个班就失效 / 学生变强了还用老办法」
-- 「什么时候该放手 / 扶太多还是放太早」
-- 「专长不同怎么教 / 支架怎么撤」
-- 英文：expertise reversal effect / fading scaffolding / guidance fading / adapt to expertise
+- 「专家还需要完整样例吗 / 支架是否过量」
+- 「怎样按专长调整指导」
+- 英文：expertise reversal effect / adapt guidance to expertise / novice versus expert support
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m138-worked-example-first` 的区别：样例先行管入门时"给什么支架"，本 skill 管随专长"怎么撤支架"。
-- 与 `cangjie-m138-guided-inquiry-boundary` 的区别：渐撤支架是操作序列，指导vs探究是"何阶段用何种教学"的决策原则（本 skill 是其执行机制）。
-
----
+- 与M61的区别：M138按专长水平调整支持形式和强度；M61设计项目/探究任务的具体支架与撤架步骤。
+- 与M104的区别：M138关注专长适配；M104审计支持是否替代目标认知工作、是否制造杂务困难。
 
 ## E — 可执行步骤 (Execution)
 
