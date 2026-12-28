@@ -3,8 +3,8 @@ name: cangjie-m103-leverage-concept
 description: |
   当你在设计课程/培训序列，想知道"先教哪个概念能带动其他概念"，或发现学生多个相关概念都薄弱想找一处发力点时请使用。语言信号：「先教哪个最划算」「有没有一通百通的抓手」「教A能不能顺带把B也修好」「课程序列怎么排」。适用于课程地图设计、概念序列编排、以少胜多的教学设计；不适用于概念之间彼此孤立、无结构通道的情形。英文触发：leverage concept / structural leverage / transfer channel / curricular sequencing / teach one fix another.
 source_book: 《学习与认知发展》 巴尔贝·英海尔德、赫梅林·辛克莱、玛格丽特·博维尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、模型、论点、流程和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 9.1「杠杆概念策略」；4.2「结构杠杆（跨概念迁移）」；4.1第7—8章；1.2立论四（远迁移审慎律）；7.1论点五（解析文件内部锚点，非原著正式章节）
+source_edition: Bärbel Inhelder, Hermine Sinclair and Magali Bovet, *Apprentissage et structures de la connaissance*, Presses Universitaires de France, Paris, 1974 French first edition, 356 pages, *Psychologie d'aujourd'hui*, Vol. 7; Jean Piaget wrote the Preface. Formal English translation: *Learning and the Development of Cognition*, translated by Susan Wedgwood, Routledge and Kegan Paul, 1974, 308 pages; translation contents are auxiliary and do not replace the French original. Source coverage limit: BnF/PUF/Jean Piaget Foundation records and English translation contents checked; full French book text was not obtained. Piaget Foundation's complete French Preface (original pp.5–11) was read; it is Piaget's text, not the three authors' body text.
+source_chapter:直接文本锚点：Piaget 1974年法文原著序言pp.5–11（全文已读）。类包含的量化关系可作为连续量守恒获得的逻辑中介；正向作用较强，反向影响较弱，不是对称双向迁移。该观点归属Piaget序言，不归为三位作者正文。
 tags: [leverage, transfer, sequencing, curriculum-map, structural-channel]
 related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-window, cangjie-m103-nine-step-loop, cangjie-m103-verbal-bubble-test]
 ---
