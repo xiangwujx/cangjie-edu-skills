@@ -3,7 +3,8 @@ name: cangjie-m63-self-org-condition-design
 description: |
   当你要设计一门在线课、工作坊或学习活动，想从"定内容定顺序"改为"给条件让路径自己长出来"时使用。语言信号：「课程怎么设计」「学生没有主动性」「开放课流失率高」。适用于课程设计、cMOOC、企业培训、项目式学习；不适用于新手需要脚手架的基础技能教学、纯事实传递。英文触发：self-organization / connectivist course design / condition setting / cMOOC / enabling constraints.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节一「模型四自组织」；第三节三「迁移二·课程设计」；第四节二「动作四设条件」；第三节四「边界二：自组织不是不设计」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 4 “An Alternative Theory”及Section 6 “Connectivism”中关于自组织、开放系统和环境互动的论述。“来源—任务—汇聚”设计框架是本库操作化，不是作者原文给出的三步法。
 tags: [self-organization, course-design, cMOOC, enabling-conditions, learning-ecology]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-weak-tie-bridge, cangjie-m63-decision-trace, cangjie-m63-connectivism-boundary-guard]
 ---
