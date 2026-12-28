@@ -2,8 +2,9 @@
 name: cangjie-m167-rhythm-three-stages
 description: |
   当你设计课程、学习新技能或推进项目，发现节奏死板、学生/自己要么过早被要求精确、要么迟迟不进入扎实训练时使用。语言信号：「先玩还是先练」「什么时候该放手」「学不进去是不是方法错了」「怎么安排进度节奏」。适用于课程设计、自学规划、技能训练、项目节奏安排；不适用于一次性告知答案的紧急任务，也不适用于纯流程执行。英文触发：rhythm of education / romance precision generalization / stages of learning / learning rhythm / pacing.
-source_book: 《教育的目的》 阿尔弗雷德·诺思·怀特海
-source_chapter: 第二章「教育的节奏」；2.3「教育节奏」的三阶段螺旋模型；3.2第二章：教育的节奏（节律层）；4.2概念二：教育节奏（Rhythm of Education）；六.步骤二「节奏阶段定位」；9.2认知模型二
+source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 2, “The Rhythm of Education”（1929年英文版p.24起）；Essay 3, “The Rhythmic Claims of Freedom and Discipline”（p.45）补充自由与纪律关系。浪漫、精确、综合阶段为Whitehead原著论述；诊断量表与项目节奏迁移为本Skill建构。
 tags: [rhythm, romance-precision-generalization, curriculum, pacing, spiral]
 related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert-ideas-audit, cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep]
 ---
@@ -24,7 +25,7 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 
 关键机制有三：其一，**循环性**——三阶段不是一次性递进，而是"大至人生周期，小至单节课"持续循环；其二，**主导性交替**——每个阶段中其他两阶段作为背景存在，形成"循环中的循环"；其三，**黑格尔式结构**——浪漫为正题，精确为反题，综合为合题，但合题不是终点而是新的正题，"在重复框架内传递差异"。
 
-怀特海的判断是：教育必须在正确的时间做正确的事，许多挫败源于"阶段错配"——在需要探索时追求精确，在需要精确时急于综合。这一模型区别于皮亚杰年龄绑定、不可逆的阶段论，也区别于布鲁姆强调精确阶段达标检测的掌握学习。它可迁移到任何复杂技能的学习与任何项目的推进节奏安排。
+怀特海的判断是：教育必须在正确的时间做正确的事，许多挫败源于"阶段错配"——在需要探索时追求精确，在需要精确时急于综合。Whitehead的三阶段节奏不以固定年龄为唯一划分依据，且强调循环中阶段的重复与变化；与Piaget或Bloom作比较时，须分别核对其理论对象与阶段含义，不能简化为“不可逆阶段论”与“达标检测”的对立。它可迁移到任何复杂技能的学习与任何项目的推进节奏安排。
 
 ---
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 - **问题**：如何避免一上来讲半径、直径、周长公式，让知识变成惰性知识？
 - **方法论的使用**：先展示生活中的圆形物体激发直觉（浪漫）→ 讲解半径、直径、周长公式（精确）→ 让学生设计圆形花坛的面积计算方案（综合）。
 - **结论**：先让惊奇发生，再上方法，最后回到具体世界。
-- **结果**：一条"直觉—方法—创造"的节律贯穿单节课，知识在综合阶段复活。
+- **结果**：这是将Whitehead节奏模型迁移到单节课的设计示例；不代表所有课程都能按同一节律推进。
 
 ### 案例 2：大学教育周期（4.2概念二案例矩阵）
 - **问题**：四年大学如何避免前松后紧或四年匀速？
@@ -122,6 +123,12 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二章、2.3、3.2、4.2概念二案例矩阵、六.步骤二、9.2多处佐证）／V2 ✓（可外推到自学规划、技能培训、项目节奏等书中未明说场景）／V3 ✓（"三阶段循环的合题是新正题""阶段错配是挫败根源"为反直觉判断）
-- **来源文件**：阿尔弗雷德·诺思·怀特海《教育的目的》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
+- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
+- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
+- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
+- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
+- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
+- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **审计日期**：2026-12-28
