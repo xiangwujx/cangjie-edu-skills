@@ -1,15 +1,17 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters I, IX–XII reviewed."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "Pestalozzi's political diagnosis and social categories reflect late eighteenth-century Switzerland and Europe."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-public-education-and-common-access
 description: Examine whether foundational knowledge and learning methods can become accessible to ordinary families and children.
 source_chapters:
   - "Letters I, IX–XII"
-
+---
 # 公共教育与基础知识普及
 ## R — Role
 审查教育方法是否依赖少数人的特殊资源，还是能够被普通家庭和教师理解、采用并改进。
