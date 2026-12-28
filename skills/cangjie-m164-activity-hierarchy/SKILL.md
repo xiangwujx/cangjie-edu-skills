@@ -4,7 +4,7 @@ description: |
   当你面对课程、学习计划或"该学什么"的争论，想按生活的真实价值给知识排优先级、而非按传统或时髦排列时使用。语言信号：「什么知识最有价值」「这门课到底该不该学」「课程怎么排优先级」「学这个有什么用」。适用于课程设计、学习规划、通识教育辩论、培训大纲取舍；不适用于已由法规/职业标准强制规定的课程。英文触发：what knowledge is of most worth / activity hierarchy / curriculum priorities / life-preparation.
 source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
 source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第一篇《什么知识最有价值？》；第2节 总纲（五种活动）；第3节 F1尺度框架；第8节 模型1活动等级表
+source_chapter: 第一篇「What Knowledge is of Most Worth?」：五类生活活动及其知识需要。五类活动的现代排序表为本Skill的结构化呈现。
 tags: [curriculum, priorities, utility, life-activities, value-ranking]
 related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
 ---
