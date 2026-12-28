@@ -3,7 +3,8 @@ name: cangjie-m89-holding-before-explanation
 description: |
   当你想用"讲道理/解释/纠正"去安抚一个正处于情绪中的人，却越讲越糟时使用。语言信号：「先跟他把道理讲清楚」「你怎么不听解释」「抱有什么用，得说清楚」「一哭就讲道理」。适用于婴儿照护、安抚情绪中的孩子/学生/伴侣/下属、危机现场的第一响应；不适用于对方已平静、需要理性决策或纯事务沟通的场合。英文触发：holding before explanation / holding environment / physical holding / containment / don't explain first.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_chapter: 第二节「总纲与学术坐标」其四（抱持先于解释）；第三节「认知迁移建构」模型二：抱持；第六节表6-1「抱持」；附录A「holding」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
+source_chapter: 第二节「总纲与学术坐标」其四（抱持先于解释）；第三节「认知迁移建构」模型二：抱持；第六节表6-1「抱持」；附录A「holding」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
 tags: [holding, containment, pre-verbal, body-first, nonjudgment]
 related_skills: [cangjie-m89-good-enough-care, cangjie-m89-alone-in-presence, cangjie-m89-transitional-space, cangjie-m89-reverse-the-rule]
 ---
