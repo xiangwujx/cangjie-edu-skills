@@ -3,7 +3,8 @@ name: cangjie-m68-transformative-intellectual
 description: |
   当你要分析标准化、问责制和技术理性如何把教师去技能化、切断目的与手段，并寻找在制度约束中恢复专业判断的可行空间时使用。重点是制度结构、课程权力和批判实践；若只是个人职业身份定位或角色反思，使用 M66。英文触发：teacher deskilling / institutional constraints on professional judgment / critical pedagogy and teacher agency.
 source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3论点2/论点5；三.3概念表（transformative intellectual）；四.1模型M3；五.3表6 S4；表7前提审计；《教师作为知识分子》
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
+source_chapter: 三.3论点2/论点5；三.3概念表（transformative intellectual）；四.1模型M3；五.3表6 S4；表7前提审计；《教师作为知识分子》（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [teacher-role, professional-judgment, deskilling, agency, intellectual]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-reading, cangjie-m68-educated-hope, cangjie-m66-transformative-intellectual]
 ---
