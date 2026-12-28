@@ -3,7 +3,8 @@ name: cangjie-m107-construct-audit
 description: |
   当你面对一个"知识"、教材、专家意见或团队共识，想知道它是谁、用什么图式、在什么经验中建构出来的时使用。语言信号：「这个结论怎么来的」「凭什么说这是客观事实」「谁在什么情况下总结出来的」「别把建构当真理」。适用于文献审阅、政策与教材审计、专家意见评估、自我信念盘点；不适用于对方拒绝对话的单方面"分析"，也不替代专业标准裁决。英文触发：construct audit / who constructed this / under what experience / genealogy of knowledge / taken-for-granted.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_chapter: 第二节「认知贡献与现实启发」两个元问题；第四节「解析本书方法论」自传民族志与谱系学方法；第七节跨场景模型「建构审计」；第五节消化二问；第六节前提审计
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
+source_chapter: 第二节「认知贡献与现实启发」两个元问题；第四节「解析本书方法论」自传民族志与谱系学方法；第七节跨场景模型「建构审计」；第五节消化二问；第六节前提审计（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
 tags: [audit, genealogy, prior-conditions, belief, epistemology]
 related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-error-archaeology, cangjie-m107-second-order-observation, cangjie-m107-meaning-not-transferred]
 ---
