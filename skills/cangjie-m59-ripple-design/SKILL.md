@@ -3,7 +3,8 @@ name: cangjie-m59-ripple-design
 description: |
   当你已确定一个完整任务，需要把它展开成可教学的技能序列、避免"先讲基础再讲应用"的线性排列时使用。语言信号：「一门课怎么排」「技能顺序怎么定」「先讲基础还是先做任务」「单元结构怎么搭」。适用于课程整体设计、单元重排、培训体系搭建；不适用于单节的即时讲解，也不适用于技能间无依赖关系的松散专题合集。英文触发：ripple design / pebble in the pond / task decomposition / enabling skills sequencing.
 source_book: 《首要教学原理》 M. 戴维·梅里尔
-source_chapter: 第三节「一、五个可迁移的模型·模型一完整任务（波纹环状）」与「三、迁移二改一门课」；第四节「二、五项技术动作·动作二画波纹」；原理部分「问题中心」；表4-2、表5-1
+source_edition: M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, first edition, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6. Target-book text coverage is partial: Chapter 1 public excerpt is complete; Chapter 2 is represented only by discontinuous fragments at printed pp.39 and 50; continuous text for Chapters 2–22 is unavailable. Other-year Merrill publications are supplementary cross-checks, not evidence of coverage of the 2012 book.
+source_chapter: 原著正式章节锚点：Chapter 11 “A Pebble-in-the-Pond Model for Instructional Design”，并涉及问题中心原则。本字段所列第三、第四节及表号均为解析文件内部锚点。
 tags: [ripple-design, sequencing, curriculum, task-decomposition, instructional-design]
 related_skills: [cangjie-m59-problem-centered, cangjie-m59-demonstration, cangjie-m59-guided-fading, cangjie-m59-five-question-audit]
 ---
