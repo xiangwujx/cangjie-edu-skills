@@ -1,0 +1,95 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 557,
+    "end": 563,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m136-transfer-bridging",
+      "related_skills": [
+        "cangjie-m136-conditionalized-coding",
+        "cangjie-m136-deep-knowledge-triad",
+        "cangjie-m136-metacognition-loop",
+        "cangjie-m136-evidence-grading",
+        "cangjie-m95-transfer-audit",
+        "cangjie-m59-integration-transfer"
+      ],
+      "blob_sha": "90b7e478491e4804b5a6f723be54bb081d6ca7d8"
+    },
+    {
+      "id": "cangjie-m137-apperception-bridge",
+      "related_skills": [
+        "cangjie-m137-interest-diagnosis",
+        "cangjie-m137-four-stage-cognition",
+        "cangjie-m137-deduction-chain-audit",
+        "cangjie-m137-near-far-goals"
+      ],
+      "blob_sha": "d18521c0b482554e727881b0dcd8b7935ce4c162"
+    },
+    {
+      "id": "cangjie-m137-deduction-chain-audit",
+      "related_skills": [
+        "cangjie-m137-apperception-bridge",
+        "cangjie-m137-four-stage-cognition",
+        "cangjie-m137-three-means-audit",
+        "cangjie-m137-near-far-goals"
+      ],
+      "blob_sha": "2ce3c90071771fa340380020a6c487c987205cbd"
+    },
+    {
+      "id": "cangjie-m137-educative-teaching",
+      "related_skills": [
+        "cangjie-m137-three-means-audit",
+        "cangjie-m137-four-stage-cognition",
+        "cangjie-m137-deduction-chain-audit",
+        "cangjie-m137-interest-diagnosis",
+        "cangjie-m58-structure-teaching-loop",
+        "cangjie-m95-evidence-teaching-loop",
+        "cangjie-m108-teaching-learning-growth",
+        "cangjie-m155-community-of-practice",
+        "cangjie-m177-pedagogical-tact"
+      ],
+      "blob_sha": "b4727678c91b35c1c63a1e79084e35dee5819280"
+    },
+    {
+      "id": "cangjie-m137-four-stage-cognition",
+      "related_skills": [
+        "cangjie-m137-apperception-bridge",
+        "cangjie-m137-deduction-chain-audit",
+        "cangjie-m137-three-means-audit",
+        "cangjie-m137-educative-teaching"
+      ],
+      "blob_sha": "44bc394eb163544d1585091fbf406f976ba7e70c"
+    },
+    {
+      "id": "cangjie-m137-interest-diagnosis",
+      "related_skills": [
+        "cangjie-m137-apperception-bridge",
+        "cangjie-m137-deduction-chain-audit",
+        "cangjie-m137-four-stage-cognition"
+      ],
+      "blob_sha": "4f6f944151d3676c0e4ee475b8b883338c8661ec"
+    },
+    {
+      "id": "cangjie-m137-near-far-goals",
+      "related_skills": [
+        "cangjie-m137-deduction-chain-audit",
+        "cangjie-m137-three-means-audit",
+        "cangjie-m137-interest-diagnosis",
+        "cangjie-m137-apperception-bridge"
+      ],
+      "blob_sha": "3d4106cff778da350874d75e836bf14fdbdf7bee"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
