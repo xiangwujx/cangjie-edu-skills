@@ -3,7 +3,8 @@ name: cangjie-m98-social-confrontation
 description: |
   当你想让学习者通过同伴论辩暴露思维盲区、想设计双人/小组的认知对质活动、或想用"不同概念体的碰撞"推动变构时使用。语言信号：「小组讨论怎么设计」「让他跟不同想法的人配对」「同伴互辩」「怎么暴露盲区」。适用于课堂协作学习、培训研讨、同伴互评、团队认知升级；不适用于需要独立完成的高风险考核，也不用于价值负载敏感话题的自由辩论。英文触发：social confrontation / peer argumentation / collaborative learning / cognitive conflict between peers /dialogic learning。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_chapter: 六·步骤四「促进社会性对质」；1.2「环境悖论」；3.3 第三部分「学校和文化机构的转变」；8.4「对社会建构的相对弱化」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 六·步骤四「促进社会性对质」；1.2「环境悖论」；3.3 第三部分「学校和文化机构的转变」；8.4「对社会建构的相对弱化」（解析文件内部锚点，非原著正式章节）
 tags: [social-confrontation, peer-dialogue, argumentation, collaborative-learning, blind-spot]
 related_skills: [cangjie-m98-cognitive-conflict-design, cangjie-m98-meaning-forging, cangjie-m98-prior-conception-diagnosis, cangjie-m98-questioning-culture]
 ---
