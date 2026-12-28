@@ -1275,3 +1275,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成触发路由、V2合成教学场景、V3概念性边界与跨Skill交接测试。真实课堂干预及学习者效果验证未完成。
 
 详情见 `audits/m179/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
+
+
+## 八十一、M180《Children: The Challenge》版本与六项Skill审计
+
+**版本核验：**确认1964年初版为x,335页；目录记录对出版者存在Duell, Sloan and Pearce与Hawthorn Books/Hawthorn-Dutton的差异。核对1987年E.P. Dutton再发行、1990年Plume版及2015/2020/2023年中文版本信息。当前六项Skill章节锚点按1990 Plume版目录。
+
+**章节编号纠正：**1990 Plume版第18章为“Action! Not Words”，并参照第31章“Listen”和第38章“Talk with Them, Not to Them”；早期版讨论提纲把相近内容列为第20章。两版编号不能混用。其余主要锚点为第3章鼓励、第4章错误目标、第6章自然/逻辑结果、第7章坚定而不支配、第26章Mind Your Own Business。
+
+**Skill修订：**统一版本元数据；将R段概括性短句标记为转述；明确四种错误目标是解释假设而非诊断；明确自然/逻辑后果的安全边界；明确“Mind Your Own Business”不等于放弃监护责任。
+
+**测试：**已完成触发路由、V2合成亲子场景、V3安全与伦理边界及跨Skill交接桌面测试。完整原著逐页核验、真实家庭干预与效果验证未完成。
+
+详情见 `audits/m180/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
