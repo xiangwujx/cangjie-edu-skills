@@ -80,7 +80,8 @@ Kellogg的第一阶段涉及基本涂鸦和放置模式；其完整分类还包�
 
 ### 与相邻Skill的区分
 - 与syntax-before-semantics：本Skill描述形态变化，后者检验形式与意义的先后关系。
-- 与oscillation-permission：本Skill提供描述框架，后者处理表现波动与表面回摆。\n- 与M172 U形观察的区别：本Skill描述儿童绘画的形态类别；M172检验同一学习者的纵向表现是否呈现U形轨迹。类别描述不能证明U形，U形轨迹也不能反推固定阶段。
+- 与oscillation-permission：本Skill提供描述框架，后者处理表现波动与表面回摆。
+- 与M172 U形观察的区别：本Skill描述儿童绘画的形态类别；M172检验同一学习者的纵向表现是否呈现U形轨迹。类别描述不能证明U形，U形轨迹也不能反推固定阶段。
 
 ---
 
@@ -121,7 +122,8 @@ Kellogg的第一阶段涉及基本涂鸦和放置模式；其完整分类还包�
 
 - composes-with: `cangjie-m174-syntax-before-semantics`（定位后看句法先行）
 - part-of: `cangjie-m174-scribble-observation-loop`（观察法第一步）
-- audited-by: `cangjie-m174-oscillation-permission`（阶段非阶梯的提醒）\n- contrasts-with: `cangjie-m172-u-curve-observation`（形态分类 vs 非线性纵向轨迹检验）
+- audited-by: `cangjie-m174-oscillation-permission`（阶段非阶梯的提醒）
+- contrasts-with: `cangjie-m172-u-curve-observation`（形态分类 vs 非线性纵向轨迹检验）
 
 ## 审计信息
 
