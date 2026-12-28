@@ -9,7 +9,7 @@ tags: [misconceptions, concept-purification, teaching-thinking, reflective-teach
 related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-three-dimension-model, cangjie-m176-judgment-tentative]
 ---
 
-# 六误解清除剂：思维教学的概念净化
+# 六误解澄清：思维教学中的概念混淆
 
 ## R — 原著依据 (Reading)
 
