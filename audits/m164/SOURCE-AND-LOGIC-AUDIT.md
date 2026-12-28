@@ -45,6 +45,14 @@
 
 新增两项的现代安全边界和可及性规则属于本Skill应用建模，不是Spencer原文中的标准化工具。
 
-## 五、结论
+
+## 六、可追溯来源
+
+- Wellcome Collection，London: Williams and Norgate, [1861?]，vi + 190页，标注“stereotyped—third thousand”：https://wellcomecollection.org/works/sehnca5h
+- Google Books，Williams and Norgate, 1861，190页，目录列出四篇正文并提供全文版入口：https://books.google.com/books?id=-x0CAAAAQAAJ
+- Project Gutenberg，*Essays on Education and Kindred Subjects*，1911重印本，包含Spencer 1861年5月原序及四篇教育论文：https://www.gutenberg.org/ebooks/16510
+- Open Library，New York: D. Appleton and Company, 1861，283页的美国版记录：https://openlibrary.org/books/OL23339067M/Education_intellectual_moral_and_physical
+
+## 七、结论
 
 M164形成九项可按需调用的Skill，覆盖四篇教育论文的主要方法主题。V2桌面情境测试、V3边界反例测试、九项Skill交叉调用和触发识别测试均已完成，相关记录已写入仓库。当前可标记为“书目身份与可读文本见证核验完成；九项Skill桌面逻辑审计通过”。尚未完成1861年伦敦版逐页对照校勘、真实课堂效果验证及现代医学主张验证。
