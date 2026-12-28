@@ -7,6 +7,7 @@ source_coverage: partial_2023_japanese_contents
 claim_status: [operationalization]
 method_provenance: analyst_reform_sequence_synthesis
 reviewed_on: 2026-12-27
+related_skills: [sato-vision-leadership, sato-learning-community-three-layer-map, cangjie-m134-incremental-school-improvement, cangjie-m134-school-system-redesign, durkheim-pedagogical-culture-for-reform]
 ---
 # R — Role
 
