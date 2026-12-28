@@ -5,7 +5,7 @@ description: |
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 一.2「核心立论——三大发现·前概念发现」；四.2「前概念释义与边界」；三.1案例2「Minstrell基准课」；六 STEP1「诊断起点（前概念显性化）」
 tags: [prior-knowledge, preconception, diagnosis, misconception, conceptual-change]
-related_skills: [cangjie-m136-deep-knowledge-triad, cangjie-m136-metacognition-loop, cangjie-m136-four-lens-design, cangjie-m136-transfer-bridging]
+related_skills: [cangjie-m136-deep-knowledge-triad, cangjie-m136-metacognition-loop, cangjie-m136-four-lens-design, cangjie-m136-transfer-bridging, cangjie-m95-prior-conception-probe, cangjie-m60-preconception-diagnosis, cangjie-m98-prior-conception-diagnosis, cangjie-m109-anchor-diagnosis]
 ---
 
 # 前概念诊断：影响学习最重要的，是学习者已经知道了什么
