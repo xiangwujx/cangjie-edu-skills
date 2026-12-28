@@ -3,7 +3,8 @@ name: cangjie-m77-barrier-unblock
 description: |
   当学习者"明明有条件却抗拒改变"、怕失败、环境惩罚尝试，或学了错误的东西还顽固坚持时使用。语言信号：「他知道但就是不做」「一让他试就退缩」「怎么教都拧不过来」「学歪了还改不回来」。适用于纠正性教学、组织变革、培训阻力处理、自我成长卡点；不适用于能力完全欠缺或纯粹信息缺乏的场合。英文触发：barriers to learning / defense resistance / wrong learning / unblock / why change is resisted.
 source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_chapter: 第9—11章「学习障碍；学习、性向与前提；学习与生命历程」；4.2「学习障碍（Barriers to Learning）」；第六节「第七步障碍排查（Unblock）」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第9—11章「学习障碍；学习、性向与前提；学习与生命历程」；4.2「学习障碍（Barriers to Learning）」；第六节「第七步障碍排查（Unblock）」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [barriers, defense, resistance, wrong-learning, unblocking]
 related_skills: [cangjie-m77-nonlearning-detective, cangjie-m77-triadic-checkup, cangjie-m77-tacit-channel, cangjie-m77-nine-step-design-loop]
 ---
