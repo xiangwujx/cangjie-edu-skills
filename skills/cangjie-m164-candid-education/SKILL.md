@@ -2,7 +2,8 @@
 name: cangjie-m164-candid-education
 description: |
   当你要处理孩子/学生对性、死亡、金钱等禁忌话题的提问，纠结"该不该讲、讲多少"时使用。语言信号：「孩子问性怎么答」「要不要回避死亡」「禁忌话题怎么跟孩子说」「遮掩还是坦率」。适用于亲子沟通、性教育、生命教育、禁忌话题回应；不适用于需发展适宜性分级、年龄不适配的内容。英文触发：candid education / sex education / taboo topics / age-appropriate honesty.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第四篇《体育》；第2节 核心立论⑧（坦率教育）；第3节 F6身体框架；第4节 概念"坦率教育"；第6节 核心论点5
 tags: [candid-education, sex-education, taboo, honesty, developmental-appropriateness]
 related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-principle, cangjie-m164-curriculum-politics]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 
 # 坦率教育：遮掩即伤害，禁忌话题要坦率讲
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「生殖生理应当坦率教授——遮掩即伤害。」【转述·推断／通行征引替代节点】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：性教育主张的惊世（第四篇《体育》/ 第4节）
 - **问题**：维多利亚时代，生殖生理是否该进课堂？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 - 涉及创伤、需专业心理介入的情境。
 - 家庭/文化有重大价值冲突，需审慎协商。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 遮掩即伤害——以"为你好"之名的沉默合谋。
 - 把禁忌交给想象与同伴低质信息。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 发展适宜性的"度"未被精细刻画——坦率有度、年龄适配是后见补充。
 - 维多利亚性别观框架——其前瞻性反衬时代局限。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四篇《体育》、第2节立论⑧、第3节F6、第4节概念表、第6节论点5、第8节模型5与实操多处佐证）／V2 ✓（可外推到死亡教育、金钱教育、禁忌话题沟通等书中未明说场景）／V3 ✓（"遮掩即伤害""坦率有度年龄适配"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
