@@ -2,8 +2,9 @@
 name: cangjie-m176-judgment-tentative
 description: |
   当讨论必须收尾、你需要下一个"基于理由的判断"，或发现团队要么骑墙不决、要么把结论当永恒真理时使用。语言信号：「什么时候下结论」「我们到底信哪个」「结论还改不改」「批判是不是就是怀疑一切」。适用于探究收束、决策、评审、判断力培养；不适用于需要悬置判断的信息收集阶段，也不把暂定判断当成相对主义。英文触发：judgment as craft / tentative judgment / reasonable judgment / self-correcting standards.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 4.2判断力精释；4.2暂定判断精释；1.2立论四·判断力中心论；9.1暂定判断律；6第六环·判断
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第13章“Strengthening the Power of Judgment”（pp.272–293）；并参照第9章“The Transactive Dimensions of Thinking”（pp.197–204）与第10章“Education for Critical Thinking”（pp.205–242）。暂定判断的收束/再审流程为本Skill操作化。
 tags: [judgment, tentative-judgment, decision, standards, self-correction]
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine-step-loop, cangjie-m176-curiosity-graveyard-audit]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine
 
 ## I — 方法论骨架 (Interpretation)
 
-判断力是本书教育的高阶目标。李普曼把它定义为一项技艺——依赖深思熟虑的标准、持续的自我纠正、对语境的敏感；它无法靠讲授获得，只能在练习的环境（探究共同体）中习得。批判性思维与"批评""标准"同源：批判不是怀疑一切，而是基于标准的审慎判断。这正是七因诊断中被遗忘的第五条"无判断力教学"。
+Lipman将判断力视为教育的重要目标，并强调标准、情境敏感性与自我修正。本Skill把这些要求转化为“作出暂定判断—说明依据—标记再审条件”的操作流程；不能据此说判断力完全无法通过讲授获得。批判性思维与"批评""标准"同源：批判不是怀疑一切，而是基于标准的审慎判断。这正是七因诊断中被遗忘的第五条"无判断力教学"。
 
 机制的核心是"暂定判断"：每场探究的终点是一个经由开放、相互尊重的对话、以合理论证达成的当前最佳判断。它同时具备两种看似矛盾的德性——基于理由的坚定（不骑墙）与面向新证据的开放（不教条）。判断的谦逊（可修正性）与判断的坚定（基于标准的承担）并存，才是成熟的判断者。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine
 - **问题**：午餐排队插队的讨论需要收尾，但既不想宣读校规了事，也不想悬而不决。
 - **方法论的使用**：第七步判断收束——全班达成暂定判断"紧急情况可以协商插队，但须征得队首同意并事后说明"。
 - **结论**：判断须基于合理论证，而非权威颁布或多数随意。
-- **结果**：七步有明确判断，又标明可修正（何时再审），兼具坚定与开放。
+- **结果**：该案例展示一种兼顾结论与可修正性的讨论设计；“七步”是本Skill示例结构，不是原著规定的步骤。
 
 ### 案例 2：判断力的内核是判断而非怀疑（4.2、9.1）
 - **问题**：把批判性思维误解为"怀疑一切"，导致学生只会否定不会决断。
@@ -118,6 +119,13 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-three-dim-nine
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（4.2判断力／暂定判断精释、1.2立论四、9.1暂定判断律、6第六环多处佐证）／V2 ✓（可外推到决策、评审等书中未明说的场景）／V3 ✓（"暂定同时要求坚定与开放"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
