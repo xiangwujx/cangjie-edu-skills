@@ -6,7 +6,7 @@ source_book: 《教育的文化》 杰罗姆·西摩·布鲁纳
 source_edition: "Jerome S. Bruner, *The Culture of Education*, Harvard University Press, 1996, ISBN 978-0-674-17953-0. Target edition: original English edition. Full continuous text not obtained; chapter titles/pages and partial previews verified. See `new-library/sources/m118-bruner-culture-of-education-source-audit-2026-12-27.md`."
 source_chapter: 第6章「科学的叙事」；第7章「现实的叙事建构」；二、核心学术价值·2.4；四、关键核心概念·叙事建构现实/科学的叙事
 tags: [narrative, paradigm, science-story, identity, meaning]
-related_skills: [cangjie-m118-possibility-audit, cangjie-m118-three-time-curriculum, cangjie-m118-knowing-by-doing, cangjie-m118-culture-nine-step-loop]
+related_skills: [cangjie-m118-possibility-audit, cangjie-m118-three-time-curriculum, cangjie-m118-knowing-by-doing, cangjie-m118-culture-nine-step-loop, cangjie-m126-narrative-imagination]
 ---
 
 # 叙事透镜：把定律还原为思想的探险故事
@@ -67,6 +67,7 @@ related_skills: [cangjie-m118-possibility-audit, cangjie-m118-three-time-curricu
 - 与 `cangjie-m118-possibility-audit` 的区别：叙事透镜提供"把结论还原为问题"的手法，可能性审计检验"是否打开想象"的效果。
 - 与 `cangjie-m118-three-time-curriculum` 的区别：三时态是排课框架，叙事透镜是串起时间轴的讲述手法。
 - 与 `cangjie-m118-knowing-by-doing` 的区别：叙事透镜用故事建意义，知即行用行动建理解，一个"讲"一个"做"。
+- 跨书路由：若重点是还原知识结论的真实探究史、解释叙事模式如何建构意义，使用本Skill；若重点是借文学细节进入与自己有距离的他者处境，并检验这种换位能否影响公共判断，转M126叙事想象力。
 
 ---
 
@@ -117,6 +118,7 @@ related_skills: [cangjie-m118-possibility-audit, cangjie-m118-three-time-curricu
 - composes-with: `cangjie-m118-three-time-curriculum`（叙事串起过去—现在—可能）
 - contrasts-with: `cangjie-m118-knowing-by-doing`（讲中建意义 vs 做中建理解）
 - part-of: `cangjie-m118-culture-nine-step-loop`（九步闭环第四步"叙事搭桥"）
+- contrasts-with: `cangjie-m126-narrative-imagination`（叙事建构意义/还原探究史 vs 文学换位与他者处境理解）
 
 ## 审计信息
 
