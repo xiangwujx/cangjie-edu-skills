@@ -1,11 +1,12 @@
 ---
 name: cangjie-m72-listening-base
 description: |
-  当你想让课堂从"教师独白"变成"相互倾听的交响"，或作为家长/管理者想"先听再说"却总是忍不住插话、指导时使用。语言信号：「好老师都很安静」「总忍不住替学生说完」「怎么真的听见孩子/对方」「倾听为什么是基点」。适用于课堂教学、亲子沟通、辅导咨询、会议主持；不适用于需要明确指令的紧急处置或纯知识讲授环节。英文触发：listening as foundation / listen before guidance / quiet teacher / accept before instruct.
+  当你需要把佐藤学“倾听本位”的课堂观落实为教师与学生相互倾听的教学姿态，检查教师是否垄断话语、是否给学生留下表达和思考空间时使用。重点是课堂中的倾听文化和教师自我约束，不提供通用的复述、情绪解码或会谈主持协议。英文触发：Manabu Sato listening-centered classroom / listening as pedagogical foundation / quiet teacher.
+
 source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
 source_chapter: 1.2核心立论·立论二（倾听基点论）；4.2核心概念精释「倾听」；2.3认知贡献「倾听体检表」；六.三倾听本位；九.1「倾听本位律」；7.2核心短句
 tags: [listening, acceptance, quiet-teacher, foundation, communication]
-related_skills: [cangjie-m72-positioning-awareness, cangjie-m72-flower-seed-diagnosis, cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture]
+related_skills: [cangjie-m72-positioning-awareness, cangjie-m72-flower-seed-diagnosis, cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture, cangjie-m73-listening-first-protocol, cangjie-m79-engrossment-listening, cangjie-m121-listening-four-moves]
 ---
 
 # 倾听本位：好老师都是很安静的老师
@@ -50,25 +51,23 @@ Q3 的自我追问提醒另一层边界：倾听谁？儿童的声音由成人�
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 课堂上总忍不住替学生说完、直接给答案。
-2. 想把课堂从教师独白变成相互倾听的对话。
-3. 做家长/辅导者，想"先听见孩子/对方"却总忍不住说教。
-4. 主持会议/研讨，想让沉默者也被听见。
-5. 想设计"在哪里闭嘴、在哪里等待"的教学/沟通预案。
+1. 课堂长期由教师独白，学生缺少相互倾听和回应的机会。
+2. 教师习惯替学生补完答案，想检查自己是否垄断了课堂话语。
+3. 你需要把“倾听本位”写入教案、课堂观察和教师自我复盘。
+4. 你要判断课堂是否同时避免“只听不教”和“只讲不听”。
 
 ### 语言信号（出现这些就应激活）
 
-- 「好老师都很安静 / 总忍不住替学生说完」
-- 「怎么真的听见孩子/对方 / 倾听为什么重要」
-- 「课堂太吵/太静 / 谁在说话」
-- 英文：listening as foundation / listen before guidance / quiet teacher / accept before instruct
+- 「课堂为什么需要以倾听为基点」
+- 「教师是否总在替学生说完」
+- 「怎样形成相互倾听的课堂」
+- 英文：Manabu Sato listening-centered classroom / listening as pedagogical foundation / quiet teacher
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m72-positioning-awareness` 的区别：倾听本位解决"耳朵与嘴巴的比例"，居方觉察解决"身体/关系站在哪里"；前者是输入方式，后者是位置姿态。
-- 与 `cangjie-m72-flower-seed-diagnosis` 的区别：花种诊断判断你是否"缺心"，倾听本位是补"心"的具体修养之一。
-
----
+- 与M73倾听优先协议不同：本Skill确立佐藤学课堂观中的倾听本位和教师姿态；M73提供静默、等待、复述和串联的现场对话程序。
+- 与M79全神贯注不同：本Skill审视课堂倾听文化；M79处理关怀关系中接收对方现实、悬搁自身框架的倾听品质。
+- 与M121倾听教学法不同：本Skill强调相互倾听作为课堂基础；M121强调识别儿童语言、动作、建构和情绪等多种表达通道。
 
 ## E — 可执行步骤 (Execution)
 
