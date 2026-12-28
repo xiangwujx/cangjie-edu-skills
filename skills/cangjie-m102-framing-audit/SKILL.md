@@ -3,8 +3,8 @@ name: cangjie-m102-framing-audit
 description: |
   当你想判断一个组织/课堂里的控制关系是显性还是隐性，尤其怀疑"看起来自由、其实控制没消失"时使用。语言信号：「说是放手其实还是管着」「隐性控制」「放松不等于民主」「看不见的规矩」。适用于课堂控制分析、组织管理诊断、评估"放权"改革的真实性；不适用于边界/知识组织问题或无控制关系的纯协作。英文触发：framing / strong-weak framing / hidden control / visible control / implicit governance.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 分类与框限篇（第三、四卷传统）；F2语法框架②；第4章关键核心概念「框限」；第6章核心论点4；第8章模型3框限审计（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
+source_edition: Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, Rowman & Littlefield, 2000 revised edition, *Class, Codes and Control*, Vol. 5, ISBN 0-8476-9575-1 (hardcover), 0-8476-9576-X / 9780847695768 (paperback). First edition 1996. The 2000 revision contains an introduction and 11 chapters; Chapters 4, 9 and 11 are additions/revisions, while other chapters revise earlier papers and volumes. Source coverage: publisher-authorized preview includes bibliographic pages, contents, revised-edition introduction and the original-edition introduction “Democracy and Pedagogic Rights” in continuous text; continuous full text of 2000 Chapters 1–11 was not obtained. Distinct source works include Bernstein (1975), *Class, Codes and Control* Vol. III (1977), “Code, Modalities and the Process of Cultural Reproduction” (1981), Vol. IV (1990), and “Vertical and Horizontal Discourse” (1999); these are not interchangeable with the 2000 book.
+source_chapter:候选原著章节：2000修订版Chapter 1 “Pedagogic Codes and Their Modalities of Practice”；重要前置来源包括1977年*Class, Codes and Control* Vol. III及1981年“Code, Modalities and the Process of Cultural Reproduction”。Framing分析教学沟通中内容选择、顺序、进度、评价标准和互动控制；与classification区分。2000年Chapter 1连续正文未取得。
 tags: [framing, control-relations, hidden-control, governance, power-diagnosis]
 related_skills: [cangjie-m102-classification-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-code-switching-awareness, cangjie-m102-pedagogic-rights]
 ---
