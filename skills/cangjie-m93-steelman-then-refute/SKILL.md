@@ -3,8 +3,8 @@ name: cangjie-m93-steelman-then-refute
 description: |
   当你要批判一个理论、方案或观点，却担心自己的反驳只是打稻草人；或想先给对手最强版本再判断它站不站得住时使用。语言信号：「怎么反驳才有说服力」「我是不是在打稻草人」「先说它最强的样子」「哪些站得住哪些站不住」。适用于文献综述、论战写作、方案评审、批判性阅读；不适用于需要快速表态或没有足够材料的仓促判断。英文触发：steelman / strongest version / refutation / fair critique / counterexamples.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
-source_chapter: 第七节「理性批判」一（先把派纳放到最强位置）、二（表7-1六路反驳）、三（逐条评断）；第五节四（表5-3反例压力测试）；合规说明七「批判伦理」（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
+source_edition: William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory, 1972–1992*, Peter Lang, New York, 1994, 278 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 2, ISBN 0-8204-1849-8 / 9780820418490. This is a collection of 15 essays/papers from different years, not a single continuous monograph. Shirley R. Steinberg wrote the Editors' Introduction (pp.vii–x); Pinar wrote the author Introduction. Source coverage: 1994 edition bibliographic record, full contents and original publication years checked; Pinar's 1975 “The Method of Currere” original paper (ERIC ED104766) read in full; 1978 “What is the Reconceptualization?” original paper abstract and partial text checked; other essays are currently represented by contents and bibliographic records only.
+source_chapter:全库共享论证审查工具，不对应Pinar 1994合集或1975 currere论文中的作者方法。先钢人化再反驳、六路反驳和压力测试均为分析者/本库方法；旧解析文件第七节、表7-1和表5-3为内部锚点。
 tags: [steelman, critique, refutation, counterexamples, argument-audit]
 related_skills: [cangjie-m93-reconceptualization-shift, cangjie-m93-transfer-boundary-audit, cangjie-m93-autobiography-triangulation]
 ---
