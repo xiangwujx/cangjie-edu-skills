@@ -3,8 +3,8 @@ name: cangjie-m85-reversibility-test
 description: |
   当你要检验一条规则、一个决定或一项主张是否真的"公平/正义"，而不只是听起来冠冕堂皇时，用立场互换的程序做一次可逆性检验。语言信号：「这公平吗」「换个位置你同意吗」「凭什么对你例外」「justice 怎么论证」。适用于规则制定、政策评估、伦理审查、契约设计、日常争议裁决；不适用于需要照顾关怀与具体关系的情境（可逆性偏冷峻），也不把形式正义当道德全部。英文触发：reversibility test / role reversal / veil of ignorance / procedural justice / golden rule.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 第4章「规范主张篇·可逆性」；第3章「F4 可逆性框架」；第6章「核心论点2」；第8章「模型5 可逆性检验」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
+source_edition: Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*, Harper & Row, San Francisco, 1981 first edition, 441 pages, *Essays on Moral Development*, Vol. 1, ISBN 0-06-064760-4 / 9780060647605. This is an essay/chapter collection, not a single-author monograph: Chapter 3 is co-authored with Rochelle Mayer, Chapter 7 with Donald Elfenbein, and Chapter 9 with Clark Power. Source coverage limit: full 10-chapter table of contents, chapter authorship and bibliographic records checked; continuous 1981 collection text not read. The 1971 original text for Chapter 1 was read; other original papers and abstracts have varying partial access. Do not attribute every chapter or later method to Kohlberg alone.
+source_chapter:1981卷集正式章节锚点：Chapter 5 “Justice as Reversibility: The Claim to Moral Adequacy of a Highest Stage of Moral Judgment”（p.190）。须与Kohlberg 1973年“The Claim to Moral Adequacy of a Highest Stage of Moral Judgment”及1978/1979年“Justice as Reversibility”相关文本区分；不可视为同一篇无变化文章。解析文件中的第3章/第6章/第8章及F4均为内部锚点。
 tags: [reversibility, justice, role-reversal, rawls, procedural-fairness]
 related_skills: [cangjie-m85-dilemma-interview, cangjie-m85-stage-diagnosis-lens, cangjie-m85-moral-critical-four]
 ---
