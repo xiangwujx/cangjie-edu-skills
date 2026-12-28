@@ -5,7 +5,7 @@ description: |
 source_book: 《学习的本质》 安德烈·焦尔当
 source_chapter: 2.3「概念体（Conception）的操作性定义」；4.2「概念一：先有概念/概念体」；六·步骤一「诊断先有概念」；7.1 论点二
 tags: [prior-conception, conception-diagnosis, diagnostic, conceptual-variable, learner-starting-point]
-related_skills: [cangjie-m98-allosteric-learning-lens, cangjie-m98-cognitive-conflict-design, cangjie-m98-meaning-forging, cangjie-m98-social-confrontation]
+related_skills: [cangjie-m98-allosteric-learning-lens, cangjie-m98-cognitive-conflict-design, cangjie-m98-meaning-forging, cangjie-m98-social-confrontation, cangjie-m60-preconception-diagnosis, cangjie-m95-prior-conception-probe, cangjie-m109-anchor-diagnosis]
 ---
 
 # 先有概念诊断：把"他怎么想"变成可干预的认知变量
