@@ -3,6 +3,7 @@ name: cangjie-m138-presentation-integrity
 description: |
   当你制作课件、图文材料、multimedia 内容，想知道图文该怎么排、什么该删、图配声音还是配文字，想削减"呈现方式造成的浪费"时使用。语言信号：「图文怎么排」「要不要配动画」「同一内容说两遍」「字太多还是图太多」「课件花哨但学不会」。适用于课件制作、多媒体设计、图文排版、教材呈现；不适用于内容本身有错的场景或动机问题。英文触发：split-attention effect / redundancy effect / modality effect / multimedia presentation design.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 效应群章「分散注意、冗余、通道」；第二节论7/论8；第三节表3-2课件制作；表6-1分散注意/冗余效应
 tags: [multimedia, split-attention, redundancy, modality, presentation]
 related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-element-interactivity, cangjie-m138-design-review-loop, cangjie-m138-worked-example-first]
