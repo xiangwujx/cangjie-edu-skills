@@ -966,3 +966,8 @@ John Seely Brown、Allan Collins、Paul Duguid, “Situated Cognition and the Cu
 - M132的非规范claim_status已统一为主张类型；M133—M139新增专门的职责交叉审计文件。
 - 当前46项accepted、49项provisional_source_limited；修复元数据不改变原著覆盖等级。
 - 详细记录：[M132—M139结构与关联复核](sources/m132-m139-structure-relation-audit-2026-12-28.md)。
+
+
+## 跨书整体验收
+
+跨书主题审计报告统一登记于 [跨书整体验收总索引](sources/cross-book-audit-master-index-2026-12-28.md)。截至2026-12-28已建立22份主题报告，覆盖学习机制、课程评价、研究证据、动机、价值、协作、学校制度、教育技术和语言读写等主题。该数量不代表845个Skill文件已经逐一完成跨书比对；具体范围和待办见总索引。
