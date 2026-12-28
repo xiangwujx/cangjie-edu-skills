@@ -3,8 +3,8 @@ name: cangjie-m97-three-f-self-training
 description: |
   当你想练某项技能但请不起/找不到好导师、想用录像和范本自己纠正、或想把反馈环节系统化时使用。语言信号：「没有教练怎么办」「请不起导师」「自己练怎么纠正」「怎么用录像改进」。适用于自学乐器、运动、写作、演讲、编程等有范本可对照的技能；不适用于完全没有客观范本的高新领域，也不替代高手的"你不知道自己不知道"式诊断。英文触发：3F / focus feedback fix / self training / video feedback / deliberate practice without a coach。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第6章「在生活中运用」；4.2「3F 原则（Focus, Feedback, Fix it）」；六·第五步「导师或反馈系统」；9.1「3F 自训仪」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: K. Anders Ericsson and Robert Pool, *Peak: Secrets from the New Science of Expertise*, Houghton Mifflin Harcourt / HarperCollins, United States first edition, 2016-04-05, 336 pages, ISBN 978-0-544-45625-9. The book is a popular synthesis co-written by Ericsson and science writer Robert Pool. Source coverage limit: official bibliographic record and complete nine-chapter contents checked; continuous 2016 book text was not obtained. The underlying Ericsson, Krampe and Tesch-Römer 1993 *Psychological Review* article was read in full, as was Ericsson's 2006 Chapter 38 in *The Cambridge Handbook of Expertise and Expert Performance*. These underlying sources do not substitute for the 2016 book text.
+source_chapter:候选原著章节：Chapter 6 “Principles of Deliberate Practice in Everyday Life”（仅据官方目录，2016年书正文未读）。Focus/Feedback/Fix it仅在授权中文译本节选和二手英文摘要中出现，本轮未取得英语原文连续段落；该候选保持pending，不验收为作者固定方法。旧解析文件4.2/六/9.1为内部锚点。
 tags: [self-training, feedback-loop, video-review, no-mentor, iterative-correction]
 related_skills: [cangjie-m97-deliberate-practice-loop, cangjie-m97-naive-practice-detector, cangjie-m97-mental-representation-engine, cangjie-m97-plateau-breaking]
 ---
