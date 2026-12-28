@@ -42,4 +42,4 @@
 
 ## 五、当前状态
 
-七项新稿均为draft。完成统一结构和交接复审后，仅可按internal_coherence_only验收。原著覆盖不得因内部逻辑验收而提升。
+七项Skill均已accepted，验收范围为internal_coherence_only；专项技能之间的职责边界和条件性调用关系已通过交叉审查。原著覆盖仍为bibliographic_and_partial_toc，1970年法文/英文连续正文未读取。2026-12-28按新库FRAMEWORK补入claim_status与quality_checks；本次结构复核不提升原著覆盖等级。
