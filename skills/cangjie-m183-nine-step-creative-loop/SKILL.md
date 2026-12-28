@@ -1,12 +1,12 @@
 ---
 name: cangjie-m183-nine-step-creative-loop
 description: |
-  当你要把一个具体学科主题、一节课或一次培训"创造性学习化"，需要一套从机制辨识到默会沉淀的完整可执行流程时使用。语言信号：「怎么把知识点讲活」「这一课怎么设计」「分数/力学怎么教才不枯燥」「从哪一步开始改」。适用于教学设计、课程改造、新人培训、家长辅导作业；不适用于纯记忆背诵任务或只需一次性告知的场合。英文触发：nine-step loop / creative learning design / teaching design loop / whole-to-analysis curriculum。
+  当你需要对一个主题进行端到端的创造性学习改造，且同时要处理学习机制辨识、完整情境、试误与勇气、分析时机、能力配比、价值审计和默会沉淀等多个环节时使用。语言信号：「需要把整套教学流程重新设计」「从学习机制一直检查到评价与默会经验」「多个教学环节彼此冲突，想做系统改造」。适用于跨环节课程重构、完整教学方案迭代和综合培训设计；不适用于只需选择一个局部动作或解决单一学习障碍的场合。英文触发：nine-step loop / end-to-end creative learning redesign / integrated teaching redesign。
 source_book: 《童年與解放》/《童年与解放》 — 黄武雄；本轮以2004年扩写版《童年與解放衍本》及2013年纪念版为主要参照。
 source_edition: Original edition: 人本教育基金會, Taipei, 1994 (the work was previously developed under the title 《人與世界》); 1995 second printing/edition. Expanded version: 左岸文化, 2004, *童年與解放衍本*, ISBN 9867865608. 20th-anniversary edition: 左岸文化, 2013, *童年與解放衍本*, 320 pp., ISBN 9789866723865. Simplified Chinese edition: *童年与解放*, 首都师范大学出版社, 2009, ISBN 9787811195101, 191 pp.; reprinted 2011.
 source_chapter: 扩写版相关章节关于创造性学习、经验、试误、抽象与教育解放的论述。九步闭环为解析者整合流程，不是作者原著明列的九步模型。
 tags: [nine-step-loop, teaching-design, creative-learning, curriculum, execution]
-related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-whole-utterance-trial, cangjie-m183-liberation-audit, cangjie-m183-tacit-guardian]
+related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-forest-before-trees, cangjie-m183-whole-utterance-trial, cangjie-m183-trial-error-reframe, cangjie-m183-liberation-audit, cangjie-m183-tacit-guardian]
 ---
 
 # 九步闭环：把一个主题改造成创造性学习
@@ -67,7 +67,7 @@ related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-whole-utterance-t
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m183-whole-utterance-trial` 的区别：整句试误是单一学习机制，九步闭环是包含它的完整操作总流程。
-- 与 `cangjie-m183-forest-before-trees` 的区别：森林律只管"整体先于分析"的次序，九步闭环覆盖机制辨识、配平、审计、默会等全链条。
+- 与 `cangjie-m183-forest-before-trees` 的区别：森林律只处理复杂学习中的整体进入与延迟分析；九步闭环仅在需要把多个环节整合成完整方案时调用。\n- 与 `cangjie-m183-trial-error-reframe` 的区别：试误正名术只处理错误观、心理安全和错误后的改进动作；九步闭环将试误放入更大的课程重构流程。
 
 ---
 
