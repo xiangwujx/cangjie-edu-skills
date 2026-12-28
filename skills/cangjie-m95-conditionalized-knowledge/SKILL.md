@@ -3,8 +3,8 @@ name: cangjie-m95-conditionalized-knowledge
 description: |
   当你发现学员"会算不会用""考试能答、生活不会用""知识点都学过却不会调用"，想把死知识变成活知识时使用。语言信号：「会做不会用」「知识是死的」「什么时候该用它」「学了一堆用不上」。适用于教学、培训、自学、知识管理、团队经验沉淀；不适用于纯记忆类任务或只需照流程执行的场合。英文触发：conditionalized knowledge / inert knowledge / if-then knowledge / knowing when to use.
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，4.2、六等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第2章「专家与新手的差异」；4.2「条件化知识」精释；六.第四步「条件化教学（Condition）」（其中4.2、六等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
+source_chapter:原著正式章节锚点：Chapter 2 “How Experts Differ from Novices”（p.31），关于专家知识的条件化、适用情境和流畅提取。旧Skill的“考试可提取、生活不可提取”不是原文引句；if-then标签为解释性表达，教学条件化步骤是本库操作化。
 tags: [conditional-knowledge, inert-knowledge, transfer, expertise, variation]
 related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-evidence-teaching-loop, cangjie-m95-four-centered-audit]
 ---
