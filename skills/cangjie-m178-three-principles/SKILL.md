@@ -3,7 +3,7 @@ name: cangjie-m178-three-principles
 description: |
   当你要检验一个方案/解释/作品是否"结构良好"，或需要在逻辑与直觉、局部与整体、丰富与简洁之间做平衡判断时使用。语言信号：「这个方案够不够优雅」「太复杂了还是太粗糙」「逻辑通但感觉不对」「怎么权衡简与全」。适用于方案评审、设计判断、写作修改、解题检验；不适用于只需套用明确标准的机械检查。英文触发：logic-nonlogic complement / structure-wholeness / harmony-simplicity / three methodological principles.
 source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
-source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_edition: Original edition: Harper & Brothers, New York, 1945, 224 pp., edited by Solomon E. Asch. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; the 1959 edition adds three chapters absent from the 1945 first edition: “The Bridge Problem,” “Plus Three, Minus Three,” and “The Square of a Binomial, Learning Arithmetic.” Later reprints include Harper & Row 1971 and the University of Chicago Press Phoenix edition 1982 (reprint of the enlarged edition). Springer/Birkhäuser 2020 reprints the 1945 first edition with a new introduction by Viktor Sarris; it is not the 1959 enlarged edition. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
 source_chapter: 原著关于逻辑与非逻辑、整体结构、和谐与简洁等论述。将这些内容压缩为“三条互补原则”是本Skill整合，不是已确认的Wertheimer原著正式命名模型。
 tags: [principles, complementarity, wholeness, simplicity, evaluation]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-not-recipe, cangjie-m178-aha-incubation, cangjie-m178-recentering]
@@ -13,7 +13,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 
 ## R — 原文 (Reading)
 
-> 「三条方法论原则：逻辑—非逻辑互补、结构—整体性、和谐—简单性。」【原文·逐字核验事实】
+ > 原著在不同论述中讨论逻辑与非逻辑、部分与整体、和谐与简洁等关系。本Skill把这些内容整理为三组互补检查维度；原著未确认以这三组作为正式命名的“三原则模型”。【转述·综合】
 
 — 据解析文本「6.3金句④」与「2.2核心立论6」【原文·多源核验】，锚点：3.1三原则模型、6.1论点5、6.2概念谱系（三原则）
 
@@ -31,11 +31,11 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：作为全书方法论立法（2.4、5.2闭环）
+### 案例 1：三组互补维度的分析者综合（Skill建构）
 - **问题**：如何在理论上收束"创造性思维不可还原为联结"这一主张？
-- **方法论的使用**：把案例背后的法则写成三条互补原则，作为"方法论立法"收尾。
-- **结论**：开篇对联想主义的死刑判决，在结尾三原则中获得执行方案。
-- **结果**：形成"宣判→移植→演示→改革→证人→立法→回到宣判"的完整闭环（5.2）。
+- **方法论的使用**：从多个章节中提取逻辑/非逻辑、部分/整体、和谐/简洁三组关系，整理为评审维度。
+- **结论**：这三组维度是本Skill的综合框架，不应声称Wertheimer在原著中正式列出三条原则。
+- **结果**：形成一个便于讨论结构质量的检查表；它不是原著章节结构或经验证的评分量表。
 
 ### 案例 2：高斯求和与平行四边形中的三原则（3.1、1.3）
 - **问题**：为什么切拼成矩形、首尾配对是"好的"重组？
