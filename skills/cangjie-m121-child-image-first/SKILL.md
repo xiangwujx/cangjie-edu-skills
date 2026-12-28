@@ -3,6 +3,7 @@ name: cangjie-m121-child-image-first
 description: |
   当你面对一个孩子、学生、下属或用户，发现自己的反应里带着"他就是这样的人"的预判，想先检查自己心中的对象形象再决定怎么做时使用。语言信号：「这孩子就是懒」「用户就是不配合」「我一看他就有意见」「先别急着定性」。适用于亲子、班级管理、领导力、产品与用户体验设计；不适用于纯事实核验或无需与人打交物的流程性任务。英文触发：image of the child / see the child as capable / before-you-teach belief / deficit framing.
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 第2章「历史、理念与基本原则：对话马拉古齐」；第3章「马拉古齐的故事、其他人的故事以及尊重儿童」；第二节「儿童意象论」；第八节「儿童形象先行」
 tags: [child-image, belief, stance, respect, transfer, education]
 related_skills: [cangjie-m121-hundred-languages-lens, cangjie-m121-listening-four-moves, cangjie-m121-following-leadership, cangjie-m121-emergent-project]
