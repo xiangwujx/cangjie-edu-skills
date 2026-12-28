@@ -1,0 +1,93 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 459,
+    "end": 465,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m123-aspiration-compass",
+      "related_skills": [
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m123-internalization-ladder",
+        "cangjie-m123-motivation-nine-step"
+      ],
+      "blob_sha": "247ae17c1b8dd388b93d9309e8241e4c7f886018"
+    },
+    {
+      "id": "cangjie-m123-autonomy-support-five",
+      "related_skills": [
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m123-controlling-informational-reframe",
+        "cangjie-m123-motivation-nine-step",
+        "cangjie-m92-intrinsic-motivation-three",
+        "cangjie-m154-motivation-three-plug",
+        "cangjie-m184-choice-conditions"
+      ],
+      "blob_sha": "88e09218f5968da911a8f923908c819b4b767cc9"
+    },
+    {
+      "id": "cangjie-m123-controlling-informational-reframe",
+      "related_skills": [
+        "cangjie-m123-soma-reward-test",
+        "cangjie-m123-autonomy-support-five",
+        "cangjie-m123-internalization-ladder"
+      ],
+      "blob_sha": "b351de2f157c225544c93dda894d4bd8925ba17a"
+    },
+    {
+      "id": "cangjie-m123-internalization-ladder",
+      "related_skills": [
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m123-controlling-informational-reframe",
+        "cangjie-m123-autonomy-support-five"
+      ],
+      "blob_sha": "b927f09c7d3ccd392d051bcd49a911d19eb2ca60"
+    },
+    {
+      "id": "cangjie-m123-motivation-nine-step",
+      "related_skills": [
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m123-soma-reward-test",
+        "cangjie-m123-autonomy-support-five"
+      ],
+      "blob_sha": "de063e3ba7c580a2960d62cee65e1b5b98e0c9b8"
+    },
+    {
+      "id": "cangjie-m123-soma-reward-test",
+      "related_skills": [
+        "cangjie-m123-three-needs-audit",
+        "cangjie-m123-controlling-informational-reframe",
+        "cangjie-m123-motivation-nine-step"
+      ],
+      "blob_sha": "9ccc014c49cf0613f5ad71942a4c5c63d27358b1"
+    },
+    {
+      "id": "cangjie-m123-three-needs-audit",
+      "related_skills": [
+        "cangjie-m123-soma-reward-test",
+        "cangjie-m123-autonomy-support-five",
+        "cangjie-m123-motivation-nine-step",
+        "cangjie-m92-intrinsic-motivation-three",
+        "cangjie-m154-motivation-three-plug",
+        "cangjie-m184-self-efficacy-switch",
+        "cangjie-m184-choice-conditions"
+      ],
+      "blob_sha": "5b74275b6e7744576a31476d18855291f51b2ccd"
+    }
+  ],
+  "audit_flags": [
+    "M123 autonomy-support and three-needs nodes link to M92/M154/M184; verify distinct theoretical lineage and avoid collapsing self-determination concepts into generic motivation triggers.",
+    "M123 reward-test, internalization and motivation-loop links are reciprocal; inspect whether the sequence is explanatory, diagnostic or operational."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
