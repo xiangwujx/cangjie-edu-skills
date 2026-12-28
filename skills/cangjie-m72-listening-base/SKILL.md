@@ -4,7 +4,8 @@ description: |
   当你需要把佐藤学“倾听本位”的课堂观落实为教师与学生相互倾听的教学姿态，检查教师是否垄断话语、是否给学生留下表达和思考空间时使用。重点是课堂中的倾听文化和教师自我约束，不提供通用的复述、情绪解码或会谈主持协议。英文触发：Manabu Sato listening-centered classroom / listening as pedagogical foundation / quiet teacher.
 
 source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
-source_chapter: 1.2核心立论·立论二（倾听基点论）；4.2核心概念精释「倾听」；2.3认知贡献「倾听体检表」；六.三倾听本位；九.1「倾听本位律」；7.2核心短句
+source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840。
+source_chapter: 解析文件内部锚点涉及倾听本位及课堂实践；具体对应原著章节标题与页码尚待逐页核定，不将内部编号视为原著章节。
 tags: [listening, acceptance, quiet-teacher, foundation, communication]
 related_skills: [cangjie-m72-positioning-awareness, cangjie-m72-flower-seed-diagnosis, cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture, cangjie-m73-listening-first-protocol, cangjie-m79-engrossment-listening, cangjie-m121-listening-four-moves]
 ---
