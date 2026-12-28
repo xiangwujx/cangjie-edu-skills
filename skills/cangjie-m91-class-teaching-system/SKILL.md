@@ -3,8 +3,8 @@ name: cangjie-m91-class-teaching-system
 description: |
   当你设计一套教学/培训的组织方式（分班、排课、进度统一），或想审计一所机构的"时间表、考试、统一教材"是助长学习还是沦为规训时使用。语言信号：「怎么分班排课」「统一进度好不好」「时间表是不是太死」「学校像工厂」。适用于学校/培训制度设计、教育批判、组织管理反思；不适用于个别化一对一教学，也不把班级制当成天然进步。英文触发：classroom teaching / grading system / standardized schedule / discipline critique.
 source_book: 《大教学论》 夸美纽斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
-source_chapter: 制度章「班级授课制与学年制」；第4章「F5 制度框架」；第7章「具名对手：福柯《规训与惩罚》」；第8章「实操方法论⑤ 制度观察」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Johannes Amos Comenius, *Didactica Magna, universale omnes omnia docendi artificium exhibens*, first publicly printed in 1657 in Amsterdam as Part I of *Opera didactica omnia*, printed by Christophorus Cunradus and Gabriel a Roy with support from Laurentius de Geer. The Latin text was formed/revised c.1633–1638; the earlier Czech *Didaktika* (c.1628–1632) is a conceptual predecessor, not a verbatim source text. Source coverage: CAMENA's 1657 scan and Latin transcription, title page, author's preface, complete 33-chapter contents and relevant passages in Chapters 1, 13–17, 21 and 26–32 were checked/read; the full 33 chapters were not read page by page. 1957 facsimile and 1986 *Opera Omnia* 15/I are comparison editions, not the first publication.
+source_chapter:原著正式章节锚点：Chapters 27–32，涉及四级学校、班级/学年组织和学校普遍秩序。班级授课、时间安排和分级有原文依据；福柯《规训与惩罚》是后世批判，不是Comenius原文。旧解析文件F5/F7、模型和制度观察流程均为内部锚点。
 tags: [classroom, grading, schedule, standardization, discipline-critique]
 related_skills: [cangjie-m91-teach-less-learn-more, cangjie-m91-four-tier-system, cangjie-m91-bounded-discipline, cangjie-m91-imitate-nature]
 ---
