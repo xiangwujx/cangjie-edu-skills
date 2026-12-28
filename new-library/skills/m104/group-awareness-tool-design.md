@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: chapter_summary_plus_operational_extension
 source_book_role: edited_handbook_chapter_text_unavailable
 tags: [group-awareness, CSCL, collaboration-tools, shared-information]
-related_skills: [cangjie-m104-collaborative-regulation-analysis, cangjie-m104-mobile-cscl-design]
+related_skills: [cangjie-m104-collaborative-regulation-analysis, cangjie-m104-mobile-cscl-design, merrill-structured-peer-interaction]
 ---
 
 # 群体意识工具设计：让协作过程可见、可讨论
