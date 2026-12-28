@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 851,
+    "end": 857,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m178-s1-s2-restructuring",
+      "related_skills": [
+        "cangjie-m178-reproductive-vs-productive",
+        "cangjie-m178-recentering",
+        "cangjie-m178-aha-incubation",
+        "cangjie-m178-three-principles"
+      ],
+      "blob_sha": "64576e280bb48b8538301316df2c8c453e3a2a68"
+    },
+    {
+      "id": "cangjie-m178-teach-structure-not-recipe",
+      "related_skills": [
+        "cangjie-m178-reproductive-vs-productive",
+        "cangjie-m178-recentering",
+        "cangjie-m178-restructuring-tutoring",
+        "cangjie-m178-aha-incubation"
+      ],
+      "blob_sha": "81000f09e0b81066b5c18061d2a39727ec90eed5"
+    },
+    {
+      "id": "cangjie-m178-three-principles",
+      "related_skills": [
+        "cangjie-m178-s1-s2-restructuring",
+        "cangjie-m178-teach-structure-not-recipe",
+        "cangjie-m178-aha-incubation",
+        "cangjie-m178-recentering"
+      ],
+      "blob_sha": "633f43a5feb8323950b1a000445c23bf3b185594"
+    },
+    {
+      "id": "cangjie-m179-confucian-inquiry-community",
+      "related_skills": [
+        "cangjie-m179-reconceptualization-third-way",
+        "cangjie-m179-critical-moment-timing",
+        "cangjie-m179-teacher-co-reflection",
+        "cangjie-m175-community-of-inquiry"
+      ],
+      "blob_sha": "eddb25d566732d5fbd818a0e1f06eab3d1c8bc3c"
+    },
+    {
+      "id": "cangjie-m179-critical-moment-timing",
+      "related_skills": [
+        "cangjie-m179-confucian-inquiry-community",
+        "cangjie-m179-three-questions-audit",
+        "cangjie-m179-local-stimuli-filter"
+      ],
+      "blob_sha": "d59d3fd6b573bb9f80087812dcd7e470627656ef"
+    },
+    {
+      "id": "cangjie-m179-dual-track-assessment",
+      "related_skills": [
+        "cangjie-m179-three-questions-audit",
+        "cangjie-m179-local-stimuli-filter",
+        "cangjie-m179-teacher-co-reflection"
+      ],
+      "blob_sha": "3218c4ea2e2a92b0dbfa020550d8774e272b1aa5"
+    },
+    {
+      "id": "cangjie-m179-local-stimuli-filter",
+      "related_skills": [
+        "cangjie-m179-critical-moment-timing",
+        "cangjie-m179-three-questions-audit",
+        "cangjie-m179-dual-track-assessment"
+      ],
+      "blob_sha": "753b6968cc8d533c532c6bc4cc09fe3b075bc750"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
