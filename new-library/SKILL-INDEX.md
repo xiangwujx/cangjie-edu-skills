@@ -179,6 +179,117 @@
 **当前状态：启动中。** 先确认原著版本、出版信息、现有旧Skill候选及其来源映射；按用户指令以内部逻辑自洽、职责边界、输入输出和交接关系作为验收标准，不因无结果入口反复追查。
 
 
+## m67 — Henry M. Wellman, *Making Minds: How Theory of Mind Develops* (2014)
+
+原著语言：英语。Oxford University Press，2014，ISBN 9780199334919，在线ISBN 9780190207472，DOI 10.1093/acprof:oso/9780199334919.001.0001。正文结构为导论加14章。2014年全书连续正文未读取；已核对OUP官方书目、目录及若干章节摘要。Wellman与Liu 2004年“Scaling of Theory-of-Mind Tasks”原始论文全文已直接读取，五项Guttman量表必须归于2004年论文，不归为2014年书籍原创。source_coverage为bibliographic_and_partial_chapter_abstracts_plus_2004_primary_article。
+
+**当前状态：7项Skill内部逻辑验收通过。** 已区分概念理解与任务表现、发展层次、错误信念任务、语言支持、文化测量校准及理论论解释框架；不以单一错误信念任务代表完整ToM，也不将发展层次与五项量表混为一谈。
+
+| Skill ID | 名称 | 文件 |
+|---|---|---|
+| wellman-concept-performance-audit | 概念理解与任务表现区分 | [concept-vs-performance.md](skills/m67/concept-vs-performance.md) |
+| wellman-cultural-calibration | 心智理论测评的文化与语言校准 | [cultural-calibration.md](skills/m67/cultural-calibration.md) |
+| wellman-liu-five-item-tom-scale | Wellman—Liu五项心智理论量表 | [five-task-scale.md](skills/m67/five-task-scale.md) |
+| wellman-language-scaffold | 心理状态语言与对话支持 | [language-scaffold.md](skills/m67/language-scaffold.md) |
+| wellman-theory-of-mind-developmental-levels | 心智理论发展层次地图 | [level-ladder.md](skills/m67/level-ladder.md) |
+| wellman-false-belief-task-evidence | 错误信念任务的证据边界 | [theory-of-mind-window.md](skills/m67/theory-of-mind-window.md) |
+| wellman-theory-theory-lens | 心智理论论解释透镜 | [theory-theory-lens.md](skills/m67/theory-theory-lens.md) |
+
+- 最终验收：`sources/m67-final-acceptance-2026-12-27.md`
+- 来源审计：`sources/m67-wellman-making-minds-2014-source-audit.md`
+- 职责交接：`sources/m67-skill-handoff-contracts-2026-12-27.md`
+
+
+## m68 — Henry A. Giroux, *On Critical Pedagogy* (2011)
+
+原著语言：英语。Continuum，2011年初版，183页，九篇论文/访谈。2011年文集连续正文未读取；2020年第二版不与目标版本混同。source_coverage为partial_2011_publisher_contents。三项跨书复用Skill直接调用m66规范版，其他Skill为本书主题操作化、跨书延伸或分析者综合。
+
+| Skill ID | 名称 | 文件 |
+|---|---|---|
+| giroux-border-crossing-pedagogy | 边界跨越与知识再语境化 | [border-crossing-pedagogy.md](skills/m68/border-crossing-pedagogy.md) |
+| giroux-educated-hope | 有教养的希望与批判性行动 | [educated-hope.md](skills/m68/educated-hope.md) |
+| giroux-hidden-curriculum-reuse | 隐性课程透镜（复用规范版） | [hidden-curriculum-lens.md](skills/m68/hidden-curriculum-lens.md) |
+| giroux-ideological-critique | 意识形态批判与概念重构 | [ideological-critique.md](skills/m68/ideological-critique.md) |
+| giroux-knowledge-politics-audit | 课程知识选择与文化政治审计 | [knowledge-politics-audit.md](skills/m68/knowledge-politics-audit.md) |
+| giroux-resistance-reading-reuse | 抵抗解读（复用规范版） | [resistance-reading.md](skills/m68/resistance-reading.md) |
+| giroux-transformative-intellectual-reuse | 转化型知识分子（复用规范版） | [transformative-intellectual.md](skills/m68/transformative-intellectual.md) |
+
+- 最终验收：`sources/m68-final-acceptance-2026-12-27.md`
+- 职责交接：`sources/m68-skill-handoff-contracts-2026-12-27.md`
+
+
+## m69 — Ivan Illich, *Deschooling Society* (1971)
+
+原著语言：英语。Harper & Row，1971年初版，116页，导论加七章。完整英文文本副本已读取；文本由第三方托管，初版扫描身份限制保留。source_coverage为full_text_copy_read_with_scan_provenance_limit。已修正1971年原著未使用“radical monopoly”术语的误归属。
+
+| Skill ID | 名称 | 文件 |
+|---|---|---|
+| illich-concept-reversal-audit | 学校化概念逆转审计 | [concept-reversal-audit.md](skills/m69/concept-reversal-audit.md) |
+| illich-diagnosis-solution-gap-audit | 制度诊断与替代方案对应审计 | [diagnosis-solution-gap-audit.md](skills/m69/diagnosis-solution-gap-audit.md) |
+| illich-epimethean-limit-check | Epimethean希望与制度限度审查 | [epimethean-limit-check.md](skills/m69/epimethean-limit-check.md) |
+| illich-hidden-curriculum-decode | 学校仪式与隐性课程解码 | [hidden-curriculum-decode.md](skills/m69/hidden-curriculum-decode.md) |
+| illich-institution-spectrum-lens | 制度谱系与共生性分析 | [institution-spectrum-lens.md](skills/m69/institution-spectrum-lens.md) |
+| illich-learning-web-design | 学习网络与教育资源接入设计 | [learning-web-design.md](skills/m69/learning-web-design.md) |
+| illich-school-institutional-monopoly-audit | 学校制度垄断审计（与后期激进垄断概念区分） | [radical-monopoly-test.md](skills/m69/radical-monopoly-test.md) |
+
+- 最终验收：`sources/m69-final-acceptance-2026-12-27.md`
+- 职责交接：`sources/m69-skill-handoff-contracts-2026-12-27.md`
+
+
+## m70 — Elizabeth S. Spelke, *What Babies Know: Core Knowledge and Composition, Volume 1* (2022)
+
+原著语言：英语。Oxford University Press，2022年，导论加10章。官方书目、完整目录及部分章节摘要已核；2022年全书连续正文未读取。另以Spelke 2000年论文和Spelke与Kinzler 2007年论文作补充直接来源，三者时间与来源层级分开。source_coverage为partial_2022_abstracts_plus_2000_2007_articles。
+
+| Skill ID | 名称 | 文件 |
+|---|---|---|
+| spelke-building-blocks-lens | 核心知识建构块识别 | [building-blocks-lens.md](skills/m70/building-blocks-lens.md) |
+| spelke-combination-flexibility | 核心系统组合与灵活性分析 | [combination-flexibility.md](skills/m70/combination-flexibility.md) |
+| spelke-cross-species-convergence | 跨物种认知证据与演化推断 | [cross-species-convergence.md](skills/m70/cross-species-convergence.md) |
+| spelke-domain-specificity-check | 核心知识领域特异性检验 | [domain-specificity-check.md](skills/m70/domain-specificity-check.md) |
+| spelke-evidence-weight-audit | 核心知识证据承重审计 | [evidence-weight-audit.md](skills/m70/evidence-weight-audit.md) |
+| spelke-core-knowledge-research-workflow | 核心知识研究工作流 | [five-step-discovery-loop.md](skills/m70/five-step-discovery-loop.md) |
+| spelke-signature-limits-analysis | 核心知识系统标志性限制分析 | [signature-limits-diagnosis.md](skills/m70/signature-limits-diagnosis.md) |
+
+- 最终验收：`sources/m70-final-acceptance-2026-12-27.md`
+- 职责交接：`sources/m70-skill-handoff-contracts-2026-12-27.md`
+
+
+## m71 — 佐藤学, 『教室と学校の未来へ―学びのイノベーション』 (2023)
+
+原著语言：日语。小学馆，2023年，175页，三部。2025年中文译本仅作辅助对照；日文连续正文未读取。source_coverage为partial_2023_japanese_contents。九步改革路径、三原理三问、三层系统地图和技术放大器均标记为本库操作化或分析框架，不冒充作者原文固定方法。
+
+| Skill ID | 名称 | 文件 |
+|---|---|---|
+| sato-exploratory-dialogue | 探究性对话与互相倾听 | [exploratory-dialogue.md](skills/m71/exploratory-dialogue.md) |
+| sato-gradual-reform-path | 学校改革的渐进实施路径 | [gradual-reform-path.md](skills/m71/gradual-reform-path.md) |
+| sato-shared-challenging-design | 共有学习与挑战性任务设计 | [shared-challenging-design.md](skills/m71/shared-challenging-design.md) |
+| sato-technology-culture-coupling-audit | 技术与学习文化耦合审查 | [tech-amplifier-law.md](skills/m71/tech-amplifier-law.md) |
+| sato-learning-scene-three-dimension-lens | 学习现场三维观察透镜（旧称三原理） | [three-principles-lens.md](skills/m71/three-principles-lens.md) |
+| sato-learning-community-three-layer-map | 学习共同体三层关系地图（旧称三子系统） | [three-subsystems-lens.md](skills/m71/three-subsystems-lens.md) |
+| sato-vision-leadership | 学校愿景共建与专业领导 | [vision-leadership.md](skills/m71/vision-leadership.md) |
+
+- 最终验收：`sources/m71-final-acceptance-2026-12-27.md`
+- 职责交接：`sources/m71-skill-handoff-contracts-2026-12-27.md`
+
+
+## m72 — 佐藤学, 『教師花伝書―専門家として成長するために』 (2009)
+
+原著语言：日语。小学馆，2009年，207页，三部、24篇连载文章。2016年中文译本仅作辅助对照；日文连续正文未读取。source_coverage为partial_2009_japanese_contents。花/种隐喻的思想来源与世阿弥《風姿花伝》相关；五向学习分类为本库概括；居方不缩减为物理站位；旧版硬阈值和话术规则不归为作者原文。
+
+| Skill ID | 名称 | 文件 |
+|---|---|---|
+| sato-classroom-event-research | 课堂事件研究与事实反思 | [classroom-event-research.md](skills/m72/classroom-event-research.md) |
+| sato-collegial-fact-culture | 同僚性与事实导向的专业共研 | [collegial-fact-culture.md](skills/m72/collegial-fact-culture.md) |
+| sato-craft-body-practice | 教师技艺的身体实践与持续锤炼 | [craft-body-practice.md](skills/m72/craft-body-practice.md) |
+| sato-five-source-learning-map | 教师持续学习的五类来源地图 | [five-direction-learning.md](skills/m72/five-direction-learning.md) |
+| sato-flower-seed-reflection | 花与种的专业实践反思 | [flower-seed-diagnosis.md](skills/m72/flower-seed-diagnosis.md) |
+| sato-listening-foundation | 倾听儿童与学习者的声音 | [listening-base.md](skills/m72/listening-base.md) |
+| sato-teacher-ikata-awareness | 教师居方与关系位置觉察 | [positioning-awareness.md](skills/m72/positioning-awareness.md) |
+
+- 最终验收：`sources/m72-final-acceptance-2026-12-27.md`
+- 职责交接：`sources/m72-skill-handoff-contracts-2026-12-27.md`
+
+
 ## m73 — 佐藤学《授業を変える・学校が変わる》（2000）
 
 原著语言：日语。小学馆2000年8月出版，ISBN 978-4-09-837335-2。中文《静悄悄的革命》为该作品的中文译本题名。佐藤学官方网站明确将2003年李季湄译本对应到此日文原著；CiNii与Kinokuniya书目确认四部分目录概要。
