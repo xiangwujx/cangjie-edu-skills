@@ -1,0 +1,105 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 396,
+    "end": 402,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m115-naming-method",
+      "related_skills": [
+        "cangjie-m115-need-verify",
+        "cangjie-m115-trial-match-learning",
+        "cangjie-m115-output-loop"
+      ],
+      "blob_sha": "feeb794bf2baba9d9d3aacbeb46551524f33d93d"
+    },
+    {
+      "id": "cangjie-m115-need-verify",
+      "related_skills": [
+        "cangjie-m115-naming-method",
+        "cangjie-m115-mismatch-attribution",
+        "cangjie-m115-trial-match-learning"
+      ],
+      "blob_sha": "ef7e01a49b122bf5d19da6d7a9e54cedb736c76e"
+    },
+    {
+      "id": "cangjie-m115-output-loop",
+      "related_skills": [
+        "cangjie-m115-naming-method",
+        "cangjie-m115-isolation-method",
+        "cangjie-m115-trial-match-learning"
+      ],
+      "blob_sha": "545615962eae5e99358ecc8c29550fe90da76c53"
+    },
+    {
+      "id": "cangjie-m115-trial-match-learning",
+      "related_skills": [
+        "cangjie-m115-mismatch-attribution",
+        "cangjie-m115-learning-fit-diagnosis",
+        "cangjie-m115-need-verify"
+      ],
+      "blob_sha": "ef0ea882e982f5857bf97b615f799f14a2032cfa"
+    },
+    {
+      "id": "cangjie-m116-alignment-chain",
+      "related_skills": [
+        "cangjie-m116-evaluation-mode",
+        "cangjie-m116-course-analysis-five-step",
+        "cangjie-m116-implementation-orientation",
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m119-backward-design",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "75aa09ea8dcaed2285a3c8b7bd47af593e9b9a11"
+    },
+    {
+      "id": "cangjie-m116-course-analysis-five-step",
+      "related_skills": [
+        "cangjie-m116-definition-awareness",
+        "cangjie-m116-three-foundation-audit",
+        "cangjie-m116-curriculum-goal-orientation",
+        "cangjie-m116-curriculum-goal-determination",
+        "cangjie-m116-curriculum-content-orientations",
+        "cangjie-m116-content-selection-criteria",
+        "cangjie-m116-content-organization-principles",
+        "cangjie-m116-alignment-chain",
+        "cangjie-m116-implementation-orientation",
+        "cangjie-m116-evaluation-mode",
+        "cangjie-m116-process-inquiry-model",
+        "cangjie-m116-practical-inquiry-model",
+        "cangjie-m116-critical-inquiry-model",
+        "cangjie-m116-curriculum-theory-construction",
+        "cangjie-m116-curriculum-issues-analysis",
+        "cangjie-m116-curriculum-futures-inquiry",
+        "cangjie-m116-paradigm-positioning"
+      ],
+      "blob_sha": "d6f35fde8f8e510e140c826bc7f746d15f978a79"
+    },
+    {
+      "id": "cangjie-m116-definition-awareness",
+      "related_skills": [
+        "cangjie-m116-three-foundation-audit",
+        "cangjie-m116-course-analysis-five-step",
+        "cangjie-m116-alignment-chain",
+        "cangjie-m151-definition-spectrum"
+      ],
+      "blob_sha": "7e8a13275b4650bd66f4c737c0638a8636807e9a"
+    }
+  ],
+  "audit_flags": [
+    "M116 course-analysis-five-step has 17 outgoing references. High-degree node; inspect whether this is a genuine index/orchestrator node or an over-broad related_skills list.",
+    "M116 alignment-chain includes cross-book references to M113, M117, M119, M163; verify typed relation and intended direction."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
