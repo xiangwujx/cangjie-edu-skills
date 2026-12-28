@@ -3,8 +3,8 @@ name: cangjie-m102-pedagogic-rights
 description: |
   当你诊断完教育中的再生产/控制之后，想知道"该争取什么、用什么衡量教学正义"，或要检验一个方案是否公正时使用。语言信号：「诊断完了怎么办」「教学正义怎么衡量」「提升包容参与」「教育能赋权吗」。适用于教育政策评估、教学正义审计、改革方案的规范检验、从诊断转向行动；不适用于纯结构诊断或只需操作步骤的场合。英文触发：pedagogic rights / enhancement / inclusion / participation / pedagogic justice.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 教学权利篇；F5权利框架；核心立论⑨；第6章核心论点6；第8章模型5教学权利清单；第5章五步流程第5步（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
+source_edition: Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, Rowman & Littlefield, 2000 revised edition, *Class, Codes and Control*, Vol. 5, ISBN 0-8476-9575-1 (hardcover), 0-8476-9576-X / 9780847695768 (paperback). First edition 1996. The 2000 revision contains an introduction and 11 chapters; Chapters 4, 9 and 11 are additions/revisions, while other chapters revise earlier papers and volumes. Source coverage: publisher-authorized preview includes bibliographic pages, contents, revised-edition introduction and the original-edition introduction “Democracy and Pedagogic Rights” in continuous text; continuous full text of 2000 Chapters 1–11 was not obtained. Distinct source works include Bernstein (1975), *Class, Codes and Control* Vol. III (1977), “Code, Modalities and the Process of Cultural Reproduction” (1981), Vol. IV (1990), and “Vertical and Horizontal Discourse” (1999); these are not interchangeable with the 2000 book.
+source_chapter:原著正式锚点：2000修订版原版导论“Democracy and Pedagogic Rights”（连续文本已读）。三项权利为enhancement、inclusion、participation；participation涉及秩序的建构、维持和改变，不只是知识建构。旧Skill F3/F4、模型3和评分表均为内部锚点。
 tags: [pedagogic-rights, enhancement, inclusion, participation, justice]
 related_skills: [cangjie-m102-device-three-rules, cangjie-m102-classification-audit, cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum]
 ---
