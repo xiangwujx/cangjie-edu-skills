@@ -46,7 +46,7 @@ claim_status: [original_explicit, operationalization]
 - 不把1978年编辑版的插入内容直接归为该俄文原文。
 
 ## 职责交接
-游戏情境分析交给play-development-analysis；符号调节行为交给sign-mediated-self-regulation。
+游戏情境分析交给play-development-analysis；符号调节行为交给sign-mediated-self-regulation。早期读写序列可关联M125读写发展、M144声音与词语学习，以及M139语言符号系统。
 
 ## 验收
 1935年俄文来源直接支持；内部逻辑验收通过。
