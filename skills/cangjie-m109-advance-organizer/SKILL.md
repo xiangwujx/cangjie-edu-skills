@@ -3,8 +3,8 @@ name: cangjie-m109-advance-organizer
 description: |
   当你要把一块新知识/新内容讲给别人，却担心对方"没有接收框架、听了也挂不住"时使用。语言信号：「怎么导入」「怎么让新内容接得上」「桥怎么搭」「学生没有锚点」。适用于备课开场、汇报引入、写作承接、产品新手引导；不适用于纯机械记背、对方对领域完全陌生到无任何旧知可挂的场合。英文触发：advance organizer / cognitive bridge / anchoring / scaffolding new material.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第6章「STEP 3 组织者设计」；4.2「先行组织者（Advance Organizer）」；7.2核心短句5；6.2「组织者质量三检」（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: David P. Ausubel, *Educational Psychology: A Cognitive View*, Holt, Rinehart and Winston, New York, 1968 single-author first edition, xviii + 685 pages, ISBN 9780030696404 / 0030696402, Library of Congress Control Number 68020077. Exclude the 1978 version that adds Joseph D. Novak and Helen Hanesian, and the 1976 Spanish translation. Source coverage: a third-party hosted 662-page English scan/OCR contains title/copyright pages, Ausubel's January 1968 preface, full 17-chapter contents, body, references and index; core chapters were searched and sampled, not every page proofread. The scan is not publisher-authorized, OCR has recognition errors, and printed pagination differs from scan pages.
+source_chapter:原著正式章节锚点：Chapter 4 “Cognitive Structure and Transfer”，先行组织者集中于印刷页147–160；认知结构和锚定观念背景见pp.127–146。撤销旧Skill“三条件为逐字原文”的伪引语；三项检查是本库操作化。删除无来源d≈0.20–0.40效应量及未核实案例。
 tags: [advance-organizer, anchoring, bridge, meaningful-learning, instructional-design]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-five-step-lesson-loop, cangjie-m109-forgetting-rediagnosis]
 ---
