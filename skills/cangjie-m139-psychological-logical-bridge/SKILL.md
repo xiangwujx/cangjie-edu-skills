@@ -3,6 +3,7 @@ name: cangjie-m139-psychological-logical-bridge
 description: |
   当你要向他人讲解一个逻辑上正确但对方听不进去的内容、写教学材料或做谈判沟通，需要从对方已有经验出发而不是从定义出发时使用。语言信号：「道理是对的但他就是不听」「怎么讲他能懂」「从哪开始讲」「教材太抽象」。适用于授课、写作、科普、谈判、跨专业沟通；不适用于双方前提悬殊、无法共享事实基础的对话。英文触发：psychological and logical / start from learner's experience / bridge to logic / teach from where they are.
 source_book: 《我们怎样思维》 约翰·杜威
+source_edition: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
 source_chapter: 第五章「心理与逻辑」；第三节F5心理—逻辑框架；第八节心理—逻辑双向桥；第八节实操方法论（AI协作）
 tags: [psychological-logical, communication, teaching, scaffold, translation]
 related_skills: [cangjie-m139-reflective-thinking-lens, cangjie-m139-perplexity-first, cangjie-m139-inquiry-loop]
