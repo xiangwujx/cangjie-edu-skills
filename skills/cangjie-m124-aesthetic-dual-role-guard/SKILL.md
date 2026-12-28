@@ -3,6 +3,7 @@ name: cangjie-m124-aesthetic-dual-role-guard
 description: |
   当你要设计美育/审美/艺术相关方案，纠结它该独立发展感情还是为德育智育服务，或发现美育总被主科挤占、沦为工具时使用。语言信号：「美育有什么用」「艺术课给主科让路」「以美育人」「别把美育变成技能训练」。适用于美育课程设计、艺术活动定位、教育方案目的与手段梳理；不适用于纯艺术技能训练课或德育/智育的方案设计。英文触发：aesthetic education dual role / beauty as means and end / 美育双重地位 / melt affections。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 美育段「美育双重地位句」；第2节总纲·美育枢纽；第3节F4-F5美育目的/手段框架；第8节认知迁移·美育双重地位守护
 tags: [aesthetic-education, dual-role, purpose-means, safeguard]
 related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design, cangjie-m124-mindful-guard, cangjie-m126-capability-first-design, cangjie-m126-narrative-imagination, cangjie-m79-care-education-four]
