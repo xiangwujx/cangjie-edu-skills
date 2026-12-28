@@ -4,7 +4,7 @@ description: |
   当你需要澄清公平、正义、真理、共同体、责任等概念，并分析它们之间的关系、标准和实际应用时使用。语言信号：「概念讲不清」「什么叫公平」「理由和证据如何区分」「如何做概念分析」。适用于哲学课程、跨学科概念教学和批判性读写；概念清单是代表性工具，不是固定目录。英文触发：conceptual analysis / concept formation / regulative ideas / philosophy in curriculum.
 source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
 source_edition: 1st ed., Cambridge University Press, 1991, 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: 《教育中的思维：培养有智慧的儿童》, 华东师范大学出版社, 2023, ISBN 9787576034806.
-source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.4关于规范性概念（约pp.98—105），Ch.8 “Thinking Skills”中关于概念形成、概念分析及探究/推理/信息组织/翻译技能的讨论（约pp.178—191）。
+source_chapter: *Thinking in Education* (2003, 2nd ed.), Ch.1关于反思性教育核心概念，Ch.4关于规范性概念（约pp.98—105），Ch.8 “Thinking Skills”中关于概念形成、概念分析及探究/推理/信息组织/翻译技能的讨论。
 tags: [philosophy-curriculum, conceptual-analysis, concepts-as-tools, critical-literacy, interdisciplinary]
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop]
 ---
@@ -13,21 +13,27 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 
 ## R — 原著依据 (Reading)
 
-Lipman在第四章讨论可用于组织哲学探究的规范性概念，包括真理、共同体、人、审美、正义和善等；第八章则讨论思维技能的主要类别，以及概念形成和概念分析。
+Lipman在第一章讨论反思性教育的核心概念，包括探究、共同体、理性、判断、创造性和自主性；第四章讨论真理、共同体、人、审美、正义和善等规范性概念；第八章讨论探究、推理、信息组织和翻译等思维技能类别，以及概念形成与分析。
 
 【原著内容概述】
 
-— 本Skill的“哲学概念工具箱”是把作者讨论的概念与思维技能转化为课堂分析工具；其中概念清单是代表性选取，不是封闭的官方目录。
+— 本Skill的“哲学概念工具箱”整合了不同章节的概念资源与思维技能；这些概念组各有用途，不是作者给出的单一封闭清单。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-哲学概念不是孤立的词语定义，而是与其他概念、判断标准和生活情境相互关联的意义结构。理解“正义”，需要联系权利、责任、平等、规则和具体情境；理解“真理”，需要考察证据、理由、解释和可修正性。
+Lipman把概念放在反思性教育和探究活动中理解。概念不是孤立的词语定义，而是与其他概念、判断标准和生活情境相互关联的意义结构。
 
-Lipman在第四章讨论真理、共同体、人、审美、正义和善等规范性概念；第八章把思维技能分为探究、推理、信息组织和翻译等主要类型，并讨论概念形成与分析。本Skill把这些内容整合为工具箱：先识别概念，再分析概念关系，最后在具体问题中检验和修订。
+本Skill区分三个概念资源层次：
 
-本Skill列举的概念不构成固定清单。不同学科和问题可以引入其他概念；“理由”“证据”等也可作为相关分析概念，但不应与作者列举的规范性概念混为一谈。
+1. **反思性教育的核心概念**：探究、共同体、理性、判断、创造性、自主性。
+2. **规范性概念**：真理、共同体、人、审美、正义、善。
+3. **思维技能类别**：探究、推理、信息组织、翻译/转换。
+
+这些概念组不是同一层级，也不是穷尽所有哲学概念的固定目录。理解“正义”，需要联系权利、责任、平等、规则和具体情境；理解“真理”，需要考察证据、理由、解释和可修正性。
+
+本Skill把这些内容整合为工具箱：先识别当前问题中的核心概念，再分析概念关系，最后在具体案例中检验和修订。理由、证据等可作为相关分析概念，但不应与作者列举的规范性概念混为一谈。
 
 关键边界：概念分析必须联系知识内容和实际情境，不能变成脱离问题的词语游戏。
 
