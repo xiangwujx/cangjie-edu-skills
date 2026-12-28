@@ -3,8 +3,8 @@ name: cangjie-m91-teach-less-learn-more
 description: |
   当你把内容讲得越多、学生反而学得越少，想"砍内容、加练习"提升学习深度时使用。语言信号：「讲了很多他们没记住」「覆盖不完」「少讲点多练点」「翻转课堂怎么做」。适用于课程瘦身、企业培训、备考复习设计、任何"教得累学得浅"的场合；不适用于以覆盖率为硬指标的应试冲刺，也不把"少教"当成降低要求。英文触发：teach less learn more / less is more / coverage trap / flipped learning.
 source_book: 《大教学论》 夸美纽斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
-source_chapter: 教学原则章「少教多学：教师少教，学生多学」；第4章「F4 原则框架·省力学」；第8章「模型4 少教多学」与「实操方法论·培训迁移」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Johannes Amos Comenius, *Didactica Magna, universale omnes omnia docendi artificium exhibens*, first publicly printed in 1657 in Amsterdam as Part I of *Opera didactica omnia*, printed by Christophorus Cunradus and Gabriel a Roy with support from Laurentius de Geer. The Latin text was formed/revised c.1633–1638; the earlier Czech *Didaktika* (c.1628–1632) is a conceptual predecessor, not a verbatim source text. Source coverage: CAMENA's 1657 scan and Latin transcription, title page, author's preface, complete 33-chapter contents and relevant passages in Chapters 1, 13–17, 21 and 26–32 were checked/read; the full 33 chapters were not read page by page. 1957 facsimile and 1986 *Opera Omnia* 15/I are comparison editions, not the first publication.
+source_chapter:原著正式锚点：题名页前作者纲领“docentes minus doceant, discentes vero plus discant”（教师少教、学习者多学），并参照Chapter 17教学便利基础。原文没有“内容砍半、练习加倍”的定量处方。旧解析文件F4、模型4和培训迁移流程均为内部锚点。
 tags: [teach-less, depth, practice, efficiency, coverage-trap]
 related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-intuition-first, cangjie-m91-class-teaching-system, cangjie-m91-bounded-discipline]
 ---
