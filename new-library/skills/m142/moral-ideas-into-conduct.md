@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Moral Principles in Education (Houghton Mifflin, 1909)
 source_edition: "1909 original edition; complete Project Gutenberg transcription inspected."
-claim_status: accepted
----
+claim_status: [original_explicit, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 1909 Project Gutenberg transcription inspected; title page, introduction, five chapters, outline and conclusion checked"
 name: cangjie-m142-moral-ideas-into-conduct
 description: Distinguish ideas that become working motives of conduct from information merely about morality.
 source_chapters:
   - "Chapter I, The Moral Purpose of the School"
-
+---
 # 道德观念进入行为
 ## R — Role
 判断学习者获得的是关于道德的知识，还是已经进入习惯、动机并影响实际行为的道德观念。
