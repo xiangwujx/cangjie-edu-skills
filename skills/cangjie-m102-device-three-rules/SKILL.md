@@ -3,7 +3,8 @@ name: cangjie-m102-device-three-rules
 description: |
   当你想解剖一个知识体系/课程"是怎么被生产出来的"——谁决定谁能学什么、知识如何被转译、如何被认证，或要审计官方知识的生产线时使用。语言信号：「知识是谁定的」「谁能学到什么」「怎么被认证为合法」「官方知识怎么来的」。适用于课程社会学分析、知识体系审计、评价标准溯源、教育政策评估；不适用于单一课堂互动或纯操作执行。英文触发：educational device / distribution rules / recontextualization rules / evaluation rules / official knowledge.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_chapter: 教育装置篇（第四卷《教学话语的结构》）；F3装置框架；核心立论⑦；第6章核心论点5；第4章关键核心概念「教育装置」
+source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 教育装置篇（第四卷《教学话语的结构》）；F3装置框架；核心立论⑦；第6章核心论点5；第4章关键核心概念「教育装置」（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
 tags: [device, distribution-rules, recontextualization, evaluation-rules, official-knowledge]
 related_skills: [cangjie-m102-classification-audit, cangjie-m102-pedagogic-rights, cangjie-m102-horizontal-vertical-discourse, cangjie-m102-code-switching-awareness]
 ---
