@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: analyst_cross_chapter_synthesis_not_author_named_method
 source_book_role: cross_chapter_synthesis
 tags: [instructional-guidance, scaffolding, worked-examples, problem-solving, inquiry]
-related_skills: [cangjie-m104-collaborative-regulation, cangjie-m104-learning-evidence-inference-audit]
+related_skills: [cangjie-m104-collaborative-regulation, cangjie-m104-learning-evidence-inference-audit, sawyer3-scaffolding-fading, cangjie-m138-guidance-fading, cangjie-m109-teacher-characteristics-adaptation, cangjie-m125-teacher-presentation-withdrawal]
 ---
 
 # 教学指导配置审查：让支持对准目标认知工作
