@@ -119,6 +119,7 @@ related_skills: [cangjie-m109-advance-organizer, cangjie-m109-assimilation-typin
 - audited-by: `cangjie-m109-forgetting-rediagnosis`（遗忘时回查锚点是否稳定）
 - part-of: `cangjie-m109-five-step-lesson-loop`（五步闭环的第一步）
 
+- composes-with: `cangjie-m98-prior-conception-diagnosis`（M109识别认知锚点，M98补充先前观念的变构诊断）
 ## 审计信息
 
 - **三重验证**：V1 ✓（1.2核心立论、第6章STEP1、4.2三变量、9.4三性审计、7.2短句1多处佐证）／V2 ✓（可外推到面试评估、用户研究、需求分析等书中9.2已列场景）／V3 ✓（"已有结构既是最大Asset也是最大负债""准备可被教学创造"为反直觉判断）
