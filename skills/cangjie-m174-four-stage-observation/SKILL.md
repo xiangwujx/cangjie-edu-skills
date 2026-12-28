@@ -63,27 +63,24 @@ Kellogg的第一阶段涉及基本涂鸦和放置模式；其完整分类还包�
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 想描述儿童从早期涂鸦到形式、物象和写实尝试的变化。
+2. 想区分Gardner的宽泛发展轨迹与Kellogg的细化形态分类。
+3. 需要观察儿童画中的基本涂鸦、形式、物象和写实尝试。
+4. 做儿童绘画研究，想避免把不同阶段体系混成一套。
+5. 需要用发展描述替代“画得像不像”的单一评价。
 
-1. 拿到孩子的涂鸦，想知道他处于什么发展阶段。
-2. 面对"这画像什么"的问题，想改用形态有序的观察语言。
-3. 判断孩子的涂鸦是"乱涂"还是有规律的发展表现。
-4. 设计幼儿美术活动，想按阶段提供合适材料。
-5. 做儿童画发展研究或档案记录，需要统一阶段坐标。
+### 语言信号
+- 「孩子的画发生了什么变化」
+- 「涂鸦、形式、物象、写实尝试」
+- 「Gardner和Kellogg的阶段有什么区别」
+- 英文：scribbles / forms / things / attempts at realism / Kellogg placement shape design pictorial
 
-### 语言信号（出现这些就应激活）
-
-- 「这画的是什么呀 / 怎么看懂儿童画」
-- 「乱涂一气还是有规律 / 孩子画到哪一步了」
-- 「放置 形状 设计 图像 / 形态阶段」
-- 英文：four stages of drawing / scribble stages / placement shape design image
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m174-syntax-before-semantics` 的区别：四阶段观察是"定位形态位置"，句法先行是"判断先会操作还是会指认"，一为坐标一为机制。
-- 与 `cangjie-m174-oscillation-permission` 的区别：本 skill 给阶段坐标，回摆许可提醒"坐标非阶梯、允许倒退"。
+### 与相邻Skill的区分
+- 与syntax-before-semantics：本Skill描述形态变化，后者检验形式与意义的先后关系。
+- 与oscillation-permission：本Skill提供描述框架，后者处理表现波动与表面回摆。
 
 ---
 
