@@ -2,46 +2,48 @@
 name: cangjie-m172-novel-appropriate-test
 description: |
   当你要评审一个创意/创新提案，纠结"这算不算真创新"，或想同时避免"陈词滥调"和"离谱空想"两个极端时使用。语言信号：「这算不算真创新」「太保守还是太离谱」「怎么评审创意方案」。适用于创新评审、头脑风暴筛选、创作自查、产品创意评估；不适用于纯执行类方案或只需合规检查的场合。英文触发：novel and appropriate / creativity criteria / creative evaluation / idea screening / Boden creativity.
-source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
-source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
-source_chapter: Part V “The Heights of Creativity”关于创造过程与作品评价的讨论；Part I “Masters”提供艺术家个案背景。新颖—适当双标准是本Skill的分析框架，不应未经核验称为Gardner在本书提出的正式评分模型。
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；补充定义来源：*Multiple Intelligences: New Horizons in Theory and Practice* (2006)；中文译本：《艺术·心理·创造力》（齐东海译，2008）。
+source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049. Additional primary source: Howard Gardner, *Multiple Intelligences: New Horizons in Theory and Practice*, Basic Books, 2006, 320 pp., ISBN 9780465047680; creativity definition at p.42.
+source_chapter: *Art, Mind, and Brain* Part V “The Heights of Creativity” for creativity cases; formal novelty/community-acceptance definition from *Multiple Intelligences: New Horizons* (2006), Chapter “Beyond Intelligence: Other Valued Human Capacities,” p.42.
 tags: [creativity, novel, appropriate, evaluation, idea-screening, boden]
 related_skills: [cangjie-m172-art-as-lab, cangjie-m172-symbol-system-analysis, cangjie-m172-three-pillar-audit, cangjie-m172-u-curve-observation]
 ---
 
 # 新颖—适当双标准：给创意做两票检验
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「创造是新颖且适当的解答——既非常见的（新颖）又不离谱（适当）；双标准缺一不可，而'适当'的判断依赖领域共识。」【转述·推断】
+> “products are initially seen to be novel within a domain but are ultimately recognized as acceptable within an appropriate community.”
 
-— 据解析文本「第2节 核心立论其四」「第6节 金句⑤」，锚点：F4创造力双标准、第4节创造力单元、第5节双标准自查、第7节纠偏三【转述·推断：章节归属】
+【原著引文】
+
+— Howard Gardner, *Multiple Intelligences: New Horizons in Theory and Practice* (2006), p.42。该创造力定义来自2006年著作，不应误标为1982年《Art, Mind, and Brain》的原句。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-本Skill将创造性成果的评价整理为“新颖性”与“适切性”两个观察维度；这是便于分析的双维框架，不应未经原文定位就称为Gardner提出的正式评分标准或充分必要条件。加德纳用这条标准把创造从"新奇崇拜"和"守成主义"两极之间拉回来。
+Gardner在2006年《Multiple Intelligences: New Horizons》中将创造力描述为：作品起初在某一领域内被视为新颖，最终又被适当的领域共同体认可为可接受。这里至少包含两个需要分别审查的维度：相对于领域既有作品的创新性，以及作品在相应领域中的价值或可接受性。
 
-机制是"两票制"：新颖一票、适当一票，必须双票通过。新颖相对易判——是否打破常规；适当依赖领域共识——是否在所属领域成立、有价值。它对抗的是"为新而新"（只求怪异）和"正确但平庸"（只求稳妥）两种错觉。
+本Skill把它操作化为“新颖性—领域认可”双维审查，但这不是一个机械的双票测试。领域认可可能滞后，也可能受权力、文化偏见和评价者构成影响；新颖性也必须相对于具体领域和历史阶段判断。Gardner还区分了专家、创造者与天才，不能把专业熟练直接等同于创造力。
 
-加德纳的判断有个隐藏张力：适当的判断依赖领域共识，而共识即行会——这跟他反行会的立场构成隐性矛盾（解析第3节指出）。他自己也提醒：双标准是思考创造力的脚手架，不是评分表。博登（Boden）后来用组合式/探索式/变革式创造细化了"新颖"，说明双标准只是入口。迁移到创新评审，这套方法给一个朴素而有效的二维筛子：先问新不新，再问成不成立，避免一维判断的偏颇。
+1982年《Art, Mind, and Brain》第五部分提供了成人创造力和艺术家个案的讨论背景，但“新颖且被适当共同体接受”的正式表述应追溯到2006年著作。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与迁移 (Past Application)
 
-### 案例 1：艺术家个案的解答分析（第4节 创造力单元）
-- **问题**：如何判断一件作品/解答是否创造？
-- **方法论的使用**：用新颖与适当两条标准分析艺术家个案的解答。
-- **结论**：双标准缺一不可，适当的判断依赖领域共识。
-- **结果**：作为本Skill的创意分析框架；具体作品是否创造，仍需结合领域标准与专家判断。
+### 案例 1：创造力的领域与共同体定义（2006年著作）
+- **问题**：如何区分一般熟练、创新作品和创造力。
+- **方法论的使用**：Gardner要求考察作品是否在某一领域内具有新颖性，以及是否最终被适当共同体认可。
+- **结论**：创造力包含作品、领域和评价共同体之间的关系。
+- **结果**：本Skill据此建立双维审查；它不是1982年著作中已命名的评分工具。
 
-### 案例 2：双标准自查落为教学工具（第5节／第8节 实操）
-- **问题**：评审者如何用双标准评审创新提案？
-- **方法论的使用**：新颖一票、适当一票，两问缺一不可地自查。
-- **结论**：双标准是脚手架不是评分表。
-- **结果**：形成"新颖+适当"的提案评审法；边界是教适当会压新颖的教学悖论。
+### 案例 2：艺术作品评议（本Skill迁移示例）
+- **问题**：如何评议一件风格新颖但尚未获得专业认可的作品。
+- **方法论的使用**：分别记录其相对既有作品的新颖性、领域内的价值主张、评价者依据和争议。
+- **结论**：暂时未获认可不等于没有创造性，获得认可也不自动证明作品具有持久价值。
+- **结果**：形成带有时间与评价者信息的暂定判断。
 
 ---
 
@@ -71,42 +73,34 @@ related_skills: [cangjie-m172-art-as-lab, cangjie-m172-symbol-system-analysis, c
 
 ## E — 可执行步骤 (Execution)
 
-1. **明确领域与共识**：先定这个创意所属领域，以及该领域"成立"的共识是什么。
-   - 完成标准：写出该领域的一条基本规范。
-2. **投新颖票**：判断它是否打破常规、非常见。
-   - 完成标准：给出"新在哪"的具体说明。
-3. **投适当票**：判断它是否在该领域成立、有价值、不离谱。
-   - 完成标准：给出"成立在哪"的具体说明。
-   - 判停条件：若适当依赖的共识是行会偏见，标注这一风险，不盲从。
-4. **双票裁决**：只有双票都过才判为创造；单票过则指出缺失的一维。
-   - 完成标准：产出"新颖✓/✗、适当✓/✗、结论"三栏。
-5. **警惕教学悖论**：若用于教育，注明"教得越适当越不新颖"的张力。
-   - 完成标准：附一句悖论提醒。
+1. **界定领域与参照系**：说明作品属于什么领域、与哪些既有作品比较。
+   - 完成标准：参照系和历史阶段明确。
+2. **分析新颖性**：指出作品在哪些形式、问题、方法或表达上产生变化。
+   - 完成标准：新颖性有具体比较对象，不只凭作者自称。
+3. **分析领域价值**：说明作品解决了什么问题、开辟了什么可能或提供了什么有价值的表达。
+   - 完成标准：价值判断有理由，不只看流行度。
+4. **收集共同体评价**：记录相关领域评价者的判断、分歧和依据。
+   - 完成标准：评价者具有领域相关性，同时说明其局限和偏差。
+5. **形成时间化结论**：区分初步新颖、暂未认可、获得阶段性认可和长期影响。
+   - 完成标准：不设机械双票阈值，保留争议与后续修订空间。
 
 ---
 
-## B — 边界 (Boundary) ★
+## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
+- 只需检查作品是否符合明确技术规范。
+- 作品没有可界定的领域参照系。
+- 评价目的只是即时市场销售预测。
 
-- 纯执行类方案（流程优化、合规检查），无需新颖性。
-- 只需快速合规性判断，双标准会拖慢决策。
-- 全新无共识领域，无法判"适当"。
-
-### 作者在书中警告的失败模式
-
-- "适当"依赖共识——共识即行会，与反行会立场矛盾。
-- 把双标准当评分表——它是脚手架不是量化工具。
-- 教学悖论：教得越"适当"，越不"新颖"。
-
-### 作者的盲点 / 时代局限
-
-- 双标准在博登框架（组合/探索/变革式创造）中只是入口，未细化创造类型。
-- 1982年未预见生成式AI对"新颖且适当"的挑战。
+### 理论边界与蒸馏者审计提示
+- 新颖性与领域认可来自Gardner 2006年的创造力表述，不是1982年原著的正式双标准。
+- 领域共同体的判断可能受权力、偏见和时代限制；不能把多数意见等同于真理。
+- 尚未获得认可的作品不能自动判定为无创造力；短期流行也不能证明长期价值。
+- 双维审查是本Skill的操作化，不是Gardner规定的量化评分或二元门槛。
 
 ### 容易混淆的邻近方法论
-
-- 与"设计思维双钻模型"不同：双钻是发散—收敛流程，本 skill 是创意结果的二维判据。
+- 与产品创新评审相近，但本Skill强调领域历史和共同体认可，不替代技术、伦理或市场评估。
 
 ---
 
