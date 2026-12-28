@@ -5,7 +5,7 @@ description: |
 source_book: 《培养人性》 玛莎·努斯鲍姆
 source_chapter: 第2节 总纲（humanitas三能力）；第5节 五步流程第五步·教育自检；第6节 应用"三能力审计报告"；第8节 认知迁移体系「三能力自评」、第12节行动指引
 tags: [self-assessment, three-capabilities, audit, humanitas, reflection]
-related_skills: [cangjie-m126-capability-first-design, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles]
+related_skills: [cangjie-m126-capability-first-design, cangjie-m126-socratic-self-examination, cangjie-m126-narrative-imagination, cangjie-m126-concentric-circles, cangjie-m124-complete-person-audit, cangjie-m114-seven-criteria-test, cangjie-m79-care-education-four, cangjie-m142-school-community]
 ---
 
 # 三能力审计：我被培养成零件、保管员，还是人？
