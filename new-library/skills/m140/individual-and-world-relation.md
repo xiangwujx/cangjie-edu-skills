@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-individual-and-world-relation
 description: Analyse individuality as formed and exercised through active relations with the shared world and other people.
 source_chapters:
   - "Chapter XXII, The Individual and the World, pp. 340–357"
-
+---
 # 个体与世界的关系性发展
 ## R — Role
 分析个体自由、知识和兴趣如何在与世界及他人的互动中形成。
