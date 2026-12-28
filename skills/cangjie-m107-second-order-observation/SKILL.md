@@ -3,8 +3,8 @@ name: cangjie-m107-second-order-observation
 description: |
   当你在评估一个系统、团队或自己的判断，却发现"观察者本身也在系统里"，需要考虑自己如何参与了所见之事时使用。语言信号：「我看到的真的是这样吗」「是不是我的观察方式造成了这个结果」「旁观者视角靠不住」「我们都在系统里」。适用于复盘、组织诊断、研究设计、自我反思与 AI 输出评估；不适用于需要快速事实核定的简单场景。英文触发：second-order observation / observing the observer / black box method / reflexivity / observer effect.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第四节方法⑤控制论黑箱法；第三节（阿什比与冯·福斯特、二阶控制论「观察的观察」）；第七节模型6「二阶观察模型」；第五节论点六「他者也是建构」；第四节方法①自传民族志（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:无可确认的von Glasersfeld原著章节或作者方法锚点。第6章讨论自我与他者，第8章讨论控制论，但不能据此把“二阶观察模型”归给作者；二阶控制论需追溯Heinz von Foerster等原始来源。旧解析文件第3/4/7节和模型编号均为内部锚点。
 tags: [second-order, reflexivity, cybernetics, black-box, self-observation]
 related_skills: [cangjie-m107-construct-audit, cangjie-m107-viability-over-truth, cangjie-m107-error-archaeology, cangjie-m107-construct-five-steps]
 ---
