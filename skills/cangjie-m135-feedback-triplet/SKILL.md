@@ -5,7 +5,7 @@ description: |
 source_book: 《可见的学习》 约翰·哈蒂
 source_chapter: 第三章「可见的教和可见的学」；第四节「反馈」核心概念；第五节五步流程④设计反馈闭环；第七节真问题二「反馈为什么有时无效甚至有害」；第九章「来自教学策略的影响」
 tags: [feedback, formative-assessment, next-step, task-process-self, visible-learning]
-related_skills: [cangjie-m135-visible-learning, cangjie-m135-visible-teaching, cangjie-m135-effect-size-lens]
+related_skills: [cangjie-m135-visible-learning, cangjie-m135-visible-teaching, cangjie-m135-effect-size-lens, cangjie-m154-targeted-practice-feedback, cangjie-m163-assessment-loop]
 ---
 
 # 反馈三要素：反馈必含"去哪、在哪、下一步"
