@@ -9,7 +9,7 @@ tags: [educational-novel, narrative, story-based, inquiry, scenario-design]
 related_skills: [cangjie-m175-thinking-teachability, cangjie-m175-community-of-inquiry, cangjie-m175-p4c-nine-step-loop]
 ---
 
-# 教育小说：让问题在情节中自己长出
+# 哲学小说：让问题在情节中展开
 
 ## R — 原著依据 (Reading)
 
