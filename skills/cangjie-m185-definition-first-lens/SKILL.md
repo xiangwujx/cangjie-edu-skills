@@ -2,8 +2,9 @@
 name: cangjie-m185-definition-first-lens
 description: |
   当团队或自己围绕"自律、主动、调节"争论不休却各说各话，或写方案、做诊断前需要先对齐术语时使用。语言信号：「我们在谈同一个东西吗」「先对齐概念」「到底算不算自我调节」「定义是什么」。适用于协作对表、文献综述、诊断问题归属、方案起草；不适用于创意发散期或纯执行流程，也不把定义当成永恒真理。英文触发：definition first / construct clarity / operational definition / align on terms.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: 第1章（工作定义，ERIC ED579812 A级）；第四节五诀·界；第三节框架一「定义权方法」；第五节论点一「调节是过程，不是特质」
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: 第1章“Self-Regulated Learning and Performance: An Introduction and an Overview”（Zimmerman & Schunk），提供全书工作定义与导论框架；各章作者仍从不同理论传统展开，不能将导论定义当作消除所有概念差异的唯一权威标准。
 tags: [definition, construct-clarity, boundary, srl, alignment]
 related_skills: [cangjie-m185-regulation-ecology-map, cangjie-m185-handbook-five-steps, cangjie-m185-four-part-reading, cangjie-m185-difference-parameter-audit]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m185-regulation-ecology-map, cangjie-m185-handbook-five
 
 ## I — 方法论骨架 (Interpretation)
 
-定义权方法是概念混乱领域的标准治理技术：在术语各行其是的领域里，谁给出权威定义句，谁就为后续讨论定界。手册第1章开头即给出全手册统一工作定义，把情感首次写进认知—情感—行为的三分量——在概念混用处，定义句就是地契。
+本Skill将“先明确工作定义”作为概念治理方法；它能减少讨论中的歧义，但不意味着由单一权威定义消除理论多样性。第1章提供了导论性工作定义，强调学习者主动激活并维持指向目标的认知、情感与行为过程；各章仍从不同理论视角使用相关概念，工作定义是对齐入口，不是所有争论的最终裁决。
 
 它的机制是"定义权的集中"：第1章工作定义成为后续研究默认的操作性起点，使异质内容可比、可教、可检索。它对抗的是"概念混用下的空转争论"——各人用同一个词指不同的东西，争论再久也不会收敛。作者判断很干脆：定义不一，争论必空；界不清，后面所有步骤都建在流沙上。
 
@@ -119,6 +120,13 @@ related_skills: [cangjie-m185-regulation-ecology-map, cangjie-m185-handbook-five
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第1章工作定义、第四节「界」、第三节框架一、第五节论点一多处佐证）／V2 ✓（可外推到团队协作对表、文献综述、方案起草等书中未明说场景）／V3 ✓（"定义不一，争论必空""调节是过程不是特质"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
