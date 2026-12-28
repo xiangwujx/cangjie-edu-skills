@@ -131,7 +131,7 @@ related_skills: [cangjie-m165-curriculum-genealogy, cangjie-m165-labeling-audit,
 - **原著底本**：Michael W. Apple, *Ideology and Curriculum*. 1st ed., London: Routledge & Kegan Paul, 1979.
 - **英文版本**：2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp.; 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback).
 - **中文译本**：《意识形态与课程》，迈克尔·W.阿普尔著，黄忠敬译，华东师范大学出版社，2001，ISBN 9787561727713。馆藏目录及中文目录包含第二版序言，故本轮以1990年第二版作为中文译本对应底本。
-- **八章结构**：1 “Analyzing Hegemony”；2 “Ideology and Cultural and Economic Reproduction”；3 “Economics and Control in Everyday School Life”；4 “History and Social Control”；5 “Hidden Curriculum and the Nature of Conflict”；6 “The Ideology of Systems Management”；7 “Common Sense Categories and the Politics of Labeling”；8 “Beyond Ideological Reproduction”。
+- **八章结构（1990年第二版目录）**：1 “On Analyzing Hegemony”（p.1）；2 “Ideology and Cultural and Economic Reproduction”（p.26）；3 “Economics and Control in Everyday School Life”（p.43）；4 “Curricular History and Social Control”（p.61）；5 “The Hidden Curriculum and the Nature of Conflict”（p.82）；6 “Systems Management and the Ideology of Control”（p.105）；7 “Commonsense Categories and the Politics of Labeling”（p.123）；8 “Beyond Ideological Reproduction”（p.154）。
 - **理论归属规则**：霸权分析、文化/经济再生产、隐性课程、系统管理意识形态、常识分类与标签政治、超越意识形态再生产等为Apple本书讨论主题。隐性课程概念的早期经典来源应同时参照Philip W. Jackson；“选择性传统”概念与Raymond Williams的理论脉络相关，Apple是重要运用者和发展者，不应称为概念首创者。七项Skill中的裂缝扩展流程、课程谱系追溯表、日常解码表、标签四步链、最强论证与六路反驳、技术化审计口诀均为蒸馏者建构。
 - **文本核验限制**：已核对版本、目录与部分可检索章节内容；尚未完成英文第二版逐页核验。中文译本引文页码须按2001年版单独核对；不得把解析者的警句、表格和模型标成Apple原句或原著表格。
 - **书目核对来源**：英国国家书目（OBNB）1990年第二版记录；Routledge 2004年第三版版权页/书目页；华东师范大学出版社及高校图书馆2001年中文译本MARC记录。
