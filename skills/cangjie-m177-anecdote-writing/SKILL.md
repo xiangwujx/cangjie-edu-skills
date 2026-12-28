@@ -6,7 +6,7 @@ source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* �
 source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
 source_chapter: *The Tact of Teaching* (1991), Preface关于reflective, anecdotal discourse；Ch.1 Jan的日记叙事；Ch.3、Ch.5关于教育时刻、教育理解与反思行动。原著无独立“轶事写作五步法”章节。
 tags: [anecdote, reflection, phenomenology, lived-experience, teacher-development]
-related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-dialogue-circle, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing]
+related_skills: [cangjie-m177-pedagogical-tact, cangjie-m177-dialogue-circle, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing, cangjie-m73-non-evaluative-observation, cangjie-m121-documentation-trace, cangjie-m127-study-the-child, cangjie-m168-continuous-observation-diary]
 ---
 
 # 轶事写作：把教育时刻从遗忘中夺回
