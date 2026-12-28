@@ -123,7 +123,7 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 ## 审计信息
 
-- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；核心概念与章节锚点部分核对。MIT Media Lab页面说明，Papert家属授权其公开1993年第二版全文；本轮已核对出版信息、目录、章节起始页及部分可检索正文，但未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无多年龄段学习者作品、编程过程记录与迁移测验）；V3 未系统检验（尚未完成资源差异、教师支架、学科差异及失败案例测试）。
+- **验收状态**：V1 书目信息与1993年第二版正式目录核对通过；1980年初版全文扫描中的关键段落已作针对性核对；1993年第二版仅核对正式目录与可得节选。MIT Media Lab确认家属授权公开1993年版全文，但该官方PDF在本轮检索环境中无法打开，故未完成1993版全书逐页审计，也未取得可逐页复核的LY.md。V2 已完成合成桌面场景测试，仅验证七项Skill的步骤与交接逻辑；无真实学习者作品、过程记录及迁移测验，故不代表经验效度。V3 已完成概念性反例与边界审查；不同年龄、资源条件、教师支架和学科差异的实地检验未完成。
 - **原著底本**：Seymour Papert, *Mindstorms: Children, Computers, and Powerful Ideas*. Basic Books, 1980（初版，ISBN 9780465046274）；2nd ed., Basic Books, 1993（ISBN 9780465046744，含John Sculley与Carol Sperry新序）；2020年Basic Books修订平装版（ISBN 9781541675124，新增Mitchel Resnick导论）。
 - **中文译本**：《因计算机而强大：计算机如何改变我们的思考与学习》，新星出版社，2019，梁栋译，ISBN 9787513332279。中文译本页码与英文版不直接对应。
 - **1993年第二版目录与页码**：前言“The Gears of My Childhood”（p. xviii）；导论“Computers for Children”（p.3）；第1章“Computers and Computer Cultures”（p.19）；第2章“Mathophobia: The Fear of Learning”（p.38）；第3章“Turtle Geometry: A Mathematics Made for Learning”（p.55）；第4章“Languages for Computers and for People”（p.95）；第5章“Microworlds: Incubators for Knowledge”（p.120）；第6章“Powerful Ideas in Mid-Size Bites”（p.135）；第7章“LOGO’s Roots: Piaget and AI”（p.156）；第8章“Images of the Learning Society”（p.177）；Epilogue“The Mathematical Unconscious”（p.190）。
