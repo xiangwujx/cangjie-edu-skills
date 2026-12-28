@@ -1,11 +1,11 @@
 ---
 name: cangjie-m104-scaffolding-fading
 description: |
-  当你设计教学/培训支持，纠结"该给多少帮助、什么时候撤"，或发现支持太多学生不动脑、支持太少又进不去时使用。语言信号：「要不要给样例」「讲太多还是放手」「扶多久才撤架」「 Howe much guidance」。适用于备课、培训设计、挑战式任务设计、新手带教；不适用于已经能独立完成的任务（应撤离）或只需直接告知答案的场合。英文触发：scaffolding / fading / worked examples / cognitive responsibility / productive difficulty.
+  当你需要在不同教学方法、任务阶段和先前知识水平之间分配认知责任，判断某项支持是在替代目标思考，还是在削减杂务性困难时使用。重点是“承担什么、保留什么、何时撤”的跨方法审计；项目/探究任务的具体支架设计使用 M61，按专长逆转效应调节支架使用 M138。英文触发：cognitive responsibility allocation / productive versus extraneous difficulty / guidance audit.
 source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫梅洛-西尔弗、苏珊·戈德曼、彼得·赖曼（主编）
 source_chapter: 3.5「模型四：脚手架×样例×问题解决」；2.5现实启发；第17—22章；6.2脚手架概念表；6.1论点3
 tags: [scaffolding, fading, worked-examples, cognitive-load, guidance]
-related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research]
+related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research, cangjie-m61-scaffolding-fading, cangjie-m138-scaffolding-fading]
 ---
 
 # 脚手架撤架：指导的关键是时机与认知保留
@@ -48,25 +48,21 @@ related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, c
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 备课/做培训，纠结要不要给样例、给多详细的提示。
-2. 发现"讲太多学生不动脑、放手又进不去"，想找撤架时机。
-3. 设计挑战式任务或项目式学习，想区分必要支持与过度保护。
-4. 带新人，想让脚手架从"我替你做"过渡到"你自己来"。
-5. 引入 AI/工具辅助，判断它是在替学习思考还是替掉杂务。
+1. 你在备课或培训设计中，需要判断样例、提示、分解和反馈分别承担了什么认知工作。
+2. 你担心指导过多替代目标推理，或指导过少制造无效搜索和杂务负担。
+3. 你需要比较不同教学方法的支持配置，并根据先前知识决定何时撤架。
 
 ### 语言信号（出现这些就应激活）
 
-- 「要不要给样例 / 讲太多还是放手」
-- 「扶到什么时候撤 / 撤架时机」
-- 「学生太依赖 / 一撤就不会」
-- 英文：scaffolding / fading / worked examples / cognitive responsibility
+- 「这项支持替学生承担了什么 / 哪些困难该保留」
+- 「怎样区分生产性困难和杂务困难」
+- 「教学指导怎么分配认知责任」
+- 英文：cognitive responsibility allocation / productive versus extraneous difficulty / guidance audit
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m104-shared-regulation` 的区别：脚手架分配的是"教师/样例/工具与个人"的认知责任，共享调节处理"小组成员之间"的调节，前者是任务支持、后者是协作机制。
-- 与 `cangjie-m104-four-gears-loop` 的区别：四齿轮是整个研究/教学闭环，脚手架只是"架构"齿轮中支持设计的专项。
-
----
+- 与M61的区别：M104审计跨教学方法的支持责任分配；M61设计项目/探究任务中的具体支架与撤除节点。
+- 与M138的区别：M104判断支持承担什么认知工作；M138判断支持形式是否适配学习者专长水平。
 
 ## E — 可执行步骤 (Execution)
 
