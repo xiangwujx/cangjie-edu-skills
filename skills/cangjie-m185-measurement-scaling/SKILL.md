@@ -2,8 +2,9 @@
 name: cangjie-m185-measurement-scaling
 description: |
   当你想知道"该用什么方法测量"学习、行为或表现，或质疑问卷/自报结果是否可靠时使用。语言信号：「怎么测才准」「问卷靠谱吗」「用日记还是出声思维」「要测当下还是长期」。适用于设计过程性评估、选择研究方法、诊断自报与行为差距、搭建多模态证据；不适用于只需一次性印象判断，也不主张盲目叠加方法。英文触发：measurement scaling / multimethod assessment / experience sampling / think aloud / process data.
-source_book: 《自我调节学习与表现手册》 巴里·J.齐默尔曼、戴尔·H.申克（主编）
-source_chapter: 第三节框架三「测量转向框架·多模态证据共和国」；第四节五诀·择；第七节跨场景模型「择尺而测」；第16—24章；第五节论点五「问卷测不出调节」
+source_book: *Handbook of Self-Regulation of Learning and Performance* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《学习与表现的自我调节手册》为工作译名。
+source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
+source_chapter: Part IV “Methodological Issues in Assessing Self-Regulation of Learning”（Ch.16–24），包括日记测量、求助、自我效能、动机调节、出声思维、微观分析、个案、习惯与元分析。方法择尺表为本Skill归纳。
 tags: [measurement, multimethod, process-data, time-scale, assessment]
 related_skills: [cangjie-m185-calibration-check, cangjie-m185-four-part-reading, cangjie-m185-handbook-five-steps, cangjie-m185-regulation-ecology-map]
 ---
@@ -20,9 +21,9 @@ related_skills: [cangjie-m185-calibration-check, cangjie-m185-four-part-reading,
 
 ## I — 方法论骨架 (Interpretation)
 
-多模态测量谱系法把九种测量方法放在同一书架上，按时间尺度与侵入性排列：问卷（常态）→日记（波动）→出声思维（连续言语流）→微观分析（任务当下微决策）→痕迹数据（系统过程）。方法论立场由此从"测什么"转向"何时何地测"——这是 SRL 研究从"自报量表的领域"进化为"多模态过程数据的领域"的关键。
+多模态测量谱系法把九种测量方法放在同一书架上，按时间尺度与侵入性排列：问卷（常态）→日记（波动）→出声思维（连续言语流）→微观分析（任务当下微决策）→痕迹数据（系统过程）。该部分展示不同测量方式各自捕捉的过程与时间尺度；可据研究问题组合方法，但不能把SRL研究史简化为从自报量表整体转向多模态数据。
 
-它对抗的是"单一测量迷信"：问卷发现自报与实际行为校准极差，却长期被当作调节的代理指标。手册的官方姿态是——任何单一测量的效度都被质疑，九方法并列正是"单一方法无效"的纪念碑。作者判断：调节发生在过程里，过程要用过程数据看（"别问考得怎么样，看他做题时在干嘛"）。
+它对抗的是"单一测量迷信"：问卷发现自报与实际行为校准极差，却长期被当作调节的代理指标。手册并列多种方法，说明单一测量往往只能捕捉自我调节的部分侧面；这不等于所有单一测量都无效，方法组合仍须考虑效度、成本和研究问题。作者判断：调节发生在过程里，过程要用过程数据看（"别问考得怎么样，看他做题时在干嘛"）。
 
 择尺的核心是**匹配问题的时间尺度**：问"通常如何"用量表，问"本周如何"用日记，问"当下如何"用出声思维与微观分析，问"系统如何"用痕迹数据。同时必须计入**成本与侵入性**——微观分析时间尺度最小、侵入性最高，适合干预研究不适合普查；最细的方法不一定最值。
 
@@ -35,7 +36,7 @@ related_skills: [cangjie-m185-calibration-check, cangjie-m185-four-part-reading,
 ### 案例 1：第三部九种方法并列成谱系（第三节框架三／第16—24章）
 - **问题**：单一自报量表测不准调节，却长期垄断 SRL 测量。
 - **方法论的使用**：把自我效能（第18章）、动机调节策略（第19章）、求助（第17章）、日记（第16章，第251—266页）、出声思维（第20章，第313—328页）、微观分析（第21章，第329—345页）、个案、习惯、元分析九种方法并列按时间与侵入性排列。
-- **结论**：没有单一测量能捕捉调节；立场从"测什么"转向"何时何地测"。
+- **结论**：不同方法捕捉自我调节的不同侧面，研究者应按问题选择适当方法，并在必要时进行证据互证。
 - **结果**：为后来的多模态学习分析铺平货架，第三部成为方法宪章。
 
 ### 案例 2：校准控诉催生过程测量（第六节·温妮与贾米森—诺埃尔2002／第20—21章）
@@ -119,6 +120,13 @@ related_skills: [cangjie-m185-calibration-check, cangjie-m185-four-part-reading,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节框架三、第四节「择」、第16—24章、第五节论点五、第七节择尺而测表多处佐证）／V2 ✓（可外推到用户研究、行为诊断、过程性评价等书中未明说场景）／V3 ✓（"没有单一测量能捕捉调节""最细方法不一定最值"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与表现手册》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 2011年初版书目信息、编者、28章目录、五部分结构及章节作者核对通过；七项Skill的整合模型与跨场景应用仅部分核对。已核对Routledge 2011年版目录、ERIC ED579812书目摘要及ETH Zurich保存的目录PDF。V2 未独立测试（校准、过程测量与团队共调节应用为纸面迁移）；V3 未系统检验（自报效度、文化差异、测量侵入性及人机共调节未完成实证审查）。
+- **原著底本**：Barry J. Zimmerman and Dale H. Schunk (eds.), *Handbook of Self-Regulation of Learning and Performance*. 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 / 9780415871129.
+- **编著结构**：2011年版共28章、五部分：I基本领域（Ch.2–5）；II教学问题（Ch.6–9）；III具体内容领域（Ch.10–15）；IV方法与评估（Ch.16–24）；V个体与群体差异（Ch.25–28）。第1章由Zimmerman与Schunk撰写导论。
+- **章节写作格式**：Routledge说明各章通常包括理论观点、相关研究证据、未来研究方向和教学实践启示。四段检读法是本Skill对章节写作格式的利用，不是全书正式分部结构。
+- **版本辨析**：2017年第二版由Dale H. Schunk与Jeffrey A. Greene主编，ISBN 9781138903197，章节结构和作者均有调整；不得把2017年版章节或编者署名混入2011年版。日文全译本《自己調整学習ハンドブック》由塚野州一、伊藤崇達监译，北大路书房，2014年，依据2011年英文版；本轮未确认权威中文全译本。
+- **理论归属规则**：本书为多作者、多理论的研究手册，不提供单一统一的自我调节学习理论。自我调节、共调节、社会共享调节的层级来自第5章；校准、测量选择、差异参数、五步检读与五步操作链为本Skill的归纳或工具化。
+- **测量边界**：第16—24章展示日记、求助、效能评估、出声思维、微观分析、个案、习惯与元分析等方法；这说明测量需与研究问题匹配，不等于单一方法无效，也不意味着方法越多越好。Winne与Jamieson-Noel 2002研究是外部文献，不是本手册章节。
+- **文本核验限制**：已核对书目、目录、章节作者与章节写作格式；未逐章逐页审计全部论证。解析材料内部“第四节五诀”“第三节框架”等编号不是原著章节编号；现代AI共调节属于后续扩展，不是2011年原著观点。
+- **书目核对来源**：Routledge 2011年官方书目；ERIC ED579812；ETH Zurich目录PDF；CiNii Books 2014年日文全译本记录。
+- **审计日期**：2026-12-28
