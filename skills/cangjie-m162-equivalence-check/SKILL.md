@@ -4,7 +4,7 @@ description: |
   当你要比较两组的表现、声称"A场景的成绩说明B场景的能力"、或要把跨情境数据当作同一能力的证据时使用。语言信号：「这两个题目是一样的吧」「成绩差说明他不行」「同一道题换个说法就不会」「凭这个能对比吗」。适用于测评研究、跨文化比较、A/B测试、培训前后测、数据审计；不适用于已证明等价或本就不打算比较的场景。英文触发：task equivalence / comparability / measurement validity / cross-cultural comparison / same task fallacy.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第2章（pp.21–48）对实验室任务与迁移实验的批判；第3章（pp.49–75）对学校数学与日常数学不连续性的讨论；第5—6章（pp.97–144）关于超市活动、任务与工具的分析。等价性检查表为本Skill的方法论补充。
+source_chapter: 第2章（pp.23–44；https://doi.org/10.1017/CBO9780511609268.003）对实验室任务与迁移实验的批判；第3章（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）对学校数学与日常数学不连续性的讨论；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）与第6章（pp.124–144；https://doi.org/10.1017/CBO9780511609268.007）关于超市活动、任务与工具的分析。等价性检查表为本Skill的方法论补充。
 tags: [equivalence, measurement, validity, comparison, audit]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, cangjie-m162-dual-scenario-training, cangjie-m162-problem-deconstruction]
 ---
