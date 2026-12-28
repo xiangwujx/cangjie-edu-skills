@@ -4,6 +4,7 @@ source_book: D. W. Winnicott, The Child, the Family and the Outside World (1964)
 source_chapters: Introduction; ch.1 A Man Looks at Motherhood
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Winnicott在导言和第1章指出，早期母婴关系依赖母亲对婴儿的�
 
 ## 验收
 1964年合集导言和第1章样章直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 支持照护者已有的观察和回应能力，不以僵硬程序替代其判断。
+- [ ] 保留必要医学照护、专业信息、伴侣和家庭支持。
+- [ ] 不把自然自信变成对母亲的道德要求，也不把照护困难归咎于母亲个人。
