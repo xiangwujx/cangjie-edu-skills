@@ -1,23 +1,23 @@
 ---
 name: cangjie-m164-candid-education
 description: |
-  当你要处理孩子/学生对性、死亡、金钱等禁忌话题的提问，纠结"该不该讲、讲多少"时使用。语言信号：「孩子问性怎么答」「要不要回避死亡」「禁忌话题怎么跟孩子说」「遮掩还是坦率」。适用于亲子沟通、性教育、生命教育、禁忌话题回应；不适用于需发展适宜性分级、年龄不适配的内容。英文触发：candid education / sex education / taboo topics / age-appropriate honesty.
+  当成人要求孩子诚实、自制或守规矩，却发现自己的威胁、承诺与实际行为不一致时使用。语言信号：「要求孩子诚实，自己却说谎」「威胁不兑现」「如何以身作则」「道德说教为什么无效」。适用于家庭管教、课堂规则、承诺兑现与成人示范审查。英文触发：adult modeling / moral consistency / truthfulness / inconsistent threats.
 source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
 source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
-source_chapter: 第四篇《体育》；第2节 核心立论⑧（坦率教育）；第3节 F6身体框架；第4节 概念"坦率教育"；第6节 核心论点5
-tags: [candid-education, sex-education, taboo, honesty, developmental-appropriateness]
+source_chapter: 第三篇「Moral Education」中关于家长威胁不兑现、要求诚实却示范不诚实、要求自制却愤怒斥责的讨论。解析文本“坦率教育”主题来自误读，不是原著概念。
+tags: [candid-education, honesty, moral-consistency, adult-modeling]
 related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-principle, cangjie-m164-curriculum-politics]
 ---
 
-# 坦率教育：遮掩即伤害，禁忌话题要坦率讲
+# 言行一致：成人示范决定道德要求的可信度
 
 ## R — 原著依据与解析转述（Reading）
 
 > **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
-> 「生殖生理应当坦率教授——遮掩即伤害。」【转述·推断／通行征引替代节点】
+> 「一面要求儿童诚实，一面以不会兑现的惩罚威胁，会使成人自己的行为与道德要求相矛盾。」【据原著第三篇观点概括，非逐字引文】
 
-— 据解析文本「第2节 核心立论⑧」与「第6节 核心论点5」【转述·推断】，锚点：第四篇《体育》、第3节F6身体框架、第4节"坦率教育"概念表、第8节模型5、对比锚"性教育史上的先声"
+— 原著锚点：第三篇「Moral Education」中对父母言行不一致、虚假威胁与道德示范的讨论。
 
 ---
 
