@@ -4,16 +4,22 @@ source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 7 tit
 claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The chapter title identifies examples in history, mathematics, and science; the operational cycle below is a library synthesis and must not be attributed verbatim to the committee."
-status: provisional_source_limited
+status: superseded
+superseded_by: how-people-learn-effective-teaching-pedagogical-content-knowledge
+supersession_reason: "M95 Expanded Edition Chapter 7 covers the same Effective Teaching examples in history, mathematics, and science, with the same subject-specific teaching knowledge and evidence-informed adjustment workflow. M136 is retained as a bibliographic trace to the 1999 first edition; do not trigger it as an independent workflow."
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 related_skills: [cangjie-m95-effective-teaching-pedagogical-content-knowledge, cangjie-m135-meta-analysis-evidence-appraisal, cangjie-m104-learning-evidence-inference-audit, cangjie-m104-design-based-research]
-name: cangjie-m136-evidence-informed-teaching
+name: cangjie-m136-evidence-informed-teaching (1999 edition source record)
 description: Connect subject-specific teaching decisions with evidence about how learners understand and use knowledge.
 source_chapters:
   - "Chapter 7, Effective Teaching: Examples in History, Mathematics, and Science, pp. 143–177"
 ---
+# 1999版来源记录：循证教学与学科适配
+
+本文件对应《How People Learn》1999年初版第7章。学科教学知识与循证教学工作流统一调用M95扩展版第7章；本文件仅保留1999年版来源与版本追踪，不作为独立工作流触发。
+
 # 循证教学与学科适配
 ## R — Role
 把学习科学原则转化为符合学科知识结构的教学设计，并用学习证据检验效果。
