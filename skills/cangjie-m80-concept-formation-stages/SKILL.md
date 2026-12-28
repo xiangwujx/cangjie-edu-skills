@@ -113,7 +113,7 @@ related_skills: [cangjie-m80-concept-dual-track, cangjie-m80-language-mediation,
 
 ## 相关 skills
 
-- audited-by: `cangjie-m80-concept-dual-track`（两类概念会师的视角）
+- composes-with: `cangjie-m80-concept-dual-track`（阶段发展与两类概念关系互补校验）
 - composes-with: `cangjie-m80-language-mediation`（语言符号是登山杖）
 - composes-with: `cangjie-m80-private-speech-protection`（出声归类暴露思维阶段）
 
