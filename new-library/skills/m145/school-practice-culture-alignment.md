@@ -45,3 +45,5 @@ source_sections:
 - authentic-activity-audit
 - cognitive-apprenticeship-design
 - collaborative-knowledge-construction
+- how-people-learn-four-perspective-learning-environment-design
+- cangjie-m140-social-environment-direction
