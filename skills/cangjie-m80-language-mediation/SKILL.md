@@ -117,6 +117,7 @@ related_skills: [cangjie-m80-internalization-from-outside-in, cangjie-m80-privat
 - contrasts-with: `cangjie-m80-private-speech-protection`（成人中介 vs 学习者自语）
 - composes-with: `cangjie-m80-concept-formation-stages`（语言符号是概念形成的登山杖）
 
+- contrasts-with: `cangjie-m80-private-speech-protection`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（立论一、论点七、#4.2心理工具与交汇、第7章、#7.2核心短句、#9.1语言骨骼观多处佐证）／V2 ✓（可外推到概念讲解、写作训练、认知学徒制等书中未明说场景）／V3 ✓（"思想通过语言而存在""语言是思维的骨骼"为反直觉判断）
