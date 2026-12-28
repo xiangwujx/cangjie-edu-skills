@@ -3,7 +3,8 @@ name: cangjie-m81-foreign-theory-critique
 description: |
   当你要在一个强势外来理论/主流学说面前确立自己的立场，既不想全盘照搬也不想空喊"本土特色"时使用。语言信号：「这套理论水土不服」「我们只能照搬」「怎么critique又不显得狭隘」。适用于学术立位、方法论选择、跨文化引介、组织借鉴外部经验；不适用于纯技术引介或无需立场表态的场合。英文触发：critical reception of foreign theory / selective import / establish stance / local critique.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 4.1「应用了哪些方法·域外学说评介」；4.3「五步可复用流程」第3步；7.3「具名对手（真实学派与学者，附论证）」；1.2「时代症候·思想线」；3.2「三组模型对读」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
+source_chapter: 4.1「应用了哪些方法·域外学说评介」；4.3「五步可复用流程」第3步；7.3「具名对手（真实学派与学者，附论证）」；1.2「时代症候·思想线」；3.2「三组模型对读」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
 tags: [critique, import, stance, theory, reflexology]
 related_skills: [cangjie-m81-five-step-translation-loop, cangjie-m81-stimulus-history-diagnosis, cangjie-m81-use-before-manual-reading, cangjie-m81-version-boundary-citation]
 ---
