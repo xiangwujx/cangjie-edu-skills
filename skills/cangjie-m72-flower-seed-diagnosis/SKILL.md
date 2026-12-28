@@ -3,7 +3,8 @@ name: cangjie-m72-flower-seed-diagnosis
 description: |
   当你想诊断自己或他人的专业实践短板——是"有技无心"（会用方法却没有教育哲学）还是"有心无技"（有理念却没有身体技法），或面对转型期不胜任感时使用。语言信号：「我到底缺什么」「有理念但做不出来」「方法会用但没灵魂」「不知道自己该怎么成长」。适用于教师专业发展诊断、职业规划、任何实践性专业的自我评估；不适用于纯知识记背或单一技能熟练度测评。英文触发：flower and seed / skill and heart diagnosis / craftsmanship vs expertise / professional self-assessment.
 source_book: 《教师花传书》 佐藤学（陈静静译、钟启泉审校）
-source_chapter: 1.2核心立论·立论一（花种论）；4.2核心概念精释「花与种」「匠人气质」「专家性」；2.3认知贡献「花种诊断仪」；九.1「花种诊断仪」；六.一花种自检
+source_edition: 中文版：《教师花传书：专家型教师的成长》，华东师范大学出版社，2016，ISBN 9787567550735；日文原著《教師花伝書》，小学馆，2009，ISBN 9784098373840（当前解析底本未单独标明版本）。
+source_chapter: 1.2核心立论·立论一（花种论）；4.2核心概念精释「花与种」「匠人气质」「专家性」；2.3认知贡献「花种诊断仪」；九.1「花种诊断仪」；六.一花种自检（其中“4.2/六/七/九/五”等为解析文件内部锚点，非原著章节；明确列出的原著章节号与章节标题另行保留）
 tags: [diagnosis, flower-and-seed, craftsmanship, expertise, self-assessment]
 related_skills: [cangjie-m72-craft-body-practice, cangjie-m72-listening-base, cangjie-m72-positioning-awareness, cangjie-m72-five-direction-learning]
 ---
