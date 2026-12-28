@@ -3,8 +3,8 @@ name: cangjie-m88-phase-sequence-attention
 description: |
   当你想理解思维如何由概念的相继激活构成、注意如何在序列中起作用，或要设计引导认知流程的铺垫时使用。语言信号：「思维到底是怎么串起来的」「怎么让人集中注意」「先铺垫什么再看什么」「注意力的机制」。适用于认知流程设计、教学引入顺序、演示/叙事编排、注意力管理；不适用于只需静态呈现单一信息或强调顿悟不可分解的场景。英文触发：phase sequence / attention as facilitation / stream of thought / cognitive sequencing.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
-source_chapter: 引言纲要「相位序列」；2.2「核心立论3」；3.1「相位序列模型」；3.3「实操方法论其三」；6.1「论点3」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
+source_edition: Donald O. Hebb, *The Organization of Behavior: A Neuropsychological Theory*, John Wiley & Sons, New York, 1949 first edition, approximately 335 pages. Primary text: Max Planck Institute repository scan of the 1949 edition. Source coverage limit: title page, preface, complete table of contents and readable body through approximately printed p.174 (Chapter 8 opening) were read; Chapter 8 later pages and Chapters 9–11 are not fully available in the extracted scan. This is a theoretical neuropsychological work; its hypotheses must not be represented as established modern neuroscience.
+source_chapter:原著正式锚点：Chapter 5 “Perception of a Complex: The Phase Sequence”（p.79），涉及细胞集合活动序列与注意的理论关系。教学/UX流程化属于应用迁移，不是原著结论。解析文件引言纲要、2.2、3.1、3.3、6.1为内部锚点。
 tags: [phase-sequence, attention, thinking, facilitation, sequencing]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-hebbian-coactivation, cangjie-m88-dual-trace-memory, cangjie-m88-bridging-construction]
 ---
