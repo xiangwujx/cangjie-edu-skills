@@ -61,7 +61,7 @@ Gardner在1999年《Intelligence Reframed》中把智能表述为一种处理信
 
 ### 语言信号（出现这些就应激活）
 
-- 「明明有天赋怎么没体现 / 换个环境就不一样」
+- 「换个环境表现就不一样 / 机会与条件是否影响表现」
 - 「潜力怎么激活 / 环境对人对影响太大了」
 - 「这个能力在我们这儿算不算数」
 - 英文：cultural activation / activate potential / bio-psychological potential / value in a culture
