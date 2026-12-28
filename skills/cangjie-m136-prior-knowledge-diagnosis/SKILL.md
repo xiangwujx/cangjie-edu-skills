@@ -2,6 +2,7 @@
 name: cangjie-m136-prior-knowledge-diagnosis
 description: |
   当学生带着错误的前概念来上课、你讲完新知他们又用回旧想法，或你要设计培训/产品上手却假设对方"零基础"时使用。语言信号：「学生以为自己懂了」「讲了还是错」「零基础怎么教」「先了解他们知道什么」。适用于理科概念教学、培训设计、产品上手、知识库搭建；不适用于纯记背新词或无先前知识的全新任务。英文触发：prior knowledge / preconceptions / diagnose before teach / what do they already believe / misconception.
+  边界：本Skill识别学习者已有知识、信念和前概念，确定教学起点；若要设计旧解释的重组与替代过程，使用M61；若要把可预见误解转化为课程任务路径，使用M119。
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 一.2「核心立论——三大发现·前概念发现」；四.2「前概念释义与边界」；三.1案例2「Minstrell基准课」；六 STEP1「诊断起点（前概念显性化）」
 tags: [prior-knowledge, preconception, diagnosis, misconception, conceptual-change]

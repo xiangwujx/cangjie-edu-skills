@@ -2,6 +2,7 @@
 name: cangjie-m119-misconception-as-path
 description: |
   当学生反复犯同一个错误、纠正后又复发，或你要做政策沟通、产品说明却总被对方误解时使用。语言信号：「讲了还是错」「过几天又回去了」「学生为什么会这么想」「先入为主」「怎么让误解变资源」。适用于学科教学、误解诊断、政策/产品沟通、培训反馈、说服场景；不适用于无先前概念的全新记背任务，也不用于只需一次性告知结论的场合。英文触发：misconception / predictable error / earning understanding / misconception-driven design / prior misconception.
+  边界：本Skill把可预见误解转化为任务入口和学习路径；若只需诊断已有观念，使用M136；若需系统设计旧概念的改变与重建过程，使用M61。
 source_book: 《追求理解的教学设计》 格兰特·威金斯、杰伊·麦克泰
 source_chapter: 误解章【转述·推断：章次】；第6节论点六/金句⑦；第5节第四步；第4节 F8 误解资源
 tags: [misconception, predictable-error, earning-understanding, diagnosis, design-resource]
