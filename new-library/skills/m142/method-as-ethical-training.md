@@ -43,3 +43,4 @@ source_chapters:
 - moral-ideas-into-conduct
 - school-community-moral-formation
 - moral-trinity-school-audit
+- cangjie-m137-character-formation-through-action
