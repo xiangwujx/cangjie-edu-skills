@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 669,
+    "end": 675,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m152-theory-theory-lens",
+      "related_skills": [
+        "cangjie-m152-intervention-causal-probe",
+        "cangjie-m152-five-step-gopnik-loop",
+        "cangjie-m152-possible-worlds-simulation",
+        "cangjie-m67-theory-theory-lens"
+      ],
+      "blob_sha": "0867bd0057b489c80a2f7eb1ce8a992bb37ec3db"
+    },
+    {
+      "id": "cangjie-m153-chunking",
+      "related_skills": [
+        "cangjie-m153-illusion-of-competence",
+        "cangjie-m153-dual-mode-switch",
+        "cangjie-m153-metaphor-hook",
+        "cangjie-m153-sleep-consolidation"
+      ],
+      "blob_sha": "e79c2ce6a34a474a11eb2fc913cc20520ca8688a"
+    },
+    {
+      "id": "cangjie-m153-dual-mode-switch",
+      "related_skills": [
+        "cangjie-m153-chunking",
+        "cangjie-m153-sleep-consolidation",
+        "cangjie-m153-procrastination-four-buttons",
+        "cangjie-m153-illusion-of-competence"
+      ],
+      "blob_sha": "3e6c62a4137c720f3e7fe94fc9e0a6b16a461450"
+    },
+    {
+      "id": "cangjie-m153-illusion-of-competence",
+      "related_skills": [
+        "cangjie-m153-chunking",
+        "cangjie-m153-dual-mode-switch",
+        "cangjie-m153-metaphor-hook",
+        "cangjie-m153-sleep-consolidation"
+      ],
+      "blob_sha": "863efe3ecf9c308841bca0301b656bf09030817f"
+    },
+    {
+      "id": "cangjie-m153-memory-palace",
+      "related_skills": [
+        "cangjie-m153-metaphor-hook",
+        "cangjie-m153-chunking",
+        "cangjie-m153-sleep-consolidation",
+        "cangjie-m153-illusion-of-competence"
+      ],
+      "blob_sha": "36744825e210db37c3eb85ceeff48180646235ec"
+    },
+    {
+      "id": "cangjie-m153-metaphor-hook",
+      "related_skills": [
+        "cangjie-m153-illusion-of-competence",
+        "cangjie-m153-chunking",
+        "cangjie-m153-dual-mode-switch",
+        "cangjie-m153-memory-palace"
+      ],
+      "blob_sha": "5ccbc454d88f50c3c8358b103f2159883beaa634"
+    },
+    {
+      "id": "cangjie-m153-procrastination-four-buttons",
+      "related_skills": [
+        "cangjie-m153-dual-mode-switch",
+        "cangjie-m153-chunking",
+        "cangjie-m153-illusion-of-competence",
+        "cangjie-m153-sleep-consolidation"
+      ],
+      "blob_sha": "e64ea428917890e02e8518f89127d89e7b87d444"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
