@@ -6,7 +6,7 @@ source_book: 《教育的终结》 安东尼·T.克龙曼
 source_edition: Anthony T. Kronman, *Education's End: Why Our Colleges and Universities Have Given Up on the Meaning of Life*, Yale University Press, New Haven, 2007 first hardcover edition, 308 pages, ISBN 978-0-300-12288-6; 2008 paperback, 320 pages, ISBN 978-0-300-14314-0. Source coverage limit: Yale University Press official record, official five-chapter table of contents PDF, JSTOR/Google Books bibliographic records and a 2007 author interview were checked; no continuous 2007 book text was read. Do not expand publisher summaries or interview remarks into verified chapter procedures.
 source_chapter:候选原著章节：Chapter 1 “What Is Living For?”（p.9），大学阶段的意义追问可能是作者论点之一；毕业、转岗、中年、退休等人生节点属于本库迁移，不是作者研究结论。旧解析文件F9、第五/八节及模型为内部锚点。
 tags: [meaning-moment, life-transition, timing, reflection, window]
-related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-inquiry-loop, cangjie-m96-great-conversation, cangjie-m96-end-narrative-triage]
+related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-inquiry-loop, cangjie-m96-great-conversation, cangjie-m96-end-narrative-triage, cangjie-m96-golden-age-audit]
 ---
 
 # 窗口期警觉：在责任淹没之前刻意重答意义之问
@@ -118,6 +118,7 @@ related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-inquiry
 - composes-with: `cangjie-m96-great-conversation`（窗口期内组织对话）
 - contrasts-with: `cangjie-m96-golden-age-audit`（个人窗口 vs 时代黄金叙事）
 
+- contrasts-with: `cangjie-m96-end-narrative-triage`（个人意义窗口提醒与公共论战文本分诊的对象不同）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第40页逐字引证、第四节F9意义时刻、第五节④保卫窗口、第八节②多处佐证）／V2 ✓（可外推到转型辅导、中年规划、退休规划等场景）／V3 ✓（"开放态度在成年责任中难以保持，窗口会被淹没"为反直觉判断）
