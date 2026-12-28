@@ -6,7 +6,7 @@ source_book: 《剑桥学习科学手册（第3版）》 R.基思·索耶（主�
 source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Third Edition, Cambridge University Press, 2022, DOI 10.1017/9781108888295. Source coverage limit: continuous original text directly read is Sawyer's editor preface and official front matter; Chapters 1–33 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
 source_chapter: 候选原著章节映射（仅据2022年第三版官方目录，章节正文未读取）：第3章 “Scaffolding”，作者Iris Tabak与Brian J. Reiser。原字段中的2.5、3.3为解析文件内部锚点。
 tags: [scaffolding, fading, project-based-learning, guidance, cognitive-work]
-related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-cognitive-apprenticeship, cangjie-m61-design-research-loop, cangjie-m104-scaffolding-fading, cangjie-m138-scaffolding-fading]
+related_skills: [cangjie-m61-five-variables-lens, cangjie-m61-concept-change-loop, cangjie-m61-cognitive-apprenticeship, cangjie-m61-design-research-loop, cangjie-m104-scaffolding-fading, cangjie-m138-scaffolding-fading, cangjie-m60-scaffolding-gradient, cangjie-m80-zpd-zone-locator, cangjie-m82-zpd-calibration]
 ---
 
 # 脚手架精确支持与撤架：指导量与思考量不是简单反比
