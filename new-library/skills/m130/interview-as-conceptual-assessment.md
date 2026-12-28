@@ -11,6 +11,8 @@ related_skills:
   - cangjie-m130-concept-map-learning-evaluation
   - cangjie-m130-meaningful-learning-prior-knowledge
   - cangjie-m130-educational-research-knowledge-claim-audit
+  - cangjie-m139-recitation-as-inquiry
+  - sato2000-triple-dialogue-design
 ---
 
 # 访谈式概念评价
