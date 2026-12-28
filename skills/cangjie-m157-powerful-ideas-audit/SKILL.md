@@ -3,7 +3,7 @@ name: cangjie-m157-powerful-ideas-audit
 description: |
   当你要评估一款教育产品/一门课程/一个工具值不值得用，想知道它到底传递了什么观念、这些观念是否可被学习者触及，而不只是看功能清单时使用。语言信号：「它到底教了什么」「只是练技能吧」「值不值得引进」「有没有思维含量」。适用于教育科技选型、课程审计、内容设计评审；不适用于纯功能验收或性能评估。英文触发：powerful ideas / ideas audit / intellectual value / transferable concepts.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 第5章「Microworlds: Incubators for Knowledge」（1993年第二版p.120）；第6章「Powerful Ideas in Mid-Size Bites」（p.135）为核心。强大观念为Papert原著概念；产品/课程审计链为本Skill构建。
 tags: [powerful-ideas, audit, curriculum-review, transfer, tool-evaluation]
 related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, cangjie-m157-debugging-culture, cangjie-m157-inversion-principle]
@@ -13,7 +13,7 @@ related_skills: [cangjie-m157-proteus-choice, cangjie-m157-microworld-design, ca
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年Basic Books revised paperback重印版增加Mitchel Resnick新导言；出版社的“revised”标记不据以推断Papert正文全面改写）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert本书正文可核的概念（如body-syntonic、microworld、powerful ideas）；constructionism作为Papert后续理论术语，未在本轮可核的1980年正文中确认，不作为本书直接来源与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 强大观念——程序、递归、调试、有限与无限——这些观念常被视为专家领域，但在适当表征与学习环境中，儿童也可能逐步接触和探索。【转述·推断】
 
