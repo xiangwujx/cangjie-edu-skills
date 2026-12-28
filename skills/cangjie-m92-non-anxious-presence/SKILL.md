@@ -3,8 +3,8 @@ name: cangjie-m92-non-anxious-presence
 description: |
   当你的焦虑正在传染给孩子、亲子冲突频繁、你总想监控和立刻解决问题时使用。语言信号：「我一看他就上火」「忍不住盯着」「越催越糟」「我焦虑他也焦虑」。适用于高竞争升学阶段、亲子情绪管理、变革期的领导者情绪定位；不适用于家庭处于真实危机需要明确行动的场合。英文触发：non-anxious presence / parental anxiety / trickle-down anxiety / emotional contagion.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第4章（情绪角色·非焦虑临在）；2.3「模型四：非焦虑临在模型」；2.6「论点七」与核心概念辨析（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
+source_chapter:“Non-anxious presence”属于Bowen家庭系统理论传统；未在M92官方样章第1章核到该术语或作者明确提出。该候选应迁移到Bowen/家庭系统来源，不归M92。
 tags: [non-anxious, anxiety, emotional-contagion, presence, self-regulation]
 related_skills: [cangjie-m92-consultant-parent, cangjie-m92-stress-control-lens, cangjie-m92-downtime-recovery, cangjie-m92-nuts-stressors]
 ---
