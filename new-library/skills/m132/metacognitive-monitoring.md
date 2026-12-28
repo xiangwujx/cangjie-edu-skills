@@ -18,6 +18,7 @@ related_skills:
   - cangjie-m132-cognitive-development-diagnostic-synthesis
   - sawyer3-metacognition-calibration
   - how-people-learn-metacognitive-self-regulation
+  - cangjie-m98-epistemic-reflection-and-metacognition
 ---
 
 # 元认知监控与校准
