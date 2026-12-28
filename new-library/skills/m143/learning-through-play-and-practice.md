@@ -42,5 +42,8 @@ source_chapters:
 - [ ] 有实际使用和掌握检验。
 ### related_skills
 - curiosity-and-motivated-learning
+- vygotsky-play-development-analysis
+- cangjie-m140-play-and-work-curriculum
+- cangjie-m125-writing-reading-development-sequence
 - habit-and-self-government
 - psychological-logical-alignment
