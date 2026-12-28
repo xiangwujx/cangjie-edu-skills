@@ -2,9 +2,9 @@
 name: cangjie-m161-image-vs-operation
 description: |
   当你分不清对方是"看懂了直观演示"还是"真的能逻辑运算"、或想把教学从看图/听讲升级到真正理解时使用。语言信号：「看图他都懂，做题就不会」「演示看明白了」「是不是只会死记」「怎么判断真懂假懂」。适用于直观教学评估、图表/演示设计、数学与逻辑教学诊断；不适用于本就只需识别图像或记忆外观的任务。英文触发：image vs operation / figurative vs operative / intuitive image / reversible operation / visual understanding trap.
-source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
-source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 原著锚点：第二部分第2章「Education Principles and Psychological Data」关于认知发展与心理学基础的讨论。图像/运算是Piaget理论的概念区分；解析文本的教学辨析工具为本Skill操作化。
+source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
+source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
+source_chapter: Part II, Chapter 2, “Education Principles and Psychological Data”，关于认知发展与心理学基础的讨论。图像/表象与运算是Piaget理论中的概念区分；本Skill教学辨析工具为操作化。
 tags: [image-operation, representation, intuition, reversibility, understanding-test]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle, cangjie-m161-maturity-training-match]
 ---
@@ -39,13 +39,13 @@ Piaget区分认知的“形象/表象方面”（figurative aspects，如知觉�
 - **问题**：同一杯水倒入高细杯，儿童断言"高杯更多"。
 - **方法论的使用**：儿童被高窄的静态图像劫持，只表征了"水面高度"，不能进行"倒回去还是一样多"的可逆运算。
 - **结论**：直观图像不等于守恒理解，图像层面正确不等于运算层面正确。
-- **结果**：为"直观教学局限"提供经典证据，推动教学从"看"转向"操作"。
+- **结果**：提醒教学评价不能只看学生是否认出图像或复述演示，还应考察其能否进行关系转换与推理；不能据此否定图像表征的认知价值。
 
 ### 示例 2：从操作到符号的教学设计（解析稿操作化示例）
 - **问题**：如何让学生真正理解 1/2 > 1/3，而非记住图像或结论。
 - **方法论的使用**：先折纸切饼形成操作表象，再引入符号 1/2 > 1/3，完成"动作—表象—符号"上升，其中符号表达建立在可逆运算基础上。
 - **结论**：符号理解须以运算结构为前提，图像只是过渡。
-- **结果**：区分了"看会的"与"算懂的"两种理解层次。
+- **结果**：区分了知觉/意象表征与操作性理解的不同证据；两者可能协同工作，不构成简单高低等级。
 
 ---
 
@@ -122,8 +122,12 @@ Piaget区分认知的“形象/表象方面”（figurative aspects，如知觉�
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
-- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
-- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 原著书目信息、两部分文本构成与目录锚点核对通过；各Skill具体论点和案例仅部分核对。已核对法文原著 *Psychologie et pédagogie*（Denoël, 1969）、Derek Coltman英译本（Orion Press, 1970，186页）及两种中文译本书目信息。英文版由两篇相隔约30年的文本构成：第一部分“Education and Teaching since 1935”源自Piaget 1965年发表的教育论述；第二部分“The New Methods: Their Psychological Foundations”写于1935年。尚未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无教学干预与学习者表现记录）；V3 未系统检验（尚未完成跨学段、学科、文化环境及反例条件测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*. Paris: Denoël, 1969.
+- **英文参照版**：*Science of Education and the Psychology of the Child*, translated from the French by Derek Coltman, New York: Orion Press, 1970, 186 pp., ISBN 9780670621729. 后续Longman版为同一译本的再版。
+- **中文译本**：①《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页；②《教育科学与儿童心理学》，杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985。两种中文版本的页码和具体措辞不得混用；引用时须注明采用版本。
+- **正式结构**：Part I, “Education and Teaching since 1935”（重刊Piaget 1965年教育论述，含八个主题章节）；Part II, “The New Methods: Their Psychological Foundations”（1935年写作的论文，含“Genesis of the New Methods”与“Education Principles and Psychological Data”两章）。本轮按英文版目录定位；不把Skill内部编号当作原著章节。
+- **理论归属规则**：Piaget的成熟、经验、社会传递、平衡化等发展因素，以及主动方法、动作与运算结构等论述，按原著语境解释。动作—表象—符号三表征模式通常归于Bruner；任何跨理论整合须明确标注。七步流程、四因素归因盘、三探针量表、教学诊断程序均为蒸馏者建构。
+- **文本核验限制**：已核对书目、两部分文本来源、目录与部分可检索正文；未完成全书逐页核验。液体守恒等经典任务如非本书直接案例，须标明来自Piaget其他研究或后续教材，不能挪作本书原著案例。
+- **书目核对来源**：NLM Catalog；Indiana University图书馆目录；CiNii Books；文化教育出版社1981年译本馆藏记录；教育科学出版社2018年译本馆藏记录。
+- **审计日期**：2026-12-28
