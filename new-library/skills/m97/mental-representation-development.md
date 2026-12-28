@@ -2,8 +2,10 @@
 name: ericsson-mental-representation-development
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson (2006), The Influence of Experience and Deliberate Practice...
+source_chapters: "2016 Peak, chapter 3 (TOC-level anchor only); primary support: Ericsson (2006), The Influence of Experience and Deliberate Practice"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +52,8 @@ Ericsson以棋手、打字者和音乐家为例，说明专家表征既用于正
 
 ## 验收
 Ericsson 2006年章节全文支持表征对表现和持续学习的双重作用；《Peak》第3章目录确认书中相关主题。内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将心理表征与具体领域任务和专家表现联系起来。
+- [ ] 检查表征如何支持计划、执行、监控和修正。
+- [ ] 不把心理表征简化为一般视觉心像或跨领域通用模板。
