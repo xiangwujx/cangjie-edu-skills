@@ -2,8 +2,9 @@
 name: cangjie-m178-reproductive-vs-productive
 description: |
   当你要判断一个学生/自己是在"背步骤套程序"还是"真懂了结构"，或想诊断为何换个变式就不会做时使用。语言信号：「会做题但换个样就不会」「他是背下来的」「死记公式」「这算真懂吗」。适用于教学诊断、学习自检、招聘考核、培训评估；不适用于需要熟练自动化执行的程序性任务。英文触发：reproductive vs productive thinking / rote procedure / structural understanding / transfer test.
-source_book: 《创造性思维》 马克斯·韦特海默
-source_chapter: 2.2核心立论1；3.1再生产—创造二分模型；6.1核心论点1；6.3金句5；1.2时代症候（聪明的鹦鹉）
+source_book: *Productive Thinking* — Max Wertheimer；中文译本：《创造性思维》（林宗基译，教育科学出版社，1987）。
+source_edition: Original edition: Harper & Brothers, New York, 1945. Enlarged edition: Harper & Brothers, 1959, 302 pp., edited by Michael Wertheimer; later reprinted by University of Chicago Press, 1982. Chinese translation: *创造性思维*, 林宗基译, 教育科学出版社, 1987, 249 pp. The exact English edition used as the direct base for the 1987 Chinese translation has not been independently confirmed; do not silently treat the 1945 and 1959 texts as identical.
+source_chapter: 原著导论与第1章平行四边形面积、第2章桥梁问题，关于再生产性思维与创造性思维的区分。将其做成二分诊断卡是本Skill整理；真实问题解决可能混合两类思维。
 tags: [diagnosis, transfer, rote-learning, structure, thinking]
 related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-not-recipe, cangjie-m178-recentering, cangjie-m178-restructuring-tutoring]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 
 ## I — 方法论骨架 (Interpretation)
 
-韦特海默把思维劈成两半：再生产性思维应用记忆中的程序，创造性思维重组情境、发现结构。学校盛产前者而扼杀后者。判别的关键不是"答案对不对"，而是"换个变式还成不成立"——背公式的学生面对平行四边形变式束手无策，见过结构来历的学生自己做出来了。
+韦特海默把思维劈成两半：再生产性思维应用记忆中的程序，创造性思维重组情境、发现结构。Wertheimer批评机械操练可能压制结构理解；不能据此概括所有学校都只生产再生产性思维。判别的关键不是"答案对不对"，而是"换个变式还成不成立"——背公式的学生面对平行四边形变式束手无策，见过结构来历的学生自己做出来了。
 
 它对抗的是联想主义两千年的语法：思维被定义为观念的机械联结、回忆、重复与盲目碰运气——这套语法能描述鹦鹉学舌，描述不了任何一次真正的发现。韦特海默的游戏规则是"结构涌现之处，鹦鹉学舌终结"。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 - **问题**：背公式的学生面对图形变式束手无策，问题出在哪？
 - **方法论的使用**：以"再生产 vs 创造"判别——前者记住程序，后者"切下三角形、移到另一侧、拼成矩形"，自己发现底乘高的来历。
 - **结论**：再生产性思维记住程序，创造性思维看见结构。
-- **结果**：成为全书教学宪章，被第5.3节评为"半个世纪后仍可直接搬进任何教室"的最强部分。
+- **结果**：平行四边形案例为结构性理解教学提供启发；其迁移需要根据学生基础、任务内容和教学条件重新设计。
 
 ### 案例 2：对联想主义的终审（2.2核心立论7、金句8）
 - **问题**：为什么学校批量生产"聪明的鹦鹉"？
@@ -119,6 +120,12 @@ related_skills: [cangjie-m178-s1-s2-restructuring, cangjie-m178-teach-structure-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（2.2核心立论1、3.1二分模型、6.1论点1、6.3金句5、1.2鹦鹉多处佐证）／V2 ✓（可外推到面试、培训评估等书中未明说的场景）／V3 ✓（"答案对不等于理解""二分是理想型"为反直觉判据）
-- **来源文件**：马克斯·韦特海默《创造性思维》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1945年初版、1959年增订版、1982年重印本及1987年中文译本书目信息核对通过；当前Skill直接对应哪一英文版尚未完全确认，章节映射仅部分核验。已核对1945年Harper & Brothers初版、1959年Michael Wertheimer编订的增订版（302页）及1982年University of Chicago Press重印信息。中文译本为林宗基译、教育科学出版社1987年版，249页；其版权页所据英文版本轮未独立确认。V2 未独立测试（辅导、教学设计与创新管理迁移为纸面推演）；V3 未系统检验（顿悟可测量性、重构机制及格局理论的边界未完成实证审查）。
+- **原著底本**：Max Wertheimer, *Productive Thinking*. New York: Harper & Brothers, 1945.
+- **增订版**：*Productive Thinking*, enlarged edition, edited by Michael Wertheimer, Harper & Brothers, 1959, 302 pp.; reprinted by University of Chicago Press, 1982. 1959增订版并非与1945初版完全相同，引用时必须标注版本。
+- **中文译本**：《创造性思维》，（德）马克斯·韦特海默著，林宗基译，教育科学出版社，1987，249页。当前尚未取得该版版权页，不能确认其直接底本为1945初版还是1959增订版。
+- **原著可确认的核心案例**：平行四边形面积问题与桥梁问题是全书重要问题解决案例；1959年版目录可见“Chapter One: The Area of the Parallelogram”（p.13）与“Chapter Two: The Bridge Problem”（p.79）。涉及高斯求和、爱因斯坦相对论等案例时，须区分原著论述、历史重建和后续研究解释。
+- **理论归属规则**：再生产性/创造性思维、结构重组与洞见来自格式塔心理学论述；S1→S2“坏格式塔—好格式塔”符号化、重定中心操作卡、顿悟空间管理、重构式辅导和三原则验收表均为蒸馏者建构。Weisberg等后续研究对洞见与重构的批评属于外部研究，不能写成Wertheimer原著内容。
+- **文本核验限制**：已核对版本沿革、部分目录与核心问题案例；未逐页核验1945初版和1959增订版的差异，也未确认1987中文译本所据底本。解析材料内部编号（如2.2、3.1、6.1）不是原著章节编号。
+- **书目核对来源**：Harper 1959版Google Books目录；CiNii Books 1982重印记录；Springer 2020年原著重刊说明；中国图书馆目录与1987年中文译本书目。
+- **审计日期**：2026-12-28
