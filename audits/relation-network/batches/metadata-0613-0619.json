@@ -1,0 +1,84 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 613,
+    "end": 619,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m144-self-activity-first",
+      "related_skills": [
+        "cangjie-m144-intuition-anchoring",
+        "cangjie-m144-head-heart-hand-audit",
+        "cangjie-m144-five-step-loop",
+        "cangjie-m144-psychological-order"
+      ],
+      "blob_sha": "5327492826a6f26e03fc6f324cac4c2b62d4095f"
+    },
+    {
+      "id": "cangjie-m145-authenticity-audit",
+      "related_skills": [
+        "cangjie-m145-concept-as-tool",
+        "cangjie-m145-culture-contrast",
+        "cangjie-m145-interdependent-triad"
+      ],
+      "blob_sha": "4b244bf8fde340ab3e1cca2fc5d22c90da8602b0"
+    },
+    {
+      "id": "cangjie-m145-cognitive-apprenticeship",
+      "related_skills": [
+        "cangjie-m145-tacit-expert-interview",
+        "cangjie-m145-concept-as-tool",
+        "cangjie-m145-culture-contrast",
+        "cangjie-m61-cognitive-apprenticeship"
+      ],
+      "blob_sha": "c1485485ac4f3057ac1303aa85af518fcaa72206"
+    },
+    {
+      "id": "cangjie-m145-concept-as-tool",
+      "related_skills": [
+        "cangjie-m145-authenticity-audit",
+        "cangjie-m145-tacit-expert-interview",
+        "cangjie-m145-indexicality-lens"
+      ],
+      "blob_sha": "2aebe663f94ed01c9c464f6e16de439c7623eec9"
+    },
+    {
+      "id": "cangjie-m145-culture-contrast",
+      "related_skills": [
+        "cangjie-m145-authenticity-audit",
+        "cangjie-m145-cognitive-apprenticeship",
+        "cangjie-m145-interdependent-triad"
+      ],
+      "blob_sha": "efb340d987d1f297f9bcf848778e1ae03a9cb855"
+    },
+    {
+      "id": "cangjie-m145-indexicality-lens",
+      "related_skills": [
+        "cangjie-m145-concept-as-tool",
+        "cangjie-m145-interdependent-triad",
+        "cangjie-m145-authenticity-audit"
+      ],
+      "blob_sha": "2c22421474de63456029b1733482c72966fd182b"
+    },
+    {
+      "id": "cangjie-m145-interdependent-triad",
+      "related_skills": [
+        "cangjie-m145-authenticity-audit",
+        "cangjie-m145-culture-contrast",
+        "cangjie-m145-indexicality-lens"
+      ],
+      "blob_sha": "b9c5dfc93673b73c60913fd96dd31a3fe03b8498"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
