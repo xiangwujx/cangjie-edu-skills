@@ -2,9 +2,9 @@
 name: cangjie-m161-disequilibrium-engine
 description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
-source_book: 《教育科学与儿童心理学》 Jean Piaget（原著 *Psychologie et pédagogie*）
-source_edition: French original, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, translated by Derek Coltman, ISBN 9780670621729; Part I reprints Piaget's 1965 essay 'Éducation et instruction depuis 1935'
-source_chapter: 原著锚点：第二部分第1章「The Genesis of the New Methods」及第2章「Education Principles and Psychological Data」中关于主动方法、认知结构与学习的讨论。解析文本六.第四步、4.2、9.1为内部锚点。
+source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
+source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
+source_chapter: Part II, Chapter 1, “The Genesis of the New Methods”及Chapter 2, “Education Principles and Psychological Data”，关于主动方法、认知结构与学习的讨论。将失衡转化为教学设计是本Skill迁移。
 tags: [cognitive-conflict, equilibration, accommodation, schema, restructuring]
 related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-attribution, cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder]
 ---
@@ -39,7 +39,7 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 - **问题**：学生以整数图式判断"1/3 比 1/2 大"，讲规则无效。
 - **方法论的使用**：制造冲突——同一张纸对折一次与折成三等分摊开，追问"整体没变，块数变了，每块大小呢？"让整数图式失效。
 - **结论**：认知冲突可能促成顺应，但不是所有顺应的必要条件。
-- **结果**：学生亲手折、剪、拼，在失衡—重构中建立"分的份数越多，每份越小"的新结构。
+- **结果**：该任务可作为引发预测差异与检验旧解释的教学设计示例；学生是否形成稳定的新结构，须通过后续任务检查。
 
 ### 示例 2：液体守恒任务中的知觉干扰（经典任务的简化说明，具体原著出处待核）
 - **问题**：儿童断言倒入高细杯的水"更多"，判断被知觉外观劫持。
@@ -122,8 +122,12 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1969年法文原著、1970年Derek Coltman英文译本、两部分结构及第一部分与1965年论文的关系；当前尚未取得可逐页复核的完整原著/LY.md，具体论点页码与实验出处待核）；V2 未独立测试（尚无真实教学任务、认知诊断记录与学习结果复测）；V3 未系统检验（尚未完成年龄、学科、文化与发展差异的反例测试）。
-- **原著底本**：Jean Piaget, *Psychologie et pédagogie*, Denoël/Gonthier, 1969; English translation: *Science of Education and the Psychology of the Child*, Orion Press, 1970, trans. Derek Coltman.
-- **文本来源说明**：第一部分重印1965年《Éducation et instruction depuis 1935》；第二部分讨论新教学方法的心理学基础。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；动作—表象—符号、七步流程、三探针等均须区分Piaget原著与蒸馏者跨理论建构。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 原著书目信息、两部分文本构成与目录锚点核对通过；各Skill具体论点和案例仅部分核对。已核对法文原著 *Psychologie et pédagogie*（Denoël, 1969）、Derek Coltman英译本（Orion Press, 1970，186页）及两种中文译本书目信息。英文版由两篇相隔约30年的文本构成：第一部分“Education and Teaching since 1935”源自Piaget 1965年发表的教育论述；第二部分“The New Methods: Their Psychological Foundations”写于1935年。尚未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无教学干预与学习者表现记录）；V3 未系统检验（尚未完成跨学段、学科、文化环境及反例条件测试）。
+- **原著底本**：Jean Piaget, *Psychologie et pédagogie*. Paris: Denoël, 1969.
+- **英文参照版**：*Science of Education and the Psychology of the Child*, translated from the French by Derek Coltman, New York: Orion Press, 1970, 186 pp., ISBN 9780670621729. 后续Longman版为同一译本的再版。
+- **中文译本**：①《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页；②《教育科学与儿童心理学》，杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985。两种中文版本的页码和具体措辞不得混用；引用时须注明采用版本。
+- **正式结构**：Part I, “Education and Teaching since 1935”（重刊Piaget 1965年教育论述，含八个主题章节）；Part II, “The New Methods: Their Psychological Foundations”（1935年写作的论文，含“Genesis of the New Methods”与“Education Principles and Psychological Data”两章）。本轮按英文版目录定位；不把Skill内部编号当作原著章节。
+- **理论归属规则**：Piaget的成熟、经验、社会传递、平衡化等发展因素，以及主动方法、动作与运算结构等论述，按原著语境解释。动作—表象—符号三表征模式通常归于Bruner；任何跨理论整合须明确标注。七步流程、四因素归因盘、三探针量表、教学诊断程序均为蒸馏者建构。
+- **文本核验限制**：已核对书目、两部分文本来源、目录与部分可检索正文；未完成全书逐页核验。液体守恒等经典任务如非本书直接案例，须标明来自Piaget其他研究或后续教材，不能挪作本书原著案例。
+- **书目核对来源**：NLM Catalog；Indiana University图书馆目录；CiNii Books；文化教育出版社1981年译本馆藏记录；教育科学出版社2018年译本馆藏记录。
+- **审计日期**：2026-12-28
