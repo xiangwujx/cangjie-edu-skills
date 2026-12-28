@@ -6,7 +6,7 @@ source_book: 《为未知而教，为未来而学》 戴维·珀金斯
 source_edition: David N. Perkins, *Future Wise: Educating Our Children for a Changing World*, Jossey-Bass/Wiley, 2014 first edition, 288 pages, ISBN 978-1-118-84408-3 (print), 978-1-118-84407-6 (eBook). English original; Introduction plus ten chapters. Source coverage: Wiley/Harvard Project Zero official bibliographic records and complete contents; official/higher-education archived sample provides Introduction and full Chapter 1; Chapter 2 only partial third-party excerpt around printed pp.31–34; Chapters 3–10 continuous text not obtained. Do not treat other Perkins works, especially *Making Learning Whole* (2010), as chapters of *Future Wise*.
 source_chapter:无原著九步模型。作者在Chapter 1结尾明确概括全书四项quests：识别有生活价值的学习、选择内容、以合适方式教出其价值、建构课程。旧Skill九步闭环是解析者跨主题拼接，撤销作者归属；四项任务的流程化检查点属于本库操作化。
 tags: [nine-step, course-design, end-to-end, study-tour, learning-loop]
-related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-driver-culture-handover]
+related_skills: [cangjie-m110-lifeworthy-audit, cangjie-m110-whole-game-design, cangjie-m110-understanding-performance, cangjie-m110-driver-culture-handover, cangjie-m119-backward-design]
 ---
 
 # 未来智慧九步闭环：从生活价值审计到投资复盘

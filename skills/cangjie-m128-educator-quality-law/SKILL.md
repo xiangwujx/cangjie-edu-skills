@@ -5,7 +5,7 @@ description: |
 source_book: 《孩子是个哲学家》 皮耶罗·费鲁奇
 source_chapter: 4.2「教育者素质定律（The Educator's Quality Law）」；1.2「核心立论·教育者素质论」；2.2「理论革新·教育者素质决定教育品质」；6「镜面育儿九步闭环」；Q5「教育者素质定律的暗面」
 tags: [self-cultivation, educator, reflection, leadership, growth]
-related_skills: [cangjie-m128-mirror-moment, cangjie-m128-privilege-reframe, cangjie-m128-mutual-becoming-archive]
+related_skills: [cangjie-m128-mirror-moment, cangjie-m128-privilege-reframe, cangjie-m128-mutual-becoming-archive, cangjie-m175-three-nature-checkup]
 ---
 
 # 教育者素质定律：所有教育问题首先是教育者自己的问题

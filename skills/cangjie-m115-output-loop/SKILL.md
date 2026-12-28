@@ -6,7 +6,7 @@ source_book: 《学会学习》 斋藤孝
 source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列一.2/二.2/三/四.1/4.1/4.2/六/七/八/九等结构与跨书案例线索按现有解析材料保留，尚未与原著目录逐项核对。
 source_chapter: 三.第八环输出；六.第八步输出闭环；4.1 Part3剪报/耳学/聊天术；七.1论点七；8.2剪报学习法的数字时代；9.2输出闭环（其中节次、模型、论点、流程与Part编号为解析文件内部锚点；明确列出的跨书作者/篇名线索另行保留）
 tags: [output, retrieval, note-taking, teaching, consolidation]
-related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cangjie-m115-trial-match-learning]
+related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cangjie-m115-trial-match-learning, cangjie-m97-deliberate-practice-loop]
 ---
 
 # 输出闭环：让输入必须抵达输出

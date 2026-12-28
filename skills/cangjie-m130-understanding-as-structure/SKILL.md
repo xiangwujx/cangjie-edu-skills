@@ -6,7 +6,7 @@ source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高�
 source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 7.1论点3「理解的质量=关系结构的质量」；4.2「渐进分化与综合贯通（个体版）」；六.STEP3–STEP4；9.2「交叉连接模型」
 tags: [understanding-quality, differentiation, integration, hierarchy, cross-connection]
-related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-metacognitive-revision, cangjie-m130-tool-lineage-audit]
+related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-metacognitive-revision, cangjie-m130-tool-lineage-audit, cangjie-m136-deep-knowledge-triad]
 ---
 
 # 理解=关系结构的质量：用层级与交叉两把尺子量理解

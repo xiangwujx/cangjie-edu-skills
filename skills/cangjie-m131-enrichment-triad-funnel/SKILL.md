@@ -5,7 +5,7 @@ description: |
 source_book: 《充实三元模型》 约瑟夫·伦祖利（Joseph S. Renzulli）
 source_chapter: 2.1哲学级定调；2.2核心立论的完整表述；3.1六大思维模型·三元漏斗模型；5.1五个底层框架；6.3原文金句#1-3
 tags: [enrichment, curriculum-design, gifted-education, three-types, funnel]
-related_skills: [cangjie-m131-flow-connection, cangjie-m131-consumer-producer-shift, cangjie-m131-prototype-backward-design, cangjie-m131-defensibility-case, cangjie-m131-three-ring-behavior]
+related_skills: [cangjie-m131-flow-connection, cangjie-m131-consumer-producer-shift, cangjie-m131-prototype-backward-design, cangjie-m131-defensibility-case, cangjie-m131-three-ring-behavior, cangjie-m126-capability-first-design]
 ---
 
 # 三元漏斗：按"探索—训练—真实产出"给课程分级

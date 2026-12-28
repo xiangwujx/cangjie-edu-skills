@@ -5,7 +5,7 @@ description: |
 source_book: 《育儿脑科学：大脑发育的秘密与科学养育法》 池谷裕二
 source_chapter: 一、1.2 核心立论（差异常态论）；四、4.1（2 个月确立个体差异观）；七、7.1 论点二与论点六；九、9.1 差异带宽校准器
 tags: [variance, normal-distribution, developmental-milestone, anxiety, individual-difference]
-related_skills: [cangjie-m120-mechanism-translator, cangjie-m120-nine-step-anxiety-loop, cangjie-m120-time-limited-patience, cangjie-m120-predictive-engine]
+related_skills: [cangjie-m120-mechanism-translator, cangjie-m120-nine-step-anxiety-loop, cangjie-m120-time-limited-patience, cangjie-m120-predictive-engine, cangjie-m132-developmental-locator]
 ---
 
 # 差异带宽校准器：区分常态与异常
