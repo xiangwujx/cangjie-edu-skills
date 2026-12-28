@@ -4,7 +4,7 @@ description: |
   当你要安排教学/内容顺序、纠结"先讲什么后讲什么"、想让讲解顺应认知的自然进阶时使用。语言信号：「先讲什么后讲什么」「教学顺序怎么排」「由简入繁」「从具体到抽象」。适用于课程排序、教材编写、讲解设计、由浅入深的内容组织；不适用于挑战式、逆向或问题驱动的教学设计。英文触发：recapitulation theory / from simple to complex / concrete to abstract / order of instruction.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
-source_chapter: 第二篇「Intellectual Education」：五项教学方法原则之一，主张个体知识发生顺序应与人类知识历史进程相协调。此为文化/知识史重演论，不应等同Haeckel的生物发生律。
+source_chapter: 第二篇“Intellectual Education”：斯宾塞列出的教学原则包括由简单到复杂、由具体到抽象，以及儿童知识发生顺序与人类知识历史进程相协调。斯宾塞在该段明确把后一主张归于孔德（Comte），不能等同于海克尔后来提出的生物发生律。
 tags: [sequence, recapitulation, simple-to-complex, concrete-to-abstract, instruction-order]
 related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politics]
 ---
@@ -27,7 +27,7 @@ Spencer受进化论影响，强调教学顺序应考虑知识与心智发展的�
 
 可保留的教学启发是：考虑学习者的经验基础与概念复杂度，通常先提供具体经验，再逐步引入抽象关系。它不要求所有学科严格按人类知识史排序，也不意味着知识的历史出现顺序就是儿童学习的最佳顺序。
 
-关键判断：严格的生物发生律式重演说不能作为现代发展心理学定律；但Spencer关于具体经验、复杂度与教学顺序的部分建议，仍可作为教学设计假设单独检验。Piaget的建构理论与Spencer的进化类比不能简单化为一方完全证伪另一方。
+关键判断：斯宾塞关于历史知识顺序与个体学习顺序相协调的强主张，不能未经检验就当作普遍发展规律；现代教学可单独检验“具体到抽象、由简入繁”等教学原则的适用性。不能把这些教学原则与历史重演论合并成一个命题，也不能把它们一并宣称已被发展心理学证伪。
 
 可迁移性：任何内容排序——教材编写、课程编排、演讲结构——都可借用"先具体后抽象、先经验后原理"的排序原则，但不应把它当作儿童发展的科学机制。
 
@@ -39,7 +39,7 @@ Spencer受进化论影响，强调教学顺序应考虑知识与心智发展的�
 
 ### 案例 1：由简入繁的序（第二篇《智育》/ 第4节）
 - **问题**：教学内容该按什么顺序排？
-- **方法论的使用**：以"由简入繁、由具体到抽象、由经验到推理"为序安排教学，与人类历史的教育一致。
+- **方法论的使用**：分别使用由简入繁、由具体到抽象等教学原则，并将“知识史顺序与个体学习顺序是否相协调”作为独立、待验证的假设。
 - **结论**：教学顺序应顺应心智的自然秩序。
 - **结果**：成为第二篇《智育》的核心排序原则。
 
@@ -102,13 +102,13 @@ Spencer受进化论影响，强调教学顺序应考虑知识与心智发展的�
 ### 常见误用与失效模式（本Skill归纳）
 
 - 一上来讲抽象定义，违背心智自然秩序。
-- 把重演原理当作儿童发展的科学机制（已被证伪）。
+- 把知识史的发生顺序机械当作每个儿童、每门学科都必须遵循的教学顺序。
 
 ### 理论局限与待核问题（评析者判断）
 
-- 重演原理是海克尔生物发生律的教育版，被发展心理学证伪。
+- 斯宾塞的历史发生论与海克尔后来的生物发生律存在概念关联背景，但两者不能直接等同；其普遍适用性需要独立证据。
 - 皮亚杰的建构是机制不是重演——儿童不是种族的缩微。
-- 当代学习科学为它举行了葬礼（巴斯进化心理学的对照）。
+- 现代学习研究更强调先备知识、任务结构、学习者差异与教学情境；不能仅凭“知识史顺序”决定课程顺序。
 
 ### 容易混淆的邻近方法论
 
