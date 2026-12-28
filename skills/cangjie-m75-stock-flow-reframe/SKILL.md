@@ -3,7 +3,8 @@ name: cangjie-m75-stock-flow-reframe
 description: |
   当你评估一个人、一份资产、一个团队或自己时，习惯问"现在有多少"，想改成问"还能否继续增长"时使用。语言信号：「有证书就够了」「存量很厚」「会不会贬值」「还能长吗」。适用于人才评价、资产观、学习与职业规划、组织能力盘点；不适用于健康、信任等存量本身即根本、不宜流量化的对象。英文触发：stock vs flow / growth mindset / depreciation of knowledge / self-realization / lifelong learning.
 source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第一部分之三「终身教育的重要意义」（第42页）；第二节 终极命题「价值尺度由存量翻转为流量」；第四节 核心概念「教育由存量转向生长」；第八节「跨场景思维模型五条」②存量—流量翻转
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第一部分之三「终身教育的重要意义」（第42页）；第二节 终极命题「价值尺度由存量翻转为流量」；第四节 核心概念「教育由存量转向生长」；第八节「跨场景思维模型五条」②存量—流量翻转（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [stock-flow, growth, evaluation, self-realization, mindset]
 related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-challenge-inventory, cangjie-m75-integration-principle]
 ---
