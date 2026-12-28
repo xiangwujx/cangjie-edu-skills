@@ -1,10 +1,10 @@
 ---
 name: cangjie-m160-schema-governance
 description: |
-  当你"学不动/吸收不了"新知识、想诊断是同化还是顺应不足、或想规划一轮深度学习要改造哪些旧观念时使用。语言信号：「学不进去」「听了就忘」「旧观念死活不改」「该更新认知了」。适用于学习规划、知识管理、认知更新、个人成长复盘；不适用于无需改造既有结构的纯增量记背。英文触发：schema / assimilation / accommodation / unlearn / cognitive restructuring.
+  当你要识别一个行动如何被重复、推广、分解并与其他行动协调成更复杂的结构时使用。语言信号：「这套做法能否迁移到新情境」「哪些子步骤组成一个整体」「一个动作如何变成稳定的操作」。适用于技能分析、概念形成、操作流程设计与学习任务分解；不适用于只需记忆事实或没有行动结构的任务。英文触发：scheme / action coordination / generalization / structure / operation.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 四场Woodbridge讲座中关于生物适应、认知活动、操作结构与知识形成的讨论；1970版各讲起始页为1、21、41、59。图式讣告和学习周期治理为本Skill建构，不是Piaget原著工具。
+source_chapter: 第二讲pp.21–23关于操作与结构的定义；第三讲pp.42–43关于scheme（可重复、可推广的行动）及scheme之间的协调。图式讣告和学习周期治理为本Skill建构，不是Piaget原著工具。
 tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -15,21 +15,23 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 > **版本与术语规则：**本轮目标为Piaget的1970年 *Genetic Epistemology*，内容为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座，由Eleanor Duckworth译为英文。Piaget同年另有法文著作 *L'épistémologie génétique*，二者是不同书目，不能混为一书。“genetic”在此指知识的发生、生成与发展，不指遗传学或基因机制。解析文本中的五步闭环、冲突设计表、收敛决策树和治理流程均为蒸馏者建构，不是原著固定程序。
 
-> 「学习的上限由图式的改造能力设定：同化是消费，顺应是生产——真正的学习发生在生产端。」【转述·推断】（据7.1模型五概括，为解析文本的凝练表述）
+> **原文见证范围：**1970年Columbia University Press版的官方预览可核版权页与开篇；另有1971年Norton Library重印本全文扫描，版权标注为©1970 Columbia University Press。该重印本作为完整文本见证使用，不冒称为1970年首印本扫描。
 
-— 据解析文本「7.1 模型五·图式治理模型」与「3.3 机制框架」【转述·推断】，锚点：2.2论点④、3.3、5.2图式/同化、7.2⑤、7.4图式讣告
+> Piaget把scheme界定为行动中可重复、可推广的部分，并指出多个scheme能够彼此协调，形成动作逻辑，成为逻辑—数学结构的出发点。此处不将同化、顺应作为本书直接术语。
+
+— 原著锚点：第二讲pp.21–23（操作与结构）；第三讲pp.42–43（scheme及协调）；图式讣告为Skill自创反思工具。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-皮亚杰以图式描述可重复的行动或认知组织方式，并用同化与顺应解释主体如何与环境互动：同化以既有图式理解对象，顺应则调整图式以回应经验。二者是适应过程中的分析面向，不宜当作彼此完全分离的两种人格状态。
+Piaget在本书中把scheme界定为行动中可重复、可推广的部分。多个scheme可以协调，并形成动作逻辑；这种协调涉及包含、次序和对应关系，是逻辑—数学结构形成的出发点。scheme、operation与structure彼此相关，但不是同一个概念。
 
-本Skill将同化与顺应转译为学习分析问题：学习者是在用旧框架解释新材料，还是需要调整原有概念关系？不能据此推出“吸收速度由顺应能力设上限”，也不能把同化说成被动消费、顺应说成唯一真正学习；两种过程都参与认知适应。
+第二讲对operation提出四项特征：可以内化、可以逆转、保留某种不变量、并与操作系统相联系。结构则表现为整体性、转换规律和自我调节。不能把这些特征简化为“同化/顺应”二分，也不能将scheme直接等同于成熟的逻辑运算。
 
-本Skill建议在学习复盘中识别哪些旧理解得到保留、修正或放弃；不要求每个学习周期都必须“杀死一个旧观念”，也不把图式变化等同于否定既有知识。
+本Skill把原著概念转成行动分析流程：识别可重复行动，检查能否推广，分解其子scheme，分析协调关系，再检查是否形成可逆、保留不变量并嵌入系统的operation。步骤和表格均为分析者建构，不是Piaget原著工具。
 
-关键边界：改造承诺易过度规划，需保留无目标的探索配额（7.2⑤）；死亡的旧观念需"哀悼"，否则会以防御形式存续——这是发生学对"忘却"的洞见。
+关键边界：某个动作可重复，不代表它已经形成成熟operation；迁移失败也不必然意味着scheme错误，可能是任务条件、材料或支架变化所致。
 
 ---
 
@@ -37,11 +39,11 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 > **案例归属规则：**Piaget在讲座中的理论论证、他引用的实验研究、解析者的哲学化重建和本Skill构造的教学/组织应用必须分别标明。不能把后续发展心理学研究或蒸馏流程倒置为1970年讲座的原始内容。
 
-### 案例 1：学习的上限由图式改造能力设定（3.3 / 5.2）
-- **问题**：为什么"学不动"——是内容太难还是方法不对？
-- **方法论的使用**：区分同化（既有图式吸收对象）与顺应（对象改造图式），把"学不动"重新诊断为"顺应成本被低估"。
-- **结论**：已有图式会影响新经验的理解与整合；图式变化需要结合具体任务和学习表现判断，不提出普遍的“吸收速度上限公式”。
-- **结果**：把模糊的学习焦虑，转成可定位的图式改造问题。
+### 案例 1：拉毯取物与scheme推广（原著第三讲，pp.42–43）
+- **问题**：一个动作如何从解决眼前问题推广到新对象？
+- **方法论的使用**：原著举例：儿童先学会拉动毯子取得上面的玩具，之后可将拉毯动作推广到拉绳、使用棍子移动远处物体；分析其中可重复、可推广的行动结构及子动作关系。
+- **结论**：scheme的关键是行动的可重复性与可推广性，多个scheme的协调可成为更复杂逻辑结构的起点。
+- **结果**：提供一个原著直接案例，支持行动结构与迁移分析；不把该例泛化为所有学习的唯一机制。
 
 ### 案例 2：图式讣告（7.4 落地清单）
 - **问题**：旧观念嘴上放弃了，实际仍以防御形式存续。
@@ -77,17 +79,16 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 ## E — 可执行步骤 (Execution)
 
-1. **盘点既有图式**：写下你用来理解该领域的现有框架/旧观念。
-   - 完成标准：列出至少三条具体的既有图式。
-2. **判同化或顺应**：对新知识，判断能否被旧图式吸收，还是必须改造图式。
-   - 完成标准：逐条标注"可同化/需顺应"。
-   - 判停条件：若全可同化，说明只是增量，不构成真正学习。
-3. **立项改造目标**：为需顺应的部分，明确"本次要改造哪个旧图式"。
-   - 完成标准：产出具体的图式改造清单。
-4. **执行顺应**：用冲突/做中学促成图式改造（配合冲突设计）。
-   - 完成标准：能用自己的话说出改造后的新框架。
-5. **写图式讣告**：为被推翻的旧观念写讣告，并留探索配额。
-   - 完成标准：完成百字讣告，并标注未规划的探索空间。
+1. **识别scheme**：记录一个可重复、可推广的行动。
+   - 完成标准：写清行动目标、动作序列和适用对象。
+2. **检验推广**：把该行动用于不同对象或情境，观察是否仍能完成目标。
+   - 完成标准：至少记录一个成功迁移和一个失败/受限情境。
+3. **分解子scheme**：识别动作中的子步骤及其包含、先后、对应关系。
+   - 完成标准：画出动作结构或步骤关系图。
+4. **检查operation特征**：判断行动能否内化、逆转、保留不变量并与其他操作组成系统。
+   - 完成标准：逐项给出行为证据；不能只凭学习者自述判定。
+5. **验证结构协调**：检查该结构能否在新任务中自我调节并保持关键关系。
+   - 完成标准：记录迁移表现、边界条件和需要的支架。
 
 ---
 
