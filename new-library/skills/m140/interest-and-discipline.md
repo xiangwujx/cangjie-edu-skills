@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-interest-and-discipline
 description: Connect learner interest with the objective demands and consequences of purposeful activity.
 source_chapters:
   - "Chapter X, Interest and Discipline, pp. 146–162"
-
+---
 # 兴趣与纪律的统一
 ## R — Role
 判断学习者是否真正参与目标活动，以及纪律是否来自对任务意义和后果的理解。
