@@ -42,3 +42,5 @@ source_chapters:
 - reflective-thinking-definition
 - natural-resources-for-thinking
 - complete-act-of-thought
+- cangjie-m140-thinking-in-education
+- bruner-intuition-analysis
