@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [cangjie-m136-teacher-learning-improvement, cangjie-m137-teacher-pedagogical-tact, cangjie-m135-teacher-impact-and-feedback]
 ---
 
 # 教师持续学习与专业共同体
