@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 753,
+    "end": 759,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m164-recapitulation",
+      "related_skills": [
+        "cangjie-m164-interest-principle",
+        "cangjie-m164-life-activity-matrix",
+        "cangjie-m164-curriculum-politics"
+      ],
+      "blob_sha": "005df75d163d711cb662b833ff0eef64cc168a91"
+    },
+    {
+      "id": "cangjie-m164-science-priority",
+      "related_skills": [
+        "cangjie-m164-life-activity-matrix",
+        "cangjie-m164-curriculum-politics",
+        "cangjie-m164-interest-principle"
+      ],
+      "blob_sha": "b0ec769b4ed64b4424fdf0bd9109cb33284b0a80"
+    },
+    {
+      "id": "cangjie-m164-physical-development-balance",
+      "related_skills": [
+        "cangjie-m164-natural-play",
+        "cangjie-m164-interest-principle",
+        "cangjie-m164-recapitulation"
+      ],
+      "blob_sha": "830f46dc2cb3da005e7a6a9f6d82e0f5e6e28e51"
+    },
+    {
+      "id": "cangjie-m164-natural-play",
+      "related_skills": [
+        "cangjie-m164-physical-development-balance",
+        "cangjie-m164-interest-principle",
+        "cangjie-m164-natural-consequence"
+      ],
+      "blob_sha": "691d8d8ab2a4285b0cf1c0a90a6a4d65b7724336"
+    },
+    {
+      "id": "cangjie-m165-crack-resistance",
+      "related_skills": [
+        "cangjie-m165-selective-tradition-lens",
+        "cangjie-m165-hidden-curriculum-decode",
+        "cangjie-m165-technization-critique",
+        "cangjie-m165-steelman-counterexample"
+      ],
+      "blob_sha": "b0dd9dce344fab2bb69252e3969b308adaf867b4"
+    },
+    {
+      "id": "cangjie-m165-curriculum-genealogy",
+      "related_skills": [
+        "cangjie-m165-selective-tradition-lens",
+        "cangjie-m165-hidden-curriculum-decode",
+        "cangjie-m165-labeling-audit",
+        "cangjie-m165-technization-critique",
+        "cangjie-m94-winner-history-audit",
+        "cangjie-m116-critical-inquiry-model",
+        "cangjie-m151-four-foundations-inquiry"
+      ],
+      "blob_sha": "32b3dd7561434767ebfea4eaa1b7298d9ec1243e"
+    },
+    {
+      "id": "cangjie-m165-hidden-curriculum-decode",
+      "related_skills": [
+        "cangjie-m165-selective-tradition-lens",
+        "cangjie-m165-labeling-audit",
+        "cangjie-m165-crack-resistance",
+        "cangjie-m165-curriculum-genealogy",
+        "cangjie-m69-hidden-curriculum-decode"
+      ],
+      "blob_sha": "d241790365ca4a55c4fce37e7b42a65940a96af2"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
