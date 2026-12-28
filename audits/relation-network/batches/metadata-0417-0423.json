@@ -1,0 +1,98 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 417,
+    "end": 423,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m116-curriculum-futures-inquiry",
+      "related_skills": [
+        "cangjie-m116-curriculum-issues-analysis",
+        "cangjie-m116-curriculum-theory-construction",
+        "cangjie-m116-course-analysis-five-step"
+      ],
+      "blob_sha": "e9fea06143f071deb030f9acba661bac9389fc4f"
+    },
+    {
+      "id": "cangjie-m117-affective-internalization",
+      "related_skills": [
+        "cangjie-m117-cognitive-ladder",
+        "cangjie-m117-behavioral-objective",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m117-taxonomy-humility"
+      ],
+      "blob_sha": "468131f1a94be68ff9a2b2986cfbb86f265e5a61"
+    },
+    {
+      "id": "cangjie-m117-alignment-audit",
+      "related_skills": [
+        "cangjie-m117-behavioral-objective",
+        "cangjie-m117-level-distribution-audit",
+        "cangjie-m117-taxonomy-humility",
+        "cangjie-m117-affective-internalization",
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m116-alignment-chain",
+        "cangjie-m119-backward-design",
+        "cangjie-m150-performance-objective",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "4840ae9f07b9755c5ab024c5d8749c87b8c78019"
+    },
+    {
+      "id": "cangjie-m117-behavioral-objective",
+      "related_skills": [
+        "cangjie-m117-cognitive-ladder",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m117-verb-level-diagnosis",
+        "cangjie-m117-affective-internalization",
+        "cangjie-m163-behavioral-objective"
+      ],
+      "blob_sha": "f387bd29c8d840d741fde2ced130dc88be881e8d"
+    },
+    {
+      "id": "cangjie-m117-cognitive-ladder",
+      "related_skills": [
+        "cangjie-m117-behavioral-objective",
+        "cangjie-m117-level-distribution-audit",
+        "cangjie-m117-verb-level-diagnosis",
+        "cangjie-m117-taxonomy-humility"
+      ],
+      "blob_sha": "a4a4a71e612846ab8db5d050fa9d2dbfe126cfd9"
+    },
+    {
+      "id": "cangjie-m117-level-distribution-audit",
+      "related_skills": [
+        "cangjie-m117-cognitive-ladder",
+        "cangjie-m117-verb-level-diagnosis",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m117-taxonomy-humility"
+      ],
+      "blob_sha": "ddde37de373b2bfbcf3d179fff5111c05325ff0a"
+    },
+    {
+      "id": "cangjie-m117-taxonomy-humility",
+      "related_skills": [
+        "cangjie-m117-cognitive-ladder",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m117-verb-level-diagnosis",
+        "cangjie-m117-level-distribution-audit"
+      ],
+      "blob_sha": "8e20cbbb623b1d685c1e69a770a57037a44a57fc"
+    }
+  ],
+  "audit_flags": [
+    "M117 alignment-audit contains 9 references, including M113/M116/M119/M150/M163; verify cross-book methodological relation types.",
+    "M117 taxonomy skills form a dense reciprocal cluster; cycle analysis must distinguish conceptual cross-reference from execution dependency."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
