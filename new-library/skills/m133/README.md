@@ -24,3 +24,8 @@
 - Academic autonomy concerns institutional self-governance; academic freedom concerns the rights and responsibilities of individual scholars.
 - Access and selection examines who enters higher education and under what principles; it does not duplicate the university's philosophical mission analysis.
 - All five operational procedures are library-built operationalizations. The chapter headings are verified topic anchors, not evidence that the 1977 chapter text has been read.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m133-core-skill-cross-audit-2026-12-28.md`。
