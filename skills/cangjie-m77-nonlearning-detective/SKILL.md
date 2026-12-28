@@ -3,8 +3,8 @@ name: cangjie-m77-nonlearning-detective
 description: |
   当教学确实发生过、考试也过了，但行为没改变或一延迟就忘，或你想区分"没教好/没学好/不愿学"时使用。语言信号：「考完就忘」「课上全懂考全废」「培训没用」「会说不会做」「学没真发生」。适用于培训效果评估、教学效果验证、语言泡沫识别、学习归因；不适用于尚未发生任何教学的场合。英文触发：non-learning / learning and non-learning / verbal bubbles / delayed test / did learning occur.
 source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 全书副题「学习与非学习（learning and non-learning）」；4.2「非学习（Non-learning）」；2.2「理论革新·学习与非学习双重视角」；9.1「非学习侦探镜」；第六节「第九步非学习监测」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary target: Knud Illeris, Danish *Læring*, second revised edition, Roskilde Universitetsforlag, 2006, 297 pages, ISBN 978-87-7867-335-0; first Danish edition 1999. Formal English translation: *How We Learn: Learning and Non-learning in School and Beyond*, translated by Margaret Malone, Routledge, 2007 first English edition; revised English second edition, Routledge, 2017, ISBN 978-1-138-68981-7. Source coverage limit: continuous Danish 1999/2006 text and English 2007 text were not read; 2017 English preview provides the preface, contents, Chapter 1 complete and part of Chapter 2 only. The chapter numbers below follow the 2017 English second-edition table of contents, not verified Danish original chapter numbering.
+source_chapter: 全书副题「学习与非学习（learning and non-learning）」；4.2「非学习（Non-learning）」；2.2「理论革新·学习与非学习双重视角」；9.1「非学习侦探镜」；第六节「第九步非学习监测」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；上述章号依据2017年英文第二版目录，非已核验的丹麦语原著章号；解析文件内部编号继续视为内部锚点。
 tags: [non-learning, verification, delayed-test, behavior-change, attribution]
 related_skills: [cangjie-m77-triadic-checkup, cangjie-m77-barrier-unblock, cangjie-m77-nine-step-design-loop, cangjie-m77-learning-type-diagnostic]
 ---
