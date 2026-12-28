@@ -3,7 +3,7 @@ name: cangjie-m168-environment-enrichment
 description: |
   当孩子/团队学习机会不足、你想通过改造环境与材料而不是说教来促进发展时使用。语言信号：「环境怎么布置」「是不是该多给点刺激」「光说没用」「材料怎么选」。适用于家庭教育环境设计、教室布置、玩具与材料选择、团队学习氛围设计、产品使用环境优化；不适用于忽视成熟节律或个体差异的强行加码。英文触发：environment as education / enriched environment / learning opportunities / environment design / learning materials.
 source_book: 《儿童心理之研究》 — 陈鹤琴（1925年初版，商务印书馆）
-source_edition: Original: 商务印书馆, Shanghai, 1925, 2 vols., 24 chapters. Original upper and lower volume scans checked for key passages. Modern reprint: 商务印书馆, 2021, 549 pp., ISBN 9787100192262 (two original volumes consolidated); reprinted again in 2023. This is a Chinese original work, not a translation. Do not mix original-volume page numbers with the 2021 consolidated reprint.
+source_edition: Original: 商务印书馆, Shanghai, 1925, 2 vols., 24 chapters. Original 1925 upper and lower scans located; searchable text cross-checks use accessible scan-derived OCR copies. Exact page-by-page alignment against every 1925 scan page has not been completed. Modern reprint: 商务印书馆, 2021, 549 pp., ISBN 9787100192262 (two original volumes consolidated); reprinted again in 2023. This is a Chinese original work, not a translation. Do not mix original-volume page numbers with the 2021 consolidated reprint.
 source_chapter: 第2章“幼稚期之意义”（环境复杂度与儿童期、学习机会的关系）；并参照第7—8章模仿与暗示、第10章玩具、第14章知识及第15章学习。环境—模仿—练习链为本Skill整合，不应简化为单一因果定律。
 tags: [environment, learning-opportunity, materials, enrichment, design]
 related_skills: [cangjie-m168-modeling-imitation-audit, cangjie-m168-intervention-revalidation-loop, cangjie-m168-theory-case-conclusion]
@@ -33,7 +33,7 @@ related_skills: [cangjie-m168-modeling-imitation-audit, cangjie-m168-interventio
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：环境说的多重章节证据（第二节、第七、八、十四、十五章）
+### 案例 1：环境说的多重章节证据（第二章、第七、八、十四、十五章）
 - **问题**：环境如何真正进入儿童心理而非停留在口号？
 - **方法论的使用**：第二章提出环境复杂度与儿童期、学习机会的关系；第七、八章讨论模仿与暗示，第十五章讨论学习试验，第十四章讨论知识。将这些章节整合为机制链属于本Skill分析。
 - **结论**：环境是心理发展的重要条件之一；原著材料不足以证明它是唯一或在所有情境中占主导地位的变量。
@@ -122,12 +122,13 @@ related_skills: [cangjie-m168-modeling-imitation-audit, cangjie-m168-interventio
 
 ## 审计信息
 
-- **验收状态**：V1 1925年初版书目、上下册扫描、24章结构及2021年重印本书目信息核验通过；关键章节正文锚点已在1925年扫描件中交叉核对。V2桌面情境测试通过；V3边界反例测试通过；六项Skill交叉调用桌面测试通过。以上不代表逐页逐字审计全书或真实干预效果验证。
-- **原著底本**：陈鹤琴，《儿童心理之研究》，商务印书馆，1925年初版，上下两册，24章。
-- **原版扫描**：上册扫描含第一章照片记录、第二章“幼稚期之意义”及第三、四章发展日记；下册扫描含第十一章及以后章节。第十五章“学习”正文已核对，含前人研究、作者两个初步试验及研究限制。
-- **现代重印本**：商务印书馆，2021年，549页，ISBN 9787100192262；2023年再次印刷。两册合为一册，页码不得与1925年原版混用。
-- **目录版本差异**：1925年教育书报提要将第二十四章题名记为“研究三岁以内儿童之方法”；商务印书馆2021年目录列为“研究两岁以内儿童之方法”。本轮保留版本差异，不擅自统一。
-- **研究材料边界**：出版社介绍称一鸣的连续观察为808天，并称照片86张；原版扫描可见连续照片与日记。单一个案能提供发展观察与假说，不能单独建立群体常模。
-- **理论归属规则**：原著中的连续观察、儿童期可塑性、发展记录、模仿、暗示、环境、学习试验等与蒸馏者建立的观察模板、程序图、环境机制链、回验闭环、理论—案例—结论格式严格区分。
-- **文本核验限制**：已对原版扫描中的关键章节与论点进行交叉核对，但未逐页审计全部24章；未验证任何Skill在真实家庭、课堂或组织中的实际效果。
+- **验收状态**：V1 1925年初版书目、上下册结构与2021年重印本书目信息核验通过；关键论点已通过可检索扫描文本交叉核验。V2桌面情境测试通过；V3边界反例测试通过；六项Skill交叉调用桌面测试通过。以上不代表逐页逐字审计全书或真实干预效果验证。
+- **原著底本**：陈鹤琴，《儿童心理之研究》，上海商务印书馆，1925年，上下两册，共24章。
+- **原版书目与扫描**：日本CiNii/京都大学馆藏记录著录1925年序、上下两册；Wikimedia/CADAL目录确认1925年上册扫描；国家图书馆目录列有1925年上下册扫描。原版扫描已定位，但本轮可检索正文主要来自可检索的扫描/OCR副本，尚未逐页与1925年原版图像完全校对。
+- **正文核验锚点**：上册第二章“幼稚期之意义”第51—52页讨论环境复杂度、儿童期与学习机会；第一章第18—23页有模仿成人与学童列队的照片说明；下册第十五章“学习”讨论学习途径、时间分配，并报告作者自己的镜画试验与理解性学习法两个初步试验。
+- **现代重印本**：商务印书馆，2021年，549页，ISBN 9787100192262；2023年再次印刷。原上下两册合为一册，页码不得与1925年原版混用。
+- **目录版本差异**：第二十四章标题在公开目录中有“两岁以内儿童之方法”与“三岁以内儿童之方法”的不同记录；商务印书馆2021年目录采用“两岁以内”。本轮未能通过1925年原版末页清晰确认标题，故保留未决，不擅自统一。
+- **研究材料边界**：商务印书馆介绍称一鸣的连续观察为808天、照片86张；此数量来自出版社介绍，不等同于本轮已逐页清点原版照片。单一个案能提供发展观察与假说，不能单独建立群体常模。
+- **理论归属规则**：原著中的连续观察、儿童期可塑性、发展记录、模仿、暗示、环境、学习试验等，与蒸馏者建立的观察模板、程序图、环境机制链、回验闭环及理论—案例—结论格式严格区分。
+- **文本核验限制**：关键章节与论点完成交叉核验，但未逐页审计全部24章；未验证任何Skill在真实家庭、课堂或组织中的实际效果。
 - **审计日期**：2026-12-28
