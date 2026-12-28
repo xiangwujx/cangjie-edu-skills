@@ -3,7 +3,8 @@ name: cangjie-m79-care-education-four
 description: |
   当你要把"关怀/价值/品格"从口号落成可操作的教育或文化建设，却发现讲道理没用时请使用。语言信号：「怎么教关怀」「德育怎么落地」「价值观教育没用」「榜样对话实践确认」。适用于学校德育、班级文化建设、团队文化、家庭教育方案设计；不适用于纯知识技能教学或只需公布规则的场合。英文触发：caring education / four components / moral education / role model dialogue practice confirmation.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: 教育章「榜样、对话、实践、确认」；#2核心立论⑦；#3F6教育框架；#8认知迁移体系「模型5四要素教学法」
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: 教育章「榜样、对话、实践、确认」；#2核心立论⑦；#3F6教育框架；#8认知迁移体系「模型5四要素教学法」（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [caring-education, four-components, moral-education, role-model, confirmation]
 related_skills: [cangjie-m79-relation-first-lens, cangjie-m79-ethical-care-recall, cangjie-m79-care-critique-audit]
 ---
