@@ -6,7 +6,7 @@ source_book: 《教育的终结》 安东尼·T.克龙曼
 source_edition: Anthony T. Kronman, *Education's End: Why Our Colleges and Universities Have Given Up on the Meaning of Life*, Yale University Press, New Haven, 2007 first hardcover edition, 308 pages, ISBN 978-0-300-12288-6; 2008 paperback, 320 pages, ISBN 978-0-300-14314-0. Source coverage limit: Yale University Press official record, official five-chapter table of contents PDF, JSTOR/Google Books bibliographic records and a 2007 author interview were checked; no continuous 2007 book text was read. Do not expand publisher summaries or interview remarks into verified chapter procedures.
 source_chapter:候选原著章节：Chapter 1 “What Is Living For?”（p.9）。原书没有“倒金字塔”模型；该图式是解析者的个人意义反思工具，作者归属撤销。旧解析文件F9、第八节模型及第26/9页引证未由正文核实。
 tags: [meaning, life-purpose, audit, decision, value]
-related_skills: [cangjie-m96-meaning-inquiry-loop, cangjie-m96-meaning-window-alert, cangjie-m96-great-conversation, cangjie-m96-end-narrative-triage]
+related_skills: [cangjie-m96-meaning-inquiry-loop, cangjie-m96-meaning-window-alert, cangjie-m96-great-conversation, cangjie-m96-end-narrative-triage, cangjie-m96-triple-expulsion-diagnosis]
 ---
 
 # 倒金字塔审计：让日常选择接受"最深关切"的审判
@@ -118,6 +118,7 @@ related_skills: [cangjie-m96-meaning-inquiry-loop, cangjie-m96-meaning-window-al
 - composes-with: `cangjie-m96-great-conversation`（借经典刺激关切）
 - contrasts-with: `cangjie-m96-end-narrative-triage`（个人审计 vs 公共叙事审判）
 
+- contrasts-with: `cangjie-m96-triple-expulsion-diagnosis`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第9页、第26页逐字/定义引证、第四节F9、第八节①多处佐证）／V2 ✓（可外推到职业规划、年度复盘、成长咨询等书中未明说场景）／V3 ✓（"意义是地基不是塔尖""生活即答卷"为反直觉判断）
