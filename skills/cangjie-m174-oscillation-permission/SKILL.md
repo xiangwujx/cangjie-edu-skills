@@ -111,12 +111,13 @@ related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-scribble-arch
 
 ## 审计信息
 
-- **验收状态**：V1 1980年英文原著、1982年平装本及1994年中文译本书目信息核对通过；凯洛格四阶段模型的来源归属已纠正；其余模型与案例仅部分核对。V2 未独立测试（观察流程、作品档案和家长点评仅为纸面迁移）；V3 未系统检验（四阶段跨文化普遍性、艺术发展与年龄/能力关系、意义指派的先后顺序未完成实证审查）。
-- **原著底本**：Howard Gardner, *Artful Scribbles: The Significance of Children's Drawings*. New York: Basic Books, 1980, 280 pp., ISBN 0465004512.
-- **平装再版**：Basic Books, 1982, ISBN 9780465004553.
-- **中文译本**：《艺术涂抹：论儿童绘画的意义》，霍华德·加德纳著，兰金仁、高金利译，中国商业出版社，1994，ISBN 9787504428387。
-- **关键外部来源**：Rhoda Kellogg, *Analyzing Children's Art*. Palo Alto: National Press Books, 1969. “放置—形状—设计—图像”四阶段分类及大量儿童画档案主要归于Kellogg；Gardner在本书中分析并借助其研究，不应把四阶段模型或“百万张档案”的原始采集工作归为Gardner原创。
-- **理论归属规则**：儿童涂鸦、图像形成、符号实践、艺术活动与意义解释等为Gardner本书讨论；四阶段形态分类源自Kellogg；符号系统理论的重要来源包括Nelson Goodman。双重免疫、涂鸦观察五步法、阶段定位卡、成长档案和句法—语义观察流程均为本Skill建构。
-- **文本核验限制**：已核对版本信息及Kellogg/Gardner的基本来源边界；本轮未逐页核验全书。解析材料内部的“第1节—第6节”编号不是Gardner原著章节编号。四阶段序列不应作为固定年龄标准或所有儿童必经的普遍阶梯。
-- **书目核对来源**：Basic Books书目；Howard Gardner官方履历；中国商业出版社1994年译本馆藏记录；Kellogg 1969年原著书目。
+- **验收状态**：V1版本、目录与七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表儿童发展实证或心理诊断。
+- **原著底本**：Howard Gardner, *Artful Scribbles: The Significance of Children's Drawings*, Basic Books, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515。
+- **平装再版**：Basic Books, 1982, ISBN 0465004555 / 9780465004553。
+- **中文译本**：《艺术涂抹：论儿童绘画的意义》，兰金仁、高金利译，中国商业出版社，1994，ISBN 9787504428387。
+- **重要外部来源**：Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961；关于其资料总量的二手说法不一，不固定写成百万幅。
+- **理论归属规则**：Gardner的宽泛发展轨迹（涂鸦、形式、物象、逼真表现尝试）与Kellogg的placement/shape/design/pictorial细化分类必须区分。“艺术活动三维观察”“双重免疫”“振荡许可”“五步观察闭环”均为Skill工具或迁移；“句法先于语义”是待检验假设，不是原著普遍定律。
+- **跨库调用**：未找到可确认适用于儿童涂鸦发展、儿童图形符号学习或儿童绘画档案的心理学/教育学对应Skill；实际交叉使用M172、M173相邻Skills。
+- **核验限制**：完成版本、目录与关键概念定点核验，未逐页审计全书；阶段分类的普遍性和发展机制仍需独立实证。
+- **完整审计记录**：[M174原著来源与逻辑审计](../../audits/m174/SOURCE-AND-LOGIC-AUDIT.md)
 - **审计日期**：2026-12-28
