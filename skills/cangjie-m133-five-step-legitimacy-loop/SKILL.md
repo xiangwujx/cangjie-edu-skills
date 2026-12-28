@@ -5,7 +5,7 @@ description: |
 source_book: 《高等教育哲学》 约翰·S.布鲁贝克
 source_chapter: 第五节「五步可复用流程（合法性分析闭环）」；导言「哲学随大学演变而更新」；第八节实操方法论
 tags: [policy-analysis, workflow, institutional-positioning, legitimacy, iterative-review]
-related_skills: [cangjie-m133-common-base-point, cangjie-m133-two-pole-map, cangjie-m133-experience-over-logic, cangjie-m133-limited-courage]
+related_skills: [cangjie-m133-common-base-point, cangjie-m133-two-pole-map, cangjie-m133-experience-over-logic, cangjie-m133-limited-courage, cangjie-m69-institution-spectrum-lens, cangjie-m69-radical-monopoly-test, cangjie-m75-integration-principle, cangjie-m151-four-foundations-inquiry]
 ---
 
 # 五步合法性闭环：分析制度争议的standard工序
