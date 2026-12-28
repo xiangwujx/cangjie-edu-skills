@@ -116,7 +116,6 @@ related_skills: [cangjie-m128-truth-mining, cangjie-m128-circle-time, cangjie-m1
 - composes-with: `cangjie-m128-circle-time`（擦净镜子后给付无目的时间）
 - contrasts-with: `cangjie-m128-space-guard`（镜子反观自己，空间守护尊重对方领地，方向相反）
 
-- contrasts-with: `cangjie-m128-space-guard`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（4.2镜子、4.2情绪折射、1.2镜子论、六第一二步、六暴脾气案例多处佐证）／V2 ✓（可外推到团队情绪事件、伴侣争执、教练反馈等书中未明说场景）／V3 ✓（"冲突是关系的信使不是孩子的问题"为反直觉判断）
