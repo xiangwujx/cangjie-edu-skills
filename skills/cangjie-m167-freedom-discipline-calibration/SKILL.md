@@ -31,7 +31,9 @@ related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audi
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与应用演示 (Past Application)
+
+> **案例归属说明：**本节案例用于展示原著论点与方法的应用。除明确标注为怀特海在1929年文本中报告的具体案例并有页码依据者外，均为解析者重组或Skill构造的演示，不应归为作者的实证案例。
 
 ### 案例 1：芬兰教育的自由—纪律关系（蒸馏者构造的比较示例，非Whitehead原著案例）
 - **问题**：减少管控是否必然导致质量下滑？
