@@ -3,8 +3,8 @@ name: cangjie-m94-relevance-crisis-test
 description: |
   当你提出的理论/研究越来越精致，却与真实课堂、实践和公共教育渐行渐远，想检验它有没有脱离实际时使用。语言信号：「理论有什么用」「研究和实际脱节」「从黄瓜里提取阳光」「能不能回到实践」「相关性在哪里」。适用于研究选题自检、理论价值评估、改革方案评审、学术方向校准；不适用于纯理论内部一致性推演或明确只需概念澄清的场合。英文触发：relevance crisis / theory-practice gap / detached from practice / usable knowledge / relevance test.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第5节真问题一（再概念化是解放还是自我放逐？）；第7节具名对手（弗拉加与赫勒波维什相关性批评、施瓦布）与学术争议谱系「相关性之争」；第2节适用短板④（解析文件内部锚点，非原著正式章节）
+source_edition: William F. Pinar, William M. Reynolds, Patrick Slattery and Peter M. Taubman, *Understanding Curriculum: An Introduction to the Study of Historical and Contemporary Curriculum Discourses*, Peter Lang, New York, 1995 first edition, 1,143 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 17, ISBN 0-8204-2601-6 / 9780820426013. All four authors are jointly credited for the 15 chapters; do not assign a chapter claim to Pinar alone without internal attribution evidence. Source coverage limit: official bibliographic record, full 15-chapter contents, German National Library detailed contents and ERIC ED410788 abstract were checked; no continuous chapter text was read.
+source_chapter:全库共享理论—实践相关性审查工具，不对应M94四位作者的作者方法或单一章节。目录可见Chapter 1 Research/Paradigm Wars及Chapter 4历史话语，但旧Skill双问题测试和“相关性危机”量表均为解析者工具。
 tags: [relevance, theory-practice, critique, self-audit, usable-knowledge]
 related_skills: [cangjie-m94-discourse-positioning, cangjie-m94-hundred-year-checkup, cangjie-m94-reconceptualization-rewrite, cangjie-m94-winner-history-audit]
 ---
