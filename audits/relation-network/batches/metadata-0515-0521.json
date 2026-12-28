@@ -1,0 +1,88 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 515,
+    "end": 521,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m130-understanding-as-structure",
+      "related_skills": [
+        "cangjie-m130-concept-map-five-steps",
+        "cangjie-m130-metacognitive-revision",
+        "cangjie-m130-tool-lineage-audit"
+      ],
+      "blob_sha": "417628d85a07a02bbbe1c0c685603fec5df5dd3e"
+    },
+    {
+      "id": "cangjie-m131-consumer-producer-shift",
+      "related_skills": [
+        "cangjie-m131-three-real-test",
+        "cangjie-m131-enrichment-triad-funnel",
+        "cangjie-m131-flow-connection",
+        "cangjie-m131-defensibility-case"
+      ],
+      "blob_sha": "fe0efc43ca1245cf7bfdfdbd25f5d5dfa249dede"
+    },
+    {
+      "id": "cangjie-m131-defensibility-case",
+      "related_skills": [
+        "cangjie-m131-enrichment-triad-funnel",
+        "cangjie-m131-consumer-producer-shift",
+        "cangjie-m131-three-real-test",
+        "cangjie-m131-three-ring-behavior"
+      ],
+      "blob_sha": "12144b5633727476f32db9a39e3bdd186ee17f5a"
+    },
+    {
+      "id": "cangjie-m131-enrichment-triad-funnel",
+      "related_skills": [
+        "cangjie-m131-flow-connection",
+        "cangjie-m131-consumer-producer-shift",
+        "cangjie-m131-prototype-backward-design",
+        "cangjie-m131-defensibility-case"
+      ],
+      "blob_sha": "f91fa0722c0228b413d1fd3d4ea1c93a65fad7b8"
+    },
+    {
+      "id": "cangjie-m131-flow-connection",
+      "related_skills": [
+        "cangjie-m131-enrichment-triad-funnel",
+        "cangjie-m131-prototype-backward-design",
+        "cangjie-m131-consumer-producer-shift",
+        "cangjie-m131-three-ring-behavior"
+      ],
+      "blob_sha": "01b011318de636f08e2ccb9564bb5fca0df6a061"
+    },
+    {
+      "id": "cangjie-m131-prototype-backward-design",
+      "related_skills": [
+        "cangjie-m131-enrichment-triad-funnel",
+        "cangjie-m131-flow-connection",
+        "cangjie-m131-defensibility-case",
+        "cangjie-m131-consumer-producer-shift"
+      ],
+      "blob_sha": "a3346d5f6c12041ae35205913011f91f7774e7e2"
+    },
+    {
+      "id": "cangjie-m131-three-real-test",
+      "related_skills": [
+        "cangjie-m131-consumer-producer-shift",
+        "cangjie-m131-enrichment-triad-funnel",
+        "cangjie-m131-defensibility-case",
+        "cangjie-m131-three-ring-behavior"
+      ],
+      "blob_sha": "d001a7a5d835b880cf027aa6fd4e9f9ddf853c2a"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
