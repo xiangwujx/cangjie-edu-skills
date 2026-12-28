@@ -43,3 +43,6 @@ source_chapters:
 - instructional-effect-experiment
 - cognitive-load-measurement
 - cognitive-architecture-load-analysis
+- cangjie-m104-learning-evidence-inference-audit
+- cangjie-m135-meta-analysis-evidence-appraisal
+- cangjie-m130-educational-research-knowledge-claim-audit
