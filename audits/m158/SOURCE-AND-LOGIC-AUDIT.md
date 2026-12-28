@@ -61,3 +61,13 @@ MiMoText/roman18 TEI文件的sourceDesc标明：
 - V3历史语境、性别秩序、阶层条件及现代发展研究反例：未完成。
 
 **结论：**可继续完成内部逻辑、触发路由和概念边界验收；原著证据状态必须保留为“部分核对”，不得标记为1762年初版全文通过。
+
+## 七、来源链接与版本依据
+
+- BnF, [1762年初版书目记录](https://catalogue.bnf.fr/ark:/12148/cb47519899s)：确认四册物理形态、La Haye/Jean Neaulme名义出版及实际巴黎出版者信息。
+- BnF, [原版藏书与Gallica数字化入口](https://www.bnf.fr/fr/mediatheque/jean-jacques-rousseau-emile-ou-de-leducation)：确认原版馆藏为1762年四册。
+- BnF, [2009年GF Flammarion/André Charrak版记录](https://catalogue.bnf.fr/ark:/12148/cb42086216s)：确认841页、ISBN 9782081206922及编注者。
+- MiMoText, [TEI文本及来源说明](https://raw.githubusercontent.com/MiMoText/roman18/master/XML-TEI/files/Rousseau_Emile.xml)：sourceDesc明确记录数字文本所依据的印刷底本为1780—1789年Du Peyrou与Moultou《全集》；不可误标为1762年初版。
+- MiMoText, [法文纯文本](https://raw.githubusercontent.com/MiMoText/roman18/master/plain/files/Rousseau_Emile.txt)：用于后期法文文本见证中的关键论点检索。
+- Rousseau, [《忏悔录》五名子女相关段落（英译本）](https://web.ung.edu/media/university-press/WLA-Part%205.pdf)：仅用于传记事实核对，不作为《爱弥儿》文本内容。
+- Stanford Encyclopedia of Philosophy, [Rousseau](https://plato.stanford.edu/entries/rousseau/)：辅助核对传记背景与思想史语境。
