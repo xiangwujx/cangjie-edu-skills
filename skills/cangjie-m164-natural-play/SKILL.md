@@ -107,3 +107,9 @@ related_skills: [cangjie-m164-physical-development-balance, cangjie-m164-interes
   - [九项Skill交叉调用测试](../../audits/m164/CROSS-SKILL-INTEGRATION-TEST.md)
   - [触发识别测试](../../audits/m164/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
+
+## 相关 skills
+
+- [`cangjie-m164-physical-development-balance`](../cangjie-m164-physical-development-balance/SKILL.md)：审查学习负荷、睡眠、休息与身体活动的整体平衡。
+- [`cangjie-m164-interest-principle`](../cangjie-m164-interest-principle/SKILL.md)：审查兴趣如何支持持续活动；本 Skill 聚焦自由游戏与身体活动环境。
+- [`cangjie-m164-natural-consequence`](../cangjie-m164-natural-consequence/SKILL.md)：处理自然后果的教育运用；本 Skill 聚焦游戏机会与活动场域。
