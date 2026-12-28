@@ -2,8 +2,9 @@
 name: cangjie-m167-freedom-discipline-calibration
 description: |
   当你在"放手让孩子自由探索"和"严格训练基本功"之间摇摆、管太死扼杀创造力、放太松又流于浮浅时使用。语言信号：「该管还是该放」「一放就乱一管就死」「快乐教育还是严格训练」「怎么把握尺度」。适用于家庭教育、课堂管理、团队管理、自我管理、训练计划设计；不适用于需要明确规章的合规场景或一次性短期任务。英文触发：freedom and discipline / pacing autonomy / self-discipline / when to loosen / authority balance.
-source_book: 《教育的目的》 阿尔弗雷德·诺思·怀特海
-source_chapter: 第三章「自由与纪律的节奏」；3.3第三章：自由与纪律的节奏（辩证层）；4.2概念三：自由与纪律（Freedom and Discipline）；六.步骤三「自由-纪律配比设计」；9.3认知模型三「自由-纪律动态平衡」
+source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 3, “The Rhythmic Claims of Freedom and Discipline”（1929年英文版p.45起）；Essay 2, “The Rhythm of Education”（p.24）为三阶段节奏背景。自由—纪律校准表与配比方案为本Skill建构。
 tags: [freedom-discipline, pacing, autonomy, self-regulation, rhythm]
 related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cangjie-m167-style-audit]
 ---
@@ -30,17 +31,17 @@ related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audi
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：芬兰教育的自由—纪律正和（4.2概念三案例矩阵）
+### 案例 1：芬兰教育的自由—纪律关系（蒸馏者构造的比较示例，非Whitehead原著案例）
 - **问题**：减少管控是否必然导致质量下滑？
 - **方法论的使用**：减少标准化考试（自由）的同时，强调教师专业自主与课程深度设计（纪律）。
 - **结论**：自由与纪律可以正和博弈，而非零和取舍。
-- **结果**：学生在PISA中表现优异，证明"少考试"不等于"少要求"。
+- **结果**：该案例提出一个比较研究问题；PISA成绩不能单独证明自由—纪律配比导致了某种结果，也不是Whitehead原著证据。
 
 ### 案例 2：写作教学的配比设计（六.步骤三）
 - **问题**：写作课如何兼顾创意与规范？
 - **方法论的使用**：创意写作阶段给予主题自由（浪漫）→ 语法修辞训练阶段强调规范（精确）→ 独立出版班级文集阶段鼓励风格创新（综合）。
 - **结论**：不同阶段需要不同的自由—纪律配比：浪漫高自由低纪律，精确低自由高纪律，综合高自由中纪律。
-- **结果**：形成可照搬的三段式配比方案，避免"一管就死、一放就乱"。
+- **结果**：形成一份可试用的三阶段设计草案；具体配比须按学习者、任务与场景调整，不能直接照搬。
 
 ---
 
@@ -120,6 +121,12 @@ related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三章、3.3、4.2概念三案例矩阵、六.步骤三、9.3多处佐证）／V2 ✓（可外推到家庭教养、团队管理、自我管理等书中未明说场景）／V3 ✓（"纪律应成为自由选择的自愿结果""自由与纪律可正和博弈"为反直觉判断）
-- **来源文件**：阿尔弗雷德·诺思·怀特海《教育的目的》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
+- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
+- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
+- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
+- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
+- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
+- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **审计日期**：2026-12-28
