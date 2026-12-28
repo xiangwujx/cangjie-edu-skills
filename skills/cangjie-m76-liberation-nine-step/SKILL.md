@@ -3,8 +3,8 @@ name: cangjie-m76-liberation-nine-step
 description: |
   当你要把一场"让人从被动到主动"的改造——课堂、家庭、社区、团队——从诊断一路走到当事人自立，需要一条完整顺序而非单点工具时使用。语言信号：「从哪一步开始」「怎么让他自己接管」「改造流程」「撤出之后怎么办」。适用于课堂教学改造、亲子关系重建、社区工作、团队赋能、教练式辅导；不适用于一次性交易或当事人无意愿参与的强制场景。英文触发：liberation pedagogy / nine-step loop / decentering / facilitator withdrawal / from passive to active.
 source_book: 《被压迫者教育学》 保罗·弗莱雷
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第六节「解决问题逻辑：可复用的完整思维解题闭环」解放教育九步闭环；第三节「全书思维框架」九环；4.2 对话行动理论与主题调查；9.2 从书本到方法论的迁移路径（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary source identity: Paulo Freire, *Pedagogia do Oprimido*, Portuguese original manuscript written in 1968; later Portuguese publication by Paz e Terra, Brazil, 1974 (the exact printing used by the legacy Skill set is not authenticated). Early English translation: *Pedagogy of the Oppressed*, translated by Myra Bergman Ramos, Herder & Herder / Seabury Press, 1970, explicitly translated from the 1968 Portuguese manuscript. Source coverage limit: Portuguese manuscript/edition, 1970 English text and Chinese translation continuous texts were not read; only bibliographic and common four-chapter structure records were checked.
+source_chapter: 第六节「解决问题逻辑：可复用的完整思维解题闭环」解放教育九步闭环；第三节「全书思维框架」九环；4.2 对话行动理论与主题调查；9.2 从书本到方法论的迁移路径（其中“2.2/2.3/4.2/9.1/9.2/第三节/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；章号仅按通行四章结构概要作候选定位，葡萄牙语指定版的精确章标题和页码尚未逐项核验。
 tags: [nine-step, facilitation, decentering, empowerment, sequence]
 related_skills: [cangjie-m76-banking-diagnostic, cangjie-m76-thematic-investigation, cangjie-m76-praxis-spiral, cangjie-m76-domination-compass]
 ---
