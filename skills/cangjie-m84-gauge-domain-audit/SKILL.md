@@ -3,7 +3,8 @@ name: cangjie-m84-gauge-domain-audit
 description: |
   当你看到"测评/量表/考试显示孩子（或某人）不行"的结论，想检查这个工具到底测的是什么、有没有把物理直觉误当哲学能力、有没有越界裁决时使用。语言信号：「数据说他不行」「测评结果表明他没有」「这题错了就是不会」「量表测出来就是这样」。适用于教育评价审查、能力误判纠正、测评设计、反驳越界推论；不适用于工具本身测的就是目标能力的正常评价。英文触发：measurement domain audit / category mistake / test measures the wrong thing / validity of assessment.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_chapter: 4.2「皮亚杰的越界（The Piagetic Transgression）」；2.4「守恒实验与哲学能力的分家」；6「第三步·量表审查Audit」；9.1「量表域审查」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 4.2「皮亚杰的越界（The Piagetic Transgression）」；2.4「守恒实验与哲学能力的分家」；6「第三步·量表审查Audit」；9.1「量表域审查」（解析文件内部锚点，非原著正式章节）
 tags: [measurement-audit, category-mistake, assessment, domain-error, validity]
 related_skills: [cangjie-m84-no-standard-age, cangjie-m84-name-first, cangjie-m84-mutual-liberation]
 ---
