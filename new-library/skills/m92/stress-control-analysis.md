@@ -4,6 +4,7 @@ source_book: William Stixrud and Ned Johnson, The Self-Driven Child (2018)
 source_chapter: Chapter 1, The Most Stressful Thing in the Universe
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ NUTS压力源分类交给nuts-stressor-assessment；家长顾问角色和具体�
 
 ## 验收
 Penguin Random House官方样章第1章支持低控制感与压力的关系及适当控制感的重要性；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 记录儿童主观控制感，不以成人对事件大小的判断替代。
+- [ ] 区分儿童可选择的事项与必须由成人承担的安全/法律责任。
+- [ ] 提供真实而有限的选择，不把自主权解释为放任或撤除支持。
