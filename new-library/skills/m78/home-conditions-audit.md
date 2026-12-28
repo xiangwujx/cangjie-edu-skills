@@ -5,6 +5,7 @@ source_chapters: "Introduction; Chapter 7; Chapters 11–14 (TOC-level anchors o
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
+related_skills: [cangjie-m121-family-community-partnership, cangjie-m127-family-school-child-support, cangjie-m135-learner-and-home-influences]
 claim_status: [operationalization]
 ---
 
