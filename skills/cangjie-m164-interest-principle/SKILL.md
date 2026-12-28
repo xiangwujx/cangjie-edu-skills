@@ -121,6 +121,7 @@ Spencer在智育论述中强调，教学应顺应儿童心智发展的自然过�
 - contrasts-with: `cangjie-m164-natural-consequence`（兴趣激学 vs 后果管行）
 - composes-with: `cangjie-m164-life-activity-matrix`（兴趣需对接有价值的活动）
 
+- contrasts-with: `cangjie-m164-natural-consequence`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1 书目与可读文本见证核验完成；V2 桌面情境测试通过；V3 边界反例测试通过；九项Skill交叉调用与触发识别桌面测试通过。以上均为逻辑桌面测试，不代表1861年伦敦版逐页校勘、真实课堂效果或现代健康主张的实证验证。
