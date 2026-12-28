@@ -7,14 +7,14 @@ source_book: 《人是如何学习的：大脑、心理、经验及学校》 安
 source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
 source_chapter:原著正式章节锚点：Chapter 1 “Learning: From Speculation to Science”（p.3），并联系Chapter 3迁移和Chapter 7有效教学。先前知识/前概念重要有原文依据；“探不出就不开始新授”是解析者硬规则，原著允许诊断、讲授和指导结合。旧解析文件4.2、六.第一步为内部锚点。
 tags: [prior-knowledge, misconception, diagnosis, elicitation, teaching]
-related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-evidence-teaching-loop, cangjie-m95-metacognition-check, cangjie-m95-four-centered-audit]
+related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-evidence-teaching-loop, cangjie-m95-metacognition-check, cangjie-m95-four-centered-audit, cangjie-m136-prior-knowledge-diagnosis, cangjie-m60-preconception-diagnosis, cangjie-m98-prior-conception-diagnosis, cangjie-m109-anchor-diagnosis]
 ---
 
 # 前概念探针：新授之前先让对方的旧理解现形
 
 ## R — 原文 (Reading)
 
-> 「学生不是空着脑袋进教室的——他们带着丰富、顽固、有时是错误的先前理解；学习从这些前概念开始，无论教学是否正视它们。无视前概念的教学，是在沙地上盖楼。」【原文】
+> 「学生不是空着脑袋进教室的——他们带着丰富、顽固、有时是错误的先前理解；学习从这些前概念开始，无论教学是否正视它们。无视前概念的教学，是在沙地上盖楼。」【转述·推断】
 
 — 据解析文本「一.2 核心立论·立论一」与「4.2 前概念精释」【原文】，锚点：第1章三大发现、六.第一步前概念探针（Elicit）、2.4朴素物理学案例
 
@@ -26,7 +26,7 @@ related_skills: [cangjie-m95-big-idea-anchor, cangjie-m95-evidence-teaching-loop
 
 它对抗的是"白纸假设"和"讲授—点头—继续犯错"的幻觉。学生点头不代表旧概念被清除：日常经验千百次强化的朴素理论（如"力是维持运动的原因"），几节课讲授根本撼不动。大脑不是空容器，而是带着一套自洽理论来上课的主动建构者。
 
-本书的关键判断有两层：其一，前概念不全是错误，许多是后续理解的宝贵资源（日常直觉是科学概念的胚芽），教学目标是改造而非清除；其二，探针必须"探不出就不开始新授"——它是硬性前置条件，不是可有可无的暖场。
+本书的关键判断有两层：其一，前概念不全是错误，许多是后续理解的宝贵资源，教学目标是辨别、利用并在必要时调整，而非一律清除；其二，在概念性学习、误解风险较高或学习起点不明时，探针能帮助教师调整教学起点。"探不出就不开始新授"属于解析者提出的强操作规则，不能标记为原著的普遍要求，也不应扩展到所有教学任务。
 
 这一技术可迁移到一切"改变他人理解"的场景：家教先让孩子预测并辩护，科普先问受众的朴素解释，产品调研先摸清用户心智模型，再谈方案。
 
