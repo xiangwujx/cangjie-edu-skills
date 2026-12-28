@@ -3,7 +3,7 @@ name: cangjie-m69-institution-spectrum-lens
 description: |
   当你想评估一个机构、平台或工具是"服务使用者的工具"还是"操控使用者的制度"，或判断某项公共服务是否"以公共之名行垄断之实"时使用。语言信号：「这个平台到底为谁设计」「使用者能自己决定怎么用吗」「说是公用其实是被绑住」「越用越离不开」。适用于机构评估、平台治理、公共服务审计、产品权力结构分析；不适用于只需比较价格功能优劣的普通选型，也不把光谱当成精确量表。英文触发：institutional spectrum / conviviality / false public utility / who controls the tool / platform governance.
 source_book: 《去学校化社会》 伊万·伊利奇
-source_chapter: 第四章「制度光谱」；第三节「M2制度光谱模型」；表6-1「制度光谱／虚假的公用事业／欢愉性」；表6-2 判断J6、J9
+source_chapter: 第四章「制度光谱」；第三节「M2制度光谱模型」；表6-1「制度光谱／虚假的公用事业／欢愉性」；表6-2 判断J6、J9（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [institutional-spectrum, conviviality, false-public-utility, platform-governance, evaluation]
 related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
 ---
