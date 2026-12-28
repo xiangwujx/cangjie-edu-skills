@@ -78,3 +78,12 @@
 - V3不同年龄、资源条件、教师支架、学科差异和失败案例的实地检验：未完成。
 
 不得将MIT公开全文的存在、目录对应或1980年版关键段落核对，写成1993年第二版全书逐页核验通过。
+
+## 八、主要来源记录
+
+- MIT Media Lab, [Mindstorms publication page](https://www.media.mit.edu/publications/mindstorms/)：确认1980年初版、1993年第二版、新增John Sculley与Carol Sperry序言，并说明Papert家属授权公开1993年版全文。
+- Papert, *Mindstorms* (1980), [可检索初版全文扫描](https://worrydream.com/refs/Papert%20-%20Mindstorms%201st%20ed.pdf)：用于核对前言、导论及关键章节段落；第三方托管，故只作文本交叉核验。
+- Papert, *Mindstorms* (1993), [第二版节选](https://www.csun.edu/~bfoley/SED646/Mindstorms_chpt1_5.pdf)：可核对版权信息、前言、导论、第1章及第5章部分正文。
+- Hachette/Basic Books, [2020 revised paperback bibliographic page](https://www.hachettebookgroup.com/titles/seymour-papert/mindstorms/9781541675124/)：确认2020年出版、288页、ISBN 9781541675124及Mitchel Resnick新导言信息。
+- Papert & Harel, [Situating Constructionism](https://www.papert.org/articles/SituatingConstructionism.html)：1991年 *Constructionism* 首章；用于区分《Mindstorms》与Papert后续constructionism理论。
+- Google Books, [1993 second edition record](https://books.google.com/books/about/Mindstorms.html?id=Li2YswEACAAJ)：辅助核对1993年版ISBN、出版信息与252页书目记录。
