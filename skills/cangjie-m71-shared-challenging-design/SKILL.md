@@ -3,7 +3,8 @@ name: cangjie-m71-shared-challenging-design
 description: |
   当你要设计小组任务、课堂活动或团队练习，却总遇到"优生陪读、差生搭车"或"任务太简单没思维、太难全组瘫痪"时使用。语言信号：「小组总有人划水」「怎么让每个人都有事做」「任务太简单/太难」「参与和高度怎么兼顾」。适用于课堂学习设计、工作坊、团队任务设计、培训活动；不适用于纯个体记背任务或无需协作的机械练习。英文触发：shared and challenging learning / double helix task design / group work participation / low floor high ceiling.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「共有学习与挑战学习」；2.2理论革新；六.四学习设计；九.1「共有+挑战双螺旋」；4.1第14章（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。该Skill的主题候选对应第二部理论与提言；“共有+挑战双螺旋”为本库任务设计综合，不是已核实的作者原文术语。
 tags: [task-design, shared-learning, challenging-learning, group-work, double-helix]
 related_skills: [cangjie-m71-exploratory-dialogue, cangjie-m71-three-principles-lens, cangjie-m71-three-subsystems-lens, cangjie-m71-gradual-reform-path]
 ---
