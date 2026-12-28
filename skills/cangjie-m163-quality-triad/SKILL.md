@@ -2,9 +2,9 @@
 name: cangjie-m163-quality-triad
 description: |
   当你要检验一份问卷、面试题、考核表或测验"靠不靠谱"——测得稳不稳、测得对不对、题目好不好——时使用。语言信号：「这个测评靠谱吗」「信度效度怎么算」「题目太难/太简单怎么办」「怎么诊断坏题」。适用于问卷设计、题库体检、考核表评审、任何测量工具自检；不适用于关系/因果研究设计或质性访谈的效度论证。英文触发：reliability and validity / item analysis / difficulty and discrimination / test quality check.
-source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
-source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
-source_chapter: 第三节 全书思维框架（F5质量框架）；第四节 关键核心概念（信度、效度与项目分析单元）；第五节 真问题三；第六节 金句5
+source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
+source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
+source_chapter: 全书关于reliability、validity、item analysis、difficulty与discrimination的相关章节；本轮未取得完整目录，具体章节编号/页码不臆造。将信度、效度证据和项目分析整合为三件套，是本Skill自检清单，不是Gronlund原著明列的三要素模型。
 tags: [reliability, validity, item-analysis, difficulty, discrimination]
 related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, cangjie-m163-evaluation-formula]
 ---
@@ -23,11 +23,11 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 
 ## I — 方法论骨架 (Interpretation)
 
-三件套是测量工具的质量体检：信度回答"测得稳不稳"（一致性），效度回答"测得对不对"（证据是否支持这个用途的分数解释），项目分析以难度与区分度诊断每一道题的好坏。测验质量需要结合用途、样本和使用条件持续检查。严格说，现代测量学更倾向于将效度理解为分数解释与用途的证据支持，而非测试工具脱离用途的固定属性。
+本Skill把信度、效度证据和项目分析整合成三项自检：信度关注分数一致性；效度关注证据是否支持预定解释与用途；项目分析关注题目在特定样本中的表现。这是便于教师使用的综合清单，不是Gronlund原著正式命名的“三件套”。测验质量需要结合用途、样本和使用条件持续检查。严格说，现代测量学更倾向于将效度理解为分数解释与用途的证据支持，而非测试工具脱离用途的固定属性。
 
 三类检查分别关注分数一致性、证据是否支持预定解释/用途，以及题目在特定样本中的表现。效度证据不只包括内容覆盖，还可能涉及反应过程、内部结构、与其他变量的关系及后果；题目难度0.3—0.7只能作为某些选拔性测验的经验参考，不是所有测验的通用标准。标准参照测验可能有意设置较容易或较难的题目。它对抗的是"卷子出出来就算数"的草率——没经过三问的测量工具，其分数不值得据以决策。
 
-关键边界：信度效度是测量的属性，不是评价的优劣——有效度的测量服务于坏的价值判断，是评价灾难而非评价成功（这是三则常见误读之一）。当代测量（IRT、概化理论）揭示误差来源结构化，三件套是好用入门检具，不是终审法庭。
+关键边界：信度描述分数的一致性；效度应论证分数解释与用途是否得到证据支持。即使测量质量良好，价值判断仍可能不正当；测量质量与评价决策质量必须分开审查。当代测量（IRT、概化理论）揭示误差来源结构化，三件套是好用入门检具，不是终审法庭。
 
 可迁移性：任何自制测量工具——问卷、面试量表、考核表——上线前都该过这三问。
 
@@ -107,7 +107,7 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 
 ### 理论局限与待核问题（评析者判断）
 
-- 经典理论视效度为测验属性，当代效度论证观视之为论证过程。
+- 早期测量文献常将效度表述为测验质量属性；当代测量标准更强调为分数解释与使用提供效度证据。两种表述的历史差异不宜简化成单一断裂。
 - 未见 IRT、计算机自适应测验、概化理论等精密替代。
 
 ### 容易混淆的邻近方法论
@@ -124,8 +124,12 @@ related_skills: [cangjie-m163-item-type-match, cangjie-m163-assessment-loop, can
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
-- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
-- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
+- **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
+- **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
+- **目录核验范围**：Google Books可见第五版部分目录条目，包括“Preparing Instructional Objectives”（p.24）；另可确认全书讨论教学目标、课堂测验编制、测验选择、常模/标准参照解释、信度、效度与项目分析等主题。其余章节标题和页码未取得完整可靠目录，不臆造章节编号。
+- **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
+- **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
+- **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **审计日期**：2026-12-28
