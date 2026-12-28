@@ -2,8 +2,9 @@
 name: cangjie-m177-pedagogical-tact
 description: |
   当你要判断一个教师/家长的行动究竟是"技术执行"还是"教育智慧"，或想在具体情境中即刻决定"此刻对这个孩子何为善"时使用。语言信号：「这是技巧还是机智」「照着流程做却不对劲」「此刻该怎么回应这个孩子」「说不清但我知道该怎么做」。适用于课堂临场判断、亲子冲突、观课评课、教师发展；不适用于标准化流程执行或纯知识讲解。英文触发：pedagogical tact / instant intuitive knowledge / not a recipe / act in the moment.
-source_book: 《教学机智：教育智慧的意蕴》 马克斯·范梅南
-source_chapter: 机智章（F3）；第4节核心概念表「教育机智」；第6节金句①；第7.5节纠偏误读一
+source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* — Max van Manen；中文译本：《教学机智：教育智慧的意蕴》（李树英译，2001；2014年第二版）。
+source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
+source_chapter: “Pedagogical Tact”章节主题，关于教育机智、关系性、情境性和即时判断。赫尔巴特概念史关联须单独标注，不能把教育机智简单归为Herbart 1802年术语的直接复刻。
 tags: [tact, judgement, relationship, situational, non-recipe]
 related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-questions, cangjie-m177-kairos-timing, cangjie-m177-child-world-restraint]
 ---
@@ -20,9 +21,9 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-question
 
 ## I — 方法论骨架 (Interpretation)
 
-教育机智是范梅南从赫尔巴特《教育学讲授纲要》的 takt 一词中考古复活的核心概念：它不是技巧的高阶版，而是"即刻、直觉、明智的行动知识"。它有两个硬规定——关系性与情境性：机智只在成人与这个具体孩子的关系之中成立，一旦脱离情境被抽象成可迁移的步骤，它就不再是机智。
+教育机智（pedagogical tact）与Herbart教育学中的Takt有思想史关联；将其表述为van Manen“直接复活”Herbart术语需要原始文本证据，不能简化为单线词源关系：它不是技巧的高阶版，而是"即刻、直觉、明智的行动知识"。它有两个硬规定——关系性与情境性：机智只在成人与这个具体孩子的关系之中成立，一旦脱离情境被抽象成可迁移的步骤，它就不再是机智。
 
-它对抗的是"双重殖民"：教育学被心理学殖民（一切都用发展与行为解释），教学被技术殖民（一切都用效能与程序规定）。流程能告诉你"通常怎么做"，却回答不了"此刻、对这个孩子、何为善"。范梅南的判据很锋利——不可配方化；"课程化即异化"，一旦把机智列入教学大纲逐条教授，教出的就是技巧而非机智。
+它对抗的是"双重殖民"：教育学被心理学殖民（一切都用发展与行为解释），教学被技术殖民（一切都用效能与程序规定）。流程可以提供一般性支持，却不能代替对具体儿童和情境的判断。van Manen反对把机智还原为可复制的技巧；“课程化即异化”是本Skill的概括，不能据此推断机智完全不可培养。
 
 但"不可编程"不等于"不可培养"：机智经对生活体验的现象学反思长期生长为身体化的判断。因此这枚透镜既是诊断工具（分辨眼前是技巧还是机智），又是成长目标（用反思而非配方去养）。可迁移到任何"关系中的临场判断"：医患沟通、管理对话、咨询、陪伴。
 
@@ -40,7 +41,7 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-question
 - **问题**：读者常把教育机智理解为教学技巧的熟练升级。
 - **方法论的使用**：用"技巧可脱离情境迁移、机智只在关系中成立"划界。
 - **结论**：把机智当技巧，恰是本书反对的技术化。
-- **结果**：确立机智与技巧的判据——能否脱离关系被复制，成为观课与自我审计的分水岭。
+- **结果**：提供区分一般技巧与情境性教育判断的观察维度；不能仅凭“可复制/不可复制”二分全部教学行动。
 
 ---
 
@@ -119,6 +120,12 @@ related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-tact-seven-question
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（机智章F3、第4节核心概念表、金句①、第7.5节纠偏多处佐证）／V2 ✓（可外推到医患沟通、管理对话、咨询等书中未明说的关系场景）／V3 ✓（"技巧可迁移、机智不可配方化"为反直觉判据，违背常规培训思路）
-- **来源文件**：马克斯·范梅南《教学机智》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 英文原著书目信息、中文译本沿革与核心章节主题核对通过；七项Skill的工具化模型、案例归属及若干术语对应仅部分核对。已核对作者本人履历所列1991年英文原著、2001年中文初译本及2014年中文第二版书目信息。V2 未独立测试（轶事写作、对话圈和复盘工具仅作纸面迁移）；V3 未系统检验（儿童秘密、关系伦理、时机判断及文化差异未完成实证审查）。
+- **原著底本**：Max van Manen, *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness*. Althouse Press / State University of New York Press, 1991, 240 pp.
+- **中文译本**：①《教学机智：教育智慧的意蕴》，李树英译，教育科学出版社，2001，293页，ISBN 9787504121370；②第二版，教育科学出版社，2014，212页，ISBN 9787504187932。两版页码不同，引用时须注明版次。
+- **章节主题锚点**：教育学的概念（pedagogy）；教育时机（pedagogical moment）；教育关系（pedagogical relation）；教育机智（pedagogical tact）；儿童的秘密/童年世界；轶事与现象学反思。解析材料中的F2—F8标签及“第5节五步流程”“第6节金句”等是分析文件内部编号，不是英文原著章节编号。
+- **理论归属规则**：教育机智、教育关系、教育时机、儿童秘密与现象学反思来自van Manen的教育现象学论述；五步机智训练法、机智七问、信任审计、时机扫描、轶事写作流程和对话圈验证机制均为蒸馏者建构，不是作者规定的标准程序。
+- **术语边界**：“替代父母”是教育关系的解释性表述；将其直接等同法律术语in loco parentis须谨慎。“Kairos”可作为教育时机的古典概念参照，但除非原文确实使用该词，不得称为作者原著术语。“课程化即异化”“好的教师最后一课”等表达属于解析者概括，非已核实逐字引文。
+- **文本核验限制**：已核对书目与中文目录主题；未取得可逐页复核的英文原著全文。原著案例与分析者重建案例必须区分；没有课堂记录时，不报告“教师成功保护孩子空间”等预设结果为事实。
+- **书目核对来源**：作者Max van Manen官方履历；SUNY Press书目；教育科学出版社2001/2014年版馆藏MARC记录。
+- **审计日期**：2026-12-28
