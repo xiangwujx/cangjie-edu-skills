@@ -1,11 +1,11 @@
 ---
 name: cangjie-m66-transformative-intellectual
 description: |
-  当你想追问"教师/专业人员到底该是什么身份"，或要给自己的岗位从"执行者"扩展到"有公共判断的人"时使用。语言信号：「我只是个打工的」「老师不就是上课吗」「这跟我有什么关系」「怎么找回专业自主」。适用于教师身份反思、专业发展、岗位定位、教研自检；不适用于纯技术执行岗位或明确只需照章办事的任务。英文触发：transformative intellectual / teacher as public intellectual / professional identity / beyond technician.
+  当教师或专业人员需要反思自己的职业身份，重新理解自己是否只是技术执行者、是否承担反思实践者与公共知识分子的角色时使用。重点是个人专业身份和判断空间的自我定位；若问题在于制度如何去技能化、课程权力如何限制教师判断，使用 M68 的结构性批判分析。英文触发：teacher professional identity / reflective practitioner / public intellectual identity.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
 source_chapter: 第三节·模型二转化性知识分子；第三节·迁移四教师培训；第二节·立论其四；第一节·本书定位；表6-1概念表
 tags: [identity, teacher, reflective-practice, public-intellectual, professional-development]
-related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate]
+related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate, cangjie-m68-transformative-intellectual]
 ---
 
 # 转化性知识分子：从"技术员"到有公共判断的人
@@ -49,25 +49,20 @@ related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 教师或专业人员感到"只是执行者"，想找回专业自主。
-2. 做职业规划或岗位定位，想扩展自己的判断空间。
-3. 教师培训/教研，想从技术更新升到身份确认。
-4. 反思自己的课堂或工作是否"只谈方法不问目的"。
-5. 想判断"知识分子"是资格还是选择。
+1. 你想重新审视自己作为教师或专业人员的身份，不满足于“按流程完成任务”。
+2. 你需要判断自己在现有岗位上有哪些可行的专业判断空间。
+3. 你想把反思实践、公共议题和文化工作纳入职业身份，而不是把身份转变理解为离岗行动。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我只是个打工的 / 老师不就是上课吗」
-- 「这跟我有什么关系 / 我说了不算」
-- 「怎么找回专业自主 / 职业倦怠」
-- 英文：transformative intellectual / teacher as public intellectual / beyond technician
+- 「教师到底是什么角色 / 我只是一个执行者吗」
+- 「如何找回专业自主 / 怎样成为反思的实践者」
+- 「公共知识分子的身份如何落到岗位」
+- 英文：teacher professional identity / reflective practitioner / public intellectual identity
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m66-two-languages` 的区别：本 skill 是"换人"（身份纲领），两套语言是"换词"（论述原则），身份是换词的落点。
-- 与 `cangjie-m66-critical-possibility-gate` 的区别：身份解决"谁来批判"，落地闸门解决"批判后第一步在哪"。
-
----
+- 与M68的区别：M66处理个人专业身份与角色自我定位；M68分析制度性去技能化、课程权力及教师如何在结构约束中恢复判断。
 
 ## E — 可执行步骤 (Execution)
 
