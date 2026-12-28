@@ -2,8 +2,9 @@
 name: cangjie-m181-projection-detector
 description: |
   当你对孩子某项要求格外执着、说不清为什么，或嘴上说"为你好"却带着强烈情绪，想查清这到底是孩子的需要还是自己未完成的遗憾时使用。语言信号：「我是为他好啊」「我当年就是没这个机会」「他必须比我强」「我一想到就难受」。适用于亲子要求体检、补偿与投射诊断、把"为你好"还原为真实动机；不适用于孩子确有真实需要或正常提供机会的场合。英文触发：projection detector / whose desire is burning / unfinished dreams / compensation in parenting.
-source_book: 《父母：挑战》 鲁道夫·德雷克斯
-source_chapter: 1.2核心立论·立论四；2.2理论革新「补偿与投射诊断」；2.4现实价值·投射诊断案例；4.1补偿与投射单元；4.2全书核心概念精释「补偿与投射」；5.Q3爱的难题；6.解决问题逻辑·第四步·投射检测；7.2核心短句
+source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
+source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_chapter: Part I “The Situation of the Parents”，关于父母期待、未完成愿望与亲子互动的讨论。投射探测器为本Skill工具；具体临床轶事须逐条核对原文。
 tags: [projection, compensation, motivation, self-audit, parenting]
 related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-audit, cangjie-m181-task-separation-home]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-aud
 
 ## I — 方法论骨架 (Interpretation)
 
-补偿与投射是最隐蔽的伤害：把自己未完成的梦想、童年的缺憾、家族的遗憾，经由"为你好"的通道注入孩子的日程表（1.2立论四、4.2）。它的隐蔽性在于——父母真诚地相信自己在爱孩子（4.2）。德雷克斯提供的判据不依赖自我报告，而是一个可观察的问题：**谁的渴望在燃烧？孩子的眼睛，还是父母的遗憾？**（4.2边界、Q3）
+补偿与投射是最隐蔽的伤害：把自己未完成的梦想、童年的缺憾、家族的遗憾，经由"为你好"的通道注入孩子的日程表（1.2立论四、4.2）。它的隐蔽性在于——父母真诚地相信自己在爱孩子（4.2）。本Skill用“谁的渴望在燃烧”作为反思问题，帮助父母检查是否把自身未完成愿望投射到孩子身上；它是启发式问题，不是独立于自我报告的客观测量指标。（4.2边界、Q3）
 
 机制是"追溯生命史→识别未完成项→对照孩子的眼睛"。它对抗的是"为你好"这一无法证伪的自我辩护：以爱为名的安排，最容易藏进父母自己的人生遗憾（7.2）。投射的边界也清楚——为孩子提供自己未曾有的机会无罪；判据不是"我小时候没有"，而是此刻燃烧的是谁（4.2边界）。
 
@@ -34,13 +35,13 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-aud
 - **问题**：母亲逼孩子练琴，认定这是"为孩子好"，冲突不断。
 - **方法论的使用**：德雷克斯在诊所中把行为放回生命史——这位母亲往往是童年被中断音乐梦想的人，燃烧的是她的遗憾。
 - **结论**：补偿与投射以"为你好"的面目出现，行"为自己活"之实（4.1）。
-- **结果**：一半以上的"行为矫正"任务消失，转化为母亲自己的成长课题；该案例经尼尔森量表化进入正面管教标准模块。
+- **结果**：该案例提示父母检查自身未完成愿望；“一半以上任务消失”及“经尼尔森量表化”缺少可核验资料，不作事实陈述。
 
 ### 案例 2：写作业拖拉·第四步投射检测（6.解决问题逻辑·应用实操）
 - **问题**：父母坚持要孩子"自觉"，为此焦躁不已。
 - **方法论的使用**：第四步·投射检测——"我希望他'自觉'，是因他现在的需要，还是因我想证明自己是好妈妈？"
 - **结论**：答案是父母想证明自己，是投射而非孩子的需要。
-- **结果**：投射被命名后可以撤销，后续课题分离与界限重建才不夹带私货；四周后双赢"不是管出来的，是各自领回课题后长出来的"。
+- **结果**：命名投射可能帮助父母重新审视自己的期待；是否减少控制、改善关系须由后续互动证据判断。
 
 ---
 
@@ -122,6 +123,13 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-aud
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论四、2.2补偿与投射诊断、2.4临床案例、4.1单元、4.2精释与边界、6第四步、7.2短句、Q3多处佐证）／V2 ✓（可外推到伴侣、下属、学生等"为你好"关系）／V3 ✓（"以爱为名藏遗憾""判据是谁的渴望在燃烧"为反直觉判据）
-- **来源文件**：鲁道夫·德雷克斯《父母：挑战》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1948年初版、1958年修订版、作者署名、三部分结构及2023年中文译本书目信息核对通过；七项Skill的操作模型与临床案例仅部分核对。已核对Indiana University图书馆、CiNii Books、Google Books与Library of Congress档案中1948/1958版书目信息，并核对2023年中文译本版权信息。V2 未独立测试（父母自查与家庭互动流程为纸面迁移，非家庭实测）；V3 未系统检验（父母归因、恐惧—控制链、婚姻同盟及课题分离的跨文化适配未完成实证审查）。
+- **原著底本**：Rudolf Dreikurs, *The Challenge of Parenthood*. New York: Duell, Sloan and Pearce, 1948, xvi + 334 pp., LCCN 48005711.
+- **修订版**：*The Challenge of Parenthood*, new and revised edition, Hawthorn Books, 1958, xviii + 334 pp., ISBN 0801511836. 本书与Dreikurs 1964年和Vicki Soltz合著的*Children: The Challenge*（M180）是相关但不同的著作，不能把两书内容和作者署名混为一谈。
+- **中文译本**：①《父母：挑战》，程雨凡译，天地出版社，2023，ISBN 9787545574852，428页；②《父母：挑战》，玉冰译，时代文艺出版社，2023，ISBN 9787538771114。不同中文版本页数存在差异，引用页码须注明译本。
+- **1958年修订版结构**：Part I “The Situation of the Parents”（p.3起）；Part II “The Situation of the Child”（p.24起）；Part III “The Efficient Methods”（p.53起）。具体章节与页码须以1958年修订版或所用中文译本核对。
+- **理论归属规则**：父母自身态度、恐惧、补偿性期待与儿童行为互动、鼓励、家庭合作和有效教养方法来自Dreikurs原著；恐惧清单、归因换边器、投射探测器、溺爱/控制定诊表、勇气复利与家庭课题分离仪均为本Skill建构，不是作者原著正式量表。
+- **后续框架边界**：“相关、尊重、合理、预先告知”等4R检查法与Jane Nelsen后来的Positive Discipline体系相关，不得直接归入1948/1958年Dreikurs原著。Adlerian task separation是思想来源之一，不能称为Dreikurs在本书中首创。
+- **文本核验限制**：已核对版本与目录；未逐页审计1958年修订版。原解析中的临床轶事与“超过一半矫正任务消失”“四周后焦虑减半”等量化结果没有本轮可复核的原始数据，不得作为事实。行为解释必须保留假设性，不能将所有儿童问题归因于父母。
+- **书目核对来源**：Indiana University图书馆1948年初版记录；CiNii Books 1958年修订版记录；Google Books 1958年目录；Library of Congress Rudolf Dreikurs Papers；天地出版社/时代文艺出版社2023年书目。
+- **审计日期**：2026-12-28
