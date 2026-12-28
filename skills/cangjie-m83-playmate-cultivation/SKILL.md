@@ -3,8 +3,8 @@ name: cangjie-m83-playmate-cultivation
 description: |
   当你想成为能"接得住"孩子哲学发问的成人、反思自己是否配得上与孩子对话，或想用真诚示弱代替现成答案时使用。语言信号：「我配得上跟他聊吗」「我只会说长大你就懂了」「我答不上来很尴尬」「怎么当个好玩伴」。适用于父母自我修养、教师对话姿态、任何与孩子/新手的哲学对话；不适用于不愿提升修养、只想让孩子闭嘴的场景。英文触发：philosophical playmate / adult cultivation / admit I don't know / be a worthy conversation partner.
 source_book: 《幼童与哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、论点、Q编号、模型和流程均按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「哲学玩伴（The Philosophical Playmate）」；1.2「立论四·玩伴资格论」；6「第六步共同困惑Share、第九步自我修养Grow」；9.1「玩伴资格自检」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *Philosophy and the Young Child*, Harvard University Press, Cambridge, MA, 1980 first edition, 115 pages, ISBN 0-674-66605-4. The 1982 paperback (ISBN 0-674-66606-2) is a paperback issue of the same work, not a new edition. Source coverage limit: bibliographic records, the complete nine-chapter table of contents and partial Google Books preview were checked; the complete 1980 text was not read. Secondary scholarship directly quotes pp.83–85 on adult defensiveness and shared inquiry; this is not a substitute for continuous primary text.
+source_chapter:中文解析文件内部锚点： 4.2「哲学玩伴（The Philosophical Playmate）」；1.2「立论四·玩伴资格论」；6「第六步共同困惑Share、第九步自我修养Grow」；9.1「玩伴资格自检」（解析文件内部锚点，非原著正式章节）；1980年原著正式目录只有九章，现有章号、节次、模型和流程均未由连续原著正文核实；不得将其视为Matthews原著章节或固定方法。
 tags: [playmate, self-cultivation, humility, shared-confusion, adult-learning]
 related_skills: [cangjie-m83-invitation-detector, cangjie-m83-probe-over-answer, cangjie-m83-wonder-archive]
 ---
