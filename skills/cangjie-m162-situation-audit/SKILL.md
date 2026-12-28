@@ -2,9 +2,9 @@
 name: cangjie-m162-situation-audit
 description: |
   当你要设计培训、课程或考核，想确认"这个能力到底在哪个真实场景里用"、避免用试卷格式冒充真实能力时使用。语言信号：「考过就等于会用了吧」「培训完怎么还是不会干」「考核怎么设计」「学的东西用不上」。适用于企业培训、课程设计、证书考核、技能评估的重构；不适用于纯理论推导或在格式本身就是目标的抽象训练场合。英文触发：situation audit / authentic context / training transfer / real-world task / performance assessment.
-source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* Jean Lave
-source_edition: Cambridge University Press, 1988, ISBN 9780521357340; original English edition; no Chinese edition metadata independently verified
-source_chapter: 原著锚点：第3章「Life after school」中的Adult Math Project；第5章「Inside the supermarket outdoors and from the veranda」；第6章「Through the supermarket」对购物算术活动的分析。
+source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
+source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
+source_chapter: 第3章“Life after School”（pp.49–75）中的Adult Math Project；第5章“Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；第6章“Out of Trees of Knowledge into Fields for Activity”（pp.124–144）与第7章“Through the Supermarket”（pp.145–169）。
 tags: [situation-audit, authentic-context, training-design, assessment, ethnography]
 related_skills: [cangjie-m162-transfer-cooling, cangjie-m162-equivalence-check, cangjie-m162-distributed-cognition, cangjie-m162-problem-deconstruction]
 ---
@@ -23,7 +23,7 @@ related_skills: [cangjie-m162-transfer-cooling, cangjie-m162-equivalence-check, 
 
 ## I — 方法论骨架 (Interpretation)
 
-情境审计把培训设计的起点从"要教哪些知识点"改写为"这个能力在哪个真实实践场景中被使用"。Lave通过超市购物等日常活动研究成人如何进行数量比较与计算，显示实际计算表现依赖商品、价格标签、目标、工具和购物活动的组织方式。不能在未核对样本与任务前声称“同一批算术不及格成人”在超市接近完美、试卷上骤降；超市活动与学校试题也不是严格等价的同一道任务。
+情境审计提醒培训设计同时说明目标知识、能力和其实际使用场景；真实场景是重要设计依据，但不能取代概念学习、基础练习与跨情境应用目标。Lave通过超市购物等日常活动研究成人如何进行数量比较与计算，显示实际计算表现依赖商品、价格标签、目标、工具和购物活动的组织方式。不能在未核对样本与任务前声称“同一批算术不及格成人”在超市接近完美、试卷上骤降；超市活动与学校试题也不是严格等价的同一道任务。
 
 它对抗的是"格式即能力"的错觉：学校与培训把能力抽象成"题目—解答"格式，然后假定试卷上的表现就是实际能力。情境审计要求先把目标还原为真实实践——谁在做、在做什么、用什么工具、和谁协作——再决定培训内容与考核方式。
 
@@ -122,8 +122,13 @@ Lave强调认知活动与具体实践结构密切相关；这不等于否认个�
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1988年英文原著书目信息与核心案例主题；当前未取得可逐页复核的完整原著/Y.md，样本规模、具体计算正确率与原著页码待核）；V2 未独立测试（尚无真实场景观察、工具/互动编码与跨场景任务复测）；V3 未系统检验（尚未完成文化、职业、工具与任务差异的反例测试）。
-- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*, Cambridge University Press, 1988.
-- **后续理论区分**：Hutchins (1995)的分布式认知、Lave & Wenger (1991)的合法边缘性参与、Wenger (1998)的实践共同体三维框架属于后续发展。
-- **解析材料状态**：当前未取得可逐页复核的Y.md；第X节、F1—F8、模型和操作流程按解析者内部编号处理。
+- **验收状态**：V1 原著书目信息、正式目录、章节标题与主要案例锚点核对通过；各Skill的迁移模型和个别案例仅部分核对。已核对Cambridge University Press 1988年版书目信息、232页、硬精装/平装ISBN及八章目录，并查阅出版社各章摘要。尚未完成全书逐页审计，也未取得可逐页复核的Y.md。V2 未独立测试（尚无跨场景任务表现、观察记录和复测数据）；V3 未系统检验（尚未完成不同文化、阶层、工具条件及反例场景测试）。
+- **原著底本**：Jean Lave, *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life*. Cambridge: Cambridge University Press, 1988, 232 pp. Hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268.
+- **译本情况**：已核对日文译本《日常生活の認知行動：ひとは日常生活でどう計算し、実践するか》，新曜社，1995，武藤隆、山下清美、中野茂、中村美代子等译。此次检索未在权威中文馆藏目录中确认该书的正式中文译本；不把相近主题的中文著作误当作本书译本。
+- **正式目录与页码**：Chapter 1 “Introduction: Psychology and Anthropology I”（pp.1–20）；Chapter 2 “Missionaries and Cannibals (Indoors)”（pp.21–48）；Chapter 3 “Life after School”（pp.49–75）；Chapter 4 “Psychology and Anthropology II”（pp.76–94）；Chapter 5 “Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；Chapter 6 “Out of Trees of Knowledge into Fields for Activity”（pp.124–144）；Chapter 7 “Through the Supermarket”（pp.145–169）；Chapter 8 “Outdoors: A Social Anthropology of Cognition in Practice”（pp.170–190）。
+- **理论归属规则**：Lave在第1章以“distributed”描述认知活动延展于心智、身体、活动与文化组织的环境；Hutchins 1995进一步系统发展了分布式认知框架。Lave与Wenger 1991的合法边缘性参与、Wenger 1998的实践共同体三维框架属于后续著作，不能倒置归入1988年本书。双场景训练、等价性检查、参与图谱、问题解构与迁移降温均为蒸馏者建构。
+- **案例归属规则**：本书的成人数学项目、超市购物、Weight Watchers饮食管理与金钱管理材料，须与Nunes、Schliemann与Carraher等后续街头数学研究以及本Skill构造的培训/测量示例区分。不能把后续研究成果倒置为Lave 1988年的原著发现。
+- **文本核验限制**：已核对书目、目录及出版社公开章节摘要；未完成全书逐页核验。凡涉及样本数量、具体计算成功率、跨情境表现差值或个体能力变化，必须定位原文页码后才能作为确证。
+- **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
+- **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
