@@ -2,6 +2,8 @@
 id: illeris2007-tacit-embodied-learning-design
 name: 默会与具身学习条件设计
 skill_type: learning-design
+source_book: "Knud Illeris, Læring (Danish original, 2006 revised edition; English How We Learn editions used only as explicitly identified auxiliary text)"
+source_chapters: "2017 English second edition, Chapter 2 (partial text on bodily/biological conditions); Polanyi is an external theoretical source, not an Illeris-originated chapter method"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_text
