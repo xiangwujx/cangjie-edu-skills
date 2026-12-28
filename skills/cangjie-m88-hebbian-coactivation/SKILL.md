@@ -3,7 +3,8 @@ name: cangjie-m88-hebbian-coactivation
 description: |
   当你要设计复习、练习或培训，想让"反复同时被激活的内容"彼此巩固、形成联结时使用。语言信号：「怎么记得牢」「间隔复习有没有用」「为什么一起学的容易想起来」「共激活/同时呈现」。适用于学习设计、间隔与交错练习、教学设计、技能训练编排；不适用于需要一次性理解的孤立事实或强调因果时序的场景。英文触发：Hebbian learning / co-activation / fire together wire together / spaced practice.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_chapter: 第4章「突触可塑性假设」pp.61–66；2.2「核心立论1」；3.3「实操方法论其一」；6.3「原文金句1、3」
+source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
+source_chapter: 第4章「突触可塑性假设」pp.61–66；2.2「核心立论1」；3.3「实操方法论其一」；6.3「原文金句1、3」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
 tags: [hebbian, coactivation, learning-design, plasticity, spaced-practice]
 related_skills: [cangjie-m88-cell-assembly-lens, cangjie-m88-dual-trace-memory, cangjie-m88-perceptual-learning-window, cangjie-m88-falsifiability-audit]
 ---
