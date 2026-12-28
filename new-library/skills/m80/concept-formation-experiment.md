@@ -5,6 +5,7 @@ source_chapter: Chapter 5
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_chapters_text
+related_skills: [cangjie-m132-language-development, cangjie-m111-mathematical-language-trap-diagnosis, cangjie-m70-building-blocks-lens]
 claim_status: [original_explicit, operationalization]
 ---
 
