@@ -3,7 +3,8 @@ name: cangjie-m111-fear-diagnosis
 description: |
   当你或他人说"我不擅长数学/这个我学不会"，想判断到底是能力上限还是训练方式错配、并重建小成功经验时使用。语言信号：「我就是没天赋」「我数学恐惧」「我学不会这个」。适用于自我怀疑、数学焦虑、学习挫败、帮他人重建信心；不适用于严重焦虑需心理干预的情形，也不能据此否认个体差异。英文触发：math anxiety / fixed mindset / I'm not good at this / self-fulfilling fear / growth reframe.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M7恐惧诊断模型；六.2第15章克服恐惧、第18章房间里的大象；五.3五步流程①悬置天赋标签；一.2天赋论压力
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M7恐惧诊断模型；六.2第15章克服恐惧、第18章房间里的大象；五.3五步流程①悬置天赋标签；一.2天赋论压力（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [fear, anxiety, fixed-mindset, attribution, confidence]
 related_skills: [cangjie-m111-motor-skill-practice, cangjie-m111-official-secret-lens, cangjie-m111-child-pose]
 ---
