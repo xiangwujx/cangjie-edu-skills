@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-growth-and-habit-development
 description: Evaluate growth by whether acquired habits increase the capacity for further growth and intelligent adaptation.
 source_chapters:
   - "Chapter IV, Education as Growth, pp. 49–62"
-
+---
 # 生长与习惯发展
 ## R — Role
 判断教育经验是否扩大学习者继续学习、调整行动和参与新情境的能力。
