@@ -3,7 +3,7 @@ name: cangjie-m70-building-blocks-lens
 description: |
   当你面对一项复杂认知成就（阅读、数学、科学）或某个学习困难，想追问"它建立在哪些更早、更基础的认知系统之上"，或想给教学找地基时使用。语言信号：「这个能力到底建在什么之上」「地基是什么」「为什么怎么教都教不会」「数的概念从哪来」。适用于课程设计、学习困难诊断、概念起源分析、教育方案设计；不适用于纯技能动作训练或没有可分解底层结构的任务。英文触发：building blocks / core knowledge / foundations of cognition / what does reading build on / innate building blocks.
 source_book: 《核心知识：人类先天的认知结构》 伊丽莎白·斯林·斯佩尔克
-source_chapter: 摘要（building block systems 逐字核验）；3.1「建构块模型」；2.2核心立论第1、6条；6.1核心论点第1条
+source_chapter: 摘要（building block systems 逐字核验）；3.1「建构块模型」；2.2核心立论第1、6条；6.1核心论点第1条（解析文件中的摘要核验、模型、流程、论点及概念谱系编号为内部锚点，非原著正式章节）
 tags: [building-blocks, core-knowledge, foundations, learning-diagnosis, education]
 related_skills: [cangjie-m70-signature-limits-diagnosis, cangjie-m70-combination-flexibility, cangjie-m70-five-step-discovery-loop, cangjie-m70-evidence-weight-audit]
 ---
