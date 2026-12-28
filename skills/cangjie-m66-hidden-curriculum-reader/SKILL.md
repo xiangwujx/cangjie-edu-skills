@@ -1,11 +1,12 @@
 ---
 name: cangjie-m66-hidden-curriculum-reader
 description: |
-  当你想读懂一所学校、一个组织"没写在制度上却天天在教的那套规则"，或要审查作息、评分、排队、表扬背后的隐性信息时使用。语言信号：「学校到底在教什么」「不是教知识吗怎么教服从」「制度没写但大家都这么做」「为什么大家都这么乖」。适用于学校文化诊断、组织日常解读、班级规则分析、评价体系审查；不适用于明文制度条文解读。英文触发：hidden curriculum / undocumented rules / what schools really teach / reading daily life as text.
+  当你从教师作为知识分子的立场，想把学校或组织日常中未写出的规则识别出来，并将其转化为可公开审议的教育选择时使用。重点是把日常生活读作文化文本，辨认显性目标与隐性规则的冲突；不负责制度性去技能化分析或对隐性规范进行完整的权力—抵抗理论解释。英文触发：Giroux teacher as intellectual / hidden curriculum as cultural text / public deliberation of implicit rules.
+
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
 source_chapter: 第三节·模型四隐性课程；第四节·文本细读；第三节·迁移五制度文本审查；第五节·隐性课程的政治化
 tags: [hidden-curriculum, text-reading, organizational-culture, diagnosis, education]
-related_skills: [cangjie-m66-language-audit, cangjie-m66-counter-memory, cangjie-m66-voice-resistance-lens]
+related_skills: [cangjie-m66-language-audit, cangjie-m66-counter-memory, cangjie-m66-voice-resistance-lens, cangjie-m68-hidden-curriculum-lens, cangjie-m156-hidden-curriculum-awareness, cangjie-m165-hidden-curriculum-decode]
 ---
 
 # 隐性课程解读：读懂没写出来的那套规则
@@ -48,25 +49,23 @@ related_skills: [cangjie-m66-language-audit, cangjie-m66-counter-memory, cangjie
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 想诊断一所学校或团队的真实文化，而非看制度条文。
-2. 疑惑"为什么大家都这么乖/这么卷"，想找隐性规则。
-3. 审查评价体系究竟在奖励什么。
-4. 设计班级或组织规则，想让隐性课程与显性目标一致。
-5. 分析空间、作息、表扬方式传递的信号。
+1. 你希望从教师专业判断和公共知识分子的立场，审视学校日常实践中未写明的规则。
+2. 你需要把作息、评价、排队、分轨或表扬等具体做法转化为可讨论的教育选择。
+3. 你要比较学校公开宣称的目标与日常生活实际传递的规则。
+4. 你希望形成“隐性规则清单—显隐冲突—公开审议议题”，而不是止于批评。
 
 ### 语言信号（出现这些就应激活）
 
-- 「学校到底在教什么 / 怎么教服从」
-- 「制度没写但大家都这么做」
-- 「为什么大家都这么乖 / 这么卷」
-- 英文：hidden curriculum / undocumented rules / what schools really teach
+- 「学校日常中有哪些未写出的规则，值得公开审议」
+- 「如何把隐性课程转化为教师的专业判断」
+- 「日常做法与显性教育目标是否冲突」
+- 英文：Giroux teacher as intellectual / hidden curriculum as cultural text / public deliberation of implicit rules
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m66-language-audit` 的区别：语言审查找"词的政治"，隐性课程找"日常生活的政治"，一个读文本、一个读行为与环境。
-- 与 `cangjie-m66-counter-memory` 的区别：隐性课程读"现在正在教什么"，反记忆恢复"曾被压掉的其他可能"，一个看当下、一个看时间纵深。
-
----
+- 与M68不同：本Skill从教师专业身份和公共审议出发，把隐性规则转化为教育选择；M68分析隐性课程的规训、身份和权力效果，并连接抵抗。
+- 与M156不同：本Skill强调文化政治解读和公开审议；M156以Jackson的课堂生活观察为起点，描述学生实际经历的学校生活。
+- 与M165不同：本Skill提出可审议的教育选择；M165负责对具体日常惯例进行证据化编码，区分事实、解释与替代解释。
 
 ## E — 可执行步骤 (Execution)
 
