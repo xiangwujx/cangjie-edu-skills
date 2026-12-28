@@ -15,6 +15,8 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-five-step-genesi
 
 > **版本与术语规则：**本轮目标为Piaget的1970年 *Genetic Epistemology*，内容为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座，由Eleanor Duckworth译为英文。Piaget同年另有法文著作 *L'épistémologie génétique*，二者是不同书目，不能混为一书。“genetic”在此指知识的发生、生成与发展，不指遗传学或基因机制。解析文本中的五步闭环、冲突设计表、收敛决策树和治理流程均为蒸馏者建构，不是原著固定程序。
 
+> **原文见证范围：**1970年Columbia University Press版的官方预览可核版权页与开篇；另有1971年Norton Library重印本全文扫描，版权标注为©1970 Columbia University Press。该重印本作为完整文本见证使用，不冒称为1970年首印本扫描。
+
 > 「认识论的正确问题不是『知识是什么』，而是『知识如何发生』——发生即有效性之所系。」【转述·推断】（据2.1哲学级定调概括，法文原句各家引文微异，从严不逐字引）
 
 — 据解析文本「2.1 哲学级定调」与「7.1 模型一·发生模型」【转述·推断】，锚点：2.2论点①、7.2①、7.4发生审计、第9节总括
