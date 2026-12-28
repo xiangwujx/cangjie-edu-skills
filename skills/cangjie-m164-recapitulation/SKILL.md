@@ -2,7 +2,8 @@
 name: cangjie-m164-recapitulation
 description: |
   当你要安排教学/内容顺序、纠结"先讲什么后讲什么"、想让讲解顺应认知的自然进阶时使用。语言信号：「先讲什么后讲什么」「教学顺序怎么排」「由简入繁」「从具体到抽象」。适用于课程排序、教材编写、讲解设计、由浅入深的内容组织；不适用于挑战式、逆向或问题驱动的教学设计。英文触发：recapitulation theory / from simple to complex / concrete to abstract / order of instruction.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第二篇《智育》；第2节 核心立论⑤（重演原理）；第3节 F3重演框架；第6节 核心论点3；第8节 模型3
 tags: [sequence, recapitulation, simple-to-complex, concrete-to-abstract, instruction-order]
 related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politics]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarch
 
 # 重演原理：教学顺序是文明史的压缩
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「儿童的教育必须在方式与安排上与人类历史的教育相一致。」【原文·通行征引】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarch
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：由简入繁的序（第二篇《智育》/ 第4节）
 - **问题**：教学内容该按什么顺序排？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarch
 - 需要打破常规顺序的创造性教学。
 - 成人专家学习，已具备抽象能力无需重走经验路径。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 一上来讲抽象定义，违背心智自然秩序。
 - 把重演原理当作儿童发展的科学机制（已被证伪）。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 重演原理是海克尔生物发生律的教育版，被发展心理学证伪。
 - 皮亚杰的建构是机制不是重演——儿童不是种族的缩微。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-activity-hierarch
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二篇《智育》、第2节立论⑤、第3节F3、第6节金句③、第8节模型3多处佐证）／V2 ✓（可外推到教材编写、教程结构、讲解设计等书中未明说场景）／V3 ✓（"重演机制已被证伪但排序原则仍有效"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
