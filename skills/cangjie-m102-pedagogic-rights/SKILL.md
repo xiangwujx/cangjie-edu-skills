@@ -3,7 +3,8 @@ name: cangjie-m102-pedagogic-rights
 description: |
   当你诊断完教育中的再生产/控制之后，想知道"该争取什么、用什么衡量教学正义"，或要检验一个方案是否公正时使用。语言信号：「诊断完了怎么办」「教学正义怎么衡量」「提升包容参与」「教育能赋权吗」。适用于教育政策评估、教学正义审计、改革方案的规范检验、从诊断转向行动；不适用于纯结构诊断或只需操作步骤的场合。英文触发：pedagogic rights / enhancement / inclusion / participation / pedagogic justice.
 source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
-source_chapter: 教学权利篇；F5权利框架；核心立论⑨；第6章核心论点6；第8章模型5教学权利清单；第5章五步流程第5步
+source_edition: 当前解析底本的具体版次、卷次编排、译者及印次未记录；source_chapter所列篇名、F编号、模型、论点、步骤和概念结构按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 教学权利篇；F5权利框架；核心立论⑨；第6章核心论点6；第8章模型5教学权利清单；第5章五步流程第5步（解析文件内部锚点，非原著正式章节；卷次传统与正式章号按现有材料保留）
 tags: [pedagogic-rights, enhancement, inclusion, participation, justice]
 related_skills: [cangjie-m102-device-three-rules, cangjie-m102-classification-audit, cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum]
 ---
