@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-community-of-inquiry
 description: |
-  当你想把一堂课/一场会议从"老师讲学生听"改造成"人人提问、彼此论证的公共推理"，或发现课堂只是轮流独白时使用。语言信号：「怎么让课堂真正讨论起来」「师生问答总是冷场」「把讲台取消」「让共识在对话里长出来」。适用于哲学课、探究课、班会、教研、读书会；不适用于需要教师直接讲授的技能示范或紧急决策。英文触发：community of inquiry / dialogic teaching / public reasoning / micro-democracy.
+  当你想把课堂或会议从单向讲授改造成围绕共同问题展开的对话与理由检验时使用。语言信号：「怎么让学生彼此讨论」「大家各说各的」「如何建立探究共同体」「怎样让观点得到检验」。适用于哲学课、探究课、班会、教研和读书会；不要求必须围圈，也不以全体共识为目标。英文触发：community of inquiry / dialogic teaching / public reasoning / shared inquiry.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part I关于教育改革与哲学探究的论述，Part II关于儿童哲学课程和教学方法的讨论。共同体思想的谱系还涉及Peirce、Dewey与Justus Buchler。
