@@ -1,0 +1,29 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 907,
+    "end": 907,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m186-knowledge-boundary-map",
+      "related_skills": [
+        "cangjie-m186-inquiry-improvement-loop",
+        "cangjie-m186-idea-construction-map",
+        "cangjie-m186-experience-source-trace",
+        "cangjie-m186-language-meaning-audit"
+      ],
+      "blob_sha": "b5c019a56fbc76e71f8690cfd135c9e11430ac57"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
