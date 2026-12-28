@@ -3,7 +3,8 @@ name: cangjie-m117-behavioral-objective
 description: |
   当你需要把“了解、掌握、理解”等模糊目标改写成可观察的学生行为，并补足行为内容、条件和达成标准时使用。重点是布卢姆分类学语境中的行为目标可测化；若要保留一般教育意图并同时写出具体学习结果的双层目标，使用 M163。英文触发：Bloom behavioral objective / observable verb / condition and performance standard.
 source_book: 《教育目标分类学》 本杰明·塞缪尔·布卢姆
-source_chapter: 第6节核心论点4「分类对象是意图中的学生行为」；导论「分类的目的与对象」；第5节五步可复用流程·②写行为目标；第8节模型3目标-评估一致性
+source_edition: 认知领域：*Taxonomy of Educational Objectives: The Classification of Educational Goals, Handbook I: Cognitive Domain*, Longmans, Green, 1956；情感领域：*Taxonomy of Educational Objectives, Handbook II: Affective Domain*, David McKay, 1964。当前所用中文译本版次未记录；各Skill的具体分册依据source_chapter中的领域与章节线索判定。
+source_chapter: 第6节核心论点4「分类对象是意图中的学生行为」；导论「分类的目的与对象」；第5节五步可复用流程·②写行为目标；第8节模型3目标-评估一致性（其中第2/4/5/6/7/8节、模型、论点、操作流程和迁移应用编号为解析文件内部锚点；明确列出的原著分册与正式章节线索另行保留）
 tags: [behavioral-objective, measurable, verb, objective-writing, assessment]
 related_skills: [cangjie-m117-cognitive-ladder, cangjie-m117-alignment-audit, cangjie-m117-verb-level-diagnosis, cangjie-m117-affective-internalization, cangjie-m163-behavioral-objective]
 ---
