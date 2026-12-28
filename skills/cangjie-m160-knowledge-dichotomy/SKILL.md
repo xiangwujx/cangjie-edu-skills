@@ -2,8 +2,9 @@
 name: cangjie-m160-knowledge-dichotomy
 description: |
   当你面对"学不会/教不会"、想搞清某类知识该用哪种学法（练变式还是做中学反思）、或想判断一个知识断言属于经验事实还是逻辑结构时使用。语言信号：「这该背还是该练」「学了很多却用不上」「这是事实还是规则」「两类知识混着教」。适用于学习方法设计、课程分类、知识管理、教学设计；不适用于无法区分主导成分的混合知识或只需统一处理流程的场合。英文触发：physical knowledge / logico-mathematical knowledge / knowledge dichotomy / learning by doing / variable practice.
-source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
-source_chapter: 原著锚点：四场Woodbridge讲座关于经验知识与逻辑—数学知识、主体活动与知识形成的讨论；具体讲座映射与页码待原文复核。解析文本2.2、5.2为内部锚点。
+source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
+source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
+source_chapter: 四场Woodbridge讲座中关于逻辑—数学知识、经验知识、主体活动与科学知识形成的讨论；1970版各讲起始页为1、21、41、59。具体论点与讲座段落尚待完整正文逐页复核；二分学习卡为本Skill建构。
 tags: [knowledge-types, dichotomy, learning-method, physical, logico-mathematical]
 related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit, cangjie-m160-schema-governance, cangjie-m160-conflict-design]
 ---
@@ -123,6 +124,11 @@ related_skills: [cangjie-m160-five-step-genesis-loop, cangjie-m160-genetic-audit
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1970年Columbia University Press书目信息、Eleanor Duckworth译者身份及四场讲座的来源；尚未取得可逐页复核的完整原著正文/LY.md，具体讲座标题、论证段落与页码待核）；V2 未独立测试（尚无真实学习/教学任务输入、观察记录与结果复测）；V3 未系统检验（尚未完成跨年龄、学科与反例条件测试）。
-- **来源文件**：让·皮亚杰《发生认识论原理》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：**V1 未通过，暂不验收为已完成的M160原著蒸馏。**本轮确认目标书目为1970年 *Genetic Epistemology*（Eleanor Duckworth英译，哥伦比亚大学1968年10月四场Woodbridge讲座，84页）。但七项Skill原先列出的来源文件《发生认识论原理》并非该书的直接译本，而是另一部相关著作的中文译本。由于这一来源错配，现有七项Skill的内容不能仅凭中文Y.md就声称已由1970年四场讲座逐项支撑。已修正书目、版本和来源边界；尚未取得可逐页核验的完整授权原著，故不将其余论断标为通过。V2 未独立测试；V3 未系统检验。
+- **目标原著**：Jean Piaget, *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862。该书为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座（系列第8号）。
+- **同名/近名作品区分**：Piaget另于1970年出版法文 *L'épistémologie génétique*（Presses Universitaires de France）。该法文书的英文译本是Wolfe Mays译 *The Principles of Genetic Epistemology*（1972），不是Eleanor Duckworth译的四场Woodbridge讲座。
+- **中文译本关系**：《发生认识论原理》，王宪钿等译，商务印书馆，1981，113页，ISBN 9787100008464。馆藏与出版书目将其来源标为英文 *The Principles of Genetic Epistemology*（Wolfe Mays译本），故它与目标书属于相关但不同的文本，不能当作1970年 *Genetic Epistemology* 的直接中文译本。
+- **目标书结构**：四场讲座部分起始页分别为1、21、41、59；结论起始于77页，索引起始于79页。出版社目录目前只公开编号与起始页；本轮不臆造四场讲座的章节标题。
+- **七项Skill的当前状态**：已统一修正source_book、新增source_edition并标明中文文本错配；source_chapter改为1970年目标书的四讲页码锚点。原有五步闭环、冲突设计、收敛决策、图式讣告等均明确标为蒸馏者迁移。由于完整原文尚未逐页复核，七项Skill只能视为待重新核验的候选成果，不能据此书目修订宣告验收通过。
+- **核验来源**：Columbia University Press书目及预览；Fondation Jean Piaget书目；Wellcome Collection/NLM馆藏记录；商务印书馆1981年中文译本馆藏记录。
+- **审计日期**：2026-12-28
