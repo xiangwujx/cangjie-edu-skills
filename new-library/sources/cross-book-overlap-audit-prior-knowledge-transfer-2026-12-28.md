@@ -71,3 +71,10 @@ M109 `prior-knowledge-diagnosis`的`related_skills`原先包含自身标识，�
 本轮未合并先备知识、概念系统诊断和概念转变Skill，因为其判断对象和教学决策不同。发现并处理一组版本重复：M136与M95迁移Skill来源于同一报告的初版和扩展版，M136已降为被替代的版本来源记录。另修复M109先备知识Skill的自指关联及章节定位错误。
 
 原著证据状态未因本轮跨书关联而提升。M60、M61、M132、M130、M136等来源受限状态继续保留。
+
+
+## 五、M136第2章专家—新手知识组织的版本重复补充
+
+后续核对M136 `expert-novice-knowledge-organization`与M95扩展版第2章的两个Skill发现，M136覆盖的知识组织、问题表征、关键关系和策略调用，已由M95 `expert-knowledge-organization`与`conditionalized-knowledge`分层承接。M95将核心概念/模式组织与知识适用条件拆分为两个独立决策点，边界更清晰。
+
+**处理：** M136第2章Skill标记为`superseded`，由M95两项Skill承接当前工作流；保留1999年版来源追踪。M136目前共五项被替代（第2、3、6、7、8章），其余五项仍为来源受限候选。README、最终验收记录、SKILL-INDEX和跨书整体验收总索引已同步修订。
