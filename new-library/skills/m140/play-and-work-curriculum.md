@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-play-and-work-curriculum
 description: Use purposeful play and occupations as intellectual and social sources of curriculum.
 source_chapters:
   - "Chapter XV, Play and Work in the Curriculum, pp. 228–242"
-
+---
 # 游戏、工作与课程组织
 ## R — Role
 将游戏和工作设计为具有目的、材料、程序和社会关系的学习活动。
