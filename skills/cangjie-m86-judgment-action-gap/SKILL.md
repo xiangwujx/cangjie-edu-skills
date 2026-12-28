@@ -3,7 +3,8 @@ name: cangjie-m86-judgment-action-gap
 description: |
   当你困惑于"懂道理的人也会做错事""培训后行为没变""员工知道规则却违反"，想诊断到底卡在哪一环时使用——用判断、动机、情境、执行四环模型定位知行分离的断点。语言信号：「懂道理做不到」「知道了还是犯」「培训没用」「知行不一」。适用于德育效果诊断、培训转化分析、组织合规、个人习惯改变；不适用于纯知识记忆目标，也不把分离读成"判断无用"或"行为才真"。英文触发：judgment-action gap / know-do gap / moral judgment and behavior / training transfer.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_chapter: 第3章（一）「模型六 判断—行为分离」；表4 思维模型清单；第5章（一）「框架四 判断—行为分离框架」；第3章表3 论点七
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
+source_chapter: 第3章（一）「模型六 判断—行为分离」；表4 思维模型清单；第5章（一）「框架四 判断—行为分离框架」；第3章表3 论点七（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [know-do-gap, judgment-action, four-links, moral-atmosphere, diagnosis]
 related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-conflict-restoration-five-step, cangjie-m86-stage-not-label]
 ---
