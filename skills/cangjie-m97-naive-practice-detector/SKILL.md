@@ -3,7 +3,8 @@ name: cangjie-m97-naive-practice-detector
 description: |
   当你或团队"练了很多年却没长进"、怀疑自己在原地踏步、想分辨当前投入是真精进还是机械重复时使用。语言信号：「练了很多年也没提高」「越练越没劲」「只是在重复」「二十年驾龄还不如新手」「我是不是在假努力」。适用于技能复盘、训练审计、自我成长诊断、团队练习制度设计；不适用于从未练过的新手起步阶段，也不用来否定自动化本身的价值。英文触发：naive practice / mindless repetition / plateau audit / autopilot practice / plateau detection。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_chapter: 第1章「有目的的练习」；1.2 立论一「天真练习批判论」；4.2「天真的练习（Naive Practice）」；9.1「天真练习侦测器」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第1章「有目的的练习」；1.2 立论一「天真练习批判论」；4.2「天真的练习（Naive Practice）」；9.1「天真练习侦测器」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [naive-practice, self-audit, automation, deliberate-practice, skill-diagnosis]
 related_skills: [cangjie-m97-plateau-breaking, cangjie-m97-stretch-zone-locator, cangjie-m97-deliberate-practice-loop, cangjie-m97-mental-representation-engine]
 ---
