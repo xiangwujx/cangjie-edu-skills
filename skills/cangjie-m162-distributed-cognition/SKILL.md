@@ -23,7 +23,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-participation-map, c
 
 ## I — 方法论骨架 (Interpretation)
 
-Lave在导论中明确提出，日常实践中的认知活动可延展于心智、身体、活动与文化组织的环境之中（distributed, stretched over, not divided among）。本Skill据此考察购物计算如何与商品、价格信息、工具、目标和社会互动共同组织。Hutchins 1995进一步系统发展了“分布式认知”框架；本Skill不把后续理论的全部概念倒置归于Lave。实践条件参与构成认知活动，不意味着个体内部表征与能力不存在。
+Lave在导论中明确提出，日常实践中的认知活动可延展于心智、身体、活动与文化组织的环境之中（distributed, stretched over, not divided among）。第三章的Adult Math Project进一步说明，研究者先观察超市购物，再据此构造实验任务，并收集同一批参与者在不同情境中的算术活动数据。本Skill据此考察购物计算如何与商品、价格信息、工具、目标和社会互动共同组织；不将跨情境差异简单归为能力高低。Hutchins 1995进一步系统发展了“分布式认知”框架；本Skill不把后续理论的全部概念倒置归于Lave。实践条件参与构成认知活动，不意味着个体内部表征与能力不存在。
 
 这一透镜可用于检查工具、标签、伙伴协作与制度安排如何支持任务表现；它不要求取消个体能力评估，而是提醒评估同时记录个体知识与外部支撑条件。
 
