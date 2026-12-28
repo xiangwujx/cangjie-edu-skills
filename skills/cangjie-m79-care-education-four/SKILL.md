@@ -6,7 +6,7 @@ source_book: 《学会关心》 内尔·诺丁斯
 source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
 source_chapter: 教育章「榜样、对话、实践、确认」；#2核心立论⑦；#3F6教育框架；#8认知迁移体系「模型5四要素教学法」（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [caring-education, four-components, moral-education, role-model, confirmation]
-related_skills: [cangjie-m79-relation-first-lens, cangjie-m79-ethical-care-recall, cangjie-m79-care-critique-audit]
+related_skills: [cangjie-m79-relation-first-lens, cangjie-m79-ethical-care-recall, cangjie-m79-care-critique-audit, cangjie-m124-complete-person-audit, cangjie-m126-three-capabilities-audit, cangjie-m142-method-as-ethics, cangjie-m142-school-community, cangjie-m114-seven-criteria-test]
 ---
 
 # 四要素关怀教育：榜样—对话—实践—确认
