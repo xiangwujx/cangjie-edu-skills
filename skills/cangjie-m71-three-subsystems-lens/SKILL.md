@@ -3,7 +3,8 @@ name: cangjie-m71-three-subsystems-lens
 description: |
   当你在一处推动改革（改了教室/改了流程）却总被其它层面拖回原形，或想诊断一个组织的学习生态是否健康时使用。语言信号：「改了课堂但老师没变」「改革总是反弹」「单靠一个部门推不动」「家长/客户怎么参与」。适用于学校改革、组织变革、社区教育生态设计；不适用于单点一次性任务或与外部环境无关的个人练习。英文触发：three subsystems / learning ecosystem / collegiality / community participation / system reform.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 1.2核心立论·立论二；4.2核心概念精释「学习共同体三子系统」；2.3认知贡献「三子系统健康度诊断」；九.1「三子系统生态观」；五.Q2（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。“三个子系统”调整为课堂、教师协作、家庭/社区参与的关系地图；不将其固化为作者明确提出的封闭系统模型。
 tags: [systems-thinking, ecosystem, collegiality, community, reform-diagnosis]
 related_skills: [cangjie-m71-three-principles-lens, cangjie-m71-gradual-reform-path, cangjie-m71-vision-leadership, cangjie-m71-exploratory-dialogue]
 ---
