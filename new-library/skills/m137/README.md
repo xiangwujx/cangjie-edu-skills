@@ -33,3 +33,8 @@ OCR text: https://www.e-rara.ch/zut/download/ftpack/plain/25088581
 - Herbart's historical distinctions and moral framework must be separated from contemporary normative recommendations.
 - The historical categories involving religion, social order, authority, and punishment require critical adaptation; harmful or rights-violating practices are excluded.
 - Skills are present-day operationalizations grounded in the source, not verbatim quotations.
+
+
+## Skill职责交叉审计
+
+详见：`../../sources/m137-core-skill-cross-audit-2026-12-28.md`。
