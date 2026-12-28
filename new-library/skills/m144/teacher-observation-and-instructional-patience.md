@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters I–III reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-teacher-observation-and-instructional-patience
 description: Use close observation and patient attention to foundations to adapt instruction to different learners.
 source_chapters:
   - "Letters I–III"
-
+---
 # 教师观察与教学耐心
 ## R — Role
 帮助教师从学生实际反应判断教学进度和困难，而不是按统一节奏推进教材。
