@@ -3,7 +3,8 @@ name: cangjie-m74-tech-intervention-loop
 description: |
   当你打算把一项技术/工具系统性地引入教学或组织，需要从诊断结构到评价改革的一条完整执行路线时使用。语言信号：「技术怎么落地」「信息化项目怎么推进」「导入流程是什么」「怎么知道改革成功了」。适用于智慧校园建设、企业培训技术引入、教学设计项目、课程改革推进；不适用于单次工具试用或纯软件安装部署。英文触发：tech intervention loop / instructional technology implementation / define structure select resource / evaluate reform.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第五节「五步可复用流程（教育技术介入闭环）」；第三节「递进式闭环逻辑链条」；第六节费曼式核心论点5；第八节「模型①结构先行、实操方法论」；第十章「教育技术的发展与教育改革的深化」
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第五节「五步可复用流程（教育技术介入闭环）」；第三节「递进式闭环逻辑链条」；第六节费曼式核心论点5；第八节「模型①结构先行、实操方法论」；第十章「教育技术的发展与教育改革的深化」（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [implementation, workflow, technology-integration, reform, evaluation]
 related_skills: [cangjie-m74-structure-before-tool, cangjie-m74-balanced-design, cangjie-m74-experiment-touchstone, cangjie-m74-dual-subject-configuration]
 ---
