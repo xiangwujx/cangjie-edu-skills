@@ -3,7 +3,8 @@ name: cangjie-m59-demonstration
 description: |
   当你需要教会他人一项技能或判断、想避免"只讲结论、学生照做不出来"时使用。语言信号：「怎么教这个技能」「讲了很多遍还是不会」「示范和讲授有什么区别」「演一遍怎么做」。适用于技能教学、教师培训、微课录制、样例设计；不适用于纯事实记忆，也不适用于学习者已能独立完成、无需示范的环节。英文触发：demonstration / modeling / worked example / show not tell / expert process.
 source_book: 《首要教学原理》 M. 戴维·梅里尔
-source_chapter: 原理部分「示范」；第二节「一、全书核心立论的完整表述」其三；第三节「一、五个可迁移的模型·模型三示范」与「三、迁移四在线课与微课」；第六节「二、五条原理逐条审计」；表3-1、表6-2
+source_edition: M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, first edition, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6. Target-book text coverage is partial: Chapter 1 public excerpt is complete; Chapter 2 is represented only by discontinuous fragments at printed pp.39 and 50; continuous text for Chapters 2–22 is unavailable. Other-year Merrill publications are supplementary cross-checks, not evidence of coverage of the 2012 book.
+source_chapter: 原著理论主题锚点：首要教学原理中的“示范”（demonstration）。本字段所列“原理部分”、第二节、第三节及表号均为解析文件内部锚点，不是2012年原著正式章节编号。
 tags: [demonstration, modeling, worked-example, skill-teaching, multiple-representations]
 related_skills: [cangjie-m59-activation-interface, cangjie-m59-guided-fading, cangjie-m59-problem-centered, cangjie-m59-five-question-audit]
 ---
