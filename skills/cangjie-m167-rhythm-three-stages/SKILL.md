@@ -132,9 +132,11 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 
 ## 审计信息
 
-- **验收状态**：V1 书目、目录及关键论点正文交叉核验通过；V2 桌面情境测试通过；V3 边界反例测试通过；七项Skill交叉调用桌面测试通过。以上不代表逐页全文审计或真实课堂实证。
-- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. Macmillan, 1929, vi + 247 pp., LCCN 29-10164.
-- **正文核验文本**：本轮逐页检索文本为1967年Free Press重印本，版权页注明1929年版权；其页码与1929年初版不同。引用必须注明版本，不得混用页码。
-- **中文全译本书目**：2018年赵晓晴、张鑫毅译本；2023年周邦宪译本。2012年文汇出版社译本为选译本，不作为十篇全集底本。
-- **理论归属规则**：原著观点与蒸馏者的模型、清单、操作流程及现代应用案例分开标注。详见 [M167原著与逻辑桌面审计](../../audits/m167/FINAL-LOGIC-AND-DESK-TEST-AUDIT.md)。
+- **验收状态**：V1 1929年Macmillan版书目与篇目页码核对完成；1967年Free Press重印本提供10篇英文全文见证（第二篇有删节）；第一篇1929年文本及1922年相关独立论文已交叉核对。V2桌面情境测试通过；V3边界反例测试通过；七项Skill交叉调用与触发识别桌面测试通过。以上不等于1929年原版全书逐页校勘，也不构成课堂效果实证。
+- **本轮审计记录**：
+  - [原著来源与版本逻辑审计](../../audits/m167/SOURCE-AND-LOGIC-AUDIT.md)
+  - [V2桌面情境测试](../../audits/m167/V2-DESK-SCENARIO-TEST.md)
+  - [V3边界与反例测试](../../audits/m167/V3-BOUNDARY-COUNTEREXAMPLE-TEST.md)
+  - [七项Skill交叉调用测试](../../audits/m167/CROSS-SKILL-INTEGRATION-TEST.md)
+  - [触发识别测试](../../audits/m167/TRIGGER-ROUTING-TEST.md)
 - **审计日期**：2026-12-28
