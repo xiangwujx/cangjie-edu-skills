@@ -1,7 +1,7 @@
 ---
 name: cangjie-m181-task-separation-home
 description: |
-  当父母因自身焦虑、面子或未完成的期待，过度接管孩子的作业、学习安排、成绩和发展选择，想把适龄责任逐步交还孩子，同时保留必要支持与监护时使用。语言信号：「我比他还着急」「他考不好都是我的错」「我总替他安排」「我到底该放手到哪一步」。适用于家庭教育中的学习自主性、成长责任与父母过度控制/代管问题；不适用于儿童之间的即时争执裁决（使用 M180 介入边界 Skill），也不适用于成人之间的一般责任纠纷。英文触发：parental over-involvement / child's learning responsibility / gradual autonomy transfer / parent anxiety about achievement.
+  当父母因自身焦虑、面子或未完成的期待，过度接管孩子的作业、学习安排、成绩和发展选择，想把适龄责任逐步交还孩子，同时保留必要支持与监护时使用。语言信号：「我比他还着急」「他考不好都是我的错」「我总替他安排」「我到底该放手到哪一步」。适用于家庭教育中的学习自主性、成长责任与父母过度控制/代管问题；不适用于父母越界控制孩子与教师、同伴、手足或另一位家长的具体关系，或接管孩子可处理的个人事务（使用 M180），也不适用于成人之间的一般责任纠纷。英文触发：parental over-involvement / child's learning responsibility / gradual autonomy transfer / parent anxiety about achievement.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part III “The Efficient Methods”中关于责任、独立性、后果与亲子合作的讨论；与Adlerian task separation存在理论关联。家庭版课题分离仪是本Skill迁移。
@@ -109,7 +109,7 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control
 
 ### 容易混淆的邻近方法论
 
-- 与M180不同：M180关注儿童之间的具体冲突，M181关注父母对儿童成长任务的长期代管。
+- 与M180不同：M180关注孩子与他人的个别关系及具体个人事务的介入边界；M181关注父母对儿童成长任务的长期代管。
 - 与“撒手不管”不同：责任逐步移交必须同时明确支持、求助通道、能力准备和成人监护底线。
 - 与“放权管理”不同：本Skill以儿童发展和适龄责任为中心，不以成人管理效率为判据。
 
@@ -119,7 +119,7 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control
 - composes-with: `cangjie-m181-indulgence-control-diagnosis`（先定诊再移交主权）
 - composes-with: `cangjie-m181-parental-alliance`（移交需夫妻口径一致）
 - composes-with: `cangjie-m181-courage-model`（移交后用道歉示范巩固）
-- related-to: `cangjie-m180-mind-your-own-business`（儿童之间的即时冲突介入边界，勿与成长责任移交混用）
+- related-to: `cangjie-m180-mind-your-own-business`（孩子个别关系与具体个人事务的介入边界，勿与成长责任移交混用）
 
 ## 审计信息
 
