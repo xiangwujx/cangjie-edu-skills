@@ -2,8 +2,9 @@
 name: cangjie-m186-idea-construction-map
 description: |
   当一个概念内部包含多个成分，或讨论中把简单观念、复杂观念、实体、样态和关系混在一起时使用。语言信号：「这个概念由什么组成」「为什么同一个东西有不同定义」「我们是不是把关系当成属性」。适用于概念教学、定义分析、理论建模和跨学科比较；不适用于把所有复杂观念机械地拆成互不相关的碎片。英文触发：simple ideas / complex ideas / modes / substances / relations / abstraction.
-source_book: 《人类理解论》 约翰·洛克
-source_chapter: Book II, Chapters XII–XXVIII “Of Complex Ideas” through “Of Other Relations”
+source_book: *An Essay Concerning Human Understanding* — John Locke；中文译本：《人类理解论》（胡景钊校勘全译本，2017；另有关文运译本）。
+source_edition: Original publication: London, 1690 (published late 1689); Locke revised the work across the 1694, 1695, 1700, and 1706 editions. Standard critical edition: Peter H. Nidditch (ed.), *An Essay Concerning Human Understanding*, Clarendon Press/Oxford University Press, 1975. Chinese critical translation: *论人类的认识*（亦题《人类理解论》）, 胡景钊译, 上海人民出版社, 2017, 804 pp., ISBN 9787208144194; based on Nidditch's critical edition and compares seven English editions. Earlier Chinese translation: *人类理解论*, 关文运译, 商务印书馆, 1959, 2 vols., ISBN 9787100011372; catalog record states it was translated from the 1902 George Bell collected-works edition.
+source_chapter: Book II, Chapters XII–XXVIII，关于复杂观念、样态、实体、关系、组合、比较与抽象；Book III, Chapters III、VI补充一般名称与“金”的名义本质案例。
 tags: [concept-analysis, abstraction, classification, mental-operations, ontology]
 related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-language-meaning-audit, cangjie-m186-knowledge-boundary-map, cangjie-m186-association-error-audit]
 ---
@@ -18,7 +19,7 @@ related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-language-mea
 
 ## I — 方法论骨架 (Interpretation)
 
-洛克的分析从简单观念出发：简单观念由经验提供，心灵不能任意创造其原始内容；复杂观念则由心灵通过**组合、比较、抽象**等操作形成。Book II 将复杂观念区分为样态（modes）、实体（substances）和关系（relations）。样态是依附于事物或观念的组合方式；实体观念把若干被观察到共存的性质集合起来；关系观念来自比较两个或多个对象。
+洛克的分析从简单观念出发：简单观念由感觉或反省提供，心灵不能任意创造其原始内容；复杂观念则由心灵通过**组合、比较、抽象**等操作形成。Book II 将复杂观念区分为样态（modes）、实体（substances）和关系（relations）。样态是依附于事物或观念的组合方式；实体观念把若干被观察到共存的性质集合起来；关系观念来自比较两个或多个对象。
 
 使用时制作四栏图：**材料**（有哪些简单观念）—**操作**（组合、比较或抽象）—**类型**（样态、实体或关系）—**名称**（用什么词表达）。这能暴露概念是否把不同层次压在一起。例如「金」的日常概念可能由黄色、重量、可熔性等可观察性质组成，但这些性质并不自动揭示其内在真实本质。
 
@@ -30,7 +31,7 @@ related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-language-mea
 - **问题**：人们都使用「gold」一词，是否意味着他们心中的观念完全相同？
 - **方法论的使用**：洛克说明，儿童可能只把金理解为闪亮的黄色；另一人加入重量；更有经验者再加入可熔性等性质。
 - **结论**：同一名称可能对应不同复杂观念，词语一致不等于概念内容一致。
-- **结果**：讨论和教学应先显化定义成分，再判断是否真正谈论同一对象。
+- **结果**：提示讨论者显化所采用的性质与定义成分；不同经验背景也可能导致概念内容差异。
 
 ### 案例 2：三角形的一般观念（Book III, Chapter III）
 - **问题**：如何从具体三角形形成一般概念？
@@ -97,6 +98,16 @@ related_skills: [cangjie-m186-experience-source-trace, cangjie-m186-language-mea
 - contrasts-with: `cangjie-m186-knowledge-boundary-map`
 
 ## 审计信息
-- **三重验证**：V1 ✓（Book II, Chapters XII–XXVIII；Book III, Chapters III、VI）／V2 ✓（概念建模、定义审查、教学迁移）／V3 ✓（同名不等于同观念；名义本质不等于真实本质）
-- **来源文件**：约翰·洛克著《人类理解论》第一卷(1).epub；约翰·洛克的《人类理解论》第二卷(1).epub
-- **蒸馏时间**：2026-12-22
+
+- **验收状态**：V1 1690年原著出版信息、四卷结构、各Skill的Book/Chapter定位及两种主要中文译本书目信息核对通过；个别案例的版本增补关系已标注。已核对Nidditch校勘本、2017年胡景钊校勘全译本馆藏记录及1959年关文运译本MARC信息。V2 未独立测试（教育理念审查、概念教学与研究设计迁移为纸面推演）；V3 未系统检验（先天结构、认知科学、现代语言哲学与科学知识边界未完成跨学科实证审查）。
+- **原著底本**：John Locke, *An Essay Concerning Human Understanding*. First published 1690 (issued late 1689); Locke revised the text through the 1694, 1695, 1700 and 1706 editions.
+- **校勘参照本**：Peter H. Nidditch (ed.), *An Essay Concerning Human Understanding*, Clarendon Press/Oxford University Press, 1975. 该版以1700年第四版为底本，并提供版本校勘，是现代研究的重要标准版本。
+- **中文校勘全译本**：《论人类的认识》（亦题《人类理解论》），胡景钊译，上海人民出版社，2017，804页，ISBN 9787208144194；据Nidditch校勘本翻译，并参考比较洛克该书七个英文版本。
+- **早期中文译本**：《人类理解论》，关文运译，商务印书馆，1959年，上下两册，ISBN 9787100011372。馆藏MARC记录注明该译本据1902年George Bell版《洛克哲学著作》第一卷译出；它与2017年校勘全译本的底本不同，页码与文字不能混用。
+- **文本结构**：全书四卷（Book I–IV）。Book I反驳先天观念与先天实践原则；Book II讨论观念来源与构成；Book III讨论语言与词语；Book IV讨论知识、概率、推理与错误同意。
+- **版本差异提示**：Book II, Chapter XXXIII “Of the Association of Ideas”在后期版本中增入（第四版1700年）；引用该章时须说明所据版本，不能假定1690年初版已包含该章。
+- **理论归属规则**：先天观念批判、感觉与反省、简单/复杂观念、观念联想、语言意义、知识等级与概率判断来自Locke原著；先天前提审计、经验来源追踪、观念构造图、联想错误审计、语言意义审计、知识边界图与探究改进闭环为本Skill操作化。
+- **历史语境边界**：原著使用的“idiots”等词汇属于17世纪历史语境，现代引用须注明其历史用语，避免将其转化为当代身份标签。Locke的经验论不等于否认一切先天认知结构，也不能直接替代现代发展心理学、遗传学或认知科学证据。
+- **文本核验限制**：已核对版本、Book/Chapter定位及两种中文译本底本差异；未逐页审计Nidditch校勘本与2017年译本全部正文。所有页码应按具体版本标注。
+- **书目核对来源**：Nidditch 1975校勘本；上海人民出版社2017年胡景钊译本记录；商务印书馆1959年关文运译本MARC记录；Cambridge University Press《剑桥洛克〈人类理解论〉指南》。
+- **审计日期**：2026-12-28
