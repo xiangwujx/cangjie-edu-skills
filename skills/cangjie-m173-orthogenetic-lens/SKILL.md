@@ -106,7 +106,7 @@ related_skills: [cangjie-m173-stage-mapping-audit, cangjie-m173-symbol-system-le
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m173-stage-mapping-audit`（破阶段 vs 立过程描述）
+- composes-with: `cangjie-m173-stage-mapping-audit`（破阶段 vs 立过程描述）
 - composes-with: `cangjie-m173-symbol-system-lens`（符号能力如何分化整合）
 - part-of: `cangjie-m173-five-question-domain-loop`（贯穿五问法的机制语言）
 
