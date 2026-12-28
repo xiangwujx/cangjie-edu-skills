@@ -4,6 +4,7 @@ source_book: Johannes Amos Comenius, Didactica Magna (1657)
 source_chapter: 26, De disciplina scholastica
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Comenius用磨坊和农田等类比说明纪律的必要性，同时强调学校
 
 ## 验收
 1657年第26章原文直接支持纪律必要性、反对喧闹和滥用体罚、强调警觉与注意；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 说明纪律的目的、对象和适用方式，不把纪律等同于惩罚。
+- [ ] 同时呈现原著反对叫喊/殴打的主张及其仍保留的历史性惩戒和宗教道德目标。
+- [ ] 不将本Skill解释为现代无惩罚教育或复制17世纪纪律制度。
