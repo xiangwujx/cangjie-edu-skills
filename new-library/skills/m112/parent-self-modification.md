@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_and_model_scope_with_edition_limits
 claim_status: original_book_claims_plus_later_gti_model_material_and_operational_extension
 tags: [gordon, parent-effectiveness-training, communication, family-education]
-related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-active-listening, cangjie-m112-no-lose-conflict-resolution]
+related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-active-listening, cangjie-m112-no-lose-conflict-resolution, cangjie-m120-parenting-concern-response-coordinator, cangjie-m128-ferrucci-parenting-coordinator, cangjie-m144-mother-child-attachment-and-moral-development]
 ---
 
 # 父母自我调整：通过改变自身行为预防冲突
