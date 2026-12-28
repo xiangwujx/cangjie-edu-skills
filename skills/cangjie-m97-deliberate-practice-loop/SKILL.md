@@ -3,7 +3,8 @@ name: cangjie-m97-deliberate-practice-loop
 description: |
   当你想把一项技能"系统地从好练到杰出"、需要一个可复用的完整精进流程、或要判断某领域能否执行严格刻意练习时使用。语言信号：「怎么系统变强」「有没有一套训练流程」「从新手到高手路线」「该不该找导师」「一万小时到底对不对」。适用于乐器、运动、写作、编程、专业技能与职场能力精进；不适用于无成熟标准的前沿创造领域，也不用于一次性知识记忆。英文触发：deliberate practice / deliberate practice loop / purposeful practice / 10000 hour rule / gold standard learning。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_chapter: 六「刻意练习九步闭环」；第4章「黄金标准」；第1章「有目的的练习」；4.2「刻意练习」「有目的的练习」「一万小时法则的错与对」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 六「刻意练习九步闭环」；第4章「黄金标准」；第1章「有目的的练习」；4.2「刻意练习」「有目的的练习」「一万小时法则的错与对」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [deliberate-practice, practice-loop, skill-mastery, feedback, goal-decomposition]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-stretch-zone-locator, cangjie-m97-three-f-self-training, cangjie-m97-mental-representation-engine]
 ---
