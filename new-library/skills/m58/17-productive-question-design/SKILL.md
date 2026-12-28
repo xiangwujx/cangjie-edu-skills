@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["3"]
 tags: [问题设计, 课堂提问, 认知挑战, 学习支架, 学习准备]
 claim_status: [原著明示, 文本概括, 操作化扩展]
+related_skills: [cangjie-m119-essential-question-design, cangjie-m139-recitation-as-inquiry, cangjie-m111-childlike-inquiry-posture]
 ---
 
 # R — Role
