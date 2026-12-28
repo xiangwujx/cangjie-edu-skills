@@ -4,6 +4,7 @@ description: |
   当教学或实验中的新因素引发矛盾、失衡或暂时倒退时，使用本Skill分析扰动是否能被学习者协调，以及补偿、顺应和新平衡是否真正发生。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Jean Piaget's original French preface, pp.5–11
+source_chapters: "Original French preface, pp.5–11 (front matter; not a numbered chapter)"
 source_coverage: original_french_preface_full_text
 status: accepted
 internal_review: passed
