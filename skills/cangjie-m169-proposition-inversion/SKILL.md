@@ -3,21 +3,21 @@ name: cangjie-m169-proposition-inversion
 description: |
   当你面对一个权威命题/通行说法，想做创造性翻转以打开新思路，或要辨析"继承还是造反、延伸还是反转"时使用。语言信号：「把说法反过来会怎样」「换个角度重述」「这是创新还是翻版」「创造性误读」。适用于理论创新、概念重构、创意发散、观点辨析、对读研究；不适用于需要忠实转述原文、或命题本身成立且无需质疑的场景。英文触发：proposition inversion / creative misreading / flip the proposition / reinterpret an authority.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：第1章思想转折、第4章“翻筋斗”概念表、第7章杜威对读。可核原始线索：陶行知1929年5月19日演讲《生活即教育》，刊于《乡教丛讯》第三卷第四期；具体引文须按原刊/全集页码核验。
+source_edition: Primary text: 1929-05-19演讲《生活即教育》，原载《乡教丛讯》第3卷第4期；后收入1932年《教学做合一讨论集》及《陶行知全集》（川版第2卷）。2021年长江文艺出版社《生活即教育》为选编本，不等于1929年演讲单行本。
+source_chapter: 1929年5月19日演讲《生活即教育》，《乡教丛讯》第3卷第4期；重点核对“翻半个筋斗”段落。
 tags: [inversion, creative-misreading, concept-reconstruction, theory-innovation, critical-analysis]
 related_skills: [cangjie-m169-good-life-standard, cangjie-m169-life-audit, cangjie-m169-society-as-school]
 ---
 
 # 翻筋斗：命题翻转的创造性误读
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「把杜威的命题『教育即生活』翻转为『生活即教育』——先生是杜威的学生，命题是学生的造反。」【转述·推断】
->
-> 「陶行知自述把杜威的命题『翻了半个筋斗』。」【原文·自述，通行注明】
+> “现在，我把它翻了半个筋斗，改为‘生活即教育’。”
 
-— 据解析文本「第1章 思想转折」与「第4章 概念表·翻筋斗」，锚点：思想转折、翻筋斗、核心立论⑧、具名对手①
+【原著演讲自述】
+
+— 陶行知，1929年5月19日在晓庄学校寅会发表演讲《生活即教育》，原载1929年《乡教丛讯》第3卷第4期，后收入《教学做合一讨论集》及《陶行知全集》（川版第2卷）。将这次具体思想转换抽象成通用“命题翻转法”，属于蒸馏者的方法迁移，不是陶行知命名的通用技术。
 
 ---
 
