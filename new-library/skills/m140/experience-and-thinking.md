@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-experience-and-thinking
 description: Turn doing and undergoing consequences into reflective understanding of relations and future possibilities.
 source_chapters:
   - "Chapter XI, Experience and Thinking, pp. 163–178"
-
+---
 # 经验与反省思维
 ## R — Role
 把行动及其后果组织为能够揭示关系、形成意义并指导后续行动的经验。
