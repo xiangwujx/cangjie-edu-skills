@@ -3,7 +3,7 @@ name: cangjie-m181-fear-inventory-audit
 description: |
   当你发现自己在教养中反复催促、过度保护、不敢放权，或嘴上说"为你好"却心里发紧，想把模糊焦虑拆成可处理的条目时使用。语言信号：「我怕他输在起跑线」「我怕他受委屈」「我就是不放心」「我是不是太焦虑了」。适用于父母自我觉察、管教前的情绪清理、把焦虑转为可执行界限；不适用于真实危险需要立即防护的场合或创伤性恐惧的自助处理。英文触发：parental fear inventory / name the fear / anxiety audit / fact versus trauma.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_edition: First edition: *The Challenge of Parenthood*, Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised edition: Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836; Google Books records Duell, Sloan and Pearce for another 1958 issue. This M181 work is distinct from M180 *Children: The Challenge* (1964, by Dreikurs with Vicki Soltz); similar titles must not be merged. Chinese editions include: 花莹莹译, 生活·读书·新知三联书店/生活书店, 2017, ISBN 9787807681922, 464 pp.; 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428/440 pp. (catalog variants); 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp.; 马玉强译, 中国妇女出版社, 2023, ISBN 9787512722088, 350 pp. The direct English base of the Chinese editions is not independently confirmed.
 source_chapter: Part I “The Situation of the Parents”及Part III “The Efficient Methods”。恐惧清单为本Skill构造工具；原著并未建立具有信效度数据的父母恐惧量表。
 tags: [fear, anxiety, self-awareness, inventory, parenting]
 related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-projection-detector, cangjie-m180-mistaken-goals-translator]
@@ -15,7 +15,7 @@ related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control
 
 > 「父母的恐惧与期待可能影响其教养方式，并通过亲子互动影响儿童行为。」【转述】“每一条恐惧都转化为一种错误目的”是解析者强化表达，不是已核实的原著逐字引文。
 
-— 据解析文本「4.2 父母恐惧清单」与「2.2 理论革新」【原文】，锚点：2.3认知贡献、6第二步·恐惧盘点、7.2核心短句、9.1恐惧清单审计
+— 据解析文本「4.2 父母恐惧清单」与「2.2 理论革新」【转述·概括；未逐字核验】，锚点：2.3认知贡献、6第二步·恐惧盘点、7.2核心短句、9.1恐惧清单审计
 
 ---
 
