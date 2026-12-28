@@ -53,29 +53,28 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconc
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 要完整设计一项思维教育课程或教师研修项目。
+2. 想从结构诊断、观念澄清走到目标、探究、判断和复盘。
+3. 需要把三维思维理论转化为课程设计。
+4. 想用一套可调整的流程检查课程是否缺少关键环节。
+5. 需要把理论、教学活动和学习证据连起来。
 
-1. 要完整设计一节三维思维课/一次思维教育项目，需要从头到尾的流程。
-2. 想确保设计"先诊断再建构"，不跳过体检就开张。
-3. 做研学/班会的三维任务设计，要批判、创造、关怀都在场。
-4. 教师研修想有一套对号入座的自查与设计闭环。
-5. 想让讨论有始有终，还能以好奇心守护收尾。
+### 语言信号
+- 「三维思维怎么落地」
+- 「从诊断到课程设计」
+- 「思维教育完整流程」
+- 「怎样把判断和复盘纳入课程」
+- 英文：thinking education design loop / integrated thinking curriculum
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与seven-failures-diagnosis：七项诊断是专项工具，本Skill统筹完整设计。
+- 与judgment-tentative：暂定判断是流程中的一个环节，本Skill安排整体流程。
+- 不要求每节课三维等权或机械完成九步。
 
-- 「三维思维怎么落地 / 完整设计」
-- 「先诊断再建构 / 从自查到收尾」
-- 「批判创造关怀都在场」
-- 英文：three-dimension thinking nine steps / thinking education design loop
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m176-seven-failures-diagnosis` 的区别：七因诊断只是本闭环的第一步专项工具，本 skill 是统摄九环的完整流程。
-- 与 `cangjie-m176-judgment-tentative` 的区别：判断力是本闭环第七步的技艺，本 skill 把它排入整体序列。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
