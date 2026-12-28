@@ -3,7 +3,7 @@ name: cangjie-m67-theory-theory-lens
 description: |
   当你需要判断学习者关于某一领域的知识是否已形成“不可观察实体—因果原则—解释与预测”构成的理论结构时使用。重点是检验理论是否存在及其解释/预测能力；若要追踪儿童如何提出、测试并修订朴素理论，使用 M152。英文触发：Wellman theory-theory / theory structure test / entities principles explanation prediction.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 2.1「哲学级定调」；2.2核心立论第1条；3.1常识心理学理论模型；6.1核心论点第1条；5.1理论论框架
+source_chapter: 2.1「哲学级定调」；2.2核心立论第1条；3.1常识心理学理论模型；6.1核心论点第1条；5.1理论论框架（解析文件内部锚点，非原著正式章节）
 tags: [theory-theory, naive-psychology, conceptual-understanding, explanation, transfer]
 related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, cangjie-m67-concept-vs-performance, cangjie-m152-theory-theory-lens]
 ---
