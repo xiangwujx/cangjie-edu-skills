@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 10 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "This is a research-planning operationalization based on the chapter's research-conclusions scope, not a reproduction of the committee's complete recommendations."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-learning-research-agenda-design
 description: Turn unresolved learning questions into a feasible, evidence-producing research agenda.
 source_chapters:
   - "Chapter 10, Conclusions and Recommendations for Research, pp. 219–240"
-
+---
 # 学习研究议程设计
 ## R — Role
 将教育实践中的关键未知转化为可研究、可积累证据的问题。
