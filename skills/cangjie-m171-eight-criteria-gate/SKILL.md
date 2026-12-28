@@ -1,7 +1,7 @@
 ---
 name: cangjie-m171-eight-criteria-gate
 description: |
-  当你要宣称一个新范畴、新能力、新物种"真的成立"，或评审一个待准入的候选（新智能/新指标/新资质）时使用。语言信号：「这算不算一种独立能力」「凭什么把它列进去」「怎么验证它不是凑数的」。适用于学术分类、能力模型立项、人才标准制定、评审新提案；不适用于已成立范畴的日常应用，也不用于只需单一测试即可判定的场合。英文触发：admission criteria / eight criteria / validate a new construct / independent evidence / gate review.
+  当你需要评估一个新能力或新构念是否值得作为独立类别研究时使用。语言信号：「凭什么列为一种独立能力」「有哪些支持和反对证据」「证据是否来自不同来源」。适用于学术分类、能力模型审查与新构念评估；八项迹象用于证据整理，不构成固定权重、通过数量或多数票门槛。英文触发：eight signs of an intelligence / validate a construct / independent evidence.
 source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
 source_edition: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983, 440 pp., ISBN 9780465025084; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107 (catalogued as 440 or 496 pp.); 20th-anniversary ed., Basic Books, 2004, 440 pp. The 2013 Chinese translation 《智能的结构》 (沈致隆译, 浙江人民出版社, ISBN 9787213056154) is based on the 20th-anniversary text and includes the 20th-anniversary introduction plus the 1993 introduction as an appendix; page counts vary by catalogue (470/492). The 2011 third English edition is a separate 30th-anniversary edition, 528 pp., ISBN 9780465024339. Cross-book sources: *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111; *The Unschooled Mind*, Basic Books, 1991, ISBN 9780465088959; *Multiple Intelligences: The Theory in Practice. A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222 (Gardner and Project Zero colleagues).
 source_chapter: *Frames of Mind* (1983), Chapter 4, pp.65—71，八项“signs”；*Intelligence Reframed* (1999), Chapter 4, pp.47—66，对新增候选智能的讨论。
