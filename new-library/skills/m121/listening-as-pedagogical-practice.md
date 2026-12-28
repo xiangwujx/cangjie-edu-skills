@@ -6,6 +6,7 @@ source_book: Carolyn Edwards, Lella Gandini, George Forman (eds.), The Hundred L
 source_chapter: Third edition, essays on listening, relationships and pedagogical practice
 source_pages: "Exact chapter/page mapping pending full text"
 source_coverage: 2012_english_edition_bibliographic_records_publisher_preview_and_table_of_contents
+related_skills: [cangjie-m112-active-listening, sato-exploratory-dialogue, sato2000-triple-dialogue-design, cangjie-m114-clarifying-response-dialogue]
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: edition_identity_and_theme_boundary_only
