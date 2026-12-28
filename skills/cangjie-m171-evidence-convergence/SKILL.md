@@ -62,7 +62,7 @@ Gardner在《Frames of Mind》第4章及《Intelligence Reframed》中，结合�
 ### 语言信号（出现这些就应激活）
 
 - 「怎么证明这两件事是分开的 / 它们到底是不是一回事」
-- 「只有问卷证据够不够 / 有没有更强的证据」
+- 「只有单一来源够不够 / 不同证据是否真正独立」
 - 「选择性损伤 / 自然实验 / 极端个案」
 - 英文：double dissociation / convergent evidence / multiple independent sources / selective impairment
 
