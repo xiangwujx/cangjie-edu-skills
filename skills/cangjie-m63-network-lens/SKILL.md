@@ -3,7 +3,8 @@ name: cangjie-m63-network-lens
 description: |
   当你在信息过载、知识快速过期的领域学习，纠结"这个知识该记进脑子还是连到外部"时使用。语言信号：「我该记下来还是收藏链接」「学了很多却用不上」「怎么知道该问谁」。适用于个人知识管理、成人学习、课程设计、专家地图建设；不适用于必须靠肌肉记忆与刻意练习的技能（游泳、发音、外科缝合）。英文触发：connectivism / network lens / know-where / node and connection / learn versus link.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节一「五个可迁移的模型·模型一网络」；第二节一「核心立论六句」；第三节二「四问·问句一」；第六节一「十二个关键概念」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 5 “Networks, Small Worlds, Weak Ties”及Section 6 “Connectivism”。网络地图和连接识别流程是本库对节点、连接及网络结构概念的操作化。
 tags: [connectivism, network, node, knowledge-management, transfer]
 related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-pipeline-audit, cangjie-m63-weak-tie-bridge, cangjie-m63-connectivism-boundary-guard]
 ---
