@@ -7,7 +7,7 @@ source_coverage: partial_2022_abstracts_plus_2000_article
 claim_status: [original_explicit, operationalization]
 method_provenance: theory_operationalization
 reviewed_on: 2026-12-27
-related_skills: [cangjie-m80-language-mediation, cangjie-m139-language-as-sign-system, cangjie-m132-social-cognition-theory-of-mind, cangjie-m70-building-blocks-lens]
+related_skills: [vygotsky-thought-word-process-analysis, cangjie-m139-language-as-sign-system, cangjie-m132-social-cognition-theory-of-mind, cangjie-m70-building-blocks-lens]
 ---
 # R — Role
 
