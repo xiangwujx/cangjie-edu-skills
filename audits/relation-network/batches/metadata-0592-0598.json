@@ -1,0 +1,92 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 592,
+    "end": 598,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m141-two-standard-filter",
+      "related_skills": [
+        "cangjie-m141-experience-knowledge-loop",
+        "cangjie-m141-collateral-learning-audit",
+        "cangjie-m141-growth-audit",
+        "cangjie-m141-either-or-diagnosis"
+      ],
+      "blob_sha": "d6cba7d714f35931a744efa81582f4c57f6945f0"
+    },
+    {
+      "id": "cangjie-m142-curriculum-social-index",
+      "related_skills": [
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m142-two-ideas-distinction",
+        "cangjie-m142-school-community",
+        "cangjie-m142-habit-interest-reason"
+      ],
+      "blob_sha": "bc721173ad5f5985166f4d4311cf9dd9c88b8852"
+    },
+    {
+      "id": "cangjie-m142-habit-interest-reason",
+      "related_skills": [
+        "cangjie-m142-school-community",
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m142-curriculum-social-index",
+        "cangjie-m142-two-ideas-distinction"
+      ],
+      "blob_sha": "9404909d288947714f261c19bdbae4a51576e7d4"
+    },
+    {
+      "id": "cangjie-m142-indirect-morality-guard",
+      "related_skills": [
+        "cangjie-m142-school-community",
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m142-two-ideas-distinction",
+        "cangjie-m142-two-ethics-paradox"
+      ],
+      "blob_sha": "f3e3e0e5e52638155b537bea418d3278a92b72ad"
+    },
+    {
+      "id": "cangjie-m142-method-as-ethics",
+      "related_skills": [
+        "cangjie-m142-school-community",
+        "cangjie-m142-two-ethics-paradox",
+        "cangjie-m142-two-ideas-distinction",
+        "cangjie-m142-curriculum-social-index",
+        "cangjie-m79-care-education-four",
+        "cangjie-m140-embryonic-society-design",
+        "cangjie-m114-clarifying-questions"
+      ],
+      "blob_sha": "596a294c70b1c554415f70b23eaea108e3c3c781"
+    },
+    {
+      "id": "cangjie-m142-school-community",
+      "related_skills": [
+        "cangjie-m142-two-ideas-distinction",
+        "cangjie-m142-two-ethics-paradox",
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m142-habit-interest-reason"
+      ],
+      "blob_sha": "33f52b3fbf8bfea1c66bc4992e73094266e84b82"
+    },
+    {
+      "id": "cangjie-m142-two-ethics-paradox",
+      "related_skills": [
+        "cangjie-m142-two-ideas-distinction",
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m142-school-community",
+        "cangjie-m142-indirect-morality-guard"
+      ],
+      "blob_sha": "655b4380b07eb15248c34715748ebdde47408f5b"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
