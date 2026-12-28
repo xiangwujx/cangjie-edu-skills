@@ -3,7 +3,8 @@ name: cangjie-m89-good-enough-care
 description: |
   当你因"必须把孩子/学生/团队照顾到完美"而焦虑自责，或纠结"这次没做到位是不是害了他"时使用。语言信号：「我是不是做得不够好」「能不能一点错都不犯」「一出错就全盘否定自己」「要不要再补一点 / 再盯紧点」。适用于育儿焦虑、教师与管理者对"完美照顾"的执念、自我审查过重的照护者；不适用于真正的忽视、长期缺位或把"够好"当撒手不管的推卸。英文触发：good-enough mother / good-enough care / perfect parenting / graduated failure / self-blame.
 source_book: 《育儿劝告：孩子、家庭与大千世界》 唐纳德·温尼科特（D. W. Winnicott）
-source_chapter: 第一部「孩子与妈妈」；第二节「总纲与学术坐标」五句枢轴；第三节「认知迁移建构」模型一：足够好；附录B「什么叫足够好」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部次和篇章线索按现有材料保留，解析文件的节次、模型、表格及附录编号尚未与原著目录逐项核对。
+source_chapter: 第一部「孩子与妈妈」；第二节「总纲与学术坐标」五句枢轴；第三节「认知迁移建构」模型一：足够好；附录B「什么叫足够好」（其中第二/三/四节、模型、表格、附录等为解析文件内部锚点；明确列出的原著部次与篇章线索另行保留）
 tags: [good-enough, adaptation, graduated-failure, containment, caregiving]
 related_skills: [cangjie-m89-holding-before-explanation, cangjie-m89-true-false-self-detect, cangjie-m89-reverse-the-rule, cangjie-m89-alone-in-presence]
 ---
