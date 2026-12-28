@@ -1,15 +1,17 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (1693)
 source_edition: "1693 first edition, scan-backed transcription; Part V reviewed."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's support for corporal punishment in cases of obstinacy is rejected; this Skill does not reproduce punitive prescriptions."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-rule-and-consequence-design
 description: Design a small number of clear, consistent rules with understandable consequences and without humiliation or violence.
 source_chapters:
   - "Part V"
-
+---
 # 规则与后果设计
 ## R — Role
 帮助教育者建立清晰、一致、可理解的规则，使学习者理解行为与后果之间的关系。
