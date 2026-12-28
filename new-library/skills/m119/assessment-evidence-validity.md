@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_text_claim_check_and_internal_logic
 claim_status: author_framework_plus_analyst_operationalization
 tags: [wiggins, mctighe, understanding-by-design, backward-design, curriculum-design]
-related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-essential-question-design]
+related_skills: [cangjie-m119-backward-design-three-stages, cangjie-m119-big-idea-content-prioritization, cangjie-m119-essential-question-design, cangjie-m109-learning-evaluation-validity, cangjie-m117-objective-assessment-alignment-audit]
 ---
 
 # 评价证据效度审查：检查有效性、可靠性与充分性
