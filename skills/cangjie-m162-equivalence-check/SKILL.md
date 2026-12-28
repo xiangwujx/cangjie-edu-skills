@@ -4,7 +4,7 @@ description: |
   当你要比较两组的表现、声称"A场景的成绩说明B场景的能力"、或要把跨情境数据当作同一能力的证据时使用。语言信号：「这两个题目是一样的吧」「成绩差说明他不行」「同一道题换个说法就不会」「凭这个能对比吗」。适用于测评研究、跨文化比较、A/B测试、培训前后测、数据审计；不适用于已证明等价或本就不打算比较的场景。英文触发：task equivalence / comparability / measurement validity / cross-cultural comparison / same task fallacy.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第2章（pp.23–44；https://doi.org/10.1017/CBO9780511609268.003）对实验室任务与迁移实验的批判；第3章（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）对学校数学与日常数学不连续性的讨论；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）与第6章（pp.124–144；https://doi.org/10.1017/CBO9780511609268.007）关于超市活动、任务与工具的分析。等价性检查表为本Skill的方法论补充。
+source_chapter: 第2章（pp.23–44；https://doi.org/10.1017/CBO9780511609268.003）对实验室任务与迁移实验的批判；第3章（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）关于Adult Math Project先观察超市购物、再构造实验任务并追踪同一参与者跨情境活动的研究设计；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）与第6章（pp.124–144；https://doi.org/10.1017/CBO9780511609268.007）关于超市活动、任务与工具的分析。等价性检查表为本Skill的方法论补充。
 tags: [equivalence, measurement, validity, comparison, audit]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, cangjie-m162-dual-scenario-training, cangjie-m162-problem-deconstruction]
 ---
@@ -25,7 +25,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 
 等价性检查是本Skill构造的测量纪律：比较两个情境的表现前，先分析两项任务在目标、工具、时间压力、社会互动和成功标准上是否可比。第三章说明Adult Math Project收集了同一批参与者在不同情境中的数据，并先观察超市购物、再据此构造实验任务；因此不是简单的跨样本比较。但同一参与者不等于同一任务，任务的构造与活动组织仍需单独审查。不能将此方法论工具写成Lave本人提出的步骤，也不能在没有明确文献依据时将批评归给Cole与Scribner。
 
-它对抗的是measurement里最隐蔽的偷换：把"看起来都在算数"当作"是同一道题"，于是把场景差异误读成能力差异。试卷上的失败可能只是在测学校实践中的认知，而非能力的缺失。等价性检查要求把"困难结构"拆开比对——目标、可用工具、时间压力、社会互动、成功标准——而非只看表面题型。
+它对抗的是measurement里最隐蔽的偷换：把"看起来都在算数"当作"是同一道题"，于是把场景差异误读成能力差异。学校试卷只是本Skill用于说明测量边界的通用例子，并非Adult Math Project所采用实验任务的同义词。等价性检查要求把"困难结构"拆开比对——目标、可用工具、时间压力、社会互动、成功标准——而非只看表面题型。
 
 本Skill把等价性检查用于审计跨情境比较；这是对研究设计的补充性方法论要求，不声称Lave本人以此作为自我批判步骤——它不只用于攻击别人，也用于审计自己引用的每一个跨情境结论。可迁移到测评、A/B测试、跨文化研究与任何数据对比。
 
@@ -36,7 +36,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 > **案例归属规则：**Lave在原著中分析的超市购物、体重管理、裁缝学徒等研究材料，后续Nunes等人的补充研究，以及本Skill构造的培训/测量迁移示例必须分别标明。不能把后续研究结果倒置为Lave 1988年的原著发现。
 
 ### 案例 1：超市活动与实验任务的可比性审查（第3章 Adult Math Project）
-- **问题**：超市计算与试卷题目被当作"同一数学问题"，这个前提成立吗？
+- **问题**：超市购物活动与研究者据此构造的实验任务，被视为"同一数学问题"时，是否充分考虑了任务改写和情境变化？
 - **方法论的使用**：先记录研究设计的真实结构：研究者观察购物活动后构造实验任务，并对同一批参与者进行跨情境观察；再比较两种任务的目标、工具、时间压力、互动与成功标准。“同一任务可能是测量者建构”是本Skill提出的审计警示，不将其归给Cole与Scribner或声称他们直接批评本书。
 - **结论**：全书最脆弱一环是 F2 的任务等价性，等价性不能想当然。
 - **结果**：形成跨情境比较的任务可比性检查表；这是本Skill的审计工具，不是原著的自我清算案例。
