@@ -1,11 +1,12 @@
 ---
 name: cangjie-m180-encouragement-refill
 description: |
-  当孩子（或成人）表现出气馁、放弃、行为不良，你想真正给对方力量而不是空洞表扬时使用。语言信号：「他没信心了」「我不行」「夸了也没用」「怎么给他底气」。适用于亲子教育、团队士气、纠正性反馈、自我激励；不适用于只需指出客观错误的纯技术反馈，也不等于无差别表扬。英文触发：encouragement vs praise / discouraged child / build self-esteem / need like plants need water.
+  当儿童明显气馁、失去归属感或不敢继续尝试，你需要依据德雷克斯的鼓励观恢复其勇气与参与意愿时使用。重点是回应气馁和归属需要，不是逐句审查赞扬语言；若用户需要把“赞扬”改写为具体过程反馈，优先使用 M129《正面管教》的鼓励语言审计。英文触发：Dreikurs encouragement / discouraged child / restore courage and belonging.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第3章“鼓励”及第4章“四个错误目标”。鼓励补水流程为本Skill整理；不把所有问题行为都归因于气馁。
 tags: [encouragement, discouragement, self-esteem, feedback, adler]
+related_skills: [cangjie-m129-encouragement-not-praise]
 ---
 
 # 鼓励补水：行为不良的孩子，是气馁的孩子
@@ -50,24 +51,22 @@ Dreikurs强调鼓励对儿童归属感与勇气的重要作用，并将许多不
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 孩子/下属表现出"我不行"、放弃、摆烂。
-2. 行为问题反复纠正无效，怀疑根源是气馁。
-3. 你习惯表扬"你真棒"，却发现没用。
-4. 团队士气低落，想重建成员的价值感。
-5. 想给自己补底气，而非空洞打鸡血。
+1. 孩子明显气馁、退缩或放弃尝试，你想恢复其勇气和归属感。
+2. 反复批评没有改善行为，怀疑儿童已经失去信心。
+3. 你想理解德雷克斯所说的鼓励为何不同于空洞表扬，并把支持落到具体行动。
+4. 你需要判断鼓励是否真正回应儿童需要，还是在安抚成人自己的焦虑。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他没信心了 / 我不行 / 放弃了」
-- 「夸了也没用 / 怎么给他底气」
-- 「气馁 / 自尊 / 成就感 / 鼓励不是表扬」
-- 英文：encouragement vs praise / discouraged child / build self-esteem / need like plants need water
+- 「他没信心了 / 他不敢再试 / 我不行」
+- 「怎样帮他恢复勇气 / 他是不是气馁了」
+- 「德雷克斯的鼓励观 / 归属感和勇气」
+- 英文：Dreikurs encouragement / discouraged child / restore courage and belonging
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m180-mistaken-goals-translator` 的区别：翻译器诊断目的，鼓励是其中"求关注/自暴自弃"等目的的通用补水泵。
-
----
+- 与M129鼓励语言审计不同：本Skill处理气馁、勇气与归属感；M129检查反馈语言是否从评价人/结果转向具体努力、策略和进步。
+- 与 cangjie-m180-mistaken-goals-translator 的区别：翻译器形成行为目的假设；鼓励补水是在确认气馁或归属需要后提供支持。
 
 ## E — 可执行步骤 (Execution)
 
