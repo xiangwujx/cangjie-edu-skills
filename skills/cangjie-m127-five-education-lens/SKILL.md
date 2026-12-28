@@ -3,6 +3,7 @@ name: cangjie-m127-five-education-lens
 description: |
   当你设计一个教育活动、课程或产品，想检查它是否只触动单一维度、能否让人整体成长时使用。语言信号：「只教书不育人」「活动太单薄」「有没有更全面」「德智体美劳」。适用于课程与活动设计、研学营策划、产品体验审计、自我成长盘点；不适用于单科系统训练或专项技能打磨，也不把融合误解为取消分科。英文触发：whole child / five educations integration / one activity many dimensions / holistic check.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 1.2「核心立论·五育融合论」；4.2「五育融合（Integration of Five Educations）」；6「心灵教育九步闭环·第九步五育核对」；9.1「五育核对表」
 tags: [whole-child, integration, holistic, audit, design]
 related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, cangjie-m127-study-the-child]
