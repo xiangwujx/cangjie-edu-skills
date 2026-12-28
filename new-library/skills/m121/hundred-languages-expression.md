@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_theme_boundary_only
 claim_status: edited_volume_themes_plus_analyst_operationalization
 tags: [reggio-emilia, hundred-languages, multimodal-expression]
-related_skills: [cangjie-m121-image-of-child-agency, cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-environment-as-third-teacher, cangjie-m139-language-as-sign-system, cangjie-m127-reading-as-creative-experience]
+related_skills: [cangjie-m121-image-of-child-agency, cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-environment-as-third-teacher, cangjie-m139-language-as-sign-system, cangjie-m127-reading-as-creative-experience, vygotsky-aesthetic-experience-education, cangjie-m124-aesthetic-dual-role-guard]
 ---
 
 # 一百种语言：支持儿童以多种符号方式表达和思考
