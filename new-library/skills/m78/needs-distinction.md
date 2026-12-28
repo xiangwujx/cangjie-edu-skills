@@ -1,6 +1,7 @@
 ---
 name: noddings-expressed-inferred-needs
 source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
+source_chapters: "Chapter 3 — Needs (TOC-level anchor; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
