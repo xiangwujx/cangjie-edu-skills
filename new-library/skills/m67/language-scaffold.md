@@ -7,6 +7,7 @@ source_coverage: partial_2014_metadata_and_secondary_research
 method_provenance: evidence_informed_practice_extension
 candidate_chapters: ["12 Searching, Learning, and Listening: Exploration, Pedagogy, and Testimony"]
 reviewed_on: 2026-12-27
+related_skills: [cangjie-m132-language-development, cangjie-m132-social-cognition-theory-of-mind, cangjie-m121-hundred-languages-expression]
 ---
 # R — Role
 
