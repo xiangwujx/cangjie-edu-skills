@@ -2,7 +2,8 @@
 name: cangjie-m164-natural-consequence
 description: |
   当孩子/学生犯错，你想决定"要不要惩罚、罚多重"、想用自然后果替代任意惩罚时使用。语言信号：「孩子犯错怎么办」「该不该罚」「自然后果管教」「惩罚有没有用」。适用于家庭管教、班级管理、行为矫正；不适用于错误后果过重或涉及安全、需成人立即干预的场合。英文触发：natural consequences / logical consequences / minimal punishment / non-punitive discipline.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第三篇《德育》；第2节 核心立论⑦（自然后果）；第3节 F5后果框架；第6节 核心论点4；第8节 模型4、实操方法论②
 tags: [discipline, natural-consequence, punishment, child-rearing, minimal-intervention]
 related_skills: [cangjie-m164-interest-principle, cangjie-m164-candid-education, cangjie-m164-activity-hierarchy]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-candid-education,
 
 # 自然后果：让行为结果施教，任意惩罚最小化
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「自然后果：让行为的结果施教，成人的任意惩罚最小化。」【转述·推断】这是德育的最小干预原则——能自然则不任意。
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-candid-education,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：任意惩罚的批评（第三篇《德育》/ 第4节）
 - **问题**：成人惩罚为何常失效甚至有害？
@@ -94,12 +99,12 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-candid-education,
 - 后果分配不公、对处境不利者更残酷。
 - 需立即制止的行为（伤害他人、破坏）。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 任意惩罚——与错误无关、失之比例、依赖权威。
 - 让自然后果在不公条件下发生——对贫困儿童更残酷。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 自然后果说的环境公平假设：自然的"惩罚"对贫困儿童更严酷。
 - 安全边界未被充分讨论——某些错误不可待自然后果。
@@ -119,6 +124,8 @@ related_skills: [cangjie-m164-interest-principle, cangjie-m164-candid-education,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三篇《德育》、第2节立论⑦、第3节F5、第6节论点4、第8节模型4与实操多处佐证）／V2 ✓（可外推到班级管理、行为矫正、正面管教等书中未明说场景）／V3 ✓（"让结果施教而非任意惩罚""自然后果也可能不公"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
