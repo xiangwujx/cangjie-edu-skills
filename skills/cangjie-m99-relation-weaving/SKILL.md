@@ -3,8 +3,8 @@ name: cangjie-m99-relation-weaving
 description: |
   当你的课程/内容是"学科孤岛"、学到的东西跟生活和其它学科不发生关系，想做学科间、经验间、文化间的编织时使用。语言信号：「学的知识用不上」「各门课互相不搭」「怎么联系学生生活」「课程太孤立」「跨学科怎么设计」。适用于跨学科课程设计、项目式学习、生活化教学、内容串联；不适用于需要严格分科边界的认证考试备考。英文触发：relations / interdisciplinary weaving / connect to experience / cultural context / break subject silos / curriculum connectedness.
 source_book: 《后现代课程观》 小威廉姆·E·多尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节分类、F编号、模型、表格、步骤、论点和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 4R章「F6 关联性：教育内部的学科关联；与文化的/宇宙的关联；反对课程孤岛」；第4节核心概念「关联性」行；第5节第四步「关联性编织」；第1节案例（文本与文化语境编织）（解析文件内部锚点，非原著正式章节）
+source_edition: William E. Doll Jr., *A Post-Modern Perspective on Curriculum*, Teachers College Press, New York, 1993 first edition, 215 pages, ISBN 0-8077-3225-7 (hardcover) / 0-8077-3226-5 (paperback). Source coverage limit: official bibliographic record, seven-chapter contents and secondary reviews/excerpts were checked; no continuous 1993 book text was read. The four Rs are a set of curriculum criteria/principles, not a four-step instructional procedure. Later Doll works (2002 and 2012) are separate texts and cannot be silently substituted.
+source_chapter:原著正式章节锚点：Chapter 7 “Constructing a Curriculum Matrix”，relations作为四R之一。关系既涉及课程内容/经验之间的联结，也涉及教育关系和知识关系；旧解析文件F6、模型及四问为内部锚点，不是作者固定的“关系编织程序”。
 tags: [relations, interdisciplinary, cultural-context, connectedness, curriculum, transfer]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-recursion-design, cangjie-m99-track-to-conversation, cangjie-m99-rigor-anchor]
 ---
