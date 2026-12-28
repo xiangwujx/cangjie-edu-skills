@@ -1,11 +1,12 @@
 ---
 name: cangjie-m121-listening-four-moves
 description: |
-  当你需要真正听懂一个人（尤其是不善言辞的孩子、沉默的员工、抗拒的用户），而不是只听见他说的字面意思时使用。语言信号：「他不说我怎么知道」「我听不懂他在表达什么」「先听完再判断」「别急着纠正」。适用于亲子沟通、访谈与咨询、教研观察、用户研究；不适用于高利害需限时收口的谈判或危机处置。英文触发：listening pedagogy / suspend judgment / decode multiple modes / listen to the hundred languages.
+  当你在瑞吉欧教育情境中需要倾听儿童的“一百种语言”，从言语、动作、绘画、建构、游戏和情绪表达中理解儿童正在形成的意义，并通过记录与回应推进探究时使用。重点是儿童多模态表达、教师悬置预设和文档记录，不是面向所有成人对话的通用倾听技巧。英文触发：Reggio Emilia hundred languages / listening pedagogy / multimodal expression / pedagogical documentation.
+
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
 source_chapter: 第13章「倾听教学法」；第12章「教学档案记录」；第五节「五步可复用流程：倾听—回应闭环」；第八节「倾听即方法」
 tags: [listening, observation, decoding, response, dialogue, pedagogy]
-related_skills: [cangjie-m121-child-image-first, cangjie-m121-documentation-trace, cangjie-m121-emergent-project, cangjie-m121-hundred-languages-lens]
+related_skills: [cangjie-m121-child-image-first, cangjie-m121-documentation-trace, cangjie-m121-emergent-project, cangjie-m121-hundred-languages-lens, cangjie-m72-listening-base, cangjie-m159-nine-step-listening-loop]
 ---
 
 # 倾听四工序：不是态度，是核心工序
@@ -44,29 +45,26 @@ related_skills: [cangjie-m121-child-image-first, cangjie-m121-documentation-trac
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 孩子/员工/用户沉默或抗拒，你不确定他到底在表达什么。
-2. 你发现自己在对方说完第一句时就已经准备好反驳。
-3. 做访谈、用户研究、教研观察，需要拿到可复述的原话而非概括。
-4. 想纠正一个错误观念，却担心一纠正就关闭对话。
-5. 复盘一次沟通失败，想知道自己哪一步跳过了。
+1. 儿童没有用完整语言表达，但通过动作、绘画、建构、游戏或情绪呈现想法。
+2. 教师发现自己只记录儿童说了什么，忽略了其他表达方式。
+3. 你需要悬置既定教案，观察儿童正在形成的问题和意义。
+4. 你要把原话、作品、动作记录和教师解释分开，避免把成人推测当作儿童意图。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他不说我怎么知道 / 我听不懂他在表达什么」
-- 「先听完再判断 / 别急着纠正」
-- 「他说不清楚，但其实有意思 / 我总是抢话」
-- 英文：listening pedagogy / suspend judgment / decode modes / parent-child listening
+- 「孩子还有哪些语言在表达」
+- 「怎样倾听绘画、建构和游戏」
+- 「如何记录儿童的多模态表达」
+- 英文：Reggio Emilia hundred languages / listening pedagogy / multimodal expression / pedagogical documentation
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m121-documentation-trace` 的区别：倾听负责"接收到"，档案记录负责"留下来并可回访"；留证是两者的接口。
-- 与 `cangjie-m121-emergent-project` 的区别：倾听是工序，方案活动是把听到的东西组织成探究的课程框架。
-
----
+- 与M72倾听本位不同：本Skill关注儿童多模态表达和文档化；M72关注教师与学生相互倾听的课堂文化。
+- 与M159倾听闭环不同：本Skill从瑞吉欧儿童表达和探究生成出发；M159依据皮亚杰儿童语言发展理论，分析言语功能、观点采择与思维发展。
 
 ## E — 可执行步骤 (Execution)
 
