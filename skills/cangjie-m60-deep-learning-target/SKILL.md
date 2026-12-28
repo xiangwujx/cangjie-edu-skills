@@ -3,7 +3,8 @@ name: cangjie-m60-deep-learning-target
 description: |
   当你写教学目标、评价方案或培训目标，想把目标从"记住"升级为"会用、能迁移、愿参与"时使用。语言信号：「教学目标怎么写」「怎么衡量真正理解」「目标只是记住」「从记忆到迁移」。适用于写目标、设计评价、课程大纲、培训目标；不适用于只需事实记忆的短期小测，也不适用于目标已包含迁移与参与的成熟方案。英文触发：deep learning / deeper understanding / learning objectives / transfer and participation / assessment design.
 source_book: 《剑桥学习科学手册》 R. 基思·索耶
-source_chapter: 第二节核心立论其三（深度学习目标论）；第13章「评估深层理解」；第五节五步流程②立深度学习目标；第四节核心概念表「深度学习」；第十二节终极总括
+source_edition: R. Keith Sawyer (ed.), *The Cambridge Handbook of the Learning Sciences*, Second Edition, Cambridge University Press, 2014, DOI 10.1017/CBO9781139519526. Source coverage limit: continuous original text directly read is Sawyer's preface, printed pp. xix–xxiii; Chapters 1–36 were not read. Official copyright page and table of contents were checked; chapter mappings below are candidates from the official contents, not claims of chapter-text verification.
+source_chapter: 候选原著章节映射（仅据2014年第二版官方目录，章节正文未读取）：第12章 “A Learning Sciences Perspective on the Design and Use of Assessment in Education” 是评价设计章节；第13章是 “Educational Data Mining and Learning Analytics”，不是“评估深层理解”。原字段中的第二节、第五节、第四节、第十二节等均为解析文件内部锚点。
 tags: [deep-learning, learning-objectives, transfer, assessment, understanding]
 related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-preconception-diagnosis, cangjie-m60-evidence-weighting, cangjie-m60-context-first-design]
 ---
