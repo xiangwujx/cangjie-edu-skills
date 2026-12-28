@@ -3,8 +3,8 @@ name: cangjie-m86-six-fallacy-audit
 description: |
   当你审读一段论证、一份研究报告或一套理论，想系统地揪出"概念偷换、因果倒置、选择性证据、过度概括、循环论证、隐含前提"这六类逻辑病时使用。语言信号：「这论证有问题」「哪里不对劲」「以偏概全」「偷换概念」「逻辑漏洞」。适用于论文评审、论证审计、批判性阅读、方案质检；不适用于纯叙述文本或只需接受结论的场合。英文触发：six fallacies / logical fallacy audit / concept substitution / overgeneralization / circular reasoning.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
-source_chapter: 第5章（三）「推理引擎、最强处与最脆弱处·六类谬误逐项检查」；第7章「理性批判反思」；表10「底层框架与主要结论」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Lawrence Kohlberg, *The Psychology of Moral Development: The Nature and Validity of Moral Stages*, Harper & Row, San Francisco, 1984 first edition, 729 pages, *Essays on Moral Development*, Vol. 2, ISBN 0-06-064761-2. This is an essay/research collection with multiple co-authored chapters: Chapter 3 with Charles Levine and Alexandra Hewer; Chapter 6 with Ann Higgins; Chapter 7 with Daniel Candee; Chapter 8 with Mordecai Nisan; Chapter 9 with John Snarey and Joseph Reimer. Source coverage limit: the full nine-chapter/three-appendix table of contents and bibliographic records were checked; the 1984 volume's continuous text was not read. The original 1976 “Moral Stages and Moralization” text was read in full and confirmed as the source of the 1984 collection's Chapter 2.
+source_chapter:全库共享论证批判工具，不对应Kohlberg 1984年卷集中的作者方法或单一章节。原字段所列第5章六类谬误、第7章理性批判、表10均为解析文件内部锚点；六类谬误是分析者对理论的批判，不是Kohlberg提出的工具。
 tags: [fallacy-audit, critical-reading, overgeneralization, circular-reasoning, implicit-premise]
 related_skills: [cangjie-m86-three-line-reading, cangjie-m86-withdrawal-condition, cangjie-m86-stage-not-label]
 ---
