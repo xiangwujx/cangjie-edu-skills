@@ -9,7 +9,7 @@ tags: [teachability, critical-thinking, mindset, curriculum, philosophy-for-chil
 related_skills: [cangjie-m175-educational-novel, cangjie-m175-community-of-inquiry, cangjie-m175-p4c-nine-step-loop, cangjie-m175-three-nature-checkup]
 ---
 
-# 思维可教：把"不会思考"重新诊断为"未经训练"
+# 思维可教性：把思维目标落实到课程
 
 ## R — 原著依据 (Reading)
 
