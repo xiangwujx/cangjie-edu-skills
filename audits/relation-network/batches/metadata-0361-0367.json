@@ -1,0 +1,85 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 361,
+    "end": 367,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m110-hidden-games-reveal",
+      "related_skills": [
+        "cangjie-m110-whole-game-design",
+        "cangjie-m110-understanding-performance",
+        "cangjie-m110-future-wise-nine-steps"
+      ],
+      "blob_sha": "f0d94a9539c5cd85a4840f2ec5abbee8b0e31a50"
+    },
+    {
+      "id": "cangjie-m110-lifeworthy-audit",
+      "related_skills": [
+        "cangjie-m110-whole-game-design",
+        "cangjie-m110-understanding-performance",
+        "cangjie-m110-future-wise-nine-steps",
+        "cangjie-m110-future-wise-lens"
+      ],
+      "blob_sha": "291f7b1e41f93dd75082fcd9152a935a99e2545a"
+    },
+    {
+      "id": "cangjie-m110-understanding-performance",
+      "related_skills": [
+        "cangjie-m110-whole-game-design",
+        "cangjie-m110-future-wise-nine-steps",
+        "cangjie-m110-lifeworthy-audit",
+        "cangjie-m110-driver-culture-handover"
+      ],
+      "blob_sha": "6f7a70abfe2b3cd345f5dd49c2f7fcf4afe20d4f"
+    },
+    {
+      "id": "cangjie-m110-whole-game-design",
+      "related_skills": [
+        "cangjie-m110-lifeworthy-audit",
+        "cangjie-m110-hidden-games-reveal",
+        "cangjie-m110-understanding-performance",
+        "cangjie-m110-future-wise-nine-steps"
+      ],
+      "blob_sha": "4af6f75ea37d05b4d9726ec11128687787a0cc39"
+    },
+    {
+      "id": "cangjie-m111-child-pose",
+      "related_skills": [
+        "cangjie-m111-mental-image-anchor",
+        "cangjie-m111-fear-diagnosis",
+        "cangjie-m111-writing-as-thinking"
+      ],
+      "blob_sha": "58e09d1f9881ccc5c493b5a855e5fe3a4060811f"
+    },
+    {
+      "id": "cangjie-m111-fear-diagnosis",
+      "related_skills": [
+        "cangjie-m111-motor-skill-practice",
+        "cangjie-m111-official-secret-lens",
+        "cangjie-m111-child-pose"
+      ],
+      "blob_sha": "936a84e39a76c6431a72f54f656850a86d75d4a1"
+    },
+    {
+      "id": "cangjie-m111-mental-image-anchor",
+      "related_skills": [
+        "cangjie-m111-official-secret-lens",
+        "cangjie-m111-system3-loop",
+        "cangjie-m111-child-pose"
+      ],
+      "blob_sha": "3bdf0cd6bbca47ec83e355514fb5119af0c2ecf9"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "requires semantic audit",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
