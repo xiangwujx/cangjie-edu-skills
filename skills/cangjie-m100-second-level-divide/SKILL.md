@@ -3,8 +3,8 @@ name: cangjie-m100-second-level-divide
 description: |
   当"人人有设备/都通电了"之后你发现使用质量参差、有人用来学习有人只用来消费，想诊断接入之外的第二层鸿沟时使用。语言信号：「设备都有了怎么还不行」「有人用得好有人只会刷」「数字鸿沟解决了吗」「使用质量差在哪」。适用于数字公平评估、学习产品选型、教育信息化成效评估、算法个性化审查；不适用于尚处于接入短缺阶段的场景。英文触发：second-level digital divide / beyond access / usage skills benefits gap / digital equity / algorithmic personalization gap.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、表格和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节核心立论其六「数字鸿沟的双层结构：接入鸿沟之后是使用、技能与收益的鸿沟」；第4节F6鸿沟双层论；第5节真问题二；第7节具名对手（普伦斯基）；第8节认知迁移「鸿沟双层」（解析文件内部锚点，非原著正式章节）
+source_edition: Neil Selwyn, *Education and Technology: Key Issues and Debates*, third edition, Bloomsbury Academic, London/New York, 2022, 232 pages, ISBN 978-1-350-14554-2 (hardback), 978-1-350-14555-9 (paperback), 978-1-350-14553-5 (ePDF), 978-1-350-14556-6 (eBook). First edition 2011; the 2022 third edition adds AI, automation and sustainability material. Source coverage: Bloomsbury-authorized preview includes copyright page, contents, third-edition preface, “How to Use This Book” and part of Chapter 1 only; Chapters 2–8 continuous text were not read. Supplementary author sources: Selwyn (2004) “Reconsidering Political and Popular Understandings of the Digital Divide,” *New Media & Society*, 6(3), pp.341–362, DOI 10.1177/1461444804042519; Selwyn (2009) “The Digital Native—Myth and Reality,” *Aslib Proceedings*, 61(4), pp.364–379, DOI 10.1108/00012530910973776. These are independent papers, not chapters of the 2022 book.
+source_chapter:直接来源为Selwyn 2004年独立论文“Reconsidering Political and Popular Understandings of the Digital Divide”（*New Media & Society*, 6(3), pp.341–362），不是2022年第三版已核章节。旧“第二层鸿沟”压缩了作者更复杂的层级模型；改称“接入之外的数字鸿沟”，保留定义、接入、使用关系、使用后果四项局限。旧解析文件第2/4/5/7/8节为内部锚点。
 tags: [digital-divide, equity, usage, skills, benefits, algorithmic]
 related_skills: [cangjie-m100-three-question-audit, cangjie-m100-digital-native-myth-debunk, cangjie-m100-institutional-assumption-audit, cangjie-m100-hype-cycle-positioning]
 ---
