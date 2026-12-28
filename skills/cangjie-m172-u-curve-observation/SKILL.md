@@ -115,6 +115,7 @@ U形曲线用于讨论某些儿童艺术表现的非线性变化：早期自发�
 - audited-by: `cangjie-m172-art-as-lab`（U形是艺术实验室的第一成果）
 - contrasts-with: `cangjie-m174-four-stage-observation`（纵向轨迹假说 vs 绘画形态描述框架）
 
+- contrasts-with: `cangjie-m172-novel-appropriate-test`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1版本、目录与七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表真实课堂效果或发展心理学实证。
