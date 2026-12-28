@@ -3,8 +3,8 @@ name: cangjie-m93-key-scene-rewriting
 description: |
   当你想写教育叙事、个案故事或复盘一个塑造了自己的关键事件，却总是写成流水账或漂亮回忆录时使用。语言信号：「那件事我一直忘不了」「写成了流水账」「如果重来我会怎么做」「怎么把故事写出分析」。适用于教育叙事研究、督导复盘、个人成长写作、关键事件访谈；不适用于只需客观记录事实的报告，也不用于追求文学性的虚构写作。英文触发：key scene / critical incident / autobiographical writing / rewrite the scene.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
-source_chapter: 《自传与自我的建构》（1985）；《贝内特先生和布朗夫人》（1973）；第三节M2与表3-2；第四节表4-1/表4-2；第六节表6-3（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
+source_edition: William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory, 1972–1992*, Peter Lang, New York, 1994, 278 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 2, ISBN 0-8204-1849-8 / 9780820418490. This is a collection of 15 essays/papers from different years, not a single continuous monograph. Shirley R. Steinberg wrote the Editors' Introduction (pp.vii–x); Pinar wrote the author Introduction. Source coverage: 1994 edition bibliographic record, full contents and original publication years checked; Pinar's 1975 “The Method of Currere” original paper (ERIC ED104766) read in full; 1978 “What is the Reconceptualization?” original paper abstract and partial text checked; other essays are currently represented by contents and bibliographic records only.
+source_chapter:候选原始论文：1994合集Chapter 3 “Mr. Bennett and Mrs. Brown”（1973，pp.13–18）及Chapter 13 “Autobiography and an Architecture of Self”（1985，pp.201–222）。相关原始论文连续正文未取得；“关键场景重写”步骤是分析者操作化，不是已核实的Pinar固定流程。旧解析文件M2、表格和节次为内部锚点。
 tags: [autobiography, key-scene, narrative, critical-incident, rewrite]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-self-political-lens, cangjie-m93-autobiography-triangulation]
 ---
