@@ -11,6 +11,9 @@ related_skills:
   - cangjie-m125-child-scaled-environment-design
   - cangjie-m125-independence-through-practical-life
   - cangjie-m125-external-reward-punishment-audit
+  - cangjie-m137-formative-discipline-and-self-regulation
+  - cangjie-m137-government-instruction-discipline-boundaries
+  - cangjie-m140-interest-and-discipline
 ---
 
 # 以自由为基础的纪律
