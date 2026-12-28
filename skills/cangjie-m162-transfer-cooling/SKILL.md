@@ -27,7 +27,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 它对抗的是“考过了，所以在任何场景都会用”的过度推断。跨场景应用应在目标情境中验证；是否需要专门训练，取决于任务差异与迁移距离。
 
-但降温不是否定迁移。解析文本明确给出边界：Barnett 与 Ceci（2002）元分析显示，远迁移在目标结构高度相似、有意图的抽象化训练等边界条件下确实发生——"罕见"须改写为"有条件"。这一自我限定让技能更稳健：拆掉的是默认等号，不是迁移本身。
+但降温不是否定迁移。解析文本明确给出边界：Barnett与Ceci（2002）的综述与分类框架指出，远迁移证据必须结合任务内容、情境、时间及知识领域等维度判断；部分条件下存在迁移证据，但许多关键条件仍未充分检验——"罕见"须改写为"有条件"。这一自我限定让技能更稳健：拆掉的是默认等号，不是迁移本身。
 
 ---
 
@@ -104,7 +104,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 
 ### 理论局限与待核问题（评析者判断）
 
-- 反迁移论曾过冲，Barnett & Ceci 元分析部分翻案，须保留边界条件（第5节）。
+- 反迁移论曾过冲；Barnett与Ceci（2002）的分类框架提示，应按迁移维度与边界条件评估证据，不能将其误称为元分析（第5节）。
 - 1988年未见数字学习环境，线上场景的迁移数据需重估（第7节）。
 
 ### 容易混淆的邻近方法论
@@ -112,6 +112,11 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, c
 - 与桑代克"相同要素"论不同：后者认为共同要素支撑迁移，本 skill 强调迁移需单独证明而非默认。
 
 ---
+
+
+## 外部研究参照
+
+- Barnett, S. M., & Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. *Psychological Bulletin, 128*(4), 612–637. https://doi.org/10.1037/0033-2909.128.4.612.（远迁移的分类框架与证据综述；本文不是元分析。）
 
 ## 相关 skills
 
