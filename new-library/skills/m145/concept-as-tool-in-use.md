@@ -1,16 +1,18 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The tool metaphor is an explanatory analogy, not a claim that every abstract concept can only be learned through physical manipulation."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-concept-as-tool-in-use
 description: Teach conceptual knowledge through the activities and purposes in which practitioners use it.
 source_sections:
   - "Learning and Tools"
   - "Learning Through Cognitive Apprenticeship"
-
+---
 # 概念作为工具的使用教学
 ## R — Role
 检验学习者是否能在目标活动中使用概念，而非只会复述定义或操作算法。
