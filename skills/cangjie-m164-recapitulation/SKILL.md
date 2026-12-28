@@ -3,7 +3,7 @@ name: cangjie-m164-recapitulation
 description: |
   当你要安排教学/内容顺序、纠结"先讲什么后讲什么"、想让讲解顺应认知的自然进阶时使用。语言信号：「先讲什么后讲什么」「教学顺序怎么排」「由简入繁」「从具体到抽象」。适用于课程排序、教材编写、讲解设计、由浅入深的内容组织；不适用于挑战式、逆向或问题驱动的教学设计。英文触发：recapitulation theory / from simple to complex / concrete to abstract / order of instruction.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
-source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
+source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
 source_chapter: 第二篇“Intellectual Education”：斯宾塞列出的教学原则包括由简单到复杂、由具体到抽象，以及儿童知识发生顺序与人类知识历史进程相协调。斯宾塞在该段明确把后一主张归于孔德（Comte），不能等同于海克尔后来提出的生物发生律。
 tags: [sequence, recapitulation, simple-to-complex, concrete-to-abstract, instruction-order]
 related_skills: [cangjie-m164-interest-principle, cangjie-m164-life-activity-matrix, cangjie-m164-curriculum-politics]
