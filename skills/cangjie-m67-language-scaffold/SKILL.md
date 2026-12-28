@@ -3,7 +3,8 @@ name: cangjie-m67-language-scaffold
 description: |
   当你想通过"谈论心理状态"的对话来促进一个人（儿童/学习者）理解自己和他人的想法与感受，或解释为何语言经验缺失会导致社会认知滞后时使用。语言信号：「多跟他聊聊感受」「为什么他不懂别人想法」「对话能不能帮上忙」「说什么话有用」。适用于亲子对话、语言干预、社会认知培养、读后感式讨论；不适用于单纯词汇记忆或没有心理状态的陈述性知识教学。英文触发：mental state talk / language scaffold / mind-mindedness / conversational intervention / deaf children theory of mind.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 2.2核心立论第6条；3.1语言脚手架模型；1.3案例（听障儿童自然实验）；3.3实操其一；6.3原文金句第8条（解析文件内部锚点，非原著正式章节）
+source_edition: Henry M. Wellman, *Making Minds: How Theory of Mind Develops*, Oxford University Press, 2014, ISBN 978-0-19-933491-9 (print), 978-0-19-020747-2 (online), DOI 10.1093/acprof:oso/9780199334919.001.0001. Source coverage limit: official book record, complete table of contents and selected chapter abstracts were checked; continuous 2014 book text was not read.
+source_chapter: 候选原著主题：第12章 “Searching, Learning, and Listening: Exploration, Pedagogy, and Testimony”（仅据官方目录，正文未读）。原字段中的2.2、3.1、1.3、3.3、6.3均为解析文件内部锚点；语言支架的具体因果主张不得表述为已由2014年原著正文验证。
 tags: [language, dialogue, intervention, mental-state-talk, scaffolding]
 related_skills: [cangjie-m67-theory-theory-lens, cangjie-m67-five-task-scale, cangjie-m67-cultural-calibration]
 ---
