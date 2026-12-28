@@ -109,6 +109,7 @@ related_skills: [cangjie-m67-level-ladder, cangjie-m67-theory-of-mind-window, ca
 - audited-by: `cangjie-m67-concept-vs-performance`（用概念/表现判据审计理论判断）
 - part-of: `cangjie-m67-theory-of-mind-window`（错误信念探针是理论论的具体应用）
 
+- contrasts-with: `cangjie-m152-theory-theory-lens`（M67聚焦儿童心理理论与心智理解的发展解释；M152聚焦儿童一般知识理论的形成、检验与修订）
 ## 审计信息
 
 - **三重验证**：V1 ✓（2.1定调、2.2第1条、3.1常识心理学理论模型、6.1第1条多处佐证）／V2 ✓（可外推到朴素物理/经济观念分析、AI 理解判断等书中未明说场景）／V3 ✓（"心智理论不是模块展开而是理论建构"为反直觉判断，对抗模块说常识）
