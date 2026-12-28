@@ -115,6 +115,9 @@ related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-resistance-re
 - composes-with: `cangjie-m68-resistance-reading`（规训—抵抗成对使用）
 - audited-by: `cangjie-m68-ideological-critique`（用"谁受益谁被排除"检验隐性信号）
 
+- contrasts-with: `cangjie-m66-hidden-curriculum-reader`（M68聚焦制度性规训、身份与权力；M66聚焦Giroux视角下教师专业判断与课堂语言）
+- composes-with: `cangjie-m156-hidden-curriculum-awareness`（以课堂经验观察为制度分析提供事实材料）
+- composes-with: `cangjie-m165-hidden-curriculum-decode`（将隐性课程判断落实为日常惯例证据编码）
 ## 审计信息
 
 - **三重验证**：V1 ✓（三.3论点3、概念表、四.1模型M2、五.3表6 S2、《抵抗的教育理论》）／V2 ✓（可外推到组织文化、培训隐性效果评估）／V3 ✓（"隐藏课程不是阴谋而是制度性后果"为反直觉判断）
