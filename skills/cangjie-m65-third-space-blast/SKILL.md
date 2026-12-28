@@ -3,7 +3,7 @@ name: cangjie-m65-third-space-blast
 description: |
   当你发现自己被困在"严管/放任""自由/安全""计划/市场"式二选一，想强制打开第三空间时使用。语言信号：「要么这样要么那样」「没有别的选择了」「除了管还能怎么办」「这不是二选一吗」。适用于冲突谈判、制度设计、产品默认项重构、创造性解题；不适用于确为排他性的真二选一逻辑或紧急取舍。英文触发：false dichotomy / third alternative / break the binary / expand the solution space.
 source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 三.环4重构二元对立；六.主权解题八步法·解空间爆破；九.启示五反二分法思维程序；增补一·案例3站着换尿布
+source_chapter: 三.环4重构二元对立；六.主权解题八步法·解空间爆破；九.启示五反二分法思维程序；增补一·案例3站着换尿布（解析文件内部锚点，非原著正式章节）
 tags: [false-dichotomy, third-space, creativity, reframing, problem-solving]
 related_skills: [cangjie-m65-win-win-solver, cangjie-m65-opt-out-legitimacy, cangjie-m65-knowledge-sovereignty-lens]
 ---
