@@ -47,29 +47,27 @@ related_skills: [cangjie-m175-community-of-inquiry, cangjie-m175-response-chain,
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 教师连续给答案，学生不再提出自己的想法。
+2. 讨论跑题或陷入僵局，不确定何时追问、澄清或等待。
+3. 主持人想让参与者承担更多探究责任。
+4. 家长想减少直接评判，邀请孩子说明理由。
+5. 需要判断教师的介入是在促进思考还是替代思考。
 
-1. 你一讲，学生/团队成员就不说话了，想知道如何把话筒交出去。
-2. 带讨论时忍不住给答案，事后发现大家不再自己想。
-3. 作为主持人/leader，纠结"什么时候该介入、什么时候该闭嘴"。
-4. 讨论跑题或冷场，你不知道该召回还是该沉默。
-5. 家长想让孩子自己说理由，而非直接告诉他对错。
+### 语言信号
+- 「我一讲学生就不说了」
+- 「什么时候该追问」
+- 「什么时候该等待」
+- 「怎样做探究促进者」
+- 英文：teacher as facilitator / teacher decentering / facilitation
 
-### 语言信号（出现这些就应激活）
+### 与相邻Skill的区分
+- 与response-chain：回应链关注参与者之间如何接续观点，教师促进者关注教师如何支持和调节讨论。
+- 与community-of-inquiry：共同体是集体结构，教师促进者是其中的专业角色。
 
-- 「我一讲他们就不说了 / 我该不该介入」
-- 「什么时候该闭嘴 / 问题我也不确定」
-- 「抢着给答案 / 让他们自己想」
-- 英文：teacher withdrawal / facilitator silence / let them reason
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m175-response-chain` 的区别：回应链管发言者之间怎么接，教师退位管教师本人的介入节奏。
-- 与 `cangjie-m175-community-of-inquiry` 的区别：共同体描述课堂整体结构，教师退位描述教师在这个结构里的行动节律。
-
-
+---
 
 ## E — 可执行步骤 (Execution)
 
