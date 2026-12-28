@@ -4,7 +4,7 @@ description: |
   当成人要求孩子诚实、自制或守规矩，却发现自己的规则、威胁、承诺与实际行为不一致时使用。语言信号：「威胁不兑现」「说到做不到」「同样行为处罚不一」「如何以身作则」。适用于家庭管教、课堂规则执行、承诺兑现与成人示范审查。英文触发：adult modeling / moral consistency / consistent rule enforcement / follow-through.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
-source_chapter: 第三篇“Moral Education”，关于成人命令与惩罚的一致性、虚假威胁、规则反复及培养儿童自我管理的论述。“a candid medical man”出现在第一篇讨论儿童健康知识的语境，与本Skill无关。
+source_chapter: 第三篇“Moral Education”，关于成人命令与惩罚的一致性、虚假威胁、规则反复及培养儿童自我管理的论述。
 tags: [moral-consistency, honesty, adult-modeling, rule-enforcement]
 related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-principle, cangjie-m164-curriculum-politics]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的五类生活活动—知识需要框架、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「不断威胁却很少兑现、规则随情绪变化，会使儿童失去对规则的稳定预期，也会示范成人自身缺乏自制。」【据原著第三篇观点概括，非逐字引文】
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 - **问题**：成人一面要求孩子诚实，一面又用不会兑现的惩罚威胁，孩子会学到什么？
 - **方法论的使用**：Spencer批评父母以虚假威胁要求孩子守规矩，却不兑现承诺；成人行为与道德要求相互矛盾。
 - **结论**：道德教育需要成人以自身行为示范诚实与自制。
-- **结果**：展示成人言行一致对儿童道德学习的重要性；“坦率教育”不是Spencer原著中的正式概念。
+- **结果**：展示成人言行一致对儿童道德学习的重要性。
 
 ### 案例 2：规则、威胁与承诺的一致性检查（本Skill构造的应用清单）
 - **问题**：家长如何检查自己是否用虚假威胁或不兑现承诺管理孩子？
@@ -127,7 +127,7 @@ related_skills: [cangjie-m164-natural-consequence, cangjie-m164-interest-princip
 - **四篇原始文章**：①“What Knowledge is of Most Worth?”，*Westminster Review*, July 1859；②“Intellectual Education”，*North British Review*, May 1854；③“Moral Education”，*British Quarterly Review*, April 1858；④“Physical Education”，*British Quarterly Review*, April 1859。斯宾塞在原序中明确说明四篇最初分别发表，汇编时作了文字修订，并对智育篇作重要增补。
 - **中文译本**：①《教育论》，胡毅、王承绪译，人民教育出版社，1962年全译本；②《教育论：智育、德育和体育》，王占魁译，中国轻工业出版社，2016年，ISBN 9787518412365。另有1880年代以来的早期节译，不能与全译本混同。
 - **正式结构**：四篇依次为“What Knowledge is of Most Worth?”、“Intellectual Education”、“Moral Education”、“Physical Education”。后来的 *Essays on Education and Kindred Subjects* 另收若干教育以外的文章，不能把其第二部分误算为本书四篇教育论述的一部分。
-- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；活动等级表的现代量化、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
+- **理论归属规则**：五种生活活动、科学知识的价值论证、兴趣原则、自然后果及个体发展与社会进化的类比来自Spencer原著；五类生活活动—知识需要框架的现代映射、课程政治审查、兴趣框架、家教检查表和现代组织迁移为蒸馏者建模。Spencer的进化论类比不得等同于Haeckel的严格生物发生律，也不得作为现代发展心理学定律。
 - **文本核验限制**：Wellcome Collection与Project Gutenberg/Online Library of Liberty提供可访问的原著数字文本及原序/目录；本轮核对了书目、四篇来源、目录和部分段落，但未逐页审计全部文本。中文引文页码与英文原著页码不对应。
 - **书目核对来源**：Wellcome Collection 1861年版本记录；National Library of Ireland目录；Project Gutenberg原序与目录；人民教育出版社译本史料；中国轻工业出版社2016年译本馆藏记录。
 - **审计日期**：2026-12-28
