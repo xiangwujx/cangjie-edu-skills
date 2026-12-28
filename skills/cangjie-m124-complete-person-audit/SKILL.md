@@ -5,7 +5,7 @@ description: |
 source_book: 《论教育之宗旨》 王国维
 source_chapter: 开头「完全之人物」定义句；第2节总纲·完全之人物定义；第8节认知迁移·完全人物自查表
 tags: [whole-person, self-audit, balanced-development, education-aim]
-related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design]
+related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design, cangjie-m126-three-capabilities-audit, cangjie-m126-capability-first-design, cangjie-m79-care-education-four, cangjie-m142-school-community]
 ---
 
 # 完全人物自查表：季度审计你的四维成长
