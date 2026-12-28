@@ -3,6 +3,7 @@ name: cangjie-m127-connect-before-correct
 description: |
   当儿童做出看似违规或不合常理的行为，而成人尚不清楚其具体意图、需要或情境原因，容易把行为直接等同于道德过错时使用。核心动作是先询问并理解行为意图，再区分“意图可理解”与“行为边界仍需遵守”。本Skill不负责修复已经破裂的情感连接；若对方正处于防御、受伤或关系中断状态，应优先使用 M129 的连接优先流程。英文触发：understand intent before correction / distinguish intention from behavior / ask why before judging.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 2.4「现实价值·玫瑰与病中的奶奶」；4.2「完整儿童观」；6「心灵教育九步闭环·第四步自尊守护」；9.1「玫瑰三问」
 tags: [intention, listening, correction, empathy, behavior-boundary]
 related_skills: [cangjie-m127-self-esteem-guard, cangjie-m127-study-the-child, cangjie-m127-five-education-lens, cangjie-m129-connect-before-correct]
