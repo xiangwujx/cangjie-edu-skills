@@ -3,8 +3,8 @@ name: cangjie-m92-nuts-stressors
 description: |
   当考试、转学、公开表现等具体事件让孩子紧张，你想快速拆出"压力到底来自哪里、该改哪一环"时使用。语言信号：「一考试就慌」「换了环境就不行」「临场发挥差」「到底在怕什么」。适用于拆解具体压力事件、考试焦虑干预、演讲/面试紧张、变革期沟通；不适用于慢性结构性压力（需制度调整）。英文触发：N.U.T.S. stressors / novelty / unpredictability / threat to ego / sense of control.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第12章（N.U.T.S. 压力源）；2.3「模型五：N.U.T.S. 压力源识别模型」；2.4「五步流程·第一步识别压力源」；2.6「复述检验」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: William Stixrud, Ph.D., and Ned Johnson, *The Self-Driven Child: The Science and Sense of Giving Your Kids More Control Over Their Lives*, Viking, New York, 2018-02-13, approximately 384 pages, ISBN 978-1-101-63792-0. Source coverage limit: Penguin Random House official bibliographic record and authorized sample were checked; only part of Chapter 1, “The Most Stressful Thing in the Universe,” was read. Other chapters' continuous text was not read; do not expand publisher summaries into detailed procedures.
+source_chapter:原著正式锚点：Chapter 1 “The Most Stressful Thing in the Universe”，讨论N.U.T.S.四类压力源。NUTS由Sonia Lupien提出/传播，Stixrud/Johnson在书中引用和应用，不是两位作者原创模型；不是临床诊断量表。旧Skill误标第12章，已纠正为第1章。
 tags: [nuts, stressor-identification, novelty, predictability, control]
 related_skills: [cangjie-m92-stress-control-lens, cangjie-m92-consultant-parent, cangjie-m92-non-anxious-presence, cangjie-m92-decision-boundary]
 ---
