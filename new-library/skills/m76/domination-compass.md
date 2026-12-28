@@ -2,6 +2,8 @@
 id: freire1968-oppression-relations-analysis
 name: 压迫关系与权力结构分析
 skill_type: systems-analysis
+source_book: "Paulo Freire, Pedagogia do Oprimido (1968 Portuguese manuscript; later Portuguese edition used for bibliographic comparison)"
+source_chapters: "Chapters 1 and 4 (TOC-level thematic mapping; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
