@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+related_skills: [how-people-learn-four-perspective-learning-environment-design, cangjie-m134-school-wide-system-diagnosis, cangjie-m134-school-comparison-and-context]
 name: cangjie-m135-school-and-classroom-influences
 description: |
   评估学校层面组织、环境、同伴与课堂条件如何关联学生学习成就。
