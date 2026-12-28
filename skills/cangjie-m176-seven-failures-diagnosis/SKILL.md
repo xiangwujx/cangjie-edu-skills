@@ -120,7 +120,6 @@ Lipman在第二版导言中指出，批判性思维教育运动存在七项结�
 - contrasts-with: `cangjie-m176-six-misconceptions-purifier`（一个查结构缺失，一个查概念误解）
 - part-of: `cangjie-m176-three-dim-nine-step-loop`（九步闭环第一步）
 
-- contrasts-with: `cangjie-m176-six-misconceptions-purifier`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1版本、第二版13章结构和关键原文锚点核验通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为原文定点核验和桌面逻辑验收，不代表长期课堂效果实证。
