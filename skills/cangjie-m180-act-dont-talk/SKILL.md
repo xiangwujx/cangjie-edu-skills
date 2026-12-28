@@ -3,8 +3,8 @@ name: cangjie-m180-act-dont-talk
 description: |
   当反复说教、讲道理或提醒已陷入循环，成人需要停止唠叨并用示范、平静执行或实际行动落实既定约定时使用。重点是“停止无效说教并采取行动”，不负责设计后果内容；若问题是“应设置什么自然/逻辑后果”，使用 M180 自然结果Skill。适用于亲子管教和团队中已明确约定的执行问题；不适用于需要倾听共情或共同商议的场合。英文触发：stop lecturing / act on agreed boundaries / model rather than preach.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第18章“用行动，而不是用语言”；并参照第31章“倾听”和第38章“和他们谈，而不是对他们讲”。行动代替反复说教，不等于取消沟通。
+source_edition: First edition: New York, 1964, x + 335 pp.; catalogue records vary between Duell, Sloan and Pearce and Hawthorn Books/Hawthorn-Dutton. Later English reissues include E.P. Dutton (1987) and Plume/Penguin (first Plume printing 1990, 335 pp.). The chapter numbering in the 1990 Plume contents (e.g., Ch.18 “Action! Not Words,” Ch.31 “Listen,” Ch.38 “Talk with Them, Not to Them”) differs from early-edition discussion outlines (which list “Action, Not Words” as Ch.20). Current chapter anchors follow the 1990 Plume contents unless stated otherwise. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, 440 pp., ISBN 9787513940535. The direct English base of the Chinese editions is not independently confirmed.
+source_chapter: 1990 Plume版第18章“Action! Not Words”（p.162起），并参照第31章“Listen”和第38章“Talk with Them, Not to Them”；早期版讨论提纲将“Action, Not Words”列为第20章。行动代替反复说教，不等于取消沟通。
 tags: [action, modeling, discipline, less-talk, boundaries]
 related_skills: [cangjie-m180-firm-not-harsh, cangjie-m180-mind-your-own-business, cangjie-m180-natural-logical-consequences]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m180-firm-not-harsh, cangjie-m180-mind-your-own-busines
 
 > Dreikurs与Soltz在第18章讨论以行动代替反复说教，强调父母应以实际行动落实界限；本书同时讨论倾听与平等交谈，故不能把这一主张理解为取消沟通。【原著论点转述】
 
-— 据 *Children: The Challenge* 第18章“用行动，而不是用语言”，并参照第31章“倾听”和第38章“和他们谈，而不是对他们讲”。**“语言的边际效用是负数”“一万句说教不如一次安静的行动”等句子是蒸馏者的修辞性概括，不是已核实的原著逐字引文。**
+— 据 *Children: The Challenge* 1990 Plume版第18章“Action! Not Words”，并参照第31章“Listen”和第38章“Talk with Them, Not to Them”。**“语言的边际效用是负数”“一万句说教不如一次安静的行动”等句子是蒸馏者的修辞性概括，不是已核实的原著逐字引文。**
 
 ---
 
