@@ -4,6 +4,7 @@ source_book: Émile Durkheim, L'évolution pédagogique en France (course 1904-1
 source_chapters: Part II chs.12-13
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Durkheim回顾古典教育、文艺复兴教育和现代科学课程的历史变
 
 ## 验收
 1938年第二部分第XII–XIII章原文直接支持人和自然两类教学内容的互补与渗透；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 同时说明人文研究与自然研究对课程目标的贡献。
+- [ ] 不把两类知识处理成争夺课时的零和关系。
+- [ ] 不把Durkheim的“人的教学”误读为反科学或反自然知识。
