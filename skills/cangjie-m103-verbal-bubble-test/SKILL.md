@@ -118,6 +118,7 @@ related_skills: [cangjie-m103-action-before-verbal, cangjie-m103-transitional-wi
 - contrasts-with: `cangjie-m103-transitional-window`（窗口管教前诊断，本 skill 管家后验收）
 - composes-with: `cangjie-m103-substructure-diagnosis`（泡沫出现时回到零件诊断）
 
+- composes-with: `cangjie-m103-leverage-concept`（检查干预后逻辑中介是否真正稳定形成）
 ## 审计信息
 
 - **三重验证**：V1 ✓（4.2远迁移与延迟泛化、2.4案例、7.1论点三、7.2核心短句多处佐证）／V2 ✓（可外推到自学复盘、培训评估、亲子判断等书中未明说场景）／V3 ✓（"即时口头正确恰是脆弱表象、延迟才见真章"为反直觉判断）
