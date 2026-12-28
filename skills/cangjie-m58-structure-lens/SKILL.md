@@ -3,7 +3,8 @@ name: cangjie-m58-structure-lens
 description: |
   当你面对一门学科、一个主题或一份复杂知识，想找到"少而精"的骨架而非堆砌知识点时使用。语言信号：「这门课的核心到底是什么」「怎么才能提纲挈领」「怎么让知识能迁移」「先讲什么后讲什么」。适用于课程设计、自学任何新领域、写大纲、做汇报；不适用于只需罗列清单或执行固定流程的场合，也不把结构透镜当成万能简化。英文触发：core structure / big idea / backbones of a discipline / teach the fundamentals.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 第2章「结构的重要性」；一.2结构论；四.2学科结构精释；九.1结构透镜；七.1论点一
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著正式章节锚点：Chapter 2 “The Importance of Structure”。原字段中的一.2、四.2、九.1、七.1均为解析文件内部锚点。
 tags: [structure, curriculum-design, transfer, mental-model, big-idea]
 related_skills: [cangjie-m58-honest-translation, cangjie-m58-spiral-curriculum, cangjie-m58-structure-teaching-loop]
 ---
