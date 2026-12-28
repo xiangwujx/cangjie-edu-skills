@@ -4,6 +4,7 @@ source_book: D. W. Winnicott, The Child, the Family and the Outside World (1964)
 source_chapter: ch.2, Getting to Know Your Baby
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Winnicott在第2章强调，应尽早把婴儿视为独特的人来了解。照�
 
 ## 验收
 1964年合集第2章样章直接支持多状态观察和婴儿个体化理解；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 记录婴儿在安静、兴奋、照护和游戏等不同状态中的表现。
+- [ ] 区分可观察行为与成人对婴儿内在体验的推测。
+- [ ] 不把观察流程当作医疗诊断，也不强迫婴儿服从成人固定时间表。
