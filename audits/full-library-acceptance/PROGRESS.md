@@ -1301,3 +1301,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成触发路由、V2合成家庭场景、V3概念性边界与跨Skill交接桌面测试。全书逐页正文核验、真实家庭干预与效果验证未完成。
 
 详情见 `audits/m181/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
+
+
+## 八十三、M182《学校在窗外》版本沿革与七项Skill审计
+
+**版本纠正：**确认2003年左岸文化初版（ISBN 9789867854490）；2013年出版社记录的教改二十周年纪念版（ISBN 9789866723919）与作者在2021潮本前言所称2014年二版存在一年差异，保留目录差异。2021年潮本（ISBN 9789869944434，520页）内容大幅调整并增添篇章，不能与2003初版混用。2009年首都师范大学简体版的逐页对应关系仍待核。
+
+**目录核验：**2003年版公开目录为四个主要篇章及社区大学附录：小丑帽、通往普遍世界的云梯、知识是人的创造经验、教育改革是一团迷雾。修正此前把后期版本篇章结构直接套入初版的风险。
+
+**Skill修订：**七项R段区分目录标题、出版社内容简介与Skill转述；明确经验—抽象—想象三角、知识分诊器和公共论述守门流程均为Skill操作化，不冒称作者正式命名模型。
+
+**测试：**已完成触发路由、V2合成学校场景、V3概念性边界及跨Skill交接桌面测试。初版全文逐页核验、真实课堂和学校制度效果验证未完成。
+
+详情见 `audits/m182/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
