@@ -6,8 +6,7 @@ source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第7章关于坚定与和善、界限及亲子合作的讨论；第6章自然/逻辑结果为相关补充。将其整理为“坚定而非强硬”对照表是本Skill操作化。
 tags: [firmness, boundaries, discipline, respect, gentle]
-related_skills: [cangjie-m129-kind-and-firm-matrix]
-related_skills: [cangjie-m180-natural-logical-consequences, cangjie-m180-act-dont-talk, cangjie-m180-encouragement-refill]
+related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m180-natural-logical-consequences, cangjie-m180-act-dont-talk, cangjie-m180-encouragement-refill]
 ---
 
 # 坚定而非强硬：界限的一致执行就是全部说服
