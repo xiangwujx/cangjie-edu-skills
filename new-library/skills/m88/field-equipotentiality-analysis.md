@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapter: Chapter 3, Field Theory and Equipotentiality
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +49,8 @@ Hebb讨论视觉模式识别、视网膜不同位置的刺激、先天失明者�
 
 ## 验收
 1949年第3章原文直接区分刺激等效与感觉均势，并以视觉经验和临床材料论证；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分刺激等效这一行为观察与感觉均势这一理论解释。
+- [ ] 不从相同反应直接推出脑区完全可互换。
+- [ ] 检查眼动、学习迁移、线索差异和经验等替代解释。
