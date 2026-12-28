@@ -3,8 +3,8 @@ name: cangjie-m96-great-conversation
 description: |
   当你想通过与历史上的思想家对话来反思人生重大议题、做深度阅读与写作、或重建对经典通识教育的信心时使用。语言信号：「跟经典对话」「读经典有什么用」「找几个思想家聊聊」「通识教育」。适用于深度阅读、写作、人生反思、通识课程设计；不适用于替代专业训练或需要即时实用答案的场合。英文触发：great conversation / great books / reading classics / dialogue with thinkers / liberal education.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
-source_chapter: 第二章「世俗人文主义」（第74、85、118页）；第四节 F3/F8「伟大对话」框架；第五节③「寻找对话者」；第八节⑤「伟大对话自修」模型（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
+source_edition: Anthony T. Kronman, *Education's End: Why Our Colleges and Universities Have Given Up on the Meaning of Life*, Yale University Press, New Haven, 2007 first hardcover edition, 308 pages, ISBN 978-0-300-12288-6; 2008 paperback, 320 pages, ISBN 978-0-300-14314-0. Source coverage limit: Yale University Press official record, official five-chapter table of contents PDF, JSTOR/Google Books bibliographic records and a 2007 author interview were checked; no continuous 2007 book text was read. Do not expand publisher summaries or interview remarks into verified chapter procedures.
+source_chapter:候选原著章节：Chapter 2 “Secular Humanism”（p.37），Kronman倡导恢复经典文本中的“伟大对话”传统；该概念早于Kronman，不是他首创。教师向导角色和具体课堂步骤须待第2章正文核验。旧解析文件第4/5/8节、F编号和模型均为内部锚点。
 tags: [great-books, liberal-education, dialogue, classics, self-cultivation]
 related_skills: [cangjie-m96-meaning-inquiry-loop, cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-window-alert, cangjie-m96-end-narrative-triage]
 ---
