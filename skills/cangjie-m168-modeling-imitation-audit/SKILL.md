@@ -2,10 +2,11 @@
 name: cangjie-m168-modeling-imitation-audit
 description: |
   当你发现孩子或团队成员"学坏了"却说不出从哪学的、或你想让某种行为被模仿却屡教无效，需要审计"成人自身就是教材"的暗示源时使用。语言信号：「跟谁学的」「说多少遍都不听」「他自己就会了」「大人怎么做他就怎么学」。适用于家庭教育、课堂管理、团队文化建设、品牌与公众沟通、行为修正；不适用于无模仿通道的纯认知推理任务。英文触发：imitation / modeling / suggestibility / children imitate adults / lead by example / nonverbal cues.
-source_book: 《儿童心理之研究》 陈鹤琴
-source_chapter: 第七章「模仿」；第八章「暗示感受性」；第三节F2「社会学习机制框架」；第四节第七、八章核心论点；第六节费曼式核心论点3；第七节具名对手（弗洛伊德、班杜拉）
+source_book: 《儿童心理之研究》 — 陈鹤琴（1925年初版，商务印书馆）
+source_edition: Original: 商务印书馆, Shanghai, 1925, 2 vols., 24 chapters. Modern reprint: 商务印书馆, 2021, 549 pp., ISBN 9787100192262 (two original volumes consolidated); reprinted again in 2023. This is a Chinese original work, not a translation.
+source_chapter: 第7章“模仿”与第8章“暗示感受性”。“成人言行即教材”是对两章观点的蒸馏概括，不是原著逐字定义。
 tags: [imitation, modeling, suggestibility, social-learning, behavior-audit]
-related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-nine-window-observation, cangjie-m168-continuous-observation-diary, cangjie-m168-intervention-revalidation-loop]
+related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-continuous-observation-diary, cangjie-m168-intervention-revalidation-loop]
 ---
 
 # 模仿与暗示审计：成人自己就是教材
@@ -32,7 +33,7 @@ related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-nine-window-o
 
 ### 案例 1：一鸣模仿成人动作、表情的日记实例（第七章）
 - **问题**：儿童的社会化行为从何而来？
-- **方法论的使用**：以一鸣模仿成人动作与表情的连续日记记录，证明模仿是幼稚期学习的主要机制。
+- **方法论的使用**：以一鸣模仿成人动作与表情的个案记录，说明模仿在该儿童早期学习中具有重要作用；单一个案不能证明它是所有儿童学习的唯一或普遍主要机制。
 - **结论**：儿童借模仿而学习、而社会化，不必靠正式教导。
 - **结果**：确立"成人言行即教材"的判断，把教育者的自我管理纳入教育设计。
 
@@ -114,12 +115,18 @@ related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-nine-window-o
 ## 相关 skills
 
 - composes-with: `cangjie-m168-environment-enrichment`（模仿源是环境最活跃的构成）
-- composes-with: `cangjie-m168-nine-window-observation`（用多窗口记录模仿与暗示线索）
 - composes-with: `cangjie-m168-continuous-observation-diary`（提供回溯模仿源的记录）
 - composes-with: `cangjie-m168-intervention-revalidation-loop`（回验言行调整效果）
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第七章模仿、第八章暗示感受性、第三节F2、第四节第七八章、第六节论点3多处佐证）／V2 ✓（可外推到团队文化、公众沟通、品牌行为等书中未明说场景）／V3 ✓（"成人自己就是教材""暗示感受性强是幼稚期特点"为反直觉判断）
-- **来源文件**：陈鹤琴《儿童心理之研究》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1925年初版书目、两册结构、24章目录及2021年重印本书目信息核对通过；个别案例细节与原文逐字引文仅部分核对。已核对商务印书馆2021年重印本书目（549页，ISBN 9787100192262）及2023年重印信息，并确认原书1925年初版为上下两册、共24章。尚未逐页核验全部1925年原版，也未取得可逐页复核的完整Y.md。V2 未独立测试（现代育儿、用户研究与组织迁移仅为纸面推演）；V3 未系统检验（单一个案外推、性别与阶层偏差、发展常模等反例未完成实证检验）。
+- **原著底本**：陈鹤琴，《儿童心理之研究》，商务印书馆，1925年初版，上下两册，24章。
+- **现代重印本**：商务印书馆，2021年，549页，ISBN 9787100192262；2023年再次重印。现代重印本将原上下两册合为一册，页码与1925年初版不同。
+- **核心研究材料**：作者以长子一鸣为个案进行连续观察，书中以日记、摄影及行为记录讨论儿童早期发展。现有Skill所称“808天”有书目与出版介绍支持；“十余册笔记、八十余帧照片”等具体数量未在本轮原版逐页核实，不作为无条件确证。
+- **24章结构锚点**：第1章“照相中看一个儿童的发展”；第2章“幼稚期之意义”；第3—4章“一个儿童发展的程序（及续）”；第6章“一个儿童动作的发展”；第7章“模仿”；第8章“暗示感受性”；第10章“玩具”；第14章“知识”；第15章“学习”；第16章“语言”；第17章“美感”；第18章“图画”；第19章“思维”；第20章“道德”；第21章“性别差异”；第22章“特殊儿童”；第23章“儿童研究史”；第24章“研究方法”。
+- **理论归属规则**：儿童连续观察、发展程序、模仿、暗示、环境与学习试验来自原著；观察五步法、发展窗口清单、环境—模仿—练习因果链、干预回验闭环及理论—案例—结论流程为蒸馏者建构。单一个案可提出假说，不能单独建立普遍常模。
+- **索引缺项**：SKILL-INDEX原列有“cangjie-m168-nine-window-observation”，但仓库当前实际不存在该目录/文件；本轮已从M168索引及其他Skill的关联列表中移除该断链项，不凭空补造缺失Skill。
+- **文本核验限制**：已核对书目、目录和部分出版方介绍；未逐页复核全书。鼓楼幼稚园创办史属于外部历史材料，不应写成《儿童心理之研究》中的原著案例；现代组织/用户研究迁移也不属于作者原始结论。
+- **书目核对来源**：商务印书馆官方重印信息；国家图书馆与高校馆藏目录；原书目录及出版说明。
+- **审计日期**：2026-12-28
