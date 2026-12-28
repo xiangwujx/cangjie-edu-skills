@@ -3,6 +3,7 @@ name: cangjie-m121-following-leadership
 description: |
   当你带团队、做导师、带新人或创新项目，想以对方的方向与理论为起点，用专业判断回应与引导，而非下达指令时使用。语言信号：「怎么带才不越俎代庖」「我要不要放手」「跟着他走会不会失控」「导师/教练怎么当」。适用于导师制、团队带领、创新管理、亲子陪伴；不适用于方向性、时限紧或需明确命令的危机场景。英文触发：follow the child / facilitative leadership / mentor as partner / emergent leadership / guide on the side.
 source_book: 《儿童的一百种语言》 洛利斯·马拉古齐（卡洛琳·爱德华兹、莱拉·甘第尼、乔治·福尔曼主编）
+source_edition: "Carolyn Edwards, Lella Gandini, and George Forman (eds.), *The Hundred Languages of Children: The Reggio Emilia Experience in Transformation*, 3rd ed., Praeger / ABC-CLIO, 2012, 411 pp., ISBN 978-0-313-35961-3 (hardcover), 978-0-313-35962-0 (e-book). Full continuous English text not obtained; publisher preview and bibliographic/contents records only. This is a multi-author collection; do not attribute all views to Loris Malaguzzi. See `new-library/sources/m121-hundred-languages-third-edition-source-audit-2026-12-27.md`."
 source_chapter: 第9章「教师的基本角色」；第10章「观察型教师」；第八节「认知迁移体系·模型⑤追随式领导」；第五节「五步可复用流程」
 tags: [leadership, facilitation, mentoring, follow, partnership, guidance]
 related_skills: [cangjie-m121-child-image-first, cangjie-m121-listening-four-moves, cangjie-m121-emergent-project, cangjie-m121-documentation-trace]
