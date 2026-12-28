@@ -26,6 +26,10 @@
 - scaffolding-gradient
 
 
+## 版本重叠候选
+
+`scaffolding-gradient.md` 曾被标记为由M61第三版Skill替代。复核后暂降为 `supersession_candidate`：M60当前Skill负责一般支持梯度，M61当前Skill聚焦项目/探究任务中的认知工作保留；两版第3章正文均未连续读取，尚不足以确认完全替代。M60活动Skill暂时保留，待取得章节正文后再作最终判定。
+
 ## 验收说明
 
 - 7项Skill，7个唯一ID；
