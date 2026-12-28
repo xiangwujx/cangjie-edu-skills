@@ -3,7 +3,8 @@ name: cangjie-m106-spacing-schedule
 description: |
   当你"考前集中突击、考完就忘"、想安排复习节奏，或纠结"多久复习一次、什么时候再练"时使用。语言信号：「临时抱佛脚」「考完就忘」「多久复习一次」「要不要每天刷题」「集中突击有用吗」。适用于备考排程、长期技能保持、培训后回访、自学计划；不适用于明天就考的紧急冲刺或竞赛倒计时场景。英文触发：spaced practice / spacing effect / distributed practice / forgetting curve / review schedule.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_chapter: 4.2「间隔练习（Spaced Practice）」；第3章「后刻意练习时代的到来」；六「科学学习九步闭环」第四步·间隔排程；9.1「间隔节拍器」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 4.2「间隔练习（Spaced Practice）」；第3章「后刻意练习时代的到来」；六「科学学习九步闭环」第四步·间隔排程；9.1「间隔节拍器」（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [spacing, forgetting-curve, review-schedule, distributed-practice, retention]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-interleaving-variation, cangjie-m106-science-learning-loop, cangjie-m106-desirable-difficulties]
 ---
