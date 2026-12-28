@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapter: Chapter 5, Perception of a Complex: The Phase Sequence
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Hebb以知觉复杂图形、迷宫路线和目标预期说明相位序列如何�
 
 ## 验收
 1949年导论和第5章原文直接支持相位序列、中央促进与注意的关系；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 用时间顺序描述细胞集合活动及其促进关系，不把phase sequence写成教学流程。
+- [ ] 区分中央促进、感觉反馈和运动输出。
+- [ ] 保留原著对相位序列证据不足及假说可修正性的说明。
