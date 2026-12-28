@@ -3,7 +3,8 @@ name: cangjie-m62-attunement
 description: |
   当你要回应一个人的情绪，却只会说"别难过""这有什么好哭的"，或想把"共情"从口号变成可观察、可训练的动作时使用。语言信号：「怎么安慰才对」「我回应的是内容还是劲头」「调谐和模仿有什么不同」「说不到一块去」。适用于亲子照护、伴侣与职场沟通、咨询关系建立、服务沟通；不适用于需要问题解决而非情绪回应的场合，也不等于无原则同步。英文触发：attunement / vitality affect / match the intensity timing shape / not imitation.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第二节「总纲与学术坐标」一「其六：调谐以活力情感为中介」；第三节「认知迁移建构」模型四「调谐」；第四节「五项技术动作」动作二「找形式」
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第二节“总纲与学术坐标”及第三节模型四、第四节动作二。1985年原著正式章节与正文内容尚未直接核验；不得将这些中文解析小节标题冒充原著章节。
 tags: [attunement, vitality-affect, empathy, cross-channel, form-over-content]
 related_skills: [cangjie-m62-four-selves-map, cangjie-m62-core-self-four-pillars, cangjie-m62-rig-interaction-format, cangjie-m62-recognition-conditions-audit]
 ---
