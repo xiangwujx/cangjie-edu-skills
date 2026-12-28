@@ -1,0 +1,99 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 445,
+    "end": 451,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m121-child-image-first",
+      "related_skills": [
+        "cangjie-m121-hundred-languages-lens",
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m121-following-leadership",
+        "cangjie-m121-emergent-project"
+      ],
+      "blob_sha": "8c94b83d0921bdd4971bf5ee23823cf0064f84e8"
+    },
+    {
+      "id": "cangjie-m121-documentation-trace",
+      "related_skills": [
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m121-emergent-project",
+        "cangjie-m121-following-leadership",
+        "cangjie-m121-child-image-first",
+        "cangjie-m73-non-evaluative-observation",
+        "cangjie-m127-study-the-child",
+        "cangjie-m168-continuous-observation-diary",
+        "cangjie-m177-anecdote-writing"
+      ],
+      "blob_sha": "da3d53135ff2cb7ba684c54f4002404b653b5aa3"
+    },
+    {
+      "id": "cangjie-m121-emergent-project",
+      "related_skills": [
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m121-documentation-trace",
+        "cangjie-m121-third-teacher-space",
+        "cangjie-m121-following-leadership"
+      ],
+      "blob_sha": "87ea1794f38dcc2bba6dcdbf653172005984773d"
+    },
+    {
+      "id": "cangjie-m121-following-leadership",
+      "related_skills": [
+        "cangjie-m121-child-image-first",
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m121-emergent-project",
+        "cangjie-m121-documentation-trace"
+      ],
+      "blob_sha": "d025e147eb8864cfdfad3fc2878c35c27013ecac"
+    },
+    {
+      "id": "cangjie-m121-hundred-languages-lens",
+      "related_skills": [
+        "cangjie-m121-child-image-first",
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m121-third-teacher-space",
+        "cangjie-m121-emergent-project"
+      ],
+      "blob_sha": "81b9cab505c1fce5b27103a8811b8ea8365a360d"
+    },
+    {
+      "id": "cangjie-m121-listening-four-moves",
+      "related_skills": [
+        "cangjie-m121-child-image-first",
+        "cangjie-m121-documentation-trace",
+        "cangjie-m121-emergent-project",
+        "cangjie-m121-hundred-languages-lens",
+        "cangjie-m72-listening-base",
+        "cangjie-m159-nine-step-listening-loop"
+      ],
+      "blob_sha": "fbca62148793efefc6a1be44311f1cad859293b0"
+    },
+    {
+      "id": "cangjie-m121-third-teacher-space",
+      "related_skills": [
+        "cangjie-m121-hundred-languages-lens",
+        "cangjie-m121-listening-four-moves",
+        "cangjie-m121-emergent-project",
+        "cangjie-m121-documentation-trace"
+      ],
+      "blob_sha": "cf4c59d7690b0fbb268c7e3c817aa9a759cbd051"
+    }
+  ],
+  "audit_flags": [
+    "M121 documentation-trace has 8 references, including M73/M127/M168/M177; check whether each contributes a distinct observation/documentation method.",
+    "M121 listening-four-moves cross-links to M72 and M159; verify method lineage and avoid duplicate listening workflows."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
