@@ -3,8 +3,8 @@ name: cangjie-m96-inverted-pyramid-audit
 description: |
   当你在做职业选择、重大抉择、年度复盘，或发现日子忙碌却空虚、选择之间彼此冲突时，想追问"我到底为什么而活、这些选择服务于什么"时使用。语言信号：「忙但空虚」「不知道为什么活」「这个选择值不值」「人生意义是什么」。适用于职业规划、重大决策、年度复盘、个人成长咨询；不适用于生存压力下的即时抉择或纯事务性排期。英文触发：inverted pyramid / meaning audit / what is my deepest concern / life purpose check.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
-source_chapter: 第一章「人为什么而活？」；第四节「倒金字塔」框架（F9）；第八节「倒金字塔审计」模型；第26页、第9页引证（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
+source_edition: Anthony T. Kronman, *Education's End: Why Our Colleges and Universities Have Given Up on the Meaning of Life*, Yale University Press, New Haven, 2007 first hardcover edition, 308 pages, ISBN 978-0-300-12288-6; 2008 paperback, 320 pages, ISBN 978-0-300-14314-0. Source coverage limit: Yale University Press official record, official five-chapter table of contents PDF, JSTOR/Google Books bibliographic records and a 2007 author interview were checked; no continuous 2007 book text was read. Do not expand publisher summaries or interview remarks into verified chapter procedures.
+source_chapter:候选原著章节：Chapter 1 “What Is Living For?”（p.9）。原书没有“倒金字塔”模型；该图式是解析者的个人意义反思工具，作者归属撤销。旧解析文件F9、第八节模型及第26/9页引证未由正文核实。
 tags: [meaning, life-purpose, audit, decision, value]
 related_skills: [cangjie-m96-meaning-inquiry-loop, cangjie-m96-meaning-window-alert, cangjie-m96-great-conversation, cangjie-m96-end-narrative-triage]
 ---
