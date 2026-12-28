@@ -6,7 +6,7 @@ source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 source_chapter: 4.3「五步可复用流程：'问—证—释—试—返'闭环」；4.4「流程示范：把'脑科学记忆训练'改写为可检验项目」；第7章第140—143页
 tags: [inquiry-loop, falsifiable, pilot, evidence, bidirectional-translation]
-related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-learning-ecology, cangjie-m147-neuronal-recycling]
+related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-learning-ecology, cangjie-m147-neuronal-recycling, cangjie-m139-inquiry-loop, cangjie-m152-intervention-causal-probe, cangjie-m162-equivalence-check]
 ---
 
 # 问—证—释—试—返：把口号改造成可检验闭环
@@ -73,6 +73,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 - 与 `cangjie-m147-blackbox-layering` 的区别：黑箱分层负责拆层定位；本 skill 负责把拆出的假设做成可运行、可停止的试验。
 - 与 `cangjie-m147-neuromyth-detection` 的区别：神话侦测判断该主张是否为过度外推；本 skill 对值得检验的主张执行验证流程。
 - 与 `cangjie-m147-learning-ecology` 的区别：生态模型提供要改的具体变量；本 skill 提供试验结构与反馈回路。
+- 跨书路由：若尚在梳理困惑、暗示、推理和检验的思维过程，转M139；若需主动操纵变量来区分竞争因果模型，转M152；若试点结论依赖两个场景/测评任务可比，先调用M162等价性检查。M147本身负责把实践主张组织成带伦理闸门、比较条件、执行度与回馈的研究试点。
 
 ---
 
@@ -123,6 +124,9 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 - composes-with: `cangjie-m147-neuromyth-detection`（先净化口号，减少无效试验）
 - composes-with: `cangjie-m147-learning-ecology`（生态变量是"只改一个条件"的常见候选）
 - contrasts-with: `cangjie-m147-neuronal-recycling`（一个验证干预，一个生成干预）
+- composes-with: `cangjie-m139-inquiry-loop`（探究过程形成问题与假设后，可进入试点验证）
+- composes-with: `cangjie-m152-intervention-causal-probe`（试点需要区分因果假设时）
+- audited-by: `cangjie-m162-equivalence-check`（比较不同场景/任务前审查可比性）
 
 ## 审计信息
 
