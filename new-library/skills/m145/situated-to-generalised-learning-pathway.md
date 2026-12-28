@@ -1,16 +1,18 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The pathway is a synthesis of the article's figure and discussion, not a fixed numbered procedure named by the authors."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-situated-to-generalised-learning-pathway
 description: Move from embedded authentic activity through collaboration and reflection toward generalised conceptual understanding and renewed use.
 source_sections:
   - "Figure 3, Students' Progress from Embedded Activity to Generality"
   - "Apprenticeship and Cognition"
-
+---
 # 从情境活动到概念概括的学习路径
 ## R — Role
 设计学习者从具体参与实践到形成一般概念，再将概念带回新活动的往返路径。
