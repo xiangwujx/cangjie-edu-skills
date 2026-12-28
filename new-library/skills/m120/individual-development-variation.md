@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_identity_and_claim_boundary_only
 claim_status: book_context_plus_analyst_operationalization
 tags: [ikeya-yuji, child-development, neuroscience, parenting, evidence-check]
-related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-month-by-month-development-observation, cangjie-m120-neuroscience-claim-audit]
+related_skills: [cangjie-m120-developmental-context-reframing, cangjie-m120-month-by-month-development-observation, cangjie-m120-neuroscience-claim-audit, cangjie-m132-developmental-norms-contextualizer, cangjie-m127-study-the-child-as-individual]
 ---
 
 # 发展差异校准：用范围和持续观察替代单点比较
