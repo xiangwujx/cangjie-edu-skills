@@ -3,7 +3,8 @@ name: cangjie-m79-relation-first-lens
 description: |
   当你面对一场道德争论、一次对错评判或"该不该"的困惑，想先看清关系而非急着判谁对谁错时使用。语言信号：「谁对谁错」「该不该」「先讲道理还是先修关系」「讲原则还有用吗」。适用于德育讨论、冲突调解、师生/亲子关系判断、组织伦理争论；不适用于需要明确规则判准的紧急资源分配或法律裁决。英文触发：ethics of care / relation over principle / caring relation / justice vs care.
 source_book: 《学会关心》 内尔·诺丁斯
-source_chapter: 第2章总纲「核心立论①关怀关系」；关系章；#8认知迁移体系「模型1关系本体论」；#6核心论点1
+source_edition: *Caring: A Feminine Approach to Ethics and Moral Education*, University of California Press, 1st ed., 1984, ISBN 9780520050433；当前所用中文译本版次未记录。
+source_chapter: 第2章总纲「核心立论①关怀关系」；关系章；#8认知迁移体系「模型1关系本体论」；#6核心论点1（其中“#2/#3/#4/#6/#7/#8/F编号”等为解析文件内部锚点；明确列出的原著章节名另行保留）
 tags: [care-ethics, relation, moral-education, justice-vs-care, ontology]
 related_skills: [cangjie-m79-engrossment-listening, cangjie-m79-care-completion-check, cangjie-m79-care-education-four]
 ---
