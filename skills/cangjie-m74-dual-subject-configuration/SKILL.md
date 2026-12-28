@@ -3,7 +3,8 @@ name: cangjie-m74-dual-subject-configuration
 description: |
   当你在设计一堂课、带一个团队或主持一场协同活动，纠结"该老师主导还是让学生自主""管多了还是放羊了"，想动态分配主导权与主体性时使用。语言信号：「讲多了还是放手」「主导和主体怎么平衡」「一放就乱一收就死」「双主怎么落地」。适用于课堂教学设计、团队管理、培训主持、协同产品设计；不适用于需要单一明确指挥链的紧急场景或纯自主学习任务。英文触发：dual-subject configuration / teacher-led student-centered / balanced guidance and agency / dynamic weighting.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第四节核心概念「主导—主体教学结构」「学教并重」；第五节真问题二；第八节模型②「双主配置」；第六节费曼式核心论点4；第七节具名对手「陈佑清」「余胜泉、马宁」
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第四节核心概念「主导—主体教学结构」「学教并重」；第五节真问题二；第八节模型②「双主配置」；第六节费曼式核心论点4；第七节具名对手「陈佑清」「余胜泉、马宁」（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [facilitation, dual-subject, design-principle, team-leadership, dynamic-weighting]
 related_skills: [cangjie-m74-balanced-design, cangjie-m74-structure-before-tool, cangjie-m74-tech-intervention-loop, cangjie-m74-experiment-touchstone]
 ---
