@@ -3,8 +3,8 @@ name: cangjie-m106-desirable-difficulties
 description: |
   当你想刻意给学习"增加难度"、判断某种吃力是"有效的困难"还是"无效的折磨"，或设计教学要制造合意的挑战时使用。语言信号：「学得太轻松没效果」「要不要故意加点难度」「跳一跳够得着」「怎么判断难度合不合适」「越费力记得越牢」。适用于教学设计、备考策略、培训挑战设计、自学难度调节；不适用于已有挫败感、基础薄弱或时间紧迫的场景。英文触发：desirable difficulties / desirable difficulty / productive struggle / effortful learning / desirable vs undesirable difficulty.
 source_book: 《认知天性：让学习轻而易举的心理学规律》 彼得·C.布朗、亨利·L.罗迪格三世、马克·A.麦克丹尼尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 2.2「理论革新·合意困难操作化框架」；4.2「合意困难（Desirable Difficulties）」；1.1「全书哲学级定调」；8.1「理论局限·剂量难题」（其中2.2/2.3/4.2/6/8.1/9.1/9.2等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick: The Science of Successful Learning*, The Belknap Press of Harvard University Press, Cambridge, MA, 2014 first edition, print ISBN 978-0-674-72901-8, eBook ISBN 978-0-674-41937-7, xi + 313 pages. Peter C. Brown is a writer; Roediger and McDaniel are cognitive psychologists. Source coverage: Harvard University Press/De Gruyter official bibliographic record, frontmatter and complete contents; author-collaborator resource page summarizes Chapters 1–8. No continuous chapter text was obtained, so all chapter mappings are topic-level only and all Skill procedures remain library operationalizations.
+source_chapter:原著正式章节锚点：Chapter 4 “Embrace Difficulties”（p.67），并关联第2—3章检索、间隔与穿插练习。Desirable difficulties来自Robert与Elizabeth Bjork研究传统，不是Brown、Roediger、McDaniel原创术语；书中为综合介绍。旧解析文件2.2/2.3/4.2/6/8.1/9.1/9.2均为内部锚点。
 tags: [desirable-difficulties, effortful-learning, productive-struggle, difficulty-calibration, Bjork]
 related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-spacing-schedule, cangjie-m106-interleaving-variation, cangjie-m106-fluency-calibration]
 ---
