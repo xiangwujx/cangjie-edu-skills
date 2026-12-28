@@ -3,7 +3,8 @@ name: cangjie-m115-trial-match-learning
 description: |
   当你面对多种学习方法不知选哪个、或试了一种就断定"不适合我"、想把选择变成可控实验时使用。语言信号：「这么多方法到底选哪个」「试了两天没效果就换了」「怎么知道哪种适合我」「试错是不是浪费时间」。适用于自学选路线、培训方案比选、给方法做 A/B 验证；不适用于需要长期坚持才见效的方法评估，也不鼓励无限换法。英文触发：trial and match / learning method selection / A/B trial / two-week observation / serialized trial.
 source_book: 《学会学习》 斋藤孝
-source_chapter: 二.2理论革新·相亲式学习；4.2相亲式学习（Trial-and-Match Learning）；六.第三步试配实验；三.第三环试配；9.1相亲式试错律
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列一.2/二.2/三/四.1/4.1/4.2/六/七/八/九等结构与跨书案例线索按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 二.2理论革新·相亲式学习；4.2相亲式学习（Trial-and-Match Learning）；六.第三步试配实验；三.第三环试配；9.1相亲式试错律（其中节次、模型、论点、流程与Part编号为解析文件内部锚点；明确列出的跨书作者/篇名线索另行保留）
 tags: [experiment, method-selection, trial-and-error, matching, observation]
 related_skills: [cangjie-m115-mismatch-attribution, cangjie-m115-learning-fit-diagnosis, cangjie-m115-need-verify]
 ---
