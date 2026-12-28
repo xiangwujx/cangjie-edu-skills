@@ -3,7 +3,8 @@ name: cangjie-m62-rig-interaction-format
 description: |
   当一个人对同类情境总有一套稳定预期（如"一哭就有人来""没人会帮我"），或你想让托育/团队的过渡与规则变得可预测、焦虑下降时使用。语言信号：「他怎么总用同一种方式预期」「为什么换了人就闹」「怎么让过渡更顺」「稳定格式怎么建」。适用于托育过渡设计、关系预期诊断、机构与团队规则设计、依恋模式理解；不适用于只追求活动丰富或一次性安排的场景。英文触发：RIG / generalized interaction / interaction format / predictable expectation.
 source_book: 《婴幼儿的人际世界》 丹尼尔·N.斯特恩
-source_chapter: 第二节「总纲与学术坐标」一「其五：记忆的单位是 RIG」；第三节「认知迁移建构」模型三「RIG」与迁移二「托育与幼儿园的稳定格式」
+source_edition: Daniel N. Stern, *The Interpersonal World of the Infant: A View from Psychoanalysis and Developmental Psychology*, Basic Books, 1985 first edition, ISBN 9780465034031, x, 304 pp. Source coverage limit: this root Skill set was checked against bibliographic and table-of-contents records only; the continuous 1985 original text was not read. The 2000 Basic Books paperback is described by the publisher as the first paperback edition with an added author introduction, not treated here as a fully revised second edition.
+source_chapter: 解析文件内部锚点：第二节“总纲与学术坐标”及第三节模型三、迁移二。1985年原著正文未读取；RIGs为理论术语，当前章节定位仅作解析文件线索，不冒充已核验的原著正式章节。
 tags: [RIG, interaction-format, expectation, transition-routine, memory]
 related_skills: [cangjie-m62-core-self-four-pillars, cangjie-m62-attunement, cangjie-m62-language-split, cangjie-m62-recognition-conditions-audit]
 ---
