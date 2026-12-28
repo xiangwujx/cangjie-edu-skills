@@ -3,7 +3,8 @@ name: cangjie-m68-educated-hope
 description: |
   当你做完了批判与诊断，却陷入"看透了一切但什么都做不了"的犬儒，或需要在改革、社区行动、教师互助中维持有依据的行动意愿时使用。语言信号：「批判完又怎样」「看透了但没用」「是不是太理想主义」「怎么不陷入犬儒」。适用于教育改革、社区行动、团队互助、批判之后的建设；不适用于用"希望"掩盖资源与制度困境，也不适用于盲目乐观的鸡汤场合。英文触发：educated hope / critical hope / anti-cynicism / Bloch / possibility.
 source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3论点7；三.3概念表（educated hope）；四.1模型M5；六.1框架F4/框架F1；七.3学术争议（比斯塔）；《教育学与希望的政治》
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
+source_chapter: 三.3论点7；三.3概念表（educated hope）；四.1模型M5；六.1框架F4/框架F1；七.3学术争议（比斯塔）；《教育学与希望的政治》（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [educated-hope, anti-cynicism, praxis, possibility, critical-pedagogy]
 related_skills: [cangjie-m68-transformative-intellectual, cangjie-m68-border-crossing-pedagogy, cangjie-m68-ideological-critique]
 ---
