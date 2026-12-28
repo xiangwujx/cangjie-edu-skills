@@ -3,8 +3,8 @@ name: cangjie-m77-tacit-channel
 description: |
   当你面对"只可意会不可言传"的技能（手感、语感、直觉、品味），或发现讲得再清楚也学不会、必须靠做和泡才能掌握时使用。语言信号：「只可意会不可言传」「讲不清楚但会做」「手感/语感」「只给讲义不够」。适用于师徒制、技能训练、情境浸润、艺术与运动教学；不适用于可言明的规则性知识或纯理论记忆。英文触发：tacit knowledge / unconscious learning / polanyi / know-how / learning by immersion.
 source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第2章「理解学习的基础·无意识学习与默会知识」；4.2「默会知识与无意识学习（Tacit Knowledge & Unconscious Learning）」；9.1「默会通道意识」；第六节「第六步默会通道（Tacit）」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
+source_edition: Primary target: Knud Illeris, Danish *Læring*, second revised edition, Roskilde Universitetsforlag, 2006, 297 pages, ISBN 978-87-7867-335-0; first Danish edition 1999. Formal English translation: *How We Learn: Learning and Non-learning in School and Beyond*, translated by Margaret Malone, Routledge, 2007 first English edition; revised English second edition, Routledge, 2017, ISBN 978-1-138-68981-7. Source coverage limit: continuous Danish 1999/2006 text and English 2007 text were not read; 2017 English preview provides the preface, contents, Chapter 1 complete and part of Chapter 2 only. The chapter numbers below follow the 2017 English second-edition table of contents, not verified Danish original chapter numbering.
+source_chapter: 第2章「理解学习的基础·无意识学习与默会知识」；4.2「默会知识与无意识学习（Tacit Knowledge & Unconscious Learning）」；9.1「默会通道意识」；第六节「第六步默会通道（Tacit）」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）；上述章号依据2017年英文第二版目录，非已核验的丹麦语原著章号；解析文件内部编号继续视为内部锚点。
 tags: [tacit-knowledge, unconscious-learning, immersion, embodied, mentorship]
 related_skills: [cangjie-m77-kolb-cycle-check, cangjie-m77-triadic-checkup, cangjie-m77-nine-step-design-loop, cangjie-m77-barrier-unblock]
 ---
