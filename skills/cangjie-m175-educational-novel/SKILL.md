@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-educational-novel
 description: |
-  当你想把抽象的道理、规则或哲学问题讲给孩子/学员听，却苦于一说就变成说教或使用说明时使用。语言信号：「怎么讲才不枯燥」「孩子听不进去大道理」「让问题自己冒出来」「用一个故事带出道理」。适用于课程导入、价值观教育、思维启蒙、写教学情境、亲子共读；不适用于需要精确传递操作规范的培训，也不把它当成道德寓言或科普说明文。英文触发：philosophical novel / educational novel / story-based inquiry / teach through narrative.
+  当你想用故事承载哲学问题，让儿童通过人物处境、对话和推理进入探究，而不是直接接受说教时使用。语言信号：「用故事引出公平或自由问题」「怎么设计哲学小说」「让问题从情节中出现」。适用于P4C课程文本、思维启蒙和亲子共读；哲学小说是共同探究的起点，不能替代后续讨论。英文触发：philosophical novel / story-based inquiry / Harry Stottlemeier's Discovery / narrative for inquiry.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997. Companion text: Matthew Lipman, *Harry Stottlemeier's Discovery* (1974), a separate P4C philosophical novel.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part II关于课程文本与儿童哲学教学材料的讨论；配套小说*Harry Stottlemeier's Discovery* (1974)为独立课程作品。
