@@ -3,7 +3,8 @@ name: cangjie-m63-know-where-three-step
 description: |
   当你需要判断一个信息源"凭什么可信"、并让这条可信连接长期可用时使用。语言信号：「我凭什么信他」「哪里能找到可靠答案」「收藏了却找不到」。适用于信息甄别、专家定位、尽调、信源管理；不适用于纯事实记忆或直接可验证的一次性查询。英文触发：know-where / source credibility / locate verify maintain / trust but verify.
 source_book: 《连通主义学习理论》（论文 Connectivism: A Learning Theory for the Digital Age） 乔治·西蒙斯
-source_chapter: 第三节一「模型三 know-where」；第三节二「四问·问句四」；第四节二「动作三判真」；第二节一「核心立论其三」
+source_edition: George Siemens, “Connectivism: A Learning Theory for the Digital Age,” *International Journal of Instructional Technology and Distance Learning*, Vol. 2, No. 1, January 2005, pp. 3–10, ISSN 1550-6908. Primary source: official journal issue PDF. The complete 2005 article was read; the preceding Editor’s Note is editorial material, not Siemens’s text. The paper is theoretical argument and literature synthesis, not an empirical study with its own sample or effect statistics.
+source_chapter: 原文正式章节锚点：Section 1 “Introduction”、Section 6 “Connectivism”及Section 8 “Conclusion”中关于know-where的论述。“定位—判真—维持”三步是本库操作化，不是Siemens原文提供的固定程序。
 tags: [know-where, credibility, source-evaluation, verification, information-literacy]
 related_skills: [cangjie-m63-network-lens, cangjie-m63-pipeline-audit, cangjie-m63-decision-trace, cangjie-m63-connectivism-boundary-guard]
 ---
