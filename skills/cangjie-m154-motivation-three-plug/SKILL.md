@@ -6,7 +6,7 @@ source_book: 《聪明教学7原理：基于学习科学的教学策略》 Susan
 source_edition: *How Learning Works: Seven Research-Based Principles for Smart Teaching*, 1st ed., Jossey-Bass/Wiley, 2010, ISBN 9780470484104; Chinese translation: 华东师范大学出版社, 2012, ISBN 9787561795965, 庞维国、徐晓波、杨星星等译
 source_chapter: 第三章（原理三；章首页66，正文66—90）；第二节原理三分条；第五节论点三／核心概念表「动机三要素」；第四节五步流程③燃；第六节SDT对读（蒸馏材料）
 tags: [motivation, expectancy-value, value-relevance, supportive-environment, engagement]
-related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover]
+related_skills: [cangjie-m154-development-climate-fit, cangjie-m154-prior-knowledge-probe, cangjie-m154-targeted-practice-feedback, cangjie-m154-self-regulated-handover, cangjie-m92-intrinsic-motivation-three, cangjie-m123-three-needs-audit, cangjie-m123-autonomy-support-five, cangjie-m184-self-efficacy-switch]
 ---
 
 # 动机三相插头：别骂机器懒，先查电源
