@@ -6,7 +6,7 @@ source_book: 《情境学习：合法的边缘性参与》 Jean Lave, Etienne We
 source_edition: *Situated Learning: Legitimate Peripheral Participation*, first edition, Cambridge University Press, 1991, ISBN 9780521423748 (paperback), DOI 10.1017/CBO9780511815355; Chinese translation: 华东师范大学出版社, 2004, 王文静译, ISBN 9787561736197
 source_chapter: 第4章（pp.89–118），重点参见「The place of knowledge: Participation, learning curricula, communities of practice」（pp.94–100）；共同体三维度的系统表述另见Wenger 1998，不归入本书原始模型。
 tags: [community-of-practice, shared-repertoire, knowledge-management, organizational-learning, identity]
-related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-participation-identity, cangjie-m155-learning-curriculum, cangjie-m155-ethnographic-case-abstraction]
+related_skills: [cangjie-m155-legitimate-peripheral-participation, cangjie-m155-participation-identity, cangjie-m155-learning-curriculum, cangjie-m155-ethnographic-case-abstraction, cangjie-m72-collegial-fact-culture, cangjie-m137-educative-teaching, cangjie-m177-pedagogical-tact]
 ---
 
 # 实践共同体：把学习安置在"共享事业"的栖息地里
