@@ -5,6 +5,7 @@ source_chapter: 8, Childhood Amnesia
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_preview
+claim_status: [textual_synthesis, operationalization]
 ---
 
 # 童年记忆与自我连续性分析
@@ -49,3 +50,8 @@ source_coverage: bibliographic_and_partial_preview
 
 ## 验收
 第8章目录和出版社简介支持主题定位；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分第一人称记忆、他人叙述、客观记录和事后推断。
+- [ ] 不把记忆缺口自动解释为创伤、人格断裂或临床失忆。
+- [ ] 对无法独立证实的童年细节保留不确定性。
