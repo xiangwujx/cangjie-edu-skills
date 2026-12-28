@@ -3,7 +3,8 @@ name: cangjie-m113-experience-not-content
 description: |
   当你发现"教材发了、内容讲了，学生就是没长本事"，或设计教学时只想着"教什么"而没想到"学生经历什么"时使用。语言信号：「讲了但没学会」「教什么vs学什么」「设计什么活动」「怎么让学生真的经历」。适用于课程与活动设计、培训勘景、教学设计评审；不适用于纯知识传递的记背任务或只需分发材料的场合。英文触发：learning experience / learner-environment interaction / arrange experiences / experience vs content.
 source_book: 《课程与教学的基本原理》 拉尔夫·温弗雷德·泰勒
-source_chapter: 第二章「提供哪些教育经验」；核心立论④⑤；认知迁移体系·模型3经验而非内容
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著第一至第四章按现有材料保留，模型、论点、概念表与认知迁移编号属于解析文件内部锚点。
+source_chapter: 第二章「提供哪些教育经验」；核心立论④⑤；认知迁移体系·模型3经验而非内容（其中模型、论点、概念表及认知迁移编号为解析文件内部锚点；明确列出的原著章号与章名另行保留）
 tags: [learning-experience, interaction, activity-design, curriculum, facilitation]
 related_skills: [cangjie-m113-four-questions-loop, cangjie-m113-organization-three-principles, cangjie-m113-evaluation-as-contrast]
 ---
