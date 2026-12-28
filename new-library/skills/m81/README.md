@@ -50,3 +50,6 @@ m81已建立11项核心Skill并通过内部逻辑与职责交叉审查；这不�
 
 验收范围：internal_coherence_only。
 source_coverage：bibliographic_and_partial_text。
+
+## 2026-12-28结构补充
+十一项Skill已补入claim_status与按功能定制的quality_checks；R/I/A1/A2/E/B结构复核通过。1991年重印本选段不等于1926年初版逐页校勘。
