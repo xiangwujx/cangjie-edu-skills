@@ -3,8 +3,8 @@ name: cangjie-m81-use-before-manual-reading
 description: |
   当你想读懂一个理论如何成长，或手里有一本"过时但重要"的经典、不确定该从中读什么时使用。语言信号：「读他的哪本书入门」「这本旧的还有价值吗」「理论是怎么演变的」。适用于经典阅读规划、理论发生学分析、作者思想分期、读书笔记设计；不适用于只想快速获取现成结论的场合。英文触发：read the theory's evolution / early versus mature work / pre-use manual / genetic reading of an author.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
-source_chapter: 2.4「层级价值与范式意义」；2.1「哲学级定调」；3.3「实操方法论」其三；6.2「核心概念谱系·使用前说明书」；8.2「三层书单」；10「SQ3R 阅读法」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
+source_edition: Primary source: Л. С. Выготский, *Педагогическая психология: Краткий курс*, 1926 first Russian edition, Работник просвещения, Москва, 348 pages. Formal English translation: *Educational Psychology*, translated by Robert Silverman, with an introduction by V. V. Davydov, St. Lucie Press, 1992/1997 edition, 416 pages; later 2020 electronic distribution is not a new Russian original edition. Source coverage limit: Russian first-edition bibliographic record and 19-chapter structure verified; continuous authorial Russian text was not obtained/read. The English archive currently exposes only Chapters 12–13, insufficient to claim full-text coverage. Do not import later 1930s cultural-historical theory or 1934 *Thinking and Speech* concepts into the 1926 book.
+source_chapter:中文解析文件内部锚点： 2.4「层级价值与范式意义」；2.1「哲学级定调」；3.3「实操方法论」其三；6.2「核心概念谱系·使用前说明书」；8.2「三层书单」；10「SQ3R 阅读法」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）；这些节次、模型、框架、论点和步骤均非1926年原著正式章节号。原著正式结构为19章，但当前未取得足够连续正文，故不为本Skill指定未经核验的原著章号。
 tags: [reading, theory-evolution, intellectual-history, classics, genetics]
 related_skills: [cangjie-m81-version-boundary-citation, cangjie-m81-instruction-leads-development, cangjie-m81-five-step-translation-loop, cangjie-m81-foreign-theory-critique]
 ---
