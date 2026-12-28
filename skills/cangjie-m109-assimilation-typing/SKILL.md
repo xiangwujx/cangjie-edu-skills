@@ -3,7 +3,8 @@ name: cangjie-m109-assimilation-typing
 description: |
   当你设计一个新概念/新单元的教学，不确定该用演绎讲解、归纳概括还是并列比较，或想判断学生把新知挂进旧知的方式时使用。语言信号：「该归纳还是演绎」「新旧知识什么关系」「这是类属还是总括」「怎么教这个概念」。适用于概念教学、单元设计、课件结构编排；不适用于范式跃迁式学习（需摧毁旧框架）或纯技能程序训练。英文触发：subordinate learning / superordinate learning / assimilation / concept hierarchy.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_chapter: 三「推论二·同化」；4.2「同化（Assimilation）与三类学习」；第6章「STEP 2 同化类型判定」；4.3案例1「派生类属与相关类属的分野」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 三「推论二·同化」；4.2「同化（Assimilation）与三类学习」；第6章「STEP 2 同化类型判定」；4.3案例1「派生类属与相关类属的分野」（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [assimilation, subordinate, superordinate, concept-learning, instructional-path]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-meaning-form-matrix, cangjie-m109-five-step-lesson-loop]
 ---
