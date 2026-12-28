@@ -46,13 +46,40 @@
 新增两项的现代安全边界和可及性规则属于本Skill应用建模，不是Spencer原文中的标准化工具。
 
 
-## 五、可追溯来源
+
+## 五、1861年伦敦版章节页码与关键文本锚点
+
+Google Books目录给出的1861年伦敦版章节起始页：
+- 第一篇“What Knowledge is of Most Worth?”：p.1–55。
+- 第二篇“Intellectual Education”：p.56–104。
+- 第三篇“Moral Education”：p.105–143。
+- 第四篇“Physical Education”：p.144–190。
+
+关键原文校核：
+- 第一篇末段明确表示，无须先估计不同生活活动本身的重要性，因为Spencer认为科学知识对这些活动都具有准备价值；这直接否定了把五类活动做成严格等级表的旧Skill命名。
+- “a candid medical man”出现在第一篇讨论猩红热、过度学习与父母生理知识的段落；它不是“坦率教育”概念。第三篇关于成人反复威胁、规则随情绪变化、言行不一致的论述，才是moral-consistency Skill的直接依据。
+- 第二篇教学原则第4项明确把儿童知识发生顺序与人类知识历史进程相协调的主张归于Comte；其后以19世纪遗传传递假设作论证。此主张不能与Haeckel的生物发生律混为一谈。
+- 第三篇讨论自然后果时，明确设置幼儿接触剃刀必须立即制止的安全例外；同时包含归还、补偿、修复等与行为相关的后果。
+- 第四篇批评用正式体操替代自由游戏，认为游戏的多样动作与兴趣不能由单调操练完全替代；同篇也批评过度学习挤占身体活动和恢复时间。
+
+## 六、跨库方法校验
+
+本轮实际读取并用于边界校验的心理学库Skills：
+- m270「阶段是顺序，不是日历」：用于防止把Spencer的历史顺序假设变成儿童年龄表或统一发展时间表。
+- m247「外部标准到自我调节」：用于区分成人规则一致性与儿童内化标准；不能把“执行一致”误当成充分的道德发展机制。
+- m247「修复作为可观察示范」：用于补充成人示范的现代操作化；不把Spencer的19世纪管教立场直接等同于现代修复实践。
+- m247「三重后果审计」：用于区分自然/逻辑后果、旁观者替代性学习和个体自我标准；不能把Bandura的三重后果结构冒充Spencer的自然后果论。
+- m282「教育干预靶向交互」：用于审查身体活动与学习安排的交互和负荷；不把现代神经发展主张反向归因于Spencer。
+
+本轮在教育学库的Skill索引和代码搜索中未找到独立的通用“教育方法论Skill”入口，因此未声称调用该Skill；实际使用的是M164本书方法工具组与上述心理学库相关Skills。
+
+## 七、可追溯来源
 
 - Wellcome Collection，London: Williams and Norgate, [1861?]，vi + 190页，标注“stereotyped—third thousand”：https://wellcomecollection.org/works/sehnca5h
 - Google Books，Williams and Norgate, 1861，190页，目录列出四篇正文并提供全文版入口：https://books.google.com/books?id=-x0CAAAAQAAJ
 - Project Gutenberg，*Essays on Education and Kindred Subjects*，1911重印本，包含Spencer 1861年5月原序及四篇教育论文：https://www.gutenberg.org/ebooks/16510
 - Open Library，New York: D. Appleton and Company, 1861，283页的美国版记录：https://openlibrary.org/books/OL23339067M/Education_intellectual_moral_and_physical
 
-## 六、结论
+## 八、结论
 
 M164形成九项可按需调用的Skill，覆盖四篇教育论文的主要方法主题。V2桌面情境测试、V3边界反例测试、九项Skill交叉调用和触发识别测试均已完成，相关记录已写入仓库。当前可标记为“书目身份与可读文本见证核验完成；九项Skill桌面逻辑审计通过”。尚未完成1861年伦敦版逐页对照校勘、真实课堂效果验证及现代医学主张验证。
