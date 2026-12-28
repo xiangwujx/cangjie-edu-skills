@@ -2,6 +2,7 @@
 name: cangjie-m149-learning-hierarchy
 description: |
   当学生"讲了不懂、练了不会"，你怀疑是前置基础缺失时；或要把一个复杂技能排成"先教什么、后教什么"的顺序时使用。语言信号：「学生总是学不会是不是基础没打好」「应该先教哪一步」「为什么下位规则没掌握就解不了大题」。适用于数学/语法/操作流程/诊断推理等结构良好领域的排序与前测补缺；不适用于创造性技能、价值判断等难分解的整体能力，也不把层级当心理发展顺序。英文触发：learning hierarchy / prerequisite skills / task analysis / cumulative learning.
+  边界：聚焦学习结果、能力层级及其学习条件；若需要把具体任务拆成步骤并绘制先决条件依赖图，使用M150的任务分析工具。
 source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
 source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
 source_chapter: 原著主题锚点：智力技能的学习层级与先决能力。解析材料锚点：第三节学习层级模型、表4及第四节层级分析；具体原著页码待逐页复核。

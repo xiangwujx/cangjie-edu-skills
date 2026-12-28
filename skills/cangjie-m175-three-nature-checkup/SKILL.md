@@ -2,6 +2,7 @@
 name: cangjie-m175-three-nature-checkup
 description: |
   当你需要复盘一堂课或一次讨论，检查是否适当关注批判性、创造性和关怀性思维时使用。语言信号：「只有批评没有新方案」「讨论有没有考虑受影响的人」「思维教育是否过于单一」。适用于P4C课程和讨论复盘；理论来自Lipman后续著作，三维是检查视角，不要求每项任务等权或全部覆盖。英文触发：critical creative caring thinking / three dimensions of thinking / thinking audit.
+  边界：聚焦一次具体课堂或讨论中批判、创造、关怀思维是否得到适当关注；若需要理解三维思维理论本身及其相互作用，使用M176。
 source_book: 跨书扩展Skill，三性思维理论依据为Matthew Lipman, *Thinking in Education*（1991/2003）；课堂探究应用背景关联Lipman、Sharp与Oscanyan合著的*Philosophy in the Classroom*（1980年第二版）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997. Main theory source: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
 source_chapter: 主要来源为Lipman, *Thinking in Education* (1991; 2nd ed. 2003)中关于critical thinking、creative thinking与caring thinking的讨论；*Philosophy in the Classroom* (1980)仅提供P4C课堂背景，不作为三分法直接来源。

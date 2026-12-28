@@ -2,6 +2,7 @@
 name: cangjie-m93-reconceptualization-shift
 description: |
   当你发现一个议题被"怎么做、怎么开发、怎么交付"的技术话语垄断，想知道它背后是谁的理解、谁的经验时使用。语言信号：「这课该怎么上」「怎么设计/开发出来」「是不是只盯流程」「谁的经验被代表」。适用于教研转型、课程设计、论文选题升级、改革文本分析；不适用于需要立刻产出可执行方案的交付场合，也不把本 skill 当成否定技术开发的理由。英文触发：reconceptualization / from development to understanding / curriculum as text / whose knowledge.
+  边界：聚焦判断何时需要从课程开发/技术问题转向课程理解问题，属于理论取向的转变；若已确定转向，需要按步骤改写研究问题，使用M94。
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
 source_edition: William F. Pinar, *Autobiography, Politics, and Sexuality: Essays in Curriculum Theory, 1972–1992*, Peter Lang, New York, 1994, 278 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 2, ISBN 0-8204-1849-8 / 9780820418490. This is a collection of 15 essays/papers from different years, not a single continuous monograph. Shirley R. Steinberg wrote the Editors' Introduction (pp.vii–x); Pinar wrote the author Introduction. Source coverage: 1994 edition bibliographic record, full contents and original publication years checked; Pinar's 1975 “The Method of Currere” original paper (ERIC ED104766) read in full; 1978 “What is the Reconceptualization?” original paper abstract and partial text checked; other essays are currently represented by contents and bibliographic records only.
 source_chapter:原始论文正式锚点：Pinar, “What is the Reconceptualization?”（1978），1994合集Chapter 6, pp.63–76；原始期刊版本为*Journal of Curriculum Studies* 10(3), 1978, pp.205–214，另有1979年版本。原文把reconceptualization描述为课程研究领域的多元智识运动，不是统一学派或单一流程；当前仅取得摘要/部分正文。旧解析文件论10、M4、J10和节次为内部锚点。
