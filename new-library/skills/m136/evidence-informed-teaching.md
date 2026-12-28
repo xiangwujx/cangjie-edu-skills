@@ -1,15 +1,18 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 7 title and page range verified. Full chapter text not line-verified."
-claim_status: provisional_source_limited
+claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The chapter title identifies examples in history, mathematics, and science; the operational cycle below is a library synthesis and must not be attributed verbatim to the committee."
----
+status: provisional_source_limited
+internal_review: passed
+acceptance_scope: internal_coherence_only
+source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-evidence-informed-teaching
 description: Connect subject-specific teaching decisions with evidence about how learners understand and use knowledge.
 source_chapters:
   - "Chapter 7, Effective Teaching: Examples in History, Mathematics, and Science, pp. 143–177"
-
+---
 # 循证教学与学科适配
 ## R — Role
 把学习科学原则转化为符合学科知识结构的教学设计，并用学习证据检验效果。
