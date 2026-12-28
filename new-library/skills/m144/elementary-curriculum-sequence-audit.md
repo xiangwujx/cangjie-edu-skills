@@ -1,15 +1,17 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters VII–X reviewed."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The integrated curriculum audit is a library synthesis of Pestalozzi's elementary means, not a named source checklist."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-elementary-curriculum-sequence-audit
 description: Audit whether early curriculum develops clear concepts through coordinated work in number, form, and language.
 source_chapters:
   - "Letters VII–X"
-
+---
 # 基础课程顺序与三要素协同审查
 ## R — Role
 检查基础课程是否围绕同一对象协调发展数量、形式和语言认识，并逐步形成清晰概念。
