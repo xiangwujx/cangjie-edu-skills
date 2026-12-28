@@ -3,45 +3,45 @@ name: cangjie-m174-scribble-archive
 description: |
   当你想为孩子（或学习者）建立一份长期、可复查的成长档案，用形态编年而非单张作品来观察发展，或想让"阶段判断"有据可查时使用。语言信号：「给孩子留个成长记录」「怎么长期跟踪发展」「就这一张能说明问题吗」「建立作品档案」。适用于家庭教育、儿童发展研究、教学档案袋评估；不适用于一次性作品评价，也不把档案当阶段测试的工具。英文触发：scribble archive / developmental portfolio / longitudinal collection / growth record.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
-source_edition: 1st ed., Basic Books, New York, 1980, 280 pp., ISBN 0465004512. Paperback reprint, Basic Books, 1982, ISBN 9780465004553. Chinese translation: *艺术涂抹：论儿童绘画的意义*, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. Important external source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969.
-source_chapter: 全书对Kellogg儿童画档案及Gardner所讨论的儿童绘画材料的分析；档案化成长记录是本Skill的现代应用，不是本书原著规定的标准化portfolio程序。
+source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
+source_chapter: Gardner, *Artful Scribbles* (1980), “First Scribbles”及“The Developmental Course of Scribbling”；主要档案来源为Rhoda Kellogg, *Analyzing Children's Art* (1969)。个人成长档案为Skill现代迁移。
 tags: [archive, portfolio, longitudinal, documentation, development-tracking]
 related_skills: [cangjie-m174-four-stage-observation, cangjie-m174-oscillation-permission, cangjie-m174-scribble-observation-loop]
 ---
 
 # 涂鸦档案：用长期形态编年替代单张判断
 
-## R — 原文 (Reading)
+## R — 原始材料来源 (Reading)
 
-【来源区分】
+Rhoda Kellogg在*Analyzing Children's Art* (1969)中系统整理了大量幼儿涂鸦和绘画材料；书目介绍通常称其研究了数十万幅儿童作品。具体数量在不同二手资料中不一致，因此不固定写成“百万幅”。
 
-Kellogg的儿童画档案及其形态分类是Gardner讨论儿童绘画发展时使用的重要研究材料。为单个儿童建立长期作品档案，是本Skill据此提出的现代应用建议；不能将其写成Gardner原著规定的标准化程序或作者明确提出的“档案伦理”。
+Gardner在《Artful Scribbles》中讨论并使用Kellogg等人的研究材料。个人长期档案袋是本Skill的现代应用，不是Gardner原著规定的标准化portfolio程序。
 
 ---
 
 ## I — 方法论骨架 (Interpretation)
 
-Gardner在本书中讨论并借助Rhoda Kellogg的儿童画研究与档案材料。儿童画档案及相关形态分类的原始采集工作主要归于Kellogg，不能写成Gardner本人建立的“百万儿童画档案”。本Skill据此提出为单个儿童建立长期作品记录的现代应用建议。
+Kellogg的大规模儿童绘画资料说明，研究儿童涂鸦需要保存作品、时间和分类信息，而不能只依赖成人回忆或单张精选作品。Gardner在《Artful Scribbles》中讨论儿童绘画的发展与意义。
 
-本Skill的操作机制是“用编年抵抗快照”：单张作品不足以支持稳定的发展判断，按时间保存作品有助于比较形态变化、任务条件与儿童自己的解释。该机制属于蒸馏者的应用设计，不将其归为Gardner提出的标准化档案法或“档案伦理”。
+本Skill将其迁移为个体成长档案：按时间保存作品、任务、材料、儿童说明和必要反馈，使观察者能够比较同一儿童在不同时间和条件下的表现。档案的价值是可追溯和支持纵向观察，不自动产生客观分数，也不自动证明能力增长。
 
-这一方法可迁移到任何成长记录场景：学生作品档案袋、技能学习日志、组织知识沉淀——凡需"看清过程"，就把快照变成编年。
+关键边界：Kellogg的历史研究档案、Gardner的原著分析和本Skill建议建立的个人档案是三个不同层次，不能混为同一方法。
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原始研究与Skill迁移 (Past Application)
 
-### 案例 1：Kellogg儿童画档案（外部研究来源）
-- **问题**：如何发现涂鸦的发展秩序？
-- **方法论的使用**：Kellogg长期收集并分析儿童画材料，形成形态分类研究；Gardner在本书中讨论并借助这项研究。
-- **结论**：长期大规模收集让形态秩序显形。
-- **结果**：为理解Gardner所讨论的儿童绘画发展研究提供重要背景；四阶段分类的来源归于Kellogg。
+### 案例 1：Kellogg儿童绘画资料
+- **问题**：如何研究大量幼儿涂鸦中的形式和发展变化。
+- **方法论的使用**：Kellogg长期收集、标记和分类儿童绘画材料。
+- **结论**：有时间和分类信息的原始作品可支持发展研究。
+- **结果**：该档案属于Kellogg，不是Gardner个人收集的“百万幅作品”；不同来源对总量说法不一。
 
-### 案例 2：单个儿童的长期作品记录（本Skill的应用迁移）
-- **问题**：家长如何把档案法用于自家孩子？
-- **方法论的使用**：按约定周期保存作品，并记录日期、任务、材料、儿童说明和可观察形态。
-- **结论**：纵向记录有助于复查变化，但不能单凭档案推断固定发展阶段。
-- **结果**：形成可调整的家庭或教学记录方案；季度频率是示例，不是原著要求。
+### 案例 2：个人成长档案（本Skill迁移示例）
+- **问题**：如何避免用一张作品给儿童定性。
+- **方法论的使用**：按时间保存原作、任务说明、材料、儿童解释和反馈。
+- **结论**：连续样本有助于观察变化，但解释仍需结合条件。
+- **结果**：形成可追溯档案，不把档案当作标准化测验。
 
 ---
 
@@ -71,41 +71,35 @@ Gardner在本书中讨论并借助Rhoda Kellogg的儿童画研究与档案材料
 
 ## E — 可执行步骤 (Execution)
 
-1. **确定收集节奏**：约定固定周期（如每季度）收集孩子的涂鸦。
-   - 完成标准：形成明确的收集时间表。
-2. **规范标注**：每张作品标注日期、阶段（用四阶段坐标）、形态特征。
-   - 完成标准：每张有可复查的元数据。
-3. **保存原始件**：保留作品原貌（实体或数字扫描），不加工不筛选。
-   - 完成标准：档案保留原始样本，非精选集。
-4. **编年排列**：按时间排列，形成形态编年。
-   - 完成标准：能看到"前进—回摆—再前进"的轨迹。
-   - 判停条件：若样本稀疏（<5张），标注"编年不足"，暂不下阶段结论。
-5. **定期复盘**：每季度基于编年做一次形态描述复盘。
-   - 完成标准：产出"阶段变化+回摆记录"的复盘笔记。
+1. **确定档案用途**：明确用于教学反馈、发展观察、研究还是作品展示。
+   - 完成标准：用途和访问者明确。
+2. **建立记录模板**：包含日期、年龄、任务、材料、支持方式和儿童说明。
+   - 完成标准：每份作品都能还原基本情境。
+3. **保存原始材料**：保留作品原件或高质量影像，必要时保存草稿和修改。
+   - 完成标准：不只保留“最好看”的作品。
+4. **按时间整理**：可按月、学期或项目阶段归档。
+   - 完成标准：频率由课程和任务决定，不设统一硬门槛。
+5. **定期比较与反馈**：比较相似任务中的形式、表达和策略变化。
+   - 完成标准：说明变化及其可能条件，不直接给能力总分。
 
 ---
 
-## B — 边界 (Boundary) ★
+## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
+- 只需一次性展示或即时评分。
+- 没有保存和访问控制条件。
+- 试图仅凭绘画档案诊断心理疾病或家庭问题。
 
-- 一次性作品评价——无需长期档案。
-- 需要即时反馈的场合（档案是长期工具）。
-- 把档案当"阶段测试"来给孩子评级。
-
-### 作者在书中警告的失败模式
-
-- 档案的代表性偏差：凯洛格档案以美国中产阶级儿童为主，"普遍"边界未审。
-- 循环论证风险：用形态分类框架看档案，会"发现"预设的形态。
-
-### 作者的盲点 / 时代局限
-
-- 纸面档案在数字时代需续建（iPad 涂鸦改变形态统计）。
-- AI 识别与生成儿童画的时代，档案的判读方式待更新。
+### 理论边界与蒸馏者审计提示
+- 大规模历史资料属于Rhoda Kellogg，不是Gardner。
+- Kellogg资料总量在二手来源中说法不一，使用“数十万幅左右/大量资料”时也应注明来源，不固定写成百万。
+- 个人档案是Skill迁移，不是1980年原著的标准化评估流程。
+- 档案不自动证明成长、天赋或心理状态；需要结合任务、儿童说明和其他证据。
+- 儿童作品属于个人资料，保存、展示和分享应取得适当授权。
 
 ### 容易混淆的邻近方法论
-
-- 与教学档案袋（portfolio assessment）不同：本书档案用于发展观察与研究，非标准化评价工具。
+- 与作品集展示不同：本Skill优先保存发展过程和情境，不只选最佳成品。
 
 ---
 
