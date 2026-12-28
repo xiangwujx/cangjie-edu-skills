@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; Chapter 7 text accessible and reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-progressive-subject-matter-organisation
 description: Progressively organise subject matter from learners' current experience toward the structured knowledge of mature disciplines.
 source_chapters:
   - "Chapter 7, Progressive Organization of Subject Matter"
-
+---
 # 教材的渐进组织
 ## R — Role
 把学习者当前经验逐步发展为更广、更深、更有组织的学科知识。
