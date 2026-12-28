@@ -3,8 +3,8 @@ name: cangjie-m101-logic-triad-audit
 description: |
   当你面对一个关于"人如何获得某种能力/知识"的发展理论、学习方案或教育主张，想判断它是否逻辑完整、缺哪一块时使用。语言信号：「这理论说得通吗」「先天还是后天」「它少了什么环节」「怎么评估一个学习理论」。适用于评审发展理论、设计学习方案、写文献综述的框架自检；不适用于只需执行既定流程或纯记忆任务的场合。英文触发：initial repertoire / learning mechanism / theory audit / nature vs nurture / explanatory completeness.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部分及作者分工按现有材料保留，2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 开篇总起句（全文PDF逐字核验）；2.2核心立论第1-2条；3.1逻辑三段论框架；6.1核心论点2；6.3金句2（其中2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部锚点；明确列出的原著部分与作者分工另行保留）
+source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
+source_chapter:原著正式锚点：章节开篇p.33提出概念发展解释须说明初始表征资源、初始与成人表征的差异、使变化可能的学习机制。三要素是逻辑完整性要求，不自动证明理论经验上为真。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
 tags: [theory-audit, development, learning-mechanism, necessary-conditions, explanatory-framework]
 related_skills: [cangjie-m101-core-system-lens, cangjie-m101-bootstrapping-bridge, cangjie-m101-dual-case-juxtaposition, cangjie-m101-domain-split-design]
 ---
