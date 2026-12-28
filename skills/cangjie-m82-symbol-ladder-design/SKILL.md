@@ -3,8 +3,8 @@ name: cangjie-m82-symbol-ladder-design
 description: |
   当你要求别人"直接写出/直接抽象表达"却总卡住，或想为一件事找到更低一级的符号载体做阶梯时使用。语言信号：「有话说不出」「直接教写字行不行」「怎么把抽象的东西讲具体」。适用于写作教学、概念引入、宣讲可视化、从图示到文字的表达训练；不适用于必须直接用高级符号utures的专业场景。英文触发：symbol ladder / second-order symbols / pre-writing skills / lower-order sign scaffold.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第8章「书写前史（手势—绘画—象征—书写）」；第三节「模型四：符号层级/迁移四」；第二节「L6 书写是第二级符号系统」；第六节 J9、误用表；附录B「符号层级」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target edition: L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes*, Harvard University Press, 1978, 159 pages, edited by Michael Cole, Vera John-Steiner, Sylvia Scribner and Ellen Souberman, ISBN 0-674-57629-2. This is an English edited anthology, not a book compiled by Vygotsky himself. Its chapters combine different source texts (1930 unpublished manuscript, c.1931 manuscript/1960–1983 Russian collection, 1933 lecture/1966 article, 1935 posthumous collection) and editorial insertions. Source coverage limit: the 1978 Editors' Preface, relevant 1931/1935 Russian source texts and 1933 lecture's 1966 Russian publication were consulted; the 1930 source text for Chapters 1–4 remains textually disputed and is not treated as an authenticated original Russian manuscript.
+source_chapter: 第8章「书写前史（手势—绘画—象征—书写）」；第三节「模型四：符号层级/迁移四」；第二节「L6 书写是第二级符号系统」；第六节 J9、误用表；附录B「符号层级」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）；所列章号为1978年编辑集本目录章号，不等同单一俄文原著章节；第1—4章1930年源稿作者归属及原始文本存在争议，须按章节来源追踪表区分作者文本与编辑插入。解析文件内部节次/模型编号仍为内部锚点。
 tags: [symbol, writing, scaffold, representation, ladder]
 related_skills: [cangjie-m82-mediation-triangle, cangjie-m82-internalization-two-stage, cangjie-m82-mediation-boundary-guard, cangjie-m82-unit-double-stimulation]
 ---
