@@ -2,8 +2,9 @@
 name: cangjie-m167-living-ideas-link
 description: |
   当你学了一个理论却"讲不出来、用不上、没感觉"，想让知识真正进入自己的经验与行动时使用。语言信号：「懂了但说不出来」「知道但没感觉」「怎么真正内化」「理论和实际脱节」。适用于读书笔记、培训转化、概念教学、个人知识体系构建、科普表达；不适用于纯事实记背或不要求迁移的场景。英文触发：living ideas / active wisdom / connect knowledge to experience / internalize / make knowledge alive.
-source_book: 《教育的目的》 阿尔弗雷德·诺思·怀特海
-source_chapter: 4.2概念六：活观念（Living Ideas）/活跃的智慧（Active Wisdom）；六.步骤五（数学教学案例）；9.6处世方法论「'活观念'联结术」；1.2核心立论；第十节 终极一句话总括
+source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起），尤其知识运用、活跃智慧与惰性观念；Essay 6 “The Mathematical Curriculum”（p.116）为学科例证。三重联结模型为本Skill建构。
 tags: [living-ideas, active-wisdom, internalization, experience, transfer]
 related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stages, cangjie-m167-interdisciplinary-integration, cangjie-m167-style-audit]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stage
 
 ## I — 方法论骨架 (Interpretation)
 
-活观念是与经验动态结合、能够被运用、测试并与其他思想融合的知识；活跃的智慧是教育的终极产物——不是知识堆积，而是"利用知识的艺术"。怀特海的立论是："教育的全部目的，就是使人具有活跃的智慧；而活跃的智慧只能诞生于对惰性知识的持续抵抗之中。"它对抗的是把知识当作可打包进头脑的物品（packing articles in a trunk）。
+本Skill用“活观念”概括Whitehead关于知识应被理解、运用并联系经验的主张；它是对原著思想的概括性标签，不应当作作者定义过的独立技术术语。Whitehead明确强调教育是获得“运用知识的艺术”。怀特海的立论是："教育的全部目的，就是使人具有活跃的智慧；而活跃的智慧只能诞生于对惰性知识的持续抵抗之中。"它对抗的是把知识当作可打包进头脑的物品（packing articles in a trunk）。
 
 机制是"三重联结"：**一个个人经验联结、一个情感联结、一个行动联结**。没有这三重联结的知识即为惰性知识。活观念具有三性——动态性（处于持续生成 becoming 中）、关联性（必须与生命之流联结）、转化性（使经验从"给定性"转为"创造性"）。这样，知识从"被储存"转为"被使用"。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stage
 - **问题**：公式若脱离具体经验，就会沦为惰性程序。
 - **方法论的使用**：先展示生活中的圆形物体激发直觉（个人经验联结与惊奇）→ 讲解公式 → 让学生设计圆形花坛的面积计算方案（行动联结）。
 - **结论**：概念必须落地为具体经验才真正存活。
-- **结果**：知识由"会背公式"转为"能解决真实任务"，呼应概念六的转化性。
+- **结果**：示例设定的目标是让学习者在真实任务中调用数学知识；是否实现须以学习者作品和迁移表现检验。
 
 ### 案例 2：9.6"活观念"联结术的自我应用（9.6）
 - **问题**：学习任何理论后，如何防止它变成惰性知识？
@@ -122,6 +123,12 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-rhythm-three-stage
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（9.6三重联结术、4.2概念六、六.步骤五圆的案例、1.2核心立论、第十节总括多处佐证）／V2 ✓（可外推到读书笔记、培训转化、科普表达等书中未明说场景）／V3 ✓（"活跃的智慧只能诞生于对惰性知识的持续抵抗""知识保存得并不比鱼好"为反直觉判断）
-- **来源文件**：阿尔弗雷德·诺思·怀特海《教育的目的》@.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
+- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
+- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
+- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
+- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
+- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
+- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **审计日期**：2026-12-28
