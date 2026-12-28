@@ -1,0 +1,95 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 767,
+    "end": 773,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m166-question-reframing",
+      "related_skills": [
+        "cangjie-m166-nine-step-loop",
+        "cangjie-m166-thinking-classroom-three",
+        "cangjie-m166-knowledge-base-checkup",
+        "cangjie-m166-thinking-ignition-point"
+      ],
+      "blob_sha": "2f39f33f3ce083fb651397bdbf517f9b055b8440"
+    },
+    {
+      "id": "cangjie-m166-teacher-first-self-check",
+      "related_skills": [
+        "cangjie-m166-five-dimension-system",
+        "cangjie-m166-nine-step-loop",
+        "cangjie-m166-thinking-classroom-three",
+        "cangjie-m166-knowledge-base-checkup"
+      ],
+      "blob_sha": "8dd66197d54dca179e3d25fa65f0600516a6fc79"
+    },
+    {
+      "id": "cangjie-m166-thinking-classroom-three",
+      "related_skills": [
+        "cangjie-m166-nine-step-loop",
+        "cangjie-m166-question-reframing",
+        "cangjie-m166-teacher-first-self-check",
+        "cangjie-m166-knowledge-base-checkup"
+      ],
+      "blob_sha": "281ca2265a51e82d5efc48e66371d4e9349be1fc"
+    },
+    {
+      "id": "cangjie-m166-thinking-ignition-point",
+      "related_skills": [
+        "cangjie-m166-nine-step-loop",
+        "cangjie-m166-knowledge-base-checkup",
+        "cangjie-m166-five-dimension-system",
+        "cangjie-m166-thinking-classroom-three",
+        "cangjie-m170-symbol-mediation",
+        "cangjie-m172-symbol-system-analysis",
+        "cangjie-m173-symbol-system-lens",
+        "cangjie-m176-philosophy-concept-toolkit",
+        "cangjie-m178-reproductive-vs-productive",
+        "cangjie-m183-nine-step-creative-loop"
+      ],
+      "blob_sha": "77d8c59e5b5c2643f5c7be236f49a9ac4ee3b863"
+    },
+    {
+      "id": "cangjie-m167-few-but-deep",
+      "related_skills": [
+        "cangjie-m167-inert-ideas-audit",
+        "cangjie-m167-rhythm-three-stages",
+        "cangjie-m167-style-audit",
+        "cangjie-m167-freedom-discipline-calibration"
+      ],
+      "blob_sha": "103aab3bfe2d35353244e4d225e2230d04043d6b"
+    },
+    {
+      "id": "cangjie-m167-freedom-discipline-calibration",
+      "related_skills": [
+        "cangjie-m167-rhythm-three-stages",
+        "cangjie-m167-inert-ideas-audit",
+        "cangjie-m167-few-but-deep",
+        "cangjie-m167-style-audit"
+      ],
+      "blob_sha": "7d6f40f3898416c225e04fe1dd820f9ef94c76b4"
+    },
+    {
+      "id": "cangjie-m167-inert-ideas-audit",
+      "related_skills": [
+        "cangjie-m167-living-ideas-link",
+        "cangjie-m167-few-but-deep",
+        "cangjie-m167-style-audit",
+        "cangjie-m167-rhythm-three-stages"
+      ],
+      "blob_sha": "b9afde1dfd1fa51db05f5b8b97c40ff1bdad41f6"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
