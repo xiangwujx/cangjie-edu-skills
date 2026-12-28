@@ -118,6 +118,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 - part-of: `cangjie-m138-design-review-loop`（七步审查的第六步）
 
 - contrasts-with: `cangjie-m61-scaffolding-fading`（M138聚焦认知负荷与专长逆转条件下的渐退，M61聚焦学习者支持的综合设计）
+- contrasts-with: `cangjie-m104-scaffolding-fading`（M138聚焦认知负荷与专长逆转条件下的渐退，M104关注协作与认知责任分配中的支架）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第三节M4、表6-1、表4-1第六步、表6-2 J9、第二节论9多处佐证）／V2 ✓（可外推到师徒制、分层教学等书中未明说场景；章序【待核实】如实标注）／V3 ✓（"对新手有效的支架对专家有害""专长逆转不是专家不用教"为反直觉判断）
