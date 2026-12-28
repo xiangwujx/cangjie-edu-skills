@@ -42,7 +42,7 @@ definition-waypoint是横向概念审查工具，可在定义、学科边界或�
 
 ## 五、当前状态
 
-七项新稿均为draft。完成逐项复核、元数据统一、交接与边界检查后，方可按internal_coherence_only验收。原著覆盖不得因内部逻辑验收而提升。
+七项Skill均已accepted，验收范围为internal_coherence_only；六项专项技能加一项协调器的职责分层和调用关系已通过交叉审查。原著覆盖仍为bibliographic_and_partial_toc，2002年第一版连续正文未读取。2026-12-28按新库FRAMEWORK补入claim_status与quality_checks；本次结构复核不提升原著覆盖等级。
 
 
 ## 六、第二轮交叉复审结果
