@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 11, Next Steps for Research
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第11章直接支持use-inspired research与研究—实践双向连接；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 同时记录研究如何回应实践问题、实践如何反向影响研究议程。
+- [ ] 保留研究方法、数据质量和证据标准。
+- [ ] 不把双向交流误写成取消研究者与实践者的不同责任。
