@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_theme_boundary_only
 claim_status: edited_volume_themes_plus_analyst_operationalization
 tags: [reggio-emilia, hundred-languages, early-childhood-education]
-related_skills: [cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-emergent-project-inquiry, cangjie-m121-teacher-as-researcher-co-learner]
+related_skills: [cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-emergent-project-inquiry, cangjie-m121-teacher-as-researcher-co-learner, cangjie-m123-autonomy-supportive-context-design]
 ---
 
 # 儿童形象与能动性：从能力、关系和潜能理解儿童
