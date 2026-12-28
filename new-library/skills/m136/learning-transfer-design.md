@@ -4,12 +4,14 @@ source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 3 tit
 claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "Transfer conditions and procedures are library operationalizations of the chapter topic; do not present them as direct quotations."
-status: provisional_source_limited
+status: superseded
+superseded_by: how-people-learn-transfer-design-and-assessment
+supersession_reason: "The operational transfer-design role is covered more completely by the 2000 Expanded Edition Skill M95. Retained only as a bibliographic trace to the 1999 first edition; do not trigger as an independent workflow."
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
 name: cangjie-m136-learning-transfer-design
-description: Design and assess transfer beyond the exact examples used during instruction.
+description: Retained as a source-edition record for the 1999 first edition; use M95 transfer-design-and-assessment for active transfer design.
 source_chapters:
   - "Chapter 3, Learning and Transfer, pp. 39–66"
 ---
