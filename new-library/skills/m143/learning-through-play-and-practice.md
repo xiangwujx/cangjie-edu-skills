@@ -47,3 +47,5 @@ source_chapters:
 - cangjie-m125-writing-reading-development-sequence
 - habit-and-self-government
 - psychological-logical-alignment
+- cangjie-m127-life-problem-mathematics-inquiry
+- bruner-early-probabilistic-reasoning
