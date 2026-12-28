@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: source_and_model_scope_with_edition_limits
 claim_status: original_book_claims_plus_later_gti_model_material_and_operational_extension
 tags: [gordon, parent-effectiveness-training, communication, family-education]
-related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-active-listening, cangjie-m112-no-lose-conflict-resolution]
+related_skills: [cangjie-m112-behavior-window-problem-ownership, cangjie-m112-active-listening, cangjie-m112-no-lose-conflict-resolution, cangjie-m129-class-family-meeting-problem-solving, noddings-home-conditions-audit, cangjie-m123-reward-and-intrinsic-motivation-evidence]
 ---
 
 # 父母权力审查：区分控制、影响与共同决策
