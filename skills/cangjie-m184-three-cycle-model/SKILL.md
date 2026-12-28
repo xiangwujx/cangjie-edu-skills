@@ -1,7 +1,7 @@
 ---
 name: cangjie-m184-three-cycle-model
 description: |
-  当你要分析一次学习或表现为何成败，想把"结果"翻译成可诊断、可干预的过程时使用。语言信号：「同样教为什么有人学不会」「我这次没学好断在哪」「.nc 先做什么后做什么」「事后怎么复盘」。适用于学习诊断、教学干预设计、自我复盘模板、教练与辅导；不适用于情绪危机处理或纯粹享受型活动。英文触发：three-cycle model / forethought performance reflection / self-regulated learning / process diagnosis。
+  当你要分析一次学习或表现为何成败，想把"结果"翻译成可诊断、可干预的过程时使用。语言信号：「同样教为什么有人学不会」「我这次没学好断在哪」「事前、事中、事后分别先做什么」「事后怎么复盘」。适用于学习诊断、教学干预设计、自我复盘模板、教练与辅导；不适用于情绪危机处理或纯粹享受型活动。英文触发：three-cycle model / forethought performance reflection / self-regulated learning / process diagnosis。
 source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
 source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
 source_chapter: Zimmerman, B. J. (2000). “Attaining Self-Regulation: A Social Cognitive Perspective.” In *Handbook of Self-Regulation*, pp.13–39；并参照本书第二版第1章对社会认知模型的介绍。三循环模型不能笼统归为本书两位编者共同提出。
