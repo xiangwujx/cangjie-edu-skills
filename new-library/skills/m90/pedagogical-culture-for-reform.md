@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
+related_skills: [sato-vision-leadership, sato-gradual-reform-path, bruner-institutional-support-teacher-professionalism, cangjie-m134-school-wide-system-diagnosis]
 ---
 
 # 教师教育学文化与改革实施
