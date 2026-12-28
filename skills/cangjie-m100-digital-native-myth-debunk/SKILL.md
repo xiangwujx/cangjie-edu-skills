@@ -3,7 +3,8 @@ name: cangjie-m100-digital-native-myth-debunk
 description: |
   当有人用"年轻人天然就是数字原住民、天生会用技术"来为教学/产品设计辩护、或据此推卸教学责任时，想拆解这个神话、看到真实的分化时使用。语言信号：「年轻人天生就会」「数字原住民不需要教」「孩子比我们懂技术」「代际差异是天然的」。适用于教学设计、产品用户假设审查、培训需求分析、写教育评论；不适用于确实存在真实代际差异且需要针对性教学的场景（需保留差异真实性）。英文触发：digital natives myth / digital immigrants / generational myth / naturalized difference / Prensky critique.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
-source_chapter: 第2节核心立论其五「数字原住民神话批判」；第4节F5原住民神话批判；第7节具名对手（普伦斯基的辩护）；第6节金句③；第8节认知迁移
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、表格和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 第2节核心立论其五「数字原住民神话批判」；第4节F5原住民神话批判；第7节具名对手（普伦斯基的辩护）；第6节金句③；第8节认知迁移（解析文件内部锚点，非原著正式章节）
 tags: [digital-natives, myth, generational, naturalization, equity, pedagogy]
 related_skills: [cangjie-m100-second-level-divide, cangjie-m100-hundred-year-analogy, cangjie-m100-institutional-assumption-audit, cangjie-m100-three-question-audit]
 ---
