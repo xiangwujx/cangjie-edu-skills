@@ -3,8 +3,8 @@ name: cangjie-m101-bootstrapping-bridge
 description: |
   当学习者已有粗略直觉，却要获得精确符号概念（整数、分数、数词系统），且"讲了定义还是不会用"时使用。语言信号：「数概念怎么教」「符号阶段能跳过吗」「有直觉但到不了精确」「怎么从模糊到精确」。适用于数学概念教学、符号系统引入、从近似量到精确量的跨越设计；不适用于直觉类精细校准或纯技能操作流程。英文触发：bootstrapping / number words / symbolic scaffolding / conceptual discontinuity / exact integer.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部分及作者分工按现有材料保留，2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 第二部分（凯里执笔）；2.2核心立论第4条；3.1自举跨越模型；3.3实操方法论其二；6.2核心概念谱系「自举」；6.3金句7（其中2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部锚点；明确列出的原著部分与作者分工另行保留）
+source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
+source_chapter:原著正式锚点：Part II “The Acquisition of Numerical Knowledge”（Carey执笔，pp.49–65），尤其Quinian bootstrapping相关段落。自举构成包括占位结构、部分解释、类比建模和归纳跃迁；旧Skill四步可作本库教学操作化，不是作者规定的固定教学程序。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
 tags: [bootstrapping, number-concept, symbolic-scaffolding, discontinuity, exact-integer]
 related_skills: [cangjie-m101-dual-system-number, cangjie-m101-within-core-calibration, cangjie-m101-domain-split-design, cangjie-m101-logic-triad-audit]
 ---
