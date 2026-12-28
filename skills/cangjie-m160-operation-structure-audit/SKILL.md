@@ -91,3 +91,5 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governanc
 - **scheme治理**关注可重复、可推广的行动及其协调；本Skill进一步检查是否形成内化、可逆、保留不变量并组成系统的operation。
 - **knowledge dichotomy**区分知识来源与抽象类型；本Skill检查操作结构本身的性质。
 - **equilibration engine**涉及Piaget后续平衡化理论，是补充理论，不等同于本书直接提出的操作结构审计。
+
+- **验收状态**：已核对1971年Norton Library重印本中第二讲操作/结构定义及第三讲scheme与协调论述；本Skill为直接原著概念的操作化迁移，尚待V2/V3测试。
