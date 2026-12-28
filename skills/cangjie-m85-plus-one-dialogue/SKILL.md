@@ -3,8 +3,8 @@ name: cangjie-m85-plus-one-dialogue
 description: |
   当你想说服别人、推动对方道德认知升级，却发现"讲太深听不懂、讲太浅没触动"时，用"只高一级"的论证去撬动对方，而非灌输最高道理。语言信号：「讲深了他不懂」「怎么说到他心里」「说服不了」「argument太跳跃」。适用于道德讨论课、亲子沟通、团队说服、培训引导；不适用于对方完全零基础的新知灌输，也不把 +1 当成保证行为改变的万能药。英文触发：plus-one rule / one stage above / zone of proximal moral development / scaffolding dialogue.
 source_book: 《道德教育的哲学》 劳伦斯·柯尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列“方法论篇/公正团体篇/规范框架/模型/论点”等结构按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 第5章「问题与操作化·五步流程第②步 设计+1讨论」；第3章「F5 教育框架：+1规则与布拉特实验」；第8章「模型2 +1规则」；第4章「教育原理篇」（解析文件内部锚点，非原著正式章节；具体对应原著篇章与页码尚待核验）
+source_edition: Lawrence Kohlberg, *The Philosophy of Moral Development: Moral Stages and the Idea of Justice*, Harper & Row, San Francisco, 1981 first edition, 441 pages, *Essays on Moral Development*, Vol. 1, ISBN 0-06-064760-4 / 9780060647605. This is an essay/chapter collection, not a single-author monograph: Chapter 3 is co-authored with Rochelle Mayer, Chapter 7 with Donald Elfenbein, and Chapter 9 with Clark Power. Source coverage limit: full 10-chapter table of contents, chapter authorship and bibliographic records checked; continuous 1981 collection text not read. The 1971 original text for Chapter 1 was read; other original papers and abstracts have varying partial access. Do not attribute every chapter or later method to Kohlberg alone.
+source_chapter:无可确认的1981年卷集专属章节锚点。“+1规则”与Blatt/Kohlberg道德讨论研究相关，需追溯相应原始研究，不得写成该1981年卷集提出的固定五步流程。解析文件中的第5章/第3章/第8章/第4章均为内部锚点。
 tags: [plus-one, dialogue, scaffolding, moral-education, persuasion]
 related_skills: [cangjie-m85-stage-diagnosis-lens, cangjie-m85-dilemma-interview, cangjie-m85-just-community]
 ---
