@@ -2,8 +2,9 @@
 name: cangjie-m176-philosophy-concept-toolkit
 description: |
   当你想把哲学从"玄谈"变成可操作的思维工具，或学科教学里想给"理由、证据、真、正义"这些概念一个清晰的训练场时使用。语言信号：「哲学有什么用」「概念讲不清」「理由是什麼」「证据够不够」。适用于哲学课程设计、跨学科概念教学、批判性读写；不适用于纯事实记忆或不需要概念澄清的操作任务。英文触发：philosophy as concept toolkit / concepts as tools of inquiry / conceptual analysis / philosophy in curriculum.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 1.2立论三·哲学课程论；4.2哲学课程精释；2.2理论革新；5第五环·哲学课程；7.1论点五
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第1章“The Reflective Model of Educational Practice”、第4章“Thinking in Community”及第13章“Strengthening the Power of Judgment”。概念工具箱是本Skill对哲学课程内容的整理，不是Lipman原著正式命名的“操作系统”。
 tags: [philosophy-curriculum, conceptual-analysis, concepts-as-tools, critical-literacy, interdisciplinary]
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 
 ## I — 方法论骨架 (Interpretation)
 
-李普曼把哲学重新定义为"概念的操作系统"而非一门知识学科。哲学的核心是一系列概念——真、善、美、正义、理由、证据、同一——这些概念在所有人文学科中都得到体现或例示，而正是在哲学中它们被分析、讨论、解释和澄清。
+本Skill用“概念工具箱”比喻Lipman对哲学课程的理解：哲学帮助学习者分析、讨论、解释和澄清跨学科的重要概念；“操作系统”是解析者比喻，不是Lipman原著定义。哲学的核心是一系列概念——真、善、美、正义、理由、证据、同一——这些概念在所有人文学科中都得到体现或例示，而正是在哲学中它们被分析、讨论、解释和澄清。
 
 它对抗的是两种错觉：一是"哲学是玄谈、无用"，二是"哲学只是知识的一门"。李普曼的机制是：哲学课提供一个"反思行为的同时反思自身"的双重平台，让学生获得探究的工具、推理的方法与原则、概念分析的训练、批判性读写的经验、创造性描述与叙事的机会、论证与解释的机会。一句话——"哲学课即思维课的母语"。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 - **问题**：讨论插队，若概念不清，讨论会各说各话。
 - **方法论的使用**：第四步哲学载体——锁定"公平"概念群，区分程序公平与实质公平，作为全课探究工具。
 - **结论**：概念群是探究的载体，先澄清再论证。
-- **结果**：讨论从情绪化争吵转为基于"公平"概念的分析，达成暂定判断。
+- **结果**：该示例预期将情绪表达引向概念澄清与理由讨论；是否达成暂定判断须依据真实对话记录判断。
 
 ### 案例 2：哲学作为各学科的操作系统（4.2、2.2）
 - **问题**：哲学课与学科课的关系如何摆。
@@ -118,6 +119,13 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论三、4.2精释、2.2、5第五环、7.1论点五多处佐证）／V2 ✓（可外推到写作、评审、跨学科教学等书中未明说的场景）／V3 ✓（"哲学是概念操作系统而非知识学科"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
