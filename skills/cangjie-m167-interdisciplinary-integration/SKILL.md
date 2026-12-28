@@ -11,11 +11,13 @@ related_skills: [cangjie-m167-few-but-deep, cangjie-m167-rhythm-three-stages, ca
 
 # 学科三位一体：围绕"生活"这一唯一主题整合知识
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「将技术教育与自由教育对立是荒谬的。没有一种充分的技术教育不是自由教育，没有一种自由教育不是技术教育。」【原文】
+> 怀特海指出，技术教育与自由教育的对立是错误的：充分的技术教育应包含自由教育，充分的自由教育也应包含技术教育；各类课程还应相互照明。
 
-— 据解析文本「3.4 第四至六章：技术教育、古典文化、数学课程（整合层）」与「4.1 各章核心论点提取」【原文】，锚点：3.4、4.1第四至六章、六.步骤四、1.4、7.2核心短句
+【原著命题的中文译述；非指定中文译本逐字引文】
+
+— Whitehead, Essay 4, “Technical Education and Its Relation to Science and Literature”。现代跨学科项目式学习（PBL）模板属于蒸馏者迁移，不是作者提出的课程模式。
 
 ---
 
@@ -121,12 +123,9 @@ related_skills: [cangjie-m167-few-but-deep, cangjie-m167-rhythm-three-stages, ca
 
 ## 审计信息
 
-- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
-- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
-- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
-- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
-- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
-- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
-- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
-- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **验收状态**：V1 书目、目录及关键论点正文交叉核验通过；V2 桌面情境测试通过；V3 边界反例测试通过；七项Skill交叉调用桌面测试通过。以上不代表逐页全文审计或真实课堂实证。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. Macmillan, 1929, vi + 247 pp., LCCN 29-10164.
+- **正文核验文本**：本轮逐页检索文本为1967年Free Press重印本，版权页注明1929年版权；其页码与1929年初版不同。引用必须注明版本，不得混用页码。
+- **中文全译本书目**：2018年赵晓晴、张鑫毅译本；2023年周邦宪译本。2012年文汇出版社译本为选译本，不作为十篇全集底本。
+- **理论归属规则**：原著观点与蒸馏者的模型、清单、操作流程及现代应用案例分开标注。详见 [M167原著与逻辑桌面审计](../../audits/m167/FINAL-LOGIC-AND-DESK-TEST-AUDIT.md)。
 - **审计日期**：2026-12-28
