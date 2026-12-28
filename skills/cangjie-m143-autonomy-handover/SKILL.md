@@ -3,6 +3,7 @@ name: cangjie-m143-autonomy-handover
 description: |
   当你要判断一项教育、管理、自律系统是否真正成功，或想知道什么时候该放手、如何避免"永远离不开你"的依赖时，用"是否正在让我不再需要它"作为唯一成熟度标准。语言信号：「什么时候能放手」「他离了我就不行」「怎么判断习惯真养成了」「会不会一停就反弹」「管一辈子吗」。适用于子女独立、团队授权、教练辅导、习惯退役测试；不适用于需要长期依赖的专业服务或安全监管场景。英文触发：autonomy / fade out / teach yourself out of a job / independence test / scaffolding removal.
 source_book: 《教育漫话》 约翰·洛克
+source_edition: "John Locke, *Some Thoughts Concerning Education*, London: A. and J. Churchill, 1693, first edition. A scan-backed first-edition text is available through Wikisource; the audit checked all ten parts and the grammar appendix. Do not silently merge later printings or revised editions. See `new-library/sources/m143-final-acceptance-2026-12-28.md`."
 source_chapter: 4.2概念七·导师（Tutor）；7.1论点六导师中心论、论点七自治即自由论；9.2思维模型五自治移交；9.3个人成长层应用；10.终极一句话总括
 tags: [autonomy, self-governance, fade-out, independence, maturity-test]
 related_skills: [cangjie-m143-four-tier-priority, cangjie-m143-habit-opportunity-design, cangjie-m143-rule-minimization, cangjie-m143-seven-step-loop]
