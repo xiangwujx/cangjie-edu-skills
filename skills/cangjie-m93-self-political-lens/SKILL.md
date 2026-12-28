@@ -3,7 +3,8 @@ name: cangjie-m93-self-political-lens
 description: |
   当你写完一段自我反思却发现它只是私人抒情，或想把"我的经历"升级为"谁的经验被代表、被排除"的结构分析时使用。语言信号：「这只是我个人的感受吗」「怎么避免写成自恋」「性别/阶层在里头起了什么作用」「谁的声音被排除了」。适用于性别与课堂研究、组织诊断、课程选择分析、教育叙事的政治维度补强；不适用于纯技术流程复盘或无权力关系的私人日记。英文触发：self is political / positionality / gender and curriculum / whose experience counts.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 1980—90年代性别与政治诸篇；第二节论9；第三节M3与表3-2；第六节J8/J9；第七节；第五节表5-3
+source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
+source_chapter: 1980—90年代性别与政治诸篇；第二节论9；第三节M3与表3-2；第六节J8/J9；第七节；第五节表5-3（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
 tags: [political, gender, positionality, self-study, structure]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewriting, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute]
 ---
