@@ -7,6 +7,7 @@ source_coverage: partial_2023_japanese_contents
 claim_status: [operationalization]
 method_provenance: leadership_practice_operationalization
 reviewed_on: 2026-12-27
+related_skills: [cangjie-m71-three-subsystems-lens, cangjie-m71-gradual-reform-path, cangjie-m90-pedagogical-culture-for-reform, bruner-institutional-support-teacher-professionalism]
 ---
 # R — Role
 
