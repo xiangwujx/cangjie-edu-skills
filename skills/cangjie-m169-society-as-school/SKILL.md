@@ -3,21 +3,21 @@ name: cangjie-m169-society-as-school
 description: |
   当你要把学习从教室搬到真实现场、想拆除"课堂与社会的墙"、或设计需要真实情境与多方互动的学习时使用。语言信号：「课堂太脱离现实」「带学生走出校门」「真实场景里学」「社会就是大课堂」。适用于现场教学、社区/企业研学、社会实践课程、成人情境学习设计；不适用于需要安静、可控、系统知识密集传授的场景（系统传递仍需学校）。英文触发：society as school / learning in real settings / community-based learning / break the classroom walls.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：第4章“社会即学校”概念表、第5章教育发生场域、第8章应用模型。原始文献线索包括陶行知“社会即学校”相关论述及晓庄学校、山海工学团等实践史料；具体篇名、初刊和全集页码待核。
+source_edition: Primary text: 1930-01-16全国乡村教师讨论会演讲/问答《社会即学校》，原载1930年3月《乡村教师》第9期；《陶行知全集》（川版第2卷）及2005年版第2卷第560页收录相关文本。2021年长江文艺出版社《生活即教育》为选编本。
+source_chapter: 1930年1月16日全国乡村教师讨论会演讲/问答《社会即学校》，《乡村教师》1930年第9期；全集川版第2卷及2005年版第2卷第560页。
 tags: [society-as-school, real-world-learning, community, field-study, deinstitutionalization]
 related_skills: [cangjie-m169-learning-by-doing, cangjie-m169-life-audit, cangjie-m169-little-teacher]
 ---
 
 # 社会即学校：拆墙，把课堂搬到现场
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「社会即学校——拆除学校围墙、社会是学习场。」【转述·推断】
->
-> 「教育在哪里发生？生活即教育——过什么生活便是受什么教育，教育在生活里不在学校里。」【转述·推断】
+> “我们主张‘社会即学校’，是因为在‘学校即社会’的主张下，学校里面的东西太少。”
 
-— 据解析文本「第4章 概念表·社会即学校」与「第8章 模型3」，锚点：社会即学校、真问题一、第8章模型3
+【原著引文】
+
+— 陶行知，1930年1月16日在全国乡村教师讨论会发表相关演讲/问答，原载1930年3月《乡村教师》第9期；同一期刊载《社会即学校》相关问答，署名“操振球问，陶知行答”。《陶行知全集》（川版第2卷）及2005年版第2卷第560页有相关收录。
 
 ---
 
