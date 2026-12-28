@@ -4,6 +4,7 @@ description: |
   当需要评估言语训练、规则讲解或口头提示是否促进概念获得时使用。重点检查即时反应、发展水平、延迟稳定性和后续迁移；不预设动作训练必然优于言语训练。
 source_book: Bärbel Inhelder, Hermine Sinclair & Magali Bovet, Apprentissage et structures de la connaissance (1974)
 source_section: Chapter 4 in English translation, "Verbal Training Procedure for Conservation of Continuous Quantities"; original French chapter text not obtained
+source_chapters: "English translation Chapter 4; original French chapter text not obtained; French preface pp.5–11 is contextual evidence only"
 source_coverage: original_french_bibliography_and_piaget_preface_plus_english_translation_toc
 status: provisional_source_limited
 internal_review: passed
