@@ -3,7 +3,8 @@ name: cangjie-m66-transformative-intellectual
 description: |
   当教师或专业人员需要反思自己的职业身份，重新理解自己是否只是技术执行者、是否承担反思实践者与公共知识分子的角色时使用。重点是个人专业身份和判断空间的自我定位；若问题在于制度如何去技能化、课程权力如何限制教师判断，使用 M68 的结构性批判分析。英文触发：teacher professional identity / reflective practitioner / public intellectual identity.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第三节·模型二转化性知识分子；第三节·迁移四教师培训；第二节·立论其四；第一节·本书定位；表6-1概念表
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
+source_chapter: 第三节·模型二转化性知识分子；第三节·迁移四教师培训；第二节·立论其四；第一节·本书定位；表6-1概念表（解析文件内部锚点，非原著正式章节）
 tags: [identity, teacher, reflective-practice, public-intellectual, professional-development]
 related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate, cangjie-m68-transformative-intellectual]
 ---
