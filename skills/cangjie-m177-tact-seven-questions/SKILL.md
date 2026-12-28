@@ -6,7 +6,7 @@ source_book: *The Tact of Teaching: The Meaning of Pedagogical Thoughtfulness* �
 source_edition: Original English edition, Althouse Press / State University of New York Press, 1991, 240 pp. Chinese translation: *教学机智：教育智慧的意蕴*, 李树英译, 教育科学出版社, 2001, 293 pp., ISBN 9787504121370; 2nd Chinese edition, 2014, 212 pp., ISBN 9787504187932. The English original is the primary source; Chinese pagination differs between editions.
 source_chapter: *The Tact of Teaching* (1991), Ch.7 “Pedagogical Tact”, section “What Does Pedagogical Tact Do?” (约pp.162—174)。七项作用见该节目录和正文。
 tags: [review, seven-functions, pedagogical-tact, reflection]
-related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangjie-m177-kairos-timing]
+related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-pedagogical-tact, cangjie-m177-trust-audit, cangjie-m177-kairos-timing, cangjie-m72-collegial-fact-culture, cangjie-m73-non-evaluative-observation, cangjie-m137-educative-teaching]
 ---
 
 # 机智七问：复盘教育行动的七项作用
