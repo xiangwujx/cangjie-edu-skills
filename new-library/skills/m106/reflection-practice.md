@@ -11,7 +11,7 @@ acceptance_scope: internal_coherence_only
 claim_status: author_presented_practice_plus_operational_extension
 source_book_role: popular_science_synthesis
 tags: [reflection, retrieval, elaboration, self-regulation, learning-review]
-related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-elaboration, cangjie-m106-fluency-calibration, cangjie-m106-science-learning-loop]
+related_skills: [cangjie-m106-retrieval-practice, cangjie-m106-elaboration, cangjie-m106-fluency-calibration, cangjie-m106-science-learning-loop, cangjie-m107-reflection-facilitation]
 ---
 
 # 反思练习：把学习经验转化为下一轮改进
