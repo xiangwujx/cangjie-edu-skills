@@ -3,7 +3,8 @@ name: cangjie-m97-stretch-zone-locator
 description: |
   当你不知道该把练习难度设在哪里、太简单没进步太难又想放弃、想设计"跳一跳够得着"的训练任务时使用。语言信号：「太简单没意思」「太难坚持不下去」「跳一跳够得着」「练了多少才算够」「找不到适合自己的难度」。适用于课程难度设计、个人训练计划、员工能力拓展、给孩子安排练习；不适用于零基础刚开始的跟随期，也不用于评估真实生理/结构边界。英文触发：stretch zone / zone of proximal difficulty / desirable difficulties / just beyond comfort zone / adaptive challenge。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_chapter: 第2章「大脑的适应能力」；第6章「在生活中运用」；1.2 立论三「拉伸区适应论」；4.2「拉伸区（Stretch Zone）」；9.1「拉伸区定位仪」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第2章「大脑的适应能力」；第6章「在生活中运用」；1.2 立论三「拉伸区适应论」；4.2「拉伸区（Stretch Zone）」；9.1「拉伸区定位仪」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [stretch-zone, difficulty-calibration, adaptive-learning, training-design, comfort-zone]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-deliberate-practice-loop, cangjie-m97-plateau-breaking, cangjie-m97-mental-representation-engine]
 ---
