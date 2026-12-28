@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapter: 7, Effective Teaching
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -48,3 +49,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第7章历史、数学、科学教学案例支持学科知识与学科教学知识的结合；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 同时检查学科内容、学生理解方式、常见误解和教学表征。
+- [ ] 任务序列和反馈与具体学科目标相匹配。
+- [ ] 不把PCK简化为脱离学科内容的通用课堂技巧。
