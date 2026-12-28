@@ -3,8 +3,8 @@ name: cangjie-m82-unit-double-stimulation
 description: |
   当你想"看见符号在任务中发生"，或想知道人如何把中性物变成自己的记忆/解题工具时使用。语言信号：「他是怎么想到的」「怎么观察策略的变化」「这算不算真的学会了」。适用于学习过程诊断、任务设计、质性观察、教学研究；不适用于只需结果数据或无法安排观察的场合。英文触发：double stimulation / unit of analysis / microgenesis / sign formation.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第5章「方法问题」；第四节「解析本书方法论·六项方法/五项技术动作」；第五节「表5-2 发-1 可检验性」；第四节三「弱点一：样本与对照」；第六节 J10；表4-1、表4-2（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target edition: L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes*, Harvard University Press, 1978, 159 pages, edited by Michael Cole, Vera John-Steiner, Sylvia Scribner and Ellen Souberman, ISBN 0-674-57629-2. This is an English edited anthology, not a book compiled by Vygotsky himself. Its chapters combine different source texts (1930 unpublished manuscript, c.1931 manuscript/1960–1983 Russian collection, 1933 lecture/1966 article, 1935 posthumous collection) and editorial insertions. Source coverage limit: the 1978 Editors' Preface, relevant 1931/1935 Russian source texts and 1933 lecture's 1966 Russian publication were consulted; the 1930 source text for Chapters 1–4 remains textually disputed and is not treated as an authenticated original Russian manuscript.
+source_chapter: 第5章「方法问题」；第四节「解析本书方法论·六项方法/五项技术动作」；第五节「表5-2 发-1 可检验性」；第四节三「弱点一：样本与对照」；第六节 J10；表4-1、表4-2（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）；所列章号为1978年编辑集本目录章号，不等同单一俄文原著章节；第1—4章1930年源稿作者归属及原始文本存在争议，须按章节来源追踪表区分作者文本与编辑插入。解析文件内部节次/模型编号仍为内部锚点。
 tags: [method, double-stimulation, unit-analysis, observation, microgenesis]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-internalization-two-stage, cangjie-m82-mediation-triangle, cangjie-m82-steelman-pairing-critique]
 ---
@@ -121,6 +121,8 @@ related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-internalization-two-st
 - contrasts-with: `cangjie-m82-mediation-triangle`（一个找符号，一个看符号如何生成）
 - audited-by: `cangjie-m82-mediation-boundary-guard`（防止把中性物简化成提示）
 
+- audited-by: `cangjie-m82-steelman-pairing-critique`（实验设计主张需接受最强反方解释和反例审查）
+- audited-by: `cangjie-m82-mediation-boundary-guard`（区分双重刺激实验与一般中介三角/工具符号框架）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第四节一要求二/表4-1、第四节二动作一至五/表4-2、第四节三弱点、第五节二多处佐证）／V2 ✓（可外推到课堂观察、用户研究、带教诊断等书中未明说的场景）／V3 ✓（"给中性物而不说明用途，才能看见符号自造"为反直觉判据）
