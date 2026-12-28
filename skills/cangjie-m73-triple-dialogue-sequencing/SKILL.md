@@ -3,7 +3,8 @@ name: cangjie-m73-triple-dialogue-sequencing
 description: |
   当你要设计一节课、一次培训、一场读书会或工作坊，想让学习者既直面材料、又彼此交流、还能沉淀个人理解时使用。语言信号：「一节课怎么安排」「读书会怎么开才不流于形式」「讲完就忘」「怎么让人形成自己的理解」。适用于单元/会议流程设计、课程再造、培训设计、综合学习；不适用于单次信息通报或纯技能操作演练。英文触发：triple dialogue / with things-with others-with self / silent reading then sharing then writing / experience sequence.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 四.2概念三「三重对话（与物、与人、与己）」；六.STEP3三重对话排程；7.1论点四；附录工具三「三重对话排程卡」；9.3实操方法论
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
+source_chapter: 四.2概念三「三重对话（与物、与人、与己）」；六.STEP3三重对话排程；7.1论点四；附录工具三「三重对话排程卡」；9.3实操方法论（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [curriculum-design, dialogue, sequencing, workshop, reflection]
 related_skills: [cangjie-m73-listening-first-protocol, cangjie-m73-relationship-rebuild-sevensteps, cangjie-m73-moist-classroom-lens]
 ---
