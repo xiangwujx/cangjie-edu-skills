@@ -3,7 +3,8 @@ name: cangjie-m112-behavior-window
 description: |
   当对方来倾诉或冲突发生时，你不确定"该我倾听还是该我表达"，想先判断此刻是谁的问题再决定用什么沟通动作时使用。语言信号：「这是谁的问题」「我该安慰还是该说清楚」「一开口就帮倒忙」。适用于亲子、夫妻、职场沟通的入口判断；不适用于已明确该倾听或该表达的单一场景，也不替代后续具体技能。英文触发：behavior window / whose problem is this / problem ownership / who owns the problem / decide listen or express.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 一.2核心立论·立论一；四.2核心概念精释◆行为窗口；三 第一环至第六环；六 第一步窗口定诊
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 一.2核心立论·立论一；四.2核心概念精释◆行为窗口；三 第一环至第六环；六 第一步窗口定诊（其中一.2/二.2/二.4/三/四.1/四.2/六/七.1/八.4等为解析文件内部锚点，非原著正式章节）
 tags: [diagnosis, problem-ownership, behavior-window, communication, routing]
 related_skills: [cangjie-m112-active-listening, cangjie-m112-i-message, cangjie-m112-shifting-gears]
 ---
