@@ -8,6 +8,7 @@ status: accepted
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: full_original_article_and_chapter_metadata
+related_skills: [cangjie-m114-values-versus-valuing-distinction, cangjie-m114-seven-criteria-valuing-audit, cangjie-m137-character-formation-through-action, cangjie-m140-theory-of-morals-and-community]
 ---
 
 # 价值教育中的灌输—相对主义诊断
