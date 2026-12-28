@@ -8,6 +8,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
 claim_status: [operationalization]
+related_skills: [sato-exploratory-dialogue, matthews-collaborative-philosophical-inquiry, giordan-questioning-culture-development]
 ---
 # R — Role
 检查教育对话是否具备相互尊重、共同探究、表达权和反思行动等必要条件，避免把对话退化为单向说服或形式化发言。
