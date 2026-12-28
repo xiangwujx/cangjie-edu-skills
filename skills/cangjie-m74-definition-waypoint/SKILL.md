@@ -3,7 +3,8 @@ name: cangjie-m74-definition-waypoint
 description: |
   当你面对一个学科/概念的多种定义版本、争论"到底哪个才是正统定义"，或在写作教学中要处理术语的演化时使用。语言信号：「定义到底怎么定」「哪个版本是权威」「概念之争」「学科合法性从哪来」。适用于概念教学、论文写作、学科术语治理、审视理论的前提；不适用于考试只需背通行定义的场合或纯实操任务。英文触发：definition as waypoint / concept evolution / logical starting point / disciplinary legitimacy.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第八节模型④「定义路标观」；第七节「常见误读三」「前提审计」「具名对手刘美凤」；第五节真问题三「逻辑起点」；第四节核心概念「AECT94定义」「教育技术哲学」；第六节金句表
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第八节模型④「定义路标观」；第七节「常见误读三」「前提审计」「具名对手刘美凤」；第五节真问题三「逻辑起点」；第四节核心概念「AECT94定义」「教育技术哲学」；第六节金句表（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [concept-analysis, definition, critical-thinking, academic-writing, premise-audit]
 related_skills: [cangjie-m74-five-category-skeleton, cangjie-m74-experiment-touchstone, cangjie-m74-structure-before-tool, cangjie-m74-dual-subject-configuration]
 ---
