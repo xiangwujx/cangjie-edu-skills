@@ -6,7 +6,7 @@ source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part I “The Situation of the Parents”及Part III “The Efficient Methods”。恐惧清单为本Skill构造工具；原著并未建立具有信效度数据的父母恐惧量表。
 tags: [fear, anxiety, self-awareness, inventory, parenting]
-related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-projection-detector]
+related_skills: [cangjie-m181-attribution-shift, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-projection-detector, cangjie-m180-mistaken-goals-translator]
 ---
 
 # 恐惧清单审计：盘点恐惧，就是给孩子的错误目的撤单
