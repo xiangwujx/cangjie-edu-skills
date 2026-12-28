@@ -6,7 +6,7 @@ source_book: *Handbook of Self-Regulation of Learning and Performance* — edite
 source_edition: 1st ed., Routledge, 2011, 500 pp., ISBN 9780415871112 (hardback) / 9780415871129 (paperback). Japanese full translation: *自己調整学習ハンドブック*, 塚野州一、伊藤崇達监译, 北大路書房, 2014 (translated from the 2011 Routledge edition). No authoritative Chinese full translation was identified. The 2nd ed. (2017) is a separate revised edition edited by Dale H. Schunk and Jeffrey A. Greene, ISBN 9781138903197; do not conflate its chapters or editors with the 2011 first edition.
 source_chapter: 全书28章及五部分结构；界、循、择、察、辨五步是解析者对全书内容的整合工作流，不是Zimmerman与Schunk原著提出的五步模型。
 tags: [workflow, intervention-design, five-steps, srl, systems-thinking]
-related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-four-part-reading, cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecology-map]
+related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-four-part-reading, cangjie-m185-measurement-scaling, cangjie-m185-regulation-ecology-map, cangjie-m184-three-cycle-model]
 ---
 
 # 手册五诀：界—循—择—察—辨的完整设计闭环
@@ -111,7 +111,7 @@ related_skills: [cangjie-m185-definition-first-lens, cangjie-m185-four-part-read
 
 ### 容易混淆的邻近方法论
 
-- 与 ADDIE 等通用教学设计模型不同：五诀以"调节的层级与多模态证据"为核心轴，强调社会分布与差异边界，而非通用教学流程阶段。
+- 与 ADDIE 等通用教学设计模型不同：五诀以"调节的层级与多模态证据"为核心轴，强调社会分布与差异边界，而非通用教学流程阶段。\n- 与 `cangjie-m184-three-cycle-model` 的区别：五诀是研究型干预方案的设计与证据审查工作流；三循环是对一次具体学习过程进行定向—执行—反思诊断的过程模型。若只需定位一次学习失败的断点，不必启动五诀。
 
 ---
 
