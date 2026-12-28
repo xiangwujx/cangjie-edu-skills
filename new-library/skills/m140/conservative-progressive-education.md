@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-conservative-progressive-education
 description: Balance preservation of accumulated knowledge with reconstruction of experience for new conditions.
 source_chapters:
   - "Chapter VI, Education as Conservative and Progressive, pp. 81–93"
-
+---
 # 保守与进步教育的平衡
 ## R — Role
 审查教育如何保存社会知识，同时使其能够应对变化和形成新的经验。
