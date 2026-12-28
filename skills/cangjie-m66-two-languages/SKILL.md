@@ -3,7 +3,8 @@ name: cangjie-m66-two-languages
 description: |
   当你发现自己的分析"只会拆不会建"或"只有口号没有批判"，想让论述既有诊断又有出路时使用。语言信号：「光批评有什么用」「说了半天怎么落地」「只会拆不会建」「愿景很美但没法做」。适用于教育论述、政策评议、教研发言、方案评审；不适用于纯事实陈述或只需单一语体的技术报告。英文触发：two languages / critical and possibility / critique must lead to action / beyond complaining.
 source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.吉鲁
-source_chapter: 第三节·模型一两套语言；第三节·四问操作化；第二节·核心立论其四；第七节·双语言救批判
+source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
+source_chapter: 第三节·模型一两套语言；第三节·四问操作化；第二节·核心立论其四；第七节·双语言救批判（解析文件内部锚点，非原著正式章节）
 tags: [two-languages, critique, possibility, discourse, framework]
 related_skills: [cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate, cangjie-m66-transformative-intellectual]
 ---
