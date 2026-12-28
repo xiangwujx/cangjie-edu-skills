@@ -3,8 +3,8 @@ name: cangjie-m167-inert-ideas-audit
 description: |
   当你学了很多却用不出来、课程或资料堆满事实却无法迁移，想诊断哪些知识是"死知识"时使用。语言信号：「学了很多用不上」「背了就忘」「全是死知识」「怎么让它活起来」。适用于课程设计、自学复盘、培训内容审计、知识库清理；不适用于纯技能流程训练，也不适用于需要建立必要基础储备的初期。英文触发：inert ideas / inactive knowledge / knowledge audit / usable knowledge / transfer.
 source_book: *The Aims of Education and Other Essays* — Alfred North Whitehead；中文全译本：《教育的目的》（赵晓晴、张鑫毅译，2018；周邦宪译，2023）。
-source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
-source_chapter: Essay 1, “The Aims of Education”（1929年英文版p.1起），关于inert ideas、知识运用与教育目的的核心论述。惰性知识审计流程为本Skill操作化。
+source_edition: First collected edition: Macmillan, New York, 1929, vi + 247 pp., Library of Congress Card No. 29-10164. Full-text witness: Free Press paperback, New York, 1967, vii + 165 pp.; it contains the same 10 essay titles but has different pagination, and its preface notes omissions in Chapter II. The 1929 first essay is also available as a transcription from a 1929 Macmillan scan, corrected against the 1917 printing. Chinese full translations: *教育的目的：全译本*, 赵晓晴、张鑫毅译, 上海人民出版社, 2018 (10 essays); *教育的目的*, 周邦宪译, 商务印书馆, 2023, 221 pp., ISBN 9787100226639 (10 essays). The 2012 文汇出版社 edition (庄莲平、王立中译, 137 pp.) is a shorter selection and should not be treated as the complete 10-essay collection.
+source_chapter: Essay 1, “The Aims of Education”（1929年版p.1起；1967年版pp.1–14），关于inert ideas、知识运用、检验和新组合的核心论述。惰性知识审计流程为本Skill操作化。
 tags: [inert-ideas, knowledge-audit, transfer, diagnosis, active-wisdom]
 related_skills: [cangjie-m167-living-ideas-link, cangjie-m167-few-but-deep, cangjie-m167-style-audit, cangjie-m167-rhythm-three-stages]
 ---
