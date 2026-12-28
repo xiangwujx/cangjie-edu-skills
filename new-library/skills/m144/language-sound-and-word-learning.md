@@ -41,3 +41,6 @@ source_chapters:
 - elementary-means-integration
 - perception-to-clear-concept
 - learning-through-play-and-practice
+- cangjie-m125-writing-reading-development-sequence
+- cangjie-m127-word-source-and-sensory-language
+- cangjie-m132-language-development
