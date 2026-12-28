@@ -4,6 +4,7 @@ source_book: National Research Council, How People Learn: Expanded Edition (2000
 source_chapters: 1, 3, 4
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ source_coverage: partial_text
 
 ## 验收
 2000年扩展版第1、3、4章支持计划、监控、评估和策略调整；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将计划、监控和评估嵌入具体学科任务。
+- [ ] 检查学习者是否能识别理解缺口并调整策略。
+- [ ] 不把本库提示问题说成委员会提出的统一三问量表。
