@@ -5,6 +5,7 @@ source_chapter: Chapter 1, The Most Stressful Thing in the Universe
 source_framework: Sonia Lupien's N.U.T.S. stressor framework
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -57,3 +58,8 @@ Stixrud与Johnson在本书中借用该框架解释儿童压力，不是该分类
 
 ## 验收
 Penguin Random House官方样章第1章支持NUTS四类压力源及其在儿童压力情境中的应用；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 分别识别新奇、不可预测、自我威胁和低控制感，允许因素叠加。
+- [ ] 明确N.U.T.S.归于Sonia Lupien，不将其归为Stixrud/Johnson原创。
+- [ ] 不将N.U.T.S.当作标准化临床量表，不设诊断阈值。
