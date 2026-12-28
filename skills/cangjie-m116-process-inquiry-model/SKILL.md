@@ -12,7 +12,7 @@ source_page_anchor_2020: 未核验；不得沿用1996版页码
 supplementary_primary_source: 施良方《西方课程探究范式探析》，1994，《华东师范大学学报（教育科学版）》12(3):27-33，过程模式见印刷页29
 supplementary_primary_source_url: https://xbjk.ecnu.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=10279
 evidence_status: supplementary-primary-source-grounded; book-chapter-pending
-related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inquiry-model, cangjie-m116-critical-inquiry-model]
+related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inquiry-model, cangjie-m116-critical-inquiry-model, cangjie-m139-inquiry-loop]
 ---
 
 # 过程模式课程探究
@@ -53,6 +53,7 @@ related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inqui
 - 过程模式不等于没有目标，也不意味着课程计划可以缺位。
 - 不把开放性等同于无结构或无评价。
 - 不将过程模式与实践模式、批判模式混为一类。
+- 与M139杜威探究闭环区分：本Skill讨论课程研究/改进时如何关注知识过程与学习经验；M139分析个体或群体一次完整思维行为如何由困惑进入推理和检验。课程过程取向不等于杜威五阶段教学程序。
 - 本 Skill 是对教材章节的初步操作化，待原文逐段核验后定稿。
 
 ## 原著核验任务
@@ -64,3 +65,4 @@ related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inqui
 - 状态：已有施良方1994年一手论文的平行证据；《课程理论》对应章节待核。
 - 版本边界：1996年初版页码仅用于定位；2020年第二版页码未核。
 - 禁止：不得把本 Skill 的通用分析流程冒充原著固定程序。
+- contrasts-with: `cangjie-m139-inquiry-loop`（课程过程取向 vs 完整思维行为过程模型）
