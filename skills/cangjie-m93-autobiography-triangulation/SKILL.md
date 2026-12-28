@@ -3,7 +3,8 @@ name: cangjie-m93-autobiography-triangulation
 description: |
   当你写了自传/叙事/反思文本，却担心它只是"真诚的独白"、无法被他人核验；或要给自我研究补上信度与位置声明时使用。语言信号：「怎么证明这是真的」「会不会在自欺」「真诚够不够」「怎么让别人复核」「谁的声音没进来」。适用于教育叙事研究、个案研究、督导文本、自我研究的效度补强；不适用于已由客观数据充分支撑的报告，也不用于追求私密不可公开的个人日记。英文触发：triangulation / trustworthiness / positionality / autoethnography validity / member checking.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 第四节三「三处方法论弱点与纠偏」与表4-3；第五节四「反例压力测试」表5-3；第七节三「逐条评断」；第九节三「仍未解决的问题」
+source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
+source_chapter: 第四节三「三处方法论弱点与纠偏」与表4-3；第五节四「反例压力测试」表5-3；第七节三「逐条评断」；第九节三「仍未解决的问题」（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
 tags: [triangulation, validity, positionality, self-study, trustworthiness]
 related_skills: [cangjie-m93-currere-four-stages, cangjie-m93-key-scene-rewriting, cangjie-m93-steelman-then-refute]
 ---
