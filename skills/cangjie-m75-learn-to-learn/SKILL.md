@@ -3,7 +3,8 @@ name: cangjie-m75-learn-to-learn
 description: |
   当你要设定学习目标或课程目标，却只能列出"要掌握哪些知识点"，想把目标改写成"持续学会什么"时使用。语言信号：「学什么内容」「大纲怎么定」「教完就结束了」「学会学习」。适用于课程设计、培训目标设定、个人学习计划、组织能力建设；不适用于内容固定且一次掌握的记背任务（如安全规程、操作流程）。英文触发：learn to learn / learning how to learn /无固定内容 no fixed content / habit of learning / metacognition.
 source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第二部分之二「内容和方法」（第96页）；第三节 F6方法框架；第二节 核心立论「学会学习论」；第五节「三个真问题」真问题二
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第二部分之二「内容和方法」（第96页）；第三节 F6方法框架；第二节 核心立论「学会学习论」；第五节「三个真问题」真问题二（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [learn-to-learn, goal-setting, curriculum, metacognition, method]
 related_skills: [cangjie-m75-stock-flow-reframe, cangjie-m75-multi-channel-supply, cangjie-m75-dialogic-closure]
 ---
