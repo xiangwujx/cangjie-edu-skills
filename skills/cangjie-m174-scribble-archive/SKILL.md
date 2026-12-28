@@ -45,27 +45,24 @@ Kellogg的大规模儿童绘画资料说明，研究儿童涂鸦需要保存作�
 
 ---
 
-## A2 — 触发场景 (Future Trigger) ★
+## A2 — 触发场景 (Future Trigger)
 
 ### 用户会在什么情境下需要这个 skill？
+1. 想长期保存儿童的绘画作品和创作背景。
+2. 只有一张作品，想判断发展阶段却发现证据不足。
+3. 需要比较同一儿童在不同时间、材料和任务中的变化。
+4. 做儿童画发展研究，需要规范收集和标注材料。
+5. 想建立家庭或学校的过程性艺术档案。
 
-1. 想为孩子建立长期成长记录，而非随手丢弃画作。
-2. 只有单张作品，想判断发展阶段却觉得证据不足。
-3. 想让"孩子是否进步/回摆"的判断有据可查。
-4. 做教学档案袋（portfolio）评估，想设计收集方案。
-5. 做儿童画发展研究，需要规范化的收集与标注方法。
+### 语言信号
+- 「怎么长期记录孩子的画」
+- 「单张作品能说明什么吗」
+- 「建立涂鸦档案」
+- 英文：scribble archive / longitudinal drawing record / developmental portfolio
 
-### 语言信号（出现这些就应激活）
-
-- 「给孩子留个成长记录 / 建立作品档案」
-- 「怎么长期跟踪发展 / 就这一张能说明问题吗」
-- 「涂鸦档案 / 形态编年 / 每季度标注」
-- 英文：scribble archive / developmental portfolio / longitudinal collection / growth record
-
-### 与相邻 skill 的区分
-
-- 与 `cangjie-m174-four-stage-observation` 的区别：四阶段是单次定位工具，本 skill 是长期收集体系——工具 vs 体系。
-- 与 `cangjie-m174-oscillation-permission` 的区别：档案提供回摆判断的证据，回摆许可提供解读原则——一个供据，一个给解。
+### 与相邻Skill的区分
+- 与four-stage-observation：阶段框架用于描述作品，档案用于保存纵向证据。
+- 与oscillation-permission：档案提供比较材料，回摆观察负责解释表现变化。
 
 ---
 
