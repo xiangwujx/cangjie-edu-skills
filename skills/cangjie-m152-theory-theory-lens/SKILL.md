@@ -117,6 +117,7 @@ related_skills: [cangjie-m152-intervention-causal-probe, cangjie-m152-five-step-
 - composes-with: `cangjie-m152-five-step-gopnik-loop`（纳入完整的解题闭环）
 - contrasts-with: `cangjie-m152-possible-worlds-simulation`（一个重"理论修订"，一个重"可能世界预演"）
 
+- contrasts-with: `cangjie-m67-theory-theory-lens`（M152聚焦一般知识理论的建构与修订；M67聚焦儿童心理理论/心智理论发展）
 ## 审计信息
 
 - **验收状态**：V1 部分核对（已核对2009年英文原著书目信息、章节主题与出版社可查节选；当前未取得可逐页复核的完整原著正文或LY.md，具体论点页码及实验出处仍需核对）；V2 未独立测试（尚无真实育儿/教学任务输入、执行记录及结果复测）；V3 未系统检验（尚未完成反例、年龄差异与失效条件测试）。
