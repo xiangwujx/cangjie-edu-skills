@@ -1,11 +1,11 @@
 ---
 name: cangjie-m122-history-relativity
 description: |
-  当你想判断"同一个行为/症状"在不同处境、不同人生阶段是否有不同含义，避免用同一个标签套所有人时使用。语言信号：「同样的行为意思一样吗」「他在不同场合判若两人」「这个症状说明什么」「别一概而论」。适用于临床个案概念化、教育观察、人事评估、跨文化理解；不适用于需要统一标准的合规判定或快速筛查。英文触发：relativity of history / same symptom different meaning / case formulation / contextual diagnosis.
+  当你想判断"同一个行为/症状"在不同处境、不同人生阶段是否有不同含义，避免用同一个标签套所有人时使用。语言信号：「同样的行为意思一样吗」「他在不同场合判若两人」「这个症状说明什么」「别一概而论」。适用于临床个案概念化、教育观察、人事评估、跨文化理解；不适用于需要统一标准的合规判定或快速筛查。英文触发：same symptom different meaning / historical case formulation / contextual diagnosis.
 source_book: 《童年与社会》 爱利克·埃里克森
 source_chapter: 第一章「病史的相关性和相对性」；第四节「个案对照」；第二节「病史的相对性」论证强度；第六节「J1」
 tags: [relativity, case-formulation, context, dual-case, diagnosis]
-related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-comparison, cangjie-m122-read-situation-four-questions, cangjie-m122-zone-mode-form]
+related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-comparison, cangjie-m122-read-situation-four-questions, cangjie-m122-zone-mode-form, cangjie-m94-winner-history-audit, cangjie-m165-curriculum-genealogy]
 ---
 
 # 病史相对性：同一症状，意义随处境而变
@@ -64,7 +64,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m122-crisis-reframe` 的区别：危机观给"危机"翻案，本 skill 给"症状意义"去普遍化。
-- 与 `cangjie-m122-configuration-comparison` 的区别：配置比较比的是文化/制度格局，本 skill 比的是同一行为在不同处境的意义。
+- 与 `cangjie-m122-configuration-comparison` 的区别：配置比较比的是文化/制度格局，本 skill 比的是同一行为在不同处境的意义。\n- 边界澄清：这里的“病史相对性”指临床/发展个案中的处境化解释，不是历史学的史料批判、思想史或课程史研究；若问题是正史叙事如何建立合法性，使用M94；若问题是课程常识如何被制度化，使用M165。
 
 ---
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m122-crisis-reframe, cangjie-m122-configuration-compari
 - composes-with: `cangjie-m122-crisis-reframe`（相对性是危机观的方法论前提）
 - composes-with: `cangjie-m122-configuration-comparison`（配置是处境的重要变量）
 - composes-with: `cangjie-m122-read-situation-four-questions`（四问落实相对性）
-- audited-by: `cangjie-m122-zone-mode-form`（身体节律是处境的一部分）
+- audited-by: `cangjie-m122-zone-mode-form`（身体节律是处境的一部分）\n- contrasts-with: `cangjie-m94-winner-history-audit`、`cangjie-m165-curriculum-genealogy`（个案处境解释不等于史学叙事/制度谱系研究）
 
 ## 审计信息
 
