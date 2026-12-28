@@ -1,0 +1,89 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 732,
+    "end": 738,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m161-reinvention-principle",
+      "related_skills": [
+        "cangjie-m161-maturity-training-match",
+        "cangjie-m161-disequilibrium-engine",
+        "cangjie-m161-action-symbol-ladder",
+        "cangjie-m161-image-vs-operation"
+      ],
+      "blob_sha": "f02f5d42e2f985a671fb8584f7ae8c7e9a9b707d"
+    },
+    {
+      "id": "cangjie-m161-structure-diagnosis",
+      "related_skills": [
+        "cangjie-m161-four-factor-attribution",
+        "cangjie-m161-maturity-training-match",
+        "cangjie-m161-image-vs-operation",
+        "cangjie-m161-action-symbol-ladder"
+      ],
+      "blob_sha": "d4d2fe959d5cfb6e90bd2c8c25bd994a65cad214"
+    },
+    {
+      "id": "cangjie-m162-distributed-cognition",
+      "related_skills": [
+        "cangjie-m162-situation-audit",
+        "cangjie-m162-participation-map",
+        "cangjie-m162-problem-deconstruction",
+        "cangjie-m162-transfer-cooling"
+      ],
+      "blob_sha": "18c844166cb549d696925d9fc948e31c20c03259"
+    },
+    {
+      "id": "cangjie-m162-dual-scenario-training",
+      "related_skills": [
+        "cangjie-m162-situation-audit",
+        "cangjie-m162-equivalence-check",
+        "cangjie-m162-transfer-cooling",
+        "cangjie-m162-participation-map"
+      ],
+      "blob_sha": "b070e7fa3b768c97e3456a0f79d56ed7d24c604d"
+    },
+    {
+      "id": "cangjie-m162-equivalence-check",
+      "related_skills": [
+        "cangjie-m162-situation-audit",
+        "cangjie-m162-transfer-cooling",
+        "cangjie-m162-dual-scenario-training",
+        "cangjie-m162-problem-deconstruction"
+      ],
+      "blob_sha": "adaa5c90633534e4a8fcde9b6d07cdb7c285b163"
+    },
+    {
+      "id": "cangjie-m162-participation-map",
+      "related_skills": [
+        "cangjie-m162-situation-audit",
+        "cangjie-m162-distributed-cognition",
+        "cangjie-m162-dual-scenario-training",
+        "cangjie-m162-transfer-cooling"
+      ],
+      "blob_sha": "f6c3bdf09ea2ce9fb71200b7c0b41022dd90f3a8"
+    },
+    {
+      "id": "cangjie-m162-problem-deconstruction",
+      "related_skills": [
+        "cangjie-m162-situation-audit",
+        "cangjie-m162-equivalence-check",
+        "cangjie-m162-dual-scenario-training",
+        "cangjie-m162-distributed-cognition"
+      ],
+      "blob_sha": "af79bd4a12fcd28dfaf7b146cda6815331ad7319"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
