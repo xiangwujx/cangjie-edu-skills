@@ -115,7 +115,7 @@ related_skills: [cangjie-m107-construct-audit, cangjie-m107-error-archaeology, c
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m107-construct-audit`（评价标准 vs 来源诊断）
+- composes-with: `cangjie-m107-construct-audit`（评价标准 vs 来源诊断）
 - composes-with: `cangjie-m107-error-archaeology`（失灵处正是可考古的化石）
 - part-of: `cangjie-m107-construct-five-steps`（第五步「验」的判据）
 - audited-by: `cangjie-m107-second-order-observation`（检验者须观察自己的观察）
