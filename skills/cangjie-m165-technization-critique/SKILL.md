@@ -30,6 +30,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-curriculum-
 ---
 
 ## A1 — 书中的应用 (Past Application)
+> **案例归属说明：**以下案例用于展示方法的文本依据与应用方式；除明确标注为作者报告的具体案例者外，均为解析者重组或本Skill构造，不代表Apple原著中的实证案例。
+
 
 ### 案例 1：系统管理/绩效责任的意识形态（第6章／表1-2／金句J6）
 - **问题**：课程科学化热潮把目标是管理、绩效责任当作中立的技术进步。
