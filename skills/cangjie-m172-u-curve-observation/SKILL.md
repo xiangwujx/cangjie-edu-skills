@@ -1,7 +1,7 @@
 ---
 name: cangjie-m172-u-curve-observation
 description: |
-  当你观察一个孩子/学习者的艺术或创作表现"越长大越差"，想判断这是正常发展还是被教坏了，或想给成长做阶段性定位时使用。语言信号：「孩子以前画得挺好现在反而不行」「是不是学校把创造力教没了」「他现在处在哪个阶段」。适用于少儿艺术教学、家长观察、创造力培养、成长诊断；不适用于成人专业 Training 的横向比较。英文触发：U-shaped curve / mid-point collapse / creative development stages / spontaneous expression / developmental observation.
+  当儿童或学习者的艺术表现出现阶段性变化，想检验是否符合某种非线性发展轨迹时使用。语言信号：「以前画得更自发，现在变得拘谨」「不同年龄阶段的作品如何比较」「是否存在中期表现收缩」。适用于少儿艺术发展观察和纵向研究；不按年龄诊断，也不预设学校是变化原因。英文触发：U-shaped pattern / artistic development / literal period / longitudinal observation.
 source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
 source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049.
 source_chapter: Part II “Artistic Development in Children”，尤其“General Artistic Development”（p.83起）及“Development in Specific Artistic Media”（p.128起）；U形曲线是特定艺术发展研究中的观察模式，适用范围需受媒介、年龄、样本与文化条件限制。
