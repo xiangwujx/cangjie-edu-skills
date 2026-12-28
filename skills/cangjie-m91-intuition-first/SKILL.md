@@ -3,7 +3,8 @@ name: cangjie-m91-intuition-first
 description: |
   当你讲一个抽象概念，学生/听众两眼发懵，你想先给例子、演示、实物再给定义时使用。语言信号：「先举个例子」「太抽象听不懂」「能不能演示一下」「从实物到文字」。适用于课堂教学、科普、产品说明、写作中的概念引入、家庭教育中的识字启蒙；不适用于抽象能力已成熟、需要脱离实物进行纯符号推演的场合。英文触发：intuition first / concrete before abstract / demonstration / sense-perception first.
 source_book: 《大教学论》 夸美纽斯
-source_chapter: 教学原则章「直观性：一切知识从感官的感知开始」；第4章「F4 原则框架」；第8章「模型2 直观优先」；第一至三章配套案例「先实物后文字」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
+source_chapter: 教学原则章「直观性：一切知识从感官的感知开始」；第4章「F4 原则框架」；第8章「模型2 直观优先」；第一至三章配套案例「先实物后文字」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [intuition, demonstration, concrete, sense-perception, example-first]
 related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-imitate-nature, cangjie-m91-teach-less-learn-more, cangjie-m91-bounded-discipline]
 ---
