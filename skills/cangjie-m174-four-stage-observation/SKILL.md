@@ -1,7 +1,7 @@
 ---
 name: cangjie-m174-four-stage-observation
 description: |
-  当你面对一幅幼儿涂鸦，想知道孩子"走到哪一步了"、涂鸦是不是乱画，或想用有序阶段而非"像不像"来观察儿童画时使用。语言信号：「这画的是什么呀」「乱涂一气还是有规律」「孩子画到哪一步了」「怎么看懂儿童画」。适用于家长、幼儿教师观察儿童涂鸦、评价发展位置；不适用于批评"画得不像"，也不把阶段当严格阶梯。英文触发：four stages of drawing / scribble stages / placement shape design image / children's drawing observation.
+  当你需要描述儿童绘画从早期涂鸦到形式、物象和写实尝试的变化，并避免把不同阶段模型混为一谈时使用。语言信号：「孩子的画发生了什么变化」「怎么描述涂鸦到图画表现」「Gardner和Kellogg的阶段有什么区别」。Gardner的宽泛轨迹与Kellogg的placement/shape/design/pictorial分类必须分开记录；不作固定年龄诊断。英文触发：scribbles forms things attempts at realism / Kellogg placement shape design pictorial / child drawing development.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: Gardner, *Artful Scribbles* (1980), “First Scribbles” (ch.2)、“The Developmental Course of Scribbling” (ch.3)、“The Romance of Forms” (ch.4)、“Tadpoles as Things” (ch.5)及“The Reach toward Realism” (ch.8)。Kellogg, *Analyzing Children's Art* (1969)为独立细化分类来源。
