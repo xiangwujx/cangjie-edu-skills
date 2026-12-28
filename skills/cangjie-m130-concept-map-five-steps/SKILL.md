@@ -3,6 +3,7 @@ name: cangjie-m130-concept-map-five-steps
 description: |
   当你学完一个主题却只是在堆笔记、想把知识真正结构化，或要设计一份能暴露理解缺口的学习作业时使用。语言信号：「学了记不住」「笔记一堆没结构」「怎么真正理解」「怎么把知识连起来」。适用于自学、单元复习、课程作业设计、知识体系搭建；不适用于纯程序性技能或身体技能的训练，也不把概念图当笔记美化工具。英文触发：concept map / concept mapping five steps / knowledge structuring / meaningful learning.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 六.解决问题逻辑「五步闭环」；9.2「层级—连接词模型」；3.1案例1「电路单元概念图」；4.2「概念图（Concept Map）」
 tags: [concept-map, five-steps, meaningful-learning, knowledge-structure, hierarchy]
 related_skills: [cangjie-m130-understanding-as-structure, cangjie-m130-metacognitive-revision, cangjie-m130-gowin-vee-dissection]
