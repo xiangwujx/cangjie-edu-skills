@@ -3,21 +3,21 @@ name: cangjie-m169-lifelong-education
 description: |
   当你把学习当成"学校阶段的一次性任务"、想规划贯穿一生的学习节奏、或要为持续成长建立时间观时使用。语言信号：「活到老学到老」「毕业就不用学了」「什么时候学都不晚」「终身学习怎么落地」。适用于个人成长规划、职业生涯学习设计、终身教育/老年教育、学习节奏安排；不适用于短期应试冲刺或一次性任务。英文触发：lifelong education / learning across the lifespan / never too late / continuous learning.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：第6章“出世便是破蒙，进棺材才算毕业”相关表述、第3章时间框架、第8章终身教育解释。该引文的原始篇名、初刊和全集页码本轮未核实；1946年社会大学属于历史实践材料。
+source_edition: Primary texts: 《生活教育》，《生活教育》1934年第1卷第1期，第1—2页；《普及现代生活教育之路》，《中华教育界》1935年第22卷第7期，第1—14页，后于1945年由生活教育社单行出版。2021年长江文艺出版社《生活即教育》为选编本。“活到老、做到老、学到老”在全集引文中见第2卷第804页，原始篇名仍待核。
+source_chapter: 《生活教育》（1934年《生活教育》第1卷第1期，第1—2页）；《普及现代生活教育之路》（1935年《中华教育界》第22卷第7期，第1—14页；1945年单行本）。
 tags: [lifelong-learning, lifespan, growth-planning, continuous-education, time-horizon]
 related_skills: [cangjie-m169-life-audit, cangjie-m169-learning-by-doing, cangjie-m169-good-life-standard]
 ---
 
 # 终身教育：出世即破蒙，进棺材才算毕业
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「出世便是破蒙，进棺材才算毕业。」【原文·通行转述】
->
-> 「活一天受教育一天，教育贯穿生命全程。」【转述·推断】
+> “生活教育与生俱来，与生同去，出世便是破蒙，进棺材才算毕业。”
 
-— 据解析文本「第6章 金句4」与「第3章 F5时间框架」，锚点：终身段、金句4、F5、核心立论⑦
+【原著引文】
+
+— 陶行知，《生活教育》，原载1934年2月16日《生活教育》半月刊第1卷第1期，第1—2页。相关的普及与持续学习论述见《普及现代生活教育之路》，原载1935年《中华教育界》第22卷第7期，第1—14页，后于1945年由生活教育社单行出版。将这些主张概括为“终身教育”是后设分析标签，不是陶行知在上述文本中正式命名的一套现代制度理论。
 
 ---
 
