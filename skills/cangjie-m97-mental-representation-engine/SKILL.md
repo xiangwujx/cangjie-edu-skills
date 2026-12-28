@@ -3,7 +3,8 @@ name: cangjie-m97-mental-representation-engine
 description: |
   当你想解释"高手到底强在哪"、想让技能从"会做"升级到"能预判、能应变"、或想设计"先在大脑里预演再动手"的训练时使用。语言信号：「高手强在哪里」「怎么才能预判」「先看懂再动手」「脑子里过一遍」「为什么他会我不会」。适用于技能学习、专家-新手差距分析、教学设计、写作/手术/运动等复杂技能训练；不适用于纯体力重复性劳动或没有模式可循的随机任务。英文触发：mental representation / mental simulation / expert novice difference / chunking / visualize before acting。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_chapter: 第3章「心理表征」；1.2 立论二「表征论」；2.2「心理表征五功能」；4.2「心理表征（Mental Representation）」；9.1「表征预演术」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第3章「心理表征」；1.2 立论二「表征论」；2.2「心理表征五功能」；4.2「心理表征（Mental Representation）」；9.1「表征预演术」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [mental-representation, expertise, visualization, anticipation, skill-acquisition]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-deliberate-practice-loop, cangjie-m97-stretch-zone-locator, cangjie-m97-plateau-breaking]
 ---
