@@ -3,7 +3,8 @@ name: cangjie-m68-ideological-critique
 description: |
   当你想把看似中性的词（教学、课程、纪律、教师、违纪）重新命名为政治词，揭示它背后的利益与权力、指出旧名的政治后果，从而提出新范畴时使用。语言信号：「这个词的中性说法掩盖了什么」「凭什么叫违纪不叫抵抗」「换个说法就不一样」「谁受益谁被排除」。适用于文本/政策分析、概念重构、话语分析、课程与制度批判；不适用于纯术语定义或需要维持日常稳定沟通的场合，也不以修辞替代论证。英文触发：ideological critique / reconceptualization / discourse analysis / rearticulation / critical pedagogy.
 source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 五.1表5（意识形态批判、概念重构）；三.3论点1；六.2审计（推理引擎）；四.1模型M1；表4观点采纳清单
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
+source_chapter: 五.1表5（意识形态批判、概念重构）；三.3论点1；六.2审计（推理引擎）；四.1模型M1；表4观点采纳清单（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [ideological-critique, reconceptualization, discourse, critical-analysis, reframing]
 related_skills: [cangjie-m68-knowledge-politics-audit, cangjie-m68-hidden-curriculum-lens, cangjie-m68-educated-hope]
 ---
