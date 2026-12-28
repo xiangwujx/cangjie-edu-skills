@@ -3,8 +3,8 @@ name: cangjie-m168-modeling-imitation-audit
 description: |
   当你发现孩子或团队成员"学坏了"却说不出从哪学的、或你想让某种行为被模仿却屡教无效，需要审计"成人自身就是教材"的暗示源时使用。语言信号：「跟谁学的」「说多少遍都不听」「他自己就会了」「大人怎么做他就怎么学」。适用于家庭教育、课堂管理、团队文化建设、品牌与公众沟通、行为修正；不适用于无模仿通道的纯认知推理任务。英文触发：imitation / modeling / suggestibility / children imitate adults / lead by example / nonverbal cues.
 source_book: 《儿童心理之研究》 — 陈鹤琴（1925年初版，商务印书馆）
-source_edition: Original: 商务印书馆, Shanghai, 1925, 2 vols., 24 chapters. Original 1925 upper and lower scans located; searchable text cross-checks use accessible scan-derived OCR copies. Exact page-by-page alignment against every 1925 scan page has not been completed. Modern reprint: 商务印书馆, 2021, 549 pp., ISBN 9787100192262 (two original volumes consolidated); reprinted again in 2023. This is a Chinese original work, not a translation. Do not mix original-volume page numbers with the 2021 consolidated reprint.
-source_chapter: 第7章“模仿”与第8章“暗示感受性”。“成人言行即教材”是对两章观点的蒸馏概括，不是原著逐字定义。
+source_edition: 1925 first edition: 商务印书馆，上海，两册；上册10章、下册14章。Wikimedia Commons所存原版扫描：上册345个扫描页、下册421个扫描页（扫描页数不等于书内印刷页数）。后期版本的下册目录发生实质变化；商务印书馆2021年重印本（549页，ISBN 9787100192262）的目录与后期结构一致，而不同于1925年初版。2021重印本的具体底本版权页尚未取得，依据目录判断其采用后期版本文本，不能直接称为1925年初版影印。1925年初版下册第14章为“环境与儿童”、第15章为“感觉与知觉”、第24章为“研究三岁以内儿童之方法”；2021版相应位置为“知识”“学习”“研究两岁以内儿童之方法”。当前仓库与用户Library未找到可复核的扫描OCR全文；原版扫描为图像页，当前核验以书目、目录页和已查看的扫描页为依据，不宣称全书逐页正文核验。
+source_chapter: 1925年初版上册第7章“模仿”（p.223起）和第8章“暗示感受性”（p.250起）；这两章也保留在1947/2021后期版本的前13章中，属于版本间相对稳定的内容。
 tags: [imitation, modeling, suggestibility, social-learning, behavior-audit]
 related_skills: [cangjie-m168-environment-enrichment, cangjie-m168-continuous-observation-diary, cangjie-m168-intervention-revalidation-loop]
 ---
