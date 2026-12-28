@@ -9,6 +9,7 @@ source_coverage: partial_text
 internal_review: passed
 claim_status: [original_explicit, textual_synthesis, operationalization]
 source_book_role: target_book_context_only_continuous_text_unavailable
+related_skills: [sawyer-preconception-diagnosis, how-people-learn-prior-knowledge-elicitation, sawyer3-concept-change-loop]
 ---
 
 # 学习者先有概念系统诊断
