@@ -3,8 +3,8 @@ name: cangjie-m159-understanding-explanation-gap
 description: |
   当你遇到"说不出≠不懂"的情形——孩子/学生答不上来你就以为他没学会，或你自己懂却讲不清时，用这条差意识校准判断与期待。语言信号：「说不出来就是不懂吧」「他明明懂却讲不清」「我懂但说不明白」「表达追不上理解」。适用于教学评价、亲子沟通、自我学习、沟通耐心校准；不适用于需要外显产出作为交付物的场合。英文触发：understanding precedes expression / comprehension vs production / receptive before expressive / wait for expression.
 source_book: *Le langage et la pensée chez l'enfant* — Jean Piaget；中文译本：《儿童的语言与思维》（傅统先译）
-source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators; 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
-source_chapter: 第V章「Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven」；第VI章「The Questions of a Six-Year-Old Child」。理解—解释差意识是本Skill的教育评价迁移，不应扩展成普遍双曲线定律。
+source_edition: French first ed.: Delachaux et Niestlé, 1923, 318 pp., with a preface by Édouard Claparède and named collaborators (five chapters); 3rd French ed., revised and enlarged, Delachaux et Niestlé, 1948, 213 pp., adding “La mesure du langage égocentrique” after Chapter I. English translation: *The Language and Thought of the Child*, 3rd ed. revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, trans. Marjorie and Ruth Gabain, xxiv + 288 pp.; the added chapter appears as Chapter VI in the English contents. Chinese translation: *儿童的语言与思维*, 傅统先译, 文化教育出版社, 1980, 322 pp. (library catalog records the Chinese edition as translated from English).
+source_chapter: 第III章 “Understanding and Verbal Explanation between Children of the Same Age between the Years of Six and Eight”；第IV章 “Some Peculiarities of Verbal Understanding in the Child between the Ages of Nine and Eleven”；第V章 “The Questions of a Child of Six”。理解—解释差意识是本Skill的教育评价迁移，不应扩展成普遍双曲线定律。
 tags: [comprehension, expression, developmental, patience, assessment]
 related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-m159-monologue-respect, cangjie-m159-nine-step-listening-loop]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与概念边界：**原著1923年以法文出版；1948年第三版修订并增补一章；1959年英文第三版由Marjorie与Ruth Gabain翻译。当前以1948年修订法文文本及1959年英文版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
+> **版本与概念边界：**原著1923年法文初版为五章；1948年法文第三版修订增补一章，并将其置于原第I章之后；1959年英文第三版由Marjorie与Ruth Gabain翻译，六章章序中将新增章置于第VI章。当前以Piaget基金会法文文本入口及1959年英文第三版目录为参照。解析文本中的九步闭环、临床追问术、复述检验仪、观点采择练习等为蒸馏者建构，不是皮亚杰提出的正式教学流程。须区分皮亚杰的“自我中心言语”（egocentric speech）与维果茨基后来的“私人言语”（private speech）及其自我调节解释。
 
 > 「理解的发展先于解释的能力——儿童能懂的东西远多于能讲清的东西。」【解析文本所载概括，原著逐字核验未完成】
 
@@ -128,7 +128,7 @@ related_skills: [cangjie-m159-retell-test, cangjie-m159-clinical-probe, cangjie-
 - **法文原著**：Jean Piaget, *Le langage et la pensée chez l'enfant*. Neuchâtel/Paris: Delachaux et Niestlé, 1923, first edition, 318 pp., with a preface by Édouard Claparède and named collaborators. 3rd French edition, revised and enlarged, 1948, 213 pp.
 - **英文参照版**：*The Language and Thought of the Child*, 3rd ed., revised and enlarged, Routledge & Kegan Paul / Humanities Press, 1959, translated by Marjorie and Ruth Gabain, xxiv + 288 pp. 1959年英文第三版对应法文1948年修订增补文本；英文版初版实际早于此（1926），第二版1932年。
 - **中文译本**：《儿童的语言与思维》，皮亚杰著，傅统先译，文化教育出版社，1980年，322页。图书馆目录将该中文版本记录为从英文版翻译；不能默认其直接依据法文原版。
-- **六章结构**：Chapter I, “The Functions of Language of Two Six-Year-Old Children”；Chapter II, “The Language and Thought of the Child”；Chapter III, “The Language and Logic of the Child”；Chapter IV, “The Two Types of Thought in the Child”；Chapter V, “Some Peculiarities of Verbal Comprehension in Children Aged Nine to Eleven”；Chapter VI, “The Questions of a Six-Year-Old Child”。章节锚点按1959年英文第三版；中文译本页码不直接对应。
+- **版本与章序差异**：1923年法文初版为五章；1948年法文第三版在原第1章之后增补“Mesure du langage égocentrique”新章；1959年英文第三版将该新增章置于末尾，形成六章结构。以下章名与章序按1959年英文第三版：Chapter I, “The Functions of Language in Two Children of Six”；Chapter II, “Types and Stages in the Conversation of Children between the Ages of Four and Seven”；Chapter III, “Understanding and Verbal Explanation between Children of the Same Age between the Years of Six and Eight”；Chapter IV, “Some Peculiarities of Verbal Understanding in the Child between the Ages of Nine and Eleven”；Chapter V, “The Questions of a Child of Six”；Chapter VI, “The Measure of Ego-Centric Language in Verbal Communication between the Adult and the Child and in Verbal Exchanges between Children”。1948年法文版章序与1959年英译本不同；中文译本页码不直接对应。
 - **理论归属规则**：自我中心言语、社会化言语、儿童言语理解、临床方法及去中心化等概念应按皮亚杰原著语境解释；“私人言语”的自我调节功能主要关联维果茨基及后续研究，不得倒置为皮亚杰本书结论。九步闭环、临床追问术、观点采择练习、复述检验仪、独白尊重律等均为蒸馏者建构。
 - **文本核验限制**：让·皮亚杰基金会提供法文原文书目、目录和章节文本入口；本轮核对了版本沿革、六章标题及部分概念，但没有完成全书逐页审计。具体样本量、观察时长、百分比和中文逐字引文，须在可定位原文页码后才能作为确证。
 - **书目核对来源**：Fondation Jean Piaget正式书目；日本国立国会图书馆与NLM对1959年英文第三版的书目记录；日本国立国会图书馆与CiNii对1980年中文译本的馆藏记录。
