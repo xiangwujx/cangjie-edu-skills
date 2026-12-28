@@ -3,6 +3,7 @@ name: cangjie-m145-authenticity-audit
 description: |
   当你面对一个教学任务、培训练习或考核题，怀疑它只是"学校格式的仿真"而非真实实践，想判断学员做的东西在真实世界中是否真的有人这样做时使用。语言信号：「这题有什么用」「考完就忘」「工作里根本不这么干」「是不是太假了」。适用于课程设计、作业与考核改造、企业培训、教学设计评审；不适用于纯粹的事实记忆测验或需要刻意脱离情境的公理/符号训练。英文触发：authentic activity / situated cognition / transfer failure / school artifact / authentic assessment.
 source_book: 《情境认知与学习文化》 约翰·西里·布朗、阿兰·柯林斯、保罗·杜吉德
+source_edition: "John Seely Brown, Allan Collins, and Paul Duguid, “Situated Cognition and the Culture of Learning,” *Educational Researcher*, Vol. 18, No. 1, Jan.–Feb. 1989, pp. 32–42, DOI 10.3102/0013189X018001032. This is a journal article, not a monograph. Full article transcription is available via Paul Duguid's Berkeley author page; the 1988 IRL report is a separate expanded version and is not silently substituted. See `new-library/sources/m145-final-acceptance-2026-12-28.md`."
 source_chapter: 第5节第一步·真实性审计；教学含义节（真实活动原则）【转述·推断：节次】；第4节核心概念"真实活动"；学校文化节（学校数学/街头数学）【转述·推断：节次】
 tags: [authenticity, transfer, curriculum-design, situated-learning, diagnostic]
 related_skills: [cangjie-m145-concept-as-tool, cangjie-m145-culture-contrast, cangjie-m145-interdependent-triad]
