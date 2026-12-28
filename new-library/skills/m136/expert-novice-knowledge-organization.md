@@ -4,15 +4,21 @@ source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 2 tit
 claim_status: [textual_synthesis, operationalization]
 source_limitations:
   - "The expert/novice distinction is domain- and task-dependent; this Skill operationalizes the chapter topic without claiming a verbatim author checklist."
-status: provisional_source_limited
+status: superseded
+superseded_by: [how-people-learn-expert-knowledge-organization, how-people-learn-conditionalized-knowledge]
+supersession_reason: "M95 Expanded Edition Chapter 2 splits the same expert–novice knowledge organization topic into more precise workflows: core concept organization and conditionalized knowledge. Together they cover the operational decisions in this M136 skill with clearer boundaries. M136 is retained as a bibliographic trace to the 1999 first edition; do not trigger as an independent workflow."
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "1999 official bibliographic record and full contents verified; continuous chapter text not accessible"
-name: cangjie-m136-expert-novice-knowledge-organization
+name: cangjie-m136-expert-novice-knowledge-organization (1999 edition source record)
 description: Diagnose whether learners possess organized, retrievable, domain-relevant knowledge rather than isolated facts.
 source_chapters:
   - "Chapter 2, How Experts Differ from Novices, pp. 17–38"
 ---
+# 1999版来源记录：专家—新手知识组织诊断
+
+本文件对应《How People Learn》1999年初版第2章。专家知识组织与条件化知识诊断分别调用M95扩展版第2章的两个专项Skill；本文件仅保留1999年版来源与版本追踪，不作为独立工作流触发。
+
 # 专家—新手知识组织诊断
 ## R — Role
 判断学习者是否形成了可理解、可调用、能指导问题表征的领域知识结构。
