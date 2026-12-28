@@ -1,7 +1,7 @@
 ---
 name: cangjie-m174-oscillation-permission
 description: |
-  当孩子（或学习者）出现"倒退"——已经会画图像又退回画简单形状、已经掌握又退回早期状态，家长或教师因此焦虑，或你想用"阶段编年而非能力阶梯"来消解这种焦虑时使用。语言信号：「怎么又倒退回去了」「以前会画现在不会了」「是不是退步了」「阶段是严格的吗」。适用于发展评价、成长焦虑疏导、教学评价设计；不适用于真实的能力丧失或病理倒退判断，也不把倒退一律当作进步。英文触发：oscillation / regression in drawing / stages not steps / developmental backslide.
+  当儿童作品看似出现“倒退”或表现波动，需要比较任务、材料和连续样本，判断是情境变化、探索还是持续困难时使用。语言信号：「以前画得更复杂，现在怎么简单了」「换材料后表现变了」「这是真退步吗」。适用于儿童艺术发展观察；不把所有回摆正常化，也不替代专业评估。英文触发：apparent regression / developmental variation / drawing performance fluctuation / compare same task.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: *Artful Scribbles* (1980), “The Developmental Course of Scribbling”、“The Romance of Forms”、“The Reach toward Realism”、“Portraits of an Adolescent Artist”及“Developments”；“振荡许可”是Skill观察提醒，不是原著命名原则。
