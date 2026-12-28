@@ -14,7 +14,7 @@
 ## 规模
 
 - 书籍：128 本（编号段 m58–m186，m105 未登记）
-- Skill：当前 catalog.json 与 SKILL-INDEX.md 均登记 906 个 Skill；以实际文件核验结果为最终依据。
+- Skill：当前 catalog.json 与 SKILL-INDEX.md 均登记 907 个 Skill；以实际文件核验结果为最终依据。
 - 蒸馏日期：2026-12-18（末本 m186 补入于 2026-12-22，本索引 2026-12-23 校数）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
