@@ -1,0 +1,98 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 683,
+    "end": 689,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m154-targeted-practice-feedback",
+      "related_skills": [
+        "cangjie-m154-mastery-three-conditions",
+        "cangjie-m154-structure-mapping",
+        "cangjie-m154-self-regulated-handover",
+        "cangjie-m154-motivation-three-plug",
+        "cangjie-m135-feedback-triplet",
+        "cangjie-m163-assessment-loop",
+        "cangjie-m97-deliberate-practice-loop"
+      ],
+      "blob_sha": "6e953221de7b7291155c73aa2a90b6bbda1a709d"
+    },
+    {
+      "id": "cangjie-m155-apprenticeship-five-steps",
+      "related_skills": [
+        "cangjie-m155-legitimate-peripheral-participation",
+        "cangjie-m155-community-of-practice",
+        "cangjie-m155-participation-identity",
+        "cangjie-m155-learning-curriculum",
+        "cangjie-m137-educative-teaching",
+        "cangjie-m138-scaffolding-fading",
+        "cangjie-m177-pedagogical-tact"
+      ],
+      "blob_sha": "1ee79079ca77a67bae87e8ba53eaef36d628249e"
+    },
+    {
+      "id": "cangjie-m155-community-of-practice",
+      "related_skills": [
+        "cangjie-m155-legitimate-peripheral-participation",
+        "cangjie-m155-participation-identity",
+        "cangjie-m155-learning-curriculum",
+        "cangjie-m155-ethnographic-case-abstraction",
+        "cangjie-m72-collegial-fact-culture",
+        "cangjie-m137-educative-teaching",
+        "cangjie-m177-pedagogical-tact"
+      ],
+      "blob_sha": "63e99c6ffbe53ffb20bde6d5de262c7f0f88487a"
+    },
+    {
+      "id": "cangjie-m155-ethnographic-case-abstraction",
+      "related_skills": [
+        "cangjie-m155-community-of-practice",
+        "cangjie-m155-situated-learning-lens",
+        "cangjie-m155-learning-curriculum",
+        "cangjie-m155-legitimate-peripheral-participation"
+      ],
+      "blob_sha": "80ad32da10f4adbea5f5700ed30407ce90345f33"
+    },
+    {
+      "id": "cangjie-m155-learning-curriculum",
+      "related_skills": [
+        "cangjie-m155-legitimate-peripheral-participation",
+        "cangjie-m155-community-of-practice",
+        "cangjie-m155-situated-learning-lens",
+        "cangjie-m155-apprenticeship-five-steps"
+      ],
+      "blob_sha": "8a2752313ec3e44c89f0c4350d8e5e094115832f"
+    },
+    {
+      "id": "cangjie-m155-legitimate-peripheral-participation",
+      "related_skills": [
+        "cangjie-m155-community-of-practice",
+        "cangjie-m155-participation-identity",
+        "cangjie-m155-apprenticeship-five-steps",
+        "cangjie-m155-situated-learning-lens"
+      ],
+      "blob_sha": "20abea735e98327da352ddb8c3718cfaeb4aa272"
+    },
+    {
+      "id": "cangjie-m155-participation-identity",
+      "related_skills": [
+        "cangjie-m155-legitimate-peripheral-participation",
+        "cangjie-m155-community-of-practice",
+        "cangjie-m155-apprenticeship-five-steps",
+        "cangjie-m155-situated-learning-lens"
+      ],
+      "blob_sha": "6fdfdf4ed4e7dbe532df81a15e9f526d7d1d5f2b"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
