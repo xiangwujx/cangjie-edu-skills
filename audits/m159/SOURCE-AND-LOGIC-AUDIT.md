@@ -91,3 +91,11 @@
 - 1959年英文第三版：目录核对通过，未完成全书逐页核验。
 - V2真实访谈、编码一致性与复测：未完成。
 - V3跨年龄、语言、文化及后续理论反例实证测试：未完成。
+
+## 八、主要来源链接
+
+- Piaget Foundation, [Le langage et la pensée chez l'enfant: bibliographie et textes](https://www.fondationjeanpiaget.ch/fjp/site/oeuvre/index_notions_chrono4.php?NCH=5)：区分1923年初版章节与1948年第三版新增章节，并提供法文原文入口。
+- Piaget, *The Language and Thought of the Child* (1926 English first translation), [full scanned text](https://web.english.upenn.edu/~cavitch/pdf-library/Piaget_Language_and_Thought_of_the_Child.pdf)：版权页显示1926年、Marjorie Warden译；用于核对初版五章结构、临床方法、儿童言语功能及解释者—复述者实验。
+- Routledge/2005 reprint preview, [third-edition contents](https://api.pageplace.de/preview/DT0400.9781134740505_A23783162/preview-9781134740505_A23783162.pdf)：核对1959年英文第三版六章章名与新增章位于Chapter VI。
+- NLM Catalog, [1959 third edition record](https://www.ncbi.nlm.nih.gov/nlmcatalog/278183)：核对1959年第三版、Gabain译者及xxiv + 288页。
+- Google Books, [1959 edition record](https://books.google.com/books?id=WYoEXQLGRLEC)：辅助核对出版信息和章节目录。
