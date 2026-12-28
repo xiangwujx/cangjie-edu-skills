@@ -3,7 +3,8 @@ name: cangjie-m77-kolb-cycle-check
 description: |
   当你设计的学习活动"只体验不反思"或"只抽象不实践"，或想检查一堂课/一次培训是否走完了完整学习环节时使用。语言信号：「热闹但没沉淀」「只听不练」「上课懂了不会用」「讲完就忘」「怎么把经验变成能力」。适用于课程环节设计、培训复盘、经验学习、行动学习；不适用于纯知识记忆或时间极短的告知型场合。英文触发：Kolb learning cycle / experiential learning / concrete experience reflective observation / abstract conceptualization active experimentation.
 source_book: 《我们如何学习》 克努兹·伊列雷斯
-source_chapter: 第5章「学习的内容维度」；4.2「库伯学习圈（Kolb Learning Cycle）」；2.2「理论革新·库伯学习圈」；9.1「库伯圈完整度检查」；第六节「第四步设计获得」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第5章「学习的内容维度」；4.2「库伯学习圈（Kolb Learning Cycle）」；2.2「理论革新·库伯学习圈」；9.1「库伯圈完整度检查」；第六节「第四步设计获得」（其中“4.2/2.2/2.3/2.4/7.1/9.1/9.2/第六节”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [kolb, experiential-learning, reflection, experimentation, completeness-check]
 related_skills: [cangjie-m77-learning-type-diagnostic, cangjie-m77-tacit-channel, cangjie-m77-nine-step-design-loop, cangjie-m77-triadic-checkup]
 ---
