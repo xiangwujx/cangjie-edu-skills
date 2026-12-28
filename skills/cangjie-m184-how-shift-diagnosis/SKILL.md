@@ -2,8 +2,9 @@
 name: cangjie-m184-how-shift-diagnosis
 description: |
   当你面对"同样条件为什么结果天差地别"、想从"归咎天赋/环境"转为追问"过程哪里出了问题"时使用。语言信号：「明明一样为什么差这么多」「是不是他没天赋」「环境就这样没办法」「先怪谁还是先看流程」。适用于学习困难诊断、绩效差距分析、团队复盘、自我-setback归因；不适用于需要先处理情绪的冲突现场或纯运气事件。英文触发：how shift / why to how / process diagnosis / attribution vs process。
-source_book: 《自我调节学习与学业成就：理论反思》 巴里·J.齐默尔曼、戴尔·H.申克
-source_chapter: 第三节「框架一：How 转向框架」；第二节「核心立论① How 转向」；第七节「流程断点诊断」
+source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
+source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
+source_chapter: 第二版第1章“ Theories of Self-Regulated Learning and Academic Achievement: An Overview and Analysis”（pp.1–38），关于自我调节学习的理论起源、研究形态与比较框架。How转向为本Skill的诊断透镜。
 tags: [how-shift, process-diagnosis, attribution, gap-analysis, how-not-why]
 related_skills: [cangjie-m184-three-cycle-model, cangjie-m184-attribution-retrain, cangjie-m184-volition-control, cangjie-m184-self-efficacy-switch]
 ---
@@ -36,7 +37,7 @@ How 转向的操作化要求是"三环诊断"：定向清了吗？过程控了�
 - **问题**：内容讲了、作业布置了，为什么有人学不会？教师习惯归因为学生能力或态度。
 - **方法论的使用**：How 转向把问题从"教"转写到"学"——是否激活目标？是否维持注意与策略？失败后如何归因？三环节逐一诊断。
 - **结论**：问题不在"为什么学不会"，而在三环节哪一环断裂。
-- **结果**：给出可定位、可干预的诊断路径，对应目标设定、自我记录、归因再训练三类干预。
+- **结果**：提供定位学习过程断点的分析路径；具体干预须根据学习者数据和情境选择。
 
 ### 案例 2：消化三问之"没学好断在哪"（第五节 消化三问）
 - **问题**：一次没学好，人容易自责或归咎命运。
@@ -121,6 +122,13 @@ How 转向的操作化要求是"三环诊断"：定向清了吗？过程控了�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节核心立论①、第三节框架一、第七节流程断点诊断、宗旨句A级多处佐证）／V2 ✓（可外推到绩效差距分析、团队复盘等书中未明说场景）／V3 ✓（"定位比自责有用""差生不是笨是流程坏了"为反直觉判断）
-- **来源文件**：齐默尔曼、申克《自我调节学习与学业成就的理论反思》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1989年初版、2001年第二版、编者署名、第二版章节结构与各章作者核对通过；七项Skill的跨文献模型、操作化工具与案例仅部分核对。已核对Lawrence Erlbaum Associates 2001年第二版版权页、目录、ISBN与章节作者。V2 未独立测试（自我调节策略、选择权设计与意志控制工具为纸面迁移，非学习者实测）；V3 未系统检验（不同理论的兼容性、跨文化效度、任务选择权的必要性及意志资源模型的争议未完成实证审查）。
+- **原著底本**：*Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk. 2nd ed., Mahwah, NJ: Lawrence Erlbaum Associates, 2001, x + 322 pp., ISBN 0805835601 / 080583561X.
+- **版本沿革**：初版1989年，书名为*Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*；第二版2001年改题为*Theoretical Perspectives*，重新评估多种理论并增补信息加工观点；Routledge 2009为第二版重印，不是第三版。
+- **编者与章节作者**：Zimmerman与Schunk是编者，不是全书每章的共同作者。第二版各章分别由Zimmerman、Mace等、McCombs、Schunk、Winne、Corno、McCaslin与Hickey等作者撰写；引用时必须标注具体章节作者。
+- **中文题名状态**：本轮未在权威馆藏目录中确认2001年第二版的正式中文全译本。《自我调节学习与学业成就：理论观点/理论反思》仅作为工作译名，不得标为正式出版的中文译本。
+- **理论来源边界**：理论比较四维度（概念起源、科学形态、研究产出、教学效能）来自第二版第1章；三阶段循环模型主要依据Zimmerman 2000年*Handbook of Self-Regulation*章节及第二版第1章的概述；意志控制来自Corno在第二版第6章；四项任务选择权所引Schunk & Zimmerman 1994属于外部文献，不是本书原章内容。
+- **理论边界**：本书是多理论视角的编著，不提供一个统一的自我调节学习理论。归因影响后续动机和策略，但不等于“归因即命运”；自我效能是重要动机信念之一，不是单一总开关；选择权能支持自主调节，但不意味着所有任务都必须赋予完全选择权；意志控制不等同于Baumeister资源耗竭模型。
+- **文本核验限制**：已核对书目、第二版目录与章节作者；未逐章逐页审计所有论证。解析材料内部“第三节框架”“第七节操作”等编号不是原著章节编号；迁移案例不能写成原著实证结果。
+- **书目核对来源**：Routledge官方第二版书目；CiNii Books 2001年版记录；Cambridge/Google Books章节目录；2001年第二版扫描版权页与目录。
+- **审计日期**：2026-12-28
