@@ -1,16 +1,18 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (Educational Researcher, 1989)
 source_edition: "1989 published article, pp. 32–42; full text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The article points to cognitive apprenticeship and sketches its mechanisms; the more detailed six-method framework was developed in related work by Collins, Brown, and Newman. Do not attribute a complete instructional manual to this article alone."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-cognitive-apprenticeship-design
 description: Introduce learners to authentic disciplinary practices through modeling, coaching, scaffolding, articulation, reflection, and exploration.
 source_sections:
   - "Learning Through Cognitive Apprenticeship"
   - "Apprenticeship and Cognition"
-
+---
 # 认知学徒制设计
 ## R — Role
 把专家实践中的思维、工具使用和判断过程转化为学习者可观察、可参与并逐步独立承担的活动。
