@@ -2,8 +2,9 @@
 name: cangjie-m173-three-domains-audit
 description: |
   当你评估一个孩子（或学生）的艺术能力却想用单一标准、单一作品或"整体水平"下结论时使用。语言信号：「这孩子画画好是不是音乐也好」「艺术天赋怎么评估」「单项差是不是整体不行」「用一把尺子量艺术」。适用于儿童艺术发展评估、天赋筛查、教育诊断；不适用于单一技能的达标考核或成人专业选拔。英文触发：domain-specific development / three domains / artistic assessment / uneven profile.
-source_book: 《艺术与人的发展》 霍华德·加德纳
-source_chapter: 第2节「总纲与学术坐标」；第4节（一）分单元核心论点；第5节领域分立五问法·第一步；三领域章【转述·推断：归属】
+source_book: *The Arts and Human Development: A Psychological Study of the Artistic Process* — Howard Gardner；中文译本：《艺术与人的发展》（兰金仁译，1988）。
+source_edition: 1st ed., John Wiley & Sons, 1973. 2nd revised ed., Basic Books, 1994, 432 pp., ISBN 9780465004409. Chinese translation: *艺术与人的发展*, 兰金仁译, 光明日报出版社, 1988, 469 pp., ISBN 7-80014-195-0 (catalog record corresponds to the 1973 work). Distinct related title: *Art Education and Human Development*, J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793; this is a separate publication, not the 1994 second edition of *The Arts and Human Development*.
+source_chapter: 全书关于音乐、图形艺术与文学等艺术领域发展表现的比较。三领域自查是本Skill的分析工具；领域差异不等于完全独立或绝无跨领域迁移。
 tags: [domain-specificity, assessment, child-development, uneven-profile, music-visual-literary]
 related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-audit, cangjie-m173-five-question-domain-loop]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-a
 
 ## I — 方法论骨架 (Interpretation)
 
-艺术能力不是一整块，而是分领域的符号能力。加德纳把儿童的艺术发展拆成三条独立轨道——音乐（音高与节奏的分化）、图形艺术（形状与空间的组织）、文学（叙事的结构与视角）——各自遵循不同的发展节律，发展并不同步。
+艺术能力不是一整块，而是分领域的符号能力。本Skill将音乐、图形艺术与文学作为三个便于比较的研究领域；Gardner讨论其表现与发展差异，但不能仅凭领域不同步就断言它们是完全独立的轨道。
 
 机制是"先分领域再比较"：把笼统的"艺术水平"拆成若干领域画像，逐域定位后再横向比较。它对抗两种错觉：其一，"一般认知阶段决定一切"，把艺术当作认知的镜像；其二，"单项早慧=整体天赋"，用一幅画或一次演奏代表整体。加德纳的判断是：孩子在文学上早熟而图形上迟滞（或反之）是常态而非例外——单一领域的迟滞不等于整体水平低下。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-a
 - **问题**：同一年龄孩子的艺术能力能否用一个统一标准衡量？
 - **方法论的使用**：并置追踪孩子的音乐能力（音高与节奏的分化）、图形能力（形状与空间的组织）、文学能力（叙事的结构与视角），各自记录发展节律。
 - **结论**：跨领域同步性假设（一般认知阶段决定一切）在数据中失效，不同步是常态。
-- **结果**：形成领域特殊性的实证雏形——领域分立成为全书核心发现。
+- **结果**：形成领域差异的观察框架；是否存在稳定的领域特异性及其程度，仍需具体任务与样本证据。
 
 ### 案例 2：领域分立五问法第一步·三领域自查（第5节）
 - **问题**：评估孩子艺术发展应从哪里入手？
@@ -117,6 +118,13 @@ related_skills: [cangjie-m173-domain-transfer-test, cangjie-m173-stage-mapping-a
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2节核心立论其一、第4节领域单元、第5节五问法第一步、金句①②多处佐证）／V2 ✓（可外推到人才盘点、学生诊断、自我认知等书中未明说场景）／V3 ✓（"单项迟滞不等于整体""不同步是常态而非例外"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术与人的发展》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1973年原著、1994年第二版与1988年中文译本书目信息核对通过；全书目录、各Skill具体章节归属及部分论断仅部分核对。已核对Gardner官方履历所列1973年Wiley初版、1994年Basic Books第二版，并核对1988年中文译本馆藏记录。V2 未独立测试（五问流程与跨文化工具仅为纸面设计）；V3 未系统检验（领域独立性、文化可得性、发展阶段与跨领域迁移未完成实证审查）。
+- **原著底本**：Howard Gardner, *The Arts and Human Development: A Psychological Study of the Artistic Process*. New York: John Wiley & Sons, 1973.
+- **第二版**：Basic Books, 1994, 432 pp., ISBN 9780465004409.
+- **中文译本**：《艺术与人的发展》，（美）H.加德纳著，兰金仁译，光明日报出版社，1988，469页，ISBN 7-80014-195-0。
+- **相近书名辨析**：Gardner另有 *Art Education and Human Development*（J. Paul Getty Museum, 1990, 80 pp., ISBN 9780892361793），这是另一部独立出版物，不能与1973年 *The Arts and Human Development* 或其1994年第二版混同。
+- **研究范围**：本书从心理发展角度讨论艺术过程，涉及音乐、图形艺术、文学等领域的表现与发展；不应将这几个研究领域直接解释为完全独立、互不迁移的智能模块。
+- **理论归属规则**：正发生原则来自Heinz Werner的发展心理学；符号系统理论的重要来源包括Nelson Goodman。Gardner将这些理论资源用于艺术发展研究，但不应把概念首创权全部归给Gardner。三领域分立审查、跨文化符号清单、五问法、阶段映射审查与迁移测试为本Skill操作化。
+- **文本核验限制**：已核对版本与中文馆藏书目；本轮未取得可逐页核验的完整英文第二版及完整目录。因此，Skill中的“第2节”“第5节”“第8节”等编号属于解析材料内部结构，不是原著章节编号；不把这些编号作为原著引文定位。
+- **书目核对来源**：Howard Gardner官方履历；Basic Books 1994年版书目；中国图书馆馆藏记录；Getty Publications 1990年独立出版物记录。
+- **审计日期**：2026-12-28
