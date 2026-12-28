@@ -41,7 +41,7 @@ source_coverage：bibliographic_and_partial_toc。
 4. 建立七项交接契约，明确六项专项技能与一项协调器的关系。
 5. 所有新稿均标明原著连续正文未读取，后续版本及外部研究不得归入2002年原著。
 
-当前新库状态：7项draft，0项accepted。下一步进行逐项结构复核、边界和输入输出检查、交叉调用验收。
+最终验收状态：7项accepted，验收范围为internal_coherence_only；结构为六项专项技能加一项协调器。原著覆盖仍为bibliographic_and_partial_toc，2002年第一版连续正文未读取。最终验收已完成，不再保留“draft、0项accepted”的旧状态。
 
 
 ## 最终验收结果（2026-12-27）
