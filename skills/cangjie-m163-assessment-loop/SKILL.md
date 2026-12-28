@@ -2,9 +2,9 @@
 name: cangjie-m163-assessment-loop
 description: |
   当你要完整地设计一次评价/命题、想按可靠顺序走完"定目标到回馈"的全过程、或想审计现有评价流程缺了哪一环时使用。语言信号：「怎么完整地设计一次考核」「命题流程是什么」「评价怎么做才系统」「我们缺了哪一步」。适用于命题、课程评价设计、考核方案全流程、评价流程审计；不适用于只需单一步骤的临时小测。英文触发：assessment cycle / test construction steps / evaluation loop / backward design of assessment.
-source_book: *Measurement and Evaluation in Teaching* Norman E. Gronlund（中文书目常译《教育测量与评价》或《教学测量与评价》）
-source_edition: 5th ed., Macmillan, 1985, ISBN 9780023481109; earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. Exact Chinese translation-to-edition correspondence not independently verified
-source_chapter: 第三节 全书思维框架（递进式闭环逻辑链条）；第五节 五步可复用流程（命题—评价闭环）；第八节 实操方法论
+source_book: *Measurement and Evaluation in Teaching* — Norman E. Gronlund (5th edition, 1985); no formal Chinese translation independently verified.
+source_edition: 5th ed., Macmillan, New York / Collier Macmillan, London, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102). Earlier 4th ed. 1981; later 6th ed. 1990 co-authored with Robert L. Linn. No Chinese translation corresponding specifically to the 5th edition independently verified.
+source_chapter: 全书关于教学目标、测量计划、课堂测验编制、结果解释与教学改进的内容。Google Books可见“Preparing Instructional Objectives”（p.24）等部分目录条目；本Skill五步闭环为蒸馏者整合，未确认其对应某一原著章节。
 tags: [assessment-loop, workflow, backward-design, feedback, five-steps]
 related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-objective, cangjie-m163-blueprint-table, cangjie-m163-quality-triad]
 ---
@@ -41,13 +41,13 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 - **问题**：教师如何把零散的命题动作组织成可靠流程？
 - **方法论的使用**：把"先定目标、画蓝图、配题型、检质量、判断回馈"五步贴在命题工作台，逐步施工。
 - **结论**：评价是流程，不是一次性的出题动作。
-- **结果**：形成可复用的标准作业程序（SOP）。
+- **结果**：形成一套可试行的工作流程；其执行效果与适用范围仍需实践检验。
 
 ### 案例 2：弧线的自我循环（第三节）
 - **问题**：评价如何真正服务教学而非止于打分？
 - **方法论的使用**：让终点（报告与回馈）绕回起点（教学改进），评价结论是暂定的、可回访的。
 - **结论**：评价不是终点，而是教学改进的入口。
-- **结果**：构成"教学评价的自我循环"，也是F9判断收束框架的要义。
+- **结果**：将评价结果与后续教学调整连接起来；F9是解析材料中的内部框架，不是原著正式术语。
 
 ---
 
@@ -127,8 +127,12 @@ related_skills: [cangjie-m163-evaluation-formula, cangjie-m163-behavioral-object
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1985年第五版书目信息、作者、出版者及核心测量评价概念；当前未取得可逐页复核的完整原著/LY.md，具体章节映射、引文与页码待核）；V2 未独立测试（尚无真实测验设计、题目数据、评分一致性与教学反馈记录）；V3 未系统检验（尚未完成不同测量目的、样本规模与评价场景的反例测试）。
-- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., Macmillan, 1985.
-- **版本区分**：4th ed. 1981；6th ed. 1990由Gronlund与Robert L. Linn合著。Gronlund 1970与1973的独立著作/论文须单独标注。
-- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F9和五步流程按解析文本内部框架处理。
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 书目信息与可见目录条目核对通过；全书章节映射和具体案例仅部分核对。已核对1985年第五版书目：Macmillan / Collier Macmillan，xv + 540页，ISBN 9780023481109。Google Books仅展示部分目录条目（包括“Preparing Instructional Objectives” p.24），并非完整目录或全文；未取得可逐页复核的完整原著及LY.md。V2 未独立测试（尚无实际测验工具的信效度数据与使用记录）；V3 未系统检验（尚未完成不同学科、学段、测验用途及后果效度的反例测试）。
+- **原著底本**：Norman E. Gronlund, *Measurement and Evaluation in Teaching*, 5th ed., New York: Macmillan; London: Collier Macmillan, 1985, xv + 540 pp., ISBN 9780023481109 (ISBN-10 0023481102)。
+- **版本区分**：初版1965年；第四版1981年；第五版1985年；第六版1990年由Gronlund与Robert L. Linn合著。Gronlund 1970年关于课堂教学行为目标的独立文章/小册子，以及1973年标准参照测验相关独立著作，均不得当作1985年第五版的章节。
+- **中文译本情况**：此次未在权威馆藏目录中确认与1985年第五版对应的正式中文全译本。《教育测量与评价》《教学测量与评价》仅作为中文主题译名，不得标成已核实的正式译本题名或出版信息。
+- **目录核验范围**：Google Books可见第五版部分目录条目，包括“Preparing Instructional Objectives”（p.24）；另可确认全书讨论教学目标、课堂测验编制、测验选择、常模/标准参照解释、信度、效度与项目分析等主题。其余章节标题和页码未取得完整可靠目录，不臆造章节编号。
+- **理论归属规则**：目标—测量—价值判断的评价流程、五步命题闭环、F1—F9框架、质量三件套、蓝图操作表均为本Skill体系的蒸馏者整合；不得称为Gronlund在第五版中原样提出的固定模型。常模/标准参照测验的术语史须同时考虑Glaser等先行研究。
+- **文本核验限制**：本轮核对了书目、部分目录条目及Skill内部引用归属；没有逐页核验全书。涉及Gronlund逐字引文、精确页码、题目范例和统计阈值的内容，须取得第五版正文后再确认。
+- **书目核对来源**：Google Books第五版书目与部分目录；Open Library及高校图书馆MARC目录；CiNii Books第五版馆藏记录。
+- **审计日期**：2026-12-28
