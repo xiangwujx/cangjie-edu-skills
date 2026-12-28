@@ -3,7 +3,8 @@ name: cangjie-m96-meaning-inquiry-loop
 description: |
   当你想系统地把"人为什么而活"落成个人行动、在学期初/转型期做一次完整的意义追问、或帮他人设计"意义之教"的追问流程时使用。语言信号：「怎么系统想清楚人生」「每学期开学计划」「意义追问五步」「想通了但没落地」。适用于个人成长规划、教学/班级设计、终身学习；不适用于只需单点建议或纯事务规划。英文触发：meaning inquiry / life question loop / five-step reflection / existential inquiry.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_chapter: 第五节「五步可复用流程：意义之问追问闭环」；第八节「实操方法论·给大学生与终身学习者」；序言与复兴宣言
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
+source_chapter: 第五节「五步可复用流程：意义之问追问闭环」；第八节「实操方法论·给大学生与终身学习者」；序言与复兴宣言（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
 tags: [meaning-inquiry, reflection, five-steps, personal-growth, curriculum]
 related_skills: [cangjie-m96-inverted-pyramid-audit, cangjie-m96-meaning-window-alert, cangjie-m96-great-conversation, cangjie-m96-triple-expulsion-diagnosis]
 ---
