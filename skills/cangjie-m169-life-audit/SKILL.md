@@ -3,21 +3,21 @@ name: cangjie-m169-life-audit
 description: |
   当你在学一个知识/上一门课，想判断"它到底有没有用、在生活里落到哪里"，或想把零散的自学变成自觉的成长审计时使用。语言信号：「学这个有什么用」「考完就忘了」「我到底从生活里学到了什么」「知识和生活脱节」。适用于自学复盘、课程价值评估、非正式学习自觉化、双减/素养政策的个人解读；不适用于只需按考纲冲刺应试、或纯记忆型任务。英文触发：life audit / informal learning / where does this apply in life / learning transfer.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：定义段、第6章“过什么生活便是受什么教育”相关表述、第8章生活审计模型。可能涉及“生活即教育——答操振球问”等文章；原始篇名、初刊和全集页码待核。
+source_edition: Primary references: ①《新教育评论》1925年12月第1卷第1期生活教育论述；②《生活即教育——答操振球问》，全集收录本；③《生活教育》，《生活教育》1934年第1卷第1期。2021年长江文艺出版社《生活即教育》为选编本。答操振球问的初刊信息及不同全集版本卷页差异仍待核。
+source_chapter: 《新教育评论》1925年第1卷第1期生活教育论述；《生活即教育——答操振球问》；《生活教育》1934年第1卷第1期。答操振球问的初刊与全集版本页码仍待核。
 tags: [life-audit, informal-learning, transfer, reflection, relevance-check]
 related_skills: [cangjie-m169-good-life-standard, cangjie-m169-learning-by-doing, cangjie-m169-lifelong-education]
 ---
 
 # 生活审计：追问"这个知识在生活里哪里用"
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「过什么生活便是受什么教育。」【原文·通行征引】
->
-> 「你的学习有多少来自生活而非课堂——非正式学习的自觉化。」【转述·推断】
+> “过什么生活，便是受什么教育。”
 
-— 据解析文本「第8章 模型1 生活审计」与「第6章 金句2」，锚点：定义段、金句2、第8章模型1
+【原著命题；不同文章与版本中存在文字差异】
+
+— 相关论述见陶行知1925年12月《新教育评论》第1卷第1期的生活教育论述；亦见《生活即教育——答操振球问》（《陶行知全集》不同版本卷次、页码有差异）及1934年《生活教育》创刊号《生活教育》。本Skill的“生活审计表”与月度复盘流程是蒸馏者设计，不是陶行知原著程序。
 
 ---
 
