@@ -919,3 +919,11 @@ John Seely Brown、Allan Collins、Paul Duguid, “Situated Cognition and the Cu
 - 修复M84三项文件的claim_status与quality_checks；M86—M91共32项文件补齐claim_status和quality_checks，并修复M86两项、M91两项的章节锚点缺口。
 - M86交叉审计原先漏列第6项developmental-transition-reconstruction，现已补齐；该项因第6章连续正文未取得，状态保持provisional_source_limited。M86当前为5项accepted、1项provisional_source_limited。
 - 详细记录：[M84—M91结构与关联复核](sources/m84-m91-structure-relation-audit-2026-12-28.md)。
+
+
+## 2026-12-28续审：M92—M99结构与关联
+
+- M92—M99共8本书目；37项现有Skill文件，R/I/A1/A2/E/B、来源元数据、claim_status、quality_checks和职责交接检查37/37通过。
+- 修复M92、M93共4项，M95共11项，M97共7项，M98共8项的元数据/质量清单缺口；为M99新增缺失的书目README。M94、M96没有新Skill，属于正文证据不足下的审慎结项，不按旧版七项数量强行创建。
+- M99七项全部保持provisional_source_limited；M98的questioning-culture-development继续保持来源受限。M97、M98的作者原始论文/研究不冒充目标书全文。
+- 详细记录：[M92—M99结构与关联复核](sources/m92-m99-structure-relation-audit-2026-12-28.md)。
