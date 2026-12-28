@@ -3,7 +3,7 @@ name: cangjie-m161-maturity-training-match
 description: |
   当你想提前灌输超纲内容、或纠结"该等一等还是现在就教"、担心拔苗助长时使用。语言信号：「能不能提前教」「这么小能学会吗」「教了那么多怎么没用」「要不要等他长大点」。适用于课程难度定档、超前训练评估、教学时机决策、教材编排；不适用于成熟结构已具备、只需正常练习巩固的场合，也不作为消极等待的借口。英文触发：maturity vs training / readiness / teach ahead of development / pacing instruction / stage matching.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
-source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
+source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969 (Part I reprints Piaget's 1965 text; Part II reprints the 1939 essay *Les méthodes nouvelles, leurs bases psychologiques*; French pagination pp.9–195 and 197–264). English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985. Page anchors in this Skill refer to the 1969 French edition unless otherwise stated; English pagination differs.
 source_chapter: Part I, Chapter 2, pp.55–64（发展阶段、成熟与练习、经验和社会传递）；Part II, Chapter 2（教育原则与心理学数据）。阶段匹配流程为本Skill的教学迁移。
 tags: [readiness, stage-matching, pacing, over-acceleration, timing]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-four-factor-attribution, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle]
@@ -122,7 +122,7 @@ Piaget讨论成熟与学习/训练的相互关系，强调训练效果受已有�
 
 ## 审计信息
 
-- **验收状态**：V1 原著书目信息、两部分文本构成与目录锚点核对通过；各Skill具体论点和案例仅部分核对。已核对法文原著 *Psychologie et pédagogie*（Denoël, 1969）、Derek Coltman英译本（Orion Press, 1970，186页）及两种中文译本书目信息。英文版由两篇相隔约30年的文本构成：第一部分“Education and Teaching since 1935”源自Piaget 1965年发表的教育论述；第二部分“The New Methods: Their Psychological Foundations”写于1935年。尚未完成全书逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（尚无教学干预与学习者表现记录）；V3 未系统检验（尚未完成跨学段、学科、文化环境及反例条件测试）。
+- **验收状态**：V1书目、版本与两部分文本构成通过；Piaget基金会提供1965年第一部分与1939年第二部分的法文原文入口，关键论点及法文1969版页码锚点已核。第二部分写作/发表年份为1939，不是1935。英文1970年Coltman译本为186页，页码与法文版不同；本Skill的页码均标注为法文1969版。V2合成场景测试与V3概念性反例审查待完成；真实教学干预和学习者表现验证尚未进行。
 - **原著底本**：Jean Piaget, *Psychologie et pédagogie*. Paris: Denoël, 1969.
 - **英文参照版**：*Science of Education and the Psychology of the Child*, translated from the French by Derek Coltman, New York: Orion Press, 1970, 186 pp., ISBN 9780670621729. 后续Longman版为同一译本的再版。
 - **中文译本**：①《教育科学与儿童心理学》，傅统先译，文化教育出版社，1981，184页；②《教育科学与儿童心理学》，杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985。两种中文版本的页码和具体措辞不得混用；引用时须注明采用版本。
