@@ -6,7 +6,7 @@ source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer�
 source_edition: London collected edition: Williams and Norgate, 1861, vi + 190 pp. (other 1861 London/New York issue records exist). Four essays first published separately: “What Knowledge is of Most Worth?” (Westminster Review, July 1859); “Intellectual Education” (North British Review, May 1854); “Moral Education” (British Quarterly Review, April 1858); “Physical Education” (British Quarterly Review, April 1859). Chinese full translations include 胡毅、王承绪译，人民教育出版社，1962；王占魁译，中国轻工业出版社，2016，ISBN 9787518412365.
 source_chapter: 第一篇“What Knowledge is of Most Worth?”为Spencer的知识价值排序；Apple的课程权力批判属于1979年后续理论参照。五步课程政治审查为本Skill建构。
 tags: [curriculum-politics, critical-audit, power, apple, hidden-curriculum]
-related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority, cangjie-m164-recapitulation]
+related_skills: [cangjie-m164-life-activity-matrix, cangjie-m164-science-priority, cangjie-m164-recapitulation]
 ---
 
 # 课程政治学审查：谁的知识最有价值
@@ -70,7 +70,7 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m164-activity-hierarchy` 的区别：活动等级表给排序，本 skill 审查排序背后的权力。
+- 与 `cangjie-m164-life-activity-matrix` 的区别：活动等级表给排序，本 skill 审查排序背后的权力。
 - 与 `cangjie-m164-science-priority` 的区别：科学加冕 skill 做论证，本 skill 追问加冕的利益维度。
 
 ---
@@ -117,7 +117,7 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-science-priority,
 
 ## 相关 skills
 
-- audited-by: `cangjie-m164-activity-hierarchy`（审查其排序）
+- audited-by: `cangjie-m164-life-activity-matrix`（审查其排序）
 - audited-by: `cangjie-m164-science-priority`（审查加冕的权力维度）
 - contrasts-with: `cangjie-m164-recapitulation`（内容审查 vs 顺序安排）
 
