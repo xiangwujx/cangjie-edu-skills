@@ -3,6 +3,7 @@ name: cangjie-m124-complete-person-audit
 description: |
   当你想对自己或孩子做一次"全人"体检、发现只长了一维（知识猛进而身体或感情枯萎）时使用。语言信号：「我是不是偏科了」「只知道读书」「怎么培养完整的人」「发展全不全面」。适用于个人季度自省、家庭教育盘点、成长方案体检；不适用于单项技能的专项训练或短期冲刺目标。英文触发：complete person / whole-person audit / balanced development / 发达且调和。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 开头「完全之人物」定义句；第2节总纲·完全之人物定义；第8节认知迁移·完全人物自查表
 tags: [whole-person, self-audit, balanced-development, education-aim]
 related_skills: [cangjie-m124-development-harmony-balance, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-five-step-purpose-design, cangjie-m126-three-capabilities-audit, cangjie-m126-capability-first-design, cangjie-m79-care-education-four, cangjie-m142-school-community]
