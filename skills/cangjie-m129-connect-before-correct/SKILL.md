@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-connect-before-correct
 description: |
-  当你一开口纠正，对方就关闭、顶撞或退缩，或你想"先讲道理再谈感情"却发现道理根本进不去时使用。语言信号：「我一说他就堵耳朵」「还没讲他就哭了」「先纠正还是先哄」「怎么让他听进去」。适用于亲子沟通、伴侣冲突、下属反馈、任何需要影响力却又关系紧张的场景；不适用于需要立即制止的危险行为，也不把连接当成无原则的讨好。英文触发：connect before correct / connection before correction / relate before reason / attachment first.
+  当对方因受伤、紧张、防御或关系疏离而无法接收纠正，你需要先恢复情感连接与安全感，再进入规则说明或问题解决时使用。重点是连接动作和介入顺序，不负责判断某个具体行为背后的真实意图；若主要问题是“他为什么这样做、他的意图是什么”，使用 M127 先行澄清。英文触发：repair connection before correction / emotional safety before guidance / connection-first response.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 三.第五环「连接优先（connect before correct）」；六.第四步建立连接；9.1连接优先原则；7.2核心短句「要确保把爱的信息传递给孩子」
 tags: [connection, relationship-first, influence, empathy, repair]
-related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-kind-and-firm-matrix, cangjie-m129-encouragement-not-praise]
+related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-kind-and-firm-matrix, cangjie-m129-encouragement-not-praise, cangjie-m127-connect-before-correct]
 ---
 
 # 连接优先：纠正之前，先让爱的信息抵达
@@ -48,26 +48,23 @@ related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-kind-and-firm-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 你一开口讲道理，对方就关闭、顶撞或哭。
-2. 你想"先把问题说清楚再说"，但每次都谈崩。
-3. 关系刚经历冲突，你要给出反馈或纠正。
-4. 对方明显在防御状态，任何建议都被当成攻击。
-5. 你要提出一个不受欢迎的要求，需要先铺垫安全感。
+1. 对方听到纠正就沉默、顶撞、哭泣或退出互动，当前关系通道已受阻。
+2. 你需要先传递尊重、理解和安全感，再讨论规则或解决方案。
+3. 你想把“先处理心情，再处理事情”落实为可观察的连接动作。
+4. 你希望避免在对方防御状态下继续说教或追问。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我一说他就堵耳朵 / 还没讲就哭了」
-- 「先纠正还是先哄 / 先讲道理还是先共情」
-- 「怎么让他听进去 / 他根本不接收」
-- 英文：connect before correct / connection before correction / relate before reason
+- 「我一开口他就关闭 / 他现在根本听不进去」
+- 「先修复关系再谈规则 / 怎么让对方重新愿意沟通」
+- 「他受伤了 / 他在防御 / 我们关系僵住了」
+- 英文：repair connection before correction / emotional safety before guidance / connection-first response
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-kind-and-firm-matrix` 的区别：连接优先解决"顺序"问题（先连接），双坐标解决"姿态"问题（同时温和与有界）。
-- 与 `cangjie-m129-mistaken-goal-decoder` 的区别：解码器诊断对方在求什么，连接优先提供满足归属的通用前置动作。
-- 与 `cangjie-m129-encouragement-not-praise` 的区别：连接是关系层动作，鼓励是具体语言技术，连接先于鼓励。
-
----
+- 与M127意图理解流程不同：本Skill处理关系通道与情绪防御；M127在沟通可进行时查明具体行为意图，并区分意图与行为边界。
+- 与 cangjie-m129-mistaken-goal-decoder 的区别：解码器形成行为目的假设，本Skill先恢复可沟通的关系条件。
+- 与 cangjie-m129-kind-and-firm-matrix 的区别：连接优先先修复关系通道，双坐标矩阵处理连接之后如何同时表达理解和界限。
 
 ## E — 可执行步骤 (Execution)
 
