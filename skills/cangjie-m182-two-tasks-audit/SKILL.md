@@ -3,7 +3,7 @@ name: cangjie-m182-two-tasks-audit
 description: |
   当你面对一所学校、一堂课、一项课程安排或家庭教育决策，想判断它到底该不该存在、是不是在干正事时使用。语言信号：「孩子到底为了什么去学校」「这节课有什么用」「又加了一堆活动」「学校是不是跑偏了」。适用于办学定位、备课开场审计、课程取舍与政策评估；不适用于学校无法推辞的筛选功能或配套条件（时间、师资、安全）缺席的场合。英文触发：two tasks of schooling / audit any curriculum / what is school for / open experience develop abstraction.
 source_book: 《學校在窗外》/《学校在窗外》 — 黄武雄
-source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition; 2007 reprint/second issue; 2013 third edition / education-reform 20th-anniversary edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009. The author also issued a 2021 “潮本” internet-era version; it is a later adaptation and should not be silently conflated with the 2003 first edition.
+source_edition: Traditional Chinese original: 左岸文化, Taipei, 2003 first edition, ISBN 9789867854490. Some catalogues record a 2007 reprint. The education-reform 20th-anniversary issue is dated 2013 by the publisher (ISBN 9789866723919); the author's 2021 “潮本” page describes a 2014 second edition and a 2021 third edition, so the anniversary-issue year/numbering varies by record. The 2021 “潮本” (ISBN 9789869944434, 520 pp.) is explicitly a substantially revised internet-era version with added chapters; do not conflate it with the 2003 first edition. Simplified Chinese edition: *学校在窗外*, 首都师范大学出版社, 2009; exact source pagination and translation base need separate confirmation.
 source_chapter: 关于学校教育“两件事”——打开经验世界、发展抽象能力的核心论述。两件事审计表为本Skill操作化。
 tags: [school-purpose, audit, curriculum, minimal-definition, education-philosophy]
 related_skills: [cangjie-m182-three-interests-check, cangjie-m182-knowledge-triage, cangjie-m182-clown-hat-detector]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m182-three-interests-check, cangjie-m182-knowledge-tria
 
 ## R — 原文 (Reading)
 
-> 「学校该做而且只做这两件事：打开学生的经验世界，发展学生的抽象能力。」【原文·短句】
+> 「学校该做而且只做这两件事：打开学生的经验世界，发展学生的抽象能力。」【目录标题/主题；逐字页码待核】
 
-— 据解析文本「1.2 核心立论·立论二」与「4.2 学校的两件事」【原文】，锚点：2.1为学校存在立法、6第一步/第九步、7.1论点二、9.1两件事审计表
+— 据解析文本「1.2 核心立论·立论二」与「4.2 学校的两件事」【转述·概括；未逐字核验】，锚点：2.1为学校存在立法、6第一步/第九步、7.1论点二、9.1两件事审计表
 
 ---
 
