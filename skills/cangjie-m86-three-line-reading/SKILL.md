@@ -6,7 +6,7 @@ source_book: 《道德发展阶段》 劳伦斯·科尔伯格
 source_edition: Lawrence Kohlberg, *The Psychology of Moral Development: The Nature and Validity of Moral Stages*, Harper & Row, San Francisco, 1984 first edition, 729 pages, *Essays on Moral Development*, Vol. 2, ISBN 0-06-064761-2. This is an essay/research collection with multiple co-authored chapters: Chapter 3 with Charles Levine and Alexandra Hewer; Chapter 6 with Ann Higgins; Chapter 7 with Daniel Candee; Chapter 8 with Mordecai Nisan; Chapter 9 with John Snarey and Joseph Reimer. Source coverage limit: the full nine-chapter/three-appendix table of contents and bibliographic records were checked; the 1984 volume's continuous text was not read. The original 1976 “Moral Stages and Moralization” text was read in full and confirmed as the source of the 1984 collection's Chapter 2.
 source_chapter:全库共享理论阅读工具，不对应Kohlberg 1984年卷集中的作者方法或单一章节。旧解析文件的“结构线/证据线/哲学线”、五层进阶、SQ3R和第9章完成度自检均为内部阅读框架，不归为原著方法。
 tags: [reading-method, three-lines, critical-reading, theory, anti-ranking]
-related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, cangjie-m86-withdrawal-condition]
+related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, cangjie-m86-withdrawal-condition, cangjie-m108-five-step-reading-audit]
 ---
 
 # 三线并读：把阶段论读成理论，而不是排行榜
@@ -68,6 +68,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 
 - 与 `cangjie-m86-stage-not-label` 的区别：三线并读是"怎么读整套理论"的宏观方法，定位不定级是"用阶段时给人定级"这一具体误用的纠偏。
 - 与 `cangjie-m86-six-fallacy-audit` 的区别：六谬误审计查论证的具体逻辑漏洞，三线并读管的是阅读的整体姿态与线路。
+- 与M108古典文本五步审计的区别：本Skill用于阶段/发展理论的结构、证据和价值三线阅读；M108流程用于古典文本的版本、注疏、制度语境和现代转译审查，且其五步程序属于解析者通用工具，不是《学记》原著方法。
 
 ---
 
@@ -116,6 +117,7 @@ related_skills: [cangjie-m86-stage-not-label, cangjie-m86-six-fallacy-audit, can
 - composes-with: `cangjie-m86-stage-not-label`（三线的结构线落到"定位不定级"）
 - composes-with: `cangjie-m86-six-fallacy-audit`（哲学线用六谬误审计深化）
 - audited-by: `cangjie-m86-withdrawal-condition`（用撤回条件收敛阅读结论）
+- contrasts-with: `cangjie-m108-five-step-reading-audit`（理论三线阅读 vs 古典文本来源与诠释审计）
 
 ## 审计信息
 
