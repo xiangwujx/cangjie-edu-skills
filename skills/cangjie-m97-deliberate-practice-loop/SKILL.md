@@ -3,8 +3,8 @@ name: cangjie-m97-deliberate-practice-loop
 description: |
   当你想把一项技能"系统地从好练到杰出"、需要一个可复用的完整精进流程、或要判断某领域能否执行严格刻意练习时使用。语言信号：「怎么系统变强」「有没有一套训练流程」「从新手到高手路线」「该不该找导师」「一万小时到底对不对」。适用于乐器、运动、写作、编程、专业技能与职场能力精进；不适用于无成熟标准的前沿创造领域，也不用于一次性知识记忆。英文触发：deliberate practice / deliberate practice loop / purposeful practice / 10000 hour rule / gold standard learning。
 source_book: 《刻意练习：如何从新手到大师》 安德斯·艾利克森（与罗伯特·普尔合著）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，1.2/2.2/2.4/4.2/6/9.1等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 六「刻意练习九步闭环」；第4章「黄金标准」；第1章「有目的的练习」；4.2「刻意练习」「有目的的练习」「一万小时法则的错与对」（其中1.2/2.2/2.4/4.2/6/9.1等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: K. Anders Ericsson and Robert Pool, *Peak: Secrets from the New Science of Expertise*, Houghton Mifflin Harcourt / HarperCollins, United States first edition, 2016-04-05, 336 pages, ISBN 978-0-544-45625-9. The book is a popular synthesis co-written by Ericsson and science writer Robert Pool. Source coverage limit: official bibliographic record and complete nine-chapter contents checked; continuous 2016 book text was not obtained. The underlying Ericsson, Krampe and Tesch-Römer 1993 *Psychological Review* article was read in full, as was Ericsson's 2006 Chapter 38 in *The Cambridge Handbook of Expertise and Expert Performance*. These underlying sources do not substitute for the 2016 book text.
+source_chapter:候选原著章节：Chapter 1 “The Power of Purposeful Practice”、Chapter 4 “The Gold Standard”、Chapters 5–6工作/日常生活中的刻意练习（仅据官方目录，2016年书正文未读）。九步循环是本库操作化，不是Ericsson/Pool原书固定流程；1993年论文全文和2006年章节全文为底层理论证据。旧解析文件1.2/2.2/2.4/4.2/6/9.1均为内部锚点。
 tags: [deliberate-practice, practice-loop, skill-mastery, feedback, goal-decomposition]
 related_skills: [cangjie-m97-naive-practice-detector, cangjie-m97-stretch-zone-locator, cangjie-m97-three-f-self-training, cangjie-m97-mental-representation-engine]
 ---
