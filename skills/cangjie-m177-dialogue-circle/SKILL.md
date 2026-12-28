@@ -9,7 +9,7 @@ tags: [dialogue, validity, interpretation, community, publicness]
 related_skills: [cangjie-m177-anecdote-writing, cangjie-m177-trust-audit, cangjie-m177-kairos-timing, cangjie-m177-pedagogical-tact]
 ---
 
-# 对话圈：用同事共读检验公共可理解性
+# 对话圈：用同伴共读检验解释盲点
 
 ## R — 方法来源 (Reading)
 
