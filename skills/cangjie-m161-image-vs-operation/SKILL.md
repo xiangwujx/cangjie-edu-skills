@@ -4,7 +4,7 @@ description: |
   当你分不清对方是"看懂了直观演示"还是"真的能逻辑运算"、或想把教学从看图/听讲升级到真正理解时使用。语言信号：「看图他都懂，做题就不会」「演示看明白了」「是不是只会死记」「怎么判断真懂假懂」。适用于直观教学评估、图表/演示设计、数学与逻辑教学诊断；不适用于本就只需识别图像或记忆外观的任务。英文触发：image vs operation / figurative vs operative / intuitive image / reversible operation / visual understanding trap.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
-source_chapter: Part II, Chapter 2, “Education Principles and Psychological Data”，作为认知发展与心理学基础的相关文本锚点；“表象/形象方面”（figurative）与“运算方面”（operative）的明确概念区分属于Piaget更广泛的理论体系，本书此处是否直接使用该术语尚待逐页核验。本Skill教学辨析工具为操作化。
+source_chapter: Part I, Chapter 2, pp.55–59，原文明确区分figurative与operative两种认知方面，并讨论知觉、模仿、心理意象与操作转换。本Skill的诊断表为操作化迁移。
 tags: [image-operation, representation, intuition, reversibility, understanding-test]
 related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder, cangjie-m161-reinvention-principle, cangjie-m161-maturity-training-match]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-la
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述（法文版页码9–195）；第二部分《新教学方法及其心理学基础》原文发表于1939年，后收入1969年法文版（页码197–264），并非1935年。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「直观只能提供图像，逻辑理解必须进入运算。」【解析稿转述；原著页码待核】
 
@@ -35,11 +35,11 @@ Piaget区分认知的“形象/表象方面”（figurative aspects，如知觉�
 
 > **案例归属规则：**Piaget原著中的教育论证、他引用的儿童发展研究、Bruner等后续理论、解析者重建与本Skill构造的教学工具必须分别标明。不能将Bruner的三表征模式、后续教学法或蒸馏流程倒置为Piaget原著观点。
 
-### 示例 1：守恒任务中的知觉干扰（经典任务的简化说明，具体原著出处待核）
-- **问题**：同一杯水倒入高细杯，儿童断言"高杯更多"。
-- **方法论的使用**：儿童被高窄的静态图像劫持，只表征了"水面高度"，不能进行"倒回去还是一样多"的可逆运算。
-- **结论**：直观图像不等于守恒理解，图像层面正确不等于运算层面正确。
-- **结果**：提醒教学评价不能只看学生是否认出图像或复述演示，还应考察其能否进行关系转换与推理；不能据此否定图像表征的认知价值。
+### 示例 1：弯曲铁丝拉直的心理意象（第一部分pp.57–59；原著案例）
+- **问题**：儿童能否在心理意象中预见弯曲铁丝逐渐拉直后的中间状态？
+- **方法论的使用**：Piaget描述4—6岁儿童往往把弧线拉直想象为突然变化，并受原弧线端点限制；随着具体操作发展，约7—8岁后意象才更能预见中间状态。
+- **结论**：心理意象并非独立产生对转换的理解，其活动性受操作结构支持。
+- **结果**：直接展示figurative与operative方面的关系；年龄只描述原著研究中的发展趋势，不作为个体硬阈值。
 
 ### 示例 2：从操作到符号的教学设计（解析稿操作化示例）
 - **问题**：如何让学生真正理解 1/2 > 1/3，而非记住图像或结论。
