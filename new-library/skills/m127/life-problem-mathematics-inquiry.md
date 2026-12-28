@@ -11,6 +11,9 @@ related_skills:
   - cangjie-m127-book-of-nature-to-scientific-thinking
   - cangjie-m127-study-the-child-as-individual
   - cangjie-m127-whole-child-development-check
+  - bruner-early-probabilistic-reasoning
+  - bruner-foundational-logical-operations-pre-curriculum
+  - cangjie-m143-learning-through-play-and-practice
 ---
 
 # 生活问题驱动的数学探究
