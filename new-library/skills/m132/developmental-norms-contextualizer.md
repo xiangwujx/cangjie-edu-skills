@@ -17,6 +17,8 @@ related_skills:
   - cangjie-m132-measurement-indicator-validity
   - cangjie-m132-developmental-constraints-analysis
   - cangjie-m132-cognitive-development-diagnostic-synthesis
+  - cangjie-m120-individual-development-variation
+  - cangjie-m127-study-the-child-as-individual
 ---
 
 # 发展常模情境化
