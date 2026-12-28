@@ -2,11 +2,12 @@
 name: giordan-allosteric-learning-model
 source_book: André Giordan, Apprendre! (1998)
 source_primary_text: Le modèle allostérique et les théories contemporaines
+source_chapters: "Author's primary article 'Le modèle allostérique et les théories contemporaines' (article-level source; no chapter numbering)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: partial_text
 internal_review: passed
-claim_status: author_primary_text_summary_plus_operational_extension
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_book_role: target_book_context_only_continuous_text_unavailable
 ---
 
