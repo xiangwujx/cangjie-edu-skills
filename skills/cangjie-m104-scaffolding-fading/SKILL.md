@@ -6,7 +6,7 @@ source_book: 《国际学习科学手册》 弗兰克·费舍尔、辛迪·赫�
 source_edition: Frank Fischer, Cindy E. Hmelo-Silver, Susan R. Goldman and Peter Reimann (eds.), *International Handbook of the Learning Sciences*, Routledge, 2018, 51 chapters, ISBN 978-1-138-67059-4 (hardback), 978-1-138-67056-3 (paperback), 978-1-315-61757-2 (eBook). This is a multi-author handbook, not a single-author monograph. Source coverage limit: publisher-authorized preview, full contents, editors' notes and chapter-author metadata checked; no continuous chapter text was obtained. Each chapter's claim must be attributed to its chapter author, not automatically to the four editors.
 source_chapter:原著正式章节锚点：Chapter 17 4C/ID（van Merriënboer与Kirschner，pp.169–179）、Chapter 18 Classroom Orchestration（Dillenbourg等，pp.180–190）、Chapter 19 Scaffolding（Tabak与Kyza，pp.191–200）、Chapter 20 Example-Based Learning（van Gog与Rummel，pp.201–209）、Chapter 21 Problem Solving（Hmelo-Silver等，pp.210–220）、Chapter 22 Inquiry Learning（Linn等，pp.221–233）。六章方法不同，不构成统一撤架顺序。正文未取得。
 tags: [scaffolding, fading, worked-examples, cognitive-load, guidance]
-related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research, cangjie-m61-scaffolding-fading, cangjie-m138-scaffolding-fading]
+related_skills: [cangjie-m104-shared-regulation, cangjie-m104-four-gears-loop, cangjie-m104-air-epistemic-audit, cangjie-m104-design-based-research, cangjie-m61-scaffolding-fading, cangjie-m138-scaffolding-fading, cangjie-m60-scaffolding-gradient, cangjie-m80-zpd-zone-locator, cangjie-m82-zpd-calibration]
 ---
 
 # 脚手架撤架：指导的关键是时机与认知保留
