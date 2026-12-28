@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-democratic-meeting-ritual
 description: |
-  当你想让家庭或班级从"大人说了算"变成孩子持续练习倾听、表达、协商与承担责任的共同体，或想建立一个固定的归属与价值感供给制度时使用。语言信号：「家里商量事总吵」「没人愿意负责」「怎么让他有主人翁意识」「班会怎么开」。适用于家庭会议、班会、团队例会设计、共同体建设；不适用于紧急决策或需要成人保留最终决断权的安全问题，也不把会议开成成人意志的包装。英文触发：family meeting / class meeting / democratic ritual / family council.
+  当你需要建立固定的家庭会议、班会或团队会议，让儿童/成员持续练习表达、倾听、协商、共同提出方案并承担责任时使用。重点是成员参与的会议制度和流程；若问题在于父母或照护成人之间先要统一规则、避免互相拆台，使用 M181 成人同盟Skill。英文触发：family meeting / class meeting / democratic participation ritual / family council.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 第8章「班会」；第9章「家庭会议」；4.2家庭会议与班会（Family/Class Meetings）；三.第七环能力建构；7.1论点一
 tags: [family-meeting, class-meeting, democracy, social-skills, community]
-related_skills: [cangjie-m129-solution-focus-3r1h, cangjie-m129-encouragement-not-praise, cangjie-m129-connect-before-correct]
+related_skills: [cangjie-m129-solution-focus-3r1h, cangjie-m129-encouragement-not-praise, cangjie-m129-connect-before-correct, cangjie-m181-parental-alliance]
 ---
 
 # 家庭会议/班会：把共同体建成练习社会技能的制度
@@ -48,26 +48,21 @@ related_skills: [cangjie-m129-solution-focus-3r1h, cangjie-m129-encouragement-no
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 家中/班级商量事情总变成吵架或一言堂。
-2. 想让孩子/成员有主人翁意识、愿意承担责任。
-3. 想建立固定的表达、致谢与共同决策仪式。
-4. 团队例会总是汇报式，成员缺乏参与感。
-5. 想用制度化方式持续供给归属感与价值感。
+1. 家庭或班级讨论长期由成人单向决定，儿童/成员缺少表达和协商机会。
+2. 你想建立固定会议，让成员提出议题、共同讨论并参与决议。
+3. 团队例会总是汇报式，成员缺少主人翁意识和共同责任。
+4. 你需要将会议讨论转化为共同认可的行动方案。
 
 ### 语言信号（出现这些就应激活）
 
-- 「家里商量事总吵 / 班会怎么开」
-- 「没人愿意负责 / 怎么让他有主人翁意识」
-- 「能不能一起定规矩 / 让他参与决策」
-- 英文：family meeting / class meeting / family council / democratic ritual
+- 「家庭会议/班会怎么开 / 如何让孩子参与决策」
+- 「怎样让成员练习倾听、表达和协商」
+- 「如何建立固定的共同体会议制度」
+- 英文：family meeting / class meeting / democratic participation ritual / family council
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-solution-focus-3r1h` 的区别：会议是方案共创的制度化场地，3R1H是会上使用的判断过滤器。
-- 与 `cangjie-m129-encouragement-not-praise` 的区别：会议中的"致谢"环节用鼓励语言，鼓励是技术，会议是场地。
-- 与 `cangjie-m129-connect-before-correct` 的区别：会议提供常规的连接与归属供给，连接优先是冲突时的即时原则。
-
----
+- 与M181成人同盟不同：M129建立成人与儿童/成员共同参与的会议制度；M181先处理成人之间的原则一致，避免成人互相拆台。
 
 ## E — 可执行步骤 (Execution)
 
