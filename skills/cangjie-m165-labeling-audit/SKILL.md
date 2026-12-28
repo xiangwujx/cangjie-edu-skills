@@ -2,8 +2,9 @@
 name: cangjie-m165-labeling-audit
 description: |
   当你发现某个人或群体被一个标签（"差生""薄弱校""基础差""文化剥夺"）命名后就改变了处境和自我理解，想审查命名本身而非只改措辞时使用。语言信号：「他就是差生」「这学校是薄弱校」「基础太差没办法」「贴标签」。适用于评价用语改革、学生/员工分类审查、政策话语分析、诊断性反馈设计；不适用于真正需要医学/心理诊断的临床判断，也不把一切分类都读成压迫。英文触发：labeling / deficit labeling / naming as classification / categorization politics。
-source_book: 《意识形态与课程》 迈克尔·W.阿普尔
-source_chapter: 第三节「认知迁移建构」模型四标签政治、迁移四；第7章「常识范畴与标签的政治」；表6-1、金句J5/J8
+source_book: *Ideology and Curriculum* — Michael W. Apple；中文译本：《意识形态与课程》（黄忠敬译，2001，依据1990年英文第二版）。
+source_edition: 1st ed., Routledge & Kegan Paul, London, 1979. 2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp. Chinese translation: *意识形态与课程*, 黄忠敬译, 华东师范大学出版社, 2001, ISBN 9787561727713 (Chinese edition includes the second-edition preface and follows the 1990 second-edition structure). 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback), with updated prefatory material and additional material.
+source_chapter: 第7章“Common Sense Categories and the Politics of Labeling”。命名—分类—处置—自我认同四步链为本Skill的分析模型，不是Apple原著正式流程。
 tags: [labeling, categorization, deficit-discourse, naming, evaluation-language]
 related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curriculum-decode, cangjie-m165-curriculum-genealogy, cangjie-m165-steelman-counterexample]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 ## I — 方法论骨架 (Interpretation)
 
-标签政治审计把"命名"从措辞问题升级为一次处置。它的四步机制是：命名→分类→处置→自我认同。一个标签贴上后，会依次引发分班分轨、补差分流，最后被贴者开始用这个名字说自己。阿普尔最锋利的判断是："文化剥夺"是把剥夺的后果说成被剥夺者的缺陷——把结构造成的问题，改写成个人的属性。
+本Skill把标签政治整理为“命名—分类—处置—自我理解”分析链，用于追踪标签如何可能影响制度决策与个体身份；该链是分析模型，不表示每个标签都会按固定顺序产生全部后果。阿普尔最锋利的判断是："文化剥夺"是把剥夺的后果说成被剥夺者的缺陷——把结构造成的问题，改写成个人的属性。
 
 它对抗的是"只是措辞问题""标签也有诊断功能"这类辩解。关键区分是：诊断指向教学（"尚未掌握 X"），标签指向人（"基础差"）。标签一旦贴上就改变被贴者的自我理解（金句 J8）。因此审查的对象不是某句话好不好听，而是"这个词是谁贴的、贴上去之后谁省了事、谁背了名"。
 
@@ -40,7 +41,7 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 - **问题**：教师/文书惯用"基础差""素质低""不爱学"描述学生，固化了自我认同。
 - **方法论的使用**：把这些词列为禁用词，改用"尚未掌握 X""缺少 Y 的机会"。
 - **结论**：把归因从人转到条件，同时保留对真实困难的承认。
-- **结果**：可测指标是"文书中的标签词频"（表3-2）；边界是不否认确有生理基础的学习困难（表5-3"真实困难"反例）。
+- **结果**：标签词频可作为初步文本指标，但必须结合使用情境、分类后果和当事人经验；不能仅凭词频判定存在标签压迫。
 
 ---
 
@@ -120,6 +121,12 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节模型四、表3-1、迁移四、第7章、金句J5/J8、表6-3多处）／V2 ✓（可外推到员工分类、绩效等级、政策话语等解析文本未明说的场景）／V3 ✓（"文化剥夺是把剥夺后果说成被剥夺者缺陷"为反直觉判断）
-- **来源文件**：迈克尔·W.阿普尔《意识形态与课程》LY.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 版本沿革、中文译本对应关系、八章结构及主要概念锚点核对通过；各Skill的迁移模型和具体案例仅部分核对。已核对1979年英文初版、1990年英文第二版、2004年第三版及2001年中文译本。中文译本包含“第二版序言”，目录为八章结构，与1990年第二版对应；不应误标为1979年初版的逐字直译。尚未完成英文原著逐页审计，也未取得可逐页复核的LY.md。V2 未独立测试（迁移案例仅作文本推演）；V3 未系统检验（反例与理论边界为文本分析，非实证测试）。
+- **原著底本**：Michael W. Apple, *Ideology and Curriculum*. 1st ed., London: Routledge & Kegan Paul, 1979.
+- **英文版本**：2nd ed., Routledge, New York, 1990, ISBN 0415902665, xx + 203 pp.; 3rd ed., RoutledgeFalmer, 2004, ISBN 9780415949125 (paperback) / 9780415949118 (hardback).
+- **中文译本**：《意识形态与课程》，迈克尔·W.阿普尔著，黄忠敬译，华东师范大学出版社，2001，ISBN 9787561727713。馆藏目录及中文目录包含第二版序言，故本轮以1990年第二版作为中文译本对应底本。
+- **八章结构**：1 “Analyzing Hegemony”；2 “Ideology and Cultural and Economic Reproduction”；3 “Economics and Control in Everyday School Life”；4 “History and Social Control”；5 “Hidden Curriculum and the Nature of Conflict”；6 “The Ideology of Systems Management”；7 “Common Sense Categories and the Politics of Labeling”；8 “Beyond Ideological Reproduction”。
+- **理论归属规则**：霸权分析、文化/经济再生产、隐性课程、系统管理意识形态、常识分类与标签政治、超越意识形态再生产等为Apple本书讨论主题。隐性课程概念的早期经典来源应同时参照Philip W. Jackson；“选择性传统”概念与Raymond Williams的理论脉络相关，Apple是重要运用者和发展者，不应称为概念首创者。七项Skill中的裂缝扩展流程、课程谱系追溯表、日常解码表、标签四步链、最强论证与六路反驳、技术化审计口诀均为蒸馏者建构。
+- **文本核验限制**：已核对版本、目录与部分可检索章节内容；尚未完成英文第二版逐页核验。中文译本引文页码须按2001年版单独核对；不得把解析者的警句、表格和模型标成Apple原句或原著表格。
+- **书目核对来源**：英国国家书目（OBNB）1990年第二版记录；Routledge 2004年第三版版权页/书目页；华东师范大学出版社及高校图书馆2001年中文译本MARC记录。
+- **审计日期**：2026-12-28
