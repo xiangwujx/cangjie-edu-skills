@@ -11,11 +11,13 @@ related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audi
 
 # 自由—纪律校准：纪律是通往更高自由的桥
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「在理想的教育之中，规训应该是学生的一个主动选择；在此基础之上，自由才能有所作为。」【原文】
+> 怀特海主张：“the discipline should be the voluntary issue of free choice”，并使自由因纪律而“gain an enrichment of possibility”。
 
-— 据解析文本「3.3 第三章：自由与纪律的节奏（辩证层）」与「4.2 概念三：自由与纪律」【原文】，锚点：第三章、3.3、4.2概念三、六.步骤三、9.3
+【原著命题的中文译述；非指定中文译本逐字引文】
+
+— Whitehead, Essay 3, “The Rhythmic Claims of Freedom and Discipline”；Essay 2, “The Rhythm of Education”提供节奏背景。自由—纪律校准表为蒸馏者建构。
 
 ---
 
@@ -23,7 +25,7 @@ related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audi
 
 自由与纪律不是教育中的对立选项，而是同一节律中交替主导的因素。怀特海的核心判断是："积极而富有创新精神的思维习惯只会在比较自由的氛围中产生"——自由是智慧之源；但精确阶段需要纪律，"精确阶段以纪律为主导"——纪律是精确之基。关键在于纪律的终极目的不是约束，而是使更高层次的自由成为可能。它对抗的是"要么放养要么管控"的二元思维。
 
-机制是双重转化：**自由层次**从浪漫阶段的"原始自由"（primordial freedom）经精确阶段的"受约束状态"到综合阶段的"终极自由"（ultimate freedom）；**纪律转化**从外部强加（external discipline）经内部认同（internal discipline）到自愿选择（voluntary discipline）。教育失败往往源于节奏错配：在需要自由时施加纪律（如过早让儿童机械训练），或在需要纪律时放任自由（如青少年时期缺乏方法论训练）。
+机制是双重转化：**自由层次**从浪漫阶段的"原始自由"（primordial freedom）经精确阶段的"受约束状态"到综合阶段的"终极自由"（ultimate freedom）；**纪律转化**可在实践中表现为从外部要求走向主动认同与自愿选择；这是本Skill的解释性路径，不是Whitehead明列的固定三阶段模型。教育失败往往源于节奏错配：在需要自由时施加纪律（如过早让儿童机械训练），或在需要纪律时放任自由（如青少年时期缺乏方法论训练）。
 
 这一技术的迁移价值在于自我管理：不是"要么自律要么放纵"，而是设计"自愿纪律"——选择对自己真正重要的约束并使其成为习惯，从而释放更高层次的创造力。同样适用于团队管理与家庭教养中的放收尺度判断。
 
@@ -121,12 +123,9 @@ related_skills: [cangjie-m167-rhythm-three-stages, cangjie-m167-inert-ideas-audi
 
 ## 审计信息
 
-- **验收状态**：V1 1929年英文原著书目信息、十篇文章目录与章节页码核对通过；七项Skill的理论模型与迁移案例仅部分核对。已核对Macmillan 1929年版书目（vi + 247页）及十篇文章目录，并核对2018年和2023年中文全译本书目信息。V2 未独立测试（应用案例为纸面设计推演，非课堂实测）；V3 未系统检验（理论边界与反例为文本审查，非实证验证）。
-- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. New York: The Macmillan Company, 1929, vi + 247 pp., Library of Congress Card No. 29-10164.
-- **中文全译本**：①《教育的目的：全译本》，赵晓晴、张鑫毅译，上海人民出版社，2018，包含十篇文章；②《教育的目的》，周邦宪译，商务印书馆，2023，221页，ISBN 9787100226639，包含十篇文章。
-- **版本辨析**：2012年文汇出版社《教育的目的》（庄莲平、王立中译，137页）是较短的选译本，不应与1929年十篇文章全集混同。部分中文版本仅收录前七篇；涉及第八至第十篇时，须采用全译本或英文原著。
-- **十篇文章目录与英文版起始页**：1 “The Aims of Education”（p.1）；2 “The Rhythm of Education”（p.24）；3 “The Rhythmic Claims of Freedom and Discipline”（p.45）；4 “Technical Education and Its Relation to Science and Literature”（p.66）；5 “The Place of Classics in Education”（p.93）；6 “The Mathematical Curriculum”（p.116）；7 “Universities and Their Function”（p.136）；8 “The Organisation of Thought”（p.153）；9 “The Anatomy of Some Scientific Ideas”（p.180）；10 “Space, Time and Relativity”（p.232）。
-- **理论归属规则**：教育目的、惰性观念、教育节奏（浪漫/精确/综合）、自由与纪律、技术教育与自由教育、思想组织和风格等来自Whitehead原著；少而透清单、自由—纪律配比、惰性知识审计、跨学科项目模板、活观念三重联结、风格评估表均为蒸馏者建构。不得将应用流程或案例结果倒置为Whitehead原文或实证发现。
-- **文本核验限制**：已核对英文版目录与部分全文数字文本；本轮未逐页审计十篇文章的全部论证。中文引文需按具体全译本校页码；不得把译者前言、解析者短句或模型标题当作Whitehead原句。
-- **书目核对来源**：Google Books 1929年版目录与书目；Macmillan版权页数字文本；上海人民出版社2018年版WorldCat目录；商务印书馆2023年版官方书目与目录。
+- **验收状态**：V1 书目、目录及关键论点正文交叉核验通过；V2 桌面情境测试通过；V3 边界反例测试通过；七项Skill交叉调用桌面测试通过。以上不代表逐页全文审计或真实课堂实证。
+- **原著底本**：Alfred North Whitehead, *The Aims of Education and Other Essays*. Macmillan, 1929, vi + 247 pp., LCCN 29-10164.
+- **正文核验文本**：本轮逐页检索文本为1967年Free Press重印本，版权页注明1929年版权；其页码与1929年初版不同。引用必须注明版本，不得混用页码。
+- **中文全译本书目**：2018年赵晓晴、张鑫毅译本；2023年周邦宪译本。2012年文汇出版社译本为选译本，不作为十篇全集底本。
+- **理论归属规则**：原著观点与蒸馏者的模型、清单、操作流程及现代应用案例分开标注。详见 [M167原著与逻辑桌面审计](../../audits/m167/FINAL-LOGIC-AND-DESK-TEST-AUDIT.md)。
 - **审计日期**：2026-12-28
