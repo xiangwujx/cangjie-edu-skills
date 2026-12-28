@@ -1,7 +1,8 @@
 ---
 name: cangjie-m60-preconception-diagnosis
 description: |
-  当你要教一个学生已有错误观念的主题、或在沟通变革前想摸清对方已有"理论"时使用。语言信号：「学生带着什么想法来」「前概念怎么查」「讲了还是误解」「怎么说服持旧观念的人」。适用于概念教学、前测设计、变革管理、沟通写作；不适用于 learner 完全空白的新主题，也不适用于纯技能操作训练。英文触发：preconception diagnosis / prior conceptions / conceptual change / diagnostic assessment / misalignment.
+  当科学或复杂概念教学中，学习者的既有观念持续抵抗新解释，需要设计可检验的前概念侦测、认知冲突和概念重建流程时使用。重点是概念转变教学，不负责一般性的先备知识盘点或五参数心智模型分析。英文触发：conceptual change / preconception diagnosis / misconception conflict / conceptual reconstruction.
+
 source_book: 《剑桥学习科学手册》 R. 基思·索耶
 source_chapter: 第5章「概念转变」；第二节核心立论其四（前概念转变是概念学习主战场）；第四节概念表「概念转变」；第五节五步流程①诊断前概念；第八节跨场景思维模型③前概念侦测；第六节金句4
 tags: [conceptual-change, diagnostic, preconception, prior-knowledge, misconception]
@@ -48,25 +49,23 @@ related_skills: [cangjie-m60-learning-design-loop, cangjie-m60-deep-learning-tar
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 教一个学生常有误解的概念（如"重力""守恒"）。
-2. 设计前测/诊断题，想找出错误观念而非只看分数。
-3. 推变革方案前，想摸清团队已有的"理论"。
-4. 写文章/谈判前，想预判对方的既有立场。
-5. 学生"讲了还是误解"，怀疑是前概念在抵抗。
+1. 学习者在科学或复杂概念上持有稳定的错误解释，讲解后仍反复回到旧观念。
+2. 你需要设计能暴露旧观念的前测、访谈或错例任务。
+3. 你要找出旧观念与目标概念的冲突点，并设计从旧解释到新解释的过渡。
+4. 你需要通过课后复诊判断概念是否真正重建，而非只记住正确答案。
 
 ### 语言信号（出现这些就应激活）
 
-- 「学生带着什么想法来 / 前概念怎么查」
-- 「讲了还是误解 / 为什么改不过来」
-- 「怎么说服持旧观念的人 / 观念摸底」
-- 英文：preconception / conceptual change / diagnostic assessment / misconception
+- 「为什么旧观念一直改不过来」
+- 「如何设计认知冲突并重建概念」
+- 「学生讲了还是误解 / 概念转变」
+- 英文：conceptual change / preconception diagnosis / misconception conflict / conceptual reconstruction
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m60-deep-learning-target` 的区别：诊断摸起点（已有观念），深度学习目标定终点（迁移参与）。
-- 与 `cangjie-m60-scaffolding-gradient` 的区别：诊断解决"学生从哪来"，支架解决"扶多少、怎么撤"。
-
----
+- 与M95前概念探针不同：M60围绕概念转变设计侦测—冲突—重建—复诊；M95重点是把学习者已有理解和生活经验外显出来，并区分可利用资源与待替换错误。
+- 与M98先有概念诊断不同：M60设计概念转变路径；M98用五参数分析旧概念的结构、功能和顽固性。
+- 与M109锚点诊断不同：M60处理错误观念与概念冲突；M109判断先备知识的可利用性、稳定性和可辨别性。
 
 ## E — 可执行步骤 (Execution)
 
