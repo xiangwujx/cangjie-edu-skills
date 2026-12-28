@@ -3,7 +3,8 @@ name: cangjie-m73-non-evaluative-observation
 description: |
   当你要组织相互观摩——观课、代码评审、手术观摩、管理审计、同行互评——却担心被观摩者防御、把现场锁起来或沦为客套时使用。语言信号：「一被评价就紧张」「互相听课走形式」「评审变成挑毛病」「怎么让人愿意开放现场」。适用于教研组课例研究、团队互评、知识库沉淀、组织变革；不适用于需要明确绩效考核或合规审计的场合。英文触发：non-evaluative observation / lesson study / only record facts / psychological safety in peer review.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 四.2概念四「学习共同体」及案例「课例研究的不评价协议」；六.STEP6公开化扩展；9.2模型五；附录工具四「不评价协议」；二.案例分析「课例研究走向世界」
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
+source_chapter: 四.2概念四「学习共同体」及案例「课例研究的不评价协议」；六.STEP6公开化扩展；9.2模型五；附录工具四「不评价协议」；二.案例分析「课例研究走向世界」（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [lesson-study, peer-observation, non-evaluative, open-practice, organization]
 related_skills: [cangjie-m73-relationship-rebuild-sevensteps, cangjie-m73-listening-journal-audit, cangjie-m73-subjectivity-myth-audit, cangjie-m73-listening-first-protocol]
 ---
