@@ -3,8 +3,8 @@ name: cangjie-m86-conflict-restoration-five-step
 description: |
   当你遇到一场道德分歧，想"不吵架地把它想清楚"并落成可执行规则时使用——按还原冲突、提取理由、定位不定级、加一设计、氛围行动五步走。语言信号：「怎么不吵架地解决」「分歧理不清」「怎么达成共识」「把争论变规则」。适用于村民议事、班级规则共建、团队冲突调解、组织规则设计；不适用于无真实义务冲突或组织者预设标准答案的场合（会变成表演）。英文触发：conflict restoration / moral disagreement five steps / dilemma deliberation / consensus rule-making.
 source_book: 《道德发展阶段》 劳伦斯·科尔伯格
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，章内分节、表格和模型编号尚未与原著目录逐项核对。
-source_chapter: 第4章（三）「本书专属五步流程」；表9 五步流程；第3章（二）「两个新场景的迁移演示」（其中表格、模型、流程、论点和章内分节编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Lawrence Kohlberg, *The Psychology of Moral Development: The Nature and Validity of Moral Stages*, Harper & Row, San Francisco, 1984 first edition, 729 pages, *Essays on Moral Development*, Vol. 2, ISBN 0-06-064761-2. This is an essay/research collection with multiple co-authored chapters: Chapter 3 with Charles Levine and Alexandra Hewer; Chapter 6 with Ann Higgins; Chapter 7 with Daniel Candee; Chapter 8 with Mordecai Nisan; Chapter 9 with John Snarey and Joseph Reimer. Source coverage limit: the full nine-chapter/three-appendix table of contents and bibliographic records were checked; the 1984 volume's continuous text was not read. The original 1976 “Moral Stages and Moralization” text was read in full and confirmed as the source of the 1984 collection's Chapter 2.
+source_chapter:无可确认的1984年卷集专属章节锚点。五步冲突恢复流程来自旧解析文件的教学整理，不是Kohlberg原著方法；应作为全库共享冲突协商工具，不归属本书章节。
 tags: [conflict-resolution, five-steps, consensus, dilemma, rule-making]
 related_skills: [cangjie-m86-reason-structure-extraction, cangjie-m86-stage-not-label, cangjie-m86-judgment-action-gap]
 ---
