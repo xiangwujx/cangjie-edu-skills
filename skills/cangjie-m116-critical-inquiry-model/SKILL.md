@@ -12,7 +12,7 @@ source_page_anchor_2020: 未核验；不得沿用1996版页码
 supplementary_primary_source: 施良方《西方课程探究范式探析》，1994，《华东师范大学学报（教育科学版）》12(3):27-33，批判范式见印刷页30-32
 supplementary_primary_source_url: https://xbjk.ecnu.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=10279
 evidence_status: supplementary-primary-source-grounded; book-chapter-pending
-related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inquiry-model, cangjie-m116-curriculum-content-orientations]
+related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inquiry-model, cangjie-m116-curriculum-content-orientations, cangjie-m165-curriculum-genealogy]
 ---
 
 # 批判模式课程探究
@@ -53,6 +53,7 @@ related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inqui
 
 ## B — 边界
 - 批判探究不能以预设结论替代证据。
+- 与M165课程史谱系区分：本Skill分析课程知识选择、权力关系、利益分配及其再生产机制；M165追踪某项课程常识/分类何时进入制度文件、由谁推动并制度化。可先用谱系材料定位历史节点，再用批判探究分析其权力机制，但不能以历史起点直接证明当前因果。
 - 不把所有课程差异都归因于权力。
 - 必须允许反证，区分结构性解释与个体动机猜测。
 - 本 Skill 的程序须经第十章原文核验后定稿。
@@ -66,3 +67,4 @@ related_skills: [cangjie-m116-paradigm-positioning, cangjie-m116-practical-inqui
 - 状态：已有施良方1994年一手论文的平行证据；《课程理论》第十章待核。
 - 版本边界：1996年初版页码仅用于定位；2020年第二版页码未核。
 - 禁止：不得把通用批判问题冒充原著固定探究程序。
+- composes-with: `cangjie-m165-curriculum-genealogy`（制度化节点为课程权力分析提供历史材料）
