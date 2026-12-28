@@ -4,6 +4,7 @@ source_book: Donald O. Hebb, The Organization of Behavior (1949)
 source_chapter: Chapter 4, The First Stage of Perception: Growth of the Assembly
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +50,8 @@ Hebb用视觉知觉的形成解释细胞集合如何逐渐增长、分化和招�
 
 ## 验收
 1949年导论和第4章直接支持细胞集合的定义、形成与功能；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将cell assembly作为分布式功能组织理解，不简化为单个神经元或单一记忆存储点。
+- [ ] 说明重复刺激/活动、细胞会聚和系统活动之间的关系。
+- [ ] 不把cell assembly直接等同现代深度学习网络或已完全证实的现代神经机制。
