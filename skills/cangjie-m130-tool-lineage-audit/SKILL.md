@@ -3,6 +3,7 @@ name: cangjie-m130-tool-lineage-audit
 description: |
   当你要引入一个新的学习/思维/知识工具，却分不清概念图和思维导图该用哪个，或被"全脑开发""天才思维"等营销话术迷惑时使用。语言信号：「概念图还是思维导图」「这个工具有用吗」「全脑开发靠谱吗」「为什么别人用了有效我用没效」。适用于教育技术选型、工具引入决策、方法论防混用；不适用于已确定工具后的执行细节，也不把出身当成唯一评判标准（还需看证据与负荷）。英文触发：concept map vs mind map / tool lineage / educational technology selection / conceptual pedigree.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 1.6案例2「与博赞思维导图的分道扬镳」；1.7应用启示「工具出身审计」；4.3案例2「思维导图与概念图的伪竞争」；8.3学术争议
 tags: [tool-lineage, concept-pedigree, mind-map, technology-selection, evidence]
 related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-cognitive-load-budget, cangjie-m130-understanding-as-structure]
