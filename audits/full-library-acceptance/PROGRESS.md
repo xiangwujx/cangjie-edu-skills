@@ -1186,3 +1186,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **测试：**已完成合成场景测试、触发路由和概念性反例审查。真实访谈、编码一致性、复测及跨年龄/语言/文化实地检验未完成。
 
 详情见 `audits/m159/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
+
+
+## 七十五、M160《Genetic Epistemology》原文核验与八项Skill边界重构
+
+**文本可得性更新：**确认1970年Columbia版为84页、Eleanor Duckworth英译、1968年10月四场Woodbridge讲座；官方预览可核版权页和目录。取得1971年Norton Library重印本全文扫描，版权标注©1970 Columbia University Press，作为完整文本见证核对四场讲座；不冒称1970年首印扫描。另确认Piaget Foundation记录的1981年Norton/G.J. McLeod平装本为内容相同的再版。
+
+**原著概念校正：**本书直接讨论发生认识论、物理知识与逻辑—数学知识、简单抽象与反思抽象、scheme、operation、structure、可逆性、不变量和自我调节。全文没有提出动态平衡化机制、认知冲突教学法或团队收敛决策法；“assimilate”在第一讲p.15有一般认识论用法，但不能据此把后续同化—顺应配对机制倒置归入本书。
+
+**Skill重构：**将schema-governance改为scheme及子scheme协调分析；新增operation-structure-audit，直接审查操作的内化、可逆性、不变量和系统性；equilibration-engine降为后续理论补充；conflict-design、convergence-decision明确标记为迁移/分析者建构；five-step-genesis-loop改为“界定问题—识别知识类型—分析抽象来源—检查操作与结构—独立检验有效性”。
+
+**测试：**已完成合成场景、触发路由和概念性反例审查。真实学习者或组织实践验证尚未完成。
+
+详情见 `audits/m160/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`。
