@@ -1,7 +1,7 @@
 ---
 name: cangjie-m184-how-shift-diagnosis
 description: |
-  当你面对"同样条件为什么结果天差地别"、想从"归咎天赋/环境"转为追问"过程哪里出了问题"时使用。语言信号：「明明一样为什么差这么多」「是不是他没天赋」「环境就这样没办法」「先怪谁还是先看流程」。适用于学习困难诊断、绩效差距分析、团队复盘、自我-setback归因；不适用于需要先处理情绪的冲突现场或纯运气事件。英文触发：how shift / why to how / process diagnosis / attribution vs process。
+  当你面对相近任务、资源或投入却出现明显结果差异，需要把笼统的结果解释转成可检验的过程假设，并定位定向、执行或反思环节的断点时使用。语言信号：「同样条件为什么结果差这么多」「过程哪一步出了偏差」「差距究竟由哪个可调环节造成」「先查哪个流程变量」。适用于学习困难诊断、绩效差距分析、团队复盘和干预变量定位；若问题仅是失败后的自我否定或人格化归因，优先使用归因再训练；不适用于需要先处理情绪的冲突现场或纯运气事件。英文触发：how shift / process diagnosis / process variable / performance gap analysis。
 source_book: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives* — edited by Barry J. Zimmerman and Dale H. Schunk；中文题名《自我调节学习与学业成就：理论观点》为工作译名，未核实正式中文全译本。
 source_edition: 1st ed.: *Self-Regulated Learning and Academic Achievement: Theory, Research, and Practice*, edited by Barry J. Zimmerman and Dale H. Schunk, Springer-Verlag, 1989. 2nd ed.: *Self-Regulated Learning and Academic Achievement: Theoretical Perspectives*, edited by Barry J. Zimmerman and Dale H. Schunk, Lawrence Erlbaum Associates, Mahwah, NJ, 2001, x + 322 pp., ISBN 0805835601 (hardback) / 080583561X (paperback). Routledge 2009 is a reprint of the 2001 second edition. No authoritative Chinese full translation of the 2001 volume was identified.
 source_chapter: 第二版第1章“ Theories of Self-Regulated Learning and Academic Achievement: An Overview and Analysis”（pp.1–38），关于自我调节学习的理论起源、研究形态与比较框架。How转向为本Skill的诊断透镜。
@@ -67,7 +67,7 @@ How 转向的操作化要求是"三环诊断"：定向清了吗？过程控了�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m184-three-cycle-model` 的区别：How 转向解决"方向对不对"（该从过程找原因），三循环给出过程的三段结构本身。
-- 与 `cangjie-m184-attribution-retrain` 的区别：How 转向是整体诊断方向，归因再训练专管反思环一种具体干预。
+- 与 `cangjie-m184-attribution-retrain` 的区别：How 转向把结果差异转成过程变量假设并定位断点；归因再训练只处理失败后把原因归给人格/天赋的解释偏差。若只是"我不行、我没天赋"的自我否定，不启动完整过程诊断。
 
 ---
 
