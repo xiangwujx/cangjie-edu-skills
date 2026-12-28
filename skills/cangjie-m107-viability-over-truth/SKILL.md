@@ -3,8 +3,8 @@ name: cangjie-m107-viability-over-truth
 description: |
   当你在争论一个观点或方案"对不对""是否符合标准答案"，或面对一堆相互冲突的主张需要可操作的取舍标准时使用。语言信号：「别争对错了，到底管不管用」「这个说法站得住吗」「怎么判断哪套方案更好」「别问真不真，问灵不灵」。适用于方案评审、教学评价、信息甄别、产品决策；不适用于合规、医疗、安全等必须以专业标准与循证为准的场景。英文触发：viability over truth / what works / pragmatic test / survival value / key and lock.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第二章；第八章；第三节框架一结论c；第二节理论革新「钥匙与锁」；第五节原文金句「应该用‘生存力’来代替‘真理’一词」；第七节跨场景模型「生存力优先」（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:原著正式锚点：作者序言及全书认识论框架；第3章涉及Piaget，第4—5章讨论概念建构、反思和抽象。viability不等于“有用即真”，而是经验结构在约束条件下的可行/适配性；不得简化为庸俗实用主义。旧解析文件第二/三/五/七节及“钥匙与锁”模型均为内部锚点。
 tags: [viability, truth, evaluation, pragmatism, decision-criteria]
 related_skills: [cangjie-m107-construct-audit, cangjie-m107-error-archaeology, cangjie-m107-construct-five-steps, cangjie-m107-second-order-observation]
 ---
