@@ -3,7 +3,8 @@ name: cangjie-m84-rights-subject
 description: |
   当你处理孩子的"无理"时间、奇怪偏好或不合作，想判断该管教还是该尊重其为权利主体，或要把儿童权利从口号落成家庭/学校的具体让渡时使用。语言信号：「他凭什么说了算」「孩子懂什么权利」「这是我的孩子我想怎么管就怎么管」「他的游戏时间算不算浪费」。适用于家庭教育、学校治理、儿童参与决策、政策与项目设计；不适用于涉及安全与基本照护责任的场景。英文触发：children's rights / rights-holder not object / participation rights / child agency.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_chapter: 4.2「儿童权利（Children's Rights）」；6「第八步·权利让渡Yield」；9.2「政策场景·儿童权利三权清单」；7.1论点五
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 4.2「儿童权利（Children's Rights）」；6「第八步·权利让渡Yield」；9.2「政策场景·儿童权利三权清单」；7.1论点五（解析文件内部锚点，非原著正式章节）
 tags: [childrens-rights, rights-subject, participation, agency, ethics]
 related_skills: [cangjie-m84-mutual-liberation, cangjie-m84-name-first, cangjie-m84-gauge-domain-audit]
 ---
