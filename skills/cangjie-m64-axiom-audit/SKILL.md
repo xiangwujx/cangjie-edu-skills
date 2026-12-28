@@ -3,7 +3,8 @@ name: cangjie-m64-axiom-audit
 description: |
   当你读到一篇"逻辑顺畅、义正词严"却让你无法反驳的雄辩，想找到它真正的起点、判断它是分析还是动员时使用。语言信号：「这话听着对却说不出哪里不对」「它凭什么默认这个前提」「结论好像早就定好了」。适用于读社论、政策辩论、檄文、白皮书、价值观宣言；不适用于证据充分、前提公开的实证研究。英文触发：axiom audit / unargued premise / hidden assumption / premise substitution / rhetorical analysis.
 source_book: 《教育与宗教的冲突》 井上哲次郎
-source_chapter: 第二节论点B「以'国体'把宗教问题转为忠诚问题」；第三节二「基本原则：以国体为公理，不作论证」；第四节模型一「公理—推论链审计」；第六节二「缺陷一：公理前置而不可检验」
+source_edition: 井上哲次郎『教育ト宗教ノ衝突』／『教育と宗教の衝突』，1893年4月增补第二版，敬業社等，183页。国立国会图书馆书目ID 000000459960，数字资料DOI 10.11501/814826。来源范围限制：当前确认NDL书目、版本和数字化记录，未读取183页连续日文正文；不得将中文解析文件内容写成原著已核验结论。
+source_chapter: 中文解析文件内部锚点：第二节论点B、第三节二、第四节模型一、第六节二。1893年日文原著正式章节和正文未直接核验；本Skill是分析者的批判性阅读工具，不是井上哲次郎原著提出的方法。
 tags: [axiom-audit, premise, critical-reading, rhetoric, polemic]
 related_skills: [cangjie-m64-binary-pressure-test, cangjie-m64-polemic-triage, cangjie-m64-institutional-echo, cangjie-m64-invented-tradition]
 ---
