@@ -65,12 +65,12 @@ Gardner明确指出，这些迹象没有固定权重，也不是“多数通过�
 
 - 「这算不算一种独立的能力 / 凭什么列进去」
 - 「怎么证明它不是凑数的 / 换汤不换药」
-- 「准入标准是什么 / 评审门槛怎么定」
+- 「候选构念有哪些证据 / 如何判断证据强弱」
 - 英文：admission criteria / validate a construct / eight criteria / independent evidence
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m171-evidence-convergence` 的区别：判据清单管"列哪八路证据"，证据会师管"多路证据如何共同担保独立性"，是先设门槛后验门槛的关系。
+- 与 `cangjie-m171-evidence-convergence` 的区别：判据清单管"列哪八路证据"，证据会师管"多路证据如何共同担保独立性"，是先列证据类型，再综合判断证据质量的关系。
 - 与 `cangjie-m171-definition-reset` 的区别：重设定义权解决"定义被垄断"，判据准入解决"定义改了之后谁够格"，前后衔接。
 
 ---
