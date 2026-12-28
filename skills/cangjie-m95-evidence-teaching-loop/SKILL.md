@@ -3,8 +3,8 @@ name: cangjie-m95-evidence-teaching-loop
 description: |
   当你面对"教了却没学会"的完整改进、要从零设计一堂循证课、想把学习科学三大发现落成可复用流程，或需要一套"探针—迁移—复盘"的闭环时使用。语言信号：「教了没学会怎么系统改」「有没有完整的教学流程」「循证教学九步」「怎么让每节课都落地」。适用于课程设计、家教辅导、培训改造、教学复盘；不适用于单次快速答疑或纯知识问答。英文触发：evidence-based teaching / How People Learn framework / teaching loop / iterative instructional design.
 source_book: 《人是如何学习的：大脑、心理、经验及学校》 安·L·布朗、约翰·D·布兰斯福特（主编）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号与标题按现有材料保留，4.2、六等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 六「解决问题逻辑：循证教学九步闭环」；第三节「全书思维框架」；七.1「7条底层论点」；9.2「从书本到方法论的迁移路径」（其中4.2、六等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
+source_chapter:跨章节综合：本Skill整合第1—11章学习科学证据形成教学协调器，不是NRC委员会提出的九步模型。九步流程、4.2、六、七.1和9.2均为解析文件内部锚点；不得归为原著章节方法。
 tags: [evidence-based, teaching-loop, instructional-design, iterative, nine-steps]
 related_skills: [cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-four-centered-audit]
 ---
