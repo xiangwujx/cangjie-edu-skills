@@ -120,6 +120,9 @@ related_skills: [cangjie-m156-three-feature-scan, cangjie-m156-four-critical-len
 - part-of: `cangjie-m156-classroom-observation-five-steps`（观察程序的最后一步）
 - composes-with: `cangjie-m156-waiting-audit`（等待是隐性课程的核心机制）
 
+- composes-with: `cangjie-m66-hidden-curriculum-reader`（课堂经验观察为批判教育学解释提供事实材料）
+- composes-with: `cangjie-m68-hidden-curriculum-lens`（从课堂观察进入制度、身份与权力分析）
+- composes-with: `cangjie-m165-hidden-curriculum-decode`（将观察到的日常惯例转成事实—解释—替代解释编码）
 ## 审计信息
 
 - **验收状态**：V1 书目信息与目录核对通过；核心论点仅作部分核对。已交叉核对1968年初版、1990年再版（附新导论）及2021年中文译本的书目信息，并核对五章正式目录。当前未取得可逐页复核的授权完整原著文本及可核对的LY.md，故不将解析材料中的引文、案例或页码冒充已逐页验证。V2 未独立测试（尚无多节课堂观察记录、编码一致性与复测）；V3 未系统检验（尚未完成不同学段、文化场域、学科及反例条件测试）。
