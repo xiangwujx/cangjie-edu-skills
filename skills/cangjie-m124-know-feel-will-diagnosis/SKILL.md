@@ -3,6 +3,7 @@ name: cangjie-m124-know-feel-will-diagnosis
 description: |
   当你想分析一门课、一篇读物、一个教育产品到底锻炼了人的哪一层、缺了哪一层时使用。语言信号：「这门课只教知识」「光有理论没有美感」「知有余而情不足」「这个培训少了什么」。适用于课程审计、读物评估、教育产品设计、课外班筛选；不适用于纯技能操作步骤清单或单次活动安排。英文触发：know-feel-will / three-layer diagnosis / cognitive affective conative / 知情意三分。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 中段「知情意三分」；第3节三分框架F3；第4节核心概念·知意情三分；第8节认知迁移·知情意对应诊断
 tags: [three-layer, curriculum-audit, diagnosis, knowledge-feeling-will]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-aesthetic-dual-role-guard, cangjie-m124-framework-transplant-audit]
