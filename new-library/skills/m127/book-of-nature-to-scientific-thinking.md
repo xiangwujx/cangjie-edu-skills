@@ -11,6 +11,8 @@ related_skills:
   - cangjie-m127-study-the-child-as-individual
   - cangjie-m127-life-problem-mathematics-inquiry
   - cangjie-m127-joyful-school-experience-design
+  - cangjie-m139-empirical-scientific-thinking
+  - cangjie-m140-science-as-organised-inquiry
 ---
 
 # 从自然之书走向科学思考
