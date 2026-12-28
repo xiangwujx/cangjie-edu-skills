@@ -4,6 +4,7 @@ source_book: Johannes Amos Comenius, Didactica Magna (1657)
 source_chapters: 27-32
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Comenius借用工艺组织和印刷术的类比，说明学校需要确定的时
 
 ## 验收
 1657年第27–32章直接支持学校秩序、学段与时间组织；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分宏观学段结构与学校内部班级、学年、时间和进度安排。
+- [ ] 将时间组织放回17世纪学校制度背景，不直接等同现代学年制。
+- [ ] 同时检查课程节奏、资源和教师执行条件。
