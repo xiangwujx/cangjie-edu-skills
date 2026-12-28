@@ -2,8 +2,10 @@
 name: ericsson-routine-practice-diagnosis
 source_book: Ericsson & Pool, Peak (2016)
 source_primary_research: Ericsson, Krampe & Tesch-Römer (1993); Ericsson (2006)
+source_chapters: "2016 Peak, chapters 2–4 (TOC-level anchors only); primary support: Ericsson, Krampe & Tesch-Römer (1993) and Ericsson (2006)"
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +51,8 @@ source_coverage: partial_text
 
 ## 验收
 1993年论文和2006年Ericsson章节全文支持活动类型区分、自动化和常规经验不必然带来进步；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 区分工作、游戏、维持性重复与有明确改进目标的刻意练习。
+- [ ] 检查练习是否包含具体目标、集中注意、反馈和修正。
+- [ ] 不把所有重复都判为无效；有目标的重复可以是练习的一部分。
