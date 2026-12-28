@@ -7,7 +7,7 @@ source_book: 《儿童哲学导论》 — 高振宇
 source_edition: 1st ed., 广西师范大学出版社, 2020-08, ISBN 9787559830357. Catalog records vary in reported page count (296/304 pp.); use the physical book's copyright page for exact pagination.
 source_chapter: 第1章“儿童哲学的内涵与意义”中对儿童哲学再概念化的讨论；第4章“儿童哲学的课程建构与实践探索”中“孔子对话教学视野下儿童哲学探究团体的重构与创新”。本Skill的三项替代机制为操作化。
 tags: [community-of-inquiry, dialogue, confucian, facilitation, mutual-learning]
-related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critical-moment-timing, cangjie-m179-teacher-co-reflection]
+related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critical-moment-timing, cangjie-m179-teacher-co-reflection, cangjie-m175-community-of-inquiry]
 ---
 
 # 孔子式探究共同体：从回应链到时机、启发与相互成全
@@ -66,7 +66,7 @@ related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critic
 
 ### 与相邻 skill 的区分
 
-- 与M175探究共同体不同：本Skill依据儒家教学相长和启发时机组织师生互为学习者，重在真实困惑、个别化点拨和双向成全；M175依据P4C组织共同刺激、学生提问、理由检验和公共探究规范。
+- 与M175探究共同体不同：本Skill依据儒家教学相长和启发时机组织师生互为学习者，重在真实困惑、个别化点拨和双向成全；M175依据P4C组织共同刺激、学生提问、理由检验和公共探究规范。若任务要求建立可共享的讨论规范、理由检验和公共探究程序，转M175；若重点是教师何时启发、如何因材施启与共同成长，使用本Skill。
 - 与M179愤悱时机不同：本Skill描述共同体整体组织形态；愤悱时机是其中“何时介入”的单项技术。
 
 ## E — 可执行步骤 (Execution)
@@ -117,6 +117,7 @@ related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critic
 - composes-with: `cangjie-m179-reconceptualization-third-way`（共同体是第三条道路的组织落地）
 - part-of: `cangjie-m179-critical-moment-timing`（时机是共同体的核心部件）
 - contrasts-with: `cangjie-m179-teacher-co-reflection`（师生共同体 vs 教师共修共同体）
+- contrasts-with: `cangjie-m175-community-of-inquiry`（儒家启发时机与教学相长 vs P4C公共理由检验结构）
 
 ## 审计信息
 
