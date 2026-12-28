@@ -31,3 +31,6 @@
 七项均通过统一结构、职责边界、交接和来源边界检查。Kolb模型与Polanyi默会知识已明确标注理论来源；九步闭环降为本库综合协调器；未核实数据和绝对化结论已从原著归属中剔除。
 
 最终验收记录：../../sources/m77-final-acceptance-2026-12-27.md
+
+## 2026-12-28结构补充
+七项Skill已补入claim_status与按功能定制的quality_checks；R/I/A1/A2/E/B结构复核通过。原著来源覆盖仍为bibliographic_and_partial_text。
