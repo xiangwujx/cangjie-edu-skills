@@ -8,6 +8,7 @@ source_year: 1960
 source_chapters: ["3"]
 tags: [逻辑基础, 前课程, 分类, 排序, 集合关系, 跨学科基础]
 claim_status: [会议成员备忘录中的探索性建议, 文本概括, 操作化扩展]
+related_skills: [bruner-early-probabilistic-reasoning, cangjie-m111-mathematical-language-trap-diagnosis, cangjie-m111-mental-image-construction, cangjie-m127-life-problem-mathematics-inquiry]
 ---
 
 # R — Role
