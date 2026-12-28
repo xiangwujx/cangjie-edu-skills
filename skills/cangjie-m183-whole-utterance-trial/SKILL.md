@@ -3,7 +3,7 @@ name: cangjie-m183-whole-utterance-trial
 description: |
   当你要设计语言、艺术、人际或任何"整体先行"领域的学习路径，或纠结"该先给规则还是先让学习者泡在完整情境里"时使用。语言信号：「先教规则还是先让他试」「背单词学不会说话」「怎么让孩子自然学会」。适用于幼儿语言习得、第二语言教学、艺术与技能入门、新人带薪上手；不适用于符号规则系统（形式逻辑、公式）的入门讲解。英文触发：whole-utterance / trial and error / usage-based learning / creative vs analytic learning。
 source_book: 《童年與解放》/《童年与解放》 — 黄武雄；本轮以2004年扩写版《童年與解放衍本》及2013年纪念版为主要参照。
-source_edition: Original edition: 人本教育基金會, Taipei, 1994 (the work was previously developed under the title 《人與世界》); 1995 second printing/edition. Expanded version: 左岸文化, 2004, *童年與解放衍本*, ISBN 9867865608. 20th-anniversary edition: 左岸文化, 2013, *童年與解放衍本*, 320 pp., ISBN 9789866723865. Simplified Chinese edition: *童年与解放*, 首都师范大学出版社, 2009, ISBN 9787811195101, 191 pp.; reprinted 2011.
+source_edition: First edition: 人本教育基金會, Taipei, 1994, originally developed under the title《人與世界》; Google Books records a 1995 second edition, 231 pp., ISBN 9579984719. Left Bank expanded edition: 2004, described by the author as his preferred version. 20th-anniversary issue: 左岸文化, 2013, ISBN 9789866723865, 320 pp. (the author refers to a 2014 second-edition reissue; catalogues list 2013 publication). 2023 reprint: the author states it is basically a reprint of the 2004 Left Bank edition, not necessarily the 2013 anniversary issue. Simplified Chinese edition: 首都师范大学出版社, 2009. The exact text lineage and page-level correspondence among these versions are not fully established; do not silently merge them.
 source_chapter: 关于儿童语言习得、整句—取代—试误及创造性学习的讨论。该模型是作者的解释性主张，不是全球儿童语言发展已被证实的统一规律。
 tags: [whole-utterance, trial-and-error, language-acquisition, creative-learning, usage-based]
 related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-forest-before-trees, cangjie-m183-nine-step-creative-loop, cangjie-m183-trial-error-reframe]
@@ -13,7 +13,7 @@ related_skills: [cangjie-m183-dual-capacity-lens, cangjie-m183-forest-before-tre
 
 ## R — 原文 (Reading)
 
-> 「儿童先掌握语音发生时的整体情境（整句），再以新成分替换旧成分（'汪汪'→'小狗'），经试误逼近约定俗成——语言由此被'创造'出来，而非被'组装'出来。」【原文】
+> 「儿童先掌握语音发生时的整体情境（整句），再以新成分替换旧成分（'汪汪'→'小狗'），经试误逼近约定俗成——语言由此被'创造'出来，而非被'组装'出来。」【转述·概括；未逐字核验】
 
 — 据解析文本「四.2 整句—取代—试误」与「2.4 现实价值」【原文】，锚点：四.2整句—取代—试误、2.2理论革新、2.4现实价值、一.2立论三
 
