@@ -6,7 +6,7 @@ source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 第四节「解析本书方法论」七步设计审查（表4-1）；第三节模型操作化；第四节三处弱点与纠偏
 tags: [instructional-design, seven-steps, review-loop, task-analysis, transfer]
-related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-element-interactivity, cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fading]
+related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-element-interactivity, cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fading, cangjie-m58-structure-teaching-loop, cangjie-m95-evidence-teaching-loop, cangjie-m137-educative-teaching]
 ---
 
 # 七步设计审查闭环：从任务分析到迁移检验
