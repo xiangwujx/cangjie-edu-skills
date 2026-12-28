@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: excerpt_and_chapter_structure_only
 claim_status: original_claims_plus_secondary_reconstruction_and_operational_extension
 tags: [tyler, curriculum, objectives, learning-experiences, evaluation]
-related_skills: [cangjie-m113-four-question-curriculum-rationale, cangjie-m113-objective-source-analysis, cangjie-m113-curriculum-evaluation-and-revision]
+related_skills: [cangjie-m113-objective-source-analysis, cangjie-m113-curriculum-evaluation-and-revision, cangjie-m116-curriculum-analysis-coordinator, cangjie-m116-curriculum-chain-consistency-audit]
 ---
 
 # 四问课程原理：用四个基本问题审查课程系统
