@@ -2,8 +2,9 @@
 name: cangjie-m175-educational-novel
 description: |
   当你想把抽象的道理、规则或哲学问题讲给孩子/学员听，却苦于一说就变成说教或使用说明时使用。语言信号：「怎么讲才不枯燥」「孩子听不进去大道理」「让问题自己冒出来」「用一个故事带出道理」。适用于课程导入、价值观教育、思维启蒙、写教学情境、亲子共读；不适用于需要精确传递操作规范的培训，也不把它当成道德寓言或科普说明文。英文触发：philosophical novel / educational novel / story-based inquiry / teach through narrative.
-source_book: 《教室里的哲学》 马修·李普曼
-source_chapter: 1.2立论二·教育小说论；2.2理论革新；4.2教育小说精释；2.4经典案例·哈里的发现；7.1论点三
+source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
+source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp., ISBN 9780877221838 (revised and expanded; principal source edition). Chinese translation: *教室里的哲学*, 张爱琳、张爱维译, 山西教育出版社, 1997. Related later source for the critical/creative/caring thinking triad: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
+source_chapter: 1980年第二版Part II关于儿童哲学课程与教学方法的讨论；具体小说文本如*Harry Stottlemeier's Discovery*（1974）是配套课程材料，不等同于本书本身。教育小说三要素为本Skill概括。
 tags: [educational-novel, narrative, story-based, inquiry, scenario-design]
 related_skills: [cangjie-m175-thinking-teachability, cangjie-m175-community-of-inquiry, cangjie-m175-p4c-nine-step-loop]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m175-thinking-teachability, cangjie-m175-community-of-i
 
 ## I — 方法论骨架 (Interpretation)
 
-教育小说是李普曼为"哲学怎么进小学"发明的文类载体。它的定义是"一种旨在诱发哲学探究的文学形式"：以儿童生活为素材、以对话为形式、以发现为节奏。三个要素缺一不可——素材贴近生活才有代入，对话形式才有公共推理，发现节奏才能让问题"在情节中自己长出"。
+Lipman以儿童哲学小说作为P4C课程的重要载体，使哲学问题嵌入儿童可理解的故事与对话。儿童生活素材、对话推进和概念发现可作为本Skill的分析维度；三项并非经原著明确规定的必要充分定义。——素材贴近生活才有代入，对话形式才有公共推理，发现节奏才能让问题"在情节中自己长出"。
 
 它对抗的是两种常见失败：道德寓言（把结论塞进故事，读者只需要点头）与科普说明文（把知识直接告知）。教育小说的精髓恰是"不说教、不告知"：主人公在故事中发现逻辑、伦理与存在的难题，小读者在陪伴中发现自己的思维。它提供三个条件——安全的思维场（错了也无妨）、公共的推理链（每个想法都被接住）、持续的张力（下一个问题永远在生成）。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m175-thinking-teachability, cangjie-m175-community-of-i
 - **问题**：逻辑的三段论对五年级学生而言是抽象术语，直接讲会变成背诵。
 - **方法论的使用**：以五年级学生哈里为主角，让他在思考"所有 A 都是 B，所有 B 都是 C，那么所有 A 都是 C 吗"时误打误撞"发现"逻辑；故事提供安全的思维场。
 - **结论**：哲学概念不是教出来的，而是"发现"出来的。
-- **结果**：儿童读者在故事中发现自己的思维，没有教师讲授术语，思维却真实发生。
+- **结果**：预期通过故事与讨论促使儿童提出哲学问题；是否发生概念发现须结合真实课堂对话评估。
 
 ### 案例 2：任何学科的"哈里时刻"（2.4 应用）
 - **问题**：教师希望把推理变成学生自己的活动，而非被动听讲。
@@ -118,6 +119,14 @@ related_skills: [cangjie-m175-thinking-teachability, cangjie-m175-community-of-i
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1.2立论二、2.2、4.2精释、2.4案例、7.1论点三多处佐证）／V2 ✓（可外推到培训情境、亲子共读、课程导入等书中未明说的场景）／V3 ✓（"概念不是教出来的而是发现出来的""好答案杀死问题"为反直觉判断）
-- **来源文件**：马修·李普曼《教室里的哲学》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1977年初版、1980年第二版、作者署名、三部分结构及中文译本书目信息核对通过；七项Skill中的课堂程序与案例仅部分核对。已核对1980年第二版为大幅修订版，含新增章节与旧章扩写；中文译本为张爱琳、张爱维译，山西教育出版社1997年版。V2 未独立测试（课堂流程与案例为纸面推演，非课堂实测）；V3 未系统检验（共同体权力结构、教师角色边界、逻辑技能迁移及文化适配未完成实证审查）。
+- **原著底本**：Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan, *Philosophy in the Classroom*. 2nd ed., Philadelphia: Temple University Press, 1980, 231 pp., ISBN 9780877221838. Joseph B. Isaacson为摄影者，不列为作者。
+- **版本沿革**：初版1977年，Universal Diversified Services，177页，ISBN 0916834042；第二版1980年由Temple University Press出版，全面修订并增补章节。Skill主要以1980年第二版为依据。
+- **中文译本**：《教室里的哲学》，马修·李普曼、安·玛格丽特·夏普、弗雷德里克·奥斯卡尼安著，张爱琳、张爱维译，山西教育出版社，1997。
+- **1980年第二版结构**：Part I讨论教育改革的必要性与哲学探究；Part II讨论儿童哲学课程、教学方法及教师行为；Part III讨论逻辑技能、道德判断及相关哲学主题；附录含教师教育改革与P4C实验研究材料。
+- **理论归属规则**：探究共同体、儿童哲学课程、教育小说、教师促进探究等为本书核心主题；回应链句式、九步闭环、三只小猪课堂流程、教师“示范一次—追问一次—沉默”等为蒸馏者建构。批判性、创造性、关怀性思维三分法主要关联Lipman后续著作*Thinking in Education*（1991/2003），不得无标注归入1980年《教室里的哲学》。
+- **事实核查**：Institute for the Advancement of Philosophy for Children（IAPC）成立于1974年，不是1969年。将“1969年创立IAPC”写入本书案例属于错误，已更正。
+- **案例归属规则**：“三只小猪”九步课为Skill构造的教学示例，不是Lipman教育小说或原著实验案例；“一学期后发言率、作文质量显著提升”等无实测数据的结果不得写成事实。
+- **文本核验限制**：已核对版本、作者、目录与出版社对第二版的说明；未完成全书逐页审计。涉及P4C实验效果、学生推理提升和课程推广国家数量，须回到原著附录或独立研究核验。
+- **书目核对来源**：Temple University Press/JSTOR书目；CiNii Books与WorldCat馆藏；山西教育出版社1997年译本书目；IAPC机构史资料。
+- **审计日期**：2026-12-28
