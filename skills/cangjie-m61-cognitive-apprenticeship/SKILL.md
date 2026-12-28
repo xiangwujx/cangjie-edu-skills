@@ -121,6 +121,7 @@ related_skills: [cangjie-m61-scaffolding-fading, cangjie-m61-knowledge-building-
 - composes-with: `cangjie-m61-five-variables-lens`（"参与"变量的落实方式）
 - audited-by: `cangjie-m61-metacognition-calibration`（检查学生能否解释自己的判断）
 
+- contrasts-with: `cangjie-m145-cognitive-apprenticeship`（本Skill聚焦专家思维外显与教学指导；M145聚焦情境参与、真实活动和实践共同体文化）
 ## 审计信息
 
 - **三重验证**：V1 ✓（3.5对读四、第8章pp.156–174、历史教师示范案例、决策注释应用多处佐证）／V2 ✓（可外推到写作、研究、诊断、咨询、编程培训等书中未明说场景）／V3 ✓（"专家必须说出理由""跟做不等于学徒"为反直觉判断）
