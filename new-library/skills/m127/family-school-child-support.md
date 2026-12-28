@@ -13,6 +13,9 @@ related_skills:
   - cangjie-m127-child-context-before-intervention
   - cangjie-m127-whole-child-development-check
   - cangjie-m121-family-community-partnership
+  - cangjie-m112-active-listening
+  - cangjie-m128-family-dialogue-circle
+  - cangjie-m135-learner-and-home-influences
 ---
 
 # 家校协作理解儿童
