@@ -3,7 +3,8 @@ name: cangjie-m96-golden-age-audit
 description: |
   当你读到"过去更好""以前才是黄金时代""现在的大学/行业不如从前"这类怀旧论战文本，想检验它是否选择性建构、谁被排除在外时使用。语言信号：「以前多好」「一代不如一代」「黄金时代」「今不如昔」。适用于阅读怀旧/论战文献、评估改革叙事、写评论；不适用于需要直接面对当下问题的行动决策。英文触发：golden age narrative / selective nostalgia / "things were better" / past idealization audit.
 source_book: 《教育的终结》 安东尼·T.克龙曼
-source_chapter: 第一节「问题意识的限度」（黄金时代叙事）；第七节「前提审计②」与「适用短板①」；第八节④「黄金时代考据」模型；第十节研究选题②
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和页码按现有材料保留，解析文件节次、F编号、模型及流程编号尚未与原著目录逐项核对。
+source_chapter: 第一节「问题意识的限度」（黄金时代叙事）；第七节「前提审计②」与「适用短板①」；第八节④「黄金时代考据」模型；第十节研究选题②（其中第三/四/五/七/八/十/十二节、F编号、模型和流程编号等为解析文件内部锚点；明确列出的原著章号、章名与页码另行保留）
 tags: [golden-age, nostalgia, critical-reading, narrative-audit, historiography]
 related_skills: [cangjie-m96-end-narrative-triage, cangjie-m96-triple-expulsion-diagnosis, cangjie-m96-meaning-inquiry-loop, cangjie-m96-great-conversation]
 ---
