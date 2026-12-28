@@ -3,7 +3,8 @@ name: cangjie-m81-version-boundary-citation
 description: |
   当你要引用一位思想者（尤其维果茨基）的概念，却不确定这话出自哪一年、哪个版本、哪个编译者之手时使用。语言信号：「这是维果茨基说的吗」「ZPD 是不是他提出的」「这个引用可靠吗」。适用于学术写作、读书笔记、书稿审校、引用边界核查；不适用于日常闲聊或非正式转述。英文触发：citation version control / textual archaeology / edition boundary / quoting Vygotsky.
 source_book: 《教育心理学》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 3.3「实操方法论」其四；7.3「具名对手·Yasnitsky 等档案修正派」；7.5「纠偏（常见误读三则）」；6.2「核心概念谱系·边界界定」；8.1「归属与思想脉络·学术史位置收束」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；本字段所列节次、模型、框架、论点和实操步骤均按现有解析材料保留，尚未与原著各版次逐项核对。
+source_chapter: 3.3「实操方法论」其四；7.3「具名对手·Yasnitsky 等档案修正派」；7.5「纠偏（常见误读三则）」；6.2「核心概念谱系·边界界定」；8.1「归属与思想脉络·学术史位置收束」（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待核验）
 tags: [citation, version-control, textual-criticism, boundary, attribution]
 related_skills: [cangjie-m81-use-before-manual-reading, cangjie-m81-five-step-translation-loop, cangjie-m81-foreign-theory-critique, cangjie-m81-instruction-leads-development]
 ---
