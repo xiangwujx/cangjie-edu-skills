@@ -3,7 +3,8 @@ name: cangjie-m91-teach-less-learn-more
 description: |
   当你把内容讲得越多、学生反而学得越少，想"砍内容、加练习"提升学习深度时使用。语言信号：「讲了很多他们没记住」「覆盖不完」「少讲点多练点」「翻转课堂怎么做」。适用于课程瘦身、企业培训、备考复习设计、任何"教得累学得浅"的场合；不适用于以覆盖率为硬指标的应试冲刺，也不把"少教"当成降低要求。英文触发：teach less learn more / less is more / coverage trap / flipped learning.
 source_book: 《大教学论》 夸美纽斯
-source_chapter: 教学原则章「少教多学：教师少教，学生多学」；第4章「F4 原则框架·省力学」；第8章「模型4 少教多学」与「实操方法论·培训迁移」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
+source_chapter: 教学原则章「少教多学：教师少教，学生多学」；第4章「F4 原则框架·省力学」；第8章「模型4 少教多学」与「实操方法论·培训迁移」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [teach-less, depth, practice, efficiency, coverage-trap]
 related_skills: [cangjie-m91-pansophic-minimal-set, cangjie-m91-intuition-first, cangjie-m91-class-teaching-system, cangjie-m91-bounded-discipline]
 ---
