@@ -3,7 +3,8 @@ name: cangjie-m91-class-teaching-system
 description: |
   当你设计一套教学/培训的组织方式（分班、排课、进度统一），或想审计一所机构的"时间表、考试、统一教材"是助长学习还是沦为规训时使用。语言信号：「怎么分班排课」「统一进度好不好」「时间表是不是太死」「学校像工厂」。适用于学校/培训制度设计、教育批判、组织管理反思；不适用于个别化一对一教学，也不把班级制当成天然进步。英文触发：classroom teaching / grading system / standardized schedule / discipline critique.
 source_book: 《大教学论》 夸美纽斯
-source_chapter: 制度章「班级授课制与学年制」；第4章「F5 制度框架」；第7章「具名对手：福柯《规训与惩罚》」；第8章「实操方法论⑤ 制度观察」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，制度章、教学原则章及模型/F编号等内部分类尚未与原著目录逐项核对。
+source_chapter: 制度章「班级授课制与学年制」；第4章「F5 制度框架」；第7章「具名对手：福柯《规训与惩罚》」；第8章「实操方法论⑤ 制度观察」（其中F编号、模型、实操方法、制度章/教学原则章等分类为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [classroom, grading, schedule, standardization, discipline-critique]
 related_skills: [cangjie-m91-teach-less-learn-more, cangjie-m91-four-tier-system, cangjie-m91-bounded-discipline, cangjie-m91-imitate-nature]
 ---
