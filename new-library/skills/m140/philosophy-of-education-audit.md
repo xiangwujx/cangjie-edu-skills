@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-philosophy-of-education-audit
 description: Reconstruct the social, experiential, methodological, and philosophical assumptions behind an educational ideal.
 source_chapters:
   - "Chapter XXIV, Philosophy of Education, pp. 375–387"
-
+---
 # 教育哲学结构审查
 ## R — Role
 追溯教育理念背后的社会理想、经验观、知识观和道德观。
