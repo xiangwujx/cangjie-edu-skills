@@ -5,7 +5,7 @@ description: |
 source_book: 《人是如何学习的》 布兰斯福特、布朗、科金（主编）
 source_chapter: 四.2「迁移释义与边界」；4.3案例2「肿瘤—要塞实验」；六 STEP4「迁移设计（变式、多情境与明示桥接）」；2.6案例2「远迁移的诚实账本」
 tags: [transfer, near-far-transfer, analogy, bridge-cues, varied-practice]
-related_skills: [cangjie-m136-conditionalized-coding, cangjie-m136-deep-knowledge-triad, cangjie-m136-metacognition-loop, cangjie-m136-evidence-grading]
+related_skills: [cangjie-m136-conditionalized-coding, cangjie-m136-deep-knowledge-triad, cangjie-m136-metacognition-loop, cangjie-m136-evidence-grading, cangjie-m95-transfer-audit, cangjie-m59-integration-transfer]
 ---
 
 # 迁移桥接：迁移要么被设计，要么不会发生
