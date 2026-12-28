@@ -6,7 +6,7 @@ source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part I “The Situation of the Parents”，关于父母期待、未完成愿望与亲子互动的讨论。投射探测器为本Skill工具；具体临床轶事须逐条核对原文。
 tags: [projection, compensation, motivation, self-audit, parenting]
-related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-audit, cangjie-m181-task-separation-home]
+related_skills: [cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-audit, cangjie-m181-task-separation-home, cangjie-m180-mistaken-goals-translator]
 ---
 
 # 投射探测器：谁的渴望在燃烧——他的眼睛，还是我的遗憾
