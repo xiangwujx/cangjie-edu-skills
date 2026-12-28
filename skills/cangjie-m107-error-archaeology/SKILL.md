@@ -3,8 +3,8 @@ name: cangjie-m107-error-archaeology
 description: |
   当学生、用户、同事反复犯同一个"错误"，你想知道他到底怎么想，而不是只把答案改对时使用。语言信号：「这题讲了还是错」「他为什么这么想」「这个错误背后是什么逻辑」「别急着改，先看看他怎么想的」。适用于错题诊断、用户可用性测试、谈判与对手建模、辅导与亲子沟通；不适用于生死攸关需先止损的操作错误。英文触发：error archaeology / misconception as fossil / diagnostic error / reconstruct internal logic.
 source_book: 《激进建构主义》 恩斯特·冯·格拉塞斯费尔德
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号、章名和案例按现有材料保留，第二至第七节、框架、论点、模型和实操方法编号属于解析文件内部锚点。
-source_chapter: 第四节「五步可复用流程」①察（错误考古）；第三节框架四结论b；第十章；第四节核心论点四「错误不是缺口，是作品」；第七节跨场景模型「错误考古」；第七节实操②「错误周报」（其中第二至第七节、框架、论点、模型和实操方法编号为解析文件内部锚点；明确列出的原著章号、章名与案例另行保留）
+source_edition: Ernst von Glasersfeld, *Radical Constructivism: A Way of Knowing and Learning*, Falmer Press, London/Washington, D.C., 1995 first edition, Studies in Mathematics Education Series Vol. 6, hardback ISBN 0-7507-0387-3 / 9780750703871, paperback ISBN 0-7507-0572-9. Later 1996/1997 reprints and 2002 RoutledgeFalmer reprint are not new editions. Source coverage: Routledge official bibliographic record, full ten-chapter contents, series editor's foreword and author's preface; legal PagePlace preview contains only the opening of Chapter 1 (approximately printed pp.1–6). No continuous Chapter 1 remainder or Chapters 2–10 were read. Do not treat old Chinese analysis-file headings and workflows as source-book chapters.
+source_chapter:无原著章节/方法依据。“错误是化石”在本轮可得原著材料中无法核实；“错误考古”是旧解析者建构，不能作为von Glasersfeld作者方法。应将可核实内容迁移为第10章“推断学生思维”与教师解释的边界，旧章节/模型编号均为内部锚点。
 tags: [error, diagnosis, misconception, archaeology, modeling]
 related_skills: [cangjie-m107-viability-over-truth, cangjie-m107-construct-five-steps, cangjie-m107-construct-audit, cangjie-m107-productive-disequilibrium]
 ---
