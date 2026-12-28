@@ -3,6 +3,7 @@ name: cangjie-m138-element-interactivity
 description: |
   当你需要判断一项任务"为什么难"、要给题目/任务分级、想弄清为什么同一材料对新手难对专家易时使用。语言信号：「这个任务为什么这么难」「怎么给题目排难度」「新手和专家差别在哪」「 simultaneously 要记几个东西」。适用于任务分级、习题设计、跨学科任务拆分、难度估计；不适用于写作、设计、临床判断等难以拆成元素的整体性任务。英文触发：element interactivity / task difficulty / number of elements / novice expert difference.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
+source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
 source_chapter: 负荷分类与元素交互性章；第二节论3；第三节M2元素交互性模型；表6-1元素交互性概念
 tags: [element-interactivity, difficulty, task-analysis, novice-expert, load]
 related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fading, cangjie-m138-worked-example-first, cangjie-m138-design-review-loop]
