@@ -3,7 +3,8 @@ name: cangjie-m74-experiment-touchstone
 description: |
   当你学到一套框架/方法论、想决定是否采信，或有一个结构理论需要在真实场景里长期验证时使用。语言信号：「这个方法真有效吗」「怎么验证一套理论」「试点怎么设计」「别急着下结论」。适用于教改实验、组织变革试点、个人方法论验证、研究设计；不适用于纯粹理念辨析或来不及验证的紧急决策。英文触发：experiment touchstone / pilot test a framework / external validity / minimum viable validation.
 source_book: 《教育技术学》 何克抗、李文光
-source_chapter: 第八节模型⑤「实验试金石」；第三节F9「改革框架」；第十章「跨越式教学实验」；第七节「适用短板」「具名对手」；第六节金句「起点均衡……」
+source_edition: 当前解析底本的具体版次、印次未记录；source_chapter中的页码、章节标题及结构编号均按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第八节模型⑤「实验试金石」；第三节F9「改革框架」；第十章「跨越式教学实验」；第七节「适用短板」「具名对手」；第六节金句「起点均衡……」（其中“第三节/第四节/第五节/第八节/模型/F编号”等为解析文件内部锚点；明确列出的原著章节名、章号与页码另行保留）
 tags: [validation, experimentation, external-validity, pilot, evidence]
 related_skills: [cangjie-m74-structure-before-tool, cangjie-m74-definition-waypoint, cangjie-m74-tech-intervention-loop, cangjie-m74-dual-subject-configuration]
 ---
