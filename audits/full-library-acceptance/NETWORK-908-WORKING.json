@@ -24652,10 +24652,10 @@
     },
     {
       "path": "skills/cangjie-m66-counter-memory/SKILL.md",
-      "sha": "f000628b9460524dc4b6f9148c3a891a8d57e5f7",
+      "sha": "78a29b75889913ebf2ab79da018feba0b20fce3e",
       "parsed": {
         "path": "skills/cangjie-m66-counter-memory/SKILL.md",
-        "sha": "f000628b9460524dc4b6f9148c3a891a8d57e5f7",
+        "sha": "78a29b75889913ebf2ab79da018feba0b20fce3e",
         "name": "cangjie-m66-counter-memory",
         "description": "当你觉得\"现在这样做是唯一可能\"，想恢复历史上被淘汰的替代方案来打开想象时使用。语言信号：「一直都是这么做的」「没有别的办法了」「以前的那一套过时了」「为什么只有现在这种」。适用于教育改革史梳理、组织方案溯源、被忽视传统的再发现、制度批判；不适用于需要即时执行的当下决策或纯技术迭代。英文触发：counter-memory / recovered alternatives / forgotten traditions / why now seems inevitable.",
         "related_skills": [
@@ -24684,10 +24684,10 @@
     },
     {
       "path": "skills/cangjie-m66-critical-possibility-gate/SKILL.md",
-      "sha": "21dd90063500f78b3b10c2b75560d629069b103d",
+      "sha": "87033394ea9e85ef41158a3373c6ce4dd5b13c53",
       "parsed": {
         "path": "skills/cangjie-m66-critical-possibility-gate/SKILL.md",
-        "sha": "21dd90063500f78b3b10c2b75560d629069b103d",
+        "sha": "87033394ea9e85ef41158a3373c6ce4dd5b13c53",
         "name": "cangjie-m66-critical-possibility-gate",
         "description": "当你写完一条批判却停在\"然后呢\"，或列出愿景却没人能落地，想给每个\"还能怎样\"加一道可执行闸门时使用。语言信号：「批判完了然后呢」「光有愿景不落地」「第一步是什么」「这个方案成本谁担」。适用于方案评审、政策评议、教研发言、个人改变的起步；不适用于纯批判性文本解读或不需要行动的建议。英文触发：critique must lead to action / first step / possibility with cost / from vision to plan.",
         "related_skills": [
@@ -24717,10 +24717,10 @@
     },
     {
       "path": "skills/cangjie-m66-hidden-curriculum-reader/SKILL.md",
-      "sha": "d6f6cef2ee87fd1ce2db5793aa191451c7aa117a",
+      "sha": "25ed6cd5bdc4715c41a009bf534a784aaa1455a8",
       "parsed": {
         "path": "skills/cangjie-m66-hidden-curriculum-reader/SKILL.md",
-        "sha": "d6f6cef2ee87fd1ce2db5793aa191451c7aa117a",
+        "sha": "25ed6cd5bdc4715c41a009bf534a784aaa1455a8",
         "name": "cangjie-m66-hidden-curriculum-reader",
         "description": "当你从教师作为知识分子的立场，想把学校或组织日常中未写出的规则识别出来，并将其转化为可公开审议的教育选择时使用。重点是把日常生活读作文化文本，辨认显性目标与隐性规则的冲突；不负责制度性去技能化分析或对隐性规范进行完整的权力—抵抗理论解释。英文触发：Giroux teacher as intellectual / hidden curriculum as cultural text / public deliberation of implicit rules.",
         "related_skills": [
@@ -24760,10 +24760,10 @@
     },
     {
       "path": "skills/cangjie-m66-language-audit/SKILL.md",
-      "sha": "3081805523c13c57510e10d750d46326e3865970",
+      "sha": "2523ef774becb6512b3f9e58a0c55ed5ee3d2c25",
       "parsed": {
         "path": "skills/cangjie-m66-language-audit/SKILL.md",
-        "sha": "3081805523c13c57510e10d750d46326e3865970",
+        "sha": "2523ef774becb6512b3f9e58a0c55ed5ee3d2c25",
         "name": "cangjie-m66-language-audit",
         "description": "当你怀疑一份政策、校规、考核或话术\"看似中立其实在偷偷规定谁有资格说什么\"，想审查关键词的政治功能时使用。语言信号：「这话说得挺中立」「不就是科学管理吗」「 efficiency/绩效/达标到底在替谁说话」「谁定的这个标准」。适用于政策文本审查、组织话语分析、课程目标批判、会议话术解析；不适用于纯技术文档校对或中立事实核查。英文触发：language audit / discourse analysis / ideology of management / who is the subject.",
         "related_skills": [
@@ -24796,10 +24796,10 @@
     },
     {
       "path": "skills/cangjie-m66-transformative-intellectual/SKILL.md",
-      "sha": "9e8249de0e1ded63cf9dd2384a22f794c33f98c2",
+      "sha": "d16ce4f18af25b169350b8e55ce826f6fb4a7384",
       "parsed": {
         "path": "skills/cangjie-m66-transformative-intellectual/SKILL.md",
-        "sha": "9e8249de0e1ded63cf9dd2384a22f794c33f98c2",
+        "sha": "d16ce4f18af25b169350b8e55ce826f6fb4a7384",
         "name": "cangjie-m66-transformative-intellectual",
         "description": "当教师或专业人员需要反思自己的职业身份，重新理解自己是否只是技术执行者、是否承担反思实践者与公共知识分子的角色时使用。重点是个人专业身份和判断空间的自我定位；若问题在于制度如何去技能化、课程权力如何限制教师判断，使用 M68 的结构性批判分析。英文触发：teacher professional identity / reflective practitioner / public intellectual identity.",
         "related_skills": [
@@ -24833,10 +24833,10 @@
     },
     {
       "path": "skills/cangjie-m66-two-languages/SKILL.md",
-      "sha": "1e371575a7334a8797405a3ea4a8590973b6a9b0",
+      "sha": "f9e33dbad7bcc1e97ecbda1681f1a28e96d7607c",
       "parsed": {
         "path": "skills/cangjie-m66-two-languages/SKILL.md",
-        "sha": "1e371575a7334a8797405a3ea4a8590973b6a9b0",
+        "sha": "f9e33dbad7bcc1e97ecbda1681f1a28e96d7607c",
         "name": "cangjie-m66-two-languages",
         "description": "当你发现自己的分析\"只会拆不会建\"或\"只有口号没有批判\"，想让论述既有诊断又有出路时使用。语言信号：「光批评有什么用」「说了半天怎么落地」「只会拆不会建」「愿景很美但没法做」。适用于教育论述、政策评议、教研发言、方案评审；不适用于纯事实陈述或只需单一语体的技术报告。英文触发：two languages / critical and possibility / critique must lead to action / beyond complaining.",
         "related_skills": [
@@ -24869,10 +24869,10 @@
     },
     {
       "path": "skills/cangjie-m66-voice-resistance-lens/SKILL.md",
-      "sha": "d27db18ea64dc826419d093252d1fd2faa6505db",
+      "sha": "a2a27c31f25d1cb41fd7c78922c6f23c5507e271",
       "parsed": {
         "path": "skills/cangjie-m66-voice-resistance-lens/SKILL.md",
-        "sha": "d27db18ea64dc826419d093252d1fd2faa6505db",
+        "sha": "a2a27c31f25d1cb41fd7c78922c6f23c5507e271",
         "name": "cangjie-m66-voice-resistance-lens",
         "description": "当你困惑\"谁的声音被当成正常、谁的被当成问题\"，或想重新看待学生/下属的\"不配合\"时使用。语言信号：「他就是在捣乱」「这不就是叛逆吗」「凭什么他说了算」「为什么他的表达被嘲笑」。适用于课堂话语分析、学生抵抗解读、组织异见评估、边缘群体表达审视；不适用于需要即时制止的破坏行为或纯纪律处分。英文触发：voice / resistance / whose voice counts / alternative meaning production.",
         "related_skills": [
@@ -33042,5 +33042,5 @@
     }
   ],
   "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M65 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
+  "sha_refresh_note": "Skill blob SHAs refreshed after M58-M66 method-logic repair batches; generated_from_tree remains the original graph-construction base tree."
 }
