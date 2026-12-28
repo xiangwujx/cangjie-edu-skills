@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-response-chain
 description: |
-  当你的课堂/会议/群聊里大家轮流发言却互不相接，像一串独白而非一场对话时使用。语言信号：「你说的和我说的接不上」「大家各讲各的」「发言里全是独白」「怎么让发言真的对上」。适用于课堂讨论、会议、家庭对话、线上讨论区；不适用于需要依次汇报各自独立进展的场合，也不当成僵化形式强求。英文触发：response chain / building on others' ideas / dialogic response / link your reply.
+  当课堂、会议或线上讨论中参与者轮流发言却互不回应，需要提升倾听、承接、质疑和理由表达时使用。语言信号：「大家各讲各的」「如何接住别人的观点」「怎样让讨论有来有往」。适用于课堂讨论、会议和家庭对话；回应句式是可选支架，不要求每次发言都接续紧邻上一位。英文触发：response chain / building on others' ideas / dialogic response.
 source_book: *Philosophy in the Classroom* — Matthew Lipman, Ann Margaret Sharp, and Frederick S. Oscanyan；中文译本：《教室里的哲学》（张爱琳、张爱维译，1997）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997.
 source_chapter: *Philosophy in the Classroom* (1980, 2nd ed.), Part II关于课程与教学方法、课堂探究和教师行为的讨论；固定回应句式与链式轮次为Skill操作化。
