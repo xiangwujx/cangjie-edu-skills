@@ -1251,3 +1251,16 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 **归属修订：**最终审计记录明确：第15章“学习”及“镜画试验”“理解性学习法”属于后期1947/2021结构；1925初版第15章是“感觉与知觉”。六项Skill元数据统一补充这一证据边界。
 
 **当前结论：**1925初版书目、目录和部分扫描页核验完成；后期OCR仅作辅助见证；1925初版正文仍未逐页核验。
+
+
+## 七十九、M178《Productive Thinking》版本边界与七项Skill审计
+
+**版本核验：**区分1945年初版（224页，Solomon E. Asch编辑）、1959年增订版（302页，Michael Wertheimer编辑）及2020年Springer/Birkhäuser对1945年初版的重印。1959年版新增“The Bridge Problem”“Plus Three, Minus Three”“The Square of a Binomial, Learning Arithmetic”三章；1945年初版第II章为“Vertical Angles”，1959年版第II章为“Bridge Problem”。两版章节不可混用。
+
+**中译本边界：**1987年林宗基译《创造性思维》为249页，但直接英文底本尚未确认。凡涉及Bridge Problem，必须标记为1959年增订版材料，不能无条件归入1987年中译本。
+
+**Skill修订：**更新七项Skill的版本元数据和章节锚点；修正“Bridge Problem”归属；将“三原则”明确标为分析者综合；弱化辅导和教学设计中的绝对化指令，保留必要讲解与程序练习。
+
+**测试：**已完成触发路由、V2合成场景、V3概念性反例和跨Skill交接桌面测试。1959年增订版全文未逐页核验，真实教学和学习者实测未完成。
+
+详情见 `audits/m178/SOURCE-AND-LOGIC-AUDIT.md`、`TRIGGER-ROUTING-TEST.md`、`V2-DESK-SCENARIO-TEST.md`、`V3-BOUNDARY-COUNTEREXAMPLE-TEST.md`、`CROSS-SKILL-INTEGRATION-TEST.md`。
