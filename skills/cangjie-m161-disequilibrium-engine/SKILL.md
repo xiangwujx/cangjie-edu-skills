@@ -4,7 +4,7 @@ description: |
   当你讲得很清楚、对方也听懂了，但认知结构没有真正改变、旧想法一遇情境就复发时使用。语言信号：「讲得挺清楚就是不会用」「一换情境就错」「怎么让他脑子转过来」「没有触动他」。适用于概念纠错、纠正性反馈、观念更新、课程中的认知冲突设计；不适用于纯记忆任务或对方结构完全空白、尚无可冲突图式的场合。英文触发：cognitive conflict / disequilibrium / assimilation accommodation / equilibration / conceptual restructuring.
 source_book: *Psychologie et pédagogie* — Jean Piaget；中文译本：《教育科学与儿童心理学》
 source_edition: French original: *Psychologie et pédagogie*, Denoël, Paris, 1969. English translation: *Science of Education and the Psychology of the Child*, translated by Derek Coltman, Orion Press, New York, 1970, 186 pp., ISBN 9780670621729. Chinese translations: 傅统先译，文化教育出版社，1981，184页；杜一雄、钱心婷译，教育科学出版社，2018，ISBN 9787519114985.
-source_chapter: Part II, Chapter 1, “The Genesis of the New Methods”及Chapter 2, “Education Principles and Psychological Data”，关于主动方法、认知结构与学习的讨论。将失衡转化为教学设计是本Skill迁移。
+source_chapter: Part I, Chapter 2, pp.63–64（教育/社会传递与平衡化、自我调节及克服失衡）；Part II, Chapter 2, pp.259–260（同化与顺应的协调）。认知冲突教学流程为本Skill迁移。
 tags: [cognitive-conflict, equilibration, accommodation, schema, restructuring]
 related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-attribution, cangjie-m161-structure-diagnosis, cangjie-m161-action-symbol-ladder]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述，第二部分讨论新教学方法的心理学基础。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
+> **版本与理论边界：**本书法文原著 *Psychologie et pédagogie* 于1969年出版，英文译本 *Science of Education and the Psychology of the Child* 于1970年由Derek Coltman翻译出版。第一部分重印了Piaget 1965年发表的教育论述（法文版页码9–195）；第二部分《新教学方法及其心理学基础》原文发表于1939年，后收入1969年法文版（页码197–264），并非1935年。本卡引号中的中文句子多为解析转述，不能当作Piaget逐字引文。解析文本的“七步法”“四因素归因盘”“三探针量表”等为蒸馏者建构。特别注意：动作—表象—符号（enactive—iconic—symbolic）三表征模式通常归于Jerome Bruner，不是Piaget原著提出的固定阶梯；若与Piaget的动作内化、表象和运算理论结合，必须标明是跨理论整合。
 
 > 「认知扰动可能促使学习者检查和调整既有解释。」【本Skill概括；“没有失衡就没有重构”是解析文本的强化表述，不作普遍定律】
 
@@ -41,11 +41,11 @@ related_skills: [cangjie-m161-reinvention-principle, cangjie-m161-four-factor-at
 - **结论**：认知冲突可能促成顺应，但不是所有顺应的必要条件。
 - **结果**：该任务可作为引发预测差异与检验旧解释的教学设计示例；学生是否形成稳定的新结构，须通过后续任务检查。
 
-### 示例 2：液体守恒任务中的知觉干扰（经典任务的简化说明，具体原著出处待核）
-- **问题**：儿童断言倒入高细杯的水"更多"，判断被知觉外观劫持。
-- **方法论的使用**：让等量水的不同外观并置，使"高=多"的直觉图式与守恒事实冲突，暴露其失效。
-- **结论**：外观冲突可促使儿童重新检查判断；是否形成更稳定的运算结构，还需结合后续任务表现验证。
-- **结果**：该任务可用于讨论知觉判断与运算判断的差异；不能单独证明超前教学普遍有害。
+### 示例 2：糖溶于水后的物质守恒（第一部分pp.62–63；原著论述）
+- **问题**：儿童最初可能认为糖溶于水后消失了，如何理解其仍以不可见颗粒的形式存在？
+- **方法论的使用**：原著以糖溶解为例，说明儿童逐渐通过具体操作与加法运算理解物质并未消失；将这一差异用于教学反例讨论，是本Skill的迁移。
+- **结论**：经验材料本身并不足够，学习者还需形成能够协调变化与守恒关系的操作结构。
+- **结果**：提供一个原著直接讨论的认知变化例子；教师不能据此假设一次反例就会自动产生平衡化。
 
 ---
 
