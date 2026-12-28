@@ -3,8 +3,8 @@ name: cangjie-m166-teacher-first-self-check
 description: |
   当你要推动思维教育却卡在教师自身——教师被应试规训成了"标准件"、习惯用教参结论不容置疑、或你想做一次教师自我更新时使用。语言信号：「教不出超越自己的学生」「老师自己就不会想」「先改老师还是先改制度」「我这节课思维了吗」。适用于教师研修、教研自检、培训师自我更新、任何"教育者先改变"的场景；不适用于纯制度/资源问题的解决或学生单侧的补课。英文触发：teacher first / habitual thinking crisis / teacher self-check / educators as first learners。
 source_book: 《为思维而教》 — 郅庭瑾（教育科学出版社2022年第三版）
-source_edition: 3rd ed., 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. First edition: 教育科学出版社, 2001, ISBN 9787504122056, 292 pp. A 2007 edition is recorded in university library catalogs, but its edition number and ISBN were not independently verified.
-source_chapter: 第5章“改变教师的思维”（p.209）及第4章“思维课堂的构建”（p.159）。教师作为“隐性第一维”是解析者对全书结构的解释，不是作者原文的正式概念。
+source_edition: Third edition, 教育科学出版社, 2022年7月, ISBN 9787519129910, 240 pp. 出版社称本书自2001年初次出版；可核书目显示2001年出版的前身题名为《教会学生思维》（ISBN 9787504122056，292页），华东师范大学教师主页另记录2007年出版《为思维而教》。2007版的版次号、ISBN及其与2001版的逐章修订关系尚未独立核实。本Skill仅以2022年第三版为工作文本，不把2001版页码或章节结构移植到第三版。
+source_chapter: 第三版第5章“改变教师的思维”（pp.209–228）及第4章“思维课堂的构建”（pp.159–208）。教师作为“隐性第一维”是解析者对全书结构的解释，不是作者原文的正式概念。
 tags: [teacher-first, habitual-thinking, self-check, reflection, professional-update]
 related_skills: [cangjie-m166-five-dimension-system, cangjie-m166-nine-step-loop, cangjie-m166-thinking-classroom-three, cangjie-m166-knowledge-base-checkup]
 ---
