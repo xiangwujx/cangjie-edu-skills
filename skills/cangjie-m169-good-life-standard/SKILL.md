@@ -3,21 +3,21 @@ name: cangjie-m169-good-life-standard
 description: |
   当你要评判一门教育/一段学习"到底好不好"、想用生活质量而非分数做终极标尺，或要追问"谁定义了好生活"时使用。语言信号：「分数说明不了什么」「什么样的教育才算好」「过什么样的生活」「好坏谁说了算」。适用于教育评价反思、课程体系价值判断、素养/幸福教育的标准讨论、政策批判性解读；不适用于需要明确可量化指标的选拔性考试评分场景。英文触发：good life as standard / education evaluation / quality of life / what counts as good education.
 source_book: 《生活即教育》（陶行知教育思想选编本，非陶行知本人撰写的同名单一专著）— 陶行知
-source_edition: Selected anthology: *生活即教育*, 长江文艺出版社, 2021, 251 pp., ISBN 9787570211470. It is an editor-selected collection of Tao Xingzhi's writings, not a single original monograph authored under this title. Primary-source reference corpus: *陶行知全集*, 四川教育出版社, 2005, 12 vols., ISBN 9787540832681. The 1929 speech “生活即教育” was published in *乡教丛讯* 第三卷第四期 and later collected in *陶行知全集* 第1卷.
-source_chapter: 解析材料内部锚点：第6章“好生活”相关表述、第4章概念表、第3章F4标准框架。可能涉及陶行知“生活即教育”相关论述；“好生活就是好教育，坏生活就是坏教育”的原始篇名、初刊和全集页码本轮未核实。
+source_edition: Primary text: 陶行知《教育的新生》，原载《新生》1934年第1卷第36期（1934-10-13）；《陶行知全集》（四川教育出版社2005年版）第3卷，第593—594页。2021年长江文艺出版社《生活即教育》为选编本，目录收录此文。
+source_chapter: 《教育的新生》（1934年《新生》第1卷第36期）；《陶行知全集》2005年版第3卷，第593—594页。
 tags: [evaluation, good-life, standard, values, critical-inquiry]
 related_skills: [cangjie-m169-life-audit, cangjie-m169-little-teacher, cangjie-m169-proposition-inversion]
 ---
 
 # 好生活即好教育：用生活质量做终极标尺
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 「是好生活就是好教育，是坏生活就是坏教育。」【原文·通行征引】
->
-> 「生活的质量是教育的终极标尺——谁定义好生活，权力问题须先行回答。」【转述·推断】
+> “好生活就是好教育，坏生活就是坏教育；前进的生活就是前进的教育，倒退的生活就是倒退的教育。”
 
-— 据解析文本「第6章 金句3」与「第4章 概念表」，锚点：标准段、金句3、第3章F4、前提审计④
+【原著引文】
+
+— 陶行知，《教育的新生》，原载1934年10月13日《新生》第1卷第36期；后收入《陶行知全集》（四川教育出版社2005年版）第3卷，第593—594页。2021年《生活即教育》选编本目录收录此文。
 
 ---
 
