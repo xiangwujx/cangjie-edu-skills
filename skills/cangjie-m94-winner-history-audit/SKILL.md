@@ -67,7 +67,8 @@ related_skills: [cangjie-m94-hundred-year-checkup, cangjie-m94-discourse-positio
 
 - 与 `cangjie-m94-hundred-year-checkup` 的区别：百年体检借用历史地图判断当下文本，胜者史学审计质疑这张地图本身的作者立场；先审地图，再用体检。
 - 与 `cangjie-m94-discourse-positioning` 的区别：话语定位描述议题在传统地图上的位置，胜者史学审计追问这张地图是谁画的、漏了谁。
-- 与 `cangjie-m94-conversation-facilitation` 的区别：会话主持让多元声音入场，胜者史学审计是识破"谁的声音被正史压掉"的批判工具。\n- 与M165课程史谱系的区别：本Skill审查一部学科史/正史如何通过分期、取舍和叙事建立合法性；M165追踪某项课程常识或分类何时进入制度文件、由谁推动并成为正统。前者审叙事政治，后者追制度化证据链。
+- 与 `cangjie-m94-conversation-facilitation` 的区别：会话主持让多元声音入场，胜者史学审计是识破"谁的声音被正史压掉"的批判工具。
+- 与M165课程史谱系的区别：本Skill审查一部学科史/正史如何通过分期、取舍和叙事建立合法性；M165追踪某项课程常识或分类何时进入制度文件、由谁推动并成为正统。前者审叙事政治，后者追制度化证据链。
 
 ---
 
@@ -120,7 +121,8 @@ related_skills: [cangjie-m94-hundred-year-checkup, cangjie-m94-discourse-positio
 - audited-by: `cangjie-m94-hundred-year-checkup`（为其历史地图提供史学解毒）
 - contrasts-with: `cangjie-m94-discourse-positioning`（一追问地图作者，一使用地图分类）
 - composes-with: `cangjie-m94-relevance-crisis-test`（共同拆解正史的合法化叙事）
-- composes-with: `cangjie-m94-conversation-facilitation`（让被压掉的声音重新入场）\n- contrasts-with: `cangjie-m165-curriculum-genealogy`（史学叙事合法性审查 vs 课程常识的制度化谱系追踪）
+- composes-with: `cangjie-m94-conversation-facilitation`（让被压掉的声音重新入场）
+- contrasts-with: `cangjie-m165-curriculum-genealogy`（史学叙事合法性审查 vs 课程常识的制度化谱系追踪）
 
 ## 审计信息
 
