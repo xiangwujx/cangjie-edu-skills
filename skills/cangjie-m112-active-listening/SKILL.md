@@ -3,7 +3,8 @@ name: cangjie-m112-active-listening
 description: |
   当对方正被问题困住、来向你倾诉，你想先接住情绪、让他自己找到答案，而不是急着给建议或评判时使用。语言信号：「他一直说个不停我该怎么回」「我是不是该给点建议」「怎么让他自己想明白」。适用于孩子/伴侣/同事有困扰时的倾听、情绪接住、帮人自己解题；不适用于你自身困扰需要表达的场景，也不是无真诚的技巧表演。英文触发：active listening / reflective listening / listen to understand / hear them out / decode and feedback.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 四.2核心概念精释◆积极倾听；一.2立论二；三 第三环立耳；六 第三步积极倾听；四.1倾听单元
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 积极倾听相关论述；解析文件中的“一.2/三/六”等编号为内部锚点，不是原著章节编号。
 tags: [active-listening, empathy, reflection, decoding, feedback]
 related_skills: [cangjie-m112-behavior-window, cangjie-m112-roadblock-scan, cangjie-m112-shifting-gears, cangjie-m73-listening-first-protocol, cangjie-m79-engrossment-listening, cangjie-m159-nine-step-listening-loop]
 ---
