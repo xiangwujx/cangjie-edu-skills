@@ -3,7 +3,8 @@ name: cangjie-m67-cultural-calibration
 description: |
   当你要把一套测评/课程/任务从一个文化或群体搬到另一个文化或群体，担心"翻了句子却没翻对概念"、或者发现发展速度不同就误以为普遍规律被推翻时使用。语言信号：「跨文化还准吗」「翻译过来能用吗」「为什么这个群体慢一些」「是不是文化决定的」。适用于跨文化研究、量表本地化、多元群体评估、课程本土化；不适用于只在同一同质群体内使用，也不把速度差异当成序列失效。英文触发：cross-cultural calibration / measurement invariance / cultural variation / localization / sequence universality.
 source_book: 《构建心智》(Making Minds) 亨利·M.威尔曼
-source_chapter: 4.3五步可复用流程第4步；2.2核心立论第5/7条；3.1文化稳健模型；6.2核心概念谱系（文化稳健性）；7.5纠偏三（解析文件内部锚点，非原著正式章节）
+source_edition: Henry M. Wellman, *Making Minds: How Theory of Mind Develops*, Oxford University Press, 2014, ISBN 978-0-19-933491-9 (print), 978-0-19-020747-2 (online), DOI 10.1093/acprof:oso/9780199334919.001.0001. Source coverage limit: official book record, complete table of contents and selected chapter abstracts were checked; continuous 2014 book text was not read.
+source_chapter: 候选原著主题：第7章 “Alternatives and Extensions”及第12章 “Searching, Learning, and Listening: Exploration, Pedagogy, and Testimony”（仅据官方目录，正文未读）。原字段中的4.3、2.2、3.1、6.2、7.5均为解析文件内部锚点。
 tags: [cross-cultural, calibration, localization, measurement-invariance, universality]
 related_skills: [cangjie-m67-five-task-scale, cangjie-m67-language-scaffold, cangjie-m67-concept-vs-performance]
 ---
