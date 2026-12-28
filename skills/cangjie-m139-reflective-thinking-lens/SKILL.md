@@ -3,7 +3,7 @@ name: cangjie-m139-reflective-thinking-lens
 description: |
   当你想判断一段"思考"究竟是真思考还是念头流动、想象联想或随口断言，或要为"会思考"设定一个可检验的教育/评价目标时使用。语言信号：「这算不算思考」「怎么判断他真的在想」「胡思乱想和反省思维有什么区别」「思维能教吗」。适用于课程目标设定、思维品质评价、评审与自我审计；不适用于只需执行既定流程或纯记背任务。英文触发：reflective thinking / four meanings of thought / thinking vs. wandering / educative aim.
 source_book: 《我们怎样思维》 约翰·杜威
-source_edition: John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`.
+source_edition: "John Dewey, *How We Think*, D. C. Heath & Co., 1910, original English first edition. Full English transcription available via Project Gutenberg eBook #37423 and Wikisource; 1933 revised edition is excluded for this Skill. See `new-library/sources/m139-final-acceptance-2026-12-28.md`."
 source_chapter: 第一章「什么是思维」；第二节总纲与学术坐标；第四节核心概念表；第五节真问题一
 tags: [reflective-thinking, four-meanings, thinking-lens, education-aim, judgment]
 related_skills: [cangjie-m139-perplexity-first, cangjie-m139-suspended-judgment, cangjie-m139-attitude-skill-unity]
