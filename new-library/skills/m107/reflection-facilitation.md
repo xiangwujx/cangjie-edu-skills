@@ -10,7 +10,7 @@ internal_review: passed
 acceptance_scope: internal_coherence_only
 claim_status: author_chapter_topic_plus_operational_extension
 tags: [reflection, metacognition, teaching, conceptual-development]
-related_skills: [cangjie-m107-reflective-abstraction-analysis, cangjie-m107-conceptual-construction-teaching-design]
+related_skills: [cangjie-m107-reflective-abstraction-analysis, cangjie-m107-conceptual-construction-teaching-design, cangjie-m106-reflection-practice]
 ---
 
 # 反思促进：帮助学生把行动转化为可思考的经验
