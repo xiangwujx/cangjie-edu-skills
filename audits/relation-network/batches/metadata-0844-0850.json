@@ -1,0 +1,99 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 844,
+    "end": 850,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m177-pedagogical-tact",
+      "related_skills": [
+        "cangjie-m177-anecdote-writing",
+        "cangjie-m177-tact-seven-questions",
+        "cangjie-m177-kairos-timing",
+        "cangjie-m177-child-world-restraint",
+        "cangjie-m66-transformative-intellectual",
+        "cangjie-m72-classroom-event-research",
+        "cangjie-m72-craft-body-practice",
+        "cangjie-m127-study-the-child",
+        "cangjie-m108-teaching-learning-growth",
+        "cangjie-m137-educative-teaching",
+        "cangjie-m155-community-of-practice"
+      ],
+      "blob_sha": "40d2ab47afcb1622cdee6149813ff35f2478e80c"
+    },
+    {
+      "id": "cangjie-m177-tact-seven-questions",
+      "related_skills": [
+        "cangjie-m177-anecdote-writing",
+        "cangjie-m177-pedagogical-tact",
+        "cangjie-m177-trust-audit",
+        "cangjie-m177-kairos-timing",
+        "cangjie-m72-collegial-fact-culture",
+        "cangjie-m73-non-evaluative-observation",
+        "cangjie-m137-educative-teaching"
+      ],
+      "blob_sha": "e1786000e5afeb26129642786158fa7e8e07f803"
+    },
+    {
+      "id": "cangjie-m177-trust-audit",
+      "related_skills": [
+        "cangjie-m177-pedagogical-tact",
+        "cangjie-m177-tact-seven-questions",
+        "cangjie-m177-child-world-restraint",
+        "cangjie-m177-dialogue-circle"
+      ],
+      "blob_sha": "bfac1ed7de43ddf14fc4f0a875712432bd5b0d1d"
+    },
+    {
+      "id": "cangjie-m178-aha-incubation",
+      "related_skills": [
+        "cangjie-m178-s1-s2-restructuring",
+        "cangjie-m178-three-principles",
+        "cangjie-m178-teach-structure-not-recipe",
+        "cangjie-m178-restructuring-tutoring"
+      ],
+      "blob_sha": "fafca618de98764c6ed9497b9720fa44b29be174"
+    },
+    {
+      "id": "cangjie-m178-recentering",
+      "related_skills": [
+        "cangjie-m178-s1-s2-restructuring",
+        "cangjie-m178-restructuring-tutoring",
+        "cangjie-m178-reproductive-vs-productive",
+        "cangjie-m178-teach-structure-not-recipe"
+      ],
+      "blob_sha": "97a8919462111718ec687a8f3b68b8031fa91757"
+    },
+    {
+      "id": "cangjie-m178-reproductive-vs-productive",
+      "related_skills": [
+        "cangjie-m178-s1-s2-restructuring",
+        "cangjie-m178-teach-structure-not-recipe",
+        "cangjie-m178-recentering",
+        "cangjie-m178-restructuring-tutoring"
+      ],
+      "blob_sha": "07acfb1ff15d91a95a9b25dcfbb70b25f7a11709"
+    },
+    {
+      "id": "cangjie-m178-restructuring-tutoring",
+      "related_skills": [
+        "cangjie-m178-recentering",
+        "cangjie-m178-teach-structure-not-recipe",
+        "cangjie-m178-reproductive-vs-productive",
+        "cangjie-m178-aha-incubation"
+      ],
+      "blob_sha": "d2ab90b0ae3c42bd39f854c8d92d58adb0ae5a0c"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
