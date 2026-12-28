@@ -6,7 +6,7 @@ source_book: 《静悄悄的革命》 佐藤学（李季湄译）
 source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
 source_chapter: 四.2概念四「学习共同体」及案例「课例研究的不评价协议」；六.STEP6公开化扩展；9.2模型五；附录工具四「不评价协议」；二.案例分析「课例研究走向世界」（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [lesson-study, peer-observation, non-evaluative, open-practice, organization]
-related_skills: [cangjie-m73-relationship-rebuild-sevensteps, cangjie-m73-listening-journal-audit, cangjie-m73-subjectivity-myth-audit, cangjie-m73-listening-first-protocol]
+related_skills: [cangjie-m73-relationship-rebuild-sevensteps, cangjie-m73-listening-journal-audit, cangjie-m73-subjectivity-myth-audit, cangjie-m73-listening-first-protocol, cangjie-m121-documentation-trace, cangjie-m127-study-the-child, cangjie-m168-continuous-observation-diary, cangjie-m177-anecdote-writing]
 ---
 
 # 不评价观课协议：把最私密的现场变成公共财富
