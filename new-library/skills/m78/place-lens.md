@@ -1,6 +1,7 @@
 ---
 name: noddings-place-belonging-lens
 source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
+source_chapters: "Chapters 7 and 12 (TOC-level anchors; chapter text not read)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: bibliographic_and_partial_toc
