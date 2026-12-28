@@ -3,7 +3,8 @@ name: cangjie-m109-forgetting-rediagnosis
 description: |
   当学生或自己"学了又忘、背了还是混"，你想判断遗忘的真正机制再决定复习处方时使用。语言信号：「学了又忘」「背了还是记不住」「复习怎么安排」「为什么会混淆」。适用于复习计划设计、错题归因、个人知识库整理；不适用于程序性技能遗忘或痕迹衰退主导的简单记忆任务。英文触发：forgetting / obliterative subsumption / memory decay / interference / consolidation.
 source_book: 《教育心理学：认知观点》 戴维·保罗·奥苏贝尔
-source_chapter: 2.2「遗忘的同化理论」；3.1案例2「遗忘曲线的再解释」；4.2「模糊性同化（Obliterative Subsumption）与保持」；7.2核心短句4
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、STEP编号、模型、论点、案例和应用层级按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: 2.2「遗忘的同化理论」；3.1案例2「遗忘曲线的再解释」；4.2「模糊性同化（Obliterative Subsumption）与保持」；7.2核心短句4（其中1.2/2.2/2.3/2.4/4.2/4.3/6/6.1/6.2/7.2/9.3/9.4及STEP编号等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [forgetting, subsumption, retention, discriminability, review-strategy]
 related_skills: [cangjie-m109-anchor-diagnosis, cangjie-m109-differentiation-integration, cangjie-m109-advance-organizer, cangjie-m109-five-step-lesson-loop]
 ---
