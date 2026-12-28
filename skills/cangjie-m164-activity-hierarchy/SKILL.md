@@ -2,7 +2,8 @@
 name: cangjie-m164-activity-hierarchy
 description: |
   当你面对课程、学习计划或"该学什么"的争论，想按生活的真实价值给知识排优先级、而非按传统或时髦排列时使用。语言信号：「什么知识最有价值」「这门课到底该不该学」「课程怎么排优先级」「学这个有什么用」。适用于课程设计、学习规划、通识教育辩论、培训大纲取舍；不适用于已由法规/职业标准强制规定的课程。英文触发：what knowledge is of most worth / activity hierarchy / curriculum priorities / life-preparation.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第一篇《什么知识最有价值？》；第2节 总纲（五种活动）；第3节 F1尺度框架；第8节 模型1活动等级表
 tags: [curriculum, priorities, utility, life-activities, value-ranking]
 related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 # 活动等级表：用生活价值给知识排座次
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「如何生活？——这是我们的总问题。」【原文·通行征引】知识的价值须按五种生活活动排列：直接自我保全→谋生（间接自我保全）→养育子女→公民关系→闲暇。
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：古典课程的偶像批判（第一篇）
 - **问题**：古典语言文法何以长期占据课程中心？
@@ -94,13 +99,13 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 - 纯兴趣性、非工具性的学习（斯宾塞把闲暇留给艺术文学，不必强行排序）。
 - 只需执行既定教学，不涉及课程设计。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把古典课程当"心智训练"的偶像迷信。
 - 把知识当自为目的（纽曼式自由教育的反对派会持续抗辩）。
 - 只排序不审查——忽略等级表的价值预设。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 等级表预设"谋生优先"，是维多利亚男性家长制的价值编码。
 - 阿普尔"谁的知识最有价值"、阿诺德"sweetness and light"构成对它的永久反对派。
@@ -120,6 +125,8 @@ related_skills: [cangjie-m164-science-priority, cangjie-m164-curriculum-politics
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一篇《什么知识最有价值？》、第2节五种活动、第3节F1、第6节金句、第8节模型1多处佐证）／V2 ✓（可外推到培训大纲、终身学习规划、课程争论分析等书中未明说场景）／V3 ✓（"知识价值由生活活动裁决""等级表是价值预设非中立"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
