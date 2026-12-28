@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_theme_boundary_only
 claim_status: edited_volume_themes_plus_analyst_operationalization
 tags: [reggio-emilia, environment, learning-space]
-related_skills: [cangjie-m121-hundred-languages-expression, cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-emergent-project-inquiry]
+related_skills: [cangjie-m121-hundred-languages-expression, cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-emergent-project-inquiry, how-people-learn-four-perspective-learning-environment-design]
 ---
 
 # 环境作为第三位教师：让空间、材料和关系支持探究
