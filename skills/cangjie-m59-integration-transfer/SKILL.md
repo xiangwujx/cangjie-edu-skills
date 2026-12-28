@@ -6,7 +6,7 @@ source_book: 《首要教学原理》 M. 戴维·梅里尔
 source_edition: M. David Merrill, *First Principles of Instruction: Identifying and Designing Effective, Efficient, and Engaging Instruction*, first edition, Pfeiffer / John Wiley & Sons, 2012, ISBN 978-0-470-90040-6. Target-book text coverage is partial: Chapter 1 public excerpt is complete; Chapter 2 is represented only by discontinuous fragments at printed pp.39 and 50; continuous text for Chapters 2–22 is unavailable. Other-year Merrill publications are supplementary cross-checks, not evidence of coverage of the 2012 book.
 source_chapter: 原著理论主题锚点：首要教学原理中的“整合”（integration）。本字段所列“原理部分”、第二至第四节及表号均为解析文件内部锚点，不是2012年原著正式章节编号。
 tags: [integration, transfer, performance-assessment, reflection, authentic-task]
-related_skills: [cangjie-m59-problem-centered, cangjie-m59-five-question-audit, cangjie-m59-activation-interface, cangjie-m59-guided-fading]
+related_skills: [cangjie-m59-problem-centered, cangjie-m59-five-question-audit, cangjie-m59-activation-interface, cangjie-m59-guided-fading, cangjie-m95-transfer-audit, cangjie-m136-transfer-bridging]
 ---
 
 # 整合：让所学在别处用一次
