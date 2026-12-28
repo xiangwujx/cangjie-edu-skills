@@ -1,0 +1,100 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 431,
+    "end": 437,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m118-three-time-curriculum",
+      "related_skills": [
+        "cangjie-m118-culture-toolkit-lens",
+        "cangjie-m118-possibility-audit",
+        "cangjie-m118-narrative-lens",
+        "cangjie-m118-culture-nine-step-loop"
+      ],
+      "blob_sha": "fa9baaeff2dcdbc339153d8754a36d77af6ee72d"
+    },
+    {
+      "id": "cangjie-m119-backward-design",
+      "related_skills": [
+        "cangjie-m119-six-facets-audit",
+        "cangjie-m119-grasps-task-designer",
+        "cangjie-m119-whereto-planning",
+        "cangjie-m119-big-idea-filter",
+        "cangjie-m58-structure-teaching-loop",
+        "cangjie-m59-problem-centered",
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m116-alignment-chain",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m150-performance-objective",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "ebca1e25a01bd54d82ca2f18b123e52d16b921c7"
+    },
+    {
+      "id": "cangjie-m119-big-idea-filter",
+      "related_skills": [
+        "cangjie-m119-backward-design",
+        "cangjie-m119-essential-questions",
+        "cangjie-m119-six-facets-audit",
+        "cangjie-m119-misconception-as-path"
+      ],
+      "blob_sha": "7a0090d8e772666a265f8aa3b5de6cdc0c6bfa04"
+    },
+    {
+      "id": "cangjie-m119-essential-questions",
+      "related_skills": [
+        "cangjie-m119-big-idea-filter",
+        "cangjie-m119-backward-design",
+        "cangjie-m119-six-facets-audit",
+        "cangjie-m119-misconception-as-path"
+      ],
+      "blob_sha": "c3dc53a4fedcf97781b4cdf279ff9081ae494e73"
+    },
+    {
+      "id": "cangjie-m119-misconception-as-path",
+      "related_skills": [
+        "cangjie-m119-backward-design",
+        "cangjie-m119-six-facets-audit",
+        "cangjie-m119-essential-questions",
+        "cangjie-m119-grasps-task-designer"
+      ],
+      "blob_sha": "466c3b2a90b6de37f542a5c69482734018b33b66"
+    },
+    {
+      "id": "cangjie-m119-six-facets-audit",
+      "related_skills": [
+        "cangjie-m119-backward-design",
+        "cangjie-m119-grasps-task-designer",
+        "cangjie-m119-misconception-as-path",
+        "cangjie-m119-big-idea-filter"
+      ],
+      "blob_sha": "631a489bcb7fce481a7c929aa5e5e033537bd8cc"
+    },
+    {
+      "id": "cangjie-m119-whereto-planning",
+      "related_skills": [
+        "cangjie-m119-backward-design",
+        "cangjie-m119-grasps-task-designer",
+        "cangjie-m119-six-facets-audit",
+        "cangjie-m119-misconception-as-path"
+      ],
+      "blob_sha": "66197e736cba8c994e4bf698eddd78d6cca8a6a6"
+    }
+  ],
+  "audit_flags": [
+    "M119 backward-design is a hub with 11 references; examine whether the cross-book links to M58/M59/M113/M116/M117/M150/M163 are differentiated by instructional function.",
+    "M119 internal cluster is densely reciprocal; test for repeated triggers across big-idea, essential-question, misconception and six-facets tools."
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
