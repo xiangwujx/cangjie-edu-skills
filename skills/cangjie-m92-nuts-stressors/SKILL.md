@@ -3,7 +3,8 @@ name: cangjie-m92-nuts-stressors
 description: |
   当考试、转学、公开表现等具体事件让孩子紧张，你想快速拆出"压力到底来自哪里、该改哪一环"时使用。语言信号：「一考试就慌」「换了环境就不行」「临场发挥差」「到底在怕什么」。适用于拆解具体压力事件、考试焦虑干预、演讲/面试紧张、变革期沟通；不适用于慢性结构性压力（需制度调整）。英文触发：N.U.T.S. stressors / novelty / unpredictability / threat to ego / sense of control.
 source_book: 《自驱型成长》 威廉·斯蒂克斯鲁德、奈德·约翰逊
-source_chapter: 第12章（N.U.T.S. 压力源）；2.3「模型五：N.U.T.S. 压力源识别模型」；2.4「五步流程·第一步识别压力源」；2.6「复述检验」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，2.2/2.3/2.4/2.6等为解析文件内部结构，尚未与原著目录逐项核对。
+source_chapter: 第12章（N.U.T.S. 压力源）；2.3「模型五：N.U.T.S. 压力源识别模型」；2.4「五步流程·第一步识别压力源」；2.6「复述检验」（其中2.2/2.3/2.4/2.6等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [nuts, stressor-identification, novelty, predictability, control]
 related_skills: [cangjie-m92-stress-control-lens, cangjie-m92-consultant-parent, cangjie-m92-non-anxious-presence, cangjie-m92-decision-boundary]
 ---
