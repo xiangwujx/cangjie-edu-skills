@@ -1,9 +1,11 @@
 ---
 name: pinar-currere-four-stage-inquiry
 source_book: William F. Pinar, Autobiography, Politics, and Sexuality (1994)
+source_chapters: "Pinar 1975 essay 'The Method of Currere' (included in 1994 collection, pp.19–27)"
 source_original_text: The Method of "Currere" (1975), AERA paper, ERIC ED104766
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: full_original_essay
 ---
 
@@ -49,3 +51,8 @@ Pinar以自身正式学习、学术兴趣、职业经历和私人生活为材料
 
 ## 验收
 1975年ERIC ED104766原始论文全文支持四阶段及具体操作；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 保留regressive、progressive、analytical、synthetical四阶段的原始含义和次序。
+- [ ] 回溯阶段先观察记录，不急于解释；综合阶段需连接过去、未来和当下。
+- [ ] 不把currere当作临床治疗，也不把四阶段硬化为不可调整的机械程序。
