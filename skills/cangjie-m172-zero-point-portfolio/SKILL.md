@@ -1,7 +1,7 @@
 ---
 name: cangjie-m172-zero-point-portfolio
 description: |
-  当你想评估一个学习者的成长却只有一次性测评，或想给孩子/学生建立长期艺术成长记录时使用。语言信号：「一次考试能说明什么」「怎么记录长期成长」「别用一次作品给孩子定性」。适用于家校共育、艺术成长档案、教育研究、长期能力追踪；不适用于需要即时选拔的一次性考核。英文触发：longitudinal observation / portfolio / longitudinal record / process over one-shot assessment / project zero documentation.
+  当你需要保存创作过程、草稿、修改、反思和最终作品，以观察学习者的长期发展时使用。语言信号：「如何记录创作过程」「只保存最终作品够不够」「如何建立processfolio」。适用于艺术课程、作品发展记录和教育研究；不等同于标准化测验或即时选拔工具。英文触发：processfolio / Arts PROPEL / portfolio of work in progress / formative assessment.
 source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；补充实践来源：*Multiple Intelligences: The Theory in Practice: A Reader* (1993)与Project Zero Arts PROPEL；中文译本：《艺术·心理·创造力》（齐东海译，2008）。
 source_edition: *Art, Mind, and Brain: A Cognitive Approach to Creativity*, Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: 《艺术·心理·创造力》, 齐东海译, 中国人民大学出版社, 2008, 351 pp., ISBN 9787300096049. Supplementary education source: Howard Gardner et al., *Multiple Intelligences: The Theory in Practice: A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222; Project Zero Arts PROPEL documentation.
 source_chapter: 1982原著Part II与Part III仅提供艺术发展和教育媒介背景；processfolio的直接来源是Project Zero的Arts PROPEL项目及1993年*Multiple Intelligences: The Theory in Practice*相关教育实践。
