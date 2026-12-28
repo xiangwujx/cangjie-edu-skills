@@ -16,7 +16,7 @@ source_coverage：bibliographic_and_partial_text。
 
 ## 三、Skill验收结果
 
-**5/5项核心Skill通过内部逻辑与职责交叉验收。**
+**6项Skill完成内部逻辑与职责复核：5项accepted，1项provisional_source_limited。**
 
 | 序号 | Skill文件 | 核心功能 | 状态 |
 |---:|---|---|---|
@@ -24,9 +24,9 @@ source_coverage：bibliographic_and_partial_text。
 | 2 | moral-orientation-analysis.md | 分析规范秩序、效用后果、正义/公平、理想自我四种取向 | accepted |
 | 3 | judgment-action-process-analysis.md | 分析道德判断、责任判断、决策与执行条件的关系 | accepted |
 | 4 | cross-cultural-stage-validation.md | 设计/审查跨文化纵向阶段验证 | accepted |
-| 5 | moral-stage-sequence-validity.md | 审查阶段结构、纵向顺序和构念效度 | accepted |
+| 5 | moral-stage-sequence-validity.md | 审查阶段结构、纵向顺序和构念效度 | accepted |\n| 6 | developmental-transition-reconstruction.md | 分析个体纵向资料中的阶段波动、表面倒退与转变 | provisional_source_limited |
 
-五项均采用R/I/A1/A2/E/B结构，补齐输入、适用条件、执行步骤、产出、停止条件和职责交接。执行步骤为本库操作化，不冒充作者原始流程。
+六项均采用R/I/A1/A2/E/B结构，补齐输入、适用条件、执行步骤、产出、停止条件和职责交接。第6项仅依据卷集前言的章节概述，未取得第6章连续正文，故保持provisional_source_limited，不计入原著内容级accepted。执行步骤为本库操作化，不冒充作者原始流程。
 
 ## 四、旧七项处理
 
@@ -56,7 +56,7 @@ source_coverage：bibliographic_and_partial_text。
 
 ## 最终结论
 
-m86按内部逻辑自洽标准完成，5项Skill accepted。旧七项中，三项被重建/拆分，四项降为全库共享工具。原著连续全文未读取，来源限制明确保留。
+m86按内部逻辑自洽标准完成六项Skill的职责与结构复核，其中5项accepted，1项provisional_source_limited。旧七项中，三项被重建/拆分，四项降为全库共享工具。原著连续全文未读取，来源限制明确保留。
 
 验收范围：internal_coherence_only。
 source_coverage：bibliographic_and_partial_text。
