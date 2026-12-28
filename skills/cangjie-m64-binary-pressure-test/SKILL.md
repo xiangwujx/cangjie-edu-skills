@@ -113,7 +113,7 @@ related_skills: [cangjie-m64-axiom-audit, cangjie-m64-case-representativeness, c
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m64-axiom-audit`（查骨架 vs 查起点）
+- composes-with: `cangjie-m64-axiom-audit`（查骨架 vs 查起点）
 - composes-with: `cangjie-m64-case-representativeness`（二分常靠个案支撑）
 - part-of: `cangjie-m64-polemic-triage`（体检表第二栏）
 - contrasts-with: `cangjie-m64-freedom-bisection`（两选项对立 vs 单权利切两半）
