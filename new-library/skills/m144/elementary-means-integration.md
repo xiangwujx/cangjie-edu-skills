@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letter IX and related discussions reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-elementary-means-integration
 description: Integrate number, form, and language as foundational means for making objects and relations intelligible.
 source_chapters:
   - "Letters VII–X, especially the explicit triad Zahl, Form und Sprache"
-
+---
 # 数、形、言三种基础教学手段
 ## R — Role
 用数量、形式和语言三个基础方面组织儿童对事物的初步认识。
