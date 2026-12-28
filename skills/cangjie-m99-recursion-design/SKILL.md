@@ -3,8 +3,8 @@ name: cangjie-m99-recursion-design
 description: |
   当你的课程/学习是"线性一遍过"、学完就忘、复习只是机械重复，想让重复中生成新解时使用。语言信号：「学完就忘」「复习只是重复」「怎么设计螺旋式返回」「每次回来看出新的东西」。适用于复习课设计、长周期课程、螺旋式 curriculum、反思性写作；不适用于一次性告知型微内容或只需单次操作的流程。英文触发：recursion / spiral return / reflective repetition / revisit to generate new meaning / non-linear curriculum.
 source_book: 《后现代课程观》 小威廉姆·E·多尔
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节分类、F编号、模型、表格、步骤、论点和案例均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 4R章「F5 回归性：螺旋返回而非线性前进」；第4节核心概念「回归性」行；第5节第三步「回归性设计」；第6节金句⑥；第8节认知迁移「回归性设计」（解析文件内部锚点，非原著正式章节）
+source_edition: William E. Doll Jr., *A Post-Modern Perspective on Curriculum*, Teachers College Press, New York, 1993 first edition, 215 pages, ISBN 0-8077-3225-7 (hardcover) / 0-8077-3226-5 (paperback). Source coverage limit: official bibliographic record, seven-chapter contents and secondary reviews/excerpts were checked; no continuous 1993 book text was read. The four Rs are a set of curriculum criteria/principles, not a four-step instructional procedure. Later Doll works (2002 and 2012) are separate texts and cannot be silently substituted.
+source_chapter:原著正式章节锚点：Chapter 7 “Constructing a Curriculum Matrix”，recursion是四R之一，强调反复回返、重新组织和意义深化，不等同简单重复或线性循环。旧解析文件F4/F5、五步/六步流程均为内部锚点，不是Doll原著步骤。
 tags: [recursion, spiral, reflection, review, revisit, curriculum-design]
 related_skills: [cangjie-m99-four-r-audit, cangjie-m99-track-to-conversation, cangjie-m99-relation-weaving, cangjie-m99-rigor-anchor]
 ---
