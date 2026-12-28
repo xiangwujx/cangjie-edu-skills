@@ -3,8 +3,8 @@ name: cangjie-m82-zpd-calibration
 description: |
   当你想把"跳一跳够得着""分组合作"这类模糊说法，变成一个可测、可撤、可复现的教学区间时使用。语言信号：「这题对他太难还是刚好」「分组就行了吧」「合作完怎么还是不会」。适用于难度设定、合作学习设计、帮扶撤援、培训梯度安排；不适用于只追求一次性答案或没有后续独立复测的场合。英文触发：zone of proximal development / ZPD measurement / assisted performance / fading help.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
-source_chapter: 第6章「学习与发展」；第三节「模型三：最近发展区/迁移一」；第四节三「弱点二：概念的测量缺口」；第五节「教-1」；第六节 J5/J7、误用表；第六节金句「今天在合作中能做到的，明天就能独立做到」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target edition: L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes*, Harvard University Press, 1978, 159 pages, edited by Michael Cole, Vera John-Steiner, Sylvia Scribner and Ellen Souberman, ISBN 0-674-57629-2. This is an English edited anthology, not a book compiled by Vygotsky himself. Its chapters combine different source texts (1930 unpublished manuscript, c.1931 manuscript/1960–1983 Russian collection, 1933 lecture/1966 article, 1935 posthumous collection) and editorial insertions. Source coverage limit: the 1978 Editors' Preface, relevant 1931/1935 Russian source texts and 1933 lecture's 1966 Russian publication were consulted; the 1930 source text for Chapters 1–4 remains textually disputed and is not treated as an authenticated original Russian manuscript.
+source_chapter: 第6章「学习与发展」；第三节「模型三：最近发展区/迁移一」；第四节三「弱点二：概念的测量缺口」；第五节「教-1」；第六节 J5/J7、误用表；第六节金句「今天在合作中能做到的，明天就能独立做到」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）；所列章号为1978年编辑集本目录章号，不等同单一俄文原著章节；第1—4章1930年源稿作者归属及原始文本存在争议，须按章节来源追踪表区分作者文本与编辑插入。解析文件内部节次/模型编号仍为内部锚点。
 tags: [zpd, calibration, assessment, assisted-performance, measurement]
 related_skills: [cangjie-m82-internalization-two-stage, cangjie-m82-mediation-boundary-guard, cangjie-m82-unit-double-stimulation, cangjie-m82-mediation-triangle]
 ---
