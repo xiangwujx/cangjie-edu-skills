@@ -3,7 +3,8 @@ name: cangjie-m64-invented-tradition
 description: |
   当有人用"自古如此""我们的传统向来这样"来论证某制度天然正当，你想查它究竟有多"古"、是否被近代改造时使用。语言信号：「自古以来就是这么做的」「这是我们的传统」「老祖宗传下来的」。适用于国族叙事、行业惯例、家族传统、组织文化的溯源审查；不适用于确需尊重的活态传统实践本身。英文触发：invented tradition / tradition of invention / customary legitimacy / historical narrative audit.
 source_book: 《教育与宗教的冲突》 井上哲次郎
-source_chapter: 第二节论点D「以'神道史'证明日本国家本有宗教性」；第四节模型五「传统的发明识别」；第三节核心概念·国体；第六节二「缺陷：以今铸古」
+source_edition: 井上哲次郎『教育ト宗教ノ衝突』／『教育と宗教の衝突』，1893年4月增补第二版，敬業社等，183页。国立国会图书馆书目ID 000000459960，数字资料DOI 10.11501/814826。来源范围限制：当前确认NDL书目、版本和数字化记录，未读取183页连续日文正文；不得将中文解析文件内容写成原著已核验结论。
+source_chapter: 中文解析文件内部锚点：第二节论点D、第三节核心概念、第四节模型五、第六节二。1893年日文原著正文未读取；传统形成审查是分析者工具，不归为井上原著方法。
 tags: [invented-tradition, historical-narrative, legitimacy, genealogy, tradition-audit]
 related_skills: [cangjie-m64-axiom-audit, cangjie-m64-institutional-echo, cangjie-m64-case-representativeness, cangjie-m64-polemic-triage]
 ---
