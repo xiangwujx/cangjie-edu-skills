@@ -3,7 +3,8 @@ name: cangjie-m78-place-lens
 description: |
   当你想理解"家不只是房子""无家可归不只是缺房"、或设计让人有归属感的空间/社区/教室时使用。语言信号：「家只是房子吗」「无家可归」「有没有归属感」「地方和空间的区别」「留一个角落」。适用于社区营造、教室与办公空间设计、无家可归议题、照护环境、乡愁与地方感分析；不适用于纯房地产或工程选址的技术问题。英文触发：place vs space / sense of place / homelessness / place attachment / somewhere to return.
 source_book: 《始于家庭：关怀与社会政策》 内尔·诺丁斯
-source_chapter: 第二编第7章「处所·家·物品」；第三编第12章「家与无家可归」；表6-1「处所」；表6-2判断J8；第六节金句「家首先不是一所房子」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著编/章号与章节名按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第二编第7章「处所·家·物品」；第三编第12章「家与无家可归」；表6-1「处所」；表6-2判断J8；第六节金句「家首先不是一所房子」（其中“2.1/2.2/第三节/第四节/表格/模型/附录”等为解析文件内部锚点；明确列出的原著编章号与章节名另行保留）
 tags: [place, homelessness, belonging, space-design, attachment]
 related_skills: [cangjie-m78-inversion-method, cangjie-m78-relational-self, cangjie-m78-home-conditions-audit, cangjie-m78-caring-relation]
 ---
