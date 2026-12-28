@@ -3,6 +3,7 @@ name: cangjie-m124-five-step-purpose-design
 description: |
   当你要为教育、课程或个人成长"立宗旨"并完整设计落地路径，或想从零搭建一个包含目的、分层、美育、审计、守护的方案时使用。语言信号：「先定培养什么人」「教育宗旨怎么定」「从宗旨到课程怎么落地」「方案总流程」。适用于教育宗旨设计、课程体系搭建、个人成长规划；不适用于单点问题解决或纯执行任务。英文触发：education aim design / five-step purpose design / curriculum from aims / 五步教育宗旨闭环。
 source_book: 《论教育之宗旨》 王国维
+source_edition: "Wang Guowei, 《论教育之宗旨》, originally published in *教育世界* issue 56, 1903. Original Chinese text is available in full via Tsinghua University archival/reprint pages; the stable bibliographic anchor is 1903, issue 56 (secondary pages differ on publication month). See `new-library/sources/m124-wang-guowei-education-purpose-source-audit-2026-12-27.md`."
 source_chapter: 第5节问题与操作化·五步可复用流程；第3节递进式闭环；第11节终极一句话总括
 tags: [process, education-aim, curriculum-design, five-step]
 related_skills: [cangjie-m124-complete-person-audit, cangjie-m124-know-feel-will-diagnosis, cangjie-m124-aesthetic-dual-role-guard]
