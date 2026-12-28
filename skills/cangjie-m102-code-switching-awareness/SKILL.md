@@ -6,7 +6,7 @@ source_book: 《教育、符号与控制》 巴兹尔·伯恩斯坦
 source_edition: Basil Bernstein, *Pedagogy, Symbolic Control and Identity: Theory, Research, Critique*, Rowman & Littlefield, 2000 revised edition, *Class, Codes and Control*, Vol. 5, ISBN 0-8476-9575-1 (hardcover), 0-8476-9576-X / 9780847695768 (paperback). First edition 1996. The 2000 revision contains an introduction and 11 chapters; Chapters 4, 9 and 11 are additions/revisions, while other chapters revise earlier papers and volumes. Source coverage: publisher-authorized preview includes bibliographic pages, contents, revised-edition introduction and the original-edition introduction “Democracy and Pedagogic Rights” in continuous text; continuous full text of 2000 Chapters 1–11 was not obtained. Distinct source works include Bernstein (1975), *Class, Codes and Control* Vol. III (1977), “Code, Modalities and the Process of Cultural Reproduction” (1981), Vol. IV (1990), and “Vertical and Horizontal Discourse” (1999); these are not interchangeable with the 2000 book.
 source_chapter:归属纠正：Bernstein的code概念不等于日常语言学的code-switching。直接理论来源包括1981年“Code, Modalities and the Process of Cultural Reproduction: A Model”；2000修订版Chapter 1提供修订性回顾，但正文未取得。code指默会调节原则，选择/整合意义、实现形式和情境；须区分recognition rules与realization rules。旧Skill名称误导，须更名为code-positioning-analysis。
 tags: [code, restricted-elaborated, difference-not-deficit, positioning, code-switching]
-related_skills: [cangjie-m102-classification-audit, cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-device-three-rules]
+related_skills: [cangjie-m102-classification-audit, cangjie-m102-framing-audit, cangjie-m102-explicit-implicit-spectrum, cangjie-m102-device-three-rules, cangjie-m102-pedagogic-rights]
 ---
 
 # 语码自觉：把"缺陷"改写成"差异"，看见语言背后的阶级定位
