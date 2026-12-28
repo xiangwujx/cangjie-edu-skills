@@ -3,7 +3,8 @@ name: cangjie-m58-four-principles-audit
 description: |
   当你设计完一堂课/一次培训，想快速诊断它是否失衡、缺了哪一环时使用。语言信号：「这个设计有没有问题」「教学设计的检查清单」「为什么学生不感兴趣/记不住」。适用于教学复盘、教案审查、培训评估；不适用于创意发散阶段，也不把四原则当成僵化配方。英文触发：instruction audit / teaching principles checklist / why students disengage / design review.
 source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
-source_chapter: 2.2教学四原则；三.第八环四原则落地；四.2教学四原则精释；七.1论点；九.1
+source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
+source_chapter: 原著主题锚点：Introduction及全书相关教学论述。原字段中的2.2、三.第八环、四.2、七.1、九.1均为解析文件内部锚点，不是原著章节编号。
 tags: [audit, checklist, motivation, instruction, diagnosis]
 related_skills: [cangjie-m58-structure-teaching-loop, cangjie-m58-guided-discovery, cangjie-m58-intuition-guard]
 ---
