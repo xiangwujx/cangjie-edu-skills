@@ -6,6 +6,7 @@ acceptance_scope: internal_coherence_only
 source_coverage: partial_2014_preface_only
 candidate_chapters: [5]
 reviewed_on: 2026-12-27
+related_skills: [how-people-learn-prior-knowledge-elicitation, giordan-conception-system-diagnosis, sawyer3-concept-change-loop]
 ---
 # R — Role
 
