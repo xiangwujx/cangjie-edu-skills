@@ -3,7 +3,8 @@ name: cangjie-m75-multi-channel-supply
 description: |
   当你要安排学习或培养路径，却发现只有"上课/培训"一条通道，想配置正式、非正式、工作现场、闲暇学习等多条路径时使用。语言信号：「只有上课这一条路」「还有别的学法吗」「校企怎么衔接」「学习生态」。适用于个人学习设计、组织培训体系改造、企业与学校衔接、课程项目设计；不适用于需要深度刻意练习、不宜碎片化的技能训练。英文触发：multiple learning pathways / learning ecosystem / informal learning / workplace learning / blended provision.
 source_book: 《终身教育引论》 保尔·朗格朗
-source_chapter: 第二部分之二「内容和方法」（第96页）；第二部分之四「着眼于企业管理的学校教育与终身教育」（第119页）；第三节 F6方法框架、F8对话落地框架；第八节「跨场景思维模型五条」③多通道供给
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter中的中文篇章名和页码按现有解析材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第二部分之二「内容和方法」（第96页）；第二部分之四「着眼于企业管理的学校教育与终身教育」（第119页）；第三节 F6方法框架、F8对话落地框架；第八节「跨场景思维模型五条」③多通道供给（其中“第三节/第四节/第五节/第八节/F编号/流程编号”等为解析文件内部锚点；明确列出的原著篇章名与页码另行保留）
 tags: [pathways, learning-ecosystem, informal-learning, workplace, provision]
 related_skills: [cangjie-m75-learn-to-learn, cangjie-m75-integration-principle, cangjie-m75-challenge-inventory]
 ---
