@@ -67,13 +67,13 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 
 - 「讲了还是不懂 / 记住了但不会用」
 - 「怎么让他真正明白 / 直接告诉没用」
-- 「给他点冲突 / 反例 / 认知冲突」
-- 英文：cognitive conflict / counter-example / misconception repair / disequilibrium
+- 「用一个反例检验原有解释」
+- 英文：counter-example design / prediction discrepancy / misconception testing
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m160-equilibration-engine` 的区别：平衡化引擎诊断"系统靠什么动力升级"，冲突设计是"主动动手制造那个动力"——一个看，一个做。
-- 与 `cangjie-m160-schema-governance` 的区别：图式治理管同化/顺应的日常改造，冲突设计是顺应卡住时的强介入手段——一个是常规机制，一个是催化剂。
+- 与 `cangjie-m160-equilibration-engine` 的区别：平衡化引擎是Piaget后续理论补充；本Skill是反例教学迁移，不能说成后续机制的直接操作化。
+- 与 `cangjie-m160-schema-governance` 的区别：scheme治理分析行动的可重复性、推广与协调；冲突设计用反例检验某个解释的适用范围。
 
 ---
 
