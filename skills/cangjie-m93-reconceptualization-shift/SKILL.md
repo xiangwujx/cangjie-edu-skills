@@ -3,7 +3,8 @@ name: cangjie-m93-reconceptualization-shift
 description: |
   当你发现一个议题被"怎么做、怎么开发、怎么交付"的技术话语垄断，想知道它背后是谁的理解、谁的经验时使用。语言信号：「这课该怎么上」「怎么设计/开发出来」「是不是只盯流程」「谁的经验被代表」。适用于教研转型、课程设计、论文选题升级、改革文本分析；不适用于需要立刻产出可执行方案的交付场合，也不把本 skill 当成否定技术开发的理由。英文触发：reconceptualization / from development to understanding / curriculum as text / whose knowledge.
 source_book: 《自传、政治与性别：1972—1992课程理论论文集》 威廉·F·派纳
-source_chapter: 《什么是概念重建？》（1978）；《课程理论化中的抽象和具体》（1979）；第二节论10与表2-2；第三节M4；第六节J10；第七节
+source_edition: 当前解析底本的具体版次、出版项及篇目编排未完整记录；source_chapter中明确列出的论文题名与发表年份按现有材料保留，其余节次、模型、表格和论点编号属于解析文件内部锚点。
+source_chapter: 《什么是概念重建？》（1978）；《课程理论化中的抽象和具体》（1979）；第二节论10与表2-2；第三节M4；第六节J10；第七节（其中第二/三/四/五/六/七/九/十节、模型、表格和论点编号为解析文件内部锚点；明确列出的论文题名与发表年份另行保留）
 tags: [reconceptualization, curriculum-theory, Understanding, critique, paradigm-shift]
 related_skills: [cangjie-m93-self-political-lens, cangjie-m93-transfer-boundary-audit, cangjie-m93-steelman-then-refute]
 ---
