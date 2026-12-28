@@ -3,8 +3,8 @@ name: cangjie-m180-mistaken-goals-translator
 description: |
   当你需要依据德雷克斯原著中的“四种错误目标”理解儿童反复出现的问题行为，并把成人在互动中的即时感受作为形成假设的线索时使用。重点是解释儿童行为目的，不负责诊断父母长期的焦虑、未完成愿望或投射；若问题是“我究竟在怕什么/把什么期待投给孩子”，使用 M181 对应自我审计Skill。本Skill提供理论框架和假设形成，不直接给出完整的正面管教干预方案；若需要把诊断转成具体回应步骤，使用 M129。英文触发：Dreikurs mistaken goals / four goals hypothesis / interpret recurring child behavior.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第4章“四个错误目标”，并参照第3章“鼓励”。四目标是解释行为的假设框架，不是基于单一行为的诊断标签。
+source_edition: First edition: New York, 1964, x + 335 pp.; catalogue records vary between Duell, Sloan and Pearce and Hawthorn Books/Hawthorn-Dutton. Later English reissues include E.P. Dutton (1987) and Plume/Penguin (first Plume printing 1990, 335 pp.). The chapter numbering in the 1990 Plume contents (e.g., Ch.18 “Action! Not Words,” Ch.31 “Listen,” Ch.38 “Talk with Them, Not to Them”) differs from early-edition discussion outlines (which list “Action, Not Words” as Ch.20). Current chapter anchors follow the 1990 Plume contents unless stated otherwise. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, 440 pp., ISBN 9787513940535. The direct English base of the Chinese editions is not independently confirmed.
+source_chapter: 1990 Plume版第4章“The Child's Mistaken Goals”（p.57起），并参照第3章“Encouragement”。四目标是解释行为的假设框架，不是基于单一行为的诊断标签。
 tags: [diagnosis, mistaken-goals, behavior, motivation, adler]
 related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m181-attribution-shift, cangjie-m181-fear-inventory-audit, cangjie-m181-projection-detector]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m181-attribution-sh
 
 > 「Dreikurs将不当行为与寻求关注、争夺权力、报复和自暴自弃等错误目标联系起来。」【转述】“每个烦人行为都是加密求助信”是解析者比喻，不是已核实原著逐字引文。
 
-— 据解析文本「4.2 错误目标四分类」与「六. 第一步气馁诊断」【原文】，锚点：4.2错误目标四分类（第4章）、六.第一步、五.Q7、7.1论点三
+— 据解析文本「4.2 错误目标四分类」与「六. 第一步气馁诊断」【转述·概括；未逐字核验】，锚点：4.2错误目标四分类（第4章）、六.第一步、五.Q7、7.1论点三
 
 ---
 
