@@ -3,8 +3,8 @@ name: cangjie-m100-hundred-year-analogy
 description: |
   当你看到一个"某技术将彻底革命教育"的宣言、产品发布或政策热口号，想用历史记忆给它降温、判断它是不是又一次炒作时使用。语言信号：「这个技术要革命教育」「这次不一样吧」「历史上是不是发生过」「又是新瓶装旧酒」。适用于评估教育科技宣言、写评论开场、投资/采购初筛、识别炒作话术；不适用于评估技术本身的技术性能细节。英文触发：hundred-year analogy / hype history / this time is different / broadcast television teaching machine / educational technology promises.
 source_book: 《教育与技术：关键议题与争论》 尼尔·塞尔温
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、表格和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第1节案例「百年对照：广播/电视/教学机器」；第2节核心立论其二「百年承诺史」；第4节F2百年承诺史；第7节纠偏二；第8节认知迁移「百年对照」（解析文件内部锚点，非原著正式章节）
+source_edition: Neil Selwyn, *Education and Technology: Key Issues and Debates*, third edition, Bloomsbury Academic, London/New York, 2022, 232 pages, ISBN 978-1-350-14554-2 (hardback), 978-1-350-14555-9 (paperback), 978-1-350-14553-5 (ePDF), 978-1-350-14556-6 (eBook). First edition 2011; the 2022 third edition adds AI, automation and sustainability material. Source coverage: Bloomsbury-authorized preview includes copyright page, contents, third-edition preface, “How to Use This Book” and part of Chapter 1 only; Chapters 2–8 continuous text were not read. Supplementary author sources: Selwyn (2004) “Reconsidering Political and Popular Understandings of the Digital Divide,” *New Media & Society*, 6(3), pp.341–362, DOI 10.1177/1461444804042519; Selwyn (2009) “The Digital Native—Myth and Reality,” *Aslib Proceedings*, 61(4), pp.364–379, DOI 10.1108/00012530910973776. These are independent papers, not chapters of the 2022 book.
+source_chapter:候选原著章节：2022年第三版Chapter 3 “A Short History of Education and Technology”（仅核目录和前言，连续正文未读）。旧Skill“广播—电视—教学机器—MOOC百年承诺史”未由本章正文验证；历史对照可作为分析者方法，不归为Selwyn固定模型。旧解析文件第1/2/4/5/7/8节均为内部锚点。
 tags: [hype-history, analogy, promises, calibration, skepticism, edtech]
 related_skills: [cangjie-m100-hype-cycle-positioning, cangjie-m100-institutional-assumption-audit, cangjie-m100-three-question-audit, cangjie-m100-four-layer-definition]
 ---
