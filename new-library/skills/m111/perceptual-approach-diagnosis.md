@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: selected_chapter_themes_only
 claim_status: original_claims_as_reported_plus_analyst_operationalization
 tags: [bessis, mathematica, mathematics-learning, intuition, perception]
-related_skills: [cangjie-m111-perceptual-approach-diagnosis, cangjie-m111-mental-image-construction, cangjie-m111-intuition-logic-system3-bridge]
+related_skills: [cangjie-m111-perceptual-approach-diagnosis, cangjie-m111-mental-image-construction, cangjie-m111-intuition-logic-system3-bridge, bruner-foundational-logical-operations-pre-curriculum, bruner-early-probabilistic-reasoning, cangjie-m127-life-problem-mathematics-inquiry]
 ---
 
 # 数学学习双路径诊断：区分复述知识与形成心理图像
