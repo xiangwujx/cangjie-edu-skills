@@ -137,4 +137,7 @@ related_skills: [cangjie-m162-situation-audit, cangjie-m162-transfer-cooling, ca
 - **书目核对来源**：Cambridge University Press原著书目与章节页面；Google Books书目与目录；CiNii Books日文译本馆藏记录。
 - **审计日期**：2026-12-28
 - **蒸馏时间**：2026-12-18
+
+- **第三章研究设计核验**：Adult Math Project先观察超市购物，再据此构造实验任务，并收集同一批参与者在不同情境中的算术活动数据（Cambridge University Press章节摘要：https://doi.org/10.1017/CBO9780511609268.004）。因此，研究设计兼有参与者连续性与任务情境差异；等价性审查应保留这两点。
+
 - **本轮元数据与引文复核（2026-12-28）**：依据Cambridge University Press官方目录，统一核对章节页码并补入可核验的章节DOI；外部理论与研究文献按正式出版信息补全，明确区分Lave 1988年原著与后续理论、研究。
