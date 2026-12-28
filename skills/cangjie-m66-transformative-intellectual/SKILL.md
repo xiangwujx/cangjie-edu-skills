@@ -6,7 +6,7 @@ source_book: 《教师作为知识分子：迈向批判教育学》 亨利·A.�
 source_edition: *Teachers as Intellectuals: Toward a Critical Pedagogy of Learning*, 1st ed., Praeger, 1988, ISBN 9780897891561（可核验书目锚点；当前解析底本的具体版次未记录）
 source_chapter: 第三节·模型二转化性知识分子；第三节·迁移四教师培训；第二节·立论其四；第一节·本书定位；表6-1概念表（解析文件内部锚点，非原著正式章节）
 tags: [identity, teacher, reflective-practice, public-intellectual, professional-development]
-related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate, cangjie-m68-transformative-intellectual]
+related_skills: [cangjie-m66-two-languages, cangjie-m66-language-audit, cangjie-m66-critical-possibility-gate, cangjie-m68-transformative-intellectual, cangjie-m72-five-direction-learning, cangjie-m72-classroom-event-research, cangjie-m72-collegial-fact-culture, cangjie-m177-pedagogical-tact]
 ---
 
 # 转化性知识分子：从"技术员"到有公共判断的人
