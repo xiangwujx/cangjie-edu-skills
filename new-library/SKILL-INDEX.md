@@ -100,7 +100,7 @@
 | 序号 | Skill ID | 名称 | 候选章节/来源状态 |
 |---:|---|---|---|
 | 1 | sawyer-preconception-diagnosis | 前概念诊断与概念转变准备 | 候选第5章；正文未读 |
-| 2 | sawyer-scaffolding-gradient | 动态支架配置与渐退 | 候选第3章；正文未读 |
+| 2 | sawyer-scaffolding-gradient | 动态支架配置与渐退（2014版来源记录，已由M61替代） | superseded；通用支架任务调用 sawyer3-scaffolding-fading；候选第3章，正文未读 |
 | 3 | sawyer-deep-learning-target | 深度学习目标与评价对齐 | 候选第1、12、33、36章；正文未读；已纠正旧版第13章误标 |
 | 4 | sawyer-design-based-iteration | 设计研究式迭代 | 候选第8章；正文未读 |
 | 5 | sawyer-context-first-design | 情境化学习环境设计 | 候选第14–19章；跨主题综合假设，正文未读 |
