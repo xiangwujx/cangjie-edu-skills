@@ -4,7 +4,7 @@ description: |
   当你要设计培训、课程或考核，想确认"这个能力到底在哪个真实场景里用"、避免用试卷格式冒充真实能力时使用。语言信号：「考过就等于会用了吧」「培训完怎么还是不会干」「考核怎么设计」「学的东西用不上」。适用于企业培训、课程设计、证书考核、技能评估的重构；不适用于纯理论推导或在格式本身就是目标的抽象训练场合。英文触发：situation audit / authentic context / training transfer / real-world task / performance assessment.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第3章“Life after School”（pp.49–75）中的Adult Math Project；第5章“Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123）；第6章“Out of Trees of Knowledge into Fields for Activity”（pp.124–144）与第7章“Through the Supermarket”（pp.145–169）。
+source_chapter: 第3章“Life after School”（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）中的Adult Math Project；第5章“Inside the Supermarket (Outdoors) and from the Veranda”（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）；第6章“Out of Trees of Knowledge into Fields for Activity”（pp.124–144；https://doi.org/10.1017/CBO9780511609268.007）与第7章“Through the Supermarket”（pp.145–169；https://doi.org/10.1017/CBO9780511609268.008）。
 tags: [situation-audit, authentic-context, training-design, assessment, ethnography]
 related_skills: [cangjie-m162-transfer-cooling, cangjie-m162-equivalence-check, cangjie-m162-distributed-cognition, cangjie-m162-problem-deconstruction]
 ---
