@@ -3,6 +3,7 @@ name: cangjie-m141-growth-audit
 description: |
   当你发现"过程做得很对、参与者也更忙更活跃，但方向可疑"——例如培训越做越封闭、项目越热闹越狭隘——或想给"成长/生长"这类说法补上内容与权力两把尺时使用。语言信号：「过程都对但方向不对」「越学越封闭」「谁说了算算不算成长」「怎么判断是不是真的进步」。适用于课程目标审查、培训效果复评、项目方向审计、评价制度设计；不适用于纯流程合规检查或只需判断"有没有产出"的场合。英文触发：growth audit / content standard / power standard / means and goals / good growth vs bad growth.
 source_book: 《经验与教育》 约翰·杜威
+source_edition: "John Dewey, *Experience and Education*, Macmillan / Kappa Delta Pi, 1938, 116 pp. Complete eight-chapter digital text copy was obtained and reviewed; it is a later digitized reproduction, not a page-for-page image scan of the 1938 first printing. See `new-library/sources/m141-final-acceptance-2026-12-28.md`."
 source_chapter: 第八章「经验作为手段与目的」；第七节"理性批判"补两把尺、表5-3"坏生长"反例、表7-2成败评估
 tags: [growth, audit, content-standard, power-standard, critical-review]
 related_skills: [cangjie-m141-two-standard-filter, cangjie-m141-either-or-diagnosis, cangjie-m141-experience-knowledge-loop, cangjie-m141-freedom-ladder]
