@@ -5,7 +5,7 @@ description: |
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Full-text witness used in this audit: W. W. Norton, The Norton Library, first published 1971, 84 pp., SBN 393 00596 8, copyright ©1970 Columbia University Press; this is a reprint, not the 1970 Columbia first printing. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
 source_chapter: 无直接“认知冲突设计”章节或原著程序。可参考第二至第四讲关于操作、结构、速度/时间判断和儿童发展差异的案例；将预测差异转成教学反例是Skill迁移，不是Piaget原著方法。
-tags: [cognitive-conflict, disequilibrium, conservation, misconception, teaching]
+tags: [counter-example, prediction-discrepancy, misconception-testing, teaching-transfer, later-theory]
 related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governance, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy, cangjie-m160-operation-structure-audit]
 ---
 
@@ -86,7 +86,7 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
    - 判停条件：冲突只靠权威断言时，换成可观察证据。
 3. **制造可见冲突**：让旧图式预测失败，使失效可见。
    - 完成标准：对方亲眼看到旧解释解释不了的现象。
-4. **协调与重建**：比较旧新解释各自能说明什么，促成顺应。
+4. **协调与修正**：比较旧新解释各自能说明什么，提出更充分的解释；不预设必须发生同化/顺应或更高平衡。
    - 完成标准：对方用自己的话重建出更一致的解释。
 5. **剂量与迁移复核**：检查冲突强度是否超载，并换新情境验证。
    - 完成标准：新解释在新情境中仍成立，且对方未因冲突退缩。
@@ -119,9 +119,9 @@ related_skills: [cangjie-m160-equilibration-engine, cangjie-m160-schema-governan
 
 ## 相关 skills
 
-- composes-with: `cangjie-m160-equilibration-engine`（冲突是引擎的动手版本）
+- composes-with: `cangjie-m160-equilibration-engine`（后续理论补充，可用于另行解释结构调整；非1970年讲座原理）
 - composes-with: `cangjie-m160-five-step-genesis-loop`（五步闭环第三步）
-- composes-with: `cangjie-m160-schema-governance`（冲突促成顺应改造）
+- composes-with: `cangjie-m160-schema-governance`（用反例检验行动图式的适用范围）
 - composes-with: `cangjie-m160-knowledge-dichotomy`（结构知识尤其需要冲突）
 
 ## 审计信息
