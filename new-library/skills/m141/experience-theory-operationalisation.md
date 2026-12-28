@@ -1,15 +1,17 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; full 8-chapter text accessible in a digitized reproduction."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "Dewey requires a coherent philosophy of experience but does not supply a universal lesson-plan template."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-experience-theory-operationalisation
 description: Translate a philosophy of experience into decisions about subject matter, teaching, discipline, materials, and school organisation.
 source_chapters:
   - "Chapter 2, The Need of a Theory of Experience"
-
+---
 # 经验理论的操作化
 ## R — Role
 检验“以经验为基础”的教育主张是否形成了可指导实际工作的理论和行动计划。
