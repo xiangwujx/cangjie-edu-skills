@@ -6,7 +6,7 @@ source_book: 《去学校化社会》 伊万·伊利奇
 source_edition: Ivan Illich, *Deschooling Society*, Harper & Row, New York, 1971 first edition, ISBN 0-06-012139-4 / 9780060121396, xx, 116 pages, World Perspectives Vol. 44. Primary text: complete English text copy containing the Introduction and seven chapters was read; the PDF is third-party hosted, and its identity as a page-for-page Harper & Row first-edition scan was not independently authenticated. The text's title, introduction, chapter structure and bibliographic record are consistent with the 1971 edition.
 source_chapter: 第六章「学习网络」；第三节「M3四网络模型」；表6-1「学习网络／同伴匹配／技能交换」；表6-2 判断J8（其中表格、模型、步骤和判断编号为解析文件内部锚点，非原著正式章节）
 tags: [learning-networks, four-resources, peer-matching, skill-exchange, design]
-related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check]
+related_skills: [cangjie-m69-hidden-curriculum-decode, cangjie-m69-radical-monopoly-test, cangjie-m69-epimethean-limit-check, cangjie-m75-multi-channel-supply, cangjie-m75-integration-principle, cangjie-m140-embryonic-society-design]
 ---
 
 # 四类学习网络设计：不要生产学习，只要连接资源
