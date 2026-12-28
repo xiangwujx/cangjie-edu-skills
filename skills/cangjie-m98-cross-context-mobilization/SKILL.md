@@ -3,8 +3,8 @@ name: cangjie-m98-cross-context-mobilization
 description: |
   当学生"考试会做、换个情境就不会"、你想检验知识是否真的学会、或要设计"在不同场景反复调用"的学习时使用。语言信号：「一换题就不会」「会做不会用」「迁移能力」「怎么检验真学会了」。适用于教学设计、迁移能力培养、自我学习检验、培训效果评估；不适用于只需在单一场景执行的机械任务。英文触发：mobilization / transfer of learning / cross-context / over-contextualization / far transfer。
 source_book: 《学习的本质》 安德烈·焦尔当
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列章节序号、模型、步骤、论点、层级和迁移路径均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 3.2「调用与迁移」；六·步骤六「设计跨情境调用」；4.2「概念五：调用/迁移」；7.1 论点五（解析文件内部锚点，非原著正式章节）
+source_edition: André Giordan, *Apprendre!*, Belin, Paris, 1998 first French edition, Débats series, 254 pages, ISBN 2-7011-2456-5 / 9782701124568. The 2016 Belin second edition (342 pages, ISBN 978-2-7011-9711-1) is a later revision and is not conflated with the 1998 edition. The 2015 Chinese translation *学习的本质* (translated by 杭零, East China Normal University Press) predates the 2016 French edition and is auxiliary only. Source coverage limit: 1998 French bibliographic record and contents checked; continuous 1998 book text was not obtained. Separately, Giordan's author-hosted French paper *Le modèle allostérique et les théories contemporaines* was read in relevant sections; it is an independent theoretical text, not the 1998 book itself. The allosteric model predates 1998 (research begun 1987; further publications 1989/1992).
+source_chapter:候选原著章节：1998年书Chapter 10 “Modélisation, mémoire, mobilisation”；直接理论依据为Giordan独立论文第3.2–3.4节。mobilisation指在其他情境中调用新知识并检验操作性/边界，不是无条件泛化。旧解析文件3.2/4.2/六/7.1均为内部锚点。
 tags: [mobilization, transfer, cross-context, decontextualization, mastery-test]
 related_skills: [cangjie-m98-meaning-forging, cangjie-m98-prior-conception-diagnosis, cangjie-m98-cognitive-conflict-design, cangjie-m98-questioning-culture]
 ---
