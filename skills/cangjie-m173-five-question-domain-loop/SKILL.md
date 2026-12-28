@@ -114,7 +114,7 @@ related_skills: [cangjie-m173-three-domains-audit, cangjie-m173-domain-transfer-
 
 ## 相关 skills
 
-- part-of 关系网络：调度 `cangjie-m173-three-domains-audit`、`cangjie-m173-domain-transfer-test`、`cangjie-m173-stage-mapping-audit`
+- routes-to: `cangjie-m173-three-domains-audit`、`cangjie-m173-domain-transfer-test`、`cangjie-m173-stage-mapping-audit`（五问流程按具体问题调用相应诊断工具）
 - composes-with: `cangjie-m173-cross-cultural-symbol-audit`（第五问的执行）
 - audited-by: 各单项 skill 为其提供分步方法
 
