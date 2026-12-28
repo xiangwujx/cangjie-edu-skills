@@ -6,6 +6,7 @@ acceptance_scope: internal_coherence_only
 source_coverage: partial_2022_frontmatter_only
 candidate_chapters: [3, 4]
 reviewed_on: 2026-12-27
+related_skills: [sawyer-scaffolding-gradient, cangjie-m104-instructional-guidance-allocation-audit, cangjie-m138-guidance-fading, cangjie-m125-teacher-presentation-withdrawal, cangjie-m144-self-activity-and-independent-mastery]
 ---
 # R — Role
 
