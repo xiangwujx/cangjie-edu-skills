@@ -3,7 +3,7 @@ name: cangjie-m65-scarcity-disenchantment
 description: |
   当你发现"越藏越想、越禁越抢"，想用丰饶与自由替代稀缺管控来给欲望去魅时使用。语言信号：「越藏越想」「一放开就疯抢」「禁果特别甜」「怎么戒掉执念」。适用于零食/屏幕/信息管理、成瘾与节食反弹自查、组织信息封锁评估；不适用于资源真实匮乏需配给的硬约束场景。英文触发：forbidden fruit effect / scarcity breeds obsession / abundance disenchantment / reactance.
 source_book: 《主权儿童》 亚伦·斯图普尔
-source_chapter: 增补一·案例1冰淇淋月、案例2棒棒糖罐、案例4奥利奥与晚餐；七.核心观点；九.启示五禁果透镜；增补三·启示5
+source_chapter: 增补一·案例1冰淇淋月、案例2棒棒糖罐、案例4奥利奥与晚餐；七.核心观点；九.启示五禁果透镜；增补三·启示5（解析文件内部锚点，非原著正式章节）
 tags: [scarcity, forbidden-fruit, desire, disenchantment, diagnostic]
 related_skills: [cangjie-m65-rule-reflexivity-audit, cangjie-m65-voluntary-indicator, cangjie-m65-third-space-blast]
 ---
