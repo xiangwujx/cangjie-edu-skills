@@ -3,8 +3,8 @@ name: cangjie-m94-winner-history-audit
 description: |
   当你读到的"学科史/正史"总把当下主流写成历史的成熟终点，你想追问谁在书写、谁的贡献被简化或抹去时使用。语言信号：「这是胜利者写的历史吧」「被淘汰的那派后来怎样了」「这个分期是不是自我合法化」「正史之外还有什么」。适用于思想史阅读、学科史研究、正史文本批判、识别立场化的叙事；不适用于需要快速掌握主流框架入门的初学者。英文触发：winner's history / historiography critique / canon formation / legitimation narrative / counter-history.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第3节「论证结构审计」（胜者史学）；第5节真问题三（百年史是进步叙事吗）；第7节「具名对手」克利巴德条与「前提审计」；第2节（胜者史学问题）（解析文件内部锚点，非原著正式章节）
+source_edition: William F. Pinar, William M. Reynolds, Patrick Slattery and Peter M. Taubman, *Understanding Curriculum: An Introduction to the Study of Historical and Contemporary Curriculum Discourses*, Peter Lang, New York, 1995 first edition, 1,143 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 17, ISBN 0-8204-2601-6 / 9780820426013. All four authors are jointly credited for the 15 chapters; do not assign a chapter claim to Pinar alone without internal attribution evidence. Source coverage limit: official bibliographic record, full 15-chapter contents, German National Library detailed contents and ERIC ED410788 abstract were checked; no continuous chapter text was read.
+source_chapter:全库共享史学叙事审查工具，不对应M94四位作者提出的作者方法。Chapters 2–4构成历史话语章节；“胜者史学”是外部批判性阅读角度，克利巴德等人的批评需追溯各自原始文献。旧解析文件第2/3/5/7/8节均为内部锚点。
 tags: [historiography, winner-history, legitimation, canon-critique, counter-narrative]
 related_skills: [cangjie-m94-hundred-year-checkup, cangjie-m94-discourse-positioning, cangjie-m94-relevance-crisis-test, cangjie-m94-conversation-facilitation]
 ---
