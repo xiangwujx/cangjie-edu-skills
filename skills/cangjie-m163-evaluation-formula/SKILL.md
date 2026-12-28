@@ -9,7 +9,7 @@ tags: [evaluation, measurement, value-judgment, description, assessment]
 related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cangjie-m163-behavioral-objective]
 ---
 
-# 评价公式：把"描述事实"与"判断价值"分开走
+# 评价中的两项工作：证据描述与价值判断
 
 ## R — 原著依据与解析转述（Reading）
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 机制是"目标—证据—判断"三段链：先陈述目标，再经测量或非测量取得证据，最后以价值判断收束并回馈教学。这一技术可迁移到任何"用数据做决定"的场景——绩效、评审、政策评估——凡是数据要转化为决策处，都该追问：判断在哪？谁的标准？
 
-关键边界：公式强在划界、弱在落地——判断标准如何确立、谁来确立、多元价值如何裁决，本书操作层面着墨最少。这是目标达成模式的结构性缺口，也是后来CIPP、第四代评价破门而入的地方。
+关键边界：这一框架有助于划清证据描述与价值判断，但不能单独解决标准如何确立、谁参与确立、多元价值如何裁决等问题。当前蒸馏文本对这些操作环节着墨不足；在未取得第五版完整正文前，不将这一不足归因于作者或全书。
 
 ---
 
@@ -70,7 +70,7 @@ related_skills: [cangjie-m163-assessment-loop, cangjie-m163-dual-reference, cang
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m163-assessment-loop` 的区别：本 skill 是区分证据描述与价值判断的理论透镜，闭环 skill 是把它落实为五步操作流程。
+- 与 `cangjie-m163-assessment-loop` 的区别：本Skill聚焦证据描述与价值判断的区分，闭环Skill将其纳入完整评价流程。
 - 与 `cangjie-m163-dual-reference` 的区别：本 skill 管"要不要判断"，双轨参照管"用哪种参照系解释分数"，先后衔接。
 
 ---
