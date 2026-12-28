@@ -6,7 +6,7 @@ source_book: 《人是如何学习的：大脑、心理、经验及学校》 安
 source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
 source_chapter:原著正式章节锚点：Chapter 6 “The Design of Learning Environments”（p.131）。四种视角是learner-centered、knowledge-centered、assessment-centered、community-centered；委员会强调相互协调，不要求机械等权或每课逐项打分。旧解析文件4.2、六.第六步和7.1均为内部锚点。
 tags: [learning-environment, four-centered, curriculum-design, formative-assessment, audit]
-related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowledge]
+related_skills: [cangjie-m95-evidence-teaching-loop, cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-conditionalized-knowledge, cangjie-m58-structure-teaching-loop, cangjie-m137-educative-teaching, cangjie-m155-community-of-practice]
 ---
 
 # 四中心审计：诊断一个学习环境是否畸形
