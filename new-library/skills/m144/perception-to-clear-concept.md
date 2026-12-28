@@ -1,13 +1,15 @@
 ---
 source_book: Johann Heinrich Pestalozzi, Wie Gertrud ihre Kinder lehrt (1801)
 source_edition: "1801 German first edition, ETH-Bibliothek facsimile and OCR; Letters I–X reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1801 German first-edition facsimile and full OCR accessible; all 14 letters available, relevant letters reviewed; OCR limitations retained"
 name: cangjie-m144-perception-to-clear-concept
 description: Develop clear concepts by moving from vague perception through determinate observation to explicit relations and judgment.
 source_chapters:
   - "Letters I–X, especially the discussion of Anschauung and concept formation"
-
+---
 # 从模糊直观到清晰概念
 ## R — Role
 把感官接触和模糊经验逐步发展为能够辨认、比较、命名和判断的清晰概念。
