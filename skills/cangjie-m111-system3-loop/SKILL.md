@@ -3,7 +3,8 @@ name: cangjie-m111-system3-loop
 description: |
   当你写作、编程、研究或决策时，卡在"既要想又要想得对"、直觉和逻辑互相打架，或想让模糊猜想被反复校正变清晰时使用。语言信号：「想不出又不敢乱写」「直觉告诉我这样但说不清」「怎么让想法越来越准」。适用于写作、编程、研究、决策、任何深度思考；不适用于高度陌生领域（直觉一开始不可靠）或只需一次性给出答案的场景。英文触发：system 3 / intuition and logic loop / refine by checking / metacognitive correction / spiral refinement.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M2系统3螺旋校正模型；二.1系统3主张；三.2费曼论点F4；六.1底层框架F3；五.3五步流程（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [system3, metacognition, intuition, logic, spiral]
 related_skills: [cangjie-m111-official-secret-lens, cangjie-m111-mental-image-anchor, cangjie-m111-writing-as-thinking]
 ---
