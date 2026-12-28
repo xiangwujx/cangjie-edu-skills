@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-mistaken-goal-decoder
 description: |
-  当孩子（或下属、伴侣）反复出现讲道理无效、越管越糟的行为，你想知道"他到底在求什么"而不是只盯着"他做错了什么"时使用。语言信号：「讲了没用还升级」「故意气我」「他到底想要什么」「是不是在报复我」。适用于儿童不当行为诊断、团队反复违规、关系冲突解码；不适用于神经发育差异或创伤反应的临床判断，也不把四分类当成贴标签的临床诊断。英文触发：mistaken goals / mistaken goal decoder / behavior is a purpose / four mistaken goals.
+  当你明确采用简·尼尔森《正面管教》的应用框架，需要把儿童反复出现的问题行为转化为可检验的四目标假设，并据此选择回应、记录变化和复判时使用。语言信号：「按正面管教怎么回应」「判断目的后下一步怎么做」「如何避免惩罚强化问题行为」。本Skill是M180德雷克斯原著理论框架的后续应用版，重点在诊断到干预的转换；若只需解释四目标理论来源和假设逻辑，使用 M180。英文触发：Positive Discipline mistaken-goal intervention / response mapping / four goals action plan.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 第4章「重新看待不良行为」；1.2核心立论（立论一·目的论）；4.2四种错误目的；三.第三环诊断技术；六.第二步行为解码
 tags: [misplaced-goals, diagnosis, belonging, purpose, adler]
-related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m129-connect-before-correct, cangjie-m129-solution-focus-3r1h]
+related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m129-connect-before-correct, cangjie-m129-solution-focus-3r1h, cangjie-m180-mistaken-goals-translator]
 ---
 
 # 错误目的解码器：透过行为看见他真正索求的东西
@@ -48,26 +48,23 @@ related_skills: [cangjie-m129-kind-and-firm-matrix, cangjie-m129-connect-before-
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 同一个问题讲了很多遍，越管越严重，惩罚后短暂好转又复发。
-2. 想弄清"他为什么偏偏在此时此刻这样做"。
-3. 面对孩子的"我不知道""无所谓"，怀疑背后藏着真实目的。
-4. 团队里某人反复违规，提醒、警告都无效，想知道他在争取什么。
-5. 你发现自己的第一反应（怒、想反击、想放弃）本身就是问题的燃料。
+1. 你正在使用正面管教框架处理儿童反复出现的问题行为，需要从假设走向具体回应。
+2. 你已记录成人感受和第一反应，想选择与四种目的相匹配的替代回应。
+3. 你希望用一周观察记录检验策略，而不是凭一次表现给孩子贴标签。
+4. 想知道如何避免成人的批评、命令或反击无意中强化原有行为。
 
 ### 语言信号（出现这些就应激活）
 
-- 「讲了没用 / 越管越糟 / 故意气我」
-- 「他到底想要什么 / 是不是在求关注」
-- 「我一批评他就升级 / 我放弃了反而更过分」
-- 英文：mistaken goals / what does the behavior mean / purpose of misbehavior
+- 「按正面管教怎么回应 / 判断目的后下一步怎么做」
+- 「如何避免惩罚强化问题行为 / 怎样观察和复判」
+- 「给我一个四目标对应回应方案」
+- 英文：Positive Discipline mistaken-goal intervention / response mapping / four goals action plan
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-kind-and-firm-matrix` 的区别：解码器负责"判定目的"，双坐标负责"校准你回应的姿态"；先解码再校准。
-- 与 `cangjie-m129-connect-before-correct` 的区别：连接优先是纠偏前的元原则，解码器是识别索求的诊断动作，二者是原则与工具的关系。
-- 与 `cangjie-m129-solution-focus-3r1h` 的区别：解码器向后追问行为根源，方案聚焦向前共创下一步；诊断完才进入方案。
-
----
+- 与M180德雷克斯理论版的区别：M180用于理解四目标理论及形成解释假设；本Skill进一步选择回应、观察效果并复判。若用户只问理论来源，优先使用M180。
+- 与 cangjie-m129-kind-and-firm-matrix 的区别：本Skill先处理行为目的与回应选择，双坐标矩阵校准回应时的态度与界限。
+- 与 cangjie-m129-connect-before-correct 的区别：连接优先是关系原则，本Skill是问题行为的诊断—干预流程。
 
 ## E — 可执行步骤 (Execution)
 
