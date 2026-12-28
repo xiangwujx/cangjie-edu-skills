@@ -1,7 +1,7 @@
 ---
 name: cangjie-m175-three-nature-checkup
 description: |
-  当你设计完一堂课/一次讨论，想检查它是否"三维齐全"——既不冷冰冰地挑错，也不空想，也不忽略他人感受时使用。语言信号：「光讲道理没人情味」「只有批评没有建设」「讨论很热闹但不公平」「这算不算完整思考」。适用于课程/讨论设计复盘、研学任务设计、自我思维审计；不适用于只需单一维度（如纯逻辑校验）的场合。英文触发：critical creative caring thinking check / three dimensions of thinking / thinking audit.
+  当你需要复盘一堂课或一次讨论，检查是否适当关注批判性、创造性和关怀性思维时使用。语言信号：「只有批评没有新方案」「讨论有没有考虑受影响的人」「思维教育是否过于单一」。适用于P4C课程和讨论复盘；理论来自Lipman后续著作，三维是检查视角，不要求每项任务等权或全部覆盖。英文触发：critical creative caring thinking / three dimensions of thinking / thinking audit.
 source_book: 跨书扩展Skill，三性思维理论依据为Matthew Lipman, *Thinking in Education*（1991/2003）；课堂探究应用背景关联Lipman、Sharp与Oscanyan合著的*Philosophy in the Classroom*（1980年第二版）。
 source_edition: 1st ed., Universal Diversified Services, 1977, 177 pp., ISBN 0916834042. 2nd ed., Temple University Press, 1980, 231 pp. (catalog pagination; publisher listing 240 pp.), ISBN 9780877221838; revised and expanded. Chinese translation: 《教室里的哲学》, 张爱琳、张爱维译, 山西教育出版社, 1997. Main theory source: Matthew Lipman, *Thinking in Education*, 1st ed. 1991; 2nd ed., Cambridge University Press, 2003.
 source_chapter: 主要来源为Lipman, *Thinking in Education* (1991; 2nd ed. 2003)中关于critical thinking、creative thinking与caring thinking的讨论；*Philosophy in the Classroom* (1980)仅提供P4C课堂背景，不作为三分法直接来源。
