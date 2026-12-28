@@ -3,7 +3,8 @@ name: cangjie-m111-motor-skill-practice
 description: |
   当你把"看懂了"当成"学会了"，或学技能时急于求成、容不得自己处于笨拙期，想改用"做出来"作为掌握标准时使用。语言信号：「我看懂了但做不出来」「怎么还是不熟练」「一上手就笨手笨脚」。适用于学数学、学编程、学乐器/运动等技能、设计练习与反馈；不适用于纯理论理解且无需操作的场合，也不能推出"人人同速"。英文触发：motor skill / knowing how vs knowing that / learning by doing / deliberate practice / awkward phase.
 source_book: 《数学觉醒》 戴维·贝西
-source_chapter: 四.1 M3运动技能习得模型；二.1实践/可塑性主张；三.2费曼论点F6；六.1底层框架F4；六.2第11章球和球拍、第14章一门武术
+source_edition: 当前解析底本的具体版次、出版项及页码体系未记录；source_chapter中的模型、论点、F编号、节次、案例和章内引用按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 四.1 M3运动技能习得模型；二.1实践/可塑性主张；三.2费曼论点F6；六.1底层框架F4；六.2第11章球和球拍、第14章一门武术（解析文件内部锚点，非原著正式章节；明确列出的原著章号/案例线索另行保留）
 tags: [motor-skill, learning-by-doing, practice, plasticity, mastery]
 related_skills: [cangjie-m111-fear-diagnosis, cangjie-m111-system3-loop, cangjie-m111-official-secret-lens]
 ---
