@@ -6,7 +6,7 @@ source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
 source_edition: 《礼记·学记》，古汉语篇章，今本《小戴礼记》四十九篇之一；《礼记》编纂传统归戴圣，但《学记》篇章作者与成篇年代未定，旧题乐正克说不作定论。数字底本：Chinese Text Project《学记》页面说明以《武英殿十三经注疏》本《礼记正义》为底本，并列《阮元校刻十三经注疏》等版本；与中华古籍原文库17段全文对读。James Legge 1885年英译仅作辅助，不替代古汉语原文。原文全文17段已取得并逐段核对；注疏训诂未逐项完成。
 source_chapter:原文锚点：第3段“学然后知不足，教然后知困……故曰教学相长也”。核心机制为知不足/知困、自反/自强；不能直接等同师生权力平等或自动互学。旧解析文件节号和教学闭环均为内部锚点。
 tags: [teaching-learning-growth, learning-by-teaching, reflection, self-improvement, peer-teaching]
-related_skills: [cangjie-m108-five-step-reading-audit, cangjie-m108-shanyu-three-rules, cangjie-m108-yushi-sunmo, cangjie-m108-question-bell-rhythm]
+related_skills: [cangjie-m108-five-step-reading-audit, cangjie-m108-shanyu-three-rules, cangjie-m108-yushi-sunmo, cangjie-m108-question-bell-rhythm, cangjie-m137-educative-teaching, cangjie-m155-community-of-practice, cangjie-m177-pedagogical-tact]
 ---
 
 # 教学相长：教然后知困，知困然后自强
