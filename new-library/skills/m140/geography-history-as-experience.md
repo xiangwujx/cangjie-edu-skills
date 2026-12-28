@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-geography-history-as-experience
 description: Teach geography and history through the relations that connect human activity, place, time, and social consequences.
 source_chapters:
   - "Chapter XVI, The Significance of Geography and History, pp. 243–255"
-
+---
 # 地理与历史的经验联系
 ## R — Role
 将地理和历史知识组织为理解人类活动与环境、过去与现在之间关系的工具。
