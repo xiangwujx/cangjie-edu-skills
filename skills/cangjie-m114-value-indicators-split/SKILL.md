@@ -3,7 +3,8 @@ name: cangjie-m114-value-indicators-split
 description: |
   当你要解释"道理都懂就是不做""态度很好但不落地"这类顽症，或想区分别人说的是真实信念还是随口表态时使用。语言信号：「道理都懂就是不做」「态度好但不行动」「他说的到底算不算数」「value indicators」。适用于诊断言行不一、自我检查、德育/辅导、团队文化诊断；不适用于对方根本无价值可澄清的空白状态，或只需就事论事的场合。英文触发：value indicators / attitude vs value / knowing-doing gap / values clarification.
 source_book: 《价值与教学》 拉斯、哈明、西蒙
-source_chapter: §1.3 问题意识（价值指示物）；§3.1 三段综合；§4.1 模型二·指示物与价值之分；§7.5 概念漏译说明
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列§1—§7、模型、论点、流程、采纳表和概念漏译说明均按解析文件结构保留，尚未与原著目录逐项核对。
+source_chapter: §1.3 问题意识（价值指示物）；§3.1 三段综合；§4.1 模型二·指示物与价值之分；§7.5 概念漏译说明（解析文件内部锚点，非原著正式章节）
 tags: [value-indicators, knowing-doing-gap, diagnosis, concept-distinction, self-check]
 related_skills: [cangjie-m114-seven-criteria-test, cangjie-m114-value-confusion-symptoms, cangjie-m114-concept-surgery]
 ---
