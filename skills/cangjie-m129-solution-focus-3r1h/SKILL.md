@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-solution-focus-3r1h
 description: |
-  当冲突发生后你陷入追究"这错怎么办你"、翻旧账、实施伪装成惩罚的后果，或想让孩子/下属参与制定规则却总变成你的意志包装时使用。语言信号：「都是你害的」「罚他才记住」「必须的后果怎么定」「以后怎么办」。适用于家庭/班级规则制定、冲突后处理、制度设计与商业规则审查；不适用于原则性、安全性问题（成人需保留最终决断权），也不把方案会开成追责会。英文触发：focus on solutions / solution-focused / 3R1H / logical consequences vs punishment.
+  当冲突或反复问题需要从追责转向共同解决，你希望与孩子/成员提出候选方案、面向未来分配行动，并用3R1H检查方案是否相关、尊重、合理、有帮助时使用。重点是方案共创与判断过滤，不负责设计自然结果或逻辑后果的具体类型；若问题是“这个行为应承担什么后果”，使用 M180 自然结果Skill。英文触发：focus on solutions / collaborative problem-solving / 3R1H / future-oriented solution design.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 第6章「关注于解决问题」；4.2关注于解决问题（Focus on Solutions）；4.2自然后果与逻辑后果；9.1 3R1H过滤器；三.第七环能力建构
 tags: [solution-focused, 3r1h, consequences, collaboration, rules-design]
-related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-repair-over-blame, cangjie-m129-democratic-meeting-ritual]
+related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-repair-over-blame, cangjie-m129-democratic-meeting-ritual, cangjie-m180-natural-logical-consequences]
 ---
 
 # 关注于解决问题：把"追究过去"换成"我们现在能做什么"
@@ -48,26 +48,23 @@ related_skills: [cangjie-m129-mistaken-goal-decoder, cangjie-m129-repair-over-bl
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 冲突刚发生，你想翻旧账或"罚他一顿才记住"。
-2. 设计家庭规则、班级制度、团队规章时。
-3. 想让孩子/下属参与制定方案，避免"你定我执行"。
-4. 审查一条规则是否公正——它是不是变相的惩罚。
-5. 反复出现的同一问题，惩罚无效、需要新解法。
+1. 冲突发生后，双方陷入追责、翻旧账或互相指责，需要转向下一步行动。
+2. 你希望孩子/成员参与提出方案，而不是只接受成人宣布的决定。
+3. 你需要用3R1H检查一个共同方案是否公正、可行并有助于解决问题。
+4. 家庭会议或团队会议已经有了议题，需要把讨论转化为可执行方案。
 
 ### 语言信号（出现这些就应激活）
 
-- 「都是你害的 / 罚他才记住 / 必须的后果怎么定」
-- 「以后怎么办 / 下次别再这样 / 我们定个规矩」
-- 「这条规定合理吗 / 是不是变相惩罚」
-- 英文：focus on solutions / logical consequences / what can we do now
+- 「以后我们能做什么 / 怎样一起解决」
+- 「让孩子参与提出方案 / 不是只听成人安排」
+- 「这个方案是否相关、尊重、合理、有帮助」
+- 英文：focus on solutions / collaborative problem-solving / 3R1H / future-oriented solution design
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-mistaken-goal-decoder` 的区别：解码器向后诊断行为目的，本 skill 向前共创解决方案。
-- 与 `cangjie-m129-repair-over-blame` 的区别：4R修复处理关系裂痕（承认—和好—解决），本 skill 处理具体问题的方案共创；修复是关系层，方案是事情层。
-- 与 `cangjie-m129-democratic-meeting-ritual` 的区别：会议是方案共创的制度化场地，本 skill 是共创时用的判断过滤器。
-
----
+- 与M180自然结果Skill不同：本Skill共创面向未来的解决方案；M180设计行为与后果之间的自然或逻辑关系。
+- 与M129修复优先不同：4R修复处理关系裂痕，本Skill处理具体问题的行动方案。
+- 与M129民主会议不同：会议是共创方案的制度化场地，3R1H是方案审查工具。
 
 ## E — 可执行步骤 (Execution)
 
