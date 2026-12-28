@@ -3,7 +3,7 @@ name: cangjie-m181-indulgence-control-diagnosis
 description: |
   当你不确定自己是在爱孩子还是在害孩子，或发现自己要么什么都依着、要么什么都管死，想给自己的教养方式定位时使用。语言信号：「是不是太惯着他了」「我管得太严了吗」「他一哭我就妥协」「我什么都替他安排」。适用于教养方式自查、界限重设、判断监护与控制的边界；不适用于年幼儿童的安全监护判断或需要区分真实需要的场合。英文触发：overindulgence versus overcontrol / set limits / diagnose parenting style / permission versus control.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
+source_edition: First edition: *The Challenge of Parenthood*, Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised edition: Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836; Google Books records Duell, Sloan and Pearce for another 1958 issue. This M181 work is distinct from M180 *Children: The Challenge* (1964, by Dreikurs with Vicki Soltz); similar titles must not be merged. Chinese editions include: 花莹莹译, 生活·读书·新知三联书店/生活书店, 2017, ISBN 9787807681922, 464 pp.; 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428/440 pp. (catalog variants); 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp.; 马玉强译, 中国妇女出版社, 2023, ISBN 9787512722088, 350 pp. The direct English base of the Chinese editions is not independently confirmed.
 source_chapter: Part I “The Situation of the Parents”与Part III “The Efficient Methods”，关于过度保护、纵容、控制和有效教养方式的讨论。溺爱/控制同根诊断是本Skill的综合解释。
 tags: [overindulgence, overcontrol, boundaries, diagnosis, parenting]
 related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-attribution-shift, cangjie-m181-task-separation-home, cangjie-m181-parental-alliance]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m181-fear-inventory-audit, cangjie-m181-attribution-shi
 
 ## R — 原文 (Reading)
 
-> 「溺爱与过度控制是两种相反表象、同一根源的错误方式——它们都源自父母自身的需求（恐惧失控、补偿缺憾、维系面子），而非孩子的需要。」【原文】
+> 「溺爱与过度控制是两种相反表象、同一根源的错误方式——它们都源自父母自身的需求（恐惧失控、补偿缺憾、维系面子），而非孩子的需要。」【转述·概括；未逐字核验】
 
-— 据解析文本「1.2 核心立论·立论二」与「2.2 理论革新」【原文】，锚点：4.2溺爱/过度控制精释、6第三步·方式定诊、7.1论点二、9.1溺爱/控制定诊表
+— 据解析文本「1.2 核心立论·立论二」与「2.2 理论革新」【转述·概括；未逐字核验】，锚点：4.2溺爱/过度控制精释、6第三步·方式定诊、7.1论点二、9.1溺爱/控制定诊表
 
 ---
 
