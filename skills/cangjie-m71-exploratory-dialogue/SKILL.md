@@ -3,7 +3,8 @@ name: cangjie-m71-exploratory-dialogue
 description: |
   当你想让"小组讨论"从分工拼装或优生讲给差生听，变成真正的互相倾听、共同建构意义、思维在语言中生长时使用。语言信号：「小组讨论没深度」「怎么让学生真的互相听」「讨论变成了对答案」「倾听为什么这么重要」。适用于探究式课堂、小组学习、读书会、研讨式培训；不适用于只需快速分工执行的任务或纯讲授传递。英文触发：exploratory dialogue / listening relationship / dialogic teaching / collaborative meaning-making.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「探索性对话」；2.2理论革新；六.三倾听起步；4.1第3、5章；七.2核心短句「从互相倾听关系到探究及协同」（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
+source_edition: 佐藤学『教室と学校の未来へ―学びのイノベーション』，小学館，2023年7月（日文原著），ISBN 978-4-09-840231-1，175页。电子版于2023-07-20配信，纸本初版著录为2023-07-25，视为同一版次的日期差异。辅助对照译本：《学习革命：教室与学校的未来形象》，华东师范大学出版社，2025年，ISBN 9787576057096；译本不替代日文原著。来源范围限制：已确认日文书目、三部结构、出版社/图书馆目录摘要和作者著作列表；日文全书连续正文未读取。
+source_chapter: 原著可确认的正式结构为三部：第一部“新型コロナ・パンデミック下の学びのイノベーション”、第二部“学びのイノベーションの理論と提言”、第三部“学びのイノベーションのグローバル展開”。本字段中4.2、2.2、六、七、九、五等均为中文解析文件内部锚点；其余所列章号未能由当前日文原著目录独立核实，不作为正式章节定位。该Skill的主题候选对应第一部及第二部；具体篇章映射待日文正文核验。
 tags: [dialogue, listening, meaning-making, collaborative-learning, deep-learning]
 related_skills: [cangjie-m71-shared-challenging-design, cangjie-m71-three-subsystems-lens, cangjie-m71-three-principles-lens, cangjie-m71-gradual-reform-path]
 ---
