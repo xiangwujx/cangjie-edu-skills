@@ -119,6 +119,7 @@ related_skills: [cangjie-m179-reconceptualization-third-way, cangjie-m179-critic
 - contrasts-with: `cangjie-m179-teacher-co-reflection`（师生共同体 vs 教师共修共同体）
 - contrasts-with: `cangjie-m175-community-of-inquiry`（儒家启发时机与教学相长 vs P4C公共理由检验结构）
 
+- contrasts-with: `cangjie-m179-teacher-co-reflection`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1 2020年初版书目、正式五章目录与附录结构通过；出版社内容简介和作者授权公开节选已核，但未取得全书逐页原文，七项Skill的R段均按转述处理。不同销售/馆藏记录页数为296/304页，本轮不据此判断版次，页码以实体书版权页为准。V2合成教学场景、V3概念性边界审查及跨Skill桌面交接测试已完成；真实课堂干预与学习者效果验证未完成。
