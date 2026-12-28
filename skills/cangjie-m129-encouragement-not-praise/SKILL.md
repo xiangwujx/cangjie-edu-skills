@@ -1,11 +1,11 @@
 ---
 name: cangjie-m129-encouragement-not-praise
 description: |
-  当你想夸奖一个人却担心他变得"怕输、要面子、靠别人认可才动"，或发现一句"你真棒"之后对方反而不敢尝试更难的事时使用。语言信号：「怎么夸才对」「夸了他反而怕失败」「只会说你真聪明」「他做事只为被表扬」。适用于给孩子、下属、学生的反馈语言改写，培养内在评价系统；不适用于需要客观确认结果的验收场合，也不把鼓励误解为廉价地板式夸奖。英文触发：encouragement vs praise / praise the process / growth mindset feedback / effort not trait.
+  当你需要审计并改写日常反馈语言，把笼统赞扬、特质标签和结果评价改成有证据的过程、策略与进步描述时使用。重点是可观察的语言改写与反馈习惯，不负责处理儿童深层气馁或归属感受挫；后者优先使用 M180 的德雷克斯鼓励Skill。英文触发：praise-to-process feedback / specific encouragement language / feedback wording audit.
 source_book: 《正面管教》 简·尼尔森
 source_chapter: 第7章「有效地运用鼓励」；4.2鼓励与赞扬（Encouragement vs. Praise）；2.2理论革新；7.1论点六
 tags: [encouragement, feedback, process-praise, self-evaluation, growth-mindset]
-related_skills: [cangjie-m129-connect-before-correct, cangjie-m129-solution-focus-3r1h, cangjie-m129-mistaken-goal-decoder]
+related_skills: [cangjie-m129-connect-before-correct, cangjie-m129-solution-focus-3r1h, cangjie-m129-mistaken-goal-decoder, cangjie-m180-encouragement-refill]
 ---
 
 # 鼓励而非赞扬：把反馈从"评价人"改成"看见过程"
@@ -48,26 +48,23 @@ related_skills: [cangjie-m129-connect-before-correct, cangjie-m129-solution-focu
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 你习惯性脱口而出"你真棒/真聪明"，想升级反馈质量。
-2. 被夸过的孩子/下属遇到难题就退缩，怕暴露"不聪明"。
-3. 对方做事只为得到表扬，外部认可一撤就停工。
-4. 写评语、做绩效反馈、设计激励机制时。
-5. 想培养对方"自己评价自己"的能力。
+1. 你发现自己常说“你真聪明”“你真棒”，想改成具体、可验证的过程反馈。
+2. 对方只在获得表扬时行动，你希望反馈逐步支持其自我评价能力。
+3. 你正在写评语、学习反馈或绩效反馈，需要逐句审查语言指向。
+4. 你想区分过程反馈、特质标签与客观结果确认。
 
 ### 语言信号（出现这些就应激活）
 
-- 「怎么夸才对 / 夸了他反而怕失败」
-- 「你真聪明 / 你真棒 / 你是天才」
-- 「他只为被表扬才做 / 没奖励就不干」
-- 英文：encouragement vs praise / praise the process / effort not trait
+- 「怎么把你真棒改成具体反馈」
+- 「帮我审查这段表扬 / 反馈语言」
+- 「怎样评价努力、策略和进步」
+- 英文：praise-to-process feedback / specific encouragement language / feedback wording audit
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m129-connect-before-correct` 的区别：连接解决"关系通道"，鼓励解决"通道里说什么话"；先连接再鼓励。
-- 与 `cangjie-m129-solution-focus-3r1h` 的区别：鼓励是对人/过程的语言反馈，方案聚焦是对事的解决流程。
-- 与 `cangjie-m129-mistaken-goal-decoder` 的区别：解码器诊断不当行为的目的，鼓励是对建设性行为的反馈技术。
-
----
+- 与M180德雷克斯鼓励Skill不同：M180处理气馁与归属感，强调恢复勇气；本Skill专门审查赞扬与鼓励的语言结构并执行改写。
+- 与 cangjie-m129-connect-before-correct 的区别：连接优先处理关系通道，本Skill处理通道中的具体反馈表达。
+- 与 cangjie-m129-solution-focus-3r1h 的区别：本Skill改写反馈语言，方案聚焦组织共同解决问题的流程。
 
 ## E — 可执行步骤 (Execution)
 
