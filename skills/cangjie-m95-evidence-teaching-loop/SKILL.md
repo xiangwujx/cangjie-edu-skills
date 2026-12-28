@@ -6,7 +6,7 @@ source_book: 《人是如何学习的：大脑、心理、经验及学校》 安
 source_edition: National Research Council, *How People Learn: Brain, Mind, Experience, and School: Expanded Edition*, National Academy Press, Washington, D.C., 2000, 363 pages, ISBN 0-309-07036-8, DOI 10.17226/9853. This is an NRC committee report, not a monograph authored by the three named editors. The 2000 Expanded Edition combines the 1999 report of the Committee on Developments in the Science of Learning with additional materials from the Committee on Learning Research and Educational Practice. Source coverage: official National Academies Press full text is available; preface, contents and key passages in Chapters 1–4, 6–9 and 11 were read, but not every page. Do not mix the 1999 original edition and the 2000 Expanded Edition chapter structures.
 source_chapter:跨章节综合：本Skill整合第1—11章学习科学证据形成教学协调器，不是NRC委员会提出的九步模型。九步流程、4.2、六、七.1和9.2均为解析文件内部锚点；不得归为原著章节方法。
 tags: [evidence-based, teaching-loop, instructional-design, iterative, nine-steps]
-related_skills: [cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-four-centered-audit]
+related_skills: [cangjie-m95-prior-conception-probe, cangjie-m95-big-idea-anchor, cangjie-m95-transfer-audit, cangjie-m95-four-centered-audit, cangjie-m58-structure-teaching-loop, cangjie-m108-teaching-learning-growth, cangjie-m137-educative-teaching, cangjie-m138-design-review-loop]
 ---
 
 # 循证教学九步闭环：把三大发现落成可复用流程
