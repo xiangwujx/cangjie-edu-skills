@@ -1,11 +1,11 @@
 ---
 name: cangjie-m69-hidden-curriculum-decode
 description: |
-  当你想知道一个培训、组织或课程"真正教给人的东西"是什么，发现学员记住的不是知识而是服从流程、追求证书，或想审计"教过是否被当成学会"时使用。语言信号：「他们学到的到底是什么」「考过就拿证」「教过就等于会了」「升级算成长吗」。适用于课程审计、企业培训评估、组织文化诊断、证书制度反思；不适用于纯技能操作步骤核对或没有任何隐性规范的透明流程。英文触发：hidden curriculum / what is really taught / credential over competence / three confusions.
+  当你要审计学校化制度如何把学分、课时、证书和年级进阶包装成能力、学习与成长，并识别“只有学校能教育人”的制度信念时使用。重点是伊利奇对学校制度和教育商品化的批判；若要观察排队、评分、表扬等日常惯例传递了什么规范，使用 M165。英文触发：schooling institutional myth / credential versus competence / process versus learning confusion.
 source_book: 《去学校化社会》 伊万·伊利奇
 source_chapter: 第二章「学校现象学」；第三节「M1三重混淆模型」；表6-1「隐性课程／三重混淆」；表6-2 判断J3、J4、J5
 tags: [hidden-curriculum, three-confusions, credential, curriculum-audit, diagnosis]
-related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-learning-web-design]
+related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopoly-test, cangjie-m69-learning-web-design, cangjie-m165-hidden-curriculum-decode]
 ---
 
 # 隐性课程解码：找出制度"真正教"的、没写在大纲里的东西
@@ -50,25 +50,20 @@ related_skills: [cangjie-m69-concept-reversal-audit, cangjie-m69-radical-monopol
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 培训结束后学员只记得流程与证书，你想知道"真正被学到的是什么"。
-2. 组织里"完成课时/打卡"被当成"能力达成"，你想审计这层混淆。
-3. 设计课程评估，想区分"教过"与"学会"、"升级"与"成长"。
-4. 反思证书制度：把证书拿掉，这项学习还有多少人参加？
-5. 诊断组织文化：新人融入时学到的潜规则之外的"制度信念"。
+1. 你怀疑学校或培训制度把学分、证书和升级当成了真实能力。
+2. 你想检查“教过是否等于学会”“升级是否等于成长”等制度性混淆。
+3. 你需要分析学校制度是否制造了“只有学校能教育人”的依赖信念。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他们学到的到底是什么 / 考过就拿证」
-- 「教过就等于会了 / 上课就算学会」
-- 「升级算成长吗 / 学分等于能力吗」
-- 英文：hidden curriculum / credential over competence / what is really taught / teach is not learn
+- 「考过就拿证 / 有学分就代表学会了吗」
+- 「学校是否垄断了教育 / 教过是否等于学会」
+- 「升级是否真的意味着成长」
+- 英文：schooling institutional myth / credential versus competence / process versus learning confusion
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m69-concept-reversal-audit` 的区别：反转审计拆"定义等式"（学校≠教育），隐性课程解码查"未明言却习得的内容"；前者立题，后者取证。
-- 与 `cangjie-m69-learning-web-design` 的区别：解码是诊断工具（找出混淆），四网络设计是替代框架（重接资源）；诊断完才谈替代。
-
----
+- 与M165不同：M69分析学校制度、证书和教育商品化的宏观信念；M165观察日常惯例如何传递未明言的规范。
 
 ## E — 可执行步骤 (Execution)
 
