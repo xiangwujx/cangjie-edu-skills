@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: full_original_text_claim_check
 claim_status: author_statement_plus_analyst_operationalization
 tags: [wang-guowei, aesthetic-education, beauty, education-purpose]
-related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-integrated-three-education-design, cangjie-m124-mindful-guard]
+related_skills: [cangjie-m124-know-feel-will-diagnosis, cangjie-m124-integrated-three-education-design, cangjie-m124-mindful-guard, vygotsky-aesthetic-experience-education, cangjie-m121-hundred-languages-expression, cangjie-m140-play-and-work-curriculum]
 ---
 
 # 美育双重作用审查：兼顾感情发展与对德智教育的支持
