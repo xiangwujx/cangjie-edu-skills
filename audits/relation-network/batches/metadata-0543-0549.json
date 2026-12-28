@@ -1,0 +1,84 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 543,
+    "end": 549,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m134-talk-ratio-mirror",
+      "related_skills": [
+        "cangjie-m134-sameness-alert",
+        "cangjie-m134-evaluation-depth-audit",
+        "cangjie-m134-goal-focus-audit"
+      ],
+      "blob_sha": "eceabbe0dff92f68381a1699546e585d06ac0af3"
+    },
+    {
+      "id": "cangjie-m135-comparison-baseline",
+      "related_skills": [
+        "cangjie-m135-effect-size-lens",
+        "cangjie-m135-evidence-four-questions",
+        "cangjie-m135-resource-priority"
+      ],
+      "blob_sha": "e3d04e9359cebd4373eaf2c54a5cfd9728739c9f"
+    },
+    {
+      "id": "cangjie-m135-effect-size-lens",
+      "related_skills": [
+        "cangjie-m135-comparison-baseline",
+        "cangjie-m135-resource-priority",
+        "cangjie-m135-evidence-four-questions"
+      ],
+      "blob_sha": "f7925a6772ad46f57d8f4ae9e7e76045965a22f6"
+    },
+    {
+      "id": "cangjie-m135-evidence-four-questions",
+      "related_skills": [
+        "cangjie-m135-comparison-baseline",
+        "cangjie-m135-effect-size-lens",
+        "cangjie-m135-resource-priority"
+      ],
+      "blob_sha": "e0308ca9e27ae6f7834f6777b8b00365e630a693"
+    },
+    {
+      "id": "cangjie-m135-feedback-triplet",
+      "related_skills": [
+        "cangjie-m135-visible-learning",
+        "cangjie-m135-visible-teaching",
+        "cangjie-m135-effect-size-lens",
+        "cangjie-m154-targeted-practice-feedback",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "47790308c2e137d7c3aeaece57ff7adcfd2d1c62"
+    },
+    {
+      "id": "cangjie-m135-resource-priority",
+      "related_skills": [
+        "cangjie-m135-effect-size-lens",
+        "cangjie-m135-comparison-baseline",
+        "cangjie-m135-evidence-four-questions"
+      ],
+      "blob_sha": "6be887d2451200a52d73eebc670a98edcbbb5587"
+    },
+    {
+      "id": "cangjie-m135-visible-learning",
+      "related_skills": [
+        "cangjie-m135-visible-teaching",
+        "cangjie-m135-feedback-triplet",
+        "cangjie-m135-effect-size-lens"
+      ],
+      "blob_sha": "6f1d296727b5502cc0204390b3aa76b24eb32888"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
