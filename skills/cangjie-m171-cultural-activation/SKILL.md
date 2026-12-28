@@ -1,7 +1,7 @@
 ---
 name: cangjie-m171-cultural-activation
 description: |
-  当你面对"有潜能却表现不出来""换个环境就像换了个人"，或设计培养方案时想弄清"天赋如何变成可见能力"时使用。语言信号：「明明有天赋怎么没体现」「环境不对人就废了」「怎么把潜力激活」。适用于教育设计、人才发展、跨文化管理、自我定位；不适用于纯生理能力或与文化价值无关的机械技能。英文触发：cultural activation / bio-psychological potential / activate in a cultural setting / potential to performance / value in a culture.
+  当同一个人在不同环境、文化或任务条件下表现差异明显，需要检查机会、资源、训练和评价标准时使用。语言信号：「换个环境表现就不同」「潜能如何转化为可见表现」「评价标准是否过于单一」。适用于教育设计、人才发展与跨文化管理；不用于凭兴趣或性格推断隐藏天赋。英文触发：cultural activation / bio-psychological potential / activate in a cultural setting / value in a culture.
 source_book: Howard Gardner多元智能理论跨书专题（以*Frames of Mind*、*Intelligence Reframed*及后续教育著作为来源；不是一部独立同名原著）
 source_edition: *Frames of Mind: The Theory of Multiple Intelligences*, Basic Books, 1983, 440 pp., ISBN 9780465025084; 10th-anniversary ed., Basic Books, 1993, ISBN 9780465025107 (catalogued as 440 or 496 pp.); 20th-anniversary ed., Basic Books, 2004, 440 pp. The 2013 Chinese translation 《智能的结构》 (沈致隆译, 浙江人民出版社, ISBN 9787213056154) is based on the 20th-anniversary text and includes the 20th-anniversary introduction plus the 1993 introduction as an appendix; page counts vary by catalogue (470/492). The 2011 third English edition is a separate 30th-anniversary edition, 528 pp., ISBN 9780465024339. Cross-book sources: *Intelligence Reframed: Multiple Intelligences for the 21st Century*, Basic Books, 1999, 292 pp., ISBN 9780465026104 / 9780465026111; *The Unschooled Mind*, Basic Books, 1991, ISBN 9780465088959; *Multiple Intelligences: The Theory in Practice. A Reader*, Basic Books, 1993, 304 pp., ISBN 9780465018222 (Gardner and Project Zero colleagues).
 source_chapter: *Intelligence Reframed* (1999), pp.33—34，修订后的生物心理潜能与文化激活定义；另参照*Frames of Mind*第12章符号与文化的讨论。
