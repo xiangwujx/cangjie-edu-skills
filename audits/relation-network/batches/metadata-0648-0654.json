@@ -1,0 +1,87 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 648,
+    "end": 654,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m149-transfer-test",
+      "related_skills": [
+        "cangjie-m149-task-analysis",
+        "cangjie-m149-nine-events-checklist",
+        "cangjie-m149-outcome-classifier"
+      ],
+      "blob_sha": "5414c7023ccb5dc14c513ac97631c763abb2e4e3"
+    },
+    {
+      "id": "cangjie-m150-addie-loop",
+      "related_skills": [
+        "cangjie-m150-prerequisite-tree",
+        "cangjie-m150-nine-events-engine",
+        "cangjie-m150-formative-iteration",
+        "cangjie-m150-performance-objective"
+      ],
+      "blob_sha": "efce8d73d8a1e07f91ecb512b8b24e340881cd4b"
+    },
+    {
+      "id": "cangjie-m150-five-outcomes",
+      "related_skills": [
+        "cangjie-m150-performance-objective",
+        "cangjie-m150-nine-events-engine",
+        "cangjie-m150-formative-iteration"
+      ],
+      "blob_sha": "6db1ddfef531cdd315d17ee1423089f718f0f6fe"
+    },
+    {
+      "id": "cangjie-m150-formative-iteration",
+      "related_skills": [
+        "cangjie-m150-performance-objective",
+        "cangjie-m150-addie-loop",
+        "cangjie-m150-five-outcomes"
+      ],
+      "blob_sha": "a63ca8a06ecc5d98f921ecced5d0ca68b51a1520"
+    },
+    {
+      "id": "cangjie-m150-media-fit",
+      "related_skills": [
+        "cangjie-m150-nine-events-engine",
+        "cangjie-m150-addie-loop",
+        "cangjie-m150-formative-iteration"
+      ],
+      "blob_sha": "b7cb82742db4b66de7d08bffdadad091b638e7c8"
+    },
+    {
+      "id": "cangjie-m150-nine-events-engine",
+      "related_skills": [
+        "cangjie-m150-five-outcomes",
+        "cangjie-m150-media-fit",
+        "cangjie-m150-addie-loop"
+      ],
+      "blob_sha": "e1d9b0b33ad6fb0288ca02fc9b39131833a7b643"
+    },
+    {
+      "id": "cangjie-m150-performance-objective",
+      "related_skills": [
+        "cangjie-m150-five-outcomes",
+        "cangjie-m150-formative-iteration",
+        "cangjie-m150-addie-loop",
+        "cangjie-m113-four-questions-loop",
+        "cangjie-m117-alignment-audit",
+        "cangjie-m119-backward-design",
+        "cangjie-m163-assessment-loop"
+      ],
+      "blob_sha": "43370269f1d69046242a97bedd84c13f3022da66"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
