@@ -3,6 +3,7 @@ name: cangjie-m127-word-source-journey
 description: |
   当你教语言/写作/表达，学生只会照本宣科、词汇没有温度，或你想让语言学习从意义与美感而非规则开始时使用。语言信号：「先拼音还是先意义」「词没有感觉」「怎么让孩子爱上母语」「用词像背符号」。适用于母语与外语启蒙、写作教学、亲子词语对话、文案表达训练；不适用于应急的编码式扫盲或标准考试冲刺，也不否定技能训练本身。英文触发：journey to the sources of words / meaning before symbols / words with fragrance / poetic language teaching.
 source_book: 《把整个心灵献给孩子》 瓦西里·苏霍姆林斯基
+source_edition: "Vasilii A. Sukhomlinsky, *Сердце отдаю детям* [My Heart I Give to Children], 1969 Russian first edition, Kyiv: Radyanska Shkola. The 1969 Russian text was not accessible in this audit; the complete 2016 English translation is based on the 2012 Russian edition and is auxiliary only because it differs significantly from the 1969 publication. Do not treat the 2016 translation as the target edition. See `new-library/sources/m127-sukhomlinsky-heart-to-children-source-audit-2026-12-27.md`."
 source_chapter: 2.2「理论革新·词语源头的旅行」；4.2「词语源头的旅行（Journey to the Sources of Words）」；6「心灵教育九步闭环·第六步词语旅行」；6「九步闭环实操·季娜第一篇文章」
 tags: [language, meaning-first, aesthetics, mother-tongue, writing]
 related_skills: [cangjie-m127-living-knowledge, cangjie-m127-joy-calibration, cangjie-m127-study-the-child]
