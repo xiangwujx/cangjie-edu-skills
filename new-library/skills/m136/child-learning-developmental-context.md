@@ -46,3 +46,6 @@ source_chapters:
 - expert-novice-knowledge-organization
 - learning-environment-alignment
 - teacher-learning-improvement
+- cangjie-m132-developmental-norms-contextualizer
+- cangjie-m127-study-the-child-as-individual
+- vygotsky-zone-of-proximal-development-assessment
