@@ -3,7 +3,8 @@ name: cangjie-m82-mediation-boundary-guard
 description: |
   当你发现"中介/合作/ZPD"被用成了口号——到处加图标、一分组就叫合作、一加难度就叫最近发展区——需要一套判停条件时使用。语言信号：「加个提示就好了」「分组就等于合作」「跳一跳够得着」。适用于教学设计审查、培训方案评估、概念误用纠偏；不适用于尚未引入中介/合作设计的场合。英文触发：boundary guard / avoid口号 dilution / ZPD misuse / mediation without meaning.
 source_book: 《社会中的心理》 列夫·维果茨基
-source_chapter: 第三节「认知迁移建构·四·迁移的边界：三条不可越过」；第六节「表6-3 六个常见误用」；第五节「反例压力测试」；第七节「三·逐条评断」；第四节三「三处方法论弱点与纠偏」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第三节「认知迁移建构·四·迁移的边界：三条不可越过」；第六节「表6-3 六个常见误用」；第五节「反例压力测试」；第七节「三·逐条评断」；第四节三「三处方法论弱点与纠偏」（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）
 tags: [boundary, misuse, audit, guardrails, critique]
 related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-mediation-triangle, cangjie-m82-internalization-two-stage, cangjie-m82-steelman-pairing-critique]
 ---
