@@ -41,4 +41,4 @@ source_coverage：bibliographic_and_partial_toc。
 4. 删除工作稿中的无出处硬阈值和固定时间配比；保留原著正文待核验的证据边界。
 5. 建立m73-skill-handoff-contracts-2026-12-27.md，初步明确七项输入输出及条件性调用关系。
 
-当前新库状态：7项draft，0项accepted。下一步逐项复审执行步骤、停止条件、证据归属和交接闭环；未完成统一验收前不得结项。
+最终验收状态：7项accepted，验收范围为internal_coherence_only；结构为六项专项技能加一项协调技能。原著覆盖仍为bibliographic_and_partial_toc，日文连续正文未读取。最终验收已完成，不再保留“draft、0项accepted”的旧状态。
