@@ -3,7 +3,8 @@ name: cangjie-m115-output-loop
 description: |
   当你学了很多却记不住、说不出、用不上，或想让输入真正沉淀成能力时使用。语言信号：「学了就忘」「看懂了但讲不出来」「输入很多没有输出」「怎么把知识变成自己的」。适用于读书笔记、培训转化、知识管理、费曼式讲述；不适用于纯放松式消遣阅读，也不把输出等同于机械摘抄。英文触发：output-driven learning / learning by teaching / input-to-output / retrieval / Feynman technique.
 source_book: 《学会学习》 斋藤孝
-source_chapter: 三.第八环输出；六.第八步输出闭环；4.1 Part3剪报/耳学/聊天术；七.1论点七；8.2剪报学习法的数字时代；9.2输出闭环
+source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列一.2/二.2/三/四.1/4.1/4.2/六/七/八/九等结构与跨书案例线索按现有解析材料保留，尚未与原著目录逐项核对。
+source_chapter: 三.第八环输出；六.第八步输出闭环；4.1 Part3剪报/耳学/聊天术；七.1论点七；8.2剪报学习法的数字时代；9.2输出闭环（其中节次、模型、论点、流程与Part编号为解析文件内部锚点；明确列出的跨书作者/篇名线索另行保留）
 tags: [output, retrieval, note-taking, teaching, consolidation]
 related_skills: [cangjie-m115-naming-method, cangjie-m115-isolation-method, cangjie-m115-trial-match-learning]
 ---
