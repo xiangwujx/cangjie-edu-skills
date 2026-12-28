@@ -3,7 +3,8 @@ name: cangjie-m73-moist-classroom-lens
 description: |
   当你面对一段沉默——课堂、会议、家庭讨论——想判断它是"大家都在思考的汇聚"还是"没人敢开口的冻结"，或想给"好的交流氛围"一个可操作的判据时使用。语言信号：「教室很安静但感觉不对」「没人说话是好事吗」「氛围紧绷」「润泽的教室」。适用于课堂气氛诊断、会议心理安全判读、复盘讨论质量；不适用于需要立即活跃气氛的破冰或纯定量绩效评估。英文触发：moist classroom / frozen silence vs gathered silence / psychological safety / quality of silence.
 source_book: 《静悄悄的革命》 佐藤学（李季湄译）
-source_chapter: 四.2概念一「润泽的教室」；9.1关系质量过滤器；9.2模型一；附录工具一「润泽度五问过滤表」；导读案例分析「观察蒲公英的教室」
+source_edition: 中文版：《静悄悄的革命：课堂改变，学校就会改变》，李季湄译，教育科学出版社，2014，ISBN 9787504190710；中文初版：长春出版社，2003，ISBN 9787806644829（当前解析底本未单独标明版本）。
+source_chapter: 四.2概念一「润泽的教室」；9.1关系质量过滤器；9.2模型一；附录工具一「润泽度五问过滤表」；导读案例分析「观察蒲公英的教室」（解析文件内部锚点，非原著正式章节；具体对应原著章节标题与页码尚待逐页核定）
 tags: [diagnosis, silence-quality, relationship, psychological-safety, observation]
 related_skills: [cangjie-m73-subjectivity-myth-audit, cangjie-m73-listening-first-protocol, cangjie-m73-relationship-rebuild-sevensteps, cangjie-m73-listening-journal-audit]
 ---
