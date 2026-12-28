@@ -1,15 +1,17 @@
 ---
 source_book: John Locke, Some Thoughts Concerning Education (London: A. and J. Churchill, 1693)
 source_edition: "1693 first edition, scan-backed Wikisource transcription; all ten parts and the grammar appendix accessible."
-claim_status: accepted
+claim_status: [original_explicit, operationalization]
 source_limitations:
   - "Locke's specific diet, bathing, clothing, and medical prescriptions are historically situated and must not be followed as contemporary health guidance."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete scan-backed 1693 first-edition transcription; all ten parts and grammar appendix checked; representative sections reviewed"
 name: cangjie-m143-health-and-hardiness-foundations
 description: Analyse how bodily health and daily conditions support the learner's wider educational development.
 source_chapters:
   - "Part I, sections 1–17"
-
+---
 # 身体健康与教育基础
 ## R — Role
 把身体健康视为学习和生活能力的基础条件，审查教育安排是否忽视学习者的身体需要。
