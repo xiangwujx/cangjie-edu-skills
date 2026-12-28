@@ -109,7 +109,6 @@ Gardner在《Artful Scribbles》中分别讨论早期涂鸦、形式、蝌蚪状
 - contrasts-with: `cangjie-m174-double-immunity`（立机制 vs 破误读）
 - part-of: `cangjie-m174-scribble-observation-loop`（观察法第二步）
 
-- contrasts-with: `cangjie-m174-double-immunity`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1版本、目录与七项来源映射通过；V2七项桌面情境测试通过；V3七项边界反例测试通过；四组跨Skill调用与七项触发识别测试通过。以上为文本和桌面逻辑验收，不代表儿童发展实证或心理诊断。
