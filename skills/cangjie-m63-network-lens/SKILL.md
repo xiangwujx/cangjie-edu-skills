@@ -119,6 +119,7 @@ related_skills: [cangjie-m63-know-where-three-step, cangjie-m63-pipeline-audit, 
 - composes-with: `cangjie-m63-weak-tie-bridge`（检查桥是否跨出同温层）
 - audited-by: `cangjie-m63-connectivism-boundary-guard`（适用范围与失效条件审查）
 
+- contrasts-with: `cangjie-m63-connectivism-boundary-guard`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（第3节模型一网络、第二节核心立论六句、表3-1、原则2/5多处佐证）／V2 ✓（可外推到专家地图、个人知识管理等书中未明说的个人场景）／V3 ✓（"连接的质量比数量更重要""单位从头脑移到网络"为反直觉判断）
