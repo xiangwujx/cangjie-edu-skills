@@ -2,8 +2,9 @@
 name: cangjie-m172-zero-point-portfolio
 description: |
   当你想评估一个学习者的成长却只有一次性测评，或想给孩子/学生建立长期艺术成长记录时使用。语言信号：「一次考试能说明什么」「怎么记录长期成长」「别用一次作品给孩子定性」。适用于家校共育、艺术成长档案、教育研究、长期能力追踪；不适用于需要即时选拔的一次性考核。英文触发：longitudinal observation / portfolio / longitudinal record / process over one-shot assessment / project zero documentation.
-source_book: 《艺术、心灵与大脑》 霍华德·加德纳
-source_chapter: 第5节 零点观察法第五步；第8节 零点式档案（长期观察记录）；F8 教育含义；第1节 三室结构（观测台）
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
+source_chapter: Part II“Artistic Development in Children”与Part III“On Education and Media: The Transmission of Knowledge”。长期成长档案是本Skill的现代教育评价迁移，不是本书中已确认的标准化portfolio程序。
 tags: [portfolio, longitudinal, observation, documentation, assessment, growth]
 related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-three-pillar-audit, cangjie-m172-art-as-lab, cangjie-m172-novel-appropriate-test]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-three-pillar-aud
 
 ## I — 方法论骨架 (Interpretation)
 
-零点式档案来自零点项目的方法论遗产：建长期观察基地，用持续记录替代一次性测评。加德纳反对"一张作品定终身"——成长是轨迹，不是快照；尤其艺术发展呈 U 形，单看某一时点会把"塌陷期"误判为"没天赋"。
+本Skill把长期观察档案作为现代艺术教育评价迁移：连续记录作品、过程和学习者解释，避免仅凭单次作品定性。该档案模板不是Gardner在本书中明列的标准化方法；U形曲线也不能用于给每个孩子预判阶段。
 
 机制是"连续记录→轨迹识别→保护决策"：按学期/周期持续采集作品与观察，串成时间线，才能看出 U 形的臂位变化、塌陷的时点与回升的迹象。它对抗的是"一次性测评崇拜"——把某次分数当成稳定能力的代理，忽略情境、发展阶段与偶然性。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-three-pillar-aud
 - **问题**：一次性测评能否捕捉艺术发展的真实轨迹？
 - **方法论的使用**：模仿零点项目法，建长期观察基地，拒绝一次性测评。
 - **结论**：成长是轨迹，需连续记录才能识别 U 形臂位。
-- **结果**：档案法成为零点项目的方法论遗产，支撑艺术发展研究。
+- **结果**：长期记录有助于保存发展过程材料；其是否提高评价质量，需在具体课程和研究项目中检验。
 
 ### 案例 2：家长建 U 形观察档案（第8节 实操①）
 - **问题**：家长如何落地成长记录？
@@ -117,6 +118,13 @@ related_skills: [cangjie-m172-u-curve-observation, cangjie-m172-three-pillar-aud
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第5节第五步、第8节实操①⑤、F8框架多处佐证，均【转述·推断】）／V2 ✓（可外推到企业人才发展追踪等书中未明说场景）／V3 ✓（"用长期记录替代一次性测评""描述性强操作弱"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术、心灵与大脑》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
+- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
+- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
+- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
+- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
+- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **审计日期**：2026-12-28
