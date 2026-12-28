@@ -4,7 +4,7 @@ description: |
   当你或他人默认"培训考过了就等于会用了""学会就能迁移到岗位"，想检验这种声称是否成立时使用。语言信号：「考过了应该没问题吧」「学完就能用」「怎么一到实际就傻眼」「这个证书有用吗」。适用于培训效果评估、证书价值审计、教学设计的目标重述、绩效归因；不适用于已明确需要跨场景迁移且已设计过对应训练的情形，也不否定一切迁移。英文触发：transfer myth / training transfer / far transfer / learned but not used / assessment validity.
 source_book: *Cognition in Practice: Mind, Mathematics and Culture in Everyday Life* — Jean Lave
 source_edition: Cambridge University Press, 1988, 232 pp.; hardback ISBN 9780521350150; paperback ISBN 9780521357340; DOI 10.1017/CBO9780511609268. Japanese translation: *日常生活の認知行動：ひとは日常生活でどう計算し、実践するか*, 新曜社, 1995, translated by Takashi Muto, Kiyomi Yamashita, Shigeru Nakano, and Miyoko Nakamura. No Chinese translation record independently verified in the catalogs consulted.
-source_chapter: 第2章（pp.21–48）关于学习迁移实验的文化；第3章（pp.49–75）小节“From Transfer of Learning to Situational Specificity”；第5—7章（pp.97–169）关于情境特异性与日常数学实践。迁移降温是本Skill对原著批评的操作化。
+source_chapter: 第2章（pp.23–44；https://doi.org/10.1017/CBO9780511609268.003）关于学习迁移实验的文化；第3章（pp.45–75；https://doi.org/10.1017/CBO9780511609268.004）小节“From Transfer of Learning to Situational Specificity”；第5章（pp.97–123；https://doi.org/10.1017/CBO9780511609268.006）至第7章（pp.145–169；https://doi.org/10.1017/CBO9780511609268.008）关于情境特异性与日常数学实践。迁移降温是本Skill对原著批评的操作化。
 tags: [transfer, assessment-audit, training, evidence, boundary-conditions]
 related_skills: [cangjie-m162-situation-audit, cangjie-m162-equivalence-check, cangjie-m162-dual-scenario-training, cangjie-m162-participation-map]
 ---
