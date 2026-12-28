@@ -1,0 +1,82 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 858,
+    "end": 864,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m179-reconceptualization-third-way",
+      "related_skills": [
+        "cangjie-m179-three-questions-audit",
+        "cangjie-m179-confucian-inquiry-community",
+        "cangjie-m179-teacher-co-reflection"
+      ],
+      "blob_sha": "78689f5ae8315a4ee466453b84569f8b677891f6"
+    },
+    {
+      "id": "cangjie-m179-teacher-co-reflection",
+      "related_skills": [
+        "cangjie-m179-confucian-inquiry-community",
+        "cangjie-m179-reconceptualization-third-way",
+        "cangjie-m179-dual-track-assessment"
+      ],
+      "blob_sha": "a3fa115918529ac1aeed32ea188d6d334b225648"
+    },
+    {
+      "id": "cangjie-m179-three-questions-audit",
+      "related_skills": [
+        "cangjie-m179-reconceptualization-third-way",
+        "cangjie-m179-critical-moment-timing",
+        "cangjie-m179-dual-track-assessment"
+      ],
+      "blob_sha": "e6d54c10520d1444745f5808c8ab8135dc29ac87"
+    },
+    {
+      "id": "cangjie-m180-act-dont-talk",
+      "related_skills": [
+        "cangjie-m180-firm-not-harsh",
+        "cangjie-m180-mind-your-own-business",
+        "cangjie-m180-natural-logical-consequences"
+      ],
+      "blob_sha": "30948557a67bf990ed297974ab283693d04142ab"
+    },
+    {
+      "id": "cangjie-m180-encouragement-refill",
+      "related_skills": [
+        "cangjie-m129-encouragement-not-praise"
+      ],
+      "blob_sha": "c14bc9fc2f431b9fc90ed9c27f91ec4a5ebad739"
+    },
+    {
+      "id": "cangjie-m180-firm-not-harsh",
+      "related_skills": [
+        "cangjie-m129-kind-and-firm-matrix",
+        "cangjie-m180-natural-logical-consequences",
+        "cangjie-m180-act-dont-talk",
+        "cangjie-m180-encouragement-refill"
+      ],
+      "blob_sha": "518da1652719de67e0b03875f7283abf61c8a11c"
+    },
+    {
+      "id": "cangjie-m180-mind-your-own-business",
+      "related_skills": [
+        "cangjie-m180-act-dont-talk",
+        "cangjie-m180-mistaken-goals-translator",
+        "cangjie-m180-encouragement-refill",
+        "cangjie-m181-task-separation-home"
+      ],
+      "blob_sha": "32a0c2a01e7ac25426455b6446f77d58bfaeb9d0"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
