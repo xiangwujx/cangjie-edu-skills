@@ -1,15 +1,17 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The article describes collaboration as a support for enculturation and collective problem solving; it does not claim that any group arrangement automatically improves learning."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-collaborative-knowledge-construction
 description: Structure collaborative practice so that learners encounter multiple roles, share strategies, confront misconceptions, and develop community language.
 source_sections:
   - "Cognitive Apprenticeship and Collaborative Learning"
-
+---
 # 协作知识建构
 ## R — Role
 设计能让学习者通过共同解决问题、承担不同角色和交流实践经验形成知识的协作活动。
