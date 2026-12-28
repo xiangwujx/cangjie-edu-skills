@@ -1,9 +1,11 @@
 ---
 name: comenius-teach-less-learn-more-principle
 source_book: Johannes Amos Comenius, Didactica Magna (1657)
+source_chapters: "Title-page motto (paratext; not a numbered chapter)"
 source_section: Didacticae nostrae prora et puppis esto; title-page motto
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, operationalization]
 source_coverage: partial_text
 ---
 
@@ -49,3 +51,8 @@ Comenius将这一纲领与教学方法的确定性、简便性、愉悦性和扎
 
 ## 验收
 1657年题名页前的纲领句直接支持；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 保留“教师少教、学习者多学”的原文纲领含义。
+- [ ] 不把“内容砍半、练习加倍”等定量方案归为原著主张。
+- [ ] 以学习者的理解、练习质量和学习证据判断是否减少了无效教学劳动。
