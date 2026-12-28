@@ -6,6 +6,7 @@ status: accepted
 acceptance_scope: internal_coherence_only
 claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
+related_skills: [durkheim-pedagogical-culture-for-reform, comenius-school-discipline-and-vigilance, comenius-class-year-organization, illich-institution-spectrum-lens]
 ---
 
 # 教育制度比较分析
