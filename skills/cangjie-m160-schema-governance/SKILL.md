@@ -2,8 +2,9 @@
 name: cangjie-m160-schema-governance
 description: |
   当你"学不动/吸收不了"新知识、想诊断是同化还是顺应不足、或想规划一轮深度学习要改造哪些旧观念时使用。语言信号：「学不进去」「听了就忘」「旧观念死活不改」「该更新认知了」。适用于学习规划、知识管理、认知更新、个人成长复盘；不适用于无需改造既有结构的纯增量记背。英文触发：schema / assimilation / accommodation / unlearn / cognitive restructuring.
-source_book: *Genetic Epistemology* Jean Piaget（中文书目常译《发生认识论原理》）
-source_chapter: 原著锚点：四场Woodbridge讲座中关于生物适应、认知图式、同化与顺应的讨论；具体讲座映射与页码待原文复核。图式讣告和学习周期治理是本Skill建构。
+source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
+source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
+source_chapter: 四场Woodbridge讲座中关于生物适应、认知活动、操作结构与知识形成的讨论；1970版各讲起始页为1、21、41、59。图式讣告和学习周期治理为本Skill建构，不是Piaget原著工具。
 tags: [schema, assimilation, accommodation, unlearning, learning-plan]
 related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -123,6 +124,11 @@ related_skills: [cangjie-m160-conflict-design, cangjie-m160-equilibration-engine
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已核对1970年Columbia University Press书目信息、Eleanor Duckworth译者身份及四场讲座的来源；尚未取得可逐页复核的完整原著正文/LY.md，具体讲座标题、论证段落与页码待核）；V2 未独立测试（尚无真实学习/教学任务输入、观察记录与结果复测）；V3 未系统检验（尚未完成跨年龄、学科与反例条件测试）。
-- **来源文件**：让·皮亚杰《发生认识论原理》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：**V1 未通过，暂不验收为已完成的M160原著蒸馏。**本轮确认目标书目为1970年 *Genetic Epistemology*（Eleanor Duckworth英译，哥伦比亚大学1968年10月四场Woodbridge讲座，84页）。但七项Skill原先列出的来源文件《发生认识论原理》并非该书的直接译本，而是另一部相关著作的中文译本。由于这一来源错配，现有七项Skill的内容不能仅凭中文Y.md就声称已由1970年四场讲座逐项支撑。已修正书目、版本和来源边界；尚未取得可逐页核验的完整授权原著，故不将其余论断标为通过。V2 未独立测试；V3 未系统检验。
+- **目标原著**：Jean Piaget, *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862。该书为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座（系列第8号）。
+- **同名/近名作品区分**：Piaget另于1970年出版法文 *L'épistémologie génétique*（Presses Universitaires de France）。该法文书的英文译本是Wolfe Mays译 *The Principles of Genetic Epistemology*（1972），不是Eleanor Duckworth译的四场Woodbridge讲座。
+- **中文译本关系**：《发生认识论原理》，王宪钿等译，商务印书馆，1981，113页，ISBN 9787100008464。馆藏与出版书目将其来源标为英文 *The Principles of Genetic Epistemology*（Wolfe Mays译本），故它与目标书属于相关但不同的文本，不能当作1970年 *Genetic Epistemology* 的直接中文译本。
+- **目标书结构**：四场讲座部分起始页分别为1、21、41、59；结论起始于77页，索引起始于79页。出版社目录目前只公开编号与起始页；本轮不臆造四场讲座的章节标题。
+- **七项Skill的当前状态**：已统一修正source_book、新增source_edition并标明中文文本错配；source_chapter改为1970年目标书的四讲页码锚点。原有五步闭环、冲突设计、收敛决策、图式讣告等均明确标为蒸馏者迁移。由于完整原文尚未逐页复核，七项Skill只能视为待重新核验的候选成果，不能据此书目修订宣告验收通过。
+- **核验来源**：Columbia University Press书目及预览；Fondation Jean Piaget书目；Wellcome Collection/NLM馆藏记录；商务印书馆1981年中文译本馆藏记录。
+- **审计日期**：2026-12-28
