@@ -41,3 +41,6 @@ Herbart将兴趣分为认识与参与两大类：认识侧包括经验、思辨�
 - individual-development-balance
 - curriculum-experience-and-content
 - education-purpose-and-future-agency
+- bruner-learning-interest
+- cangjie-m140-interest-and-discipline
+- cangjie-m123-intrinsic-extrinsic-motivation-distinction
