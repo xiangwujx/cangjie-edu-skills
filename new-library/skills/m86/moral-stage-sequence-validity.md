@@ -4,6 +4,7 @@ source_book: The Psychology of Moral Development (1984), chs.1-4
 source_chapters: Stage and Sequence; Moral Stages and Moralization; Current Formulation; Replies to Critics
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Kohlberg的认知发展理论把道德判断描述为具有结构的阶段序列
 
 ## 验收
 1976年原始章节直接支持阶段结构、评分修订和构念效度原则；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 分别审查阶段定义、纵向顺序和测量构念效度。
+- [ ] 不以年龄差异、行为相关或道德内容相似单独证明阶段序列。
+- [ ] 将阶段作为推理结构分析，不将其转化为人格等级或价值标签。
