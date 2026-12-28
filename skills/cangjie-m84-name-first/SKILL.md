@@ -3,8 +3,8 @@ name: cangjie-m84-name-first
 description: |
   当孩子说了一句看似"胡思乱想""没意义"的话或做了奇怪的事，你需要先给它正名、判断它究竟属于哪类童年哲学文本，而不是急着纠正或敷衍时使用。语言信号：「这算不算胡思乱想」「孩子说怪话」「他问这个没意义吧」「先别急着否定」。适用于亲子对话、课堂提问处理、儿童行为解读、把童年现象当作哲学文本；不适用于单纯的行为管理与安全规训。英文触发：name it first / not mere nonsense / childhood philosophy / reframe the question.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 6「童年哲学守护九步闭环·第一步正名Name」；9.1「正名优先律」；4.1「引言·开悟」；7.1论点七（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *The Philosophy of Childhood*, Harvard University Press, Cambridge, MA, 1994 first edition, 136 pages, ISBN 0-674-66480-9 (hardcover) / 0-674-66481-7 (paperback). The 1996 record and later paperback are the same work's reissue/format, not a separate work. Source coverage limit: official bibliographic records, the complete 11-chapter table of contents and partial Google Books/Perlego preview were checked; the complete 1994 text was not read. A 1994 review quotes selected original passages but does not replace primary text.
+source_chapter:候选原著章节：Introduction “Getting the Idea”与Chapter 7 “Children's Rights”（目录定位，正文未读）。解析文件内部锚点：6、9.1、4.1、7.1；“先称名”是本库操作化，不归为作者原文步骤。
 tags: [naming, reframe, childhood-philosophy, validation, first-step]
 related_skills: [cangjie-m84-no-standard-age, cangjie-m84-gauge-domain-audit, cangjie-m84-amnesia-return]
 ---
