@@ -1,0 +1,88 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 816,
+    "end": 822,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m173-stage-mapping-audit",
+      "related_skills": [
+        "cangjie-m173-three-domains-audit",
+        "cangjie-m173-orthogenetic-lens",
+        "cangjie-m173-five-question-domain-loop"
+      ],
+      "blob_sha": "8f9a9ccbbe125b172067cdcc1fd23f0344095869"
+    },
+    {
+      "id": "cangjie-m173-symbol-system-lens",
+      "related_skills": [
+        "cangjie-m173-three-domains-audit",
+        "cangjie-m173-orthogenetic-lens",
+        "cangjie-m173-cross-cultural-symbol-audit",
+        "cangjie-m172-symbol-system-analysis",
+        "cangjie-m174-artful-activity-lens",
+        "cangjie-m174-scribble-observation-loop"
+      ],
+      "blob_sha": "a806e057a4c75cee6dd0e44c9961f443bc8e1a16"
+    },
+    {
+      "id": "cangjie-m173-three-domains-audit",
+      "related_skills": [
+        "cangjie-m173-domain-transfer-test",
+        "cangjie-m173-stage-mapping-audit",
+        "cangjie-m173-five-question-domain-loop"
+      ],
+      "blob_sha": "6cac542564041c931a461e5d817bc810dd347865"
+    },
+    {
+      "id": "cangjie-m174-artful-activity-lens",
+      "related_skills": [
+        "cangjie-m174-double-immunity",
+        "cangjie-m174-four-stage-observation",
+        "cangjie-m174-syntax-before-semantics",
+        "cangjie-m173-symbol-system-lens"
+      ],
+      "blob_sha": "0895ef95bd8788c3bd159ce07323a857f8d9c782"
+    },
+    {
+      "id": "cangjie-m174-double-immunity",
+      "related_skills": [
+        "cangjie-m174-syntax-before-semantics",
+        "cangjie-m174-four-stage-observation",
+        "cangjie-m174-scribble-observation-loop",
+        "cangjie-m174-artful-activity-lens"
+      ],
+      "blob_sha": "a1ff78c6fc4bd5fa0949af15ef1f04b53f444507"
+    },
+    {
+      "id": "cangjie-m174-four-stage-observation",
+      "related_skills": [
+        "cangjie-m174-syntax-before-semantics",
+        "cangjie-m174-scribble-observation-loop",
+        "cangjie-m174-oscillation-permission",
+        "cangjie-m172-u-curve-observation"
+      ],
+      "blob_sha": "a0ba9476b91ab689fd746a3dd83ef89a38f44c01"
+    },
+    {
+      "id": "cangjie-m174-oscillation-permission",
+      "related_skills": [
+        "cangjie-m174-four-stage-observation",
+        "cangjie-m174-scribble-archive",
+        "cangjie-m174-scribble-observation-loop"
+      ],
+      "blob_sha": "b668106b94080bddb85fd6993d9d8166e667da6b"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
