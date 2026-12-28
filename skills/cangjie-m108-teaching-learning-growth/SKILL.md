@@ -3,8 +3,8 @@ name: cangjie-m108-teaching-learning-growth
 description: |
   当你发现"教了很多遍自己才真懂"，或想用输出倒逼自己与团队深化理解时使用。语言信号：「教是最好的学」「讲一遍才发现自己没懂」「为什么我讲完反而更清楚了」「怎么让教研组一起成长」。适用于备课与试讲、同伴教学、费曼式输出、复盘分享；不适用于把"相长"误当师生自动互学的场景。英文触发：teaching and learning grow together / learning by teaching / protégé effect / explain to learn / reflection through teaching.
 source_book: 《礼记·学记》 戴圣（编；旧题乐正克，传疑）
-source_edition: 当前解析底本所据《礼记·学记》的点校本、校勘本及具体版本未记录；经文编号与分段标签按现有解析材料保留，不将分析者分段误作原典正式章次。
-source_chapter: 嘉肴段；经文2；第2节核心立论③；第3节F3相长框架；第8节模型1「教学相长」；第5节真问题二；第7节纠偏二（其中节次、模型、论点、经文序号及流程编号为解析文件内部锚点；经文原句与传世篇章归属另行保留）
+source_edition: 《礼记·学记》，古汉语篇章，今本《小戴礼记》四十九篇之一；《礼记》编纂传统归戴圣，但《学记》篇章作者与成篇年代未定，旧题乐正克说不作定论。数字底本：Chinese Text Project《学记》页面说明以《武英殿十三经注疏》本《礼记正义》为底本，并列《阮元校刻十三经注疏》等版本；与中华古籍原文库17段全文对读。James Legge 1885年英译仅作辅助，不替代古汉语原文。原文全文17段已取得并逐段核对；注疏训诂未逐项完成。
+source_chapter:原文锚点：第3段“学然后知不足，教然后知困……故曰教学相长也”。核心机制为知不足/知困、自反/自强；不能直接等同师生权力平等或自动互学。旧解析文件节号和教学闭环均为内部锚点。
 tags: [teaching-learning-growth, learning-by-teaching, reflection, self-improvement, peer-teaching]
 related_skills: [cangjie-m108-five-step-reading-audit, cangjie-m108-shanyu-three-rules, cangjie-m108-yushi-sunmo, cangjie-m108-question-bell-rhythm]
 ---
