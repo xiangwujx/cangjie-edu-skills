@@ -2,8 +2,9 @@
 name: cangjie-m176-three-dim-nine-step-loop
 description: |
   当你想把"三维思维教育"从体检、净化到设计、探究、判断、守护整套落地，需要一条完整九步流程时使用。语言信号：「三维思维怎么落地」「从自查到收尾」「思维课完整设计」「先诊断再建构」。适用于思维课程设计、教师研修、研学三维任务设计；不适用于只需单点工具（如只做七因自查）或纯知识讲授。英文触发：three-dimension thinking nine steps / thinking education design loop / integrated thinking lesson.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 6解决问题逻辑·三维思维教育九步闭环；6九步实操案例（校园公平）；5第三至九环；9.1六个思维模型
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第9章“The Transactive Dimensions of Thinking”（pp.197–204）、第10章“Education for Critical Thinking”（pp.205–242）、第11章“Education for Creative Thinking”（pp.243–260）、第12章“Education for Caring Thinking”（pp.261–271）及第13章“Strengthening the Power of Judgment”（pp.272–293）。九步闭环为本Skill构造。
 tags: [three-dimensions, nine-step-loop, lesson-design, self-check, inquiry]
 related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconceptions-purifier, cangjie-m176-judgment-tentative]
 ---
@@ -26,7 +27,7 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconc
 
 机制是"诊断先行、三维贯穿、判断收束、好奇收尾"：前两步清理地基，第3—6步以某个真问题承载批判/创造/关怀三维的探究，第7步以合理论证达成暂定判断，第8步复盘三维是否现身（缺的那一维是下次设计点），第9步以"孩子们眼睛亮了吗"这一不可量化指标收尾——它是"七因之外的第八因"。
 
-李普曼明示：闭环迭代，而三维的交融在每一个探究共同体中继续生成。这套流程可迁移到思维课程、研学与教师研修的完整设计。
+Lipman强调三维思维在探究共同体中的交融与自我修正。本Skill据此构造九步闭环；九步顺序及“好奇心守护”作为第九步均为解析者设计，不是Lipman原著程序。
 
 ---
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconc
 - **问题**：班会课原是"宣读校规＋批评典型"的教导课，思维零参与，且方法狭隘、无判断、无探究。
 - **方法论的使用**：九步改造——②清第六误解（为学习而教≠为思维而教）；③三维定标（批判标准、创造方案、关怀感受）；④哲学载体（公平概念群）；⑤共同体建制（围圈、规则共建）；⑥探究运行（学生提真问题）；⑦判断收束（达成暂定判断）；⑧三维复盘（批判/创造/关怀各显形）；⑨好奇守护（孩子追问"明天还讨论吗"）。
 - **结论**：九步把一节零思维课改造为三维交融的探究课。
-- **结果**：没教任何知识，却训练了三维；追问"明天还讨论吗"的孩子是最高评分。
+- **结果**：该示例将学生主动追问作为观察目标；没有实际课堂数据时，不声称已经发生或证明教学有效。
 
 ### 案例 2：教师研修的七因读书会（9.2）
 - **问题**：如何让教师把本书方法用于自我研修。
@@ -124,6 +125,13 @@ related_skills: [cangjie-m176-seven-failures-diagnosis, cangjie-m176-six-misconc
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（6九步第一至九步、实操案例、5第三至九环、9.1多个模型多处佐证）／V2 ✓（可外推到思维课程、研学、教师研修等书中未明说的场景）／V3 ✓（"好奇心是七因之外的第八因、唯一不能量化的指标"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
