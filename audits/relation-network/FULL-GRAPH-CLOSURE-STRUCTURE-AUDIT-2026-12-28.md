@@ -313,3 +313,16 @@ M88与M148均有 `falsifiability-audit` 同名 Skill，但对象不同：M88侧�
 另有13张M116专门Skill的description短于80字符，但其trigger字段均有明确任务条件；4张Skill的trigger短于50字符，逐项检查后均为完整、具体的任务句，不属于空触发或占位描述。因此不为追求字数而扩写。
 
 **结论：**本轮未发现需要修改的触发元数据完整性问题。该检查证明字段存在和基本非空，不等同于语义质量或真实路由命中率验收。
+
+
+## 九、方法逻辑审计阶段补充（2026-12-28）
+
+进入全库方法逻辑闭合审计后，首批选择M58—M60共21张Skill逐项回读正文。20张完成针对性方法修订，M58 intuition-guard经审查暂不修改。修订涉及目标—证据匹配、结构提取判据、迁移测量、支架动态撤除、前概念侦测、情境设计、研究迭代与流程回退。逐项记录见：
+
+- `audits/method-closure/METHOD-LOGIC-CLOSURE-AUDIT-BATCH-01-2026-12-28.md`
+- `audits/method-closure/METHOD-LOGIC-CLOSURE-AUDIT-BATCH-02-2026-12-28.md`
+- `audits/method-closure/METHOD-LOGIC-CLOSURE-REPAIR-LOG-2026-12-28.md`
+
+因Skill正文更新，`NETWORK-908-WORKING.json` 中20个对应节点的文件SHA已刷新并回读核验。网络边、节点数及关联关系未因本轮方法修订而改变。快照中的 `generated_from_tree` 保留原图构建时的基树SHA，新增 `sha_refresh_date` 和说明字段区分“图构建基树”与“Skill文件SHA刷新”。
+
+**边界：**本节只记录M58—M60的第一阶段方法逻辑审计，不表示908张Skill的方法逻辑已经完成全量验收。下一步需对M58—M60修订后的组合调用链进行回归，再按目录顺序扩展到后续书目。
