@@ -10,7 +10,7 @@ source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: synthesis-tool; book-text-pending
 source_chapter: 第二编第四至七章（课程目标、课程内容、课程实施、课程评价）之间的编制关系；本 Skill 为本库跨章综合审查工具
 tags: [curriculum-design, coherence, consistency, curriculum-evaluation]
-related_skills: [cangjie-m116-evaluation-mode, cangjie-m116-course-analysis-five-step, cangjie-m116-implementation-orientation]
+related_skills: [cangjie-m116-evaluation-mode, cangjie-m116-course-analysis-five-step, cangjie-m116-implementation-orientation, cangjie-m113-four-questions-loop, cangjie-m117-alignment-audit, cangjie-m119-backward-design, cangjie-m163-assessment-loop]
 ---
 
 # 课程编制链条审查：目标—设计—实施—评价的连贯性
