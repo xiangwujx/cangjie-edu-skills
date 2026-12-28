@@ -1231,3 +1231,14 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 
 - 从当前catalog完整计算，正式Skill中存在10组同slug跨书候选，恰与既有审计记录中的10组一致；未发现新增同slug组。已记录的职责区分包括支架渐隐、九步循环、认知学徒制、教师知识分子、理论理论、隐性课程、可证伪性、行为目标、教师退隐和连接优先。该结果仅说明同slug候选集合已穷尽，不替代不同slug之间的语义相似性审查。
 - 对M58、M76、M94、M113、M131、M149、M167、M186八个分布式书目各抽取首项Skill，检查name、description、source_book、source_chapter、tags、related_skills及R/I/A1/A2/E/B结构与审计信息。8/8样本均具备所检查字段与章节，name与目录ID一致。此为分布式抽样，不得表述为907项元数据全量通过。
+
+
+## 七十七、M162《Cognition in Practice》公开原文证据与边界复核
+
+**来源更新：**检查Cambridge Core正式书目、目录、Introduction公开样章及Chapter 2–8章节摘要。Introduction支持认知分布于心智、身体、活动与文化安排的分析；章节摘要支持日常数学、超市、Weight Watchers、实践变化等主题。
+
+**证据限制：**尚未取得全书可逐页审阅的合法完整文本。除Introduction样章外，其余章节目前仅能核对目录与出版社摘要，不将摘要当作正文证据，也不据此确认具体实验细节、原话或统计结果。
+
+**Skill边界：**确认LPP正式框架属于Lave与Wenger 1991年后续著作；Hutchins 1995的distributed cognition属于后续理论参照；双场景训练、等值检查和情境审计均为Skill迁移。现有V2、V3、触发路由和跨Skill集成测试继续有效，但仅属桌面测试。
+
+详情见 `audits/m162/SOURCE-AND-LOGIC-AUDIT.md`。
