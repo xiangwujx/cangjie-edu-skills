@@ -1,12 +1,12 @@
 ---
 name: cangjie-m181-parental-alliance
 description: |
-  当你和伴侣（或其他成人）在管教上原则不一、一个立规矩一个拆规矩，或你发现孩子会钻空子、操纵成人时使用。语言信号：「他爸爸总拆我台」「孩子知道找谁就行」「我们俩说不到一块去」「规矩对他一套对我一套」。适用于夫妻育儿协商、教师与家长口径统一、管理层一致行动；不适用于高冲突或婚姻濒临破裂、单亲与隔代抚养前提缺席的场景。英文触发：parental alliance / consistent rules / united front / align before discipline.
+  当父母、照护者或教师在教育原则和界限上互相拆台，导致儿童面对不一致要求、利用成人分歧或无法获得稳定预期时使用。重点是成人之间先协商原则、再对儿童采取一致行动；若需要建立儿童参与的固定家庭会议或班会流程，使用 M129 民主会议Skill。英文触发：parental alliance / align caregivers before discipline / consistent adult boundaries.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part I “The Situation of the Parents”及Part III “The Efficient Methods”，关于父母关系、合作与教养一致性的讨论。父母同盟先行律是本Skill建构。
 tags: [alliance, consistency, cooperation, family-democracy, negotiation]
-related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-attribution-shift]
+related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, cangjie-m181-indulgence-control-diagnosis, cangjie-m181-attribution-shift, cangjie-m129-democratic-meeting-ritual]
 ---
 
 # 同盟先行律：原则一致、细节互补——先结盟，后育儿
@@ -49,26 +49,21 @@ related_skills: [cangjie-m181-task-separation-home, cangjie-m181-courage-model, 
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 你和伴侣在管教口径上不一致，孩子已经学会"找谁就行"。
-2. 你抱怨"他爸/他妈总拆我台"，却一直没坐下来谈原则。
-3. 你要做一项规则调整，需要成人之间先统一立场再宣布。
-4. 教师与家长、管理者与执行者在规则上互相拆台，你想修复一致性。
-5. 你想区分"原则问题必须一致"与"细节允许互补"。
+1. 父母或照护者在规则和教育原则上互相否定，孩子因此得到不一致的信息。
+2. 你需要在孩子面前保持原则一致，同时允许成人在细节上互补。
+3. 教师与家长或多个照护者需要先协商边界，再向儿童说明规则。
+4. 你希望避免把“成人统一”变成压制儿童意见的高压同盟。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他爸爸总拆我台 / 孩子知道找谁就行」
-- 「我们俩说不到一块去 / 规矩对他一套对我一套」
-- 「我说不行他说行 / 当着孩子面吵起来了」
-- 英文：parental alliance / consistent rules / united front / align before discipline
+- 「一个立规矩，一个总拆台」
+- 「孩子知道找谁就能改变决定」
+- 「成人之间先统一原则 / 如何避免双重标准」
+- 英文：parental alliance / align caregivers before discipline / consistent adult boundaries
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m181-task-separation-home` 的区别：课题分离处理亲子之间的主权边界，本 skill 处理成人之间的口径一致；先同盟才能一致地分离。
-- 与 `cangjie-m181-courage-model` 的区别：同盟要求立场一致，勇气示范要求孩子有理时敢于修正——后者是同盟的纠错阀。
-- 与 `cangjie-m181-indulgence-control-diagnosis` 的区别：定诊看单个父母的方式，同盟看两位成人之间是否互相抵消。
-
----
+- 与M129民主会议不同：M181先处理成人之间的原则一致和照护协作；M129建立儿童/成员参与倾听、表达和协商的固定会议机制。
 
 ## E — 可执行步骤 (Execution)
 
