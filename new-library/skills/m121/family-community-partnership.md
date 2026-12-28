@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_theme_boundary_only
 claim_status: edited_volume_themes_plus_analyst_operationalization
 tags: [reggio-emilia, family-partnership, community-education]
-related_skills: [cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-image-of-child-agency, cangjie-m121-emergent-project-inquiry, cangjie-m127-family-school-child-support, how-people-learn-four-perspective-learning-environment-design]
+related_skills: [cangjie-m121-pedagogical-documentation-cycle, cangjie-m121-image-of-child-agency, cangjie-m121-emergent-project-inquiry, cangjie-m127-family-school-child-support, how-people-learn-four-perspective-learning-environment-design, cangjie-m128-family-dialogue-circle, noddings-home-conditions-audit]
 ---
 
 # 家庭与社区伙伴关系：让教育经验连接家庭和地方文化
