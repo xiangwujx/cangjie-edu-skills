@@ -42,3 +42,5 @@ source_chapters:
 - public-and-professional-education-responsibility
 - method-as-ethics
 - moral-trinity-school-audit
+- cangjie-m140-theory-of-morals-and-community
+- cangjie-m137-character-formation-through-action
