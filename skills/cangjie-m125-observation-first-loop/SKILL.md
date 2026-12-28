@@ -114,7 +114,7 @@ related_skills: [cangjie-m125-environment-mismatch-diagnosis, cangjie-m125-prepa
 
 ## 相关 skills
 
-- part-of: `cangjie-m125-environment-mismatch-diagnosis`（第3步的专项诊断工具）
+- composes-with: `cangjie-m125-environment-mismatch-diagnosis`（闭环第3步调用的专项诊断工具）
 - composes-with: `cangjie-m125-prepared-environment`（第4步的环境重构技术）
 - composes-with: `cangjie-m125-teacher-withdrawal`（第5步的最小干预技艺）
 - audited-by: `cangjie-m125-control-of-error`（第6步用行为证据验证）
