@@ -1,12 +1,12 @@
 ---
 name: cangjie-m181-courage-model
 description: |
-  当你明知自己刚才的方式错了却因面子不肯承认，或想给孩子示范"不完美也配被爱"，需要把觉察转成可见动作时使用。语言信号：「我错了但说不出口」「承认了会不会没威信」「我就是做不到完美」「要不要跟孩子道歉」。适用于亲子道歉、错误示范、每周成长复盘与权威修复；不适用于为讨好而表演式道歉或用道歉放弃原则底线。英文触发：courage to apologize / model imperfection / admit mistakes to children / trustworthy authority.
+  当父母需要克服面子和完美主义，公开承认自己的错误、示范不完美中的勇气，并以此建立可信赖的权威时使用。重点是父母的勇气示范和自我成长，不提供冲突后的完整修复程序；若用户需要按步骤承认、和好并解决关系裂痕，使用 M129 的4R修复Skill。英文触发：parental courage / model imperfection / admit mistakes to children / trustworthy authority.
 source_book: *The Challenge of Parenthood* — Rudolf Dreikurs；中文译本：《父母：挑战》（程雨凡译，天地出版社，2023；另有玉冰译本）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1948, xvi + 334 pp., LCCN 48005711. New and revised ed., Hawthorn Books, New York, 1958, xviii + 334 pp., ISBN 0801511836. Chinese translations: *父母：挑战*, 程雨凡译, 天地出版社, 2023, ISBN 9787545574852, 428 pp.; 玉冰译, 时代文艺出版社, 2023, ISBN 9787538771114, 413/440 pp. (catalog records vary).
 source_chapter: Part III “The Efficient Methods”（p.53起），关于鼓励、父母示范、承认错误与亲子关系修复的讨论。勇气复利模型为本Skill建构。
 tags: [courage, apology, modeling, humility, growth]
-related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift, cangjie-m181-task-separation-home, cangjie-m181-fear-inventory-audit]
+related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift, cangjie-m181-task-separation-home, cangjie-m181-fear-inventory-audit, cangjie-m129-repair-over-blame]
 ---
 
 # 勇气复利：承认"我错了"是父母最高级的权威
@@ -49,26 +49,20 @@ related_skills: [cangjie-m181-parental-alliance, cangjie-m181-attribution-shift,
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 你刚才冲孩子发火或做错了决定，想道歉却怕失去威信。
-2. 你一直维持"完美父母"形象，孩子却越来越不敢跟你说真话。
-3. 你在众人面前为保面子推翻了原先的原则，事后后悔。
-4. 你想每周做一次家庭复盘，需要一条可执行的信任存款动作。
-5. 你接纳了"不完美的父母也配爱孩子"，但不知如何把它变成可见行为。
+1. 你知道自己对孩子做错了事，却因害怕失去权威而不肯承认。
+2. 你想向孩子示范：父母可以不完美，也能承担责任并持续成长。
+3. 你需要把勇气落实为承认错误、修正决定和持续复盘的行为。
 
 ### 语言信号（出现这些就应激活）
 
 - 「我错了但说不出口 / 承认了会不会没威信」
-- 「我就是做不到完美 / 要不要跟孩子道歉」
-- 「我当着人面说了狠话 / 我下不来台」
-- 英文：courage to apologize / model imperfection / admit mistakes to children / say I was wrong
+- 「怎样让孩子看到父母也会改正」
+- 「如何建立可信赖而非完美的权威」
+- 英文：parental courage / model imperfection / admit mistakes to children / trustworthy authority
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m181-parental-alliance` 的区别：同盟要求立场一致，本 skill 是同盟的纠错阀——孩子有理时双方共同修正需要勇气。
-- 与 `cangjie-m181-attribution-shift` 的区别：换边是内在的归因动作，本 skill 是外显的示范动作；先换边才知道该为什么道歉。
-- 与 `cangjie-m181-task-separation-home` 的区别：分离是结构安排，分离之后的道歉要说明"那是我的焦虑，不是你的问题"，需要本 skill。
-
----
+- 与M129的4R修复不同：M181强调父母主动示范勇气和不完美；M129提供冲突后承认、和好、解决的关系修复程序。
 
 ## E — 可执行步骤 (Execution)
 
