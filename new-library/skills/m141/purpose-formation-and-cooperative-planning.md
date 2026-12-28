@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Experience and Education (Macmillan, 1938)
 source_edition: "1938 original work; Chapter 6 text accessible and reviewed."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Complete 8-chapter text accessible in digitized reproduction; key passages across all chapters reviewed; not a page-image facsimile of the 1938 first printing"
 name: cangjie-m141-purpose-formation-and-cooperative-planning
 description: Turn impulses and desires into intelligent purposes through foresight, observation, memory, judgment, and cooperative planning.
 source_chapters:
   - "Chapter 6, The Meaning of Purpose"
-
+---
 # 目的形成与合作计划
 ## R — Role
 帮助学习者将冲动和愿望转化为能够指导行动的目的与计划。
