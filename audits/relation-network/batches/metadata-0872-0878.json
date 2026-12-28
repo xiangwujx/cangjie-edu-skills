@@ -1,0 +1,88 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 872,
+    "end": 878,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m181-projection-detector",
+      "related_skills": [
+        "cangjie-m181-attribution-shift",
+        "cangjie-m181-fear-inventory-audit",
+        "cangjie-m181-task-separation-home",
+        "cangjie-m180-mistaken-goals-translator"
+      ],
+      "blob_sha": "914e470288040ab9166f7193c7a86ce7d35ea815"
+    },
+    {
+      "id": "cangjie-m181-task-separation-home",
+      "related_skills": [
+        "cangjie-m181-attribution-shift",
+        "cangjie-m181-indulgence-control-diagnosis",
+        "cangjie-m181-parental-alliance",
+        "cangjie-m181-courage-model",
+        "cangjie-m180-mind-your-own-business"
+      ],
+      "blob_sha": "5e0bbf702c01a94d17bbea21225ea09309e45d3b"
+    },
+    {
+      "id": "cangjie-m182-clown-hat-detector",
+      "related_skills": [
+        "cangjie-m182-two-tasks-audit",
+        "cangjie-m182-public-discourse-gate",
+        "cangjie-m182-three-interests-check"
+      ],
+      "blob_sha": "07a4bd4a9a9e3aca52b13ff960581c4f9d5d6db9"
+    },
+    {
+      "id": "cangjie-m182-experience-ladder-triangle",
+      "related_skills": [
+        "cangjie-m182-knowledge-triage",
+        "cangjie-m182-three-interests-check",
+        "cangjie-m182-subject-experience-thinking",
+        "cangjie-m183-forest-before-trees"
+      ],
+      "blob_sha": "2b8148819e777600360335b255a2b3649acd690c"
+    },
+    {
+      "id": "cangjie-m182-knowledge-triage",
+      "related_skills": [
+        "cangjie-m182-two-tasks-audit",
+        "cangjie-m182-experience-ladder-triangle",
+        "cangjie-m182-subject-experience-thinking"
+      ],
+      "blob_sha": "26b7bcd8872a6f7fdfc157f660c131e529bb48c3"
+    },
+    {
+      "id": "cangjie-m182-public-discourse-gate",
+      "related_skills": [
+        "cangjie-m182-clown-hat-detector",
+        "cangjie-m182-two-tasks-audit",
+        "cangjie-m182-subject-experience-thinking",
+        "cangjie-m116-practical-inquiry-model"
+      ],
+      "blob_sha": "2a0de4a106a1e6227d4b48d25211556c4bf057b5"
+    },
+    {
+      "id": "cangjie-m182-subject-experience-thinking",
+      "related_skills": [
+        "cangjie-m182-knowledge-triage",
+        "cangjie-m182-experience-ladder-triangle",
+        "cangjie-m182-public-discourse-gate",
+        "cangjie-m111-writing-as-thinking"
+      ],
+      "blob_sha": "c71f17ac02a3eda7177ebce198e8f272608b28dd"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
