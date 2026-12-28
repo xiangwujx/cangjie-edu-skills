@@ -1,0 +1,84 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 641,
+    "end": 647,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m148-three-strategies",
+      "related_skills": [
+        "cangjie-m148-definition-reframe",
+        "cangjie-m148-tacit-knowledge-demo",
+        "cangjie-m148-component-diagnosis",
+        "cangjie-m148-falsifiability-audit"
+      ],
+      "blob_sha": "35c7cd76aa1e39d49543ef811c8895fd1ccfab34"
+    },
+    {
+      "id": "cangjie-m149-condition-matrix",
+      "related_skills": [
+        "cangjie-m149-outcome-classifier",
+        "cangjie-m149-task-analysis",
+        "cangjie-m149-nine-events-checklist"
+      ],
+      "blob_sha": "e5f2c670c1fa43ba10c85c538d559c359930b6f7"
+    },
+    {
+      "id": "cangjie-m149-five-step-design",
+      "related_skills": [
+        "cangjie-m149-task-analysis",
+        "cangjie-m149-condition-matrix",
+        "cangjie-m149-nine-events-checklist",
+        "cangjie-m149-transfer-test"
+      ],
+      "blob_sha": "62ce82d9b13726054859f3ed33ae92cd86e094dc"
+    },
+    {
+      "id": "cangjie-m149-learning-hierarchy",
+      "related_skills": [
+        "cangjie-m149-task-analysis",
+        "cangjie-m149-outcome-classifier",
+        "cangjie-m149-transfer-test"
+      ],
+      "blob_sha": "a3a86e4ecb2b61a2d401d39a93f1200eb9769ee8"
+    },
+    {
+      "id": "cangjie-m149-nine-events-checklist",
+      "related_skills": [
+        "cangjie-m149-condition-matrix",
+        "cangjie-m149-transfer-test",
+        "cangjie-m149-five-step-design"
+      ],
+      "blob_sha": "7980efed5860472a80cadeef3e5399cecc800912"
+    },
+    {
+      "id": "cangjie-m149-outcome-classifier",
+      "related_skills": [
+        "cangjie-m149-learning-hierarchy",
+        "cangjie-m149-condition-matrix",
+        "cangjie-m149-transfer-test"
+      ],
+      "blob_sha": "ada89188f9f124f15bef2d4c3dcd572f8a71e2e1"
+    },
+    {
+      "id": "cangjie-m149-task-analysis",
+      "related_skills": [
+        "cangjie-m149-learning-hierarchy",
+        "cangjie-m149-condition-matrix",
+        "cangjie-m149-transfer-test"
+      ],
+      "blob_sha": "5101cd47b09451d11bd62d7f2f677076b525ac9c"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
