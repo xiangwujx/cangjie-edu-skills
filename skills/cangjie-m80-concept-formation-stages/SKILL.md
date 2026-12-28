@@ -3,7 +3,8 @@ name: cangjie-m80-concept-formation-stages
 description: |
   当你看到一个人对概念的理解停在表面、想诊断他处在概念形成的哪个阶段时使用。语言信号：「他似懂非懂」「概念乱成一团」「怎么才算真懂」「从死记到理解」。适用于概念教学诊断、学习评估、概念设计实验、自我概念梳理；不适用于纯技能动作或约定性符号的记忆。英文触发：concept formation / stages of concepts / syncretic heaps / pseudoconcept / true concept.
 source_book: 《思维与语言》 列夫·谢苗诺维奇·维果茨基
-source_chapter: 第5章「概念形成的实验研究」；#4.2「概念形成的四阶段（Four Stages of Concept Formation）」；论点六；#2.2「理论革新·人工词实验」
+source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号按现有材料保留，尚未完成与其他版次的逐项比对。
+source_chapter: 第5章「概念形成的实验研究」；#4.2「概念形成的四阶段（Four Stages of Concept Formation）」；论点六；#2.2「理论革新·人工词实验」（其中“#4.2/#6/#9.1/立论编号/论点编号”等为解析文件内部锚点；明确列出的原著章号与章节标题另行保留）
 tags: [concept-formation, stages, diagnosis, pseudoconcept, experiment]
 related_skills: [cangjie-m80-concept-dual-track, cangjie-m80-language-mediation, cangjie-m80-private-speech-protection]
 ---
