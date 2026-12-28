@@ -4,7 +4,7 @@ description: |
   当学习者长期学习负荷过高、休息不足、运动时间被挤占，或课程安排忽视身体发育时使用。语言信号：「学习时间太长」「睡眠和运动被挤占」「过度学习」「如何平衡学习与身体发展」。适用于学校作息、家庭学习安排和青少年身心发展支持；不用于诊断或治疗健康问题。英文触发：physical development / over-study / workload balance / rest and exercise.
 source_book: *Education: Intellectual, Moral, and Physical* — Herbert Spencer；中文译本：《教育论：智育、德育和体育》
 source_edition: London: Williams and Norgate, 1861, vi + 190 pp. (catalogued as stereotyped, third thousand; the New York issue differs in pagination). Google Books lists a full-view 1861 London 190-page edition; the searchable full-text witness used for passage checks is the 1911 *Essays on Education and Kindred Subjects* reprint, which preserves Spencer's May 1861 preface and four essays. Reprint pagination is not transferred to the 1861 edition.
-source_chapter: 第四篇“Physical Education”，关于身体发育、营养、衣着、运动、休息与过度学习的讨论。现代负荷监测与健康边界为本Skill的安全化操作化，不把Spencer的19世纪营养学细节当作当代医学建议。
+source_chapter: 第四篇“Physical Education”（1861伦敦版，pp. 144–190），关于身体发育、营养、衣着、运动、休息与过度学习的讨论。现代负荷监测与健康边界为本Skill的安全化操作化，不把Spencer的19世纪营养学细节当作当代医学建议。
 tags: [physical-education, development, workload, rest, recovery, over-study]
 related_skills: [cangjie-m164-natural-play, cangjie-m164-interest-principle, cangjie-m164-recapitulation]
 ---
