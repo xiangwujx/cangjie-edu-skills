@@ -1,6 +1,7 @@
 ---
 name: noddings-education-for-care-and-life
 source_book: Nel Noddings, Starting at Home: Caring and Social Policy (2002)
+source_chapters: "Chapters 10 and 14 (TOC-level anchors; core education claim supported by publisher summary)"
 status: accepted
 acceptance_scope: internal_coherence_only
 source_coverage: publisher_summary_and_toc
