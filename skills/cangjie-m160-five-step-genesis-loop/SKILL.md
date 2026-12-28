@@ -125,7 +125,7 @@ related_skills: [cangjie-m160-knowledge-dichotomy, cangjie-m160-schema-governanc
 
 ## 审计信息
 
-- **验收状态**：V1书目与版本边界通过；1970年Columbia版官方预览核对版权页与开篇，1971年Norton Library重印本全文可检索，版权标注©1970 Columbia University Press，已针对四场讲座关键段落核对。该重印本作为完整文本见证，不冒称1970年首印扫描。直接来源技能为genetic-audit、knowledge-dichotomy、schema-governance及新增operation-structure-audit；five-step-genesis-loop为跨讲座综合；conflict-design与convergence-decision为分析者迁移；equilibration-engine为Piaget后续理论补充，不是本书直接蒸馏。V2合成场景测试与V3概念性边界审查待完成。
+- **验收状态**：V1书目与版本边界通过；1970年Columbia版官方预览核对版权页与开篇，1971年Norton Library重印本全文可检索，版权标注©1970 Columbia University Press，已针对四场讲座关键段落核对。该重印本作为完整文本见证，不冒称1970年首印扫描。直接来源技能为genetic-audit、knowledge-dichotomy、schema-governance及operation-structure-audit；five-step-genesis-loop为跨讲座综合；conflict-design与convergence-decision为分析者迁移；equilibration-engine为Piaget后续理论补充，不是本书直接蒸馏。V2已完成合成场景测试，V3已完成概念性反例与边界审查；两者不代表真实学习者或组织实践验证。
 - **目标原著**：Jean Piaget, *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862。该书为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座（系列第8号）。
 - **同名/近名作品区分**：Piaget另于1970年出版法文 *L'épistémologie génétique*（Presses Universitaires de France）。该法文书的英文译本是Wolfe Mays译 *The Principles of Genetic Epistemology*（1972），不是Eleanor Duckworth译的四场Woodbridge讲座。
 - **中文译本关系**：《发生认识论原理》，王宪钿等译，商务印书馆，1981，113页，ISBN 9787100008464。馆藏与出版书目将其来源标为英文 *The Principles of Genetic Epistemology*（Wolfe Mays译本），故它与目标书属于相关但不同的文本，不能当作1970年 *Genetic Epistemology* 的直接中文译本。
