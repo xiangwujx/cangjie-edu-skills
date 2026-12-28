@@ -6,7 +6,7 @@ source_book: 《社会中的心理》 列夫·维果茨基
 source_edition: Target edition: L. S. Vygotsky, *Mind in Society: The Development of Higher Psychological Processes*, Harvard University Press, 1978, 159 pages, edited by Michael Cole, Vera John-Steiner, Sylvia Scribner and Ellen Souberman, ISBN 0-674-57629-2. This is an English edited anthology, not a book compiled by Vygotsky himself. Its chapters combine different source texts (1930 unpublished manuscript, c.1931 manuscript/1960–1983 Russian collection, 1933 lecture/1966 article, 1935 posthumous collection) and editorial insertions. Source coverage limit: the 1978 Editors' Preface, relevant 1931/1935 Russian source texts and 1933 lecture's 1966 Russian publication were consulted; the 1930 source text for Chapters 1–4 remains textually disputed and is not treated as an authenticated original Russian manuscript.
 source_chapter: 第5章「方法问题」；第四节「解析本书方法论·六项方法/五项技术动作」；第五节「表5-2 发-1 可检验性」；第四节三「弱点一：样本与对照」；第六节 J10；表4-1、表4-2（其中“第二/三/四/五/六/七节、2.2/2.3/4.2/5.1/6.1/6.2/9.1/9.2、模型/表格/论点编号”等为解析文件内部锚点；明确列出的原著章号与标题另行保留）；所列章号为1978年编辑集本目录章号，不等同单一俄文原著章节；第1—4章1930年源稿作者归属及原始文本存在争议，须按章节来源追踪表区分作者文本与编辑插入。解析文件内部节次/模型编号仍为内部锚点。
 tags: [method, double-stimulation, unit-analysis, observation, microgenesis]
-related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-internalization-two-stage, cangjie-m82-mediation-triangle, cangjie-m82-steelman-pairing-critique]
+related_skills: [cangjie-m82-zpd-calibration, cangjie-m82-internalization-two-stage, cangjie-m82-mediation-triangle, cangjie-m82-steelman-pairing-critique, cangjie-m82-mediation-boundary-guard]
 ---
 
 # 单元分析与双重刺激：看见符号在任务中发生
