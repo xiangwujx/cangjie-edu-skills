@@ -2,8 +2,9 @@
 name: cangjie-m174-double-immunity
 description: |
   当你或他人面对儿童画（或任何稚拙作品）时，要么过度浪漫地读成"小毕加索的天才流露"，要么轻蔑地判为"乱涂垃圾"，想要第三种更克制、更尊重的解读方式时使用。语言信号：「这是小天才画的吧」「这不就是乱涂吗」「怎么评价孩子的画」「别过度解读」。适用于儿童艺术欣赏、作品点评、家长沟通、反过度诠释；不适用于需要专业艺术批评的成人作品，也不把"悬置"当作永久沉默。英文触发：double immunity / meaning suspension / over-interpretation / children's art appreciation.
-source_book: 《艺术般的涂鸦》 霍华德·加德纳
-source_chapter: 第1节「问题意识」；第2节核心立论其三；第4节（一）意义单元；第5节涂鸦观察法·第三步；第6节金句④⑦；意义章【转述·推断：归属】
+source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
+source_edition: 1st ed., Basic Books, New York, 1980, 280 pp., ISBN 0465004512. Paperback reprint, Basic Books, 1982, ISBN 9780465004553. Chinese translation: *艺术涂抹：论儿童绘画的意义*, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. Important external source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969.
+source_chapter: 全书关于儿童涂鸦意义、成人解释与艺术理解的讨论。双重免疫是本Skill构造的诠释纪律，不是Gardner原著正式术语。
 tags: [meaning-suspension, double-immunity, description, anti-projection, interpretation-ethics]
 related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-four-stage-observation, cangjie-m174-scribble-observation-loop]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-four-stage-o
 
 加德纳的"问题意识"是"诠释的通货膨胀"：浪漫主义者把涂鸦读成小大师的杰作，形式主义者读成无意义的形态样本，发展主义者读成阶段副产品。他的对策是"意义悬置"的纪律——先描述形态的发生学，再问符号地位，最后才谨慎谈意义。
 
-机制是"双重免疫 + 描述改写"：对同一幅作品，先分别写出"杰作诠释"与"垃圾判定"两种文本，然后删除两者，改写成纯粹的形态描述。它对抗两种极端——既反"杰作论消费"（把儿童画当纯真心智消费），也反"垃圾论忽视"（把涂鸦当无意义噪声）。加德纳强调：涂鸦自有其艺术性（artful），但意义在儿童的实践里，不在成人投射里。
+机制是"双重免疫 + 描述改写"：对同一幅作品，先分别写出"杰作诠释"与"垃圾判定"两种文本，然后删除两者，改写成纯粹的形态描述。它对抗两种极端——既反"杰作论消费"（把儿童画当纯真心智消费），也反"垃圾论忽视"（把涂鸦当无意义噪声）。本Skill主张先描述儿童作品的形态与创作情境，再谨慎提出意义解释；这是诠释伦理的操作化，不应将“意义只在儿童实践、不在成人解释”写成Gardner原著的排他性结论。
 
 这一操作可迁移到一切"过度诠释"场景：儿童作品点评、用户反馈解读、文本分析——凡需"让对象自己说话"，先做双重免疫改写。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-four-stage-o
 - **问题**：如何避免对儿童画的两种误读？
 - **方法论的使用**：对同一幅涂鸦先写"杰作诠释"再写"垃圾判定"，然后删除两者、改写为形态描述，对比三种文本的信息量。
 - **结论**：描述优先于投射——意义须在诠释的克制中显形。
-- **结果**：形成"双重免疫"操作，成为儿童艺术欣赏的通用免疫法。
+- **结果**：形成一项帮助家长减少过度夸赞与轻蔑否定的练习；它是本Skill构造的工具，不是经验证的通用评价法。
 
 ### 案例 2：意义悬置的伦理（第1节·问题意识 / 意义章【转述·推断：归属】）
 - **问题**：成人如何面对儿童画的意义？
@@ -119,6 +120,12 @@ related_skills: [cangjie-m174-syntax-before-semantics, cangjie-m174-four-stage-o
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第1节问题意识、第2节核心立论其三、第4节意义单元、第5节第三步、第6节金句④⑦多处佐证）／V2 ✓（可外推到用户反馈解读、文本分析、作品点评等书中未明说场景）／V3 ✓（"描述优先于投射""双重免疫"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术般的涂鸦》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1980年英文原著、1982年平装本及1994年中文译本书目信息核对通过；凯洛格四阶段模型的来源归属已纠正；其余模型与案例仅部分核对。V2 未独立测试（观察流程、作品档案和家长点评仅为纸面迁移）；V3 未系统检验（四阶段跨文化普遍性、艺术发展与年龄/能力关系、意义指派的先后顺序未完成实证审查）。
+- **原著底本**：Howard Gardner, *Artful Scribbles: The Significance of Children's Drawings*. New York: Basic Books, 1980, 280 pp., ISBN 0465004512.
+- **平装再版**：Basic Books, 1982, ISBN 9780465004553.
+- **中文译本**：《艺术涂抹：论儿童绘画的意义》，霍华德·加德纳著，兰金仁、高金利译，中国商业出版社，1994，ISBN 9787504428387。
+- **关键外部来源**：Rhoda Kellogg, *Analyzing Children's Art*. Palo Alto: National Press Books, 1969. “放置—形状—设计—图像”四阶段分类及大量儿童画档案主要归于Kellogg；Gardner在本书中分析并借助其研究，不应把四阶段模型或“百万张档案”的原始采集工作归为Gardner原创。
+- **理论归属规则**：儿童涂鸦、图像形成、符号实践、艺术活动与意义解释等为Gardner本书讨论；四阶段形态分类源自Kellogg；符号系统理论的重要来源包括Nelson Goodman。双重免疫、涂鸦观察五步法、阶段定位卡、成长档案和句法—语义观察流程均为本Skill建构。
+- **文本核验限制**：已核对版本信息及Kellogg/Gardner的基本来源边界；本轮未逐页核验全书。解析材料内部的“第1节—第6节”编号不是Gardner原著章节编号。四阶段序列不应作为固定年龄标准或所有儿童必经的普遍阶梯。
+- **书目核对来源**：Basic Books书目；Howard Gardner官方履历；中国商业出版社1994年译本馆藏记录；Kellogg 1969年原著书目。
+- **审计日期**：2026-12-28
