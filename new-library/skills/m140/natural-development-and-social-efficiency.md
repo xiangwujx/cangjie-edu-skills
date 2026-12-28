@@ -1,13 +1,15 @@
 ---
 source_book: John Dewey, Democracy and Education (Macmillan, 1916)
 source_edition: "Original English 1916 edition; complete public-domain text accessible; chapter-aligned review."
-claim_status: accepted
----
+claim_status: [original_explicit, textual_synthesis, operationalization]
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "1916 first-edition public-domain English text accessible; title page, full contents, summaries and key chapter passages inspected; not page-by-page commentary"
 name: cangjie-m140-natural-development-and-social-efficiency
 description: Reconcile individual development and social contribution without reducing education to either impulse-following or external utility.
 source_chapters:
   - "Chapter IX, Natural Development and Social Efficiency as Aims, pp. 130–145"
-
+---
 # 自然发展与社会效能目标协调
 ## R — Role
 审查教育目标是否兼顾个体能力发展、社会参与和经验丰富性。
