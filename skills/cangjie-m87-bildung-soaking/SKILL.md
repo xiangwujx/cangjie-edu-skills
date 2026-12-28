@@ -3,8 +3,8 @@ name: cangjie-m87-bildung-soaking
 description: |
   当你在绩效社会里追求速效教育、想用短期培训速成素养，或想设计长期的语言/文化/经典浸润方案时使用。语言信号：「能不能速成」「多久能见效」「只读经典有没有用」「这里太急功近利了」。适用于课程长期规划、阅读/经典养成、企业文化建设、自我涵养；不适用于需快速上岗的技能训练或应急培训。英文触发：Bildung / slow education / long-term cultivation / classical浸润 / anti-quick-fix.
 source_book: 《什么是教育》 卡尔·西奥多·雅斯贝尔斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著章号和章名按现有材料保留，解析文件的节次、模型、论点和步骤编号尚未与原著目录逐项核对。
-source_chapter: 第13—16章「陶冶过程／陶冶的科学性／大众的教育／对陶冶的批判」；4.2「核心概念精释·陶冶」；六.第七步「陶冶浸润」（其中4.1/4.2/2.2/2.3/5/6/7.2/9.1/9.2及模型、步骤、论点编号为解析文件内部锚点；明确列出的原著章号与标题另行保留）
+source_edition: Target work: Karl Jaspers, *Was ist Erziehung? Ein Lesebuch*, selected, arranged and introduced by Hermann Horn, R. Piper & Co., München, 1977 first edition, 388 pages. The 1981 Deutscher Taschenbuch Verlag (dtv 1617), 387-page edition is an authorized unchanged reprint of the 1977 copyright text; the 1992 Piper edition, 388 pages, is the second edition. The 1983 Chinese title 《甚么是教育》 translates Horn's edited reader, not an education monograph independently authored by Jaspers. Source coverage limit: 1992 edition contents/front matter and 1977/1981/1992 bibliographic records checked; relevant original passages from Jaspers, *Die Idee der Universität* (1923) were read; the 1946 revised edition was cross-checked separately. Other selections in Horn's reader have not all been traced to their original Jaspers works.
+source_chapter:Horn选编本1992年版正式主题锚点：A部II “Meditationen über Bildung”（p.108）及A部VII “Erziehung und Überlieferung”（p.224）。这些是Horn的主题编排，选文来自Jaspers多部哲学著作；尚未逐段追溯全部原始作品。旧解析文件的“第13—16章”、4.2与六.第七步均为内部锚点；“慢浸润”不是已核实的Jaspers原句或固定方法。
 tags: [bildung, slow-education, cultivation, classical, long-term]
 related_skills: [cangjie-m87-nine-step-loop, cangjie-m87-soul-signal-watch, cangjie-m87-outsourcing-audit, cangjie-m87-type-diagnosis]
 ---
