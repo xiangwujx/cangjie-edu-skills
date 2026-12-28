@@ -1,0 +1,86 @@
+{
+  "schema": "cangjie-skill-relation-graph/v1",
+  "repository": "xiangwujx/cangjie-edu-skills",
+  "branch": "main",
+  "batch": {
+    "start": 578,
+    "end": 584,
+    "total": 907
+  },
+  "nodes": [
+    {
+      "id": "cangjie-m139-suspended-judgment",
+      "related_skills": [
+        "cangjie-m139-reflective-thinking-lens",
+        "cangjie-m139-perplexity-first",
+        "cangjie-m139-attitude-skill-unity"
+      ],
+      "blob_sha": "2704fff11efefccb6cd378ad9dbaf200f79ebc19"
+    },
+    {
+      "id": "cangjie-m140-anti-preparationism",
+      "related_skills": [
+        "cangjie-m140-experience-loop",
+        "cangjie-m140-five-question-filter",
+        "cangjie-m140-miseducation-alert"
+      ],
+      "blob_sha": "946f5660fcd7a471d91ecd1351a1bfe31df3b1af"
+    },
+    {
+      "id": "cangjie-m140-embryonic-society-design",
+      "related_skills": [
+        "cangjie-m140-experience-redesign-seven-step",
+        "cangjie-m140-experience-loop",
+        "cangjie-m140-miseducation-alert",
+        "cangjie-m142-school-community",
+        "cangjie-m142-method-as-ethics",
+        "cangjie-m126-capability-first-design",
+        "cangjie-m79-care-education-four"
+      ],
+      "blob_sha": "20a9ca5e9b8c3568378e9f7a260f05a0c163f56e"
+    },
+    {
+      "id": "cangjie-m140-experience-loop",
+      "related_skills": [
+        "cangjie-m140-five-question-filter",
+        "cangjie-m140-experience-redesign-seven-step",
+        "cangjie-m140-miseducation-alert"
+      ],
+      "blob_sha": "ab95bd9c648730e23077c3b6c450a0163db38c1c"
+    },
+    {
+      "id": "cangjie-m140-experience-redesign-seven-step",
+      "related_skills": [
+        "cangjie-m140-experience-loop",
+        "cangjie-m140-five-question-filter",
+        "cangjie-m140-embryonic-society-design"
+      ],
+      "blob_sha": "d6ff3b3a1b55e21380ca0f7472ad717c070eae9a"
+    },
+    {
+      "id": "cangjie-m140-five-question-filter",
+      "related_skills": [
+        "cangjie-m140-experience-loop",
+        "cangjie-m140-anti-preparationism",
+        "cangjie-m140-miseducation-alert"
+      ],
+      "blob_sha": "934115099b72d98e35cf111ed502c5ef5409aace"
+    },
+    {
+      "id": "cangjie-m140-miseducation-alert",
+      "related_skills": [
+        "cangjie-m140-five-question-filter",
+        "cangjie-m140-experience-loop",
+        "cangjie-m140-experience-redesign-seven-step"
+      ],
+      "blob_sha": "f548cb8a0dcb29584294fa6a3032ba5bb78e1e3c"
+    }
+  ],
+  "audit_status": {
+    "dangling_reference": "pending global node closure",
+    "directionality": "typed semantic review required",
+    "cycles": "not yet evaluated",
+    "isolated_nodes": "not yet evaluated",
+    "duplicate_triggers": "not yet evaluated"
+  }
+}
