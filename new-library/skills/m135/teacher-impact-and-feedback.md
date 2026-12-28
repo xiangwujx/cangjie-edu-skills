@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+related_skills: [cangjie-m109-feedback-calibration, cangjie-m120-specific-feedback-not-label-praise, cangjie-m137-teacher-pedagogical-tact, how-people-learn-teacher-learning-professional-community]
 name: cangjie-m135-teacher-impact-and-feedback
 description: |
   改进教学时，检查教师专业判断、教学清晰度、反馈质量和对学习证据的响应。
