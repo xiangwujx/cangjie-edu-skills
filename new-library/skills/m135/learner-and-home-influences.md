@@ -10,6 +10,7 @@ status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
 source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+related_skills: [cangjie-m127-family-school-child-support, cangjie-m121-family-community-partnership, noddings-home-conditions-audit]
 name: cangjie-m135-learner-and-home-influences
 description: |
   分析学习结果时，识别学生先备知识、期待、动机与家庭支持等背景因素。
