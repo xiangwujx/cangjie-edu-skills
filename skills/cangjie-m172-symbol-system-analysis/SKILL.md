@@ -2,8 +2,9 @@
 name: cangjie-m172-symbol-system-analysis
 description: |
   当你要备课、评作品或做跨媒介设计，想搞清楚"这门艺术/这个作品到底用什么符号在表意"，或困惑于两种媒介为何不能互相照搬时使用。语言信号：「这门课的核心符号是什么」「为什么改编成另一种媒介就变味」「线条和音高到底差在哪」。适用于艺术教学、跨媒介设计、作品解读、符号学分析；不适用于纯技术操作流程。英文触发：symbol system / representation / notation / goodman / cross-medium / medium specificity.
-source_book: 《艺术、心灵与大脑》 霍华德·加德纳
-source_chapter: 第2节 核心立论其三；F3 符号系统；第4节 符号单元（绘画线条vs音乐音高）；第5节 零点观察法第二步；第6节 金句④
+source_book: *Art, Mind, and Brain: A Cognitive Approach to Creativity* — Howard Gardner；中文译本：《艺术·心理·创造力》（齐东海等译，2008）。
+source_edition: 1st ed., Basic Books, New York, 1982, xx + 380 pp., ISBN 046500444X (ISBN-13 9780465004447), LCCN 82070846. Paperback reprint, Basic Books, 1984, ISBN 9780465004454. Chinese translation: *艺术·心理·创造力*, 齐东海等译, 中国人民大学出版社, 2008, ISBN 9787300096049, 351 pp.
+source_chapter: Part I “Masters”，尤其“Structures and Symbols”（p.3起）及Nelson Goodman相关讨论；符号系统的理论来源须同时参照Goodman原著。
 tags: [symbol-system, representation, notation, goodman, cross-medium, arts-education]
 related_skills: [cangjie-m172-three-pillar-audit, cangjie-m172-art-as-lab, cangjie-m172-u-curve-observation, cangjie-m172-disciplined-intuition]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m172-three-pillar-audit, cangjie-m172-art-as-lab, cangj
 
 ## I — 方法论骨架 (Interpretation)
 
-符号系统是全书的地基：艺术之所以是认知，在于它是一套表征符号系统——绘画用线条、色彩、构图，音乐用音高、节奏、和声，舞蹈用身体动作。不同艺术使用不同的符号，符号差异即认知差异。加德纳借古德曼（Goodman）的符号系统哲学作为概念地基。
+符号系统是全书的地基：艺术之所以是认知，在于它是一套表征符号系统——绘画用线条、色彩、构图，音乐用音高、节奏、和声，舞蹈用身体动作。不同艺术媒介使用不同的符号资源与表征方式，这会影响作品表达与理解；符号差异不等于认知差异，更不意味着不同艺术之间完全不可比较。加德纳借古德曼（Goodman）的符号系统哲学作为概念地基。
 
 机制是"识别符号→比较符号→理解认知差异"：先问"这门艺术/这件作品用什么符号表意"，再比较它与其他媒介符号的区别，从而理解为何同一内容换成另一媒介就"变味"——不是内容变了，是符号系统变了。它对抗的是"媒介无差别论"——以为把画改成语、把小说改成电影只是形式转换，忽略符号系统本身塑造认知。
 
@@ -34,7 +35,7 @@ related_skills: [cangjie-m172-three-pillar-audit, cangjie-m172-art-as-lab, cangj
 - **问题**：不同艺术为何认知方式不同？
 - **方法论的使用**：比较绘画的线条符号与音乐的音高符号，指出符号差异即认知差异。
 - **结论**：每种艺术是独立的表征符号系统。
-- **结果**：为艺术认知提供概念地基，支撑"艺术是认知"的纲领。
+- **结果**：为分析艺术表征提供概念工具；符号系统理论的重要来源包括Nelson Goodman，不应将其全部归为Gardner原创。
 
 ### 案例 2：符号分析落为备课方法（第5节 零点观察法第二步／第8节 实操）
 - **问题**：艺术课教师如何把符号论用于实践？
@@ -114,8 +115,19 @@ related_skills: [cangjie-m172-three-pillar-audit, cangjie-m172-art-as-lab, cangj
 - contrasts-with: `cangjie-m172-u-curve-observation`（符号机制 vs 发展阶段）
 - audited-by: `cangjie-m172-disciplined-intuition`（符号可分析性 vs 默会知识）
 
+## 外部理论来源
+
+- Goodman, N. (1968). *Languages of Art: An Approach to a Theory of Symbols*. Indianapolis: Bobbs-Merrill.（本书相关符号系统论述的重要理论来源。）
+
 ## 审计信息
 
-- **三重验证**：V1 ✓（第2节立论其三、F3框架、第4节符号单元、第5节第二步、第6节金句④多处佐证，均【转述·推断】）／V2 ✓（可外推到跨媒介设计、多模态内容等书中未明说场景）／V3 ✓（"符号差异即认知差异""符号分析工具性大于理论性"为反直觉判断）
-- **来源文件**：霍华德·加德纳《艺术、心灵与大脑》Y.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1982年英文原著书目信息、五部分结构及主要主题锚点核对通过；七项Skill的模型归属、U形曲线解释和应用案例仅部分核对。已核对Basic Books 1982年版书目（xx + 380页，ISBN 046500444X）及1984年平装本信息，并核对2008年中文译本书目。V2 未独立测试（课程、作品档案与专家经验迁移仅为纸面推演）；V3 未系统检验（U形曲线的普遍性、艺术创造力测量、跨文化差异与符号系统边界未完成实证检验）。
+- **原著底本**：Howard Gardner, *Art, Mind, and Brain: A Cognitive Approach to Creativity*. New York: Basic Books, 1982, xx + 380 pp., ISBN 046500444X / 9780465004447, LCCN 82070846.
+- **平装再版**：Basic Books, 1984, ISBN 9780465004454.
+- **中文译本**：《艺术·心理·创造力》，霍华德·加德纳著，齐东海等译，中国人民大学出版社，2008，ISBN 9787300096049，351页。
+- **正式结构**：Part I “Masters”（从大师、结构与符号切入）；Part II “Artistic Development in Children”（一般艺术发展、不同艺术媒介的发展、特殊儿童）；Part III “On Education and Media: The Transmission of Knowledge”；Part IV “The Breakdown of Mind”；Part V “The Heights of Creativity”。本书不是按“艺术发展—艺术创造力—艺术知识”三支柱正式分部。
+- **理论归属规则**：儿童艺术发展的U形曲线、艺术与符号系统、创造力、艺术教育与认知等主题来自原著；“三支柱审计”“艺术作为认知实验室”“有训练的直觉”作为统一教学模型、成长档案法及跨领域审计流程均为本Skill的概括或迁移，不得冒充Gardner原著正式命名的模型。
+- **外部理论来源**：Nelson Goodman的符号系统理论是本书相关论述的重要理论来源之一；符号系统概念应同时参照Goodman原著，不能把其理论贡献全部归于Gardner。
+- **文本核验限制**：已核对书目、五部分目录与部分可检索正文；未逐页审计全书。U形曲线是特定艺术发展研究中的观察模式，不是所有儿童、所有艺术媒介都必然遵循的普遍发展定律；不能仅凭曲线推断学校教育是唯一原因。
+- **书目核对来源**：Basic Books/Hachette书目；Howard Gardner Harvard官方履历；Google Books与Open Library目录；中国人民大学出版社2008年中文译本馆藏记录。
+- **审计日期**：2026-12-28
