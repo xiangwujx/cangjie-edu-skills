@@ -121,6 +121,7 @@ related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construc
 - composes-with: `cangjie-m88-perceptual-learning-window`（区分证据与推断）
 - composes-with: `cangjie-m88-dual-trace-memory`（区分已验证与推测部分）
 
+- contrasts-with: `cangjie-m148-falsifiability-audit`（M88侧重科学假说与实验/观察证据的承重审查；M148侧重理论主张的可证伪条件与竞争解释）
 ## 审计信息
 
 - **三重验证**：V1 ✓（合规说明纠偏、6.3金句核验、7.5三则误读、7.1/7.3多处佐证）／V2 ✓（可外推到科普核验、引用审校、辟谣等书中未明说场景）／V3 ✓（"最响亮的口号是最不精确的改写""提出假设≠已证明"为反直觉判断）
