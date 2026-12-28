@@ -3,7 +3,7 @@ name: cangjie-m157-gear-model
 description: |
   当一个孩子/学习者对某学科（尤其数学）恐惧、学不进去，你想找到他特有的"理解引擎"和恐惧来源，而非泛泛鼓励或使用统一教法时使用。语言信号：「他就是怕数学」「怎么教都不开窍」「找到他的兴趣点」「恐惧是怎么来的」。适用于一对一辅导、亲子教育、学习困难诊断；不适用于群体标准化教学或知识本身无个人联结必要的场景。英文触发：gear model / personal model / math anxiety / find their gear.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
 source_chapter: 前言「The Gears of My Childhood」（1993年第二版pp. xviii–xx）；第2章「Mathophobia: The Fear of Learning」（p.38）；第3章「Turtle Geometry: A Mathematics Made for Learning」（p.55）。齿轮故事是Papert自传性例证；个人齿轮诊断流程为本Skill建构。
 tags: [gear-model, math-anxiety, personalization, diagnosis, interest]
 related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, cangjie-m157-proteus-choice, cangjie-m157-inversion-principle]
@@ -13,9 +13,9 @@ related_skills: [cangjie-m157-body-syntonic, cangjie-m157-debugging-culture, can
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年Basic Books revised paperback重印版增加Mitchel Resnick新导言；出版社的“revised”标记不据以推断Papert正文全面改写）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert本书正文可核的概念（如body-syntonic、microworld、powerful ideas）；constructionism作为Papert后续理论术语，未在本轮可核的1980年正文中确认，不作为本书直接来源与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
-> 「我童年时代的齿轮。」【转述·推断】——真正的理解源于个人化的具体模型；数学恐惧是教学的产物，不是儿童的天性。【转述·推断】
+> Papert以童年齿轮经验说明，个人熟悉的具体模型可能帮助抽象数学关系获得意义；他也把数学恐惧放在文化与学校数学经验中讨论，不能把所有数学焦虑单因归结为教学。【转述·推断】
 
 — 据解析文本「第6节 金句②」「第2节 F6/F7」与「第5节 第五步」【转述·推断：篇名与章题通行表述】，锚点：齿轮篇、数学恐惧章、第5节第五步、F6/F7
 
