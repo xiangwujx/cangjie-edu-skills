@@ -3,8 +3,8 @@ name: cangjie-m157-proteus-choice
 description: |
   当你面对一项通用技术/工具（尤其是计算机、AI、编程环境），要决定把它塑造成"灌输/操练的载体"还是"让使用者主动建构的材料"时使用。语言信号：「这个工具到底该用来做什么」「是让孩子被动用还是主动做」「别又变成电子课本」。适用于教育科技选型、课程与产品设计、引入新工具的路线抉择；不适用于工具能力单一、无塑造空间的场合。英文触发：Proteus of machines / tool shaping choice / construction vs drill / who teaches whom.
 source_book: *Mindstorms: Children, Computers, and Powerful Ideas* — Seymour Papert；中文译本：《因计算机而强大：计算机如何改变我们的思考与学习》
-source_edition: 2nd ed., Basic Books, 1993, ISBN 9780465046744; first edition: Basic Books, 1980, ISBN 9780465046274; 2020 revised paperback edition: Basic Books, ISBN 9781541675124, with a new introduction by Mitchel Resnick. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
-source_chapter: 导论「Computers for Children」（1993年第二版p.3）；第1章「Computers and Computer Cultures」（p.19）；第8章「Images of the Learning Society」（p.177）。“Proteus of machines”与计算机可被塑造成不同教育工具的论述来自原著；技术选型审计流程为本Skill迁移。
+source_edition: 2nd ed., Basic Books, 1993, 252 pp., ISBN 9780465046744 (new forewords by John Sculley and Carol Sperry, plus an introduction to the second edition); first edition: Basic Books, 1980, 230 pp., ISBN 9780465046274; 2020 revised paperback reissue: Basic Books, 288 pp., ISBN 9781541675124, with new introductory material by Mitchel Resnick. The publisher's 'revised' label and added introduction do not by themselves establish a full revision of Papert's original text. Chinese translation: *因计算机而强大：计算机如何改变我们的思考与学习*, 新星出版社, 2019, 梁栋译, ISBN 9787513332279.
+source_chapter: 前言「The Gears of My Childhood」（1993年第二版pp. xviii–xx；“The computer is the Proteus of machines”见该前言）；导论「Computers for Children」（p.3）；第1章「Computers and Computer Cultures」（p.19）；第8章「Images of the Learning Society」（p.177）。普罗透斯比喻来自原著前言；将其转为技术选型审计流程为本Skill迁移。
 tags: [proteus, technology-choice, constructionism, cai-critique, design-decision]
 related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-audit, cangjie-m157-microworld-design, cangjie-m157-debugging-culture]
 ---
@@ -13,11 +13,11 @@ related_skills: [cangjie-m157-inversion-principle, cangjie-m157-powerful-ideas-a
 
 ## R — 原著依据与解析转述（Reading）
 
-> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年修订重印版增加Mitchel Resnick新序）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert原著中的概念（如body-syntonic、microworld、powerful ideas、constructionism）与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
+> **版本与引文规则：**本轮以1993年第二版 *Mindstorms* 为主要章节参照（初版1980年；2020年Basic Books revised paperback重印版增加Mitchel Resnick新导言；出版社的“revised”标记不据以推断Papert正文全面改写）。正式目录为八章及序言、跋。本卡引号中的中文表述多为解析转述或蒸馏者建模，不能当作Papert逐字引文。尤其须区分Papert本书正文可核的概念（如body-syntonic、microworld、powerful ideas）；constructionism作为Papert后续理论术语，未在本轮可核的1980年正文中确认，不作为本书直接来源与本Skill构造的五步法、三条件、诊断流程和组织制度工具。
 
 > 「计算机是机器中的普罗透斯。」教育中的核心抉择是把它塑造成什么：电子课本（CAI 操练）还是儿童思维的建构材料（编程环境）。【转述·推断】
 
-— 据解析文本「第2节 F1 普罗透斯命题」与「第6节 金句①」【转述·推断：通行可互证、措辞微异】，锚点：第一章、F1普罗透斯命题、第6节金句①、第4节核心概念表
+— 据解析文本「第2节 F1 普罗透斯命题」与「第6节 金句①」【转述·推断：通行可互证、措辞微异】，锚点：前言“齿轮与童年”、导论与第1章的计算机教育选择讨论、F1普罗透斯命题、第6节金句①、第4节核心概念表
 
 ---
 
