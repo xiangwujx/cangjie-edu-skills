@@ -3,8 +3,8 @@ name: cangjie-m90-school-as-social-organ
 description: |
   当你要推动一项教育改革、却担心只改学校内部无法奏效，或想理解学校与社会如何相互塑造时使用。语言信号：「只改学校有用吗」「改了课程怎么没效果」「学校和社会脱节」「改革要配套什么」。适用于教育改革评估、政策系统设计、理解教育的社会功能、分析学校与家庭/国家/经济的关系；不适用于纯班级内部的微型教学改进或与社会无关联的事务。英文触发：school as social organ / education reform system / school and society / systemic change.
 source_book: 《教育思想的演进》 埃米尔·涂尔干（Émile Durkheim）
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1/2/3/5/7/8节、模型、论点和实操方法编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第2节「总纲」核心立论⑥⑨；第8节「认知迁移体系」模型5 学校作为社会器官；第8节实操方法论③（解析文件内部锚点，非原著正式章节）
+source_edition: Émile Durkheim, *L'évolution pédagogique en France*, 1938 first publication, Paris: F. Alcan, two volumes (approximately 221 and 226 pages), based on the 1904–1905 lecture course for Agrégation candidates. Published posthumously, not a finished monograph issued by Durkheim in his lifetime. Maurice Halbwachs wrote the editorial introduction and selected the complete 1904–1905 lecture manuscript rather than the later incomplete version. Source coverage: 1938 bibliographic records, both-volume contents, Halbwachs introduction and selected original French chapters/passages were read; the complete 268-page electronic transcription is available, but not every page was read. The 2024 PUF fourth revised/expanded edition is not the primary text.
+source_chapter:原文归属边界：关于教育与社会、学校作为社会组织的概括，主要见Maurice Halbwachs 1938年编辑导言；不能直接标为Durkheim课程正文原句。Durkheim正文可核锚点包括第一章教师教育学文化及历史课程各章。旧解析文件第2/8节和“学校作为社会器官”模型为内部锚点/编辑者解释。
 tags: [systemic-reform, school-society, social-organ, policy-design, integration]
 related_skills: [cangjie-m90-socialization-lens, cangjie-m90-five-step-genealogy, cangjie-m90-teleology-four-critiques, cangjie-m90-social-origin-of-ideas]
 ---
