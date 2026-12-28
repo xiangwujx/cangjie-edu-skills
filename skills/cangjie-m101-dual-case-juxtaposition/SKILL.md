@@ -3,8 +3,8 @@ name: cangjie-m101-dual-case-juxtaposition
 description: |
   当你要写一个综述、论证一个框架能容纳多种现象，或需要用两个立场互补的案例划清框架边界时使用。语言信号：「怎么写综述」「两个案例够不够」「怎么显示框架边界」「立场不同硬凑一致吗」。适用于综述写作、框架论证、对比案例设计、保留真实分歧的合著；不适用于单一案例深度研究或只需一个明确结论的场合。英文触发：dual-case juxtaposition / contrasting cases / framework boundary / review writing / productive tension.
 source_book: 《核心认知及其超越：物理知识与数量知识的获得》 勒内·巴亚尔容、苏珊·凯里
-source_edition: 当前解析底本的具体版次、译者及印次未记录；明确列出的原著部分及作者分工按现有材料保留，2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部结构，尚未与原著目录逐项核对。
-source_chapter: 2.2核心立论第5-6条；3.1双案例并置模型；4.1应用了哪些方法（分工合著法）；4.3五步可复用流程；6.3金句8（其中2.2/3.1/3.3/4.1/4.3/6.1/6.2/6.3等为解析文件内部锚点；明确列出的原著部分与作者分工另行保留）
+source_edition: Correct bibliographic identity: Renée Baillargeon and Susan Carey (2012), “Core Cognition and Beyond: The Acquisition of Physical and Numerical Knowledge,” Chapter 3 in Sabina M. Pauen (Ed.), *Early Childhood Development and Later Outcome*, Cambridge University Press, pp.33–65, ISBN 978-0-521-76550-3. This is a co-authored edited-volume chapter, not an independent book. Part I (physical knowledge) is by Baillargeon; Part II (numerical knowledge) is by Carey. Full English chapter PDF pp.33–65, including copyright, authorship, text, figures and references, was read and checked.
+source_chapter:跨Part I/II对照。该旧Skill已合并到domain-split-design/domain-specific-learning-mechanism-selection；Baillargeon与Carey的分工是物理知识与数量知识的章节组织，不证明两位作者存在理论冲突，也不构成作者提出的“双案例并置法”。旧解析文件2.2/3.1/3.3/4.1/4.3/6.1–6.3为内部锚点。
 tags: [dual-case, juxtaposition, framework-boundary, review-writing, productive-tension]
 related_skills: [cangjie-m101-logic-triad-audit, cangjie-m101-within-core-calibration, cangjie-m101-bootstrapping-bridge, cangjie-m101-domain-split-design]
 ---
