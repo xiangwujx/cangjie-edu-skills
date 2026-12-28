@@ -1,7 +1,8 @@
 ---
 name: cangjie-m116-definition-awareness
 description: |
-  当你面对"课程""培训""学习项目"这类概念却说不清它到底是什么、不同人对着同一方案各说各话时使用。语言信号：「我们说的课程到底指什么」「方案讨论总在鸡同鸭讲」「先定义再动手」「目标和内容混在一起」。适用于课程方案评审、项目立项澄清、教研讨论开场；不适用于定义已是共识、只需执行的场合，也警惕陷入纯语词之争。英文触发：definition awareness / what is curriculum / define before design / concept clarification / curriculum as plan.
+  当课程研究、立项或方案讨论刚开始，参与者尚未明确“课程”所指的对象，需要先选定工作定义、避免目标与内容混淆时使用。重点是课程分析前的概念起点校准；不负责完整比较五种课程定义谱系及其排除项。英文触发：curriculum definition awareness / define curriculum before analysis / concept clarification.
+
 source_book: 《课程理论：课程的基础、原理与问题》 施良方
 source_edition: 1996年初版（章节页码锚点）；2020年第二版（目录交叉核验，正文页码未核）
 source_chapter_status: 正式目录映射已完成；课程定义见绪论第一节，概念分类与作者立场仍待正文核验
@@ -10,7 +11,7 @@ source_page_anchor_1996: 绪论p.1；第一节p.2；第二节p.10
 source_page_anchor_2020: 未核验；不得沿用1996版页码
 evidence_status: outline-grounded-provisional
 tags: [definition, concept-clarification, curriculum, scoping, analysis]
-related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analysis-five-step, cangjie-m116-alignment-chain]
+related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analysis-five-step, cangjie-m116-alignment-chain, cangjie-m151-definition-spectrum]
 ---
 
 # 定义自觉：先定"这是什么"，再谈怎么做
@@ -45,25 +46,22 @@ related_skills: [cangjie-m116-three-foundation-audit, cangjie-m116-course-analys
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 评审课程/培训方案，发现大家对"课程"理解不同、讨论错位。
-2. 项目立项前，团队成员对核心概念各执一词。
-3. 写教研/产品文档，发现"目标"和"内容"混作一团。
-4. 教研讨论开场，需要先统一术语。
-5. 想把"定义决定方案"变成可执行的开场动作。
+1. 课程研究或方案立项刚开始，团队尚未明确“课程”在本次任务中指什么。
+2. 目标、内容、计划和学习经验被混作一团，导致分析对象不清。
+3. 你需要在进入课程分析流程前，选定一个可修订的工作定义。
+4. 你只需完成起点概念校准，不需要展开完整的定义谱系争论。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我们说的课程到底指什么 / 鸡同鸭讲」
-- 「先定义再动手 / 概念要澄清」
-- 「目标和内容混在一起」
-- 英文：definition awareness / what is curriculum / define before design
+- 「本次课程研究中的课程具体指什么」
+- 「先统一分析对象，再进入课程分析」
+- 「目标、内容和学习经验是否被混淆」
+- 英文：curriculum definition awareness / define curriculum before analysis / concept clarification
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m116-three-foundation-audit` 的区别：定义自觉先厘清"是什么"，三基础审计再追问"从哪来"——先后衔接。
-- 与 `cangjie-m116-course-analysis-five-step` 的区别：定义自觉是五步程序的第一步，五步程序是完整分析流程。
-
----
+- 与M151定义谱系不同：本Skill是课程分析前的起点校准，选定本次工作定义；M151系统比较课程的五种基本定义，展示各自的照亮面与排除项。
+- 与M116课程分析五步不同：本Skill只澄清分析对象；五步程序负责后续完整分析。
 
 ## E — 可执行步骤 (Execution)
 
