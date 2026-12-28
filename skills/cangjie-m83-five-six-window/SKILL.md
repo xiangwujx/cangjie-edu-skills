@@ -3,8 +3,8 @@ name: cangjie-m83-five-six-window
 description: |
   当你需要判断儿童哲学发问的"黄金窗口"、解释为什么小孩子反而比大孩子更敢问终极问题，或想设计延长发问期、避免把孩子问"傻"的教育环境时使用。语言信号：「小时候问得多长大就不问了」「是不是教育把好奇心磨没了」「几岁最适合哲学启蒙」「大孩子反而不问了」。适用于儿童哲学启蒙、好奇心保护、教育环境设计、解释发问衰退；不适用于把年龄当铁律给个体贴标签。英文触发：five-to-six phenomenon / golden age of questioning / why children stop asking / wonder window.
 source_book: 《幼童与哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列节次、论点、Q编号、模型和流程均按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 2.2「理论革新·五六岁现象」；4.2「五六岁现象（The Five-to-Six Phenomenon）」；7.1论点三；Q5「五六岁现象之惧」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *Philosophy and the Young Child*, Harvard University Press, Cambridge, MA, 1980 first edition, 115 pages, ISBN 0-674-66605-4. The 1982 paperback (ISBN 0-674-66606-2) is a paperback issue of the same work, not a new edition. Source coverage limit: bibliographic records, the complete nine-chapter table of contents and partial Google Books preview were checked; the complete 1980 text was not read. Secondary scholarship directly quotes pp.83–85 on adult defensiveness and shared inquiry; this is not a substitute for continuous primary text.
+source_chapter:中文解析文件内部锚点： 2.2「理论革新·五六岁现象」；4.2「五六岁现象（The Five-to-Six Phenomenon）」；7.1论点三；Q5「五六岁现象之惧」（解析文件内部锚点，非原著正式章节）；1980年原著正式目录只有九章，现有章号、节次、模型和流程均未由连续原著正文核实；不得将其视为Matthews原著章节或固定方法。
 tags: [five-six-window, wonder, questioning, education, developmental-counterintuition]
 related_skills: [cangjie-m83-underestimation-alert, cangjie-m83-wonder-archive, cangjie-m83-playmate-cultivation]
 ---
