@@ -3,7 +3,8 @@ name: cangjie-m68-knowledge-politics-audit
 description: |
   当你面对一套课程、教材、培训内容或评价标准，想追问"它到底在传递谁的知识、谁的经验被静音"，而不是把它当作中立信息清单时使用。语言信号：「教材为什么选这些不选那些」「这个内容是谁的立场」「凭什么说这是标准答案」「谁被代表谁被忽略」。适用于课程审查、教材评估、干部/企业培训内容设计、公共文化项目；不适用于纯技术性知识核对或需要快速执行既定流程的场合，也不把一切选择都读成阴谋。英文触发：cultural politics / knowledge audit / whose knowledge / curriculum politics / hidden agenda.
 source_book: 《批判教育学》 亨利·吉鲁
-source_chapter: 三.3哲学总论（论点1）；四.1模型M1文化政治分析模型；三.2表2（批判阶段）；五.3表6 S1；《抵抗的教育理论》
+source_edition: 当前解析底本未记录可唯一确认的版本；本Skill论据跨引多部Giroux著作，不能将解析文件内部编号当作单一原著版次或章节。
+source_chapter: 三.3哲学总论（论点1）；四.1模型M1文化政治分析模型；三.2表2（批判阶段）；五.3表6 S1；《抵抗的教育理论》（解析文件内部锚点，非原著正式章节；对应原著章节与页码尚待逐本核验）
 tags: [cultural-politics, knowledge-audit, curriculum, power, critique]
 related_skills: [cangjie-m68-hidden-curriculum-lens, cangjie-m68-ideological-critique, cangjie-m68-border-crossing-pedagogy]
 ---
