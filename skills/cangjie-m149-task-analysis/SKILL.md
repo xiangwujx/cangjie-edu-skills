@@ -2,6 +2,7 @@
 name: cangjie-m149-task-analysis
 description: |
   当你想把模糊的"掌握/理解/学会"改写成可观察、可教、可测的表现标准，并从终点倒推可练成分时使用。语言信号：「目标怎么写才可测量」「什么叫掌握」「这个能力怎么拆成能练的步骤」「考核标准怎么定」。适用于写教学目标、设计考核与认证、拆解操作/概念/规则/态度任务；不适用于审美品格等不可观察目标，也不把可测边角当整体能力。英文触发：task analysis / performance objective / observable behavior / criterion standard.
+  边界：本Skill聚焦把复杂表现拆成可训练子技能及其先决关系；若只需把单条目标写成可观察行为、条件和达标标准，使用M150的性能目标编写。
 source_book: 《学习的条件和教学论》 罗伯特·米尔斯·加涅（Robert M. Gagné；中文书目常简称《学习的条件》）
 source_edition: The Conditions of Learning and Theory of Instruction, 4th ed., Holt, Rinehart and Winston, 1985, ISBN 9780030636882; Chinese translation: 华东师范大学出版社, 1999, 皮连生等译, ISBN 9787561721476
 source_chapter: 原著主题锚点：学习结果、智力技能层级、任务分析与教学目标。解析材料锚点：第三节任务分析—表现标准模型、表10及第四节任务分析法；“条件—行为—标准”是操作化表达，不能冒充加涅逐字原文。

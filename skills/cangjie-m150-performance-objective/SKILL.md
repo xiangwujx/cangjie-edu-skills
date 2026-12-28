@@ -2,6 +2,7 @@
 name: cangjie-m150-performance-objective
 description: |
   当你写教学目标/培训目标，想把"了解、掌握"改成可观察可测量的性能目标，并据此配评估工具时使用。语言信号：「教学目标怎么写」「了解掌握算不算目标」「怎么判断学会了没有」「考核标准怎么定」。适用于编写性能目标、设计评估工具、目标导向教学；不适用于审美品格等不可测目标，也不把不可测学习目标强行量化。英文触发：performance objectives / measurable objectives / behavioral objectives / Mager / objectives-first.
+  边界：本Skill聚焦把目标写成可测性能陈述；若需要把复杂任务拆成子技能、步骤和先决条件，使用M149的任务分析。
 source_book: 《教学设计原理》（第五版） Robert M. Gagné, Walter W. Wager, Katharine C. Golas, John M. Keller
 source_edition: *Principles of Instructional Design*, 5th ed., Thomson/Wadsworth, 2005, ISBN 9780534582845; Chinese translation: 华东师范大学出版社, 2007, 王小明等译, ISBN 9787561752210
 source_chapter: 目标篇（五种学习结果与目标编写）；核心立论⑤；第4节概念表"性能目标"；第6节核心论点5；第8节模型1"目标先行"
