@@ -3,8 +3,8 @@ name: cangjie-m94-hundred-year-checkup
 description: |
   当你要判断一份当下的课程改革方案/政策文本其实在重演哪一段历史、是不是换汤不换药时使用。语言信号：「这在历史上是不是见过」「又是新瓶装旧酒」「它重演了哪个阶段」「从历史看这一步意味着什么」。适用于政策文本分析、改革方案评审、课程史研究、识别循环出现的教育口号；不适用于历史材料缺失、只需就事论事的快速决策。英文触发：historical checkup / curriculum strata / reform genealogy / replay the past / historicize.
 source_book: 《理解课程：历史与当代课程话语研究导论》 威廉·F·派纳、威廉·M·雷诺兹、帕特里克·斯莱特里、彼得·M·陶布曼
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列第1—8节、F编号、模型、论点、流程和问题编号均按解析文件结构保留，尚未与原著目录逐项核对。
-source_chapter: 第5节「五步可复用流程」第四步·百年体检；第2节核心立论其一（百年技术话语史）；第3节F1/F2/F3；第8节实操方法论③（解析文件内部锚点，非原著正式章节）
+source_edition: William F. Pinar, William M. Reynolds, Patrick Slattery and Peter M. Taubman, *Understanding Curriculum: An Introduction to the Study of Historical and Contemporary Curriculum Discourses*, Peter Lang, New York, 1995 first edition, 1,143 pages, *Counterpoints: Studies in the Postmodern Theory of Education*, Vol. 17, ISBN 0-8204-2601-6 / 9780820426013. All four authors are jointly credited for the 15 chapters; do not assign a chapter claim to Pinar alone without internal attribution evidence. Source coverage limit: official bibliographic record, full 15-chapter contents, German National Library detailed contents and ERIC ED410788 abstract were checked; no continuous chapter text was read.
+source_chapter:候选原著章节：Chapters 2–4 “Understanding Curriculum as Historical Text”覆盖1828–1979年课程史（目录定位，正文未读）。旧解析文件第2节百年技术话语史、第3节F1/F2/F3、第5节五步流程和第8节均为内部锚点；“百年体检”是分析者工具，不是四位作者明示流程。
 tags: [history, genealogy, reform-analysis, strata, policy]
 related_skills: [cangjie-m94-discourse-positioning, cangjie-m94-winner-history-audit, cangjie-m94-relevance-crisis-test, cangjie-m94-conversation-facilitation]
 ---
