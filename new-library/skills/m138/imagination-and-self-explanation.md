@@ -42,3 +42,4 @@ source_chapters:
 - worked-example-and-completion-design
 - guidance-fading
 - information-store-and-schema-building
+- cangjie-m127-reading-as-creative-experience
