@@ -5,7 +5,7 @@ description: |
 source_book: 《充实三元模型》 约瑟夫·伦祖利（Joseph S. Renzulli）
 source_chapter: 2.1哲学级定调；2.2核心立论的完整表述；3.1六大思维模型·三元漏斗模型；5.1五个底层框架；6.3原文金句#1-3
 tags: [enrichment, curriculum-design, gifted-education, three-types, funnel]
-related_skills: [cangjie-m131-flow-connection, cangjie-m131-consumer-producer-shift, cangjie-m131-prototype-backward-design, cangjie-m131-defensibility-case]
+related_skills: [cangjie-m131-flow-connection, cangjie-m131-consumer-producer-shift, cangjie-m131-prototype-backward-design, cangjie-m131-defensibility-case, cangjie-m131-three-ring-behavior]
 ---
 
 # 三元漏斗：按"探索—训练—真实产出"给课程分级
@@ -117,6 +117,7 @@ related_skills: [cangjie-m131-flow-connection, cangjie-m131-consumer-producer-sh
 - part-of: `cangjie-m131-prototype-backward-design`（五步闭环的"分三级设计"环节）
 - audited-by: `cangjie-m131-defensibility-case`（为每级写辩护词）
 
+- contrasts-with: `cangjie-m131-three-ring-behavior`（补齐双向对比关系）
 ## 审计信息
 
 - **三重验证**：V1 ✓（2.1/2.2/3.1三元漏斗模型/5.1五框架/6.3金句#1-3多处佐证）／V2 ✓（可外推到团队梯队、自学项目等书中未明说的场景）／V3 ✓（"课程按成熟度而非难度分级""漏斗不是发展定律"为反直觉判断）
