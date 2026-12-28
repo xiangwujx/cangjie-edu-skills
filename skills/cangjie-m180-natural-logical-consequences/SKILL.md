@@ -3,8 +3,8 @@ name: cangjie-m180-natural-logical-consequences
 description: |
   当你需要为儿童行为设计自然结果或成人安排的合理逻辑结果，并判断后果是否相关、尊重、合理且不构成伪装惩罚时使用。重点是“后果内容与边界条件”；若只是停止反复说教、用行动落实既定约定，使用 M180 行动代替说教Skill；若需要与孩子共同制定面向未来的解决方案，使用 M129 方案聚焦Skill。英文触发：natural consequences / logical consequences / consequence design / related respectful reasonable consequences.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
-source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
-source_chapter: 第6章“自然结果与逻辑结果”；第7章关于坚定与和善的讨论。自然结果与成人安排的逻辑结果必须区分；Jane Nelsen后续4R标准另行标注。
+source_edition: First edition: New York, 1964, x + 335 pp.; catalogue records vary between Duell, Sloan and Pearce and Hawthorn Books/Hawthorn-Dutton. Later English reissues include E.P. Dutton (1987) and Plume/Penguin (first Plume printing 1990, 335 pp.). The chapter numbering in the 1990 Plume contents (e.g., Ch.18 “Action! Not Words,” Ch.31 “Listen,” Ch.38 “Talk with Them, Not to Them”) differs from early-edition discussion outlines (which list “Action, Not Words” as Ch.20). Current chapter anchors follow the 1990 Plume contents unless stated otherwise. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, 440 pp., ISBN 9787513940535. The direct English base of the Chinese editions is not independently confirmed.
+source_chapter: 1990 Plume版第6章“The Use of Natural and Logical Consequences”（p.76起）；第7章“Be Firm Without Dominating”为相关补充。自然结果与成人安排的逻辑结果必须区分；Jane Nelsen后续4R标准另行标注。
 tags: [consequences, responsibility, discipline, rules, alternatives]
 related_skills: [cangjie-m180-act-dont-talk, cangjie-m129-solution-focus-3r1h]
 ---
@@ -15,7 +15,7 @@ related_skills: [cangjie-m180-act-dont-talk, cangjie-m129-solution-focus-3r1h]
 
 > 原著区分自然结果与逻辑结果：自然结果由行为本身产生，逻辑结果由成人安排。成人需要避免把后果变成羞辱、报复或权力展示。【原著观点转述】
 
-— 据解析文本「4.2 自然结果与合理逻辑结果」与「六. 第五步自然结果」【原文】，锚点：4.2自然结果与合理逻辑结果（第6章）、六.第五步、五.Q3、7.1论点四
+— 据解析文本「4.2 自然结果与合理逻辑结果」与「六. 第五步自然结果」【转述·概括；未逐字核验】，锚点：4.2自然结果与合理逻辑结果（第6章）、六.第五步、五.Q3、7.1论点四
 
 ---
 
