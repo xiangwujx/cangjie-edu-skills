@@ -1,17 +1,19 @@
 ---
 source_book: Brown, Collins, and Duguid, "Situated Cognition and the Culture of Learning" (1989)
 source_edition: "Educational Researcher, 18(1), 32–42; full article text inspected."
-claim_status: accepted
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_limitations:
   - "The article critiques common school practices; it does not claim that every school task is inauthentic or that every professional practice should be copied unchanged."
----
+status: accepted
+acceptance_scope: full_text_claim_check_and_internal_logic
+source_coverage: "Full published 1989 journal article text accessible and inspected; section-level anchors reviewed; earlier 1988 extended report kept separate"
 name: cangjie-m145-school-practice-culture-alignment
 description: Align school culture with the epistemic and social practices of the disciplines or professions being taught.
 source_sections:
   - "Learning and Enculturation"
   - "Authentic Activity"
   - "Activities of Students, Practitioners, and Just Plain Folks"
-
+---
 # 学校文化与实践文化对齐
 ## R — Role
 识别学校自身的动机、评价和互动规范是否妨碍学生进入目标学科或职业文化。
