@@ -13,7 +13,7 @@ related_skills: [cangjie-m167-inert-ideas-audit, cangjie-m167-few-but-deep, cang
 
 ## R — 原文 (Reading)
 
-> 「风格是'所有心智品质中最严肃的'，它基于'对可预见结果的直接达成，简单而不浪费'。风格是对力量的约束形式。」【原文】
+> Whitehead称风格为“最峻厉的心智品质”（the most austere of all mental qualities），并把它解释为直接达成预见目标、简单而不浪费的审美感；其核心品质是达成与克制。【解析转述】
 
 — 据解析文本「4.2 概念四：风格（Style）」与「9.4 认知模型四：'风格化'输出原则」【原文】，锚点：4.2概念四、3.6超越层、六.步骤六、9.4、7.1论点七、2.5伦理-美学层
 
