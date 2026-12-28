@@ -1,7 +1,7 @@
 ---
 name: cangjie-m174-artful-activity-lens
 description: |
-  当你想判断一项创作活动（尤其是儿童涂鸦、业余创作、AI生成）"算不算艺术"，又不想陷入本质主义争论时，用"艺术的活动而非艺术品"三特征来判定。语言信号：「涂鸦算艺术吗」「这算不算创作」「孩子是在艺术吗」「AI画的是艺术吗」。适用于艺术教育、创作价值判断、过程性评价；不适用于评定作品艺术水准高低，也不把"艺术的活动"等同于杰作。英文触发：artful activity / art vs artwork / process over product / creative activity criteria.
+  当你观察儿童涂鸦或绘画活动，想同时记录形式探索、材料操作和表达意图，而不只按成品像不像来评价时使用。语言信号：「孩子画画时在探索什么」「怎么观察创作过程」「除了成品还能看什么」。适用于儿童艺术教育和过程性观察；三个维度是本Skill的观察工具，不是Gardner提出的艺术定义或通过门槛。英文触发：artful activity / process over product / children's drawing process / material exploration.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary.
 source_chapter: *Artful Scribbles* (1980), “First Scribbles”、“The Romance of Forms”、“Tadpoles as Things”及“Children's Drawings as Works of Art”；三维观察表为Skill自建。
