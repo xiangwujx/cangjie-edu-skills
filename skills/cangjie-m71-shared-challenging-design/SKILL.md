@@ -3,7 +3,7 @@ name: cangjie-m71-shared-challenging-design
 description: |
   当你要设计小组任务、课堂活动或团队练习，却总遇到"优生陪读、差生搭车"或"任务太简单没思维、太难全组瘫痪"时使用。语言信号：「小组总有人划水」「怎么让每个人都有事做」「任务太简单/太难」「参与和高度怎么兼顾」。适用于课堂学习设计、工作坊、团队任务设计、培训活动；不适用于纯个体记背任务或无需协作的机械练习。英文触发：shared and challenging learning / double helix task design / group work participation / low floor high ceiling.
 source_book: 《学习革命：教室与学校的未来形象》 佐藤学（徐国兴、于莉莉译）
-source_chapter: 4.2核心概念精释「共有学习与挑战学习」；2.2理论革新；六.四学习设计；九.1「共有+挑战双螺旋」；4.1第14章
+source_chapter: 4.2核心概念精释「共有学习与挑战学习」；2.2理论革新；六.四学习设计；九.1「共有+挑战双螺旋」；4.1第14章（其中“4.2/六/七/九/五”等为解析文件内部锚点；明确列出的原著章节号与章节标题另行保留）
 tags: [task-design, shared-learning, challenging-learning, group-work, double-helix]
 related_skills: [cangjie-m71-exploratory-dialogue, cangjie-m71-three-principles-lens, cangjie-m71-three-subsystems-lens, cangjie-m71-gradual-reform-path]
 ---
