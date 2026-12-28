@@ -11,7 +11,7 @@ internal_review: passed
 acceptance_scope: edition_identity_and_chapter_theme
 claim_status: author_framework_plus_analyst_operationalization
 tags: [deci, autonomy-support, education, motivation]
-related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-psychological-needs-support-audit, cangjie-m123-controlling-informational-context-diagnosis]
+related_skills: [cangjie-m123-intrinsic-extrinsic-motivation-distinction, cangjie-m123-psychological-needs-support-audit, cangjie-m123-controlling-informational-context-diagnosis, cangjie-m121-image-of-child-agency, cangjie-m140-interest-and-discipline]
 ---
 
 # 自主支持环境设计：提供选择、理由与非控制性反馈
