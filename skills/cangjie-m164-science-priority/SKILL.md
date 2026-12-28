@@ -2,7 +2,8 @@
 name: cangjie-m164-science-priority
 description: |
   当你要为科学/实科教育辩护、拆解"古典学科更训练心智"的说法、或校准通识中科学的权重时使用。语言信号：「科学为什么最重要」「学古典还有用吗」「形式训练说对不对」「通识课怎么配比」。适用于课程辩护、通识课设计、科学教育论证、回应"无用之用"论；不适用于需平衡人文与科学的完整课程决策（须配阿诺德视角）。英文触发：what knowledge is of most worth / science first / formal discipline critique / liberal education.
-source_book: 《教育论》 赫伯特·斯宾塞
+source_book: *Education: Intellectual, Moral, and Physical* Herbert Spencer（中文书目常译《教育论》）
+source_edition: first collected book edition, Williams and Norgate, London, 1861; comprises four essays first published separately between 1854 and 1859
 source_chapter: 第一篇《什么知识最有价值？》（科学加冕、古典批判）；第3节 F2科学框架；第4节 关键核心概念（形式训练批判）；第6节 核心论点2、6
 tags: [science, curriculum, formal-discipline, utility, classical-critique]
 related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politics, cangjie-m164-interest-principle]
@@ -10,7 +11,9 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 # 科学加冕与形式训练批判：用效用为课程辩护
 
-## R — 原文 (Reading)
+## R — 原著依据与解析转述（Reading）
+
+> **版本与理论边界：**本轮目标为Spencer 1861年汇编出版的 *Education: Intellectual, Moral, and Physical*，由四篇先后发表于1854—1859年的文章组成。原著结构为四篇：What Knowledge is of Most Worth?、Intellectual Education、Moral Education、Physical Education。解析文本中的活动等级表、课程政治审计、兴趣检查、五步流程和现代组织迁移均需区分作者论述与蒸馏者建构。特别注意：斯宾塞的进化论背景不能自动等同于海克尔的严格生物发生律；“重演”若用于教学顺序，应作为历史性类比和待检验假说，而非现代发展心理学定律。
 
 > 「对我们提出的'什么知识最有价值'这一问题，一致的回答是——科学。」【原文·通行征引】
 
@@ -30,7 +33,9 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论证与案例化演示 (Past Application)
+
+> **案例归属规则：**Spencer在四篇文章中的论证、维多利亚时代历史背景、后续课程社会学批评，以及本Skill构造的现代性教育/组织迁移必须分别标明。后续理论不能倒置为Spencer原文。
 
 ### 案例 1：形式训练说的破产（第一篇 / 第4节）
 - **问题**：古典课程辩护者称古典语言最能训练心智。
@@ -94,13 +99,13 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 - 只需执行既定课程、不涉及价值辩论的场合。
 - 人文与科学需完整平衡的完整课程决策——须配阿诺德视角。
 
-### 作者在书中警告的失败模式
+### 常见误用与失效模式（本Skill归纳）
 
 - 把科学当唯一（误读斯宾塞）——他把闲暇留给艺术文学，科学第一非唯一。
 - 形式训练说的偶像迷信——靠传统为古典辩护。
 - 科学的工具化——科学精神被中性化为"最有用"。
 
-### 作者的盲点 / 时代局限
+### 理论局限与待核问题（评析者判断）
 
 - 阿诺德"sweetness and light"：科学若无人文，赢下的是半个人生。
 - 纽曼自由知识论：知识自为目的的永恒反对派。
@@ -120,6 +125,8 @@ related_skills: [cangjie-m164-activity-hierarchy, cangjie-m164-curriculum-politi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第一篇科学加冕与古典批判、第3节F2、第4节形式训练批判、第6节金句、第7节对手多处佐证）／V2 ✓（可外推到STEM辩护、通识设计、学科争论分析等书中未明说场景）／V3 ✓（"科学同样且更好地训练心智""加冕是权力编码"为反直觉判断）
-- **来源文件**：赫伯特·斯宾塞《教育论》.md
+- **验收状态**：V1 部分核对（已核对1861年汇编版书目信息、四篇文章结构及主要论点归属；当前未取得可逐页复核的完整原著/LY.md，具体引文与篇内页码待核）；V2 未独立测试（尚无真实课程取舍、教学实施与学习结果记录）；V3 未系统检验（尚未完成维多利亚时代语境、性别阶层差异与现代课程价值冲突的反例测试）。
+- **原著底本**：Herbert Spencer, *Education: Intellectual, Moral, and Physical*, Williams and Norgate, London, 1861.
+- **文本结构**：四篇文章，初刊时间分布于1854—1859年。
+- **解析材料状态**：当前未取得可逐页复核的LY.md；F1—F7、流程、等级表和现代应用为解析者内部建模。
 - **蒸馏时间**：2026-12-18
