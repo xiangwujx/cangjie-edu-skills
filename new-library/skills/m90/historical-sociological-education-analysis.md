@@ -4,6 +4,7 @@ source_book: Émile Durkheim, L'évolution pédagogique en France (course 1904-1
 source_chapters: Part I ch.1; overall historical inquiry
 status: accepted
 acceptance_scope: internal_coherence_only
+claim_status: [original_explicit, textual_synthesis, operationalization]
 source_coverage: partial_text
 ---
 
@@ -50,3 +51,8 @@ Durkheim从早期基督教学校、修道院、加洛林文艺复兴、中世纪
 
 ## 验收
 1938年版Durkheim第1章和全书法语正文直接支持历史研究与教育改革的关系；内部逻辑验收通过。
+
+### quality_checks
+- [ ] 将教育制度放回其形成的历史、社会和思想条件中解释。
+- [ ] 区分Durkheim课程正文与Halbwachs 1938年编者导言。
+- [ ] 将七步流程标为本库操作化，不冒充作者固定程序。
