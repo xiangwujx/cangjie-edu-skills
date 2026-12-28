@@ -6,7 +6,7 @@ source_book: 《教育过程》 杰罗姆·西摩·布鲁纳
 source_edition: Jerome S. Bruner, *The Process of Education*, Harvard University Press, 1960 first edition. Main text used: searchable Vintage Books/Random House reprint of the 1960 text; its copyright page states reprint by arrangement with Harvard University Press. The scan is hosted on a non-publisher domain. The 1977 Revised Edition was used only for cross-checking and is not the primary text.
 source_chapter: 原著主题锚点：Chapter 2 “The Importance of Structure”及全书相关教学设计论述。原字段中的“六”“三.第七环”“九.2”均为解析文件内部锚点；九步闭环属于蒸馏者的操作化综合，不标作布鲁纳原著原有模型。
 tags: [instructional-design, curriculum, workflow, course-development, loop]
-related_skills: [cangjie-m58-structure-lens, cangjie-m58-honest-translation, cangjie-m58-guided-discovery, cangjie-m58-intuition-guard, cangjie-m58-four-principles-audit, cangjie-m59-problem-centered, cangjie-m113-four-questions-loop, cangjie-m116-alignment-chain, cangjie-m119-backward-design]
+related_skills: [cangjie-m58-structure-lens, cangjie-m58-honest-translation, cangjie-m58-guided-discovery, cangjie-m58-intuition-guard, cangjie-m58-four-principles-audit, cangjie-m59-problem-centered, cangjie-m95-evidence-teaching-loop, cangjie-m113-four-questions-loop, cangjie-m116-alignment-chain, cangjie-m119-backward-design, cangjie-m137-educative-teaching, cangjie-m138-design-review-loop]
 ---
 
 # 结构教学九步闭环：从提取结构到螺旋存档
