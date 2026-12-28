@@ -122,6 +122,7 @@ related_skills: [cangjie-m103-substructure-diagnosis, cangjie-m103-transitional-
 - audited-by: `cangjie-m103-verbal-bubble-test`（第六至八步的验收标准）
 
 - contrasts-with: `cangjie-m87-nine-step-loop`（M103九步聚焦学习子结构诊断与杠杆干预；M87旧九步为教育主题的分析者综合）
+- contrasts-with: `cangjie-m166-nine-step-loop`（M103闭环聚焦发展性学习诊断；M166闭环聚焦知识库质量检查和方法整合）
 ## 审计信息
 
 - **三重验证**：V1 ✓（六·九步、三·九环、9.2教学/培训场景、六·企业培训案例多处佐证）／V2 ✓（可外推到带教、自我学习等书中已提示的迁移场景）／V3 ✓（"教学即结构工程学的持续校准、消退则回炉"为反直觉判断）
