@@ -117,7 +117,6 @@ related_skills: [cangjie-m169-good-life-standard, cangjie-m169-learning-by-doing
 - contrasts-with: `cangjie-m169-good-life-standard`（一个查来源，一个定标准）
 - part-of: `cangjie-m169-lifelong-education`（生活审计是终身学习的时间切片）
 
-- contrasts-with: `cangjie-m169-good-life-standard`（补齐双向对比关系）
 ## 审计信息
 
 - **验收状态**：V1核心原始文献映射通过；1930年2月1日《乡村教师》创刊号《生活即教育》《社会即学校》问答的刊载期号已由历史文献整理资料确认，原刊扫描尚未取得；1929年5月19日晓庄演讲《生活即教育》的首次刊载期号仍待核，且不得与1929年3月31日《乡教丛讯》第3卷第4期同名文章混同。V2七项桌面情境测试通过；V3七项边界与反例测试通过；四组交叉调用与七项触发识别测试通过。以上均为文本与桌面逻辑验收，不代表真实教育效果实证。
