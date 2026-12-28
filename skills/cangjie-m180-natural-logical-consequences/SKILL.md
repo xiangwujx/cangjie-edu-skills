@@ -1,11 +1,12 @@
 ---
 name: cangjie-m180-natural-logical-consequences
 description: |
-  当你废除了奖惩、却不知道用什么替代来让孩子（或下属）学会承担责任时使用。语言信号：「不罚他怎么长记性」「后果怎么设才不像惩罚」「让他自己承担」「说了多少遍都不听」。适用于责任教育、规则设定、后果设计、习惯养成；不适用于涉及安全健康或需要立即介入的场合。英文触发：natural consequences / logical consequences / replace punishment / let consequences teach.
+  当你需要为儿童行为设计自然结果或成人安排的合理逻辑结果，并判断后果是否相关、尊重、合理且不构成伪装惩罚时使用。重点是“后果内容与边界条件”；若只是停止反复说教、用行动落实既定约定，使用 M180 行动代替说教Skill；若需要与孩子共同制定面向未来的解决方案，使用 M129 方案聚焦Skill。英文触发：natural consequences / logical consequences / consequence design / related respectful reasonable consequences.
 source_book: *Children: The Challenge* — Rudolf Dreikurs and Vicki Soltz；中文译本：《孩子：挑战》（甄颖译，2015；2020年再版）。
 source_edition: 1st ed., Duell, Sloan and Pearce, New York, 1964, x + 335 pp. Later English reprint: Plume/Penguin, 1987. Chinese translation: *孩子：挑战*, 甄颖译, 生活·读书·新知三联书店 / 生活书店出版有限公司, 2015, 450 pp., ISBN 9787807680741; reprint by 天地出版社, 2020, 401 pp., ISBN 9787545556278. Additional Chinese translation: 玉冰译, 民主与建设出版社, 2023, ISBN 9787513940535.
 source_chapter: 第6章“自然结果与逻辑结果”；第7章关于坚定与和善的讨论。自然结果与成人安排的逻辑结果必须区分；Jane Nelsen后续4R标准另行标注。
 tags: [consequences, responsibility, discipline, rules, alternatives]
+related_skills: [cangjie-m180-act-dont-talk, cangjie-m129-solution-focus-3r1h]
 ---
 
 # 自然结果与合理逻辑结果：奖惩废除后的责任轨道
@@ -50,24 +51,22 @@ tags: [consequences, responsibility, discipline, rules, alternatives]
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 废除了奖惩，却不知用什么让孩子承担责任。
-2. 想设计一个"不像惩罚"的后果。
-3. 说了多少遍都不听，想让现实替你教。
-4. 团队里想用相关后果代替扣罚建立责任。
-5. 分不清"自然结果"与"体面惩罚"。
+1. 你希望减少惩罚，但仍需要让孩子理解行为与结果之间的关系。
+2. 你要判断某个结果是自然发生、合理安排，还是披着“后果”外衣的惩罚。
+3. 你需要设计与行为相关、尊重、合理且事先明确的逻辑后果。
+4. 你想确认哪些后果必须因安全、健康或重大损害风险而由成人阻止。
 
 ### 语言信号（出现这些就应激活）
 
 - 「不罚他怎么长记性 / 让他自己承担」
-- 「后果怎么设才不像惩罚 / 说了多少遍都不听」
-- 「自然结果 / 逻辑后果 / 前后一贯」
-- 英文：natural consequences / logical consequences / replace punishment / let consequences teach
+- 「后果怎么设才不像惩罚 / 自然结果和逻辑后果」
+- 「这个后果是否相关、尊重、合理」
+- 英文：natural consequences / logical consequences / consequence design / related respectful reasonable consequences
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m180-firm-not-harsh` 的区别：本 skill 设计后果内容，坚定而非强硬规定执行后果的姿态。
-
----
+- 与M180行动代替说教不同：本Skill设计后果本身；行动代替说教处理成人停止唠叨、平静执行既定约定。
+- 与M129方案聚焦不同：本Skill确定适当的后果类型和设计条件；M129组织面向未来的共同解决方案，并用3R1H过滤。
 
 ## E — 可执行步骤 (Execution)
 
