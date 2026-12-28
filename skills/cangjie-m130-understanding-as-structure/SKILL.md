@@ -3,6 +3,7 @@ name: cangjie-m130-understanding-as-structure
 description: |
   当你需要判断"理解得好不好"却没有客观标准，或面对大量信息想知道哪些是骨架、哪些是血肉，或担心知识结构僵化分类/涣散无序时使用。语言信号：「怎么算真懂」「他的理解到位吗」「知识点太散」「分类太死板」。适用于评估理解质量、课程设计、写作提纲审查、知识体系建设；不适用于程序性技能与非层级化叙事知识，也不把层级当成唯一指标。英文触发：progressive differentiation / integrative reconciliation / understanding as structure / depth of understanding.
 source_book: 《学习如何学习》 约瑟夫·D·诺瓦克、D·鲍文·高文
+source_edition: "Joseph D. Novak and D. Bob Gowin, *Learning How to Learn*, Cambridge University Press, 1984, English edition. The eight-chapter structure is verified; Chapter 2 has limited preview, Chapter 3 has a slightly modified public excerpt, and Chapters 4–8 have abstracts or limited previews. Full continuous text was not obtained. See `new-library/sources/m130-novak-gowin-learning-how-to-learn-source-audit-2026-12-27.md`."
 source_chapter: 7.1论点3「理解的质量=关系结构的质量」；4.2「渐进分化与综合贯通（个体版）」；六.STEP3–STEP4；9.2「交叉连接模型」
 tags: [understanding-quality, differentiation, integration, hierarchy, cross-connection]
 related_skills: [cangjie-m130-concept-map-five-steps, cangjie-m130-metacognitive-revision, cangjie-m130-tool-lineage-audit]
