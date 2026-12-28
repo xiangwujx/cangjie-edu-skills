@@ -1,10 +1,10 @@
 ---
 name: cangjie-m160-convergence-decision
 description: |
-  当团队要做重大决策、想区分"真正的共识"与"先对齐后的回声"时使用。语言信号：「大家都同意」「先统一口径」「独立判断再汇总」「怎么防止从众」。适用于团队决策、评审、预测汇总、避免群体思维；不适用于时间紧迫需快速决断或需要明确领导的危机场合。英文触发：independent judgment / convergence / groupthink / red team / wisdom of crowds.
+  分析者建构的团队决策补充Skill：当团队需要减少先行讨论带来的从众影响时，可使用独立判断后再汇总的流程。它与1970年Piaget讲座没有直接方法来源，不应标为Piaget原则。语言信号：「先独立判断再汇总」「如何保护异议」「如何检查共识是否来自共同信息源」。英文触发：independent judgment / groupthink / red team / evidence triangulation.
 source_book: *Genetic Epistemology: Woodbridge Lectures* — Jean Piaget, 1970；相关中文书《发生认识论原理》不是本书的直接译本。
 source_edition: Target edition: *Genetic Epistemology*, translated by Eleanor Duckworth, Columbia University Press, 1970, 84 pp., ISBN 9780231033862; four Woodbridge lectures delivered at Columbia University in October 1968. Same-content paperback reprint: W. W. Norton, 1981, ISBN 9780393005967. Distinct related work: French *L'épistémologie génétique*, Presses Universitaires de France, 1970; English *The Principles of Genetic Epistemology*, translated by Wolfe Mays, Routledge & Kegan Paul / Basic Books, 1972, 98 pp.; Chinese *发生认识论原理*, 王宪钿等译, 商务印书馆, 1981, 113 pp., ISBN 9787100008464, based on the 1972 Wolfe Mays translation, not a direct translation of the 1970 Woodbridge lectures.
-source_chapter: 四场Woodbridge讲座及结论（1970版各部分起始页：1、21、41、59；结论p.77）。独立判断—收敛决策法是本Skill的认识论迁移，不是Piaget原著提出的决策规则；不得称为原著直接方法。
+source_chapter: 无直接章节锚点。全书没有团队决策规则或“convergence”方法；独立判断—收敛决策法为分析者创建的跨域补充工具。
 tags: [convergence, decision, groupthink, independent-judgment, objectivity]
 related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, cangjie-m160-five-step-genesis-loop, cangjie-m160-knowledge-dichotomy]
 ---
@@ -15,7 +15,9 @@ related_skills: [cangjie-m160-genetic-audit, cangjie-m160-equilibration-engine, 
 
 > **版本与术语规则：**本轮目标为Piaget的1970年 *Genetic Epistemology*，内容为1968年10月在哥伦比亚大学发表的四场Woodbridge讲座，由Eleanor Duckworth译为英文。Piaget同年另有法文著作 *L'épistémologie génétique*，二者是不同书目，不能混为一书。“genetic”在此指知识的发生、生成与发展，不指遗传学或基因机制。解析文本中的五步闭环、冲突设计表、收敛决策树和治理流程均为蒸馏者建构，不是原著固定程序。
 
-> 「重大决策要求成员独立形成判断后再汇总——独立建构后的收敛才是信息，先对齐后的共识只是回声。」【转述·推断】（据7.2④概括，为解析文本凝练表述）
+> **原文见证范围：**1970年Columbia University Press版的官方预览可核版权页与开篇；另有1971年Norton Library重印本全文扫描，版权标注为©1970 Columbia University Press。该重印本作为完整文本见证使用，不冒称为1970年首印本扫描。
+
+> 1970年 *Genetic Epistemology* 没有提出团队独立判断—收敛决策法，全文检索亦未发现“convergence”作为核心术语。本Skill是分析者将多路径证据比较的认识论启发迁移到团队决策的补充工具。
 
 — 据解析文本「7.2④ 收敛性→团队决策」与「3.4 结论③」【转述·推断】，锚点：3.4结论③、5.1论点⑥、7.1模型四、7.2④、7.4独立—收敛决策法
 
