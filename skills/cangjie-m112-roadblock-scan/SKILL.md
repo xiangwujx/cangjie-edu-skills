@@ -3,7 +3,8 @@ name: cangjie-m112-roadblock-scan
 description: |
   当你想搞清楚"为什么我一开口对方就闭嘴"、怀疑自己的好心话在帮倒忙，想扫描并替换日常沟通里的坏习惯话术时使用。语言信号：「我一说他就沉默」「我明明是为他好」「怎么越聊越僵」。适用于亲子、夫妻、职场、客服等倾听前自检；不适用于对方明确要方案/建议的场景，也不要把清单当僵化禁令。英文触发：communication roadblocks / listening blocks / why they stop talking / helping that hurts / good intentions bad results.
 source_book: 《P.E.T.父母效能训练》 托马斯·戈登
-source_chapter: 二.2理论革新·十二种沟通绊脚石；四.2核心概念精释◆十二种沟通绊脚石；六 第二步清障；一.2立论二
+source_edition: *P.E.T.: Parent Effectiveness Training—The Tested New Way to Raise Responsible Children*, P. H. Wyden, 1970, ISBN 9780883260395；当前所用中文译本版次未记录。
+source_chapter: 二.2理论革新·十二种沟通绊脚石；四.2核心概念精释◆十二种沟通绊脚石；六 第二步清障；一.2立论二（其中一.2/二.2/二.4/三/四.1/四.2/六/七.1/八.4等为解析文件内部锚点，非原著正式章节）
 tags: [roadblocks, self-check, listening, communication, habit]
 related_skills: [cangjie-m112-active-listening, cangjie-m112-behavior-window, cangjie-m112-i-message]
 ---
