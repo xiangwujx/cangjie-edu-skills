@@ -3,7 +3,8 @@ name: cangjie-m88-falsifiability-audit
 description: |
   当你看到一条广为流传的科学口号、金句或"某某证明了某某"，想核验它是否为原话、是否被过度简化或误读时使用。语言信号：「这句话真是他说的吗」「这不是被证明了吗」「一起放电一起连接」「这个说法靠谱吗」。适用于科普核验、引用审校、理论评估、识别伪科学口号；不适用于需要直接采用已核验结论的常规场景。英文触发：falsifiability / misquote audit / fire together wire together myth / claim verification.
 source_book: 《行为的组织》 唐纳德·奥尔丁·赫布
-source_chapter: 合规说明「纠偏」；6.3「原文金句·逐字核验」；7.5「纠偏·常见误读三则」；7.1「理论局限与时代边界」
+source_edition: 当前解析底本的具体版次、出版项及页码体系未完整记录；明确列出的原著章号和页码按现有材料保留，解析文件的模型、论点、流程及小节编号尚未与原著目录逐项核对。
+source_chapter: 合规说明「纠偏」；6.3「原文金句·逐字核验」；7.5「纠偏·常见误读三则」；7.1「理论局限与时代边界」（其中引言纲要、2.2/3.1/3.3/4.1/4.2/4.3/5.3/6.1/6.3/7.1/7.3等为解析文件内部锚点；明确列出的原著章号与页码另行保留）
 tags: [falsifiability, verification, misquote, myth-busting, rigor]
 related_skills: [cangjie-m88-hebbian-coactivation, cangjie-m88-bridging-construction, cangjie-m88-perceptual-learning-window, cangjie-m88-dual-trace-memory, cangjie-m148-falsifiability-audit]
 ---
