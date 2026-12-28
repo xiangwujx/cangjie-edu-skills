@@ -30,6 +30,8 @@ related_skills: [cangjie-m165-selective-tradition-lens, cangjie-m165-hidden-curr
 ---
 
 ## A1 — 原著论点与蒸馏者应用 (Past Application)
+> **案例归属说明：**以下案例用于展示方法的文本依据与应用方式；除明确标注为作者报告的具体案例者外，均为解析者重组或本Skill构造，不代表Apple原著中的实证案例。
+
 
 ### 案例 1：相对自主与反霸权实践（第8章论点重组）
 - **问题**：若学校完全是经济传送带上被动的一环，改变就无可能，批判也就失去实践意义。
