@@ -3,8 +3,8 @@ name: cangjie-m84-literature-art-lens
 description: |
   当你陪孩子读儿童文学、看儿童画，想把它们当作哲学文本而非"识字工具/涂鸦"来解读，或想借故事与艺术抵达孩子的思想深度时使用。语言信号：「这故事有什么深意」「孩子画得乱七八糟」「读完问他学到了什么」「怎么跟他聊这本书/这幅画」。适用于亲子共读、儿童文学教学、儿童艺术欣赏、透过作品理解儿童心灵；不适用于把审美事件硬拆成知识点、或做作品技法训练。英文触发：children's literature as philosophy / child art visual epistemology / read beyond the moral / see with a child's eye.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「儿童文学作为哲学文本」「儿童艺术作为视觉认识论」；6「第六步·文学共读Read、第七步·艺术尊重See」；9.2「教学场景·儿童文学哲学读法」（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *The Philosophy of Childhood*, Harvard University Press, Cambridge, MA, 1994 first edition, 136 pages, ISBN 0-674-66480-9 (hardcover) / 0-674-66481-7 (paperback). The 1996 record and later paperback are the same work's reissue/format, not a separate work. Source coverage limit: official bibliographic records, the complete 11-chapter table of contents and partial Google Books/Perlego preview were checked; the complete 1994 text was not read. A 1994 review quotes selected original passages but does not replace primary text.
+source_chapter:候选原著章节：Chapter 10 “Literature for Children”与Chapter 11 “Child Art”（目录定位，正文未读）。解析文件内部锚点：4.2、6、9.2；文学与艺术两项候选尚未通过原著正文确认独立方法。
 tags: [childrens-literature, child-art, philosophical-reading, visual-epistemology, aesthetic]
 related_skills: [cangjie-m84-name-first, cangjie-m84-amnesia-return, cangjie-m84-no-standard-age]
 ---
