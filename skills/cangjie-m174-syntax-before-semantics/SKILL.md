@@ -1,7 +1,7 @@
 ---
 name: cangjie-m174-syntax-before-semantics
 description: |
-  当你想理解儿童（或初学者）是先掌握形式的组织规则还是先表达意义，或困惑"孩子画圆却没说这是太阳"、想设计"先玩形式再谈含义"的活动时使用。语言信号：「先会画圆还是先会说太阳」「先理解规则还是先表达意思」「句法和语义哪个先」「怎么教孩子画」。适用于儿童艺术教学、启蒙活动设计、符号学习分析；不适用于已是成人的熟练表达，也不把"先句法"当作教学禁令。英文触发：syntax before semantics / scribble grammar / form before meaning / children's drawing.
+  当你想检验儿童绘画中的形式组织与意义指派谁先出现、是否同步变化时使用。语言信号：「孩子先画出形状还是先知道它代表什么」「图形和命名如何发展」「画圆却说不清是什么」。适用于儿童符号发展观察；“句法先于语义”只是待检验假设，不是普遍发展定律，也不构成延迟询问儿童意义的教学禁令。英文触发：syntax before semantics hypothesis / form and meaning development / child symbol learning.
 source_book: *Artful Scribbles: The Significance of Children's Drawings* — Howard Gardner；中文译本：《艺术涂抹：论儿童绘画的意义》（兰金仁、高金利译，1994）。
 source_edition: 1st ed., Basic Books, New York, 1980, xiii + 280 pp., ISBN 0465004512 / 9780465004515. Paperback reprint, Basic Books, 1982, ISBN 0465004555 / 9780465004553. Chinese translation: 《艺术涂抹：论儿童绘画的意义》, 兰金仁、高金利译, 中国商业出版社, 1994, ISBN 9787504428387. External source: Rhoda Kellogg, *Analyzing Children's Art*, National Press Books, 1969, 308 pp., ISBN 0874841968 / 9780874841961; sources describe Kellogg's collection as hundreds of thousands of drawings, while exact totals vary. External theory source: Nelson Goodman, *Languages of Art* (1968; revised ed. 1976).
 source_chapter: *Artful Scribbles* (1980), “First Scribbles”、“The Romance of Forms”及“Tadpoles as Things”；外部形态分类参照Kellogg, *Analyzing Children's Art* (1969)。Goodman的符号理论提供syntax/semantics术语背景，但“句法先于语义”是Skill假设。
