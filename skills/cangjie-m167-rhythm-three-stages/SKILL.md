@@ -31,7 +31,9 @@ related_skills: [cangjie-m167-freedom-discipline-calibration, cangjie-m167-inert
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与应用演示 (Past Application)
+
+> **案例归属说明：**本节案例用于展示原著论点与方法的应用。除明确标注为怀特海在1929年文本中报告的具体案例并有页码依据者外，均为解析者重组或Skill构造的演示，不应归为作者的实证案例。
 
 ### 案例 1：数学课教"圆"的三阶段（4.2概念二案例矩阵）
 - **问题**：如何避免一上来讲半径、直径、周长公式，让知识变成惰性知识？
