@@ -41,3 +41,5 @@ source_chapters:
 - complete-act-of-thought
 - growth-and-habit-development
 - thinking-in-education
+- cangjie-m139-activity-based-thinking
+- cangjie-m139-empirical-scientific-thinking
