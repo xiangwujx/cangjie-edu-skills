@@ -3,8 +3,8 @@ name: cangjie-m84-rights-subject
 description: |
   当你处理孩子的"无理"时间、奇怪偏好或不合作，想判断该管教还是该尊重其为权利主体，或要把儿童权利从口号落成家庭/学校的具体让渡时使用。语言信号：「他凭什么说了算」「孩子懂什么权利」「这是我的孩子我想怎么管就怎么管」「他的游戏时间算不算浪费」。适用于家庭教育、学校治理、儿童参与决策、政策与项目设计；不适用于涉及安全与基本照护责任的场景。英文触发：children's rights / rights-holder not object / participation rights / child agency.
 source_book: 《童年哲学》 加雷斯·B·马修斯
-source_edition: 当前解析底本的具体版次、译者及印次未记录；source_chapter所列模型、步骤、论点、Q编号和教学场景按现有解析材料保留，尚未与原著目录逐项核对。
-source_chapter: 4.2「儿童权利（Children's Rights）」；6「第八步·权利让渡Yield」；9.2「政策场景·儿童权利三权清单」；7.1论点五（解析文件内部锚点，非原著正式章节）
+source_edition: Gareth B. Matthews, *The Philosophy of Childhood*, Harvard University Press, Cambridge, MA, 1994 first edition, 136 pages, ISBN 0-674-66480-9 (hardcover) / 0-674-66481-7 (paperback). The 1996 record and later paperback are the same work's reissue/format, not a separate work. Source coverage limit: official bibliographic records, the complete 11-chapter table of contents and partial Google Books/Perlego preview were checked; the complete 1994 text was not read. A 1994 review quotes selected original passages but does not replace primary text.
+source_chapter:候选原著章节：Chapter 7 “Children's Rights”（目录定位，正文未读）。解析文件内部锚点：4.2、6、9.2、7.1；儿童权利框架不得仅凭目录扩写成作者完整权利清单。
 tags: [childrens-rights, rights-subject, participation, agency, ethics]
 related_skills: [cangjie-m84-mutual-liberation, cangjie-m84-name-first, cangjie-m84-gauge-domain-audit]
 ---
