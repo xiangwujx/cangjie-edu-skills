@@ -2,8 +2,9 @@
 name: cangjie-m176-seven-failures-diagnosis
 description: |
   当你的批判性思维/思维教育项目投入很多却效果不彰、想先做体检再开张，或想诊断一场培训为何失败时使用。语言信号：「培训没效果」「思维课流于形式」「先体检再开张」「为什么失败了」。适用于思维教育项目自查、课程方案评审、培训复盘；不适用于诊断单一技能操作问题，也不把批判性思维本身当成病灶。英文触发：seven failures of critical thinking / program diagnosis / thinking education self-check.
-source_book: 《教育中的思维》 马修·李普曼
-source_chapter: 0.2写作背景·七条原因；1.2立论二·失败解剖论；4.2失败七因精释；5第二环·七种失败原因；Q7元认知反身
+source_book: *Thinking in Education* — Matthew Lipman；中文译本：《教育中的思维：培养有智慧的儿童》（刘学良、汪功伟译，2023）。
+source_edition: 1st ed., Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329. 2nd ed., Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback). Chinese translation: *教育中的思维：培养有智慧的儿童*, 刘学良、汪功伟译, 华东师范大学出版社, 2023, ISBN 9787576034806.
+source_chapter: 第3章“Obstacles and Misconceptions in Teaching for Thinking”（pp.64–80）及第二版引言。解析材料所列“七因”是对多个论点的综合诊断清单，不应称为Lipman原著逐条列出的固定七项模型。
 tags: [diagnosis, seven-failures, critical-thinking, self-check, program-review]
 related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconceptions-purifier, cangjie-m176-three-dim-nine-step-loop]
 ---
@@ -20,7 +21,7 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 
 ## I — 方法论骨架 (Interpretation)
 
-七因诊断书是李普曼对一场运动的病理解剖，也是一份可复用的自查清单。它列出批判性思维运动失败的七条原因：①方法狭隘简陋（未建立在非形式逻辑、心理学与哲学的综合基础上）；②教师培养不足；③无创造性板块；④无价值板块；⑤无判断力教学；⑥教学法不当（真正的教学法是探究共同体，而会用它的人少）；⑦思维三维度未整合成概念性与发展性的整体。
+本Skill将Lipman对思维教育局限、教师准备不足、创造与关怀维度缺失、教学法问题等论述整理为“七因诊断书”。这七项是解析者综合清单，不是Lipman原著逐条列出的固定七项模型。①方法狭隘简陋（未建立在非形式逻辑、心理学与哲学的综合基础上）；②教师培养不足；③无创造性板块；④无价值板块；⑤无判断力教学；⑥教学法不当（真正的教学法是探究共同体，而会用它的人少）；⑦思维三维度未整合成概念性与发展性的整体。
 
 它的机制是"先体检、再开张"：不做诊断就上思维课，往往把七因之病全套复发。七因清单把模糊的"为什么没效果"拆成七个可逐条对号入座的检查点，让失败可被定位、可被归因。它对抗的是"思维教育=鸡汤口号"的含混——李普曼"不给鸡汤，给病理报告"。
 
@@ -36,7 +37,7 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 - **问题**：20 世纪 70 年代轰轰烈烈的批判性思维运动到 90 年代已然式微——会议少了、期刊挣扎、理论无人深化。
 - **方法论的使用**：李普曼以七因逐条解剖失败——方法狭隘、教师培养不足、无创造板块、无价值板块、无判断力教学、教学法不当、三维度未整合。
 - **结论**：失败不在批判性思维本身，而在把它单维化、技能化。
-- **结果**：第二版据此重写后半部，新增情感、关怀、非形式谬误，重建三维一体教育观。
+- **结果**：2003年第二版确实扩展了情绪、创造性与关怀性思维、非形式谬误及判断力等内容；不能说这是按解析者“七因清单”逐项重写的结果。
 
 ### 案例 2：Q7 元认知反身（5 Q7）
 - **问题**：教师/家长如何察觉自己的思维教育出了什么问题。
@@ -118,6 +119,13 @@ related_skills: [cangjie-m176-three-dimension-model, cangjie-m176-six-misconcept
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（0.2背景、1.2立论二、4.2精释、5第二环、Q7多处佐证）／V2 ✓（可外推到培训项目评审、课程方案自查等书中未明说的场景）／V3 ✓（"诊断针对运动而非批判性思维本身"为反直觉判断）
-- **来源文件**：马修·李普曼《教育中的思维》.md
-- **蒸馏时间**：2026-12-18
+- **验收状态**：V1 1991年初版、2003年第二版、第二版13章结构及2023年中文译本书目信息核对通过；七项Skill的综合模型与案例仅部分核对。已核对Cambridge University Press版权页、第二版目录与章节摘要，以及华东师范大学出版社2023年中文译本书目。V2 未独立测试（课堂流程与教学案例为纸面推演，非课堂实测）；V3 未系统检验（三维思维的测量、关怀性思维的评价、跨文化适配及课程长期效果未完成实证审查）。
+- **原著底本**：Matthew Lipman, *Thinking in Education*. Cambridge: Cambridge University Press, 1991, ix + 280 pp., ISBN 9780521400329.
+- **第二版**：Cambridge University Press, 2003, xii + 304 pp., ISBN 9780521812825 (hardback) / 9780521012256 (paperback)。第二版新增引言并扩展创造性、关怀性思维、情绪、判断力与非形式谬误等内容；本Skill以第二版为主要依据。
+- **中文译本**：《教育中的思维：培养有智慧的儿童》，（美）马修·李普曼著，刘学良、汪功伟译，华东师范大学出版社，2023，ISBN 9787576034806。中文译本对应第二版的主要结构与三维思维论述。
+- **第二版13章结构**：Part I “Education for Thinking”（Ch.1–3）；Part II “Communities of Inquiry”（Ch.4–5）；Part III “Orchestrating the Components”（Ch.6–8）；Part IV “Education for the Improvement of Thinking”（Ch.9–13，其中Ch.9为三维思维，Ch.10批判性思维，Ch.11创造性思维，Ch.12关怀性思维，Ch.13判断力）。
+- **理论归属规则**：批判性、创造性、关怀性思维三维框架及其相互作用来自第二版核心论述；七因诊断书、六误解清除流程、九步闭环、三维轮转表、好奇心坟场自检等为本Skill对原著内容的归纳或操作化。不得把自建流程当作Lipman原著的固定程序。
+- **模型边界**：Lipman强调三维思维交融，不能把三维硬拆成互不相干的能力模块；“批判防御、创造生产、关怀赋值”等功能标签是解析者概括。判断力不仅是批判性思维的附属结果，第二版第13章单独讨论其结构。
+- **文本核验限制**：已核对版本、第二版目录与若干章节摘要；本轮未逐页审计全书。课堂案例、学生表现提升、好奇心变化等没有原始课堂记录时，只能作为设计目标或观察假设，不能报告为已验证结果。
+- **书目核对来源**：Cambridge University Press官方版权页与目录；Google Books 1991年初版记录；华东师范大学出版社及高校图书馆2023年中文译本MARC记录。
+- **审计日期**：2026-12-28
