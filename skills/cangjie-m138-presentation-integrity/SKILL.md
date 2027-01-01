@@ -97,12 +97,12 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-element-interact
 
 ### 原著边界与项目风险
 
-- 把"冗余"当"重复练习"，删掉一切重复（第六节误用）。
+- 项目边界：不要把冗余信息与必要重复练习混为一谈。
 - 把"冗余效应"读成"多通道有害"——混淆有害重复与有益双通道（项目边界提示）。
 
 ### 作者的盲点 / 时代局限
 
-- "有时分离更清晰"是对分散注意效应的反诘（表6-2 J7），边界需个案判断。
+- 项目边界：分散信息在某些比较任务中可能有助于对照；是否整合需结合材料关系和学习目标判断。
 - 效应多为实验室短时、人工材料，真实课堂长期效果证据不足（项目适用边界）。
 
 ### 容易混淆的邻近方法论
@@ -121,7 +121,8 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-element-interact
 ## 审计信息
 
 - **三重验证**：V1 ✓（第9–11章）；课件检查流程和Mayer理论对照属于项目应用，模态效应必须保留条件限制。
-- **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
+- **原著来源**：Sweller, Ayres, and Kalyuga, *Cognitive Load Theory* (2011), Chapters 9–11.
+- **项目分析材料**：LY.md, used only for the presentation review workflow.
 - **蒸馏时间**：2026-12-18
 
 
