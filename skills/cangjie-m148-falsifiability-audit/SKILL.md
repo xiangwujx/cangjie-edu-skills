@@ -5,6 +5,9 @@ description: |
   边界：本Skill审查理论、定义或产品主张的可证伪性与循环定义；若问题只是作者是否说过某句话、科学口号是否被误引或过度简化，使用M88的引文主张核验。
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Chapters 1–4, pp.3–128 (theory); Chapter 11, pp.299–312 (testing implications); Chapter 12, pp.317–344 (integration and implications); Methodological Appendix, pp.345–369 (componential model testing and validation). Critical objections in this Skill are project/secondary critiques, not Sternberg's self-description.
+claim_status: [original_theory_mapping, project_level_operationalization]
+status: source_toc_verified_full_text_unavailable
+source_access: "Cambridge official frontmatter, preface and table of contents verified; selected Google Books preview pages only; complete 1985 book text not obtained."
 tags: [falsifiability, circularity, critical-audit, definition, theory-evaluation]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m148-tacit-knowledge-demo, cangjie-m88-falsifiability-audit]
 ---
