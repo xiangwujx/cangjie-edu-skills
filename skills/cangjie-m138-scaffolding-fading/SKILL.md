@@ -27,7 +27,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 
 作者判断：专长逆转是本书"站得住"的四条之一，它给"扶—放"一个可操作的序列（第12、13章理论依据）。边界是"撤除时机难定"（项目适用边界）；分组标准不一（项目实施边界）。
 
-关键区分：专长逆转不等于"专家不用教"，而是支架形式须随专长改变（第六节误用纠正）。可迁移到技能训练、师徒制、分层教学——凡需"按专长调适支持"处。
+关键区分：专长逆转不等于“专家不用教”，而是支架形式和强度须随专长改变。可迁移到技能训练、师徒制、分层教学——凡需"按专长调适支持"处。
 
 ---
 
@@ -102,7 +102,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 
 ### 作者的盲点 / 时代局限
 
-- 撤除时机难定，分组标准不一（表6-2 J9、第四节专长分组代价）。
+- 项目边界：撤除时机和专长分组标准需要本地验证，原著没有给出通用阈值。
 - 专长诊断的标准化方案书中未给出，需自行补上。
 
 ### 容易混淆的邻近方法论
@@ -123,7 +123,8 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 ## 审计信息
 
 - **三重验证**：V1 ✓（第8、12、13章）；撤除阈值、错误率判停和师徒制迁移属于项目操作化。
-- **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
+- **原著来源**：Sweller, Ayres, and Kalyuga, *Cognitive Load Theory* (2011), Chapters 8, 12, and 13.
+- **项目分析材料**：LY.md, used only for the support-fading workflow.
 - **蒸馏时间**：2026-12-18
 
 
