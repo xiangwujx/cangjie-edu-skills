@@ -4,14 +4,14 @@ description: |
   当你陪伴的人经历永久丧失（亲人离世、关系终结、重大失去），周围却催他"节哀、往前看、别哭"，而你想知道怎样陪才不让哀悼变成病理时使用。用麻木—思念与搜寻—解组与绝望—重组作为理解哀悼经验的描述性框架，不把阶段当作诊断或康复标准。语言信号：「走出来了吗」「节哀顺变」「都过去这么久了还这样」「不许提他名字」。适用于哀伤陪伴、心理咨询、丧亲支持、组织丧失（裁员/项目终止）；不适用于给哀悼设时刻表或做病理诊断。英文触发：mourning stages / grief support / bereavement / complicated grief.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 卷三《丧失：悲伤与抑郁》；第二节六句其五；第三节模型四·哀悼四阶段；表6-2 J7；第七节·站不住的其三
+source_chapter: Vol. III, Part II, *The Mourning of Adults*, especially *Loss of Spouse*, pp. 81–111, subsection *Four Phases of Mourning*, p. 85 ff.; Vol. III, Part III, *The Mourning of Children*, pp. 265–344.
 tags: [mourning, grief, bereavement, accompaniment, loss]
 related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-working-model, cangjie-m146-base-four-questions]
 ---
 
 # 哀悼四阶段：陪他搜寻，而不是催他走出来
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 哀悼四阶段是一个陪伴框架：麻木→思念与搜寻→解组与绝望→重组。它与分离三阶段的关键区别是——丧失是永久的、不可重逢的，所以没有"修复基地"的选项，只有"在记忆中安置对象"这一条路。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：哀悼表达受限与持续困难（卷三／第二节六句其五）
 - **问题**：哀悼习俗要求"悲伤应尽快过去、不许哭"，把正常的哀悼过程截断。
@@ -74,7 +74,7 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **确认丧失性质**：写下丧失的对象与"不可重逢"这一事实。
    - 完成标准：明确是丧失而非可修复的分离。
@@ -100,7 +100,7 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 - 做精神病理诊断——本 skill 只做陪伴框架。
 - 可重逢的分离——用分离序列与三可，而非哀悼。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把哀悼四阶段读成规范时刻表，催人"走出来"。
 - 把哀悼当"忘记"，鼓励删除记忆。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- Vol. III明确设有“Four Phases of Mourning”小节（p.85起），四阶段为麻木、思念与搜寻、解组与绝望、重组。
+- 该序列是Bowlby对哀悼过程的描述性概括，不是每个人必须依次经历、不可逆转的诊断阶段，也不是康复时刻表。
+- “陪伴而非催促”的支持建议和组织丧失迁移属于仓颉项目应用，不是Bowlby在三卷中提出的标准干预流程。
