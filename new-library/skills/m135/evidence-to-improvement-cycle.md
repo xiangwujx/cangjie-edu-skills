@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 name: cangjie-m135-evidence-to-improvement-cycle
 description: |
   将研究综合结果转化为本地教学试验、监测和持续修正。
@@ -55,3 +55,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**第11章作者综合**：Hattie将全书证据整合为六项教育改进指引：教师是重要影响者；教师应有方向性、影响力、关怀和积极投入；教师需要理解每个学生正在思考和掌握什么；学习意图与成功标准应清楚，并持续回答目标、进展和下一步问题；帮助学生连接和重构知识；营造欢迎错误、允许修正并支持重新学习的环境。图11.1以“教师透过学生的眼睛看学习、学生把自己视为自己的教师”概括双向可见性。
+
+**作者特别强调**：教师反思应建立在教学效果证据上，教师需要了解哪些方法对哪些学生有效，并主动寻找不利或反例证据，而非事后为既有做法辩护。
+
+**项目操作化**：本卡七步“证据到改进”闭环是仓颉项目对第11章的操作化扩展，不是Hattie命名的固定七步法。
