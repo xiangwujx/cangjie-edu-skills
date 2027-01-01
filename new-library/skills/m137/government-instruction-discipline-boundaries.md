@@ -8,8 +8,8 @@ source_limitations:
 name: cangjie-m137-government-instruction-discipline-boundaries
 description: Distinguish external order, formative instruction, and character-oriented discipline rather than treating all teacher authority as one tool.
 source_chapters:
-  - "Erstes Buch, 1. Capitel: Regierung der Kinder, pp. 20–30"
-  - "Erstes Buch, 2. Capitel and Drittes Buch, 5. Capitel: Zucht"
+  - "Erstes Buch, 1. Capitel: Regierung der Kinder, pp. 45–72"
+  - "Drittes Buch, 5. Capitel: Zucht, pp. 374–432"
 
 # 儿童管理、教学与训育的边界
 ## R — Role
