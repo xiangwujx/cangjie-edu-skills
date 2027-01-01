@@ -4,6 +4,9 @@ description: |
   当你或他人被"左右脑学习者""三岁定终身""10%脑使用""睡眠中学习""脑训练提升智力"等脑科学营销话术说服，或要审查一份"基于脑"的教育产品/培训承诺时使用。语言信号：「脑科学证明」「左右脑型」「三岁定终身」「只用了10%的大脑」「听音乐就能变聪明」。适用于教育产品采购、教师培训、科普与科学传播、识别伪科学；不适用于有证据支持但尚存争议的科学假说，也不取代专业证据评估。英文触发：neuromyth / brain-based learning myth / fact core over-extrapolation / learning styles / critical science literacy.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Chapter 6, pp.107–125 (eight named neuromyths); Chapter 2, pp.42–55 (plasticity and sensitive periods); Conclusions and Future Prospects, pp.152–155. The fact-core/over-extrapolation test is project-created.
 tags: [neuromyth, evidence-literacy, fact-core, over-extrapolation, debunking]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window, cangjie-m147-inquiry-five-step, cangjie-m147-learning-ecology]
