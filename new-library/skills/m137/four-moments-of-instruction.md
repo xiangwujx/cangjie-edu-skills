@@ -8,8 +8,8 @@ source_limitations:
 name: cangjie-m137-four-moments-of-instruction
 description: Structure a learning unit through clarity, association, systematic ordering, and methodical application.
 source_chapters:
-  - "Zweites Buch, 1. Capitel, section II, pp. 49–50"
-  - "Zweites Buch, 4. Capitel, section II, pp. 165–172"
+  - "Zweites Buch, 1. Capitel, section II, pp. 124–129"
+  - "Zweites Buch, 4. Capitel, section II, pp. 165–177"
 
 # 教学四环节：明晰、联想、系统、方法
 ## R — Role
