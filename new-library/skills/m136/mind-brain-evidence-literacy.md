@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 5 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "Neuroscience findings require careful translation across levels of analysis; this Skill is a critical appraisal procedure, not a claim that brain data directly prescribe teaching."
 status: provisional_source_limited
@@ -16,7 +16,7 @@ source_chapters:
 # 心智—脑科学证据辨析
 ## R — Role
 审查关于脑、心智和学习的论断，判断证据能支持何种教育解释。
-## I — Instructions
+## I — 原著主题与项目级方法提炼
 - 区分神经层面、认知层面和课堂行为层面的证据。
 - 检查研究是否真正测量了所声称的学习过程。
 - 防止把脑区激活、神经可塑性或个体差异直接转化为教学处方。
@@ -24,7 +24,7 @@ source_chapters:
 待审查的脑科学或认知科学主张；研究设计与测量；目标学习行为；相关教育研究。
 ## A2 — Applicability
 适用于教育培训内容审核、学习科学研究解读、课程设计和教育产品评估。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 提取主张中的关键概念和因果判断。
 2. 确认研究对象、任务、测量指标和研究条件。
 3. 判断证据属于神经相关、认知机制还是实际学习结果。
@@ -46,3 +46,10 @@ source_chapters:
 - learning-science-evidence-synthesis
 - evidence-informed-teaching
 - technology-affordance-evaluation
+
+
+## 原著依据与方法归属（2027-01-01）
+
+第5章标题为“Mind and Brain”。本卡的神经层级—认知层级—课堂结果分层审查，是仓颉项目为避免神经科学结论越级转译而建立的证据辨析工具。现有来源仅确认原著章节身份和范围，尚未取得正文以核对具体研究、论证和术语。
+
+左右脑型、固定学习风格等现代常见误读的防范属于项目级扩展，不应冒称为该章明确列出的作者方法。
