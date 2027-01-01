@@ -1,7 +1,7 @@
 ---
 name: cangjie-m146-internal-working-model
 description: |
-  当你要解释"为什么早期关系会以不同形式反复出现在后来的关系里"，或你想检查一个人对"我值不值得被回应、别人可不可靠、求助会不会有用"的默认假设时使用。用内部工作模型把"性格如何形成"改写为三条可观察的默认设置。语言信号：「为什么每段关系都这样」「他就是不信任人」「说了也没用」「我是不是不值得被爱」。适用于关系咨询、教育观察、自我觉察、组织信任诊断；不适用于给人格定型或做定量测量。英文触发：internal working model / default assumptions / trust / relationship patterns.
+  当你要解释"为什么早期关系会以不同形式反复出现在后来的关系里"时使用。先区分Bowlby所说的自我模型与依恋对象模型，再用项目问题检查自我是否可被接纳、他人是否可用、求助是否有效。语言信号：「为什么每段关系都这样」「他就是不信任人」「说了也没用」「我是不是不值得被爱」。适用于关系咨询、教育观察、自我觉察、组织信任诊断；不适用于给人格定型或做定量测量。英文触发：internal working model / default assumptions / trust / relationship patterns.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
 claim_status: [chapter_topic_mapping, project_level_operationalization]
@@ -12,13 +12,13 @@ tags: [internal-working-model, trust, defaults, relationships, self-awareness]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-lens, cangjie-m146-mourning-sequence]
 ---
 
-# 内部工作模型：把"性格"拆成三条默认设置
+# 内部工作模型：区分自我模型与依恋对象模型
 
 ## R — 原著章节依据与来源限制
 
 > **引文状态：**三卷书目身份与目录/章节页码已由Wellcome Collection、PEP-Web等馆藏目录核对；完整正文仍需PEP-Web订阅访问，当前未逐页核验。下列引号内容属于转述或项目综合，并非已核对的逐字引文，不得作为Bowlby原文直接引用。
 
-> 「儿童把与照护者的互动内化为'内部工作模型'：我是否值得被爱、他人是否可靠、求助是否会被回应——这套模型一旦成形，会成为此后关系的默认设置。」【转述·推断】（项目级三问；原著锚点：Vol. I, pp.80–82 and p.354; Vol. II, pp.203–204）
+> 「儿童把与照护者的互动内化为'内部工作模型'：我是否值得被爱、他人是否可靠、求助是否会被回应——这套模型一旦成形，会成为此后关系的默认设置。」【转述·推断】（项目级项目级三问；原著锚点：Vol. I, pp.80–82 and p.354; Vol. II, pp.203–204）
 
 — 原著锚点：Vol. I pp.80–82、p.354；Vol. II pp.203–204。本卡“三问”是项目操作化，非作者原文中的固定三维模型。
 
@@ -26,7 +26,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 
 ## I — 原著概念的项目级提炼
 
-Bowlby的内部工作模型涉及个体对依恋对象、自己及其相互关系的表征，并影响对环境的预测与计划。Vol. I讨论环境模型与有机体模型，并进一步讨论自己、母亲及其互动的工作模型；Vol. II区分依恋对象模型与自我模型。本项目将这些内容转写为三条观察问题：“我是否值得被回应”“他人是否可靠”“求助是否有用”。这三问是项目提炼，不是作者原文中的固定三维结构。
+Bowlby的内部工作模型包括自我模型与依恋对象模型，两者相互关联。Vol. I讨论环境模型、有机体模型，以及自己、母亲和彼此互动的工作模型；Vol. II明确区分依恋对象模型与自我模型。本项目再把它们转写为三个观察问题：“我是否可被接纳”“他人是否可用”“求助是否有效”。这三问是项目提炼，不是作者原文中的固定三维结构。
 
 它对抗两种误读。其一是把它当"性格"——解析文本的表3-1明确列出"常见误读：当成'性格'"，而正确看法是"求助时是否期待被回应"的可观察标志。其二是"人可重塑"式的轻率否定——J9 的反诘就是"人可重塑"，但模型一旦成形会成为默认设置，改写需要条件。
 
@@ -40,7 +40,7 @@ Bowlby的内部工作模型涉及个体对依恋对象、自己及其相互关�
 
 ### 案例 1：从依恋互动到工作模型的概念整理（原著主题的项目提炼）
 - **问题**：早期关系如何跨时间与情境起作用，而不是停留在"多陪孩子"的劝告。
-- **方法论的使用**：把互动内化为三条默认设置——我是否值得被爱、他人是否可靠、求助是否会被回应，作为中介变量连接早期经验与后续关系。
+- **方法论的使用**：把互动内化为项目级三问——我是否值得被爱、他人是否可靠、求助是否会被回应，作为中介变量连接早期经验与后续关系。
 - **结论**：依恋不是"黏着"，而是通过工作模型起作用的关系系统。
 - **结果**：被解析文本列为"站得住的"核心提法其三，给"早期关系长期起作用"提供可操作中介。
 
