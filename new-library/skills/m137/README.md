@@ -38,3 +38,14 @@ OCR text: https://www.e-rara.ch/zut/download/ftpack/plain/25088581
 ## Skill职责交叉审计
 
 详见：`../../sources/m137-core-skill-cross-audit-2026-12-28.md`。
+
+
+## 2027-01-01原著文本复核补充
+
+- 原著官方数字化来源：ETH-Bibliothek / e-rara，DOI 10.3931/e-rara-88018。
+- 书目记录与OCR文本：<https://www.e-rara.ch/zut/content/titleinfo/25088581>
+- 全文OCR：<https://www.e-rara.ch/zut/download/ftpack/plain/25088581>
+- 官方PDF与OCR可从e-rara记录页下载。PDF约121.06 MB，OCR约401.62 KB；本轮确认了下载入口，但当前运行环境未能将文件落地到用户Windows磁盘。不得声称已写入D:\Users\原著。
+- 根据官方目录重新校正十张书目级Skill的印刷页码；特别修正第一部、第二部、第三部的章节页码偏移。
+- 原文直接核对了“教育性教学”命题（Einleitung, p.17）、思想范围Gedankenkreis（Einleitung, pp.17–19）、教育机智pädagogischer Takt（Zweites Buch, 1. Capitel, pp.121–124）、四个教学环节Klarheit/Association/System/Methode（Zweites Buch, 1. Capitel, pp.124–129）、多方面兴趣（Erstes Buch, pp.83–88; Zweites Buch, pp.130–146）、儿童管理Regierung（Erstes Buch, pp.45–72）及训育Zucht（Drittes Buch, pp.374–432）。
+- 七项可调用Skill已改为真实原著章节锚点，并明确区分原著概念、后世解释和仓颉项目操作流程。尤其将“统觉”标记为后世解释视角（1806年文本使用Gedankenkreis与Anknüpfungspunkt，未检出Apperzeption词形），将五格演绎链、兴趣诊断流程、远近目的链和三手段越界审计明确标为项目工具。
