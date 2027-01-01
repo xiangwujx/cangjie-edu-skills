@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 4 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "Developmental examples must not be converted into rigid age norms without independent evidence."
 status: provisional_source_limited
@@ -16,7 +16,7 @@ source_chapters:
 # 儿童学习与发展情境诊断
 ## R — Role
 分析儿童当前如何理解、探索和参与学习，并据此确定适宜的学习支持。
-## I — Instructions
+## I — 原著主题与项目级方法提炼
 - 将儿童视为主动学习者，考察其已有理解和探索行为。
 - 结合发展水平、生活经验、语言、文化和互动情境。
 - 以实际表现诊断个体差异，避免仅凭年龄推定能力。
@@ -24,7 +24,7 @@ source_chapters:
 儿童的语言与作品样本；家庭和社区经验；课堂互动记录；目标任务；发展与学习支持信息。
 ## A2 — Applicability
 适用于学前与基础教育、儿童课程设计、差异化教学和家校协同。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 选择与目标概念相关、儿童能够参与的任务。
 2. 通过提问、观察和作品了解其已有解释。
 3. 区分概念理解、语言表达、任务熟悉度和执行困难。
@@ -49,3 +49,10 @@ source_chapters:
 - cangjie-m132-developmental-norms-contextualizer
 - cangjie-m127-study-the-child-as-individual
 - vygotsky-zone-of-proximal-development-assessment
+
+
+## 原著依据与方法归属（2027-01-01）
+
+第4章标题为“How Children Learn”。本卡根据章节主题，将儿童已有理解、发展条件、语言文化经验和互动情境整合为诊断框架。当前七步观察与支持流程属于仓颉项目的操作化，不是委员会原著中已核实的固定诊断量表或教学程序。
+
+在取得正文前，不添加具体年龄阶段阈值、发展常模或作者未确认的阶段模型。
