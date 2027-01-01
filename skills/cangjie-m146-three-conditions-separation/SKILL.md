@@ -4,14 +4,14 @@ description: |
   当你需要安排一次分离（入园入学、住院探视、寄养转学），希望提高安排的可预期性、可理解性和重逢确定性时使用。用"三可"——可预期、可解释、可重逢——检查分离安排是否会让对方从抗议滑向绝望与疏离。语言信号：「分离焦虑」「怎么做告别」「放下就走别回头」「哭会不会惯坏」。适用于入园入学、住院探视、寄养搬迁、组织交接；不适用于危险撤离、突发不可控分离或成人自愿独处。英文触发：separation anxiety / reunion / predictable separation / transitional object.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 卷二《分离：焦虑与愤怒》；第二节总纲六句其四、其六（J10 分离须可预期、可解释、可重逢）；第三节迁移一·入园入学交接、迁移二·住院探视
+source_chapter: Vol. II, Part I, *Security, Anxiety, and Distress*, pp. 3–76; Part II, *An Ethological Approach to Human Fear*, pp. 77–186; Part III, *Individual Differences in Susceptibility to Fear: Anxious Attachment*, pp. 187–374. The 'predictable, explainable, reunion' checklist is project-created.
 tags: [separation, three-conditions, reunion, transition, caregiving]
 related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questions, cangjie-m146-secure-base-lens]
 ---
 
 # 分离三可：让分离从"被抛下"变成"被交接"
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 三可是在现有解析文本基础上形成的分离安排检查框架。它把可预期、可解释、可重逢作为降低不确定性、改善交接体验的设计条件；不能据此声称三项条件足以阻止某种反应，也不能将其当作鲍尔比原著中已经验证的干预方案。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：入园入学的"三可"交接（第三节迁移一）
 - **问题**：常见做法是"放下就走、别回头"，孩子把分离体验为被抛下。
@@ -74,7 +74,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **写下分离事实**：谁离开、去多久、谁照护、何时回——四格写清。
    - 完成标准：四格均有具体答案，不用"很快"这种模糊词。
@@ -100,7 +100,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 - 突发、不可控的分离（战争、猝然住院）——可用其做事后修补，不能事前安排。
 - 成人自愿的独处与边界设置，不涉及依恋对象的移走。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - "放下就走、别回头"与"别让他哭、哭会累"——前者剥夺可预期可解释，后者剥夺抗议。
 - 把"疏离"当成"适应良好"，夸孩子"真懂事"。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- Vol. II系统讨论分离、恐惧、依恋对象可用性及个体差异。
+- **“可预期、可解释、可重逢”三可检查表是仓颉项目设计，不是Bowlby原著提出的三条件模型。**它可用于审查可控分离安排，但不能把不可控分离、危险撤离或所有分离焦虑都套入这一模板。
+- “三可”不构成临床预防或治疗方案；效果和适用范围需要原著及后续实证研究支持。
