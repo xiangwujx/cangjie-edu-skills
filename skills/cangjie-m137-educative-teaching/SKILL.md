@@ -4,22 +4,22 @@ description: |
   当你要检查一门课、一次培训或任何"教学"是否在传递价值、是否需要为价值后果负责，或想落实"课程育人/课程思政"时使用。语言信号：「只教技巧行不行」「知识是中立的吗」「这门课在塑造什么样的人」「课程思政怎么落到专业课上」。适用于课程育人设计、价值观教育、教师反思、培训内容审查；不适用于纯工具性技能演示的即时操作说明。英文触发：educative teaching / value-laden instruction / curriculum moral education / teaching is never neutral.
 source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
 source_edition: "Johann Friedrich Herbart, *Allgemeine Pädagogik aus dem Zweck der Erziehung abgeleitet*, Göttingen: Johann Friedrich Röwer, 1806, first German edition. ETH-Bibliothek Zürich, Rar 38744, DOI 10.3931/e-rara-88018. Original scan and OCR are available; OCR contains Fraktur recognition errors, and image-level line-by-line proofreading is incomplete. See `new-library/sources/m137-final-acceptance-2026-12-28.md`."
-source_chapter: 7.2核心短句（教育性教学）；3.1案例分析（压力测试）；4.2核心概念释义；7.3案例分析（课程思政）
+source_chapter: Einleitung, pp. 17–22, especially p. 17 (Erziehung ohne Unterricht / Unterricht ohne Erziehung); Drittes Buch, 5. Capitel, pp. 374–432 (Zucht).
 tags: [educative-teaching, values, moral-education, curriculum, responsibility]
 related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-interest-diagnosis, cangjie-m58-structure-teaching-loop, cangjie-m95-evidence-teaching-loop, cangjie-m108-teaching-learning-growth, cangjie-m155-community-of-practice, cangjie-m177-pedagogical-tact]
 ---
 
 # 教育性教学：不存在"无教育的教学"，故须为价值后果负责
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述；直接引文另行标注）
 
 > 「我想不到有任何无教学的教育，正如反过来，我不承认有任何无教育的教学。」【原文意译；据1806年德文原文转译】
 
-— 据解析文本「7.2 十条核心短句」与「4.2 教育性教学释义」【原文】，锚点：7.2短句2、4.2教育性教学边界、3.1案例1、7.1论点2、7.3案例
+— 据解析文本「7.2 十条核心短句」与「4.2 教育性教学释义」【转述·推断】，锚点：7.2短句2、4.2教育性教学边界、3.1案例1、7.1论点2、7.3案例
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
 教育性教学（erziehender Unterricht）命题强调教学与教育不可割裂：教学内容、组织方式和师生关系会影响学习者的兴趣、意志与道德品格。原著支持教学具有教育性影响，但不宜据此扩张为“教学是道德形成的唯一手段”。一切教学都应自觉审视其教育后果。
 
@@ -31,9 +31,9 @@ related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cogniti
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
-### 案例 1："教育性教学"命题的压力测试（解析稿构造案例，非原著实录）
+### 案例 1：数学技能课的价值后果审查（项目构造案例，非原著实录）
 - **问题**：一位数学教师只教解题技巧，是否算进行教育。
 - **方法论的使用**：按赫尔巴特标准检验——其兴趣取向、严谨态度本身就是价值示范。
 - **结论**：问题不在"是否教育"，而在"是否有意识地教育"。
@@ -71,7 +71,7 @@ related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cogniti
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **识别隐含价值**：列出本课/本培训内容隐含的价值取向（态度、严谨性、关切等）。
    - 完成标准：至少列出一条非知识点层面的价值示范。
@@ -123,3 +123,10 @@ related_skills: [cangjie-m137-three-means-audit, cangjie-m137-four-stage-cogniti
 - **审计状态**：1806年德文原版OCR可读，核心命题与章节结构已核；中文引句属于原文意译。现代课程思政案例与指标化风险属于本库当代迁移和批判性分析，不归于赫尔巴特。
 - **来源文件**：约翰·弗里德里希·赫尔巴特《普通教育学》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- R段中文句子对应Herbart《普通教育学》导言第17页的直接命题，属于原著内容的意译；原文明确说他不能设想没有教学的教育，也不承认不产生教育作用的教学。
+- “教学必然具有价值后果”是对原著命题的当代概括；“课程思政”、数学教师案例和制度化风险分析均为项目迁移，不是1806年原著案例。
+- 本Skill的检查清单和课程设计步骤属于仓颉项目操作化。
