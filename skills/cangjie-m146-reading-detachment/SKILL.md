@@ -4,6 +4,9 @@ description: |
   当孩子/ member 经历分离后突然"变乖"、不哭不闹、对人冷淡，周围人却把它当成"适应良好"，而你想判断这是恢复还是防御时使用。参考抗议—绝望—疏离这一历史理论序列，审慎观察安静、退缩等变化；不凭单一行为判断真实状态。语言信号：「突然安静了」「怎么一下子懂事了」「不哭不闹是不是好了」「他是不是不在乎了」。适用于医院探视、寄养转学、入园入学、灾后与机构照护观察；不适用于给个体贴永久标签或诊断人格。英文触发：protest despair detachment / separation reaction / too good to be true / defensive detachment.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Vol. II, Part I, *Security, Anxiety, and Distress*, especially *Behaviour with and without Mother: Humans*, pp. 33–56. The protest–despair–detachment sequence also draws on Bowlby/Robertson's earlier observational papers (1952–1961); exact chapter-level text verification remains pending.
 tags: [separation, protest-despair-detachment, observation, defensive, misreading]
 related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-four-questions, cangjie-m146-defensive-process-lens]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 
 > 「分离不是'中性事件'，而是一条可预测的反应序列：抗议（哭、找、怒）→绝望（安静、退缩）→疏离（不理人、看似适应）；疏离不是恢复，而是防御。」【转述·推断】（项目级中文转述；相关原著锚点：Vol. II, Part I, pp.33–56；并参照Bowlby/Robertson早期观察研究）
 
-— 据解析文本「第三节 模型三·分离反应序列」与「表6-2 J5：'太乖'往往是最不乖的信号」【转述·推断】，锚点：卷二《分离》、表3-1、第一节表1-2"机构养育"行、第五节·论证链强度审计
+— 原著主题锚点：Vol. II Part I, *Behaviour with and without Mother: Humans*, pp.33–56；另涉及Bowlby/Robertson 1952–1961年早期观察论文。本段为项目转述，非逐字引文。
 
 ---
 
@@ -125,8 +128,8 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
