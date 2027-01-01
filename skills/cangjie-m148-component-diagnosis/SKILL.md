@@ -1,7 +1,7 @@
 ---
 name: cangjie-m148-component-diagnosis
 description: |
-  当一个人做事失败、你想知道"到底坏在哪一步"而不是笼统说"能力不行"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三层成分当成三种固定能力类型。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.
+  当一个人做事失败、你想知道"到底坏在哪一步"而不是笼统说"能力不行"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三类成分当成三种固定能力类型或必然按顺序发生的三个阶段。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Preface, pp.xii–xiii (metacomponents, performance components and knowledge-acquisition components); Chapter 4, *Components of Intelligence*, pp.97–128; Chapters 5–8, pp.131–257 (task-specific tests).
 tags: [components, metacomponents, diagnosis, task-analysis, learning]
@@ -79,13 +79,13 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 1. **复现过程**：让当事人说出或写出做事的步骤，而非只给结果。
    - 完成标准：拿到至少三步可复述的操作或原话。
-2. **三层归位**：把每步标为元成分（定问题/监控）、操作成分（编码/推断/比较/应用）或知识获得成分（选码/比较/组合）。
-   - 完成标准：每层至少有一条证据，或明确标注"此层未参与"。
+2. **三类成分归位**：把观察到的过程标为元成分（计划/监控/评价）、操作成分（执行具体加工）或知识获取成分（选择编码/组合/比较）；允许三类成分交互，不预设固定顺序。
+   - 完成标准：每类判断均有行为、口述或任务产物证据；缺证据时标注“未知”，不强行归类。
    - 判停条件：若问题主要来自情绪或动机，停止成分归因，转其他支持。
-3. **定位首错点**：找出第一次偏离发生的层与步，区分"定错问题"与"执行错误"。
+3. **定位首错点**：找出最早可观察的瓶颈或关键错误，区分计划监控、执行加工与知识获取环节；不把交互过程强行压成单一线性顺序。
    - 完成标准：写出首错点及其可观察表现。
 4. **对症干预**：定问题错→补审题与表征；执行错→练对应操作；缺先例→提供可对照案例。
-   - 完成标准：干预只针对首错层，不同时铺开三层。
+   - 完成标准：优先针对证据最强的瓶颈设计干预，并监测对其他成分的连带影响。
 5. **防过度监控**：若加入监控后效率下降，撤减监控步骤，保留必要检查点。
    - 完成标准：产出"保留／撤除"的监控清单。
 
