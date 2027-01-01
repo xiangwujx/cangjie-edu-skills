@@ -4,7 +4,7 @@ description: |
   当你或他人被"左右脑学习者""三岁定终身""10%脑使用""睡眠中学习""脑训练提升智力"等脑科学营销话术说服，或要审查一份"基于脑"的教育产品/培训承诺时使用。语言信号：「脑科学证明」「左右脑型」「三岁定终身」「只用了10%的大脑」「听音乐就能变聪明」。适用于教育产品采购、教师培训、科普与科学传播、识别伪科学；不适用于有证据支持但尚存争议的科学假说，也不取代专业证据评估。英文触发：neuromyth / brain-based learning myth / fact core over-extrapolation / learning styles / critical science literacy.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
-source_chapter: 6.1/6.2「证据净化框架——神话常含事实核、跨层级外推是主要错误」；第6章第107—124页；2.5「科学素养首先表现为拒绝过度科学」；结论与展望第153页
+source_chapter: Part I, Chapter 6, pp.107–125 (eight named neuromyths); Chapter 2, pp.42–55 (plasticity and sensitive periods); Conclusions and Future Prospects, pp.152–155. The fact-core/over-extrapolation test is project-created.
 tags: [neuromyth, evidence-literacy, fact-core, over-extrapolation, debunking]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window, cangjie-m147-inquiry-five-step, cangjie-m147-learning-ecology]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 报告把反驳神经神话列为神经科学对教育的第三类贡献：科学不仅生产新知识，也清除伪知识。神话不是纯谎言，而是"事实核＋过度外推"——从真实发现中取一粒事实，跨层级、跨人群、跨任务推成商业承诺。可复制的侦测方法是：追溯事实来源，指出在哪一步越界，保留可证伪性。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > 本节用于说明原著论点如何转化为可操作的案例。凡标注“假设案例”“构造示例”或“设计演示”的内容，均为本Skill为解释方法而构造，不是OECD报告记载的真实案例；原著中的研究与事实依据另行标出。
 
@@ -76,7 +76,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（蒸馏者操作化，非OECD原著步骤）
 
 1. **找事实核**：追问这个说法基于哪一项真实发现，写出原研究发现与其边界。
    - 完成标准：能指出一句话的事实来源，而非笼统"有科学依据"。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 - **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
 - **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著第6章列出八类神经神话，包括“三岁定终身”、关键期、只用10%大脑、左右脑人格差异、男女大脑差异、幼儿只能学一种语言、记忆增强营销及睡眠学习。
+- **“事实核—过度外推—替代解释—证据复核”是仓颉项目的识别流程，不是OECD原著命名的侦测方法。**
+- “学习风格”等未必属于本报告第6章列出的八项，若用于当代审查，应标为后续扩展并另找证据。
