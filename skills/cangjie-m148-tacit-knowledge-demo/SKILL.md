@@ -4,7 +4,7 @@ description: |
   当老手"一眼看出问题却说不出理由"、你想选人用人却只有分数、或想把说不清的经验变成可传递的能力时使用。语言信号：「他说不出为什么」「凭直觉但一直对」「怎么把经验教给别人」「高分不等于会干」。适用于关键岗位选聘、专家经验传承、实用智力评估、师徒制；不适用于把"说不清"当拒绝说明的挡箭牌，也不把缄默知识当玄学直觉或情商。英文触发：tacit knowledge / practical intelligence / hard to articulate / expert intuition / situation judgment test.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Chapter 9, *Social and Practical Intelligence*, pp.258–278; Chapter 11, pp.299–312 (testing implications). Related primary article: Wagner & Sternberg (1985), “Practical Intelligence in Real-World Pursuits: The Role of Tacit Knowledge,” *Journal of Personality and Social Psychology*, 49(2), 436–458, DOI 10.1037/0022-3514.49.2.436.
-source_articles: Wagner, R. K., & Sternberg, R. J. (1985). Practical intelligence in real-world pursuits: The role of tacit knowledge. Journal of Personality and Social Psychology, 49(2), 436–458. https://doi.org/10.1037/0022-3514.49.2.436
+source_articles: "Wagner, R. K., & Sternberg, R. J. (1985). Practical intelligence in real-world pursuits: The role of tacit knowledge. Journal of Personality and Social Psychology, 49(2), 436–458. https://doi.org/10.1037/0022-3514.49.2.436"
 tags: [tacit-knowledge, practical-intelligence, expertise, demonstration, selection]
 related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatization, cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe]
 ---
