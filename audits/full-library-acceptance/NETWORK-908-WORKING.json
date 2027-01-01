@@ -1,6 +1,6 @@
 {
   "schema": "cangjie-edu-network-audit-v1",
-  "generated_from_tree": "4866ee005db6d016e7d0a4131533efc9dd384e57",
+  "generated_from_tree": "7cbaf18bc8eec1f0eee8f886c3e1192f0855faa6",
   "expected_skill_count": 908,
   "valid_ids": [
     "cangjie-m58-four-principles-audit",
@@ -12920,10 +12920,10 @@
     },
     {
       "path": "skills/cangjie-m148-competing-models/SKILL.md",
-      "sha": "78262c54a6370bb9182273f097347124bf8c9181",
+      "sha": "387bd0330b99783b9014dbe0e1a5219af0acad89",
       "parsed": {
         "path": "skills/cangjie-m148-competing-models/SKILL.md",
-        "sha": "78262c54a6370bb9182273f097347124bf8c9181",
+        "sha": "387bd0330b99783b9014dbe0e1a5219af0acad89",
         "name": "cangjie-m148-competing-models",
         "description": "当你想弄清一个任务背后真实的加工步骤、或评价一项\"任务分析/认知诊断\"研究是否扎实时使用。语言信号：「他脑子里到底做了哪几步」「怎么证明这个步骤真的存在」「只测快慢够吗」「模型拟合好就对吗」。适用于认知任务分析、解题步骤研究、测验设计、研究方案评审；不适用于任务不可分解、步骤不可参数化的场合，也不把事后拟合当作必然机制。英文触发：componential analysis / competing models / task analysis / reaction time modeling / process decomposition.",
         "related_skills": [
@@ -33024,5 +33024,5 @@
     }
   ],
   "sha_refresh_date": "2027-01-01",
-  "sha_refresh_note": "Blob SHAs and parsed descriptions refreshed for 7 M148 Skills after source chapter, method provenance, status metadata, and operational-quality corrections; related_skills links unchanged."
+  "sha_refresh_note": "Blob SHAs refreshed for 7 M148 Skills after source chapter, method provenance, status metadata, and execution-quality corrections; related_skills links unchanged."
 }
