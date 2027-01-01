@@ -1486,4 +1486,14 @@ M186 的目录、元数据结构、关联关系及静态 V2/V3 边界测试均�
 ### 全库登记影响
 - 未新增或删除根目录正式Skill ID；`catalog.json`、`README.md`、`SKILL-INDEX.md`的128册/908项基线不变。
 - M146/M147的`related_skills`字段未变，关系网络边集不变；本次只修正正文、来源锚点、状态和方法归属。
-- 不创建M187，不以M148作为本轮自动续号。全库静态验收仍保持2026-12-28收束状态；后续仅在实际使用发现重大缺陷时定点修复。
+- 不创建M187；M148是catalog中已存在的下一项，已于2027-01-01进入来源与Skill质量审计，没有新增书目ID。全库静态验收仍保持2026-12-28收束状态；后续仅在实际使用发现重大缺陷时定点修复。
+
+
+## 2027-01-01 M148定点审计进展
+
+- 目标书目：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence* (Cambridge University Press, first published 1985)。
+- Cambridge官方前言与目录已核对；完整专著正文未取得，Google Books仅有选页预览。
+- 七项现有Skill已改为真实章节/页码锚点，并统一标记作者理论与仓颉项目操作化；状态为`source_toc_verified_full_text_unavailable`。
+- 特别修正：缄默知识的专门研究另有Wagner & Sternberg (1985)期刊论文；不能把后续量表流程直接归入专著第9章。删除“无法示范即判为运气”的错误判停规则。
+- 七项Skill完成桌面情境测试7/7通过；相关Skill链接全部有效；现场效度与长期迁移尚未测试。
+- 记录：`audits/m148/M148-SOURCE-ACCESS-AND-ATTRIBUTION-2027-01-01.md`；`audits/m148/M148-PRACTICAL-SKILL-TEST-2027-01-01.md`。
