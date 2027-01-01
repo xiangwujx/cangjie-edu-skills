@@ -4,6 +4,9 @@ description: |
   当一个人做事失败、你想知道"到底坏在哪一步"而不是笼统说"能力不行"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三类成分当成三种固定能力类型或必然按顺序发生的三个阶段。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Preface, pp.xii–xiii (metacomponents, performance components and knowledge-acquisition components); Chapter 4, *Components of Intelligence*, pp.97–128; Chapters 5–8, pp.131–257 (task-specific tests).
+claim_status: [original_theory_mapping, project_level_operationalization]
+status: source_toc_verified_full_text_unavailable
+source_access: "Cambridge official frontmatter, preface and table of contents verified; selected Google Books preview pages only; complete 1985 book text not obtained."
 tags: [components, metacomponents, diagnosis, task-analysis, learning]
 related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe, cangjie-m148-novelty-automatization, cangjie-m148-tacit-knowledge-demo, cangjie-m149-task-analysis]
 ---
