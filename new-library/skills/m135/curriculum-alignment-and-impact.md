@@ -1,7 +1,7 @@
 ---
 source_book: John Hattie, Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement (Routledge, 2009)
 source_edition: "2009 first edition, English, Routledge, ISBN 978-0-415-47618-8 (paperback) / 978-0-415-47617-1 (hardback). Publisher confirms 392 pages and chapter structure. Full original text was not available for line-by-line verification in this run; chapter anchors and scope are verified from the publisher and national library catalogues."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [textual_synthesis, project_level_operationalization]
 source_limitations:
   - "The book synthesizes meta-analyses about achievement in school-aged learners; do not generalize automatically to all educational outcomes."
   - "Effect sizes are comparative summaries, not universal causal constants or direct prescriptions."
@@ -22,7 +22,7 @@ source_chapters:
 ## R — Role
 判断课程安排是否为目标学习提供适当的内容、顺序、深度和练习机会。
 
-## I — Instructions
+## I — 原著内容与项目级方法提炼
 - 课程因素需要结合知识结构、学习目标、教学实施和学生已有理解来分析。
 - 区分相关性证据、因果证据和实践建议。
 - 将研究结论与本地学习证据相互校验。
@@ -36,7 +36,7 @@ source_chapters:
 ## A2 — Applicability
 适用于学习成就分析、教学改进、教育干预评估和循证决策。
 
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 明确课程目标与核心知识结构。
 2. 检查内容选择、顺序、连贯性和认知要求。
 3. 核对教学活动与评价是否对齐课程目标。
