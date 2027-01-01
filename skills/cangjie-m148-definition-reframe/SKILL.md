@@ -3,7 +3,7 @@ name: cangjie-m148-definition-reframe
 description: |
   当你面对一个被分数、标签或单一指标定义的概念（智力、能力、绩效），想把它从"排序"改成"诊断"、或读到"重新定义X"的主张想抓住其枢纽时使用。语言信号：「这人到底强在哪」「分数说明不了什么」「换个角度定义」「三元是不是三种」。适用于人才评估、教育评价、读定义型理论；不适用于只需沿用现成标准打分、且无诊断需求的场合，也不把"换定义"当成否定原有测量。英文触发：redefine intelligence / definition-first / beyond IQ / from score to profile / diagnostic reframing.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第1章智力概念史；第2章情境亚理论；第11章智力测验含义。解析材料锚点：第二节总纲与第十节定义审查工具。
+source_chapter: Preface, pp.xi–xvi (three-subtheory architecture); Chapter 1, *Conceptions of Intelligence*, pp.3–40; Chapter 2, *The Context of Intelligence*, pp.43–66; Chapter 4, pp.97–128; Chapter 11, *Implications of the Triarchic Theory for Intelligence Testing*, pp.299–312.
 tags: [definition-reframe, diagnosis, intelligence, concept-audit, beyond-iq]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit, cangjie-m148-competing-models, cangjie-m148-three-strategies]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 > 「智力不是在真空中解题，而是在生活中选择要解哪道题。」【转述·推断】
 
-— 据解析文本「第六节 三、六句金句式表述（转述）」与「第二节 一、核心立论」【转述·推断】，锚点：第1章概念史、第2节四句枢轴、第11章测验含义
+— 原著前言pp.xi–xvi明确概述情境、经验、成分三亚理论；章节锚点为第1、2、4、11章。当前全文未取得，中文表述为转述。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 斯腾伯格的核心动作是"换定义"，不是"换分数"。他把智力定义为"有目的地适应、选择和塑造与自己的生活相关的现实环境的心智活动"（转述，页码【待核实】），再把这条定义拆成三个关系：与内部世界的关系（成分）、与外部世界的关系（情境）、与内外之间经验的关系（新异与自动化）。三者是同一智力的三个分析面，不是三种智力。
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -75,7 +75,7 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **写出旧定义**：把当前使用的分数/标签背后隐含的定义写成一句话（如"聪明＝试卷得分高"）。
    - 完成标准：句子可被明确反驳，而非隐含在做法里。
@@ -125,8 +125,15 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-a
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 情境、经验、成分三种亚理论及其分别回答何处/何种行为、何时、如何生成，是原著的理论结构。
+- “从总分转向能力剖面”“定义—测量—反馈”检查流程是仓颉项目的评价工具，不是作者在书中命名的评估程序。
+- 三元是同一智力理论的三个互补亚理论，不等于把人分成分析型、创造型、实践型三类。
