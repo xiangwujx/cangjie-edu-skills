@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 7 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "The chapter title identifies examples in history, mathematics, and science; the operational cycle below is a library synthesis and must not be attributed verbatim to the committee."
 status: superseded
@@ -31,7 +31,7 @@ source_chapters:
 学科目标与核心概念；学生先备知识；教学任务；学生作品和课堂过程证据。
 ## A2 — Applicability
 适用于历史、数学、科学及其他需要学科化教学设计的课程。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 明确本课要形成的学科理解或实践能力。
 2. 识别学生可能带入的前概念和典型误解。
 3. 设计能暴露思维过程的核心问题或任务。
