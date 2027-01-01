@@ -3,7 +3,7 @@ name: cangjie-m148-competing-models
 description: |
   当你想弄清一个任务背后真实的加工步骤、或评价一项"任务分析/认知诊断"研究是否扎实时使用。语言信号：「他脑子里到底做了哪几步」「怎么证明这个步骤真的存在」「只测快慢够吗」「模型拟合好就对吗」。适用于认知任务分析、解题步骤研究、测验设计、研究方案评审；不适用于任务不可分解、步骤不可参数化的场合，也不把事后拟合当作必然机制。英文触发：componential analysis / competing models / task analysis / reaction time modeling / process decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第4章「Components of Intelligence」；第5—8章相关认知任务实验；方法论附录「Testing componential models via componential analysis」。解析材料锚点：第四节「任务分析＋成分建模」。
+source_chapter: Chapter 4, *Components of Intelligence*, pp.97–128; Chapters 5–8, pp.131–257 (empirical tests across inductive, deductive, verbal and practical intelligence); Methodological Appendix, *Testing Componential Models via Componential Analysis*, pp.345–369.
 tags: [componential-analysis, competing-models, task-analysis, reaction-time, research-design]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe, cangjie-m148-falsifiability-audit, cangjie-m148-novelty-automatization]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 > 「写'竞争模型'：至少写三个模型，让数据来淘汰，而不是只验证一个。」「这套方法的要点不在'测得快慢'，而在'用数据判别脑内步骤的排列'。」【转述·推断】
 
-— 据解析文本「第四节 二、动作二」与「第四节 一、方法的总骨架」【转述·推断】，锚点：第4章成分、第5—8章实验、方法论附录、表4-1/4-2
+— 原著目录确认第4章、第5—8章及方法论附录的结构；附录目录明确列出理论选择、任务选择、表现分解、量化、内部/外部验证、修订与推广。具体执行细节仍待全文复核。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 斯腾伯格的方法骨架是三步：任务分析——把测验题（类比、系列补全、三段论）拆成理论上可行的加工步骤；成分建模——为候选步骤设定可估计参数（如执行时间或成功概率），比较不同步骤假设与数据的符合程度。可构造“所有步骤均参与”“不同步骤耗时相同”“部分步骤可能缺席”等竞争假设；这些只是本Skill用于说明模型差异的示例，不应当作斯腾伯格原著中fixed/equal/zero的正式模型名称。进一步的跨任务、跨人群复核属于本Skill提出的稳健性检验建议，不应冒充原著已经完成的验证。
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -75,7 +75,7 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **选可分解任务**：挑步骤清晰、难度可调的任务（类比、系列补全、三段论）。
    - 完成标准：步骤间有稳定次序，模型可拟合。
@@ -126,8 +126,15 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-refra
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著方法论附录明确列出成分分析的工作环节：选择/生成理论、选择任务、分解任务表现、量化模型、内部验证、外部验证、修订与推广（目录pp.345–369）。
+- 本Skill的“至少比较三个竞争模型”、固定/相等/零模型组合及项目验收表，是仓颉项目操作化；在未取得附录全文前，不把这些细节归为作者原文步骤。
+- 模型拟合优度不能单独证明心理机制真实；需检查可识别性、独立任务预测和外部验证。
