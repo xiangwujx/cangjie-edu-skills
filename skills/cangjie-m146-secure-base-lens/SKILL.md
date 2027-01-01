@@ -4,6 +4,9 @@ description: |
   当你要判断一段关系（亲子、团队、伴侣）是在"把人留住"还是在"让人敢走远"，或你想反驳"独立＝不需要别人""黏人＝溺爱"这类二分时使用。用安全基地透镜检查：这个地方能否回头确认、能否求援、能否歇一下。语言信号：「到底是独立还是黏人」「怎么才能让他敢放手去做」「是不是管得太紧」「一离开就慌」。适用于育儿、团队管理、领导力、关系咨询、自我觉察；不适用于需要切断的危险关系或纯粹的 physically 依赖场景。英文触发：secure base / exploration / attachment system / independence vs attachment.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Vol. I, Part III, *Attachment Behaviour*, pp. 177–264; Vol. I, Part IV, *Ontogeny of Human Attachment*, pp. 265–360; Vol. II, Part III, *Secure Attachment and the Growth of Self-Reliance*, p. 322 ff.
 tags: [secure-base, exploration, relationships, leadership, attachment]
 related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working-model, cangjie-m146-three-conditions-separation, cangjie-m62-attunement]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 
 > 「依恋的对象提供'安全基地'：一个可以回头确认、可以求援、可以歇一下的地方；基地的功能是'让探索成为可能'，不是'把人留住'。」【转述·推断】（项目级中文转述；原著锚点：Vol. I, Parts III–IV; Vol. II, Part III, p.322 ff.）
 
-— 据解析文本「第二节 总纲与学术坐标·六句其二」与「第三节 模型一·安全基地」【转述·推断】，锚点：卷一《依恋》、表3-1、表6-2 J3、第二节【纠偏】"基地的功能是允许离开"
+— 原著锚点：Vol. I Parts III–IV及Vol. II Part III, *Secure Attachment and the Growth of Self-Reliance*, p.322 ff.；本卡三项检查为项目提炼。
 
 ---
 
@@ -123,8 +126,8 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
