@@ -14,7 +14,7 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-
 
 > 「原著列出Klarheit、Association、System、Methode四个教学环节。」【转述·推断】
 
-— 据解析文本「7.1 七条最底层核心论点」与「4.2 教学形式阶段释义」【转述·推断】，锚点：7.1论点5、4.2阶段边界、3.1案例2、9.2四阶段清单、7.2短句
+— 据1806年原文Zweites Buch, 1. Capitel, section II, pp.124–129；后世五步程序另属教学史发展。
 
 ---
 
