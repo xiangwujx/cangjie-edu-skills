@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 name: cangjie-m135-effect-size-interpretation
 description: |
   使用效应量和比较基准时，避免将统计结果误读为绝对价值或普遍处方。
@@ -54,3 +54,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**作者实际提出的解释框架**：第2章将d=0.40称为h-point/hinge-point，用作相对于教育中典型平均影响的参照。作者同时明确说明它不是类似统计显著性p值的硬阈值，也不是“低于0.40就无价值”的规则；应结合效果分布、标准误、样本量、调节因素、成本和交互作用判断。附录B提供影响因素的效应量排序。
+
+**项目操作化**：本卡的六步统计解释流程属于仓颉项目的应用工具。它把作者的相对基准思想转化为决策检查，不应被说成Hattie原文逐项规定的程序。
+
+**重要边界**：d=0.40不是跨学科、跨年龄、跨结果变量的自然常数；排序也不等于因果强度或教学处方。单个效应量必须连同来源、样本、测量口径和情境一起报告。
