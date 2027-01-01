@@ -3,7 +3,7 @@ name: cangjie-m148-three-strategies
 description: |
   当你在困境中反复"再努力一点"却无进展，或需要判断该改变自己、改变环境还是换掉环境时使用。语言信号：「该不该换赛道」「已经很努力了还是不行」「适应还是改变规则」「要不要退出」。适用于基层项目推进、职业与团队困境诊断、个人重大选择；不适用于把"换环境"当逃避合理化的场合，也不把三策略当成性格类型。英文触发：adapt shape select / contextual intelligence / should I leave / situational diagnosis / practical intelligence.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第2章「The Context of Intelligence」；第9章社会与实用智力相关讨论。解析材料锚点：第三节三策略模型及迁移示例。
+source_chapter: Preface, pp.xi–xii (adaptation, shaping and selection); Chapter 2, *The Context of Intelligence*, pp.43–66; Chapter 9, pp.258–278 (social and practical intelligence).
 tags: [contextual, adaptation, shaping, selection, decision]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-demo, cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 > 「面对环境只有三条路：适应它、改造它、换掉它。」「现在是该适应、该改造，还是该换环境？——三选一，比'努力一点'有用。」【转述·推断】
 
-— 据解析文本「第三节 一、模型二：三策略」与「第三节 二、问句二」【转述·推断】，锚点：第2章情境、第9章社会与实用智力、表3-1、表6-2 J6
+— 原著前言pp.xi–xii及第2章pp.43–66为适应、塑造、选择的直接锚点；第9章提供社会/实用智力应用。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 情境亚理论处理智力与外部世界的关系：面对现实环境，个体有三条策略——适应（改变自己以 fits 环境）、塑造（改变环境以 fits 自己）、选择（换一个更合适的环境）。解析把它操作化为一句问句：现在是该适应、该改造，还是该换环境？三选一比"努力一点"有用，因为它把一个模糊的努力问题变成有选项的决策。
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -75,7 +75,7 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **写清环境与目标**：一句写"我在什么环境里、想达成什么"。
    - 完成标准：环境与目标均可观察，不含评价词。
@@ -126,8 +126,15 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-tacit-knowledge-d
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 适应、塑造、选择是原著情境亚理论的三种环境关系方式；前言说明常见情境路径及其条件性。
+- “适应→塑造→选择”的顺序只是帮助决策的项目化启发，不是适用于所有人的固定优先级。权力、资源、风险和环境可改变可行路径。
+- 三策略是对人与环境关系的分析，不是三种人格类型或三类人群。
