@@ -4,6 +4,9 @@ description: |
   当你要解释"为什么早期关系会以不同形式反复出现在后来的关系里"，或你想检查一个人对"我值不值得被回应、别人可不可靠、求助会不会有用"的默认假设时使用。用内部工作模型把"性格如何形成"改写为三条可观察的默认设置。语言信号：「为什么每段关系都这样」「他就是不信任人」「说了也没用」「我是不是不值得被爱」。适用于关系咨询、教育观察、自我觉察、组织信任诊断；不适用于给人格定型或做定量测量。英文触发：internal working model / default assumptions / trust / relationship patterns.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Vol. I, Part II, especially pp. 80–82 (environmental and organismic models); Vol. I, Part IV, p. 354 (working models of physical world, mother, self and their interactions); Vol. II, Part III, pp. 203–204 (models of attachment figure and self).
 tags: [internal-working-model, trust, defaults, relationships, self-awareness]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-lens, cangjie-m146-mourning-sequence]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 
 > 「儿童把与照护者的互动内化为'内部工作模型'：我是否值得被爱、他人是否可靠、求助是否会被回应——这套模型一旦成形，会成为此后关系的默认设置。」【转述·推断】（项目级三问；原著锚点：Vol. I, pp.80–82 and p.354; Vol. II, pp.203–204）
 
-— 据解析文本「第三节 模型二·内部工作模型：对'我／他人／求助'的默认设置」与「表3-1：常见误读＝当成'性格'」【转述·推断】，锚点：卷一、卷三、表6-2 J9、第五节命题网络
+— 原著锚点：Vol. I pp.80–82、p.354；Vol. II pp.203–204。本卡“三问”是项目操作化，非作者原文中的固定三维模型。
 
 ---
 
@@ -125,8 +128,8 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
