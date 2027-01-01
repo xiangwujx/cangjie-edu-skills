@@ -4,17 +4,18 @@ description: |
   当老手"一眼看出问题却说不出理由"、你想选人用人却只有分数、或想把说不清的经验变成可传递的能力时使用。语言信号：「他说不出为什么」「凭直觉但一直对」「怎么把经验教给别人」「高分不等于会干」。适用于关键岗位选聘、专家经验传承、实用智力评估、师徒制；不适用于把"说不清"当拒绝说明的挡箭牌，也不把缄默知识当玄学直觉或情商。英文触发：tacit knowledge / practical intelligence / hard to articulate / expert intuition / situation judgment test.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Chapter 9, *Social and Practical Intelligence*, pp.258–278; Chapter 11, pp.299–312 (testing implications). Related primary article: Wagner & Sternberg (1985), “Practical Intelligence in Real-World Pursuits: The Role of Tacit Knowledge,” *Journal of Personality and Social Psychology*, 49(2), 436–458, DOI 10.1037/0022-3514.49.2.436.
+source_articles: Wagner, R. K., & Sternberg, R. J. (1985). Practical intelligence in real-world pursuits: The role of tacit knowledge. Journal of Personality and Social Psychology, 49(2), 436–458. https://doi.org/10.1037/0022-3514.49.2.436
 tags: [tacit-knowledge, practical-intelligence, expertise, demonstration, selection]
 related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatization, cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe]
 ---
 
-# 缄默知识：让"说不清"的经验示范一次
+# 缄默知识：用多种证据外显实践经验
 
 ## R — 原著依据与解析转述（Reading）
 
 > **书目与引文边界：**本书对应斯腾伯格1985年原著 *Beyond IQ: A Triarchic Theory of Human Intelligence*，中文书目可见2000年海南出版社《超越智商：人类的智力三元论》。不得与基思·斯坦诺维奇2015年同名《超越智商：为什么聪明人也会做蠢事》混淆。本卡引号中的中文句子均为解析转述或蒸馏者归纳，不得当作原著逐字引文。原著章节按正式目录核对；“第X节”“模型一/二/三”“迁移X”等是解析文档内部编号，不是原著章节。
 
-> 「最要紧的知识，往往是最说不出口的那部分。」「他知道'怎么做'却说不出的那部分，能不能让他示范一次？」【转述·推断；示范是可用方法之一，不是唯一入口】
+> 「缄默知识是未被明确教授或表达、但能帮助个体在具体环境中有效行动的经验性知识。」【转述·概括；依据Wagner & Sternberg (1985)论文摘要与理论主题，非专著逐字引文】
 
 — 原著第9章pp.258–278讨论社会与实用智力；缄默知识的专门研究另见Wagner & Sternberg (1985), JPSP 49(2), 436–458。当前专著全文未取得。
 
@@ -22,9 +23,9 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 ## I — 原著理论与项目级提炼
 
-缄默知识是行动导向、非正式、未经明言、与实用目标相关的知识，被斯腾伯格视为实用智力的载体。它的一个可观察表现是：经验者能在具体情境中作出有效判断，却未必能完整言说其知识依据。示范任务可以帮助观察其行动策略，但不是唯一入口；情境判断题、实际工作样本、行为记录、关键事件访谈等也可提供证据。
+1985年Wagner与Sternberg的研究将缄默知识作为实用智力研究的重要构念，强调它通常未被明确教授或表达，却与特定现实环境中的有效行动有关。Sternberg专著第9章讨论社会与实用智力；缄默知识的专门界定与实证研究还需引用同期论文。经验者能作出有效判断却难以完整言说，是一种可能表现，不足以单独证明其拥有高水平缄默知识。情境判断题、实际工作样本、行为记录、关键事件访谈和示范均可作为证据来源。
 
-机制上，缄默知识连接了"有经验却说不清"这一长期被忽视的地带。它被列为本书强处之一，直接启发了实用智力与专业专长研究；与布迪厄《实践感》对读时，解析指出缄默知识有"社会来源"，不只是个人天赋——布迪厄讲社会结构的内化，斯腾伯格讲个体的情境判断，两者指同一片地带。
+项目综合：缄默知识连接“有经验却说不清”的实践判断。它与实用智力的关系可由Wagner与Sternberg (1985)的独立论文核验；将其与布迪厄《实践感》对读，是项目级比较，不表示两位作者提出了同一理论。
 
 它对抗两种误用：一是把缄默知识当"直觉玄学"，凡说不清即称缄默；二是 IQ／学业分数高就等于会干事。解析的迁移做法是选人时在分数之外加一项"情境判断＋示范讲述"，让候选人讲一件"说不出道理但做对了"的事。
 
@@ -79,9 +80,9 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 1. **锁定候选情境**：找一个"做对了但说不清"的真实事件，避免抽象提问。
    - 完成标准：事件有具体背景、动作与结果。
-2. **请其示范**：让当事人现场演示或还原判断过程，而非解释原理。
-   - 完成标准：产出可观察的示范动作或情境判断。
-   - 判停条件：若连示范都做不出，判为运气，不纳入缄默知识。
+2. **选择证据形式**：可采用情境判断题、工作样本、行为记录、关键事件访谈或现场示范；按岗位与任务选择，不强制示范。
+   - 完成标准：至少获得两类可交叉核对的证据。
+   - 判停条件：证据不足时标记“尚不能判断”，不得将无法示范或无法言说直接判为运气或缺乏缄默知识。
 3. **交叉情境判断**：换 2—3 个同类情境，看判断的一致性。
    - 完成标准：一致性可记录，而非单一事件。
 4. **警惕分数替代**：在学历、IQ 之外单列情境判断与示范结果。
@@ -102,13 +103,12 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 ### 常见误用与失效模式（本Skill归纳）
 
 - 把实用智力当情商，混用两个构念。
-- 把实用智力当情商，混用两个构念。
-- 宣称文化公平，却仍以主流标准判"适应"（第七节表7-1）。
+- 宣称文化公平，却仍以单一主流文化标准判定“适应”；这是项目审查风险，不是本书原文的自我警告。
 
 ### 理论局限与待核问题（评析者判断）
 
-- 缄默知识测量以自评为主，增量效度弱（第七节成败评估表7-2）。
-- 无学校教育人群的田野研究的细节标【待核实】，跨文化证据有限。
+- 缄默知识测量常使用情境判断/领域化题项，不应概括为“以自评为主”；不同领域量表的结构效度和增量效度需要分别检验。
+- 相关测量争议可参考Gottfredson (2003)等外部批评；本Skill不将二手解析中的结论冒充原著定论。
 
 ### 容易混淆的邻近方法论
 
@@ -134,6 +134,6 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 ## 方法归属与版本边界
 
-- 1985年专著第9章讨论社会与实用智力；“缄默知识”及其测量在Sternberg与Wagner同期研究中发展，必须同时引用Wagner & Sternberg (1985)期刊论文，不能仅凭专著目录把后续量表方法归入本书。
+- 1985年专著第9章讨论社会与实用智力；缄默知识的专门构念与测量应同时引用Wagner & Sternberg (1985)独立论文，不能仅凭专著目录把后续量表方法归入本书。
 - “让专家示范一次—追问决策线索—构造情境判断任务”是仓颉项目的知识外显流程，不是作者在专著中命名的教学法。
-- 不能把说不清直接等同于拥有高水平缄默知识；需通过情境判断、行为结果和领域专家标准检验。
+- 不能把说不清直接等同于拥有高水平缄默知识；需通过多种情境判断、行为结果和领域专家标准交叉检验。无法示范不等于没有缄默知识。
