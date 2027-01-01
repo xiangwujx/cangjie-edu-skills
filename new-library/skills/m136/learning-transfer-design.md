@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 3 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "Transfer conditions and procedures are library operationalizations of the chapter topic; do not present them as direct quotations."
 status: superseded
@@ -26,7 +26,7 @@ source_chapters:
 学习目标；教学中使用的例题和练习；目标迁移情境；学习者先备知识；延迟测量安排。
 ## A2 — Applicability
 适用于课程目标设计、项目学习、问题解决、职业教育和学习效果评估。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 写明学习者需要迁移的概念、原则或策略。
 2. 标记教学例题与目标情境之间的相同点和差异点。
 3. 安排多样化案例，促使学习者识别深层结构。
