@@ -3,24 +3,24 @@ name: cangjie-m137-apperception-bridge
 description: |
   当你讲新东西对方"接不住"、学生记不住、汇报说服无效，想知道如何先激活对方已有知识再让新知挂靠时使用。语言信号：「讲了记不住」「对牛弹琴」「怎么让他听进去」「先讲什么铺垫」「对方没有概念基础」。适用于教学导入、汇报说服、写作承接、知识管理、培训；不适用于全新无先前经验可挂靠的纯机械记背或需彻底抛弃旧框架的范式断裂。英文触发：apperception / prior knowledge activation / advance organizer / bridge from known to new.
 source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 4.2核心概念的学术式释义与边界（统觉与思想范围）；7.2核心短句；9.2思维模型；2.6案例分析
+source_chapter: Einleitung, pp. 17–19 (Gedankenkreis and sequencing); Erstes Buch, 1. Capitel, pp. 45–72, especially p. 54 (Odyssey as Anknüpfungspunkt). The label Apperzeption is a later interpretive lens, not a term used in this 1806 text.
 tags: [apperception, prior-knowledge, transfer, explanation, communication]
 related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognition, cangjie-m137-deduction-chain-audit, cangjie-m137-near-far-goals]
 ---
 
-# 统觉联结桥：先激活旧观念，再让新知挂靠
+# 思想范围联结桥：先理解已有观念，再让新知找到起点
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述；直接引文另行标注）
 
-> 「新观念只有在与既有观念群（思想范围）发生联结时才能被理解并保持；思想范围是个体已有的全部观念储备，决定其学习的可能性边界。」【原文】
+> 「新观念只有在与既有观念群（思想范围）发生联结时才能被理解并保持；思想范围是个体已有的全部观念储备，决定其学习的可能性边界。」【转述·推断】
 
 — 据解析文本「4.2 核心概念的学术式释义与边界」与「7.2 十条核心短句」【原文】，锚点：4.2统觉与思想范围、7.2短句第5条、2.2统觉理论、9.2统觉联结模型
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
-统觉（Apperzeption）把学习严格界定为新观念纳入既有观念群的过程。它的核心命题是"你能学什么，由你已有何物决定"——个体的全部既有观念储备（思想范围，Gedankenkreis）构成其接受新事物的能力边界。教学成败首先取决于是否激活并运用了学习者的先前观念。
+本书以Gedankenkreis（思想范围）描述学习者已有观念的组织状态；后世可借统觉理论解释新旧观念联结，但1806年原文未使用Apperzeption术语。它的核心命题是"你能学什么，由你已有何物决定"——个体的全部既有观念储备（思想范围，Gedankenkreis）构成其接受新事物的能力边界。教学成败首先取决于是否激活并运用了学习者的先前观念。
 
 机制是"诊断思想范围→激活旧观念→显式联结新知→纳入既有结构"：先弄清受众已有什么、缺什么、哪些旧观念是障碍，再唤醒可挂靠的旧观念，把新知与它显式搭桥，最后让新知被同化进既有结构。它对抗的是"零基础假设下的直接灌输"——不在旧观念上着力，输入再多也留不住。
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
 ### 案例 1：奥苏贝尔"先行组织者"对统觉的实证化（2.6、6.1）
 - **问题**：如何把"新知联结旧知"的思辨机制落成可执行教学技术。
@@ -40,9 +40,9 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 
 ### 案例 2：职场"先同步再说服"的沟通术（9.4）
 - **问题**：向决策者汇报新方案，直接讲新内容对方不买账。
-- **方法论的使用**：先复述并激活对方已有的目标与经验（统觉激活），再引入新信息并显式联结（联想），继而归纳共同结论（系统），最后给出可执行路径（方法）。
+- **方法论的使用**：先复述并激活对方已有的目标与经验（思想范围激活），再引入新信息并显式联结（联想），继而归纳共同结论（系统），最后给出可执行路径（方法）。
 - **结论**：销售、咨询、谈判的大量技巧是四阶段的成人版无意识复现。
-- **结果**：1806年为十岁学生设计的程序，成为董事会沟通的底层结构。
+- **结果**：本项目将原著中的联结思想迁移到成人沟通；这不是Herbart在1806年设计的职场程序。
 
 ---
 
@@ -66,11 +66,11 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m137-interest-diagnosis` 的区别：统觉解决"新知挂靠在哪"，兴趣诊断解决"为什么要学、动机缺失"。
-- 与 `cangjie-m137-four-stage-cognition` 的区别：统觉是四阶段中"联想"一环的机制内核，四阶段是完整程序。
+- 与 `cangjie-m137-four-stage-cognition` 的区别：思想范围联结是四阶段中"联想"一环的机制内核，四阶段是完整程序。
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **诊断思想范围**：列出受众/自己的先前知识、经验与成见。
    - 完成标准：产出"已有什么、缺什么、哪些是障碍"三栏清单。
@@ -122,3 +122,10 @@ related_skills: [cangjie-m137-interest-diagnosis, cangjie-m137-four-stage-cognit
 - **三重验证**：V1 ✓（4.2、7.2短句5、2.2、9.2、4.3多次独立发现佐证）／V2 ✓（可外推到汇报、销售、写作等书中未明说场景）／V3 ✓（"你能学什么由你已有何物决定""范式更替需断裂通道"为反直觉判断）
 - **来源文件**：约翰·弗里德里希·赫尔巴特《普通教育学》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- **原著术语**：1806年《普通教育学》使用Gedankenkreis（思想范围）和Anknüpfungspunkt（联结/起始点）等表达；本书可检索文本中未见Apperzeption/Apperception一词。
+- 因此，本Skill原名中的“统觉”只能作为后世解释视角，不得声称是本书直接提出的术语或方法。核心原著依据是教育者须理解学习者的思想范围，以及以《奥德赛》作为师生共同联结起点的例子。
+- “诊断—激活—搭桥—纳入”的五步流程、先行组织者迁移和职场说服场景，均为仓颉项目操作化或后续理论比较，不是Herbart在本书中提出的标准流程。
