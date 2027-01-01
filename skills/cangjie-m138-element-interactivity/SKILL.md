@@ -4,22 +4,22 @@ description: |
   当你需要判断一项任务"为什么难"、要给题目/任务分级、想弄清为什么同一材料对新手难对专家易时使用。语言信号：「这个任务为什么这么难」「怎么给题目排难度」「新手和专家差别在哪」「 simultaneously 要记几个东西」。适用于任务分级、习题设计、跨学科任务拆分、难度估计；不适用于写作、设计、临床判断等难以拆成元素的整体性任务。英文触发：element interactivity / task difficulty / number of elements / novice expert difference.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
-source_chapter: 负荷分类与元素交互性章；第二节论3；第三节M2元素交互性模型；表6-1元素交互性概念
+source_chapter: Chapter 15, The Element Interactivity Effect, pp.193–201; Chapter 5, Intrinsic and Extraneous Cognitive Load, pp.57–68; Chapter 16, Altering Element Interactivity and Intrinsic Cognitive Load, pp.203–217.
 tags: [element-interactivity, difficulty, task-analysis, novice-expert, load]
 related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fading, cangjie-m138-worked-example-first, cangjie-m138-design-review-loop]
 ---
 
 # 元素交互性：用"同时要保持的元素数"给难度定标
 
-## R — 原文 (Reading)
+## R — 原著依据与项目来源
 
-> 「元素交互性是核心量：需要同时在工作记忆中保持并相互作用的元素越多，内在负荷越高；同一材料对新手与专家，元素交互性不同。难度不是内容的属性，而是元素交互性的函数。」【转述·推断】
+> 「元素交互性影响内在负荷；其作用取决于任务中须同时处理的相互作用元素及学习者已有图式。难度不能只按内容篇幅判断。」【转述·推断】
 
-— 据解析文本「第二节 论3」与「元素交互性章」【转述·推断】，锚点：第二节论3、第三节M2元素交互性模型、表6-1、负荷分类与元素交互性章（章序【待核实】）
+— 据原著第15章（元素交互性效应）、第5章（内在与外在负荷）及第16章（调整元素交互性与内在负荷）。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 元素交互性（element interactivity）指"须同时保持并相互作用的元素数"，是决定内在负荷的核心量，也是全书的技术枢纽——它既是架构的度量，又是设计的输入（第五节命题网络）。斯威勒用它替代米勒的"项目数"，把"难度"从内容的绝对属性改写为"元素交互"的关系函数（第二节学术坐标）。
 
@@ -31,7 +31,7 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fadi
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 ### 案例 1：解一元方程的元素交互性（第四节表4-1）
 - **问题**：如何估计"解一元方程"的难度。
@@ -39,7 +39,7 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fadi
 - **结论**：难度由元素交互性决定，而非篇幅。
 - **结果**：使难度可估，为"估元素"这一设计步骤提供实例。
 
-### 案例 2：跨学科任务的拆分（第三节表3-2）
+### 案例 2：跨学科任务的拆分（项目构造示例）
 - **问题**：跨学科任务学生卡住，是否元素交互性超出容量。
 - **方法论的使用**：用M2判断元素交互性是否超出工作记忆容量，结论是须拆分为子任务。
 - **结论**：任务分级应按元素数而非字数。
@@ -71,7 +71,7 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fadi
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **拆出元素**：把任务分解为须同时处理的元素与关系。
    - 完成标准：能列出元素清单。
@@ -97,7 +97,7 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fadi
 - 元素边界无法公开、无法用错误反推时。
 - 只需按现成难度表执行的场合。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 切分主观：切粗低估负荷、切细高估负荷（第四节弱点一）。
 - 把元素交互性当普遍假设，忽略整体性任务不可拆（第七节站不住之二）。
@@ -122,6 +122,13 @@ related_skills: [cangjie-m138-three-ledgers-audit, cangjie-m138-scaffolding-fadi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节论3、第三节M2、表6-1、元素交互性章多处佐证）／V2 ✓（可外推到习题设计、跨学科任务拆分等书中未明说场景；章序【待核实】如实标注）／V3 ✓（"难度是元素交互的函数而非内容属性""同一材料对新手专家交互性不同"为反直觉判断）
+- **三重验证**：V1 ✓（第5、15、16章）；公开切分、错误反推和任务排序属于项目工具。
 - **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 元素交互性是原著核心概念，尤其见第15章；第5、16章提供认知负荷与调整元素交互性的背景。
+- 将元素拆分、公开切分规则、错误反推、难度排序和支架配置组成五步诊断流程，是仓颉项目的操作化，不是作者原著中的固定算法。
+- 难度不能简化为元素数量单变量；还需考虑元素之间的交互关系、学习者已有图式及任务条件。
