@@ -3,7 +3,7 @@ name: cangjie-m148-component-diagnosis
 description: |
   当一个人做事失败、你想知道"到底坏在哪一步"而不是笼统说"能力不行"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三层成分当成三种固定能力类型。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第4章「Components of Intelligence」；第5—8章流体与晶体能力相关实验。解析材料锚点：第三节「三层成分」模型及迁移示例。
+source_chapter: Preface, pp.xii–xiii (metacomponents, performance components and knowledge-acquisition components); Chapter 4, *Components of Intelligence*, pp.97–128; Chapters 5–8, pp.131–257 (task-specific tests).
 tags: [components, metacomponents, diagnosis, task-analysis, learning]
 related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe, cangjie-m148-novelty-automatization, cangjie-m148-tacit-knowledge-demo, cangjie-m149-task-analysis]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 > 「这次失败坏在哪一层？是没定清问题（元成分）、算错了（操作成分），还是没有可比照的先例（知识获得）？」【转述·推断】
 
-— 据解析文本「第三节 二、模型的操作化：问句一」与「模型一：三层成分」【转述·推断】，锚点：第4章成分、第5—8章实验、表3-1
+— 原著前言pp.xii–xiii及第4章pp.97–128为三类成分的理论锚点；第5—8章提供相关任务研究。当前仅完成目录/前言级核验。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 成分亚理论从内部信息加工机制分析智力表现，可用三类成分描述不同功能。元成分负责计划、监控、评估——定问题、选表征、分配资源；操作成分（performance components）负责执行编码、推断、比较、应用等加工；知识获得成分负责选择性编码、选择性比较、选择性组合，即学习新知识时的加工。三类成分是理论分析类别，不意味着每项任务都能被无损地切成三个互不重叠的阶段。
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -75,7 +75,7 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **复现过程**：让当事人说出或写出做事的步骤，而非只给结果。
    - 完成标准：拿到至少三步可复述的操作或原话。
@@ -125,8 +125,15 @@ related_skills: [cangjie-m148-competing-models, cangjie-m148-definition-reframe,
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 元成分、操作成分和知识获取成分属于原著的成分亚理论，见前言及第4章。
+- “拆任务—定位环节—收集错误证据—设计针对性练习”的诊断流程是仓颉项目对原著概念的操作化，不是作者给出的固定教学程序。
+- 三类成分是加工功能分类，不是三种固定人格或能力类型；同一任务可能同时涉及多类成分。
