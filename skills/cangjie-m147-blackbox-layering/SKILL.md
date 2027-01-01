@@ -5,7 +5,7 @@ description: |
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 claim_status: [original_concept_mapping, project_level_operationalization]
-status: source_verified_practical_testing_pending
+status: source_verified_tabletop_tested_field_validation_pending
 source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Introduction pp.21–22; Chapters 1–3, pp.23–82; Chapter 7, pp.127–150 (transdisciplinary approach, pp.132–144); Part II, Article B.2.3, pp.188–189 (multiple levels of brain development), and B.3.3, p.192 (brain–behaviour relations indirectly derived). The five-layer model is project-created.
 tags: [mechanism, diagnosis, evidence-layers, black-box, transfer]
