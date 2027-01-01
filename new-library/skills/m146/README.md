@@ -42,3 +42,8 @@ Accordingly:
 - Distinguish the protest–despair–detachment observations from the four phases of mourning. They are not one universal sequence.
 - Do not turn observational concepts into clinical diagnoses, universal timelines, or causal guarantees.
 - `LY.md` is a secondary project analysis file, not an original source.
+
+
+## Cross-repository Skill comparison
+
+The connected psychology repository contains `cangjie-m254-internal-working-model-audit`. Its two-model framing (self-model and attachment-figure model) is useful for refining the M146 internal-working-model tool. Its own source references also point to a secondary parsing document without original page verification, so it is a methodological comparison only, not primary-source evidence. The M146 card now uses the two-model distinction and labels its three diagnostic questions as project-level prompts.
