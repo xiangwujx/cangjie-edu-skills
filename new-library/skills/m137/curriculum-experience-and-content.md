@@ -8,8 +8,7 @@ source_limitations:
 name: cangjie-m137-curriculum-experience-and-content
 description: Connect learners' lived experience and social interaction with the wider knowledge represented by disciplined instruction.
 source_chapters:
-  - "Zweites Buch, 4.–5. Capitel, pp. 57–115"
-  - "Zweites Buch, 6. Capitel, pp. 275–288"
+  - "Zweites Buch, 4.–6. Capitel, pp. 147–296"
 
 # 经验、交往与课程内容组织
 ## R — Role
