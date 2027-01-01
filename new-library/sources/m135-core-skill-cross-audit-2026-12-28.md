@@ -14,3 +14,18 @@
 
 ## 交接规则
 先判断证据质量和效应量口径，再按影响层级定位 learner/home、school/classroom、teacher 或 curriculum，最后进入 instructional approach 与 improvement cycle。2009年原著连续正文未取得，九项均保持provisional_source_limited。
+
+
+## 2027-01-01：七项可调用Skill的方法归属审计
+
+| Skill | 原著依据 | 项目级内容及修订 |
+|---|---|---|
+| comparison-baseline | 第1章“什么更有效”的问题意识；第2章效应量比较 | 五步比较流程是项目工具；实际对照组不能一律等同本地现行做法 |
+| effect-size-lens | 第2章h-point、效应量分布；附录B排序 | 五步决策流程为项目工具；d=0.40不是淘汰线 |
+| evidence-four-questions | 第1—3章及第11章的比较、测量和证据边界讨论 | “证据四问”完全标为仓颉项目综合，不再归为Hattie原著方法；外部批评者另行归源 |
+| feedback-triplet | 第3章、第9章图9.9 | 目标—现状—下一步话术为项目工具；反馈层次保留任务、过程、自我调节、自我四类 |
+| resource-priority | 第2、6、7、9、11章的效应量与影响因素比较 | 资源配置排序为项目假设，不再声称作者提出教师发展＞反馈＞课程＞硬件的普遍顺序 |
+| visible-learning | 第3、4、11章 | 家长三问及五步自导航流程为项目工具；self-report grades d≈1.44不等于自评训练因果效应 |
+| visible-teaching | 第3、7、11章 | 影响监测流程为项目工具；简单前后测不构成因果识别 |
+
+七项均保留为可调用工具，但其执行步骤、跨场景迁移和具体话术不得冒充Hattie原著的方法。
