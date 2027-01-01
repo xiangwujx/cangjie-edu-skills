@@ -10,9 +10,9 @@
 ## 二、馆藏与全文访问
 
 Wellcome Collection分别收录三卷，并提供“View online”入口：
-- Vol. I catalogue: https://wellcomecollection.org/works/...
-- Vol. II catalogue: https://wellcomecollection.org/works/...
-- Vol. III catalogue: https://wellcomecollection.org/works/...
+- Vol. I catalogue: https://identity.wellcomecollection.org/works/qtqafwuv
+- Vol. II catalogue: https://content.www.wellcomecollection.org/works/t4a5bjyp
+- Vol. III catalogue: https://wellcomecollection.org/works/v75vnhr6
 
 当前在线入口跳转至PEP-Web/OpenAthens，需要订阅或机构认证。PEP-Web可检索书目、卷册目录和部分页码锚点，但未取得可匿名连续阅读的全文。Google Books仅提供片段预览；Open Library的可借记录包括后版，不能冒充三卷指定初版。
 
