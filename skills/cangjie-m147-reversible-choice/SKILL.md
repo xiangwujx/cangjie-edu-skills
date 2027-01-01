@@ -4,6 +4,9 @@ description: |
   当你面对青少年或年轻人的重大选择（选科、专业、职业方向），纠结"该压担子还是该保护"，或发现高能力的人因一次挫败就放弃时使用。语言信号：「他明明很聪明却做不好长期决定」「要不要现在就定死方向」「一次失败就放弃了」「高动力弱转向」。适用于青少年课程与生涯制度、团队新人培养、重大决策设计；不适用于预测具体个体行为，也不能替代对家庭、文化与精神健康处境的理解。英文触发：high horsepower poor steering / adolescent decision making / reversible choices / structured decision support.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Executive Summary, p.14 (high horsepower, poor steering); Chapter 2, pp.45–49 (adolescence); Part II, Article B.3.5–B.4.1, pp.193–201; Conclusions and Future Prospects, pp.154–155 (choices should not definitively close doors). The reversible-choice checklist is project-created.
 tags: [adolescence, decision-support, reversibility, self-regulation, challenge]
 related_skills: [cangjie-m147-plasticity-window, cangjie-m147-learning-ecology, cangjie-m147-blackbox-layering, cangjie-m147-inquiry-five-step]
