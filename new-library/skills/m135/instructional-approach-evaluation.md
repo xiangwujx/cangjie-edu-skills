@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 name: cangjie-m135-instructional-approach-evaluation
 description: |
   比较教学策略时，使用效果证据并结合学习目标、学生起点和实施条件作出判断。
@@ -54,3 +54,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**第9章（Teaching approaches—Part I）**讨论学习目标与成功标准、学生参与、掌握学习、反馈、提问、学生视角、刻意练习、间隔练习、同伴辅导和元认知/自我调节等主题。**第10章（Part II）**扩展到教学策略、互惠教学、直接教学、探究与问题解决、合作学习、学校整体改革、技术应用及校外学习等。
+
+**作者的方法论主线**：不能只看方法名称或排名；需要结合学习目标、成功标准、实施质量、学生参与和反馈证据理解效果。作者在第10章开头再次强调预先规划、明确学习意图与成功标准，以及教师持续寻求教学效果反馈。
+
+**项目操作化**：本卡的六步策略比较流程是仓颉项目的决策工具，不是Hattie给出的统一算法。策略效果必须结合研究样本、结果变量、实施条件和本地证据解释。
