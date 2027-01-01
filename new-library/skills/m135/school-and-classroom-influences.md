@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 related_skills: [how-people-learn-four-perspective-learning-environment-design, cangjie-m134-school-wide-system-diagnosis, cangjie-m134-school-comparison-and-context]
 name: cangjie-m135-school-and-classroom-influences
 description: |
@@ -55,3 +55,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**作者实际讨论**：第6章分析学校层面的影响，并借助多层模型区分学生、班级和学校层级的变异。作者强调，学生成绩差异有相当部分发生在学校内部；课堂气候、同伴影响、减少课堂干扰、校长的教学领导，以及课程挑战度等因素值得关注。书中也指出，班级规模、能力分组、留级、开放式课堂等结构性做法的平均效果可能很小或接近零。
+
+**项目操作化**：本卡的学校诊断流程是仓颉项目的分析工具，不是Hattie原著规定的学校评估量表。
+
+**重要边界**：不得用学校间排名替代校内差异分析，也不得把跨研究平均效应直接当作某一所学校的预测值。
