@@ -13,7 +13,7 @@ The 2000 *Expanded Edition* (DOI 10.17226/9853) is a separate expanded publicati
 
 ## Source verification and limitation
 
-The National Academies Press official record confirms the 1999 title, editors, 346-page extent, DOI, and original edition. The official online contents confirm all ten chapter titles and page ranges. The online reader exposes page references but the page images/text fail to load in the current access path; therefore the original's continuous chapter text was not inspected line by line. The skills below are chapter-anchored operationalizations and remain `provisional_source_limited`. They do not claim verbatim author protocols or full-text distillation.
+The National Academies Press official record confirms the 1999 title, editors, 346-page extent, DOI, and original edition. The official online reader exposes the 319-page reader, all ten chapters, page references and chapter citations, but the page images/text fail to load in the current access path; therefore the original's continuous chapter text was not inspected line by line. WorldCat links to an Internet Archive copy (319 numbered pages, ISBN 0309065577), but the item is access-restricted and has no downloadable files. The skills below are chapter-topic mappings and project-level operationalizations; they do not claim verbatim author protocols or full-text distillation.
 
 ## Skills
 
@@ -40,3 +40,16 @@ The National Academies Press official record confirms the 1999 title, editors, 3
 ## Skill职责交叉审计
 
 详见：`../../sources/m136-core-skill-cross-audit-2026-12-28.md`。
+
+
+## 2027-01-01 source access update
+
+- Official NAP original edition: https://www.nationalacademies.org/publications/6160
+- Official online reader: https://www.nationalacademies.org/read/6160
+- Reader exposes page references and all ten chapters (pp. 1–240), but page images fail to load in the current retrieval path.
+- WorldCat access record: https://search.worldcat.org/title/42417762
+- Internet Archive controlled item: https://archive.org/details/howpeoplelearnbr0000unse_e2t4
+- The Internet Archive record confirms 1999, National Academy Press, ISBN 0309065577, xxiii + 319 pages, and marks the item access-restricted with no suitable files available for download.
+- No legally downloadable full-text copy of the 1999 original was obtained. Do not substitute the 2000 Expanded Edition PDF (DOI 10.17226/9853) or the separate 1999 *Bridging Research and Practice* report (DOI 10.17226/9457).
+- The ERIC record ED436276 confirms bibliographic identity and chapter structure, but its direct full-text PDF was not accessible in this retrieval path. A similarly titled ED479499 PDF is a different 2002 report and is explicitly excluded.
+- Because the original text remains inaccessible for direct reading and local archiving, five active skills remain `provisional_source_limited`; five overlapping skills remain `superseded`.
