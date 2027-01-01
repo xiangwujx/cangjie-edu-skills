@@ -1,6 +1,6 @@
 {
   "schema": "cangjie-edu-network-audit-v1",
-  "generated_from_tree": "fa931ca902f3dd5785558ae2aa0aa2e9cc9e3541",
+  "generated_from_tree": "4866ee005db6d016e7d0a4131533efc9dd384e57",
   "expected_skill_count": 908,
   "valid_ids": [
     "cangjie-m58-four-principles-audit",
@@ -12920,10 +12920,10 @@
     },
     {
       "path": "skills/cangjie-m148-competing-models/SKILL.md",
-      "sha": "3d310ecda278b5b69a80dc9d788a45f588f51150",
+      "sha": "78262c54a6370bb9182273f097347124bf8c9181",
       "parsed": {
         "path": "skills/cangjie-m148-competing-models/SKILL.md",
-        "sha": "3d310ecda278b5b69a80dc9d788a45f588f51150",
+        "sha": "78262c54a6370bb9182273f097347124bf8c9181",
         "name": "cangjie-m148-competing-models",
         "description": "当你想弄清一个任务背后真实的加工步骤、或评价一项\"任务分析/认知诊断\"研究是否扎实时使用。语言信号：「他脑子里到底做了哪几步」「怎么证明这个步骤真的存在」「只测快慢够吗」「模型拟合好就对吗」。适用于认知任务分析、解题步骤研究、测验设计、研究方案评审；不适用于任务不可分解、步骤不可参数化的场合，也不把事后拟合当作必然机制。英文触发：componential analysis / competing models / task analysis / reaction time modeling / process decomposition.",
         "related_skills": [
@@ -12953,10 +12953,10 @@
     },
     {
       "path": "skills/cangjie-m148-component-diagnosis/SKILL.md",
-      "sha": "e3568c25d9bff1f2cc65821ce9c25b235b388e06",
+      "sha": "a0f97bb132632837fdff8ae907fdf556cf0ea7e1",
       "parsed": {
         "path": "skills/cangjie-m148-component-diagnosis/SKILL.md",
-        "sha": "e3568c25d9bff1f2cc65821ce9c25b235b388e06",
+        "sha": "a0f97bb132632837fdff8ae907fdf556cf0ea7e1",
         "name": "cangjie-m148-component-diagnosis",
         "description": "当一个人做事失败、你想知道\"到底坏在哪一步\"而不是笼统说\"能力不行\"时使用。语言信号：「他明明会做却做错了」「问题出在哪一步」「怎么把任务拆开看」「没话说是不是文笔差」。适用于解题诊断、写作与汇报辅导、儿童研学任务单设计、学习困难定位；不适用于纯动机或情绪问题主导的场合，也不把三类成分当成三种固定能力类型或必然按顺序发生的三个阶段。英文触发：component diagnosis / metacomponents / performance components / knowledge-acquisition / task decomposition.",
         "related_skills": [
@@ -12995,10 +12995,10 @@
     },
     {
       "path": "skills/cangjie-m148-definition-reframe/SKILL.md",
-      "sha": "afe57663981045a7305d6ee43b71e1e4b9892488",
+      "sha": "10e9911ade582e2a161fb555925b383070f237c6",
       "parsed": {
         "path": "skills/cangjie-m148-definition-reframe/SKILL.md",
-        "sha": "afe57663981045a7305d6ee43b71e1e4b9892488",
+        "sha": "10e9911ade582e2a161fb555925b383070f237c6",
         "name": "cangjie-m148-definition-reframe",
         "description": "当你面对一个被分数、标签或单一指标定义的概念（智力、能力、绩效），想把它从\"排序\"改成\"诊断\"、或读到\"重新定义X\"的主张想抓住其枢纽时使用。语言信号：「这人到底强在哪」「分数说明不了什么」「换个角度定义」「三元是不是三种」。适用于人才评估、教育评价、读定义型理论；不适用于只需沿用现成标准打分、且无诊断需求的场合，也不把\"换定义\"当成否定原有测量。英文触发：redefine intelligence / definition-first / beyond IQ / from score to profile / diagnostic reframing.",
         "related_skills": [
@@ -13036,10 +13036,10 @@
     },
     {
       "path": "skills/cangjie-m148-falsifiability-audit/SKILL.md",
-      "sha": "f721c35d425db277e72ec85c2be479a2e054581d",
+      "sha": "403742185f3a697f76be2a84ca72ecf35e4cc8b2",
       "parsed": {
         "path": "skills/cangjie-m148-falsifiability-audit/SKILL.md",
-        "sha": "f721c35d425db277e72ec85c2be479a2e054581d",
+        "sha": "403742185f3a697f76be2a84ca72ecf35e4cc8b2",
         "name": "cangjie-m148-falsifiability-audit",
         "description": "当面对一个\"听起来很有道理却无法被判错\"的理论、定义或产品主张，或要检验\"重新定义X\"是否只是换名词时使用。语言信号：「怎么说都对」「无法反驳」「循环论证」「三面合一到底怎么合」「是不是换个说法而已」。适用于评审定义型理论、识别循环定义、审计测验/产品承诺；不适用于已经可明确证伪的具体命题，也不为否定而否定。英文触发：falsifiability / circular definition / unfalsifiable / definitional audit / ad hoc explanation. 边界：本Skill审查理论、定义或产品主张的可证伪性与循环定义；若问题只是作者是否说过某句话、科学口号是否被误引或过度简化，使用M88的引文主张核验。",
         "related_skills": [
@@ -13070,10 +13070,10 @@
     },
     {
       "path": "skills/cangjie-m148-novelty-automatization/SKILL.md",
-      "sha": "4d62b173f1528506a0d0ab8d74bfd7f1ae262a43",
+      "sha": "fad752cc6d683feb7851f77f3f3684018a372182",
       "parsed": {
         "path": "skills/cangjie-m148-novelty-automatization/SKILL.md",
-        "sha": "4d62b173f1528506a0d0ab8d74bfd7f1ae262a43",
+        "sha": "fad752cc6d683feb7851f77f3f3684018a372182",
         "name": "cangjie-m148-novelty-automatization",
         "description": "当你在教学或带人时纠结\"该给多少支架\"，或发现专家在新任务上反而僵化、新手面对全新任务无从下手时使用。语言信号：「太新了教不会」「他熟了就不用管了」「专家反而转不过弯」「支架什么时候撤」。适用于课堂教学分层、培训设计、专长培养、任务难度调节；不适用于把\"难度越大越聪明\"当口号，也不把自动化当成教学的唯一终点。英文触发：novelty automatization continuum / scaffolding fading / expertise reversal / novice expert / overlearning.",
         "related_skills": [
@@ -13104,10 +13104,10 @@
     },
     {
       "path": "skills/cangjie-m148-tacit-knowledge-demo/SKILL.md",
-      "sha": "bcb5a17717bb1a1d2e66878bf168be7594005871",
+      "sha": "741096d416443ba03f0cdf87f9da03245a199b5a",
       "parsed": {
         "path": "skills/cangjie-m148-tacit-knowledge-demo/SKILL.md",
-        "sha": "bcb5a17717bb1a1d2e66878bf168be7594005871",
+        "sha": "741096d416443ba03f0cdf87f9da03245a199b5a",
         "name": "cangjie-m148-tacit-knowledge-demo",
         "description": "当老手\"一眼看出问题却说不出理由\"、你想选人用人却只有分数、或想把说不清的经验变成可传递的能力时使用。语言信号：「他说不出为什么」「凭直觉但一直对」「怎么把经验教给别人」「高分不等于会干」。适用于关键岗位选聘、专家经验传承、实用智力评估、师徒制；不适用于把\"说不清\"当拒绝说明的挡箭牌，也不把缄默知识当玄学直觉或情商。英文触发：tacit knowledge / practical intelligence / hard to articulate / expert intuition / situation judgment test.",
         "related_skills": [
@@ -13137,10 +13137,10 @@
     },
     {
       "path": "skills/cangjie-m148-three-strategies/SKILL.md",
-      "sha": "ea956622169d28c86538bcfb267f409d671a2ac0",
+      "sha": "77e98455e88b589be7af1fdcfae1b068cd1fbba9",
       "parsed": {
         "path": "skills/cangjie-m148-three-strategies/SKILL.md",
-        "sha": "ea956622169d28c86538bcfb267f409d671a2ac0",
+        "sha": "77e98455e88b589be7af1fdcfae1b068cd1fbba9",
         "name": "cangjie-m148-three-strategies",
         "description": "当你在困境中反复\"再努力一点\"却无进展，或需要判断该改变自己、改变环境还是换掉环境时使用。语言信号：「该不该换赛道」「已经很努力了还是不行」「适应还是改变规则」「要不要退出」。适用于基层项目推进、职业与团队困境诊断、个人重大选择；不适用于把\"换环境\"当逃避合理化的场合，也不把三策略当成性格类型。英文触发：adapt shape select / contextual intelligence / should I leave / situational diagnosis / practical intelligence.",
         "related_skills": [
@@ -33024,5 +33024,5 @@
     }
   ],
   "sha_refresh_date": "2027-01-01",
-  "sha_refresh_note": "Blob SHAs and parsed descriptions refreshed for 7 M148 Skills after source-chapter, method-provenance, and operational-quality corrections; related_skills links unchanged."
+  "sha_refresh_note": "Blob SHAs and parsed descriptions refreshed for 7 M148 Skills after source chapter, method provenance, status metadata, and operational-quality corrections; related_skills links unchanged."
 }
