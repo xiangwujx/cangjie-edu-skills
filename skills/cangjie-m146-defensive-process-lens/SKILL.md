@@ -4,14 +4,14 @@ description: |
   当有人表现出"我不在乎""我记不清了""我没感觉"，你怀疑这不是冷漠而是长期压力下的自我保护，或你想理解自己为什么"讲不出、想不起、不觉得"时使用。用防御性过程透镜把切断信息的行为看成适应策略，并追问它在保护什么。语言信号：「他怎么这么冷」「说不出来」「一提就岔开」「我没事」。适用于临床观察、关系咨询、自我觉察、组织中的沉默现象；不适用于把防御当道德缺陷或强行揭穿。英文触发：defensive processes / segregation of information / dissociation / emotional numbing.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 卷二《分离：焦虑与愤怒》与卷三《丧失》；第二节六句其六；第三节模型五·防御性过程；第四节动作五·找切断的信息；表6-3"冷漠"误用
+source_chapter: Vol. III, Part I, *An Information Processing Approach to Defence*, pp. 44–75; Vol. III, Part III, *Deactivation and the Concept of Segregated Systems*, pp. 345–349; compare Vol. II, Part III, *Omission, Suppression, and Falsification of Family Context*, p. 313 ff.
 tags: [defensive-process, information-segregation, adaptation, self-awareness, clinical]
 related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-model, cangjie-m146-mourning-sequence]
 ---
 
 # 防御性过程透镜：切断的信息在保护什么
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 防御性过程透镜把"冷漠、记不清、不在乎"从道德评价改写为结构描述。鲍尔比的核心判断是：防御不是软弱，而是不可承受处境中的适应策略——个体切断某些信息（"他其实不在乎""我不需要人"）以维持功能。代价是此后的情绪与需求难以被自己识别。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：防御性过程作为临床枢纽（卷二、卷三／第二节六句其六）
 - **问题**：医院和机构中，孩子表现出"记不清、不在乎、不认人"，常被读作冷漠或没心没肺。
@@ -74,7 +74,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **记录防御信号**：写下"讲不出、想不起、不觉得"的具体时刻与场合。
    - 完成标准：至少三处具体信号，不含评价。
@@ -100,7 +100,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 - 缺乏安全关系与专业支持时尝试"拆除"防御。
 - 只需处理当下具体事务，不涉及深层情绪结构。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把防御性过程当"冷漠"或"撒谎"——表6-3 明确纠正这一误用。
 - 用"该学会面对"式劝说要求撤除防御，忽略其适应价值。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- “防御性排除/信息排除”有Vol. III Part I *An Information Processing Approach to Defence*（pp.44–75）直接主题依据；“分隔系统”在Vol. III Part III p.345 ff.继续讨论。
+- “把切断信息看作保护策略，并追问保护什么”的透镜式提问，是仓颉项目对原著概念的应用，不是Bowlby命名的临床流程。
+- 不得把沉默、记忆空白、情感麻木一律解释为防御性排除；需要结合情境、持续时间、功能和其他解释，避免远程诊断。
