@@ -4,6 +4,9 @@ description: |
   当你想评价"他依恋得好不好"却只会贴标签（内向/黏人/不懂事），或需要把一段关系/一次分离转成可讨论、可调整的设计时使用。用四问把注意力从给人分类转到审查安排：基地在不在、是留还是放、分离是否三可、乖是适应还是疏离。语言信号：「不知道该怎么评估」「给他贴个标签就算了」「这孩子到底好不好」「这算适应吗」。适用于入园入学评估、寄养转学交接、团队关系诊断、咨询初访；不适用于给人格下终身判决或纯量表分数统计。英文触发：attachment assessment / relationship audit / four questions / secure base check.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Cross-volume project synthesis: Vol. I, Part III–IV (attachment behaviour and its development); Vol. II, Parts I–III (security, separation and anxious attachment); Vol. III, Parts I–III (defensive processes and mourning). No author-named four-question framework.
 tags: [diagnosis, four-questions, relationship-audit, anti-labeling, attachment]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment, cangjie-m146-three-conditions-separation]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 
 > 「问句一：他的'基地'在不在？……问句二：我是在'留住'他，还是在'让他敢走'？……问句三：这次分离，是否可预期、可解释、可重逢？……问句四：他的'乖'，是适应还是疏离？」【转述·推断】（项目级四问框架，非Bowlby原著方法）
 
-— 据解析文本「第三节 认知迁移建构·二、模型的操作化：四问」与「第三节 四问的共同作用：把'他依恋得好不好'改为'这段关系给没给他一个可用的基地'」【转述·推断】，锚点：第三节四问、表3-1、第十节三追问
+— 本卡四问为仓颉项目跨卷综合；原著主题锚点见Vol. I Parts III–IV、Vol. II Parts I–III及Vol. III Parts I–III。目录级定位已核对，完整正文尚需订阅访问。
 
 ---
 
@@ -127,8 +130,8 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
