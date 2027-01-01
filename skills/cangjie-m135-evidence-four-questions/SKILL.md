@@ -3,14 +3,14 @@ name: cangjie-m135-evidence-four-questions
 description: |
   当你面对"某某方法很有效""研究证明"之类宣称，想快速识别它是否可信、是否值得采信时使用。语言信号：「研究证明有效吗」「这说法靠谱吗」「证据新不新」「对谁有效」。适用于识别营销话术、评估教育宣称、审稿、信息防伪、个人判断升级；不适用于已经确认证据充分、只需执行的场合。英文触发：evidence check / four questions / how do you know / against whom / how recent.
 source_book: 《可见的学习》 约翰·哈蒂
-source_chapter: 第八节「认知迁移体系·实操方法论」四问；第七节「理性批判反思」常见误读三则与具名对手；第二节范式之争
+source_chapter: Project-level critical appraisal framework drawing on the book's comparison, measurement, effect-distribution and evidence-limit discussions; Hattie does not name or present a four-question method.
 tags: [evidence-literacy, skepticism, claim-audit, four-questions, critical-thinking]
 related_skills: [cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens, cangjie-m135-resource-priority]
 ---
 
 # 证据四问：面对"有效"宣称，先问四句话
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述，非操作流程）
 
 > 「面对任何'某某方法很有效'的宣称，先问四句话——'和谁比？测的是什么？对谁有效？证据多新？'——四问过，圣杯还原为一张有待重画的草图。」【转述·推断】
 
@@ -18,11 +18,11 @@ related_skills: [cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
 哈蒂把本书的结论当作"当前证据的最优快照"而非"终审判词"。证据四问是把这种态度变成可操作的防伪工具：面对任何"有效"宣称，问"和谁比"（比较基准）、"测的是什么"（测量对象）、"对谁有效"（分布与适用人群）、"证据多新"（证据时效）。四问过，再神圣的"圣杯"也还原为一张有待重画的草图。
 
-它对抗的是"排行榜传播学"：数字脱离方法论上下文后成为新教条。哈蒂自己的书就是最大受害者——圣杯图在传播中抹掉了他对效应量局限的自觉。四问正是对自己学说的反身审计工具。
+它对抗的是"排行榜传播学"：数字脱离方法论上下文后成为新教条。哈蒂自己的书就是最大受害者——圣杯图在传播中抹掉了他对效应量局限的自觉。四问可用于对Hattie本书及其他证据宣称作反身审计，但这套四问本身属于项目设计。
 
 四问各自针对一类论证漏洞：比较基准问"有没有对照"，测量对象问"测的是不是真目标"，对谁有效问"平均是否掩盖分布"，证据时效问"结论是否已被更新"。哈蒂的具名对手（威利姆与科对可比性的质疑、赵勇对分布伤害的批判、彭正梅对实证化的警惕）恰好为四问提供了学术背书。
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
 ### 案例 1：识破"教学菜谱"式误读（第七节常见误读三则）
 - **问题**：读者把效应量排行榜当菜谱逐项照做。
@@ -38,7 +38,7 @@ related_skills: [cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens
 - **结论**：哈蒂明言效应量是思考起点，情境化运用才是正解。
 - **结果**：识破"哈蒂主义"这一哈蒂本人警告的对象，把排行榜还原为草图。
 
-### 案例 2：具名对手的方法论审理（第七节）
+### 案例 2：项目级外部批判文献审查（非原著案例）
 - **问题**：效应量排行榜是否可信。
 - **方法论的使用**：威利姆与科问"测的是什么、设计可比吗"（测量精度/任务难度差异）；赵勇问"对谁有效"（平均效应掩盖分布，"what works may hurt"）；彭正梅问教育是否有"方向"问题。
 - **结论**：证据能照亮教学，但不能代替教师；法庭开庭即带着陪审团遴选之争。
@@ -70,7 +70,7 @@ related_skills: [cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **问"和谁比"**：找比较基准，是现行做法还是"什么都不做"。
    - 完成标准：能写出对照对象，或标明"无对照"。
@@ -120,3 +120,11 @@ related_skills: [cangjie-m135-comparison-baseline, cangjie-m135-effect-size-lens
 - **三重验证**：V1 ✓（第八节四问、第七节常见误读三则/具名对手、第二节范式之争多处佐证）／V2 ✓（可外推到新闻、营销、审稿等书中未明说场景）／V3 ✓（"圣杯还原为草图""对自己学说的反身审计"为反直觉判断）
 - **来源文件**：约翰·哈蒂《可见的学习》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- **核心结论：证据四问是仓颉项目自创的批判性审查框架，不是Hattie在《Visible Learning》中提出或命名的四问方法。**
+- “和谁比、测的是什么、对谁有效、证据多新”分别综合了比较基准、测量构念、效应分布/调节因素和证据更新等问题。
+- 具名批评者及其观点属于外部批判文献，必须另行核实出处，不能写成Hattie原著案例或原著对手。
+- 可保留该工具，但其来源字段、R段和案例必须始终标明“项目级综合”。
