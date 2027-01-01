@@ -99,13 +99,13 @@ related_skills: [cangjie-m138-element-interactivity, cangjie-m138-presentation-i
 
 ### 原著边界与项目风险
 
-- 把"负荷"当"难度"、把"相关负荷"当第三种负担并列相加（第六节误用）。
+- 项目边界：不要把负荷总量等同于任务难度，也不要把germane resources当作独立的第三种可加负荷。
 - 把"负荷低"读成"学得好"——课做得轻松但没建图式等于白学（项目使用边界）。
 
 ### 作者的盲点 / 时代局限
 
-- 2010年修正承认相关负荷非独立来源，却仍保留术语，分类清晰度受损（第五节）。
-- 测量是间接的，主观评分、双任务、生理指标都只是代理（第四节弱点二）。
+- 2011版的表述已把germane resources与负荷来源区分；若讨论2010年前后理论修订，须另引相应论文，不将其归为本书的独立章节结论。
+- 测量边界：主观评分、双任务和生理指标均是间接指标，须结合任务与学习结果解释。
 
 ### 容易混淆的邻近方法论
 
@@ -123,7 +123,8 @@ related_skills: [cangjie-m138-element-interactivity, cangjie-m138-presentation-i
 ## 审计信息
 
 - **三重验证**：V1 ✓（第5、6、16章）；三本账审计问句与讲义检查流程属于项目工具。
-- **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
+- **原著来源**：Sweller, Ayres, and Kalyuga, *Cognitive Load Theory* (2011), Chapters 5, 6, and 16.
+- **项目分析材料**：LY.md, used only for the three-ledger audit workflow.
 - **蒸馏时间**：2026-12-18
 
 
