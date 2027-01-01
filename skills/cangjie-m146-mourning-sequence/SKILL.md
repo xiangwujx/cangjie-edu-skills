@@ -4,6 +4,9 @@ description: |
   当你陪伴的人经历永久丧失（亲人离世、关系终结、重大失去），周围却催他"节哀、往前看、别哭"，而你想知道怎样陪才不让哀悼变成病理时使用。用麻木—思念与搜寻—解组与绝望—重组作为理解哀悼经验的描述性框架，不把阶段当作诊断或康复标准。语言信号：「走出来了吗」「节哀顺变」「都过去这么久了还这样」「不许提他名字」。适用于哀伤陪伴、心理咨询、丧亲支持、组织丧失（裁员/项目终止）；不适用于给哀悼设时刻表或做病理诊断。英文触发：mourning stages / grief support / bereavement / complicated grief.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Vol. III, Part II, *The Mourning of Adults*, especially *Loss of Spouse*, pp. 81–111, subsection *Four Phases of Mourning*, p. 85 ff.; Vol. III, Part III, *The Mourning of Children*, pp. 265–344.
 tags: [mourning, grief, bereavement, accompaniment, loss]
 related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-working-model, cangjie-m146-base-four-questions]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 
 > 「丧失引发的哀悼也有序列：麻木→思念与搜寻→解组与绝望→重组；哀悼受到压制、缺少支持时，可能增加持续困难的风险；不能仅凭表达方式或持续时间推断病理。」【转述·推断】（项目级中文转述；原著锚点：Vol. III, Part II, p.85 ff.）
 
-— 据解析文本「第三节 模型四·哀悼四阶段：麻木→思念与搜寻→解组与绝望→重组；阶段可回退、可停滞，不是时刻表」与「表6-2 J7：被禁止的哀悼会以别的形态返回」【转述·推断】，锚点：卷三《丧失》、表3-1、第七节·站不住的其三
+— 原著锚点：Vol. III Part II, *Four Phases of Mourning*, p.85 ff.；本段为中文概念转述，非逐字引文。
 
 ---
 
@@ -127,8 +130,8 @@ related_skills: [cangjie-m146-defensive-process-lens, cangjie-m146-internal-work
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
