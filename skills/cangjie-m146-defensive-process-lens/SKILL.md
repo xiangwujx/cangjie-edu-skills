@@ -4,6 +4,9 @@ description: |
   当有人表现出"我不在乎""我记不清了""我没感觉"，你怀疑这不是冷漠而是长期压力下的自我保护，或你想理解自己为什么"讲不出、想不起、不觉得"时使用。用防御性过程透镜把切断信息的行为看成适应策略，并追问它在保护什么。语言信号：「他怎么这么冷」「说不出来」「一提就岔开」「我没事」。适用于临床观察、关系咨询、自我觉察、组织中的沉默现象；不适用于把防御当道德缺陷或强行揭穿。英文触发：defensive processes / segregation of information / dissociation / emotional numbing.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Vol. III, Part I, *An Information Processing Approach to Defence*, pp. 44–75; Vol. III, Part III, *Deactivation and the Concept of Segregated Systems*, pp. 345–349; compare Vol. II, Part III, *Omission, Suppression, and Falsification of Family Context*, p. 313 ff.
 tags: [defensive-process, information-segregation, adaptation, self-awareness, clinical]
 related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-model, cangjie-m146-mourning-sequence]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 
 > 「防御性过程（分离焦虑的抑制、信息的'分裂'）不是软弱，而是孩子在不可承受处境中的适应策略；代价是此后难以识别自己的情绪与需求。」【转述·推断】（项目级概括；原著主题锚点：Vol. III, Part I, pp.44–75）
 
-— 据解析文本「第三节 模型五·防御性过程：当处境不可承受，个体切断某些信息（'他其实不在乎''我不需要人'），以维持功能；代价是此后的情绪与需求难以被自己识别」与「第四节动作五·找'切断的信息'」【转述·推断】，锚点：卷二、卷三、表6-3、表6-2 J8
+— 原著锚点：Vol. III Part I, *An Information Processing Approach to Defence*, pp.44–75；Part III, *Deactivation and the Concept of Segregated Systems*, pp.345–349。本段为项目转述，非逐字引文。
 
 ---
 
@@ -127,8 +130,8 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-internal-working-
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
