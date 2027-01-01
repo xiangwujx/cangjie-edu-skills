@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 related_skills: [cangjie-m127-family-school-child-support, cangjie-m121-family-community-partnership, noddings-home-conditions-audit]
 name: cangjie-m135-learner-and-home-influences
 description: |
@@ -55,3 +55,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**第4章学生因素**分为背景影响、态度与倾向、身体因素及学前经验等类别；作者特别讨论先前成就、学习投入、开放性、学习态度与早期经验。**第5章家庭因素**讨论社会经济地位、家庭结构与环境、电视、家长参与和家庭访问，并强调家长传递的期望与鼓励，以及家庭与学校之间“学校语言”的衔接。
+
+**项目操作化**：本卡将这些影响因素转成诊断问题和支持措施，属于仓颉项目的应用设计，不是作者提出的标准化家庭评估流程。
+
+**重要边界**：社会经济地位属于关联性背景因素，不能转化为对学生或家庭的道德归因。作者也明确指出，本书没有系统讨论贫困、家庭资源、健康和营养等更广泛结构议题；不得把本书说成已全面解释家庭不平等。
