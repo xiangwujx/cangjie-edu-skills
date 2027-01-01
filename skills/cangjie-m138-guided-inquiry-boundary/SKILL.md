@@ -99,7 +99,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fad
 
 ### 原著边界与项目风险
 
-- 把"最少指导一概低效"以偏概全——有支架的探究有效（第七节）。
+- 项目边界：不能把“无指导发现”与所有探究式学习等同；具体探究设计须检查支架和先备知识。
 - 把"探究"与"无指导"等同，制造 straw man（表7-1）。
 - 以容量解释一切，忽略"为何要学"（项目批判）。
 
@@ -124,7 +124,8 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fad
 ## 审计信息
 
 - **三重验证**：V1 ✓（第7、8、12、13、18章）；“有指导探究”边界及目的论补充属于项目综合；最少指导论战需另引2006年论文及回应。
-- **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
+- **原著来源**：Sweller, Ayres, and Kalyuga, *Cognitive Load Theory* (2011), Chapters 7, 8, 12, 13, and 18; plus Kirschner, Sweller, and Clark (2006) for the minimal-guidance debate.
+- **项目分析材料**：LY.md, used only for project-level synthesis.
 - **蒸馏时间**：2026-12-18
 
 
