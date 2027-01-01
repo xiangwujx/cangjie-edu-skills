@@ -4,6 +4,9 @@ description: |
   当你长期学习效率低、怎么加技巧都不管用，或只盯"学习方法"却忽略睡眠、压力、情绪与身体状态时使用。语言信号：「明明很努力但记不住」「熬夜后效率崩了」「是不是该买记忆训练」「状态不对学不进去」。适用于个人深度学习、备考安排、组织学习与会议时间设计；不适用于严重心理困扰或临床问题的自助处理，也不把群体研究直接变成个体医疗建议。英文触发：learning ecology / sleep and learning / stress and cognition / emotion / whole-person learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Executive Summary, pp.13–18; Chapter 3, pp.59–82 (social interaction, emotion regulation, motivation, sleep); Part II, Articles A–C, pp.161–233 (early childhood, adolescence, adulthood). The four-part learning-ecology model is project synthesis.
 tags: [learning-ecology, sleep, stress, emotion, motivation]
 related_skills: [cangjie-m147-inquiry-five-step, cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-plasticity-window]
