@@ -4,7 +4,7 @@ description: |
   当面对一个"听起来很有道理却无法被判错"的理论、定义或产品主张，或要检验"重新定义X"是否只是换名词时使用。语言信号：「怎么说都对」「无法反驳」「循环论证」「三面合一到底怎么合」「是不是换个说法而已」。适用于评审定义型理论、识别循环定义、审计测验/产品承诺；不适用于已经可明确证伪的具体命题，也不为否定而否定。英文触发：falsifiability / circular definition / unfalsifiable / definitional audit / ad hoc explanation.
   边界：本Skill审查理论、定义或产品主张的可证伪性与循环定义；若问题只是作者是否说过某句话、科学口号是否被误引或过度简化，使用M88的引文主张核验。
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第1—4章理论基础；第11—13章测验含义、整合与结论。解析材料锚点：第五节框架审计、第七节批判性评析；其中循环定义、文化标准和可证伪性批评属于评析者论证，不应归为斯腾伯格自述。
+source_chapter: Chapters 1–4, pp.3–128 (theory); Chapter 11, pp.299–312 (testing implications); Chapter 12, pp.317–344 (integration and implications); Methodological Appendix, pp.345–369 (componential model testing and validation). Critical objections in this Skill are project/secondary critiques, not Sternberg's self-description.
 tags: [falsifiability, circularity, critical-audit, definition, theory-evaluation]
 related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m148-tacit-knowledge-demo, cangjie-m88-falsifiability-audit]
 ---
@@ -17,11 +17,11 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 
 > 「聪明就是适应得好，适应得好就是聪明。」「难以被判错的理论，也难被确证。」【转述·推断】
 
-— 据解析文本「第七节 三、逐条评断」与「第七节 六路反驳表7-1」【转述·推断】，锚点：第七节三、第五节三/四/五、第12—13章整合、表7-1
+— 原著锚点为第11章pp.299–312、第12章pp.317–344及方法论附录pp.345–369；本卡批判点属于项目审查/外部批评，不是作者原文。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 解析在批判斯腾伯格时先给"最强版本"：一切智力争论若不先说清"在什么环境、对多新的任务、用哪几步加工"，就只是在争分数。公平批判要先置对手最强位置，再列反驳——这是审计的伦理前提。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -76,7 +76,7 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **立最强版本**：先把对方主张写成它最有力的形式，避免打稻草人。
    - 完成标准：最强版本能让支持者认可。
@@ -127,8 +127,15 @@ related_skills: [cangjie-m148-definition-reframe, cangjie-m148-competing-models,
 - contrasts-with: `cangjie-m88-falsifiability-audit`（M148侧重理论主张的可证伪条件与竞争解释；M88侧重科学假说与实验/观察证据的承重审查）
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著第11章讨论三元理论对智力测验的含义；方法论附录明确讨论成分模型的内部验证、外部验证、修订和推广。
+- “循环定义、文化标准、增量效度不足、跨情境泛化”等批判点属于本Skill的批判性审查和外部文献讨论，不能写成Sternberg本人承认的缺陷。
+- 本Skill的六路反驳表、反例清单和停判规则均为仓颉项目工具，不是原著的固定审计法。
