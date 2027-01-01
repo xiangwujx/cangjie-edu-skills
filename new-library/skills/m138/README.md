@@ -48,3 +48,18 @@ The book has five parts and 18 chapters: knowledge categories; human cognitive a
 ## Skill职责交叉审计
 
 详见：`../../sources/m138-core-skill-cross-audit-2026-12-28.md`。
+
+
+## 可调用的七项项目级Skills（2027-01-01来源归属复核）
+
+仓库根目录另有七项可调用工具。它们把20项章节级理论Skills组合成实际设计与审查流程；均属于仓颉项目的二次开发，不是作者在原著中命名的标准方法：
+
+- `cangjie-m138-design-review-loop`：跨章节七步设计审查闭环。
+- `cangjie-m138-element-interactivity`：元素切分、公开规则、错误反推和任务分级工具。
+- `cangjie-m138-guided-inquiry-boundary`：依据先备知识与指导渐隐判断探究边界；最少指导论战另需引用2006年论文。
+- `cangjie-m138-presentation-integrity`：整合分散注意、模态和冗余效应的课件审查工具；模态效应保留条件限制。
+- `cangjie-m138-scaffolding-fading`：依据专长逆转和指导渐隐设计支持调整。
+- `cangjie-m138-three-ledgers-audit`：把内在/外在负荷来源及germane resources转为项目审计问句。
+- `cangjie-m138-worked-example-first`：把样例与问题完成效应转为项目练习序列；goal-free effect保持为独立效应。
+
+七项均已将章节锚点改为2011年原著实际章节，并标记“项目级执行流程（仓颉操作化，非作者原著步骤）”。项目解析材料 `LY.md` 仅作为流程开发材料，不作为原著证据。
