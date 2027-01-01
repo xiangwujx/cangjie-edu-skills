@@ -8,8 +8,9 @@ source_limitations:
 name: cangjie-m137-teacher-pedagogical-tact
 description: Adapt teaching to learner, subject, and situation while keeping decisions accountable to educational purposes.
 source_chapters:
-  - "Einleitung, pp. 5–19"
-  - "Zweites Buch, 4. Capitel, section IV, pp. 189–190"
+  - "Einleitung, pp. 15–19"
+  - "Zweites Buch, 1. Capitel, section I, pp. 121–124 (pädagogischer Takt passage)"
+  - "Zweites Buch, 4. Capitel, section IV, pp. 189–192 (Manieren des Unterrichts)"
 
 # 教师教育机智与情境判断
 ## R — Role
