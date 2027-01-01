@@ -4,28 +4,28 @@ description: |
   当你要决定"该直接讲还是让学生自己探究"、争论"发现学习好不好"，或想为探究式学习配上恰当指导时使用。语言信号：「发现学习好不好」「要不要直接讲」「探究还是讲授」「最少指导行不行」「项目式学习为什么效果差」。适用于教学法选择、项目式学习设计、培训方式决策；不适用于纯机械记背或判断"学什么值得"的目的论问题。英文触发：guided inquiry vs direct instruction / minimally guided / discovery learning debate / guidance fading.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
-source_chapter: 第七节「理性批判」指导vs探究之争；第二节论10；表6-2 J10；表7-1六路反驳；第三节边界三
+source_chapter: Chapters 7–8 (goal-free and worked-example/problem-completion effects), Chapters 12–13 (expertise reversal and guidance fading), Chapter 18 (theory in perspective). The minimal-guidance debate also relies on Kirschner, Sweller, and Clark (2006), a separate article.
 tags: [guided-inquiry, direct-instruction, discovery-learning, debate, expertise]
 related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fading, cangjie-m138-design-review-loop, cangjie-m138-three-ledgers-audit]
 ---
 
 # 指导与探究的边界：反对的是"最少指导"，不是探究本身
 
-## R — 原文 (Reading)
+## R — 原著依据与项目来源
 
-> 「最少指导不是自由，而是把搜索的负担转嫁给学生；斯威勒反对的是'最少指导'，不是'探究'本身——有支架的探究、有讲解的发现都在框架内可被解释。」【转述·推断】
+> 「原著关于无目标问题、样例、专长逆转和指导渐隐的讨论表明，指导强度需要与学习者先备知识和任务条件相匹配。」【转述·推断】
 
-— 据解析文本「第七节 理性批判」与「表6-2 J10」【转述·推断】，锚点：第二节论10、表6-2 J10、表7-1六路反驳、第三节边界三、表5-3反例（章序【待核实】）
+— 据原著第7、8、12、13、18章；“最少指导”论战另参考Kirschner, Sweller, and Clark (2006)，不作为本书独有论点。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
-斯威勒在1980年代"发现学习/最少指导被视为先进"的背景下，用实验指出：对新手而言，无指导的搜索占满工作记忆，反而学不到图式（第一节、第二节论10）。他的论战命题是"最少指导教学不奏效"。但这一命题常被误读为"探究无用"——解析反复澄清：他反对的是"最少指导"，不是"探究"本身；有支架的探究、有讲解的发现都在框架内可被解释（第三节边界三、第七节）。
+原著关于无目标问题、样例和指导渐隐的结果，支持按学习者先备知识调整指导。将其概括为“最少指导对新手不利”，并进一步区分有指导探究与无指导发现，是本Skill的综合解释；不能把“反对最少指导而不反对探究”当作作者在本书中的原句。
 
 机制是"按专长定指导量"：新手需要强指导与样例，随专长提升渐撤支架、转向探究——这正是渐撤支架模型（M4）与专长逆转的推论。它对抗的是两种极端：一是"一律讲授、不给探究"，二是"一律放手、最少指导"。
 
-解析稿的评议是：站得住的是"工作记忆瓶颈""最少指导对新手低效"；站不住的是"最少指导一概低效"的以偏概全——有支架的探究、项目式学习并不等于无指导（第七节逐条评断）。表7-1六路反驳中，"有指导的探究有效"被判"反驳方较强：论战被简化"。
+项目边界：不能把“无指导发现”与所有探究式学习等同；有明确支架的探究属于不同设计条件。若评价具体项目式学习，须查其任务结构、指导强度和学习者先备知识。
 
 最要紧的一条批判：斯威勒以"容量"解释一切，却把"为何要学"留给别人——理论必须与目的论配对：先问"学什么值得"，再问"怎样省力"（第七节）。可迁移到教学法选择、项目式学习设计、培训方式决策。
 
@@ -71,7 +71,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fad
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **澄清争议对象**：确认争论的是"最少指导"还是"探究本身"。
    - 完成标准：明确区分，避免打错靶子。
@@ -97,7 +97,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fad
 - 判断"学什么值得"的目的论问题（理论明确不管，须配对）。
 - 动机、情感是主要瓶颈时。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把"最少指导一概低效"以偏概全——有支架的探究有效（第七节）。
 - 把"探究"与"无指导"等同，制造 straw man（表7-1）。
@@ -123,6 +123,13 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-scaffolding-fad
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节论10、表6-2 J10、表7-1、第三节边界三、表5-3多处佐证）／V2 ✓（可外推到教学法选择、培训决策、项目式学习设计等书中未明说场景；章序【待核实】如实标注）／V3 ✓（"反对的是最少指导非探究""容量解释一切却把为何学留给别人"为反直觉判断）
+- **三重验证**：V1 ✓（第7、8、12、13、18章）；“有指导探究”边界及目的论补充属于项目综合；最少指导论战需另引2006年论文及回应。
 - **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著第7、8、12、13章分别讨论无目标效应、样例/完成问题、专长逆转和指导渐隐，为“指导量需随学习者知识水平调整”提供理论依据。
+- “作者反对最少指导而不反对探究本身”是本Skill的解释性边界，不应冒充作者在本书中的原句或命名方法。最少指导论战还需单独引用Kirschner、Sweller与Clark（2006）论文及后续回应。
+- 六步教学法选择流程、项目式学习案例和“先问值得不值得学”的目的论补充，均为仓颉项目工具。
