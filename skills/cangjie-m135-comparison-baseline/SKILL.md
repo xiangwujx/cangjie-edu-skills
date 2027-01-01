@@ -3,14 +3,14 @@ name: cangjie-m135-comparison-baseline
 description: |
   当你听到"这个方法很有效"、面对一项改革动议或自我提升计划，想判断它到底值不值得做时使用。语言信号：「这招有效吗」「要不要引进」「和现在比强在哪」「凭什么说它好」。适用于教改评估、产品迭代、资源配置、个人习惯取舍；不适用于全新领域暂无现行基准、或纯粹的事实查询。英文触发：what works vs what works better / comparison baseline / against what / relative effectiveness.
 source_book: 《可见的学习》 约翰·哈蒂
-source_chapter: 第一章「挑战」；第二章「证据的本质：元分析的综合」；第五节「问题与操作化」五步流程①选准比较基准；第八节跨场景模型①比较基准法
+source_chapter: Chapter 1, The challenge; Chapter 2, The nature of the evidence. The baseline-question workflow below is a project-level operationalization.
 tags: [comparison, baseline, decision, evidence, reform-evaluation]
 related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-questions, cangjie-m135-resource-priority]
 ---
 
 # 比较基准法：不问"有效吗"，问"比现在更有效吗"
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述，非操作流程）
 
 > 「探究学业成就影响因素的关键问题不是什么因素有效，而是什么因素更有效？」【转述·推断】
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-quest
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
 哈蒂把教育学的第一问题从"什么有效"改写为"什么更有效"。机制是：几乎所有改革都"有点效"，脱离基准的"有效"是空话——只有在与现行做法的对照中，效果才有意义。这一步是全书"循证改进闭环"的第一道闸门，任何改革先过"比什么"这一关。
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-quest
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
 ### 案例 1：班额改革为什么"不灵"（第六章）
 - **问题**：缩小班额作为热门改革被普遍认为"有效"，但效应仅 d≈0.21。
@@ -38,7 +38,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-quest
 - **结论**：小班没有改变教与学的互动结构，只改变了教室的人口密度，效应远低于教师侧因素。
 - **结果**：把"有效"宣称还原为"相对于什么、带来了多少"，识破硬件冲动的资源陷阱。
 
-### 案例 2：五步循证闭环的第一步（第五节）
+### 案例 2：仓颉项目迁移——把改革宣称改写为比较问题（项目设计）
 - **问题**：学校面对众多改革动议，如何设定讨论起点。
 - **方法论的使用**：把"选准比较基准"列为闭环第一步——不问"这招有效吗"，问"这招比现行做法更有效吗"。
 - **结论**：一切改革先过"比什么"这一关。
@@ -70,7 +70,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-quest
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **还原宣称**：把"X 有效"改写为"X 相对于 Y、在 Z 上、带来多少"的完整句式。
    - 完成标准：三个空（对照对象/测量指标/增量）都被填出或标为待查。
@@ -121,3 +121,10 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-evidence-four-quest
 - **三重验证**：V1 ✓（第一章问题转换论、第五节五步流程①、第八节比较基准法多处佐证）／V2 ✓（可外推到产品迭代、个人成长、政策评估等书中未明说场景）／V3 ✓（"有效→更有效"的问句改写为反直觉判断，非常识）
 - **来源文件**：约翰·哈蒂《可见的学习》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- Hattie在第1章提出比较“什么更有效”的问题意识，且第2章以效应量为不同影响因素提供相对比较参照。
+- 本卡的“比较基准法”命名、五步流程、把现行做法设为基线的执行清单，以及向产品迭代/个人成长的迁移，均为仓颉项目的操作化提炼。实际研究的对照条件未必等于本地现行做法，必须报告原研究的真实比较组。
+- 不得把项目流程写成Hattie在原著中命名的标准方法。
