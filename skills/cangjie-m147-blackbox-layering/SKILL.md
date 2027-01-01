@@ -4,7 +4,7 @@ description: |
   当你面对"某种教学法有效/无效"的争论，只想得结论却说不清为何有效、或把脑区名词当作效果证明时使用。语言信号：「它到底为什么有效」「看起来差不多其实机制不同」「别只看平均分」「_score提高就说明学会了吗」。适用于课程诊断、产品评估、政策论证、把"不会"拆成可检验问题；不适用于需要立刻给出单一操作指令的紧急场合，也不把机制描述当成效果证明。英文触发：black box / mechanism vs outcome / level of analysis / multiple mechanisms same outcome.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
-source_chapter: 3.1「黑箱分层——从'有没有效果'追问'为何有效'」；2.2「把学习研究从结果相关推进到多层机制」；导言第21—22页；第7章第132—143页
+source_chapter: Part I, Introduction pp.21–22; Chapters 1–3, pp.23–82; Chapter 7, pp.127–150 (transdisciplinary approach, pp.132–144); Part II, Article B.2.3, pp.188–189 (multiple levels of brain development), and B.3.3, p.192 (brain–behaviour relations indirectly derived). The five-layer model is project-created.
 tags: [mechanism, diagnosis, evidence-layers, black-box, transfer]
 related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-step, cangjie-m147-neuronal-recycling, cangjie-m147-learning-ecology]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-ste
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 这份报告的问题意识起于一个黑箱：教育只能看到成绩、问卷和课堂行为等结果指标，知道某种教学"有效"，却未必知道注意、记忆、情绪、表征和神经联结如何共同产生效果。黑箱分层给出的不是"更科学的术语"，而是一套追问秩序：目标行为、可能机制、情境任务、制度目标分列，低层证据约束高层解释，高层问题反向规定低层该测什么。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-ste
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > 本节用于说明原著论点如何转化为可操作的案例。凡标注“假设案例”“构造示例”或“设计演示”的内容，均为本Skill为解释方法而构造，不是OECD报告记载的真实案例；原著中的研究与事实依据另行标出。
 
@@ -76,7 +76,7 @@ related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-ste
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（蒸馏者操作化，非OECD原著步骤）
 
 1. **锁定目标行为**：把模糊抱怨改写成可观察、可测量的行为句（如"四周后能闭卷解释分数运算"）。
    - 完成标准：一句话中包含对象、行为、时间或条件。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-ste
 - **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
 - **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- OECD报告支持跨学科、跨层级研究，并指出脑与行为的关系常需间接推导（Part II Article B.2.3、B.3.3）。
+- **“神经机制—认知过程—可观察行为—情境任务—制度目标”五层模型是仓颉项目整理，不是OECD原著提出的五层模型。**原著提供跨层级分析的依据，不提供本卡的固定层级清单。
+- “低层数据不能自动决定高层行动”等是本Skill的方法论边界总结，不作逐字引文。
