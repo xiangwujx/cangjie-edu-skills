@@ -4,7 +4,7 @@ description: |
   当你要把一个模糊的教学主张、培训口号或研究问题改造成可检验、可停止、能反馈修正的试点项目时使用。语言信号：「这个说法怎么验证」「做个试点怎么设计」「怎么知道真的有效」「失败了怎么判断是方法错还是执行错」。适用于校本小研究、培训采购试点、个人学习实验、教育科技产品验证；不适用于只想要一次性答案的场合，也不替代伦理与隐私审查。英文触发：ask evidence interpret test return / design-based research / falsifiable hypothesis / pilot experiment / practice-research loop.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
-source_chapter: 4.3「五步可复用流程：'问—证—释—试—返'闭环」；4.4「流程示范：把'脑科学记忆训练'改写为可检验项目」；第7章第140—143页
+source_chapter: Part I, Chapter 7, pp.127–150, especially pp.132–144 (transdisciplinarity and reciprocal inputs from research/practice); Conclusions and Future Prospects, pp.151–158. The five-step Ask–Evidence–Interpret–Test–Return loop is project-created.
 tags: [inquiry-loop, falsifiable, pilot, evidence, bidirectional-translation]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-learning-ecology, cangjie-m147-neuronal-recycling, cangjie-m139-inquiry-loop, cangjie-m152-intervention-causal-probe, cangjie-m162-equivalence-check]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 报告反对把神经科学技术直接"插入"课堂，主张类似医学与生物学关系的双向循环：实践者提出重要问题，研究者提供机制与证据，干预进入实践后再以系统结果修正研究。五步闭环是这一主张的可执行版本。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > 本节用于说明原著论点如何转化为可操作的案例。凡标注“假设案例”“构造示例”或“设计演示”的内容，均为本Skill为解释方法而构造，不是OECD报告记载的真实案例；原著中的研究与事实依据另行标出。
 
@@ -77,7 +77,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（蒸馏者操作化，非OECD原著步骤）
 
 1. **问**：从实践问题出发，写一句话研究问题，含目标行为、对象、场景与价值约束。
    - 完成标准：问题可用"四周后仍能解释X"这类可观察结果表述。
@@ -134,3 +134,10 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detectio
 - **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
 - **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- OECD第7章提出跨学科研究与实践之间的双向输入（尤其pp.132–144），为研究与教育实践相互修正提供依据。
+- **“问—证—释—试—返”五步闭环是仓颉项目的流程设计，不是OECD原著命名的五步方法。**
+- 相关Skill链接M139、M152、M162用于研究问题、干预因果和等值检验的协作；这些属于项目Skill网络，不是OECD原著章节结构。
