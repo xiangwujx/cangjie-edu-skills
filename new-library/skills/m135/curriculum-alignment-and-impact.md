@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 related_skills: [cangjie-m116-curriculum-chain-consistency-audit, cangjie-m117-objective-assessment-alignment-audit, cangjie-m119-big-idea-content-prioritization]
 name: cangjie-m135-curriculum-alignment-and-impact
 description: |
@@ -55,3 +55,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**章节定位校正**：第8章标题是“The contributions from the curricula”，核心对象是课程领域及课程项目对学习成就的影响。内容包括阅读、写作、数学、科学，以及价值/道德教育、社会技能、艺术、综合课程和若干专项项目。作者通过元分析比较这些课程项目的平均效果，并讨论阅读策略、明确教学和技能训练等证据。
+
+**项目操作化**：本卡现有的目标—内容—评价对齐检查，是仓颉项目为实际课程设计补充的工具；不能称为Hattie在第8章提出的“课程对齐方法”。卡片名称与职责应理解为“课程因素与学习结果的对齐分析”，而非原著存在一套同名流程。
+
+**重要边界**：课程覆盖、课程项目的平均效应与学生实际掌握之间需要区分；不能把某一课程项目的效应量直接推广到所有学科、年级和实施条件。
