@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 6 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "The four-perspective alignment tool below operationalizes the chapter's learning-environment design topic; it is not asserted to reproduce an exact source checklist."
 status: superseded
@@ -32,7 +32,7 @@ source_chapters:
 课程目标、教学内容、任务设计、评价方案、课堂互动记录、资源和制度条件。
 ## A2 — Applicability
 适用于课堂改进、课程开发、学校教学评估和学习空间设计。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 分别描述学习者、知识、评价和共同体四个维度的现状。
 2. 检查每一维是否有可观察的设计安排。
 3. 检查四维之间是否互相支持或产生冲突。
