@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 9 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "The evaluation framework is a library operationalization of technology-supported learning, not a claim that the 1999 committee anticipated current platforms or generative AI."
 status: provisional_source_limited
@@ -16,7 +16,7 @@ source_chapters:
 # 教育技术学习价值评估
 ## R — Role
 判断技术是否实质改善知识理解、反馈、协作、探究或迁移。
-## I — Instructions
+## I — 原著主题与项目级方法提炼
 - 从学习目标和学习障碍出发选择技术。
 - 区分技术提供的功能与学习者实际发生的认知活动。
 - 同时考虑可及性、教师能力、隐私、成本和持续维护。
@@ -24,7 +24,7 @@ source_chapters:
 学习目标；现有教学流程；候选技术功能；学习者设备与可及性；学习结果和过程指标。
 ## A2 — Applicability
 适用于数字教学、教育软件采购、在线课程和人工智能教育应用评估。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 明确当前学习问题及其证据。
 2. 描述技术相较于非技术方案增加了什么功能。
 3. 将功能映射到预期学习过程，如反馈、表征、协作或模拟。
@@ -49,3 +49,10 @@ source_chapters:
 - cangjie-m100-technology-three-aspect-definition
 - how-people-learn-technology-supported-learning-design
 - merrill-multimedia-instructional-fit
+
+
+## 原著依据与方法归属（2027-01-01）
+
+第9章标题为“Technology to Support Learning”。本卡把技术功能与学习目标、认知活动、教师支持、评价结果和可及性联系起来，是仓颉项目的技术评估流程，不是1999年委员会提出的标准采购算法。
+
+原著时代的技术案例不能直接证明现代平台或生成式AI有效。隐私、偏差、准确性和依赖风险属于针对当代技术的项目级补充审查。
