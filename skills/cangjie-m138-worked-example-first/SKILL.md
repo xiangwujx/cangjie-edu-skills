@@ -105,7 +105,7 @@ related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interacti
 ### 作者的盲点 / 时代局限
 
 - 样例效应多为实验室短时任务、大学生样本，长期迁移证据不足（第二、七节）。
-- "迁移是否受限"是对样例效应的常见反诘（表6-2 J6）。
+- 项目边界：不能仅凭短时样例效应推断长期远迁移。
 
 ### 容易混淆的邻近方法论
 
@@ -123,7 +123,8 @@ related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interacti
 ## 审计信息
 
 - **三重验证**：V1 ✓（第8章；第7章和第13章作为独立相邻效应）；具体序列和撤除判据属于项目设计。
-- **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
+- **原著来源**：Sweller, Ayres, and Kalyuga, *Cognitive Load Theory* (2011), Chapters 7, 8, and 13.
+- **项目分析材料**：LY.md, used only for the sample-sequence workflow.
 - **蒸馏时间**：2026-12-18
 
 
