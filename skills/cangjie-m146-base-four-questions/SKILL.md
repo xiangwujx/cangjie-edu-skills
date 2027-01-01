@@ -4,14 +4,14 @@ description: |
   当你想评价"他依恋得好不好"却只会贴标签（内向/黏人/不懂事），或需要把一段关系/一次分离转成可讨论、可调整的设计时使用。用四问把注意力从给人分类转到审查安排：基地在不在、是留还是放、分离是否三可、乖是适应还是疏离。语言信号：「不知道该怎么评估」「给他贴个标签就算了」「这孩子到底好不好」「这算适应吗」。适用于入园入学评估、寄养转学交接、团队关系诊断、咨询初访；不适用于给人格下终身判决或纯量表分数统计。英文触发：attachment assessment / relationship audit / four questions / secure base check.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 第三节·模型的操作化：四问；表3-1；第三节二·四问的共同作用；第十节·三个高频追问
+source_chapter: Cross-volume project synthesis: Vol. I, Part III–IV (attachment behaviour and its development); Vol. II, Parts I–III (security, separation and anxious attachment); Vol. III, Parts I–III (defensive processes and mourning). No author-named four-question framework.
 tags: [diagnosis, four-questions, relationship-audit, anti-labeling, attachment]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment, cangjie-m146-three-conditions-separation]
 ---
 
 # 基地四问：从"贴标签"改为"审安排"
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 四问是把五个模型（安全基地、内部工作模型、分离序列、哀悼四阶段、防御性过程）压缩成一套可执行诊断的入口。它的核心动作是视角转换：把"他依恋得好不好"这种给人贴标签的问法，改写为"这段关系给没给他一个可用的基地"这种可检验的问法。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：把"依恋好不好"改为四项安排（第三节二）
 - **问题**：评估者习惯问"这孩子依恋得好不好"，得到一个标签后无计可施。
@@ -74,7 +74,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **停止贴标签**：把当前判断里的形容词（内向、黏人、冷）划掉，只保留可观察行为。
    - 完成标准：写出至少三句不带评价的观察描述。
@@ -100,7 +100,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 - 给人格下终身判决——依恋类型描述的是特定关系中的策略，不是属性。
 - 危机干预的紧急阶段，先保安全再谈基地。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把"分离三阶段"当诊断工具，给"疏离"的孩子贴"冷"标签——二次伤害。
 - 把"依恋类型"当命盘，用四种类型给人定终身。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-reading-detachment,
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 安全基地、依恋与分离反应、疏离/防御及哀悼等理论主题分别见三卷原著。
+- **“基地四问”是仓颉项目跨卷综合工具，不是Bowlby在三卷中提出或命名的四问框架。**其中“可预期、可解释、可重逢”是项目为分离安排设计的检查项；“适应还是疏离”是观察提示，不能单凭表面行为作诊断。
+- 在取得三卷正文前，本卡只按目录与二手文献建立主题映射，不将当前问句作为作者原话或已核验的原著方法。
