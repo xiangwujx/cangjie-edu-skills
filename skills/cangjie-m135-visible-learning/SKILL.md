@@ -3,22 +3,22 @@ name: cangjie-m135-visible-learning
 description: |
   当学生不知道自己要去哪、离目标多远、下一步做什么，或你想让学习者自己掌控学习进度时使用。语言信号：「学生不知道目标」「学完不知道自己怎样」「怎么让学生自己上道」「自评怎么教」。适用于课堂目标可视化、学生自评、自主学习、带新人 onboarding、家长辅导；不适用于纯技能机械操练或低龄无自评能力者。英文触发：visible learning / student as own teacher / self-assessment / goal distance / next step.
 source_book: 《可见的学习》 约翰·哈蒂
-source_chapter: 第三章「可见的教和可见的学」；第四节「可见的学」「学生自评成绩」核心概念；第四章「来自学生的影响」；第八节实操方法论家长三问
+source_chapter: Chapters 3, 4 and 11. The parent prompts and five-step self-navigation workflow are project-level operationalizations.
 tags: [visible-learning, self-assessment, goal-setting, student-agency, metacognition]
 related_skills: [cangjie-m135-visible-teaching, cangjie-m135-feedback-triplet, cangjie-m135-effect-size-lens]
 ---
 
 # 可见的学：让学生成为自己的教师
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述，非操作流程）
 
-> 「学生看得见学习目标、自己与目标的距离、下一步路径——成为自己的教师。」【原文】
+> 「学生看得见学习目标、自己与目标的距离、下一步路径——成为自己的教师。」【转述·推断】
 
-— 据解析文本「第四节 核心概念·可见的学」与「第三章 可见的教和可见的学」，锚点：第三章可见性双论、第四节可见的学、第四章学生自评成绩d≈1.44
+— 据解析文本「第四节 核心概念·可见的学」与「第三章 可见的教和可见的学」，锚点：第三章可见性双论、第四节可见的学、第四章self-report grades（学生自报/预测成绩）d≈1.44
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
 可见的学要求把三个东西对学生透明：目标是什么、我现在离目标多远、下一步往哪走。它对抗的是"黑箱式学习"——学生被反复打分，却不知道自己处在什么位置、该如何前进。当学生成为"自己的教师"，学习从被动接受变成自我导航。
 
@@ -30,9 +30,9 @@ related_skills: [cangjie-m135-visible-teaching, cangjie-m135-feedback-triplet, c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
-### 案例 1：学生自评成绩高居榜首（第四章）
+### 案例 1：学生自报/预测成绩的关联效应量较高（第四章）
 - **问题**：什么因素对学业成就效应最大？
 - **方法论的使用**：审理学生侧因素，发现学生自评成绩效应 d≈1.44，高居所有因素榜首，自我期望被确认为可干预变量。
 - **结论**：学生对"我学得怎样"的预估与实际成绩高度相关，自我期望是可开发的资源。
@@ -70,7 +70,7 @@ related_skills: [cangjie-m135-visible-teaching, cangjie-m135-feedback-triplet, c
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **亮出目标**：每节课/任务开始明确写出学生可见的目标。
    - 完成标准：学生能用自己话说出"这次要学会什么"。
@@ -121,3 +121,10 @@ related_skills: [cangjie-m135-visible-teaching, cangjie-m135-feedback-triplet, c
 - **三重验证**：V1 ✓（第三章可见性双论、第四节可见的学、第四章学生自评成绩、第八节家长三问多处佐证）／V2 ✓（可外推到带新人、企业培训、社群自学等场景）／V3 ✓（"学生自评成绩效应居首 d≈1.44"为反直觉判断，非常识）
 - **来源文件**：约翰·哈蒂《可见的学习》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- Hattie第3章提出可见教学/可见学习及“学生逐渐成为自己的教师”的理论主线；第11章以双向可见性模型总结。
+- 第4章的d≈1.44项目是**self-report grades（学生自报/预测成绩）**，不能直接等同于课堂中的一般性“学生自评训练”，也不能把该效应量解释为自评教学干预的因果效果。
+- 本卡的“目标—距离—下一步”五步流程，以及家长三问话术，是仓颉项目的应用工具，不是Hattie原著规定的标准流程。
