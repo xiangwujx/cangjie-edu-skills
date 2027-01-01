@@ -8,8 +8,8 @@ source_limitations:
 name: cangjie-m137-many-sided-interest-design
 description: Design a balanced curriculum that develops multiple forms of intellectual and social interest rather than one narrow motivational channel.
 source_chapters:
-  - "Erstes Buch, 2. Capitel, pp. 31–44"
-  - "Zweites Buch, 1.–3. Capitel, pp. 46–56"
+  - "Erstes Buch, 2. Capitel, pp. 73–117"
+  - "Zweites Buch, 1.–3. Capitel, pp. 119–146"
 
 # 多方面兴趣课程设计
 ## R — Role
