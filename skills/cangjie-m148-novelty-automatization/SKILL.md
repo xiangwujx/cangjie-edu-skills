@@ -3,7 +3,7 @@ name: cangjie-m148-novelty-automatization
 description: |
   当你在教学或带人时纠结"该给多少支架"，或发现专家在新任务上反而僵化、新手面对全新任务无从下手时使用。语言信号：「太新了教不会」「他熟了就不用管了」「专家反而转不过弯」「支架什么时候撤」。适用于课堂教学分层、培训设计、专长培养、任务难度调节；不适用于把"难度越大越聪明"当口号，也不把自动化当成教学的唯一终点。英文触发：novelty automatization continuum / scaffolding fading / expertise reversal / novice expert / overlearning.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第3章「Experience and Intelligence」；第10章相关讨论。解析材料锚点：第三节新异—自动化连续体模型及迁移示例。
+source_chapter: Chapter 3, *Experience and Intelligence*, pp.67–96, especially the response-to-novelty and automatization subtheory, p.78 ff.; Chapters 5–8, pp.131–257 (empirical tests); Chapter 10, pp.281–298 (exceptional intelligence).
 tags: [novelty, automatization, scaffolding, expertise, instruction]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-demo, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m138-scaffolding-fading]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-
 
 > 「初遇任务时，重点考察应对新异要求的能力；随着经验增加，自动化加工能力成为另一项重要观察指标。」【依据原著理论的概括，不是逐字引文】
 
-— 据解析文本「第三节 一、模型三：新异—自动化连续体」与「第六节 三、金句式表述（转述）」【转述·推断】，锚点：第3章经验、第10章专家—新手、表3-1、第七节对读斯威勒
+— 原著前言pp.xi–xii及第3章pp.67–96为新异—自动化经验亚理论锚点；第5—8章和第10章提供相关检验与应用。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 经验亚理论处理智力与"内外之间经验"的关系：新异与自动化是同一连续体的两端。同一任务对新手是"新异"，对专家是"自动化"；智力既表现为应对新异任务，也表现为将熟悉任务中的信息加工自动化。斯腾伯格强调的关键观察点包括初次遭遇任务时的应对新异能力，以及练习推进、自动化开始形成时的加工能力。不能据此推出“中间段最显智力”，也不能把新手或专家表现简单归结为任务太新或太熟。
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -75,7 +75,7 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **评新异度**：对特定学习者评该任务是全新、半熟还是已自动化。
    - 完成标准：给出三档判断及行为证据，而非笼统"难/易"。
@@ -126,8 +126,15 @@ related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 新异反应与信息加工自动化是原著经验亚理论的两个核心面向；前言和第3章明确说明两者如何相互支持。
+- “新手—熟悉—自动化”的教学分段、支架撤除点和训练任务梯度是仓颉项目操作化，不是Sternberg提出的固定教学阶段。
+- “专长逆转/指导渐隐”属于认知负荷理论的相关概念；本Skill与M138衔接使用时，须保留不同作者和理论来源。
