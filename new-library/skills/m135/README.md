@@ -7,7 +7,7 @@
 
 ## Source verification
 
-The Routledge first-edition record confirms the title, 2009 copyright, 392-page extent, research synthesis scope, and chapter structure. National Library of New Zealand and university catalogues independently confirm the 2009 English edition and bibliographic details. The original full text was not available for line-by-line verification in this work session. Skills therefore remain provisional and distinguish chapter-based subject areas from operational procedures created for this library.
+The Routledge first-edition record confirms the title, 2009 copyright, 392-page extent, research synthesis scope, and chapter structure. A searchable third-party-hosted scan with matching title-page metadata, ISBN and 2009 copyright notice was accessed; selected passages from Chapters 2–11 were inspected. This is not a complete line-by-line audit. The scan carries an all-rights-reserved notice and the host's authorization is unverified, so no copy was redistributed or saved to the local original-text folder. Skills remain provisional/source-limited until the relevant chapters are checked systematically against an authorized copy.
 
 ## Skills
 
@@ -26,7 +26,10 @@ The Routledge first-edition record confirms the title, 2009 copyright, 392-page 
 - Do not present this as a full-text distillation of the 2009 edition.
 - Keep the original 2009 synthesis separate from later expanded editions and updated Visible Learning datasets.
 - Effect-size ranks are not universal causal laws or context-free teaching prescriptions.
-- Upgrade claim status only after direct inspection of the relevant 2009 chapters and appendices.
+- Keep author-stated synthesis principles separate from project-level checklists and execution flows.
+- The Chapter 2 evidence-appraisal checklist is a project tool: Hattie explicitly says the book is not a systematic critique of research quality or design moderators.
+- Feedback levels and the three feedback questions are anchored in Chapter 9, Figure 9.9, not solely Chapter 7.
+- Upgrade claim status only after systematic inspection of the relevant 2009 chapters and appendices.
 
 
 ## Skill职责交叉审计
