@@ -4,7 +4,7 @@ description: |
   当你长期学习效率低、怎么加技巧都不管用，或只盯"学习方法"却忽略睡眠、压力、情绪与身体状态时使用。语言信号：「明明很努力但记不住」「熬夜后效率崩了」「是不是该买记忆训练」「状态不对学不进去」。适用于个人深度学习、备考安排、组织学习与会议时间设计；不适用于严重心理困扰或临床问题的自助处理，也不把群体研究直接变成个体医疗建议。英文触发：learning ecology / sleep and learning / stress and cognition / emotion / whole-person learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
-source_chapter: 3.3「学习生态——身体、情绪、动机和社会互动共同进入因果链」；第3章第62—76页；6.1第三条；执行摘要第14页
+source_chapter: Part I, Executive Summary, pp.13–18; Chapter 3, pp.59–82 (social interaction, emotion regulation, motivation, sleep); Part II, Articles A–C, pp.161–233 (early childhood, adolescence, adulthood). The four-part learning-ecology model is project synthesis.
 tags: [learning-ecology, sleep, stress, emotion, motivation]
 related_skills: [cangjie-m147-inquiry-five-step, cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-plasticity-window]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m147-inquiry-five-step, cangjie-m147-blackbox-layering,
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 这份报告反对把学习当成纯粹的信息加工：睡眠、营养、运动、压力、情绪调节、社会互动和动机不是外围背景，而是进入注意、记忆与执行功能因果链的变量。所谓"整体教育"因此不能停在口号，而要落到可改变的环境条件上。
 
@@ -35,7 +35,7 @@ related_skills: [cangjie-m147-inquiry-five-step, cangjie-m147-blackbox-layering,
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > 本节用于说明原著论点如何转化为可操作的案例。凡标注“假设案例”“构造示例”或“设计演示”的内容，均为本Skill为解释方法而构造，不是OECD报告记载的真实案例；原著中的研究与事实依据另行标出。
 
@@ -78,7 +78,7 @@ related_skills: [cangjie-m147-inquiry-five-step, cangjie-m147-blackbox-layering,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（蒸馏者操作化，非OECD原著步骤）
 
 1. **列生态变量基线**：连续记录睡眠时长、压力自评、运动、任务环境与专注表现。
    - 完成标准：至少 5 天记录，含"日期—睡眠—压力—专注—可观察结果"。
@@ -133,3 +133,10 @@ related_skills: [cangjie-m147-inquiry-five-step, cangjie-m147-blackbox-layering,
 - **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
 - **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著第3章讨论社会互动、情绪调节、动机、睡眠；执行摘要及Part II协作文章还讨论营养、运动、年龄阶段和成人学习。
+- **“身体—情绪—动机—社会互动”四域学习生态框架是仓颉项目综合，不是OECD原著命名的四因素模型。**
+- 本Skill的个人检查表和调整顺序属于项目操作化；不能把群体层面的研究结果直接转成个人健康诊断或治疗建议。
