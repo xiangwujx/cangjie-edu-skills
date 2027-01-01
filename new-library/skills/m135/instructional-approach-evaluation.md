@@ -1,7 +1,7 @@
 ---
 source_book: John Hattie, Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement (Routledge, 2009)
 source_edition: "2009 first edition, English, Routledge, ISBN 978-0-415-47618-8 (paperback) / 978-0-415-47617-1 (hardback). Publisher confirms 392 pages and chapter structure. Full original text was not available for line-by-line verification in this run; chapter anchors and scope are verified from the publisher and national library catalogues."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [textual_synthesis, project_level_operationalization]
 source_limitations:
   - "The book synthesizes meta-analyses about achievement in school-aged learners; do not generalize automatically to all educational outcomes."
   - "Effect sizes are comparative summaries, not universal causal constants or direct prescriptions."
@@ -21,7 +21,7 @@ source_chapters:
 ## R — Role
 比较教学策略时，使用效果证据并结合学习目标、学生起点和实施条件作出判断。
 
-## I — Instructions
+## I — 原著内容与项目级方法提炼
 - 教学策略效果不能脱离实施质量、学习任务和学生起点进行排名式理解。
 - 区分相关性证据、因果证据和实践建议。
 - 将研究结论与本地学习证据相互校验。
@@ -35,7 +35,7 @@ source_chapters:
 ## A2 — Applicability
 适用于学习成就分析、教学改进、教育干预评估和循证决策。
 
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 定义要解决的学习问题和目标结果。
 2. 列出可选教学策略及其证据基础。
 3. 核对效应量的研究背景、比较条件和适用对象。
