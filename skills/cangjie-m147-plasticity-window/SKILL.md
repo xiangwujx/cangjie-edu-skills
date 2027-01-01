@@ -4,7 +4,7 @@ description: |
   当你或他人被"三岁定终身""初二学英语来不及了""三十五岁转行太晚"这类年龄宿命论困住，或纠结"越早越好还是永远不晚"时使用。语言信号：「现在学还来得及吗」「是不是已经错过关键期」「年龄太大了」「越早越好吗」。适用于语言学习、职业转型、老年教育、课程与生涯制度设计；不适用于特殊临床障碍或极早期剥夺的个案判断，也不承诺任何年龄以同等成本达到任何水平。英文触发：critical period / sensitive period / plasticity / too late to learn / age and learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
-source_chapter: 3.2「可塑性×敏感期×任务类型——从年龄宿命到条件配置」；2.4「把'何时学'改写为任务、阶段与条件的组合问题」；第2章第42—55页；第4章第85—88页；第6章第110—113页
+source_chapter: Part I, Chapter 2, pp.35–58, especially *Plasticity and sensitive periods*, p.42 ff.; Chapter 6, pp.107–125, especially the critical-period neuromyth, pp.109–113; Part II, Article A.2.4–A.2.7, pp.165–168; Conclusions and Future Prospects, pp.152–155.
 tags: [plasticity, sensitive-period, lifespan, task-specific, age]
 related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-neuronal-recycling]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering,
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 这份报告同时坚持两件看似矛盾的事：可塑性贯穿一生，敏感期又具有任务特异性。它拒绝让二者互相否定，也拒绝把"三岁以前""青春期""成年后"当作通用截止日期。真正的判断单位是三个变量的组合——脑能否改变（可塑性）、某阶段是否更高效（敏感期）、目标任务属于哪一类（任务类型）。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering,
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > 本节用于说明原著论点如何转化为可操作的案例。凡标注“假设案例”“构造示例”或“设计演示”的内容，均为本Skill为解释方法而构造，不是OECD报告记载的真实案例；原著中的研究与事实依据另行标出。
 
@@ -76,7 +76,7 @@ related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（蒸馏者操作化，非OECD原著步骤）
 
 1. **拆目标成分**：把"学英语/转行"拆成语音、语法、词汇、专业知识、迁移能力等可分别训练的子项。
    - 完成标准：列出至少 4 个成分，且每个成分可单独描述训练方式。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering,
 - **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
 - **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著明确区分终身可塑性与任务特定的敏感期，并在第6章反驳“存在所有学习都必须完成的关键期”这一神经神话。
+- **“可塑性窗口”及“任务—阶段—环境—成本”配置表是仓颉项目操作化，不是OECD原著命名模型。**
+- 不得把敏感期改写为所有能力共享的固定年龄窗口；报告强调不同能力的时间敏感性不同，部分能力可在整个生命周期持续学习。
