@@ -12437,10 +12437,10 @@
     },
     {
       "path": "skills/cangjie-m146-base-four-questions/SKILL.md",
-      "sha": "c58a685e02f64bdab169a0e61ad68f05f0d14eeb",
+      "sha": "cad555ff7a0994ac0befabb0c89d25baab518cfb",
       "parsed": {
         "path": "skills/cangjie-m146-base-four-questions/SKILL.md",
-        "sha": "c58a685e02f64bdab169a0e61ad68f05f0d14eeb",
+        "sha": "cad555ff7a0994ac0befabb0c89d25baab518cfb",
         "name": "cangjie-m146-base-four-questions",
         "description": "当你想评价\"他依恋得好不好\"却只会贴标签（内向/黏人/不懂事），或需要把一段关系/一次分离转成可讨论、可调整的设计时使用。用四问把注意力从给人分类转到审查安排：基地在不在、是留还是放、分离是否三可、乖是适应还是疏离。语言信号：「不知道该怎么评估」「给他贴个标签就算了」「这孩子到底好不好」「这算适应吗」。适用于入园入学评估、寄养转学交接、团队关系诊断、咨询初访；不适用于给人格下终身判决或纯量表分数统计。英文触发：attachment assessment / relationship audit / four questions / secure base check.",
         "related_skills": [
@@ -12469,10 +12469,10 @@
     },
     {
       "path": "skills/cangjie-m146-defensive-process-lens/SKILL.md",
-      "sha": "de728dc7feb59a232b3d23200d4c3ce285b8b9c6",
+      "sha": "cbad5477b2204585912d2672b8c9efc0493cce4f",
       "parsed": {
         "path": "skills/cangjie-m146-defensive-process-lens/SKILL.md",
-        "sha": "de728dc7feb59a232b3d23200d4c3ce285b8b9c6",
+        "sha": "cbad5477b2204585912d2672b8c9efc0493cce4f",
         "name": "cangjie-m146-defensive-process-lens",
         "description": "当有人表现出\"我不在乎\"\"我记不清了\"\"我没感觉\"，你怀疑这不是冷漠而是长期压力下的自我保护，或你想理解自己为什么\"讲不出、想不起、不觉得\"时使用。用防御性过程透镜把切断信息的行为看成适应策略，并追问它在保护什么。语言信号：「他怎么这么冷」「说不出来」「一提就岔开」「我没事」。适用于临床观察、关系咨询、自我觉察、组织中的沉默现象；不适用于把防御当道德缺陷或强行揭穿。英文触发：defensive processes / segregation of information / dissociation / emotional numbing.",
         "related_skills": [
@@ -12505,12 +12505,12 @@
     },
     {
       "path": "skills/cangjie-m146-internal-working-model/SKILL.md",
-      "sha": "068cbeaba17daeabde1066d8ca6408383f59601b",
+      "sha": "b59b4d069b6c95c3c53ee528f9c36022175b607d",
       "parsed": {
         "path": "skills/cangjie-m146-internal-working-model/SKILL.md",
-        "sha": "068cbeaba17daeabde1066d8ca6408383f59601b",
+        "sha": "b59b4d069b6c95c3c53ee528f9c36022175b607d",
         "name": "cangjie-m146-internal-working-model",
-        "description": "当你要解释\"为什么早期关系会以不同形式反复出现在后来的关系里\"，或你想检查一个人对\"我值不值得被回应、别人可不可靠、求助会不会有用\"的默认假设时使用。用内部工作模型把\"性格如何形成\"改写为三条可观察的默认设置。语言信号：「为什么每段关系都这样」「他就是不信任人」「说了也没用」「我是不是不值得被爱」。适用于关系咨询、教育观察、自我觉察、组织信任诊断；不适用于给人格定型或做定量测量。英文触发：internal working model / default assumptions / trust / relationship patterns.",
+        "description": "|",
         "related_skills": [
           "cangjie-m146-secure-base-lens",
           "cangjie-m146-defensive-process-lens",
@@ -12537,10 +12537,10 @@
     },
     {
       "path": "skills/cangjie-m146-mourning-sequence/SKILL.md",
-      "sha": "99f24ff070210d6bde9405a5ad30dd69088dcbff",
+      "sha": "91c217400a1f54ffcf1132d0772cd4055e942838",
       "parsed": {
         "path": "skills/cangjie-m146-mourning-sequence/SKILL.md",
-        "sha": "99f24ff070210d6bde9405a5ad30dd69088dcbff",
+        "sha": "91c217400a1f54ffcf1132d0772cd4055e942838",
         "name": "cangjie-m146-mourning-sequence",
         "description": "当你陪伴的人经历永久丧失（亲人离世、关系终结、重大失去），周围却催他\"节哀、往前看、别哭\"，而你想知道怎样陪才不让哀悼变成病理时使用。用麻木—思念与搜寻—解组与绝望—重组作为理解哀悼经验的描述性框架，不把阶段当作诊断或康复标准。语言信号：「走出来了吗」「节哀顺变」「都过去这么久了还这样」「不许提他名字」。适用于哀伤陪伴、心理咨询、丧亲支持、组织丧失（裁员/项目终止）；不适用于给哀悼设时刻表或做病理诊断。英文触发：mourning stages / grief support / bereavement / complicated grief.",
         "related_skills": [
@@ -12569,10 +12569,10 @@
     },
     {
       "path": "skills/cangjie-m146-reading-detachment/SKILL.md",
-      "sha": "c5d65efe97248b7f209002f5c80b0fc69e91353d",
+      "sha": "34853305a4c8418095c2f61a3252d4e17b76bb59",
       "parsed": {
         "path": "skills/cangjie-m146-reading-detachment/SKILL.md",
-        "sha": "c5d65efe97248b7f209002f5c80b0fc69e91353d",
+        "sha": "34853305a4c8418095c2f61a3252d4e17b76bb59",
         "name": "cangjie-m146-reading-detachment",
         "description": "当孩子/ member 经历分离后突然\"变乖\"、不哭不闹、对人冷淡，周围人却把它当成\"适应良好\"，而你想判断这是恢复还是防御时使用。参考抗议—绝望—疏离这一历史理论序列，审慎观察安静、退缩等变化；不凭单一行为判断真实状态。语言信号：「突然安静了」「怎么一下子懂事了」「不哭不闹是不是好了」「他是不是不在乎了」。适用于医院探视、寄养转学、入园入学、灾后与机构照护观察；不适用于给个体贴永久标签或诊断人格。英文触发：protest despair detachment / separation reaction / too good to be true / defensive detachment.",
         "related_skills": [
@@ -12605,10 +12605,10 @@
     },
     {
       "path": "skills/cangjie-m146-secure-base-lens/SKILL.md",
-      "sha": "0a62addf185487bbc6014337688b360635c7b2a2",
+      "sha": "faffaa66137ae4a7acc958acc0906c07ceb8a7b7",
       "parsed": {
         "path": "skills/cangjie-m146-secure-base-lens/SKILL.md",
-        "sha": "0a62addf185487bbc6014337688b360635c7b2a2",
+        "sha": "faffaa66137ae4a7acc958acc0906c07ceb8a7b7",
         "name": "cangjie-m146-secure-base-lens",
         "description": "当你要判断一段关系（亲子、团队、伴侣）是在\"把人留住\"还是在\"让人敢走远\"，或你想反驳\"独立＝不需要别人\"\"黏人＝溺爱\"这类二分时使用。用安全基地透镜检查：这个地方能否回头确认、能否求援、能否歇一下。语言信号：「到底是独立还是黏人」「怎么才能让他敢放手去做」「是不是管得太紧」「一离开就慌」。适用于育儿、团队管理、领导力、关系咨询、自我觉察；不适用于需要切断的危险关系或纯粹的 physically 依赖场景。英文触发：secure base / exploration / attachment system / independence vs attachment.",
         "related_skills": [
@@ -12642,10 +12642,10 @@
     },
     {
       "path": "skills/cangjie-m146-three-conditions-separation/SKILL.md",
-      "sha": "88dcafb610b9804db0778246071219c67142a2f9",
+      "sha": "da2be33f1251997827ba1538ecac201912b0b9ce",
       "parsed": {
         "path": "skills/cangjie-m146-three-conditions-separation/SKILL.md",
-        "sha": "88dcafb610b9804db0778246071219c67142a2f9",
+        "sha": "da2be33f1251997827ba1538ecac201912b0b9ce",
         "name": "cangjie-m146-three-conditions-separation",
         "description": "当你需要安排一次分离（入园入学、住院探视、寄养转学），希望提高安排的可预期性、可理解性和重逢确定性时使用。用\"三可\"——可预期、可解释、可重逢——检查分离安排是否会让对方从抗议滑向绝望与疏离。语言信号：「分离焦虑」「怎么做告别」「放下就走别回头」「哭会不会惯坏」。适用于入园入学、住院探视、寄养搬迁、组织交接；不适用于危险撤离、突发不可控分离或成人自愿独处。英文触发：separation anxiety / reunion / predictable separation / transitional object.",
         "related_skills": [
@@ -12674,10 +12674,10 @@
     },
     {
       "path": "skills/cangjie-m147-blackbox-layering/SKILL.md",
-      "sha": "cb95618bf72ceb691bdc7c0475636f07076cb0ad",
+      "sha": "28b483aa18aabf81021a03da8f72d0f3fbe4c140",
       "parsed": {
         "path": "skills/cangjie-m147-blackbox-layering/SKILL.md",
-        "sha": "cb95618bf72ceb691bdc7c0475636f07076cb0ad",
+        "sha": "28b483aa18aabf81021a03da8f72d0f3fbe4c140",
         "name": "cangjie-m147-blackbox-layering",
         "description": "当你面对\"某种教学法有效/无效\"的争论，只想得结论却说不清为何有效、或把脑区名词当作效果证明时使用。语言信号：「它到底为什么有效」「看起来差不多其实机制不同」「别只看平均分」「_score提高就说明学会了吗」。适用于课程诊断、产品评估、政策论证、把\"不会\"拆成可检验问题；不适用于需要立刻给出单一操作指令的紧急场合，也不把机制描述当成效果证明。英文触发：black box / mechanism vs outcome / level of analysis / multiple mechanisms same outcome.",
         "related_skills": [
@@ -12715,10 +12715,10 @@
     },
     {
       "path": "skills/cangjie-m147-inquiry-five-step/SKILL.md",
-      "sha": "f98047d79d7e3f10f9dce6bde5ce9679ae13d2eb",
+      "sha": "56a9a714610199f83fa9d542e0b3041ae1254401",
       "parsed": {
         "path": "skills/cangjie-m147-inquiry-five-step/SKILL.md",
-        "sha": "f98047d79d7e3f10f9dce6bde5ce9679ae13d2eb",
+        "sha": "56a9a714610199f83fa9d542e0b3041ae1254401",
         "name": "cangjie-m147-inquiry-five-step",
         "description": "当你要把一个模糊的教学主张、培训口号或研究问题改造成可检验、可停止、能反馈修正的试点项目时使用。语言信号：「这个说法怎么验证」「做个试点怎么设计」「怎么知道真的有效」「失败了怎么判断是方法错还是执行错」。适用于校本小研究、培训采购试点、个人学习实验、教育科技产品验证；不适用于只想要一次性答案的场合，也不替代伦理与隐私审查。英文触发：ask evidence interpret test return / design-based research / falsifiable hypothesis / pilot experiment / practice-research loop.",
         "related_skills": [
@@ -12755,10 +12755,10 @@
     },
     {
       "path": "skills/cangjie-m147-learning-ecology/SKILL.md",
-      "sha": "280d8211d0a77474303bf7fdf1c7444eccb3e564",
+      "sha": "45e0895dd120702b4681c4d0c8bae4aeff22b1c3",
       "parsed": {
         "path": "skills/cangjie-m147-learning-ecology/SKILL.md",
-        "sha": "280d8211d0a77474303bf7fdf1c7444eccb3e564",
+        "sha": "45e0895dd120702b4681c4d0c8bae4aeff22b1c3",
         "name": "cangjie-m147-learning-ecology",
         "description": "当你长期学习效率低、怎么加技巧都不管用，或只盯\"学习方法\"却忽略睡眠、压力、情绪与身体状态时使用。语言信号：「明明很努力但记不住」「熬夜后效率崩了」「是不是该买记忆训练」「状态不对学不进去」。适用于个人深度学习、备考安排、组织学习与会议时间设计；不适用于严重心理困扰或临床问题的自助处理，也不把群体研究直接变成个体医疗建议。英文触发：learning ecology / sleep and learning / stress and cognition / emotion / whole-person learning.",
         "related_skills": [
@@ -12788,10 +12788,10 @@
     },
     {
       "path": "skills/cangjie-m147-neuromyth-detection/SKILL.md",
-      "sha": "62ac8b71c99f6a6abe2240f343646114e81ea5f3",
+      "sha": "2374326519d50db154e26d2da9e11b3c832e49c5",
       "parsed": {
         "path": "skills/cangjie-m147-neuromyth-detection/SKILL.md",
-        "sha": "62ac8b71c99f6a6abe2240f343646114e81ea5f3",
+        "sha": "2374326519d50db154e26d2da9e11b3c832e49c5",
         "name": "cangjie-m147-neuromyth-detection",
         "description": "当你或他人被\"左右脑学习者\"\"三岁定终身\"\"10%脑使用\"\"睡眠中学习\"\"脑训练提升智力\"等脑科学营销话术说服，或要审查一份\"基于脑\"的教育产品/培训承诺时使用。语言信号：「脑科学证明」「左右脑型」「三岁定终身」「只用了10%的大脑」「听音乐就能变聪明」。适用于教育产品采购、教师培训、科普与科学传播、识别伪科学；不适用于有证据支持但尚存争议的科学假说，也不取代专业证据评估。英文触发：neuromyth / brain-based learning myth / fact core over-extrapolation / learning styles / critical science literacy.",
         "related_skills": [
@@ -12821,10 +12821,10 @@
     },
     {
       "path": "skills/cangjie-m147-neuronal-recycling/SKILL.md",
-      "sha": "e93907b2e4eca69d4d28e35ee1f3eca3e4fb6108",
+      "sha": "9bab0b541eb08535349cf7d53d1296ad6500b845",
       "parsed": {
         "path": "skills/cangjie-m147-neuronal-recycling/SKILL.md",
-        "sha": "e93907b2e4eca69d4d28e35ee1f3eca3e4fb6108",
+        "sha": "9bab0b541eb08535349cf7d53d1296ad6500b845",
         "name": "cangjie-m147-neuronal-recycling",
         "description": "当你要学一门全新技能、设计迁移型课程，或把初学者当\"空白容器\"从零灌输时使用。语言信号：「这跟我以前会的完全不一样」「怎么找到旧知识的抓手」「零基础是不是只能从头来」「类比会不会学歪」。适用于外语、编程、跨学科课程、技能脚手架搭建；不适用于任意旧知识都当有效类比，类比只是脚手架，最终必须形成目标领域自身的辨别与操作能力。英文触发：neuronal recycling / transfer learning / scaffolding / reuse existing representations / cultural learning.",
         "related_skills": [
@@ -12854,10 +12854,10 @@
     },
     {
       "path": "skills/cangjie-m147-plasticity-window/SKILL.md",
-      "sha": "79dd17fe597675c7255dabd2da078d0602b8e0db",
+      "sha": "de19d2fbe6041821dd1b047c80ec47cbaccb71b8",
       "parsed": {
         "path": "skills/cangjie-m147-plasticity-window/SKILL.md",
-        "sha": "79dd17fe597675c7255dabd2da078d0602b8e0db",
+        "sha": "de19d2fbe6041821dd1b047c80ec47cbaccb71b8",
         "name": "cangjie-m147-plasticity-window",
         "description": "当你或他人被\"三岁定终身\"\"初二学英语来不及了\"\"三十五岁转行太晚\"这类年龄宿命论困住，或纠结\"越早越好还是永远不晚\"时使用。语言信号：「现在学还来得及吗」「是不是已经错过关键期」「年龄太大了」「越早越好吗」。适用于语言学习、职业转型、老年教育、课程与生涯制度设计；不适用于特殊临床障碍或极早期剥夺的个案判断，也不承诺任何年龄以同等成本达到任何水平。英文触发：critical period / sensitive period / plasticity / too late to learn / age and learning.",
         "related_skills": [
@@ -12887,10 +12887,10 @@
     },
     {
       "path": "skills/cangjie-m147-reversible-choice/SKILL.md",
-      "sha": "c8a1cb2001c9e099b31ddeb645fb7fccfd3892c4",
+      "sha": "6f7a1e48f6729bdddf3beedef4a514df4b8d37e9",
       "parsed": {
         "path": "skills/cangjie-m147-reversible-choice/SKILL.md",
-        "sha": "c8a1cb2001c9e099b31ddeb645fb7fccfd3892c4",
+        "sha": "6f7a1e48f6729bdddf3beedef4a514df4b8d37e9",
         "name": "cangjie-m147-reversible-choice",
         "description": "当你面对青少年或年轻人的重大选择（选科、专业、职业方向），纠结\"该压担子还是该保护\"，或发现高能力的人因一次挫败就放弃时使用。语言信号：「他明明很聪明却做不好长期决定」「要不要现在就定死方向」「一次失败就放弃了」「高动力弱转向」。适用于青少年课程与生涯制度、团队新人培养、重大决策设计；不适用于预测具体个体行为，也不能替代对家庭、文化与精神健康处境的理解。英文触发：high horsepower poor steering / adolescent decision making / reversible choices / structured decision support.",
         "related_skills": [
@@ -33023,6 +33023,6 @@
       }
     }
   ],
-  "sha_refresh_date": "2026-12-28",
-  "sha_refresh_note": "Blob SHAs and parsed descriptive metadata refreshed for 17 recently repaired Skills (M59, M68, M69, M100, M101). Existing typed graph relations preserved; two obsolete directed links to/from the retired M101 dual-case Skill were removed. Node IDs and paths remain unchanged."
+  "sha_refresh_date": "2027-01-01",
+  "sha_refresh_note": "Blob SHAs and parsed descriptive metadata refreshed for 14 M146/M147 Skills after source-attribution and project-method corrections. Existing typed graph relations preserved; Skill IDs, paths, and related_skills links unchanged."
 }
