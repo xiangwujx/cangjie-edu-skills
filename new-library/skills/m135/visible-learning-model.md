@@ -9,7 +9,7 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 name: cangjie-m135-visible-learning-model
 description: |
   设计教学时，让教师看见学习过程，也让学生理解目标、标准、进展与下一步。
@@ -54,3 +54,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**作者核心论点**：第3章将可见教学与可见学习概括为：学习目标明确且具有适当挑战；师生共同判断目标达到的程度；开展指向掌握目标的刻意练习；反馈既被提供也被主动寻求；教师、学生及同伴以积极投入的方式参与学习。关键关系是教师从学生视角看学习，学生逐渐成为自己的教师，形成自我监控、自我评价、自我评估和自我教学能力。
+
+**项目操作化**：本卡六步执行流程是将上述论点转成教学设计与课堂检查工具，不是Hattie原文给出的固定六步程序。不得将“公开分数”“频繁测试”或单向教师讲授当作可见学习的定义。
+
+**重要边界**：Hattie强调教师主导与学生主动学习可以结合，不宜将可见教学误读为教师中心与学生中心的二选一。
