@@ -3,14 +3,14 @@ name: cangjie-m135-resource-priority
 description: |
   当你要决定把有限的钱、时间、人力投在哪里，尤其在"硬件/班额/设备"与"教师发展/反馈"之间取舍时使用。语言信号：「钱该花在哪」「要不要扩班/买设备」「预算怎么分」「先做哪个」。适用于学校资源配置、教研投入、项目优先级排序、识破硬件冲动；不适用于目标无法量化或价值方向之争。英文触发：resource allocation / where to invest / class size / hardware vs teachers / priority.
 source_book: 《可见的学习》 约翰·哈蒂
-source_chapter: 第五至九章「家庭/学校/教师/课程/教学策略的影响」；第八节「实操方法论」管理者配置顺序；第七节真问题一「缩小班额为什么不灵」；第二节核心立论·反常识发现论
+source_chapter: Chapters 2, 6, 7, 9 and 11. Resource-allocation ranking is a project-level decision tool, not an author-prescribed universal order.
 tags: [resource-allocation, priority, teacher-impact, counterintuitive, cost-benefit]
 related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-comparison-baseline, cangjie-m135-evidence-four-questions]
 ---
 
 # 资源优先级：把钱花在效应最大的地方
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述，非操作流程）
 
 > 「资源分配的默认顺序改为教师发展＞反馈机制＞课程组织＞硬件班额；任何改革动议先过'效应量门槛'质询。」【转述·推断】
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-comparison-baseline
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
 哈蒂把六大领域（学生、家庭、学校、教师、课程、教学策略）逐一审理后，得出一个反常识结论：教师及教学策略相关因素的效应最可观，而学校层面的经费、设备、班额效应有限。资源优先级的机制是：用效应量作门槛，把钱投给高杠杆因素，警惕"硬件冲动"。
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-comparison-baseline
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
 ### 案例 1：缩小班额为什么不灵（第七节真问题一/第六章）
 - **问题**：小班额作为热门改革，投入巨大，效应却仅 d≈0.21。
@@ -70,7 +70,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-comparison-baseline
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **列资源与选项**：写明可支配资源与候选项，尤其是硬件与人的两类。
    - 完成标准：清单覆盖主要可投方向。
@@ -79,7 +79,7 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-comparison-baseline
    - 判停条件：不可量化的目标不适用，转用价值判断流程。
 3. **设门槛排序**：以铰链点为参考，把选项分为铰链点上下两档。
    - 完成标准：产出带门槛标记的选项表。
-4. **套用默认顺序**：先教师/人，再反馈机制，再课程组织，最后硬件班额。
+4. **建立情境化优先级**：结合本地问题、边际成本、实施能力、群体差异和必要资源条件排序；不得套用固定顺序。
    - 完成标准：给出"教师发展＞反馈机制＞课程组织＞硬件班额"情境化的配置方案。
 5. **补边界校验**：检查是否被平均效应误导（特定群体是否受损）、是否误读为"硬件无用"。
    - 完成标准：方案附一句情境限定，避免一刀切。
@@ -121,3 +121,10 @@ related_skills: [cangjie-m135-effect-size-lens, cangjie-m135-comparison-baseline
 - **三重验证**：V1 ✓（第五至九章六领域审理、第八节配置顺序、第七节真问题一、第二节反常识发现论多处佐证）／V2 ✓（可外推到项目预算、产品投入、个人精力分配）／V3 ✓（"硬件冲动是资源陷阱""教师中心是权重非排他"为反直觉判断）
 - **来源文件**：约翰·哈蒂《可见的学习》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- Hattie比较了学生、家庭、学校、教师、课程和教学方法等因素，并在第11章讨论教师作为activator与facilitator的差异。
+- **“教师发展＞反馈机制＞课程组织＞硬件班额”不是Hattie原著提出的普遍资源配置顺序。**它是仓颉项目从若干平均效应中作出的项目级决策假设，不能作为固定处方。
+- 实际配置必须同时考虑本地基线、边际成本、实施能力、学生群体、资源是否属于必要前提、效果分布和公平性。低平均效应不等于某项投入在特定情境下无价值。
