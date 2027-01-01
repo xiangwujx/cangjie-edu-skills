@@ -4,6 +4,9 @@ description: |
   当你面对一个被分数、标签或单一指标定义的概念（智力、能力、绩效），想把它从"排序"改成"诊断"、或读到"重新定义X"的主张想抓住其枢纽时使用。语言信号：「这人到底强在哪」「分数说明不了什么」「换个角度定义」「三元是不是三种」。适用于人才评估、教育评价、读定义型理论；不适用于只需沿用现成标准打分、且无诊断需求的场合，也不把"换定义"当成否定原有测量。英文触发：redefine intelligence / definition-first / beyond IQ / from score to profile / diagnostic reframing.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Preface, pp.xi–xvi (three-subtheory architecture); Chapter 1, *Conceptions of Intelligence*, pp.3–40; Chapter 2, *The Context of Intelligence*, pp.43–66; Chapter 4, pp.97–128; Chapter 11, *Implications of the Triarchic Theory for Intelligence Testing*, pp.299–312.
+claim_status: [original_theory_mapping, project_level_operationalization]
+status: source_toc_verified_full_text_unavailable
+source_access: "Cambridge official frontmatter, preface and table of contents verified; selected Google Books preview pages only; complete 1985 book text not obtained."
 tags: [definition-reframe, diagnosis, intelligence, concept-audit, beyond-iq]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-falsifiability-audit, cangjie-m148-competing-models, cangjie-m148-three-strategies]
 ---
