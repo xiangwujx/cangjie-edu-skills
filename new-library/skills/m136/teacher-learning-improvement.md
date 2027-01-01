@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 8 title and page range verified. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "This Skill operationalizes teacher learning as professional learning; do not treat its steps as a verbatim source model."
 status: superseded
@@ -30,7 +30,7 @@ source_chapters:
 教师当前教学问题；学科内容；学生学习证据；教师已有知识；同伴协作条件。
 ## A2 — Applicability
 适用于校本教研、教师培训、教学共同体和教师教育课程。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 从学生学习困难中界定教师需要解决的问题。
 2. 分析问题涉及的学科知识、教学策略和学生理解。
 3. 设定教师可观察的专业学习目标。
