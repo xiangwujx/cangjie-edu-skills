@@ -4,7 +4,7 @@ description: |
   当你要学一门全新技能、设计迁移型课程，或把初学者当"空白容器"从零灌输时使用。语言信号：「这跟我以前会的完全不一样」「怎么找到旧知识的抓手」「零基础是不是只能从头来」「类比会不会学歪」。适用于外语、编程、跨学科课程、技能脚手架搭建；不适用于任意旧知识都当有效类比，类比只是脚手架，最终必须形成目标领域自身的辨别与操作能力。英文触发：neuronal recycling / transfer learning / scaffolding / reuse existing representations / cultural learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
-source_chapter: 3.5「神经元再利用——文化学习不是从零建造，而是重组旧资源」；2.3「先天与后天不再是比例分配，而是生成关系」；第4章第86—93页；第5章第98—103页
+source_chapter: Part I, Chapter 5, pp.97–106, especially *Creating numeracy*, pp.98–99, where the report cites Dehaene (1997) for “neuronal recycling”; Chapter 4, pp.83–96, provides the literacy context but does not use the same term as explicitly.
 tags: [transfer, scaffolding, prior-knowledge, cultural-learning, analogy]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window, cangjie-m147-inquiry-five-step, cangjie-m147-reversible-choice]
 ---
@@ -21,7 +21,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 报告用"神经元再利用"连接生物约束与教育可塑性：读写和数学这类文化能力出现得太晚，不可能靠专门进化出的完整模块，它们通过调用、协调并定制既有神经资源而形成。数学能力并非只靠一个天生"数字中枢"——与数量感有关的结构需要和其他原本并非专司数学的回路协作，后者在经验中逐渐被定制为数学功能网络。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > 本节用于说明原著论点如何转化为可操作的案例。凡标注“假设案例”“构造示例”或“设计演示”的内容，均为本Skill为解释方法而构造，不是OECD报告记载的真实案例；原著中的研究与事实依据另行标出。
 
@@ -76,7 +76,7 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（蒸馏者操作化，非OECD原著步骤）
 
 1. **列已有网络**：盘点学习者已具备的语言、空间、逻辑、数量、节奏等表征能力。
    - 完成标准：至少列出 3 项可迁移的旧表征及其实例。
@@ -130,3 +130,10 @@ related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window,
 - **原著底本**：OECD (2007), *Understanding the Brain: The Birth of a Learning Science*，官方英文全文；2002年第一阶段报告不作为本书版本使用。
 - **解析材料**：原有《理解脑：新的学习科学的诞生》.md（解析文本）；其中自拟的节号、模型名和操作流程只作为蒸馏线索，不视为原著目录或原文。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- OECD第5章在“Creating numeracy”部分明确使用“neuronal recycling”，并将术语归于Dehaene (1997)：既有、非专为数值加工进化形成的神经回路可在经验中被塑造为数值功能网络。
+- 本报告对该术语的明确使用锚点是**数概念/数学学习**。将其扩展到阅读，需另引Dehaene关于阅读与视觉文字加工的原始研究，不能说是本报告在第4章同样明确提出。
+- “旧知识抓手—功能映射—类比检验—逐步去类比”是仓颉项目的迁移教学流程，不是OECD或Dehaene原著步骤。
