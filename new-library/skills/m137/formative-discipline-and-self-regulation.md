@@ -8,8 +8,7 @@ source_limitations:
 name: cangjie-m137-formative-discipline-and-self-regulation
 description: Support self-regulation through consistent relationships, meaningful expectations, reflection, and gradual withdrawal of adult control.
 source_chapters:
-  - "Drittes Buch, 4.–6. Capitel, pp. 126–177 and pp. 164–174 in the 1806 structure"
-  - "Discussion of Zucht in Drittes Buch, 5. Capitel"
+  - "Drittes Buch, 4.–6. Capitel, pp. 327–482; Zucht begins at p. 374"
 
 # 训育、品格支持与自我调节
 ## R — Role
