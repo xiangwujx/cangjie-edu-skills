@@ -4,6 +4,9 @@ description: |
   当你需要安排一次分离（入园入学、住院探视、寄养转学），希望提高安排的可预期性、可理解性和重逢确定性时使用。用"三可"——可预期、可解释、可重逢——检查分离安排是否会让对方从抗议滑向绝望与疏离。语言信号：「分离焦虑」「怎么做告别」「放下就走别回头」「哭会不会惯坏」。适用于入园入学、住院探视、寄养搬迁、组织交接；不适用于危险撤离、突发不可控分离或成人自愿独处。英文触发：separation anxiety / reunion / predictable separation / transitional object.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
+claim_status: [chapter_topic_mapping, project_level_operationalization]
+status: provisional_source_limited
+source_access: "Wellcome/PEP-Web bibliographic and contents records verified; full text requires subscriber access; no complete primary-text review yet."
 source_chapter: Vol. II, Part I, *Security, Anxiety, and Distress*, pp. 3–76; Part II, *An Ethological Approach to Human Fear*, pp. 77–186; Part III, *Individual Differences in Susceptibility to Fear: Anxious Attachment*, pp. 187–374. The 'predictable, explainable, reunion' checklist is project-created.
 tags: [separation, three-conditions, reunion, transition, caregiving]
 related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questions, cangjie-m146-secure-base-lens]
@@ -17,7 +20,7 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 
 > 「分离须可预期、可解释、可重逢。三项条件缺失可能增加分离的不确定性与压力，但不能据此预测个体必然进入某一反应阶段。」【转述·推断】（项目级三可清单，非Bowlby原著模型；原著锚点：Vol. II, Parts I–III）
 
-— 据解析文本「第三节 认知迁移建构·二、模型的操作化：四问（问句三）」与「第三节 迁移一：把'放下就走、别回头'改为'三可'」【转述·推断】，锚点：卷二《分离》、表3-2、表6-2 J10、第三节迁移二
+— 原著锚点：Vol. II Parts I–III；“可预期、可解释、可重逢”是仓颉项目三可清单，非作者原著模型。
 
 ---
 
@@ -127,8 +130,8 @@ related_skills: [cangjie-m146-reading-detachment, cangjie-m146-base-four-questio
 
 ## 审计信息
 
-- **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
-- **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
+- **验证状态**：V1 书目身份与目录页码已由馆藏/PEP-Web核对，正文仍受订阅限制，尚未逐页核验；V2 迁移场景为项目示例，未独立测试；V3 反例与临床适用性仍待原文及后续实证检验。
+- **项目二次材料**：LY.md（仅作项目解析和流程生成记录，不作为原著证据）
 - **蒸馏时间**：2026-12-18
 
 
