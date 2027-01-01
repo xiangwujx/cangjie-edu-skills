@@ -4,6 +4,9 @@ description: |
   当你或他人被"三岁定终身""初二学英语来不及了""三十五岁转行太晚"这类年龄宿命论困住，或纠结"越早越好还是永远不晚"时使用。语言信号：「现在学还来得及吗」「是不是已经错过关键期」「年龄太大了」「越早越好吗」。适用于语言学习、职业转型、老年教育、课程与生涯制度设计；不适用于特殊临床障碍或极早期剥夺的个案判断，也不承诺任何年龄以同等成本达到任何水平。英文触发：critical period / sensitive period / plasticity / too late to learn / age and learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Chapter 2, pp.35–58, especially *Plasticity and sensitive periods*, p.42 ff.; Chapter 6, pp.107–125, especially the critical-period neuromyth, pp.109–113; Part II, Article A.2.4–A.2.7, pp.165–168; Conclusions and Future Prospects, pp.152–155.
 tags: [plasticity, sensitive-period, lifespan, task-specific, age]
 related_skills: [cangjie-m147-reversible-choice, cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-neuronal-recycling]
