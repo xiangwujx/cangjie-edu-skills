@@ -4,14 +4,14 @@ description: |
   当孩子/ member 经历分离后突然"变乖"、不哭不闹、对人冷淡，周围人却把它当成"适应良好"，而你想判断这是恢复还是防御时使用。参考抗议—绝望—疏离这一历史理论序列，审慎观察安静、退缩等变化；不凭单一行为判断真实状态。语言信号：「突然安静了」「怎么一下子懂事了」「不哭不闹是不是好了」「他是不是不在乎了」。适用于医院探视、寄养转学、入园入学、灾后与机构照护观察；不适用于给个体贴永久标签或诊断人格。英文触发：protest despair detachment / separation reaction / too good to be true / defensive detachment.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 卷二《分离：焦虑与愤怒》；第二节六句其四；第三节模型三·分离反应序列；表3-1；表6-2 J5；第五节最强处
+source_chapter: Vol. II, Part I, *Security, Anxiety, and Distress*, especially *Behaviour with and without Mother: Humans*, pp. 33–56. The protest–despair–detachment sequence also draws on Bowlby/Robertson's earlier observational papers (1952–1961); exact chapter-level text verification remains pending.
 tags: [separation, protest-despair-detachment, observation, defensive, misreading]
 related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-four-questions, cangjie-m146-defensive-process-lens]
 ---
 
 # 辨疏离：安静下来的孩子，往往不是"适应好了"
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 这是一个识别工具：把分离后的行为按"抗议—绝望—疏离"三段序列定位，专门用来拆穿"安静＝适应好"的错觉。抗议是哭、找、怒；绝望是安静、退缩；疏离是不理人、看似适应。最关键的一条判据是——疏离表现可能与防御性适应有关，不能仅凭安静判断恢复或受损；需结合既往行为、关系背景、分离条件及后续变化。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：机构与医院中的"太安静"儿童（卷二／第一节压力二）
 - **问题**：医院与托儿所把"少哭、不闹、不找人"当作适应良好的证据。
@@ -74,7 +74,7 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **记录事实**：写下分离后的具体行为——哭/找/怒、安静/退缩、不理人，各出现在什么时候。
    - 完成标准：至少三条带时间点的行为观察，不含评价词。
@@ -98,7 +98,7 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 - 孩子天生安静、气质内向但仍在找人、仍有重逢期待的情形——需结合个体差异判断。
 - 只是短暂、可预期的分离且三可齐备、无异常信号。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把"疏离"当"适应良好"，夸孩子"真懂事"——这是二次伤害。
 - 把阶段当规范时刻表，忽略回退、停滞与跳跃。
@@ -128,3 +128,10 @@ related_skills: [cangjie-m146-three-conditions-separation, cangjie-m146-base-fou
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- “抗议—绝望—疏离”源自Bowlby及Robertson对幼儿与母亲分离反应的早期观察研究；它与Vol. III的成人哀悼“四阶段”不是同一序列。
+- 将安静、退缩视为可能的疏离反应，是观察假设，不是仅凭“不哭不闹”即可得出的结论。原著的分离反应描述不能泛化为所有儿童、所有分离情境或固定时间表。
+- “观察—核对照护者回应—检查重聚反应”的流程是仓颉项目操作化，不是Bowlby命名的量表或诊断程序。
