@@ -1,7 +1,7 @@
 ---
 source_book: National Research Council, How People Learn: Brain, Mind, Experience, and School (1999)
 source_edition: "Original 1999 English edition, DOI 10.17226/6160; Chapter 2 title and page range verified from official NAP contents. Full chapter text not line-verified."
-claim_status: [textual_synthesis, operationalization]
+claim_status: [chapter_topic_mapping, project_level_operationalization]
 source_limitations:
   - "The expert/novice distinction is domain- and task-dependent; this Skill operationalizes the chapter topic without claiming a verbatim author checklist."
 status: superseded
@@ -30,7 +30,7 @@ source_chapters:
 目标学科与任务；学习者作品或解题过程；访谈、口述思维或概念图；专家示例或学科标准。
 ## A2 — Applicability
 适用于学科诊断、课程内容组织、问题解决教学和高阶能力评价。
-## E — Execution
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 1. 选取能体现学科核心结构的典型任务。
 2. 观察学习者如何表征问题、选择信息和识别关键关系。
 3. 追问其概念依据、策略选择和判断过程。
