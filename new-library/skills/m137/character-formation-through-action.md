@@ -8,7 +8,7 @@ source_limitations:
 name: cangjie-m137-character-formation-through-action
 description: Connect moral judgment, choice, action, and reflection instead of treating moral education as rule memorization.
 source_chapters:
-  - "Drittes Buch, 1.–4. Capitel, pp. 116–142"
+  - "Drittes Buch, 1.–4. Capitel, pp. 297–373"
 
 # 通过判断与行动形成品格
 ## R — Role
