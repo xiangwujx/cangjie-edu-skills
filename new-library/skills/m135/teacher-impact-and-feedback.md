@@ -9,13 +9,14 @@ source_limitations:
 status: provisional_source_limited
 internal_review: passed
 acceptance_scope: internal_coherence_only
-source_coverage: "2009 first-edition bibliographic records and chapter structure verified; continuous original text unavailable"
+source_coverage: "2009 first-edition searchable full-text scan with matching title-page metadata accessed; selected relevant chapter sections inspected, not a complete line-by-line audit. Third-party host rights status is unverified; no local copy redistributed."
 related_skills: [cangjie-m109-feedback-calibration, cangjie-m120-specific-feedback-not-label-praise, cangjie-m137-teacher-pedagogical-tact, how-people-learn-teacher-learning-professional-community]
 name: cangjie-m135-teacher-impact-and-feedback
 description: |
   改进教学时，检查教师专业判断、教学清晰度、反馈质量和对学习证据的响应。
 source_chapters:
   - "Chapter 7, The contributions from the teacher"
+  - "Chapter 9, Implementations that emphasize feedback; Figure 9.9"
 ---
 # 教师影响与反馈质量改进
 
@@ -55,3 +56,12 @@ source_chapters:
 - [ ] 没有将相关关系误写成因果关系。
 - [ ] 建议与本地学生、学科和教学条件匹配。
 - [ ] 设置了实施监测和结果复核。
+
+
+## 原著依据与方法归属（2027-01-01核验）
+
+**第7章教师因素**涉及教师教育、学科知识、教学质量、师生关系、专业发展和教师期待。作者强调教师影响存在显著差异，不能把“教师重要”简化为所有教师效果相同；学生如何感受到教师关系、教师是否能根据学生学习证据调整教学，都是重要问题。
+
+**反馈模型的准确出处**：本卡所列“任务、过程、自我调节、自我”四个反馈层次，以及“Where am I going? / How am I going? / Where to next?”三问，直接对应第9章“Implementations that emphasize feedback”及图9.9（约第176页），不是第7章单独提出的内容。Hattie在该处还指出，他与Timperley的2007年论文对反馈作了更深入阐释；引用时应区分本书摘要与该论文的完整理论论述。
+
+**项目操作化**：本卡将教师影响与反馈模型合并为教学复核流程，属于仓颉项目的跨章节整合，不是作者原著中的单一流程。
