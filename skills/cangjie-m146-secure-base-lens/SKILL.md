@@ -4,14 +4,14 @@ description: |
   当你要判断一段关系（亲子、团队、伴侣）是在"把人留住"还是在"让人敢走远"，或你想反驳"独立＝不需要别人""黏人＝溺爱"这类二分时使用。用安全基地透镜检查：这个地方能否回头确认、能否求援、能否歇一下。语言信号：「到底是独立还是黏人」「怎么才能让他敢放手去做」「是不是管得太紧」「一离开就慌」。适用于育儿、团队管理、领导力、关系咨询、自我觉察；不适用于需要切断的危险关系或纯粹的 physically 依赖场景。英文触发：secure base / exploration / attachment system / independence vs attachment.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 卷一《依恋》；第二节总纲六句其二；第三节模型一·安全基地；表3-1；第七节三·逐条评断（站得住的其一）
+source_chapter: Vol. I, Part III, *Attachment Behaviour*, pp. 177–264; Vol. I, Part IV, *Ontogeny of Human Attachment*, pp. 265–360; Vol. II, Part III, *Secure Attachment and the Growth of Self-Reliance*, p. 322 ff.
 tags: [secure-base, exploration, relationships, leadership, attachment]
 related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working-model, cangjie-m146-three-conditions-separation, cangjie-m62-attunement]
 ---
 
 # 安全基地透镜：基地的价值在于允许离开
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 安全基地透镜把"独立 vs 黏人"这个假对立改写成一个可观察的结构问题。鲍尔比的技术枢纽不是"爱"，而是"基地与探索的互补"：基地稳，探索才远；基地不稳，探索收缩为"守着"。所谓基地，具体是三件事——可回头确认（他在哪、他还是那个人）、可求援（叫得应）、可歇一下（不必一直撑着）。
 
@@ -31,7 +31,7 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：黏人翻转——从"毛病"到"能力"（卷一／第一节三重压力）
 - **问题**：流行话语把依恋行为当作需要纠正的毛病，"黏人＝溺爱"。
@@ -72,7 +72,7 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **画基地图**：写出这个人生活中的三处基地——人、地点、可歇之处，各标可达性。
    - 完成标准：三项可指认，不写"家人"这种泛称。
@@ -96,7 +96,7 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 - 纯粹的生理/经济依赖问题，不涉及安全感结构。
 - 只需一次性决策、无关系结构可诊断的场合。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把"基地"读成"守着不放"，不许离开、不许独处——恰把鲍尔比读反了。
 - 把"依恋"当"依赖"，以"要独立"压制求助。
@@ -126,3 +126,10 @@ related_skills: [cangjie-m146-base-four-questions, cangjie-m146-internal-working
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- “安全基地”及其与探索行为的关系是Vol. I依恋行为与发展部分的核心主题；Vol. II还讨论安全依恋与自立成长。
+- “能否回头确认、求援、休息”是仓颉项目将安全基地概念转成的关系检查项，不是Bowlby原著规定的三项量表。
+- 将安全基地迁移到团队管理、领导力和成人关系属于项目类比；不能把亲子依恋研究直接等同于组织关系证据。
