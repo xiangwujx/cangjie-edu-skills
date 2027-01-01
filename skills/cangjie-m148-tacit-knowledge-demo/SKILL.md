@@ -3,7 +3,7 @@ name: cangjie-m148-tacit-knowledge-demo
 description: |
   当老手"一眼看出问题却说不出理由"、你想选人用人却只有分数、或想把说不清的经验变成可传递的能力时使用。语言信号：「他说不出为什么」「凭直觉但一直对」「怎么把经验教给别人」「高分不等于会干」。适用于关键岗位选聘、专家经验传承、实用智力评估、师徒制；不适用于把"说不清"当拒绝说明的挡箭牌，也不把缄默知识当玄学直觉或情商。英文触发：tacit knowledge / practical intelligence / hard to articulate / expert intuition / situation judgment test.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
-source_chapter: 原著锚点：第9章「Social and Practical Intelligence」；第10章相关讨论。解析材料锚点：第三节缄默知识迁移示例及第七节与布迪厄的比较。
+source_chapter: Chapter 9, *Social and Practical Intelligence*, pp.258–278; Chapter 11, pp.299–312 (testing implications). Related primary article: Wagner & Sternberg (1985), “Practical Intelligence in Real-World Pursuits: The Role of Tacit Knowledge,” *Journal of Personality and Social Psychology*, 49(2), 436–458, DOI 10.1037/0022-3514.49.2.436.
 tags: [tacit-knowledge, practical-intelligence, expertise, demonstration, selection]
 related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatization, cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 > 「最要紧的知识，往往是最说不出口的那部分。」「他知道'怎么做'却说不出的那部分，能不能让他示范一次？」【转述·推断；示范是可用方法之一，不是唯一入口】
 
-— 据解析文本「第六节 三、金句式表述（转述）」与「第三节 二、问句四」【转述·推断】，锚点：第9章社会与实用智力、表6-1、第七节对读布迪厄
+— 原著第9章pp.258–278讨论社会与实用智力；缄默知识的专门研究另见Wagner & Sternberg (1985), JPSP 49(2), 436–458。当前专著全文未取得。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 缄默知识是行动导向、非正式、未经明言、与实用目标相关的知识，被斯腾伯格视为实用智力的载体。它的一个可观察表现是：经验者能在具体情境中作出有效判断，却未必能完整言说其知识依据。示范任务可以帮助观察其行动策略，但不是唯一入口；情境判断题、实际工作样本、行为记录、关键事件访谈等也可提供证据。
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 ---
 
-## A1 — 原著依据与案例化演示 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
 > **案例归属规则：**原著实际研究、原著作者举例、解析者重建和本Skill构造的迁移示例必须分别标明。标注“分析者重建”“迁移示例”的内容不属于原著记载；若未能核对案例出处，不得将其写成原著实证案例。
 
@@ -75,7 +75,7 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（基于原著理论的操作化，非作者原文步骤）
 
 1. **锁定候选情境**：找一个"做对了但说不清"的真实事件，避免抽象提问。
    - 完成标准：事件有具体背景、动作与结果。
@@ -125,8 +125,15 @@ related_skills: [cangjie-m148-three-strategies, cangjie-m148-novelty-automatizat
 
 ## 审计信息
 
-- **验收状态**：V1 部分核对（已依据Cambridge University Press正式目录和前言确认书目、理论结构及章节锚点；当前尚未取得可逐页复核的原著正文/中文解析LY.md，具体段落与页码仍待核）；V2 未独立测试（尚无真实任务输入、执行记录、输出及复测）；V3 未系统检验（尚未完成反例与失效条件测试）。
+- **验收状态**：V1已核对Cambridge官方书目、前言和正式目录；完整正文未取得，具体段落和方法细节仍待核；V2/V3尚未完成情境测试与反例检验。
 - **原著底本**：Robert J. Sternberg, *Beyond IQ: A Triarchic Theory of Human Intelligence*, Cambridge University Press, 1985；正式目录与前言已核对。
 - **中文书目**：斯腾伯格《超越智商：人类的智力三元论》，海南出版社，2000。
 - **解析材料状态**：当前未取得可逐页复核的LY.md；现有解析内部节号和页码不能作为原著引文依据。
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 1985年专著第9章讨论社会与实用智力；“缄默知识”及其测量在Sternberg与Wagner同期研究中发展，必须同时引用Wagner & Sternberg (1985)期刊论文，不能仅凭专著目录把后续量表方法归入本书。
+- “让专家示范一次—追问决策线索—构造情境判断任务”是仓颉项目的知识外显流程，不是作者在专著中命名的教学法。
+- 不能把说不清直接等同于拥有高水平缄默知识；需通过情境判断、行为结果和领域专家标准检验。
