@@ -4,26 +4,26 @@ description: |
   当同一教学方法对新手有效、对熟手却冗余或有害，或同一支架在不同班级/专长水平下效果相反，需要依据先前知识和专长逆转效应调整支持时使用。重点是“支架是否适配当前专长”，不负责从零设计整套项目支架（使用 M61）或审计各种教学方法的认知责任分配（使用 M104）。英文触发：expertise reversal effect / adapt guidance to expertise / novice versus expert support.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
-source_chapter: 效应群章「专长逆转与指导渐减」；第三节M4渐撤支架模型；表6-1专长逆转效应；表4-1渐撤支架步骤
+source_chapter: Chapter 8, The Worked Example and Problem Completion Effects, pp.99–108; Chapter 12, The Expertise Reversal Effect, pp.155–169; Chapter 13, The Guidance Fading Effect, pp.171–182.
 tags: [expertise-reversal, fading, scaffolding, adaptivity, instruction]
 related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop, cangjie-m61-scaffolding-fading, cangjie-m104-scaffolding-fading, cangjie-m60-scaffolding-gradient, cangjie-m80-zpd-zone-locator]
 ---
 
 # 专长逆转与渐撤支架：支架必须随专长水平撤除
 
-## R — 原文 (Reading)
+## R — 原著依据与项目来源
 
-> 「专长逆转效应：对新手有效的支架对专家有害，反之亦然；支架必须随专长撤除——新手需要样例，专家需要问题，把样例给专家是浪费。」【转述·推断】
+> 「第12章讨论专长逆转效应，第13章讨论指导渐隐；教学支持应根据学习者的先备知识和专长水平调整。」【转述·推断】
 
-— 据解析文本「效应群章 专长逆转与指导渐减」与「第三节 M4」【转述·推断】，锚点：第三节M4渐撤支架、表6-1专长逆转效应、表4-1第六步、表6-2 J9（章序【待核实】）
+— 据原著第12章专长逆转效应、第13章指导渐隐效应，并参考第8章样例与问题完成效应。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 专长逆转效应（expertise reversal effect）：对新手有效的教学支架，对专家可能有害；同一设计在不同图式水平上，三本账的分配不同，因此必须随专长调适（第二节论9、第五节命题网络）。它是两链的"调节器"——解释"为什么好方法换个班级就失效"（第七节）。
 
-机制是"示范→引导练习→独立练习"的渐撤序列（第三节M4）：每撤一次支架，配一次独立检验；撤后错误率上升，说明撤早了（M4操作化）。它对抗的是"一刀切"教学——把对新手有效的样例、细步指导一路用到高手，造成冗余与浪费。
+本Skill采用“示范→引导练习→独立练习”的项目级序列，把原著的专长逆转与指导渐隐转化为设计步骤。每次撤除后安排独立检验，是项目评估规则，不是作者规定的统一阈值。它对抗的是"一刀切"教学——把对新手有效的样例、细步指导一路用到高手，造成冗余与浪费。
 
 作者判断：专长逆转是本书"站得住"的四条之一，它给"扶—放"一个可操作的序列（第七节逐条评断）。边界是"撤除时机难定"（表6-2 J9反诘）；分组标准不一（第四节专长分组代价）。
 
@@ -31,15 +31,15 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
-### 案例 1：提示渐减的设计审查（第四节表4-1）
+### 案例 1：提示渐减的设计审查（项目构造示例）
 - **问题**：如何在教学中执行"渐撤支架"。
 - **方法论的使用**：把"渐撤支架"列为七步审查的第六步，做法是随专长减少支持，判断标准是"须有撤除检验"。
 - **结论**：渐撤优于一次撤。
 - **结果**：使"扶—放"从经验判断变成有检验的设计步骤。
 
-### 案例 2：技能培训中的撤支架时机（第三节表3-2）
+### 案例 2：技能培训中的撤支架时机（项目迁移）
 - **问题**：技能培训中支架何时撤、撤后是否检验。
 - **方法论的使用**：用M4判断，结论是"渐撤优于一次撤"，风险提示"撤早导致挫败"。
 - **结论**：撤支架必须配独立检验，过早撤除有害。
@@ -67,7 +67,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 - 与M61的区别：M138按专长水平调整支持形式和强度；M61设计项目/探究任务的具体支架与撤架步骤。
 - 与M104的区别：M138关注专长适配；M104审计支持是否替代目标认知工作、是否制造杂务困难。
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **诊断专长水平**：判断学习者是新手、中间还是专家。
    - 完成标准：有可观察的专长证据（任务表现、错误类型）。
@@ -94,7 +94,7 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 - 一次性任务，无渐进过程。
 - 学习者动机/情绪是主要瓶颈时（理论未纳入动机）。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把样例一路用到高手——专长逆转的反面教材（第三节）。
 - 把"专长逆转"读成"专家不用教"，放弃指导（第六节误用）。
@@ -122,6 +122,13 @@ related_skills: [cangjie-m138-worked-example-first, cangjie-m138-element-interac
 - contrasts-with: `cangjie-m104-scaffolding-fading`（M138聚焦认知负荷与专长逆转条件下的渐退，M104关注协作与认知责任分配中的支架）
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三节M4、表6-1、表4-1第六步、表6-2 J9、第二节论9多处佐证）／V2 ✓（可外推到师徒制、分层教学等书中未明说场景；章序【待核实】如实标注）／V3 ✓（"对新手有效的支架对专家有害""专长逆转不是专家不用教"为反直觉判断）
+- **三重验证**：V1 ✓（第8、12、13章）；撤除阈值、错误率判停和师徒制迁移属于项目操作化。
 - **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 专长逆转和指导渐隐是原著第12、13章的核心效应；第8章样例与完成问题效应提供相关教学形式。
+- “示范—引导练习—独立练习”的序列、每次撤除后以错误率复核，以及新手/中间/专家的分档标准，是仓颉项目操作化，不是作者给出的统一固定程序。
+- 专长逆转不等于专家无需指导；支持形式和强度要根据先备知识、任务和实测表现调整。
