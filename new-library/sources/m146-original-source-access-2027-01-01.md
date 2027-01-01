@@ -45,3 +45,8 @@ Wellcome Collection分别收录三卷，并提供“View online”入口：
 ## 五、当前结论
 
 M146处于“书目身份与目录级来源映射已完成、原著全文核验未完成”的状态。七项Skill可作为暂定项目工具使用，不得标为已完成的原著方法蒸馏。后续必须以三卷初版原文逐章核验后，才能升级状态。
+
+
+## Cross-repository method comparison
+
+The connected `cangjie-psych-skills` repository contains `cangjie-m254-internal-working-model-audit`. Its self-model / attachment-figure-model distinction is consistent with the Volume II topic mapping and helped correct the M146 card's earlier three-default-settings simplification. However, M254 itself cites a secondary parsing file with missing original page references; it is not treated as primary evidence. M146 now distinguishes Bowlby's two model constructs from the project's three diagnostic prompts.
