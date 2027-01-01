@@ -4,6 +4,9 @@ description: |
   当你要把一个模糊的教学主张、培训口号或研究问题改造成可检验、可停止、能反馈修正的试点项目时使用。语言信号：「这个说法怎么验证」「做个试点怎么设计」「怎么知道真的有效」「失败了怎么判断是方法错还是执行错」。适用于校本小研究、培训采购试点、个人学习实验、教育科技产品验证；不适用于只想要一次性答案的场合，也不替代伦理与隐私审查。英文触发：ask evidence interpret test return / design-based research / falsifiable hypothesis / pilot experiment / practice-research loop.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Chapter 7, pp.127–150, especially pp.132–144 (transdisciplinarity and reciprocal inputs from research/practice); Conclusions and Future Prospects, pp.151–158. The five-step Ask–Evidence–Interpret–Test–Return loop is project-created.
 tags: [inquiry-loop, falsifiable, pilot, evidence, bidirectional-translation]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-neuromyth-detection, cangjie-m147-learning-ecology, cangjie-m147-neuronal-recycling, cangjie-m139-inquiry-loop, cangjie-m152-intervention-causal-probe, cangjie-m162-equivalence-check]
