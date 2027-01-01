@@ -4,6 +4,9 @@ description: |
   当你要学一门全新技能、设计迁移型课程，或把初学者当"空白容器"从零灌输时使用。语言信号：「这跟我以前会的完全不一样」「怎么找到旧知识的抓手」「零基础是不是只能从头来」「类比会不会学歪」。适用于外语、编程、跨学科课程、技能脚手架搭建；不适用于任意旧知识都当有效类比，类比只是脚手架，最终必须形成目标领域自身的辨别与操作能力。英文触发：neuronal recycling / transfer learning / scaffolding / reuse existing representations / cultural learning.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Chapter 5, pp.97–106, especially *Creating numeracy*, pp.98–99, where the report cites Dehaene (1997) for “neuronal recycling”; Chapter 4, pp.83–96, provides the literacy context but does not use the same term as explicitly.
 tags: [transfer, scaffolding, prior-knowledge, cultural-learning, analogy]
 related_skills: [cangjie-m147-blackbox-layering, cangjie-m147-plasticity-window, cangjie-m147-inquiry-five-step, cangjie-m147-reversible-choice]
