@@ -4,26 +4,26 @@ description: |
   当新手面对解题/技能任务卡住、无指导探索效率低，你想用"先看完整样例再练习"的方式让新手快速入门时使用。语言信号：「新手怎么入门」「让他自己摸索还是先示范」「先看例题」「无指导探索没效果」。适用于新手技能训练、解题教学、微课设计、培训示范；不适用于专家或与"样例一路用到高手"的场景。英文触发：worked example effect / example before practice / novice instruction / completion problem.
 source_book: 《认知负荷理论》 约翰·斯威勒（John Sweller）等
 source_edition: "John Sweller, Paul Ayres, and Slava Kalyuga, *Cognitive Load Theory*, Springer, 2011, first edition, 274 pp., DOI 10.1007/978-1-4419-8126-4, ISBN 978-1-4419-8125-7 (hardcover), 978-1-4419-8126-4 (ebook). Full PDF text was obtained and key chapters/effects reviewed; not a page-by-page commentary. See `new-library/sources/m138-final-acceptance-2026-12-28.md`."
-source_chapter: 效应群章「样例与完成问题」；第二节论6；第三节M3效应群模型；表6-1样例效应/完成问题；表4-1排序列
+source_chapter: Chapter 8, The Worked Example and Problem Completion Effects, pp.99–108; Chapter 7, The Goal-Free Effect, pp.89–98 (distinct effect); Chapter 13, The Guidance Fading Effect, pp.171–182.
 tags: [worked-example, novice, completion-problem, scaffolding, skill-acquisition]
 related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interactivity, cangjie-m138-guided-inquiry-boundary, cangjie-m138-design-review-loop]
 ---
 
 # 样例先行：新手先学完整样例，再做完成问题，最后独立
 
-## R — 原文 (Reading)
+## R — 原著依据与项目来源
 
-> 「新手从样例中学得比从解题中学得多；给出部分解答的完成问题次之；无目标练习减少搜索。新技能先给'完整样例＋标注'，再给'补全问题'，最后才给'无目标练习'。」【转述·推断】
+> 「第8章讨论样例效应与问题完成效应；样例和部分完成问题可减少新手无效搜索。将其排成‘完整样例→完成问题→独立练习’是项目级教学序列。」【转述·推断】
 
-— 据解析文本「效应群章 样例与完成问题」与「第三节 M3操作化」【转述·推断】，锚点：第二节论6、第三节M3、表6-1样例效应/完成问题、表4-1排序列（章序【待核实】）
+— 据原著第8章样例与问题完成效应；第7章无目标效应和第13章指导渐隐效应为相邻但独立的理论单元。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著理论与项目级提炼
 
 样例效应（worked example effect）：新手从研究完整样例中学到的，比从自己解题中学到的更多。原因是"搜索解法占满了工作记忆，反而学不到图式"——无指导的探索对新手低效（第一节时代压力、第二节论6）。完成问题效应（completion problem）是中间形态：给出部分解答、由学生补全，作为样例与独立练习之间的桥。
 
-机制是"完整样例→补全问题→独立练习"的序列：先用完整样例替代搜索、让新手把资源用于理解图式；再用完成问题逐步撤除支持；最后才给独立或无目标练习（第三节M3操作化、表4-1排序列）。它对抗的是1960–80年代"发现学习/最少指导被视为先进"的潮流——斯威勒要用实验证明对新手而言搜索是浪费。
+本Skill采用“完整样例→完成问题→独立练习”的项目级序列：先减少无效搜索，再逐步撤除支持。无目标问题属于第7章的独立效应，不应自动作为样例序列的最后一步。它对抗的是1960–80年代"发现学习/最少指导被视为先进"的潮流——斯威勒要用实验证明对新手而言搜索是浪费。
 
 作者判断：样例对新手有效，对专家可能是冗余；把样例一路用到高手，正是"专长逆转"的反面教材（第三节边界）。关键区分：样例不等于"照抄"——只看不做无效，须配练习与渐撤（第六节常见误用）。
 
@@ -31,15 +31,15 @@ related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interacti
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著研究依据与项目迁移
 
-### 案例 1：代数样例的原始研究（第八节、年表）
+### 案例 1：Sweller与Cooper（1985）代数样例研究（原著引用的早期研究证据）
 - **问题**：新手如何入门代数解题最有效。
 - **方法论的使用**：Sweller & Cooper（1985）用样例组对照解题组，样例组学生学习代数更好。
 - **结论**：样例可替代搜索，把工作记忆留给图式建构。
 - **结果**：成为样例效应的原始证据，本书效应群的奠基之一。
 
-### 案例 2：练习序列的梯度设计（第四节表4-1）
+### 案例 2：练习序列的梯度设计（项目构造示例）
 - **问题**：如何把样例排成可执行的练习序列。
 - **方法论的使用**：按"样例→完成问题→独立"排序，每一步须有难度梯度。
 - **结论**：新技能先给完整样例＋标注，再给补全问题，最后独立。
@@ -71,7 +71,7 @@ related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interacti
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **确认学习者是新手**：判断其是否尚无相关图式。
    - 完成标准：有证据表明是新手（如相关任务表现差）。
@@ -97,7 +97,7 @@ related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interacti
 - 只需一次性告知结论的场合。
 - 无结构、不可示范的开放性创造任务。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把"样例"当"照抄"——只看不做、不配练习与渐撤（第六节误用）。
 - 把样例一路用到高手——"专长逆转"的反面教材（第三节边界）。
@@ -122,6 +122,14 @@ related_skills: [cangjie-m138-scaffolding-fading, cangjie-m138-element-interacti
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第二节论6、第三节M3、表6-1、表4-1、第八节原始研究多处佐证）／V2 ✓（可外推到技能培训、微课、培训示范等书中未明说场景；章序【待核实】如实标注）／V3 ✓（"新手从样例学得比解题多""样例用到高手是反面教材"为反直觉判断）
+- **三重验证**：V1 ✓（第8章；第7章和第13章作为独立相邻效应）；具体序列和撤除判据属于项目设计。
 - **来源文件**：约翰·斯威勒《认知负荷理论》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 第8章支持样例效应和问题完成效应；第7章的goal-free effect是另一个独立效应，第13章讨论指导渐隐。
+- “完整样例→完成问题→独立练习”是仓颉项目用于教学设计的序列化建议，不是作者在书中规定的唯一教学顺序。
+- 不得把goal-free problem自动当作样例序列的最后一步；是否采用无目标问题，应依据第7章效应的任务条件单独判断。
+- Sweller与Cooper（1985）的代数样例研究是原著引用的早期研究证据，不是本书作者亲自开展的案例。
