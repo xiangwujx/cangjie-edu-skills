@@ -8,7 +8,7 @@ source_limitations:
 name: cangjie-m137-analytic-synthetic-instruction
 description: Choose between presenting a whole and decomposing it, or building a whole from its constituent features.
 source_chapters:
-  - "Zweites Buch, 5. Capitel, sections I–III, pp. 190–261"
+  - "Zweites Buch, 5. Capitel, sections I–III, pp. 193–274"
 
 # 分析式与综合式教学
 ## R — Role
