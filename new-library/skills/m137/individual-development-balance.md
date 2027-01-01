@@ -8,8 +8,8 @@ source_limitations:
 name: cangjie-m137-individual-development-balance
 description: Balance the learner's existing interests and individuality with opportunities for broader development.
 source_chapters:
-  - "Erstes Buch, 2. Capitel, pp. 37–44"
-  - "Zweites Buch, 1. Capitel"
+  - "Erstes Buch, 2. Capitel, pp. 73–117"
+  - "Zweites Buch, 1. Capitel, pp. 119–129"
 
 # 个体差异与发展均衡
 ## R — Role
