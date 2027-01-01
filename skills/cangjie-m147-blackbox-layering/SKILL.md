@@ -4,6 +4,9 @@ description: |
   当你面对"某种教学法有效/无效"的争论，只想得结论却说不清为何有效、或把脑区名词当作效果证明时使用。语言信号：「它到底为什么有效」「看起来差不多其实机制不同」「别只看平均分」「_score提高就说明学会了吗」。适用于课程诊断、产品评估、政策论证、把"不会"拆成可检验问题；不适用于需要立刻给出单一操作指令的紧急场合，也不把机制描述当成效果证明。英文触发：black box / mechanism vs outcome / level of analysis / multiple mechanisms same outcome.
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
+claim_status: [original_concept_mapping, project_level_operationalization]
+status: source_verified_practical_testing_pending
+source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Introduction pp.21–22; Chapters 1–3, pp.23–82; Chapter 7, pp.127–150 (transdisciplinary approach, pp.132–144); Part II, Article B.2.3, pp.188–189 (multiple levels of brain development), and B.3.3, p.192 (brain–behaviour relations indirectly derived). The five-layer model is project-created.
 tags: [mechanism, diagnosis, evidence-layers, black-box, transfer]
 related_skills: [cangjie-m147-neuromyth-detection, cangjie-m147-inquiry-five-step, cangjie-m147-neuronal-recycling, cangjie-m147-learning-ecology]
