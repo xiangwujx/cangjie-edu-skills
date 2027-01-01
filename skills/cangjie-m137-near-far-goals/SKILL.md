@@ -3,24 +3,24 @@ name: cangjie-m137-near-far-goals
 description: |
   当你有一个长期价值目标却不知如何落到日常执行，或担心"近程指标架空了远程目的"时使用。语言信号：「长期目标怎么拆」「OKR怎么定」「指标完成了但方向偏了」「怎么衡量进展」「人才培养阶梯」。适用于OKR设计、人才培养、长期主义管理、个人成长规划；不适用于短期一次性任务或纯操作性目标。英文触发：near-far goals / goal laddering / proximal distal goals / OKR design / intermediate indicators.
 source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 7.2核心短句（较近/较远目的）；六.STEP2（目的分层）；7.4应用启示；9.2思维模型
+source_chapter: Erstes Buch, 2. Capitel, section II, pp. 83–88 (many-sided interest and moral character); Drittes Buch, 2. Capitel, pp. 311–326 (Sittlichkeit). The near/far goal ladder is a project synthesis.
 tags: [goal-setting, OKR, long-termism, indicators, laddering]
 related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-audit, cangjie-m137-interest-diagnosis, cangjie-m137-apperception-bridge]
 ---
 
 # 远近目的链：给长期价值目标配可观察的近程指标
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述；直接引文另行标注）
 
-> 「较近的目的是多方面的兴趣，较远的目的是美德。」【原文】
+> 「较近的目的是多方面的兴趣，较远的目的是美德。」【转述·推断】
 
-— 据解析文本「7.2 十条核心短句」与「六 STEP 2 目的分层」【原文】，锚点：7.2短句6、六.STEP2、7.4应用启示、9.2远近目的链
+— 据1806年原文第一部第二章第二节，pp.83–88；第三部第二章，pp.311–326。
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
-赫尔巴特把教育目的分成两层：较远的目的是美德（终极价值），较近的目的是多方面的兴趣（可操作的中间态）。兴趣不是最终目标，而是通向美德的必经之阶（7.1论点3、7.2短句6）。这个"远近目的结构"在他的解题闭环中是STEP 2：将终极目的分解为可操作的近程目标与远程目标（六.STEP2）。
+本Skill将原著中“多方面兴趣”与“道德性格/美德”的目的关系整理为近程—远程目的结构。这种二层表达是项目级解释，不是原著中固定命名的目标管理方法。兴趣不是最终目标，而是通向美德的必经之阶（7.1论点3、7.2短句6）。这个"远近目的结构"在他的解题闭环中是STEP 2：将终极目的分解为可操作的近程目标与远程目标（六.STEP2）。
 
 机制是"立终极目的→配中间态指标→用近程推断远程→警惕架空"：长期目标必须经"中间态指标"才能进入执行；以近程指标的完成度推断远程目的的进展，同时保留对"近程指标架空远程目的"的警觉（7.4应用启示）。它对抗的是两种失败：一是有远景无近程（空谈愿景），二是有近程忘远景（KPI异化）。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-au
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
 ### 案例 1：目的分层——兴趣作为通向美德的中间态（六.STEP2）
 - **问题**：如何让终极的"美德目的"进入日常可执行。
@@ -68,7 +68,7 @@ related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-au
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **写清远程目的**：用一句话说出终极价值目标（成什么人/到什么状态）。
    - 完成标准：远程目的可陈述、非指标化。
@@ -92,9 +92,9 @@ related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-au
 - 纯操作性、单一指标的目标。
 - 远程目的本身尚不清晰时的发散探索阶段。
 
-### 作者在书中警告的失败模式
+### 本Skill的项目级风险提示
 
-- 近程指标架空远程目的（7.4明确警觉）。
+- 近程指标可能架空远程价值，这是本Skill对现代目标管理的项目级风险提示，不是原著直接讨论KPI的警告。
 - 以单一"美德"为最高目的挤占其他正当性（五.1目的检验）。
 
 ### 作者的盲点 / 时代局限
@@ -120,3 +120,10 @@ related_skills: [cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-au
 - **三重验证**：V1 ✓（7.2短句6、六.STEP2、7.4、9.2多处佐证）／V2 ✓（可外推到OKR、人才培养、个人成长等书中未明说场景）／V3 ✓（"近程指标会架空远程目的"为反直觉判断）
 - **来源文件**：约翰·弗里德里希·赫尔巴特《普通教育学》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著把多方面兴趣列为教育目的的一个重要部分，并以道德性格/美德作为教育的根本指向；“近程目的—远程目的”的明确二层框架是仓颉项目对这些论述的整理，不应当作Herbart原文中的固定术语或STEP程序。
+- OKR、KPI、人才培养阶梯和周期复核均为项目迁移。
+- “近程指标架空远程目的”是项目级风险提示，不是原著直接提出的现代指标治理警告。
