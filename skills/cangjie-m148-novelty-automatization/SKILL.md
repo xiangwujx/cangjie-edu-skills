@@ -4,6 +4,9 @@ description: |
   当你在教学或带人时纠结"该给多少支架"，或发现专家在新任务上反而僵化、新手面对全新任务无从下手时使用。语言信号：「太新了教不会」「他熟了就不用管了」「专家反而转不过弯」「支架什么时候撤」。适用于课堂教学分层、培训设计、专长培养、任务难度调节；不适用于把"难度越大越聪明"当口号，也不把自动化当成教学的唯一终点。英文触发：novelty automatization continuum / scaffolding fading / expertise reversal / novice expert / overlearning.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Chapter 3, *Experience and Intelligence*, pp.67–96, especially the response-to-novelty and automatization subtheory, p.78 ff.; Chapters 5–8, pp.131–257 (empirical tests); Chapter 10, pp.281–298 (exceptional intelligence).
+claim_status: [original_theory_mapping, project_level_operationalization]
+status: source_toc_verified_full_text_unavailable
+source_access: "Cambridge official frontmatter, preface and table of contents verified; selected Google Books preview pages only; complete 1985 book text not obtained."
 tags: [novelty, automatization, scaffolding, expertise, instruction]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-tacit-knowledge-demo, cangjie-m148-competing-models, cangjie-m148-three-strategies, cangjie-m138-scaffolding-fading]
 ---
