@@ -9,7 +9,7 @@ source_limitations:
 name: cangjie-m137-education-purpose-and-future-agency
 description: Derive educational aims from the learner's future agency while keeping plural purposes and moral responsibility in view.
 source_chapters:
-  - "Erstes Buch, 2. Capitel: Eigentliche Erziehung, esp. pp. 31–44"
+  - "Erstes Buch, 2. Capitel: Eigentliche Erziehung, pp. 73–117"
   - "Einleitung, pp. 5–19"
 
 # 教育目的与未来主体性
