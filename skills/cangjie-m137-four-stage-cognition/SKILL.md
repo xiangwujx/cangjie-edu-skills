@@ -3,22 +3,22 @@ name: cangjie-m137-four-stage-cognition
 description: |
   当你要设计一堂课、一次演讲、一份方案的结构，想让过程符合学习发生的真实认知条件而非套时间模板时使用。语言信号：「怎么设计一堂课」「讲课分几步」「教案怎么写」「演讲怎么组织」「环节齐全但没效果」。适用于教案设计、演讲结构、方案评审、培训流程；不适用于需机械照表的标准操作流程或纯事实记背。英文触发：four-stage lesson / formal stages / lesson plan structure / cognitive conditions of instruction.
 source_book: 《普通教育学》 约翰·弗里德里希·赫尔巴特
-source_chapter: 7.1核心论点5（教学形式阶段）；4.2核心概念的学术式释义与边界；3.1案例分析（历史课四阶段）；9.2思维模型
+source_chapter: Zweites Buch, 1. Capitel, section II, pp. 124–129 (Klarheit, Association, System, Methode); Zweites Buch, 4. Capitel, section II, pp. 165–177 (Stufen des Unterrichts). The checklist is project operationalization.
 tags: [lesson-design, four-stages, cognition, instructional-structure, transfer]
 related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-audit, cangjie-m137-three-means-audit, cangjie-m137-educative-teaching]
 ---
 
 # 四阶段认知清单：明了—联想—系统—方法，当作条件而非时间表
 
-## R — 原文 (Reading)
+## R — 原著依据（概念转述；直接引文另行标注）
 
-> 「教学过程可用明了—联想—系统—方法四个关节分析。」【概念转述；原著逐字引文与版本页码待核】
+> 「原著列出Klarheit、Association、System、Methode四个教学环节。」【转述·推断】
 
-— 据解析文本「7.1 七条最底层核心论点」与「4.2 教学形式阶段释义」【原文】，锚点：7.1论点5、4.2阶段边界、3.1案例2、9.2四阶段清单、7.2短句
+— 据解析文本「7.1 七条最底层核心论点」与「4.2 教学形式阶段释义」【转述·推断】，锚点：7.1论点5、4.2阶段边界、3.1案例2、9.2四阶段清单、7.2短句
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著论点的项目级提炼
 
 赫尔巴特在教学论中提出的四个关节，通常译作明了（Klarheit）、联想（Assoziation）、系统（System）、方法（Methode）。齐勒将“明了”细分为分析与综合；莱因随后把相关教学程序表述为准备、呈现、联想、概括、应用五步。后世常用“形式阶段”（Formalstufen）概括这一传统，但该术语不宜不加说明地当作赫尔巴特本人固定使用的名称。当前没有足够证据支持“世界上第一个教学模式”或“全球教案标准模板”等绝对化表述；凯洛夫与该谱系的具体关系仍待独立核验。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著例证与项目迁移
 
 ### 示例 1：以"法国大革命"为题的四关节教学设计（解析稿示例，非赫尔巴特原著课堂实录）
 - **问题**：如何把四阶段放映到一节具体历史课。
@@ -68,7 +68,7 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. **列认知条件清单**：把四阶段改写为四个检查问题（注意激活？旧知联结？结构概括？迁移应用？）。
    - 完成标准：得到四个可打勾的检查问句，不含时间。
@@ -94,9 +94,9 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-
 - 纯事实性记背内容。
 - 单次 casual 讲解，无需完整结构。
 
-### 作者在书中警告的失败模式
+### 本Skill的项目级风险提示
 
-- 阶段被刻成时间表——制度以仪式的方式杀死理论（6.1）。
+- 把四环节固化为时间表，是后世教学实践中可能出现的形式化风险；不能据此说Herbart在1806年原著中已明确警告这一后果。
 - 空转课堂：环节齐全而统觉激活、系统概括缺位（8.6）。
 
 ### 来源与历史谱系说明\n\n- 赫尔巴特四关节的学术概述可参照《普通教育学》教学论章节及后续教学史研究；Stanford Encyclopedia of Philosophy 对其“engrossment/reflection”与四关节关系有概述。\n- 德文哲学史工具书将“形式阶段”视为赫尔巴特构想、由其追随者尤其齐勒进一步发展并系统化的术语；莱因的五步表述为后续教学步骤，不应反向归为赫尔巴特原始四关节。\n- 本卡尚未完成指定中文译本与德文原版逐页校勘，以上谱系用于纠正过度归属，不代替版本级引文核验。\n\n### 作者的盲点 / 时代局限
@@ -122,3 +122,10 @@ related_skills: [cangjie-m137-apperception-bridge, cangjie-m137-deduction-chain-
 - **三重验证**：V1 △（仅核对Skill解析稿锚点，原著版本、页码和关键译词待核）／V2 ✓（演讲、方案评审、培训属于蒸馏者迁移场景）／V3 △（"条件清单而非时间表"为本卡操作化解释，不应冒充赫尔巴特原话）
 - **来源文件**：约翰·弗里德里希·赫尔巴特《普通教育学》.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- 原著确实列出Klarheit、Association、System、Methode四个环节；这是作者的教学论结构。
+- 将四环节转写为“注意激活—旧知联结—结构概括—迁移应用”检查表，以及六步教学设计流程，属于仓颉项目操作化，不是Herbart逐步写出的固定教案程序。
+- “阶段八股化”、凯洛夫/莱因/齐勒的谱系判断属于后世教学史解释，不能写成Herbart本人预见或警告。原著页码锚点以第二部第一章及第四章为准。
