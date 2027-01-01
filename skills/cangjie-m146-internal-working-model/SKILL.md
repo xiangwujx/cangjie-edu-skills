@@ -4,14 +4,14 @@ description: |
   当你要解释"为什么早期关系会以不同形式反复出现在后来的关系里"，或你想检查一个人对"我值不值得被回应、别人可不可靠、求助会不会有用"的默认假设时使用。用内部工作模型把"性格如何形成"改写为三条可观察的默认设置。语言信号：「为什么每段关系都这样」「他就是不信任人」「说了也没用」「我是不是不值得被爱」。适用于关系咨询、教育观察、自我觉察、组织信任诊断；不适用于给人格定型或做定量测量。英文触发：internal working model / default assumptions / trust / relationship patterns.
 source_book: 《依恋与丧失：依恋三部曲》 约翰·鲍尔比
 source_edition: "John Bowlby, *Attachment and Loss*: Vol. I, *Attachment* (1969 first edition; the 1982 second edition is a separate revision); Vol. II, *Separation: Anxiety and Anger* (1973); Vol. III, *Loss: Sadness and Depression* (1980). Original English volumes published by The Hogarth Press and the Institute of Psycho-Analysis. Do not silently substitute the 1982 revised Volume I for the 1969 first edition. Bibliographic cross-check: NLM Catalog and national library records."
-source_chapter: 卷一《依恋》与卷三《丧失》；第二节六句其三；第三节模型二·内部工作模型；表3-1；表6-2 J9；第五节命题网络"形成链/断裂链"
+source_chapter: Vol. I, Part II, especially pp. 80–82 (environmental and organismic models); Vol. I, Part IV, p. 354 (working models of physical world, mother, self and their interactions); Vol. II, Part III, pp. 203–204 (models of attachment figure and self).
 tags: [internal-working-model, trust, defaults, relationships, self-awareness]
 related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-lens, cangjie-m146-mourning-sequence]
 ---
 
 # 内部工作模型：把"性格"拆成三条默认设置
 
-## R — 来源依据（Reading）
+## R — 原著章节依据与来源限制
 
 > **引文状态：**本卡当前依据解析文本的章节锚点整理；下列引号内容属于转述或综合表达，并非已核对的鲍尔比原文逐字引文。当前文件未提供原著版本、页码或可复核段落，引用时不得作为原著直接引文。
 
@@ -21,7 +21,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 
 ---
 
-## I — 方法论骨架 (Interpretation)
+## I — 原著概念的项目级提炼
 
 内部工作模型是全书给"早期关系为何长期起作用"提供的可操作中介变量。它不是玄学的"性格"，而是三条可被追问的默认设置：我是否值得被回应、他人是否可靠、求助会怎样。这三条来自反复的互动经验，一旦成形，就成为此后关系的默认设置——"说了也没用"就是一条典型的默认设置。
 
@@ -33,7 +33,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著主题与项目迁移
 
 ### 案例 1：从"依恋"到"工作模型"的抽象（卷一／第二节六句其三）
 - **问题**：早期关系如何跨时间与情境起作用，而不是停留在"多陪孩子"的劝告。
@@ -74,7 +74,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 
 ---
 
-## E — 可执行步骤 (Execution)
+## E — 项目级执行流程（非作者原著步骤）
 
 1. **收集关系叙事**：写下三段不同关系中的重复反应（"每次我都…"）。
    - 完成标准：至少三段，且含具体情境。
@@ -98,7 +98,7 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 - 做定量测量或临床诊断——模型过粗、难测量是解析文本指出的失败处。
 - 把结构问题归为个人"性格缺陷"——忽略照护劳动与物质条件的缺席。
 
-### 作者在书中警告的失败模式
+### 原著边界与项目风险
 
 - 把工作模型当"性格"，用"他就是那样"中止追问。
 - 轻信"人可重塑"而忽略默认设置的稳定性与改写条件。
@@ -128,3 +128,10 @@ related_skills: [cangjie-m146-secure-base-lens, cangjie-m146-defensive-process-l
 - **验证状态**：V1 待原著复核（目前只有解析文本章节锚点，缺少原著版本与页码）；V2 未独立测试（迁移场景属于设计示例，尚无真实任务输入、执行记录与输出）；V3 待反例检验（反直觉表述不等于有效性证据）。
 - **来源文件**：约翰·鲍尔比《依恋与丧失：依恋三部曲》LY.md
 - **蒸馏时间**：2026-12-18
+
+
+## 方法归属与版本边界
+
+- Bowlby原著中的内部工作模型包含对环境/自身的模型，以及对母亲、自己和彼此互动的预期；Vol. II进一步区分依恋对象模型与自我模型（pp.203–204）。
+- “我是否值得被回应、他人是否可靠、求助是否有用”是仓颉项目将原著概念转为关系观察问题的三问，不是Bowlby原著规定的三个固定维度。
+- 工作模型会影响预测和计划，但不能把它简化成终身不变的人格标签；更新条件和变化过程需结合原著及后续研究核验。
