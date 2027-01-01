@@ -4,6 +4,9 @@ description: |
   当你想弄清一个任务背后真实的加工步骤、或评价一项"任务分析/认知诊断"研究是否扎实时使用。语言信号：「他脑子里到底做了哪几步」「怎么证明这个步骤真的存在」「只测快慢够吗」「模型拟合好就对吗」。适用于认知任务分析、解题步骤研究、测验设计、研究方案评审；不适用于任务不可分解、步骤不可参数化的场合，也不把事后拟合当作必然机制。英文触发：componential analysis / competing models / task analysis / reaction time modeling / process decomposition.
 source_book: 《超越智商：人类的智力三元论》 罗伯特·J.斯腾伯格（原著 Beyond IQ: A Triarchic Theory of Human Intelligence, Cambridge University Press, 1985）
 source_chapter: Chapter 4, *Components of Intelligence*, pp.97–128; Chapters 5–8, pp.131–257 (empirical tests across inductive, deductive, verbal and practical intelligence); Methodological Appendix, *Testing Componential Models via Componential Analysis*, pp.345–369.
+claim_status: [original_theory_mapping, project_level_operationalization]
+status: source_toc_verified_full_text_unavailable
+source_access: "Cambridge official frontmatter, preface and table of contents verified; selected Google Books preview pages only; complete 1985 book text not obtained."
 tags: [componential-analysis, competing-models, task-analysis, reaction-time, research-design]
 related_skills: [cangjie-m148-component-diagnosis, cangjie-m148-definition-reframe, cangjie-m148-falsifiability-audit, cangjie-m148-novelty-automatization]
 ---
