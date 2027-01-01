@@ -40,3 +40,15 @@ National Research Council, *How People Learn: Brain, Mind, Experience, and Schoo
 ## 结项判断
 
 **当前材料范围内内部重建完成，来源内容级验收受限。** 十项Skill可作为有明确证据边界的候选方法工具使用；不得将本书标记为1999年原版全文已逐章核验。若未来获得原版正文，可按章节逐项升级主张状态并修订内容。
+
+## 2027-01-01原著获取复核补充
+
+重新检查了National Academies Press官方记录及在线阅读器。官方读者确认1999原版完整目录、十章结构和页码，但当前检索路径中页面图文加载失败，无法连续审读正文。WorldCat所链接的Internet Archive馆藏记录确认1999年版、ISBN 0309065577、319页正文，但条目标记为access-restricted，且没有可下载文件。没有获得可合法保存到本地原著目录的1999年版完整文件。
+
+排除两类容易混淆的材料：
+1. 2000年 *How People Learn: Expanded Edition*（DOI 10.17226/9853）：官方可免费下载，但不是本轮目标1999原版。
+2. 1999年 *How People Learn: Bridging Research and Practice*（DOI 10.17226/9457）：独立的88页报告，编者为Donovan、Bransford、Pellegrino，不是目标原著。
+
+另排除ERIC检索中的ED479499 PDF：其实际文件是2002年无线计算器网络研究报告，并非《How People Learn》。ERIC ED436276记录可确认书目和十章目录，但本轮无法取得其正文PDF。
+
+因此本次不升级全文核验状态。十项Skill的claim_status统一调整为chapter_topic_mapping与project_level_operationalization；五项仍为provisional_source_limited，五项按既定跨书审计保留superseded。所有执行流程均标记为仓颉项目操作化，不冒称委员会原著逐步方法。
