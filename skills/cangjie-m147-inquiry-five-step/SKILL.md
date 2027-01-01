@@ -5,7 +5,7 @@ description: |
 source_book: 《理解脑：新的学习科学的诞生》 经济合作与发展组织（OECD）
 source_edition: OECD (2007), Understanding the Brain: The Birth of a Learning Science, OECD Publishing, Paris, ISBN 978-92-64-02912-5, DOI 10.1787/9789264029132-en; official English full text checked
 claim_status: [original_concept_mapping, project_level_operationalization]
-status: source_verified_practical_testing_pending
+status: source_verified_tabletop_tested_field_validation_pending
 source_access: "OECD official 2007 English full text and table of contents verified; current practical/system tests recorded separately."
 source_chapter: Part I, Chapter 7, pp.127–150, especially pp.132–144 (transdisciplinarity and reciprocal inputs from research/practice); Conclusions and Future Prospects, pp.151–158. The five-step Ask–Evidence–Interpret–Test–Return loop is project-created.
 tags: [inquiry-loop, falsifiable, pilot, evidence, bidirectional-translation]
